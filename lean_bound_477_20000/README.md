@@ -22,3 +22,5 @@ The release's existing-object package and newly generated receipts distinguish a
 ## Attribution
 
 Research author: Javier Núñez Gallego-Albertos. The price certificates reuse and extend the matching-intersection construction and MIT permutation counter of Lluis Eriksson; see [credits and primary references](../ACKNOWLEDGMENTS.md). Lean's standard library and proof checker retain their upstream authorship and licenses. No new license is assigned to the author's original work.
+
+Fresh public supplement: all 33 sign instances and their conjunction have now been compiled in Lean 4.21.0, one thread, each within 60 seconds. [Literal compiler receipts](verification/fresh-compilation.json). The complete weighted-graph theorem is still not formalized by this kit.

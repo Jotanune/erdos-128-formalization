@@ -1,3 +1,5 @@
+> Public Lean supplement: a subsequent fresh replay has compiled all 33 sign modules and AllSigns in Lean 4.21.0, one thread and at most 60 seconds per module. Literal axiom lists contain only standard foundations. See lean_bound_477_20000/verification/fresh-compilation.json. The complete graph-to-row connection remains unfinished; this supplements, rather than rewrites, the dated earlier timeout record.
+
 # Verification scopes in v1.1.0
 
 The strongest current written computer-assisted assertion is β < 477/20000. Its exact coverage/table checker passes for 32 intervals, 33 programs and 13,530 prices. All 189 frozen files are SHA-bound. This gate is **not** an end-to-end Lean theorem and does not regenerate every physical coefficient. The 33 compiled sign modules have archived `[propext, Quot.sound]` output, authenticated source hashes and object hashes. Full graph-to-row semantics remain unfinished. A new compilation attempt met the per-module timeout and is not reported as PASS.

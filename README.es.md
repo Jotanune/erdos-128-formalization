@@ -22,7 +22,7 @@ La conjetura de **1/50 sigue abierta**. El resultado se refiere a grafos finitos
 | Cota formal anterior | Bosque universal completamente ensamblado para 49/2000 − 2⁻⁷⁰⁰⁰⁰⁰⁰, con entradas publicadas explícitas; un corolario posterior mejora el margen a 2⁻⁴⁰ |
 | Validación externa | No se afirma revisión por pares ni validación especializada independiente |
 
-El comprobador autentica los recibos archivados de otros contadores; no ejecuta de nuevo toda la reconstrucción de coeficientes físicos. Un intento local de recompilación alcanzó el límite de 60 segundos por módulo y se consigna por separado de las 33 compilaciones anteriores satisfactorias. [Alcance de los verificadores](VERIFICATION.md).
+El comprobador autentica los recibos archivados de otros contadores; no ejecuta de nuevo toda la reconstrucción de coeficientes físicos. El primer intento local alcanzó el límite de tiempo; una nueva ejecución compiló los 33 módulos y su conjunción dentro de 60 segundos por módulo, solo con axiomas estándar. [Recibos nuevos](lean_bound_477_20000/verification/fresh-compilation.json). [Alcance de los verificadores](VERIFICATION.md).
 
 La nueva cota implica matemáticamente la antigua frontera de 489/20000. Los cuatro artículos fechados conservan su estado histórico de 16 orígenes y 3.208 hojas; esta nota lo actualiza sin modificar los certificados originales. Los umbrales experimentales menores no son nuevos teoremas universales. [Registro actual](current_release/CURRENT_RESULTS.md).
 
@@ -40,7 +40,7 @@ Se conservan sin cambiar sus bytes los cuatro artículos originales, sus ocho PD
 ## Reproducción
 
 ```sh
-gh repo clone Jotanune/erdos-128-formalization
+git clone https://github.com/Jotanune/erdos-128-formalization.git
 cd erdos-128-formalization
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
 python3 current_release/tools/verify_current_bound.py --report current-check.json

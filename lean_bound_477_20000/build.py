@@ -2,14 +2,17 @@
 
 This verifies concrete price signs. It does not prove a graph-to-row theorem.
 """
-import argparse,hashlib,json,os,re,subprocess,time
+import argparse,hashlib,json,os,re,shutil,subprocess,time
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def build(lean,stdlib):
+    lean=Path(shutil.which(lean) or lean).resolve()
     m=json.loads((ROOT/'certificate-map.json').read_bytes())
     out=ROOT/'.build';out.mkdir(exist_ok=True)
     env=dict(os.environ,OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1',MKL_NUM_THREADS='1')
+    env['LEAN_SYSROOT']=str(lean.parents[1])
+    env['LD_LIBRARY_PATH']=str(lean.parents[1]/'lib/lean')+os.pathsep+env.get('LD_LIBRARY_PATH','')
     paths=[str(out)]
     if stdlib:paths.append(str(Path(stdlib).resolve()))
     env['LEAN_PATH']=os.pathsep.join(paths)

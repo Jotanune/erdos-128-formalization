@@ -22,7 +22,7 @@ The conjectured **1/50 remains open**. The result applies to finite simple trian
 | Earlier formal result | Fully assembled universal forest for 49/2000 − 2⁻⁷⁰⁰⁰⁰⁰⁰, using explicit published cut inputs; a later archived corollary improves the margin to 2⁻⁴⁰ |
 | External validation | No claim of peer review or independent specialist validation of this research |
 
-The new check authenticates archived independent counting receipts; it is not a new from-scratch replay of every physical-family coefficient. A fresh local sign-module replay met the 60-second timeout and is recorded honestly, separately from the 33 archived successful compilations. [Verification scopes](VERIFICATION.md) describe what each command actually establishes.
+The new check authenticates archived independent counting receipts; it is not a new from-scratch replay of every physical-family coefficient. The first local replay attempt met the timeout; a subsequent fresh replay compiled all 33 modules and their conjunction successfully within 60 seconds each, with standard axioms only. [Fresh compiler receipts](lean_bound_477_20000/verification/fresh-compilation.json). [Verification scopes](VERIFICATION.md) describe what each command actually establishes.
 
 The new result implies the former 489/20000 frontier mathematically. The dated four-paper suite retains its historical 16-origin/3,208-leaf status; this note supersedes that status without altering its frozen evidence. Smaller exploratory thresholds in working files are not accepted universal results. [Current results register](current_release/CURRENT_RESULTS.md).
 
@@ -40,7 +40,7 @@ The four original articles, their eight PDFs, sources and four arXiv submission 
 ## Reproduce the checks
 
 ```sh
-gh repo clone Jotanune/erdos-128-formalization
+git clone https://github.com/Jotanune/erdos-128-formalization.git
 cd erdos-128-formalization
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
 python3 current_release/tools/verify_current_bound.py --report current-check.json

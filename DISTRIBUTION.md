@@ -1,3 +1,5 @@
+> Publication update: the GitHub repository is now **public**. Earlier snapshot statements about a private repository describe the historical access state. Zenodo files remain restricted. [Lean sign-checking kit](lean_bound_477_20000/README.md) · [credits](ACKNOWLEDGMENTS.md).
+
 # Distribution update — v1.1.0
 
 `current_release/` adds 6,405 packaged members (6,384 captured research source/data files plus publication notes, checking tools and manifests). All old scientific sources, eight PDFs, four arXiv archives and v1.0.0 release assets are preserved. New bilingual proof notes accompany the dated suite rather than silently rewriting its old accepted cut. The current payload manifest is `current_release/PUBLICATION_UPDATE_MANIFEST.json`.

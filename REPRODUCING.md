@@ -1,3 +1,5 @@
+> Publication update: the GitHub repository is now **public**. Earlier snapshot statements about a private repository describe the historical access state. Zenodo files remain restricted. [Lean sign-checking kit](lean_bound_477_20000/README.md) · [credits](ACKNOWLEDGMENTS.md).
+
 # Reproducing the current update (v1.1.0)
 
 Run `python3 current_release/tools/verify_current_bound.py --report current-check.json` with OMP/OPENBLAS/MKL threads set to 1. This authenticates the frozen 477/20000 instance and checks exact table signs and the exhaustive closed cover. See [the update guide](current_release/README.md) for the distinction between archived physical-family replay, new table checks and incomplete full Lean semantics. The new package SHA-256 is e991541ad0c5a9fb0d8cf1c243d8b8ef4cfd1237117e8968ba4de908c749d3cf. It contains no dependency cache and no solver is needed by its release checker.

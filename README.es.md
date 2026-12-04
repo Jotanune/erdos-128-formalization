@@ -53,12 +53,14 @@ Las **2.537 fuentes formales**, incluidas 94 históricas, y las **7.329 declarac
 
 ## Atribución y alcance de confianza
 
+[Créditos y referencias primarias](ACKNOWLEDGMENTS.md) · [Proyecto de comprobación de signos en Lean 4.21.0](lean_bound_477_20000/README.md)
+
 La prueba actual reutiliza y extiende [la construcción y el contador MIT de Lluis Eriksson](https://github.com/lluiseriksson/erdos128-matching-intersection), revisión `b4e09ef25b7f0998e0ae1c01c39f795f07902fdb`, conservando sus avisos. [Trabajos relacionados](RELATED_WORK.md) distingue resultados publicados, reivindicaciones de autor y evaluación por modelos. Se explicitan las estimaciones de Balogh–Clemen–Lidický donde se utilizan; las consecuencias de BCLNV publicado, del preprint CCZ y de leyes externas de redondeo siguen separadas.
 
 Se usaron herramientas computacionales y asistencia de IA en exploración, código, pruebas formales y redacción. Esto no sustituye las verificaciones declaradas. Los registros distinguen los fundamentos estándar de Lean y la evaluación compilada de enumeraciones finitas. No se asigna una licencia nueva al trabajo original del autor; se conservan las [licencias de terceros](THIRD_PARTY_NOTICES.md).
 
 ## Versiones, acceso y cuestiones abiertas
 
-La [nueva versión en Zenodo](https://doi.org/10.5281/zenodo.24833292) recoge la cota actual y su demostración. La [anterior](https://doi.org/10.5281/zenodo.24823078) conserva la cápsula de 2,38 GB, SHA-256 `ccfe843e4683fb265c745950a84e3d5ba70925451b00a38fd8b2218a8089d088`. Las [releases de GitHub](https://github.com/Jotanune/erdos-128-formalization/releases) mantienen los artefactos versionados. GitHub permanece **privado** y se conserva la restricción de acceso elegida en Zenodo.
+La [nueva versión en Zenodo](https://doi.org/10.5281/zenodo.24833292) recoge la cota actual y su demostración. La [anterior](https://doi.org/10.5281/zenodo.24823078) conserva la cápsula de 2,38 GB, SHA-256 `ccfe843e4683fb265c745950a84e3d5ba70925451b00a38fd8b2218a8089d088`. Las [releases de GitHub](https://github.com/Jotanune/erdos-128-formalization/releases) mantienen los artefactos versionados. GitHub es ahora **público** por indicación del autor. Zenodo conserva la restricción de acceso elegida; las notas de demostración y los certificados fuente son públicos en este repositorio.
 
 Siguen pendientes 1/50, el puente completo de las nuevas filas físicas en Lean y la validación especializada independiente. Los ensayos y métodos descartados se conservan como registros, no como teoremas aceptados. [CITATION.cff](CITATION.cff) contiene la atribución y [DISTRIBUTION.md](DISTRIBUTION.md), el inventario y los criterios de integridad.

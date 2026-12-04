@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "Jotanune/erdos-128-formalization",
-  "visibility_at_release": "private",
+  "visibility_at_release": "public",
   "version": "v1.1.0",
   "author": "Javier Núñez Gallego-Albertos",
   "scientific_capsule": {
@@ -37,20 +37,20 @@
       "original_scientific_source": false
     },
     "DISTRIBUTION.md": {
-      "sha256": "8f6153dd9eff3971aaf35341bdaa124b24b63bfa783a5003fab8bb7953c251c0",
-      "bytes": 5747,
+      "sha256": "55729f5ea9d81948feefb98b0fe492adde16d95d15582127dfa8c7343a92e43f",
+      "bytes": 5992,
       "distribution": "git",
       "original_scientific_source": false
     },
     "README.es.md": {
-      "sha256": "f56877d33019e92e6eccdbf650a6382067e940320a4c82c3e6c1ec6a4d484bb4",
-      "bytes": 7449,
+      "sha256": "9b6718d8ec4c714205789b63e9ef85ea5ec84576d154ba03e3a07d8b3182fead",
+      "bytes": 7637,
       "distribution": "git",
       "original_scientific_source": false
     },
     "README.md": {
-      "sha256": "cefe0f58ef653fa91a16099586cad557c6355fd8652d0f6881e7bd1b07a4774e",
-      "bytes": 7659,
+      "sha256": "9b6d5d0aacde666f0c518db68142069772ce23ba5f504edc15775515e8eeb9d4",
+      "bytes": 7788,
       "distribution": "git",
       "original_scientific_source": false
     },
@@ -61,8 +61,8 @@
       "original_scientific_source": false
     },
     "REPRODUCING.md": {
-      "sha256": "1cc9158fba89747e7baf9fb7b8de767a68db4e7468f68adebf82862efef6330b",
-      "bytes": 7948,
+      "sha256": "4475d0cfe8888f3cb308da605d7561697178f451055836aaf53f65f9492cb765",
+      "bytes": 8147,
       "distribution": "git",
       "original_scientific_source": false
     },
@@ -147893,13 +147893,259 @@
       "bytes": 1318,
       "distribution": "git",
       "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B0All.lean": {
+      "sha256": "57bafca999f1b9f01a4837635e736d13a2df4b80218659c53cb57575164102cd",
+      "bytes": 19377,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B1All.lean": {
+      "sha256": "679e6660c4e1d1055a22bbb981f4c8a114f5bcf320549e57e43b81c08ea8ccc8",
+      "bytes": 20190,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B2All.lean": {
+      "sha256": "c6dddb3103b153a0ed1725a684c6f57ef8bae15107b41f27a965e7b87258e81b",
+      "bytes": 23899,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B3All.lean": {
+      "sha256": "8c4d1c19179b6b7ba9a9279aabe960d83d36a48b23cb1487049256fdc51e425e",
+      "bytes": 23075,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B4All.lean": {
+      "sha256": "3d14e207a34b55a79e7b7d7689e8c9c50747478b6bc7eae6cea2db43decc6bdb",
+      "bytes": 19778,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B5All.lean": {
+      "sha256": "adcaeb3d0a58b81141f10be68803113848565ce568146e38c7e5c5186c3e74df",
+      "bytes": 19779,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B6Hi.lean": {
+      "sha256": "5c2297f074a41f3cf3ac1d88a9e8614fde9e3740ead910319358a3a7b35e240f",
+      "bytes": 21838,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B6Lo.lean": {
+      "sha256": "e4ff6f9165c2f7cedcefc4f4dcffb6a506abefecda07a4468fbfb01ffdb5069d",
+      "bytes": 21838,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B7All.lean": {
+      "sha256": "8681c70fc95ba00e4c9bf0586729839cb7371aeb555ea181b7080166d1639964",
+      "bytes": 16896,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B8All.lean": {
+      "sha256": "90e4da659b4139f5f81ce92a417322e549f01778f3b756fd86f765df7b8e88c1",
+      "bytes": 18956,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B9All.lean": {
+      "sha256": "f7b2e36f42b9901d5d7fca68228fc012bc2445cb749e82535fd78c2b09b26543",
+      "bytes": 18132,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B10All.lean": {
+      "sha256": "a83f86176b67cc9c7bcf64f483dc2ea392782ea722829e3086a52557cb2a0425",
+      "bytes": 20608,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B11All.lean": {
+      "sha256": "d85985aaafdc98b48f28167d2da0f69605ba660729a916de872e83f6a98539c0",
+      "bytes": 17723,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B12All.lean": {
+      "sha256": "90b0d083db34980cc506439a14e460e122dffd227fea835afb3c5fe5580aceaf",
+      "bytes": 16902,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B13All.lean": {
+      "sha256": "0e577bedb65173edf35fe4880e5339767074d8edcb6d55a92d662e58cf2fb696",
+      "bytes": 14840,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B14All.lean": {
+      "sha256": "3841bf2f986ae42f7d1bc7f55c66ac9b7a93d3bcfcebcbc842f6416e0490f07a",
+      "bytes": 17722,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B15All.lean": {
+      "sha256": "58fa5fa33498398987c47012b603a36f94f5245f8072ea0c69cf2e7c162af13a",
+      "bytes": 14842,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B16All.lean": {
+      "sha256": "b20218c8fdb1ce9e2be66c3d8dd25085232ba08cf107ba75fb6c10dc1536370f",
+      "bytes": 18138,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B17All.lean": {
+      "sha256": "fee91ec5500a58e5eaddc6d0bc9c1a7df32c5ba58c9b20050669a6eb3ae3db38",
+      "bytes": 16492,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B18All.lean": {
+      "sha256": "1e6f8b6b400c83933cf16d525cea29ff536f02886b132247a1316805ab172d68",
+      "bytes": 18153,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B19All.lean": {
+      "sha256": "5eb0570105d53bfa06e885be3e01af4fd93b71848256ecb47954f646f8ed0edd",
+      "bytes": 18154,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B20All.lean": {
+      "sha256": "e25dda8b63ac3a796754f55fa4f58eb397c8eb44e7f971a866934ff19df82723",
+      "bytes": 17741,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B21All.lean": {
+      "sha256": "df04596828a440e3baffad551f2a63cf320a0875ae7c8f2ba9a92a43b8cd7ea3",
+      "bytes": 19397,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B22All.lean": {
+      "sha256": "20c4c382e3c8a6f9a090222a3e184b82fd29b59a492c5fbd830bf802e87d0f7c",
+      "bytes": 21037,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B23All.lean": {
+      "sha256": "065a1e2f6a1407e744f0d4fb5c5254b3f46bd86086c447ef3e068ff0f9236f58",
+      "bytes": 18156,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B24All.lean": {
+      "sha256": "2d6bc3dfebcfbd966ffbeffd6ade86362f93ffeec99e21fb21372337ecee873a",
+      "bytes": 19809,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B25All.lean": {
+      "sha256": "b6a971fc01917d408c4e81498d7f7128284daa3f07ec4db50645948aa3fe1299",
+      "bytes": 17778,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B26All.lean": {
+      "sha256": "b3450ea741a2d54e4a15af6d0d7ac7a28695600d71cf8dbcddf11a2c34f39da2",
+      "bytes": 18193,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B27All.lean": {
+      "sha256": "ec1e19cb5cca0724af76418942654f031b09d9b63a69a814ea5ee9d34ecbb9cb",
+      "bytes": 18212,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B28All.lean": {
+      "sha256": "afd782b80c6332f3ff12b0aa179cff7331ef2d54b0e0bdba1c0d74c1d914b703",
+      "bytes": 16537,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B29All.lean": {
+      "sha256": "594190a7a8bb1bc58140076b1c89e32c1289ae6cdaa22da740ed68e83c5c5f22",
+      "bytes": 19481,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B30All.lean": {
+      "sha256": "a4824aeb49764f9467ab208cc689ec2e86d1fe07d87c6d6bcd1f62e8d3849ede",
+      "bytes": 17881,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/CaseWorld477D20000B31All.lean": {
+      "sha256": "2fa4c8e16e797e0ed5fd7e2e692302cb1e635677d3bda902b025807465467c3b",
+      "bytes": 17186,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/lean-toolchain": {
+      "sha256": "d24fed434d3b13adfaab57724a0a7f270ea8bf1c818b5ae5cf25cbce24dd685c",
+      "bytes": 25,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/.gitignore": {
+      "sha256": "9012204f71bf963d5be4451513f56c31cee383b1aae7b6c5a492f6cc16b04742",
+      "bytes": 29,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/AllSigns.lean": {
+      "sha256": "6be6fdb6db511590c84a38fbf2cf66586128bda33062012646f1b548b1eec127",
+      "bytes": 4912,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/README.md": {
+      "sha256": "721002f8e84143b0fc382999d8e0c832e2e2bee2c3467f4beec757b9278321ab",
+      "bytes": 2592,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/build.py": {
+      "sha256": "a068502d5109afa57e8ef0c80304ef6c6eafb1a9ba80b922b6c9e0462fa9e19e",
+      "bytes": 2582,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "lean_bound_477_20000/certificate-map.json": {
+      "sha256": "093b8227da2e0edb0d365d2954ddb0df450479ed1e19ca5fde88aeb1c569f888",
+      "bytes": 4757,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "PUBLICATION_STATUS.md": {
+      "sha256": "3d81cbd5dd0433a4c07672f35c7b4455b68ae02597163fc1651a1d317d339fd3",
+      "bytes": 896,
+      "distribution": "git",
+      "original_scientific_source": false
+    },
+    "ACKNOWLEDGMENTS.md": {
+      "sha256": "2261c4e19b881043358bbd867d82627e07fc165eda5395419e829643792ac209",
+      "bytes": 5861,
+      "distribution": "git",
+      "original_scientific_source": false
     }
   },
   "exclusions": {
     "files": 1450,
     "detail": "Local per-file inventory retained by author; private historical sources, unrelated reports and workstation discovery omitted."
   },
-  "documentation_revision": "Current 477/20000 proof and research snapshot added; old fully formalized release and its scientific inventory unchanged.",
+  "documentation_revision": "Public access authorized; explicit attribution and dedicated Lean sign-checking source kit. Historical source package remains immutable.",
   "current_update": {
     "manifest": "current_release/PUBLICATION_UPDATE_MANIFEST.json",
     "sha256": "bfc1db78a1b0a14d384dac92d1618004a83c62f0f3cbaa0456d6480772039ea7",

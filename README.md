@@ -53,6 +53,8 @@ The earlier suite comprises **2,537 research modules**, including 94 historical 
 
 ## Attribution and trust
 
+[Full credits and primary references](ACKNOWLEDGMENTS.md) · [Lean 4.21.0 sign-checking project](lean_bound_477_20000/README.md)
+
 The new argument reuses and extends [Lluis Eriksson's MIT matching-intersection construction and exact counter](https://github.com/lluiseriksson/erdos128-matching-intersection), pinned at `b4e09ef25b7f0998e0ae1c01c39f795f07902fdb`. Its MIT notice is retained. [Related work](RELATED_WORK.md) distinguishes published results, author-issued claims and model screening. Balogh–Clemen–Lidický cut estimates are explicit external inputs where invoked; published BCLNV spectral consequences remain distinct from CCZ preprint consequences and external rounding laws.
 
 Computational and AI-assisted tools contributed to certificate exploration, code, formal proof development and exposition. They do not replace the verification scopes above. Standard Lean foundations and uses of compiled finite evaluation are listed in the formal receipts. No new license has been assigned to the author's original work; [third-party notices](THIRD_PARTY_NOTICES.md) preserve the applicable dependency terms.
@@ -61,6 +63,6 @@ Computational and AI-assisted tools contributed to certificate exploration, code
 
 - [New Zenodo version](https://doi.org/10.5281/zenodo.24833292): bound note, exact certificates, sources and manifests.
 - [Earlier Zenodo version](https://doi.org/10.5281/zenodo.24823078): unchanged 2.38 GB scientific capsule, SHA-256 `ccfe843e4683fb265c745950a84e3d5ba70925451b00a38fd8b2218a8089d088`.
-- [GitHub releases](https://github.com/Jotanune/erdos-128-formalization/releases): versioned source and document artifacts. The repository remains **private**, and Zenodo file-access restrictions are preserved at the author's request.
+- [GitHub releases](https://github.com/Jotanune/erdos-128-formalization/releases): versioned source and document artifacts. The repository is now **public** at the author's request. Zenodo file-access restrictions remain in place; the proof notes and source certificates are publicly available here.
 
 The conjectural value 1/50, the complete Lean bridge for the new physical rows, and independent specialist validation remain outstanding. Historical experiments and discarded methods are retained as research records, not promoted to proved theorems. Use [CITATION.cff](CITATION.cff) for attribution and [DISTRIBUTION.md](DISTRIBUTION.md) for inventories, integrity and the division between Git sources, release assets and the intact local capsule.

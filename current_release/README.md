@@ -22,7 +22,7 @@ The density cover has **32 closed intervals**, **33 programs** and **13,530 exac
 
 The new Python check authenticates all 189 frozen files, checks every rational price, positive multiplier, endpoint, branch direction and the correspondence of all concrete Lean price lists. It compares producer tables with archived separate-counter receipts. It does **not** reconstruct every physical row from scratch. Those rows have their written derivations and dedicated archived replays; the scopes of those replays are preserved verbatim.
 
-The 33 sign modules were compiled in **Lean 4.21.0**. Their archived axiom output is `[propext, Quot.sound]`; their source hashes and existing object hashes were rechecked for this release. **The complete Lean graph-to-row connection for the 477/20000 theorem remains unfinished.** A new full 33-module elaboration is not claimed here: a local replay attempt met the 60-second per-module limit. That failure does not invalidate the independently checked rational tables or retroactively turn archived compilation into a fresh replay.
+After an initial attempt hit the time limit, a fresh build in **Lean 4.21.0** compiled all 33 sign modules and their conjunction, verifying the 13,530 certificate signs. The [fresh compilation receipts](../lean_bound_477_20000/verification/fresh-compilation.json) report `[propext, Quot.sound]`. **The complete Lean graph-to-row connection for the 477/20000 theorem remains unfinished.**
 
 The previous universal bound **49/2000 − 2⁻⁷⁰⁰⁰⁰⁰⁰** has a fully assembled formal certificate chain in the earlier release, with its published cut inputs stated explicitly. A later archived formal corollary improves its margin to **2⁻⁴⁰**. These formal results are distinguished from the stronger new computer-assisted bound. No claim of external specialist validation or peer review is made.
 
@@ -33,7 +33,7 @@ export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
 python3 tools/verify_current_bound.py --report current-check.json
 ```
 
-Only Python's standard library is required for this check. It does not import NumPy, execute a pickle or start a solver. A separate `tools/replay_signs.py` accepts a pinned Lean 4.21.0 executable and, optionally, the matching standard-library object directory; it elaborates the 33 frozen sign instances with one thread and a strict 60-second timeout each. Its success would still not complete the analytic bridge. The earlier release supplies the pinned toolchain and dependency cache; no Mathlib rebuild is needed for these `import Std` instances.
+Only Python's standard library is required for this check. It does not import NumPy, execute a pickle or start a solver. A separate `tools/replay_signs.py` accepts a pinned Lean 4.21.0 executable and, optionally, the matching standard-library object directory; it elaborates the 33 frozen sign instances with one thread and a strict 60-second timeout each. To rebuild the sign modules and their conjunction together, use the [public Lean sign-checking kit](../lean_bound_477_20000/README.md). Neither command completes the analytic bridge. The earlier release supplies the pinned toolchain and dependency cache; no Mathlib rebuild is needed for these `import Std` instances.
 
 The original research scripts are preserved as evidence, not offered as a portable default entry point. Some contain historical local paths, solver commands or thread settings. Do not execute them blindly: the supported release check above is isolated, read-only on the data, and single-threaded. Independent reproduction of every physical-family coefficient remains a separate task from the table check and is not represented as a new completed replay here.
 
@@ -49,4 +49,4 @@ The matching-intersection construction and part of the permutation counter reuse
 
 Computational and AI-assisted tools contributed to exploration, code, formal proof development and exposition. Their use does not replace the exact scopes of the mathematical and formal checks. Sole authorship is Javier Núñez Gallego-Albertos. No new license is assigned to the author's original work. Third-party notices remain applicable.
 
-The GitHub repository remains private at the author's request. The Zenodo record preserves its selected file-access restrictions; publication of its metadata does not make restricted files downloadable. The original 2.38 GB capsule remains intact and is a distinct older archive, not the package for the new bound.
+The GitHub repository is public. The Zenodo record preserves its selected file-access restrictions; publication of its metadata does not make restricted files downloadable. The original 2.38 GB capsule remains intact and is a distinct older archive, not the package for the new bound.

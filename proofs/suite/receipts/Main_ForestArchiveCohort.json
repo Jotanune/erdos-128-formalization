@@ -1,0 +1,14 @@
+{
+  "module": "Main_ForestArchiveCohort",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.047805799986236,
+  "source": "d426e3b83b79446fb0c5139586279018add7060b3742ae8438c0efc62da2a1be",
+  "olean": "e86240769b12c8c5a49c165c9cf8a18ad02dcc0d372333e4d0184a61e99cbb83",
+  "local_import_sha256": {
+    "Main_ForestArchiveUnion": "e8bcb3cdcbc459effec945e5c8b6f6e53670bb057eaa4ac9fbe7bb2c81ebe5c2",
+    "Main_ForestArchiveLower": "c3d554f0605b5498d2729ee30ea5c216f6fd05abdcaad807a6cddba08158c723"
+  },
+  "output": "'SparseHalfSuite.Cuts.Archive.historical_margin' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.Cuts.Archive.indexed_mask' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

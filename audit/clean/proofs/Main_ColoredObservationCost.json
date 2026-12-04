@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "ca865019741b76288daa80c7f496d5beb3b9231c43a38bb5e06305939e5b4dcc",
+  "olean": "73b83be3c05c4c75e0acd25c1110dd44043adf3a44b2b993ef9f30ca7bab0e22",
+  "threads": 1,
+  "seconds": 1.8728058999986388,
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.physical_owner_check' depends on axioms: [propext,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.packet_owner' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.observed_negative' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

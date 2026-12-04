@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_AtomRectangles",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.934370399976615,
+  "source": "31898139cdcbc746fd93fdd557ffb50068dca1167db679908ca473284d3365ab",
+  "olean": "2142a8d4ca9b6e99a23ef0fdf27b69ffcbaf2899520650ade784395104680037",
+  "output": "'SparseHalfSuite.Graphon.saturated_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.rectangle_union_right' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.atom_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

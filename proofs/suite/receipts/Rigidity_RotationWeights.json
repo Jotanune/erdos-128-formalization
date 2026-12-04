@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_RotationWeights",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.064209999982268,
+  "source": "3d136490d92bda804a0c6f1af9f055e5197546502c4234f0f9acd8f83e0f4973",
+  "olean": "b624767ebfb9b48c8fd37328c0483b571c82985008e105b1e262cbccd378169c",
+  "output": "'SparseHalfSuite.Deletion.translate_occupation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.pair_occupations' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.model_rotation_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

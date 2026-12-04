@@ -1,0 +1,30 @@
+{
+  "name": "mainTypes_d0",
+  "command": [
+    "wsl",
+    "-d",
+    "Ubuntu-24.04",
+    "--user",
+    "root",
+    "--cd",
+    "/mnt/d/Proyectos/Mates/Erdos128/arxiv_suite_v2/build/printed-theorem-types",
+    "--exec",
+    "/usr/bin/timeout",
+    "-k",
+    "0.1",
+    "59",
+    "/usr/bin/unshare",
+    "--mount",
+    "--propagation",
+    "private",
+    "/bin/bash",
+    "./lean_native.sh",
+    "mainTypes_d0.lean"
+  ],
+  "seconds": 1.4501441000029445,
+  "returncode": 0,
+  "threads": 1,
+  "timeout": 59,
+  "output": "TYPE R2Data.greedy_fails\nR2Data.greedy_fails : R2Replay.greedy R2Data.gdata R2Data.gs 25381 1240020 = Bool.true\n'R2Data.greedy_fails' depends on axioms: [propext]\n",
+  "source_sha256": "34f3862bf36f24b5c624cabde143a9cee3921d7c498d36ad81c5e099ab8844fe"
+}

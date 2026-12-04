@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ThirdMultiplicity",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 5.149881199991796,
+  "source": "3ceaf7292fcb9b0c7123c609e5064784c8e238f4fc28525a79eb04dc5b47f80e",
+  "olean": "7ab61f4b29c165e2913e09fef4aa514b9af01cc79e6f201d55a3aef79da6e6f8",
+  "output": "'SparseHalfSuite.Graphon.multiplicity_test' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.multiplicity_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.finite_cover_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

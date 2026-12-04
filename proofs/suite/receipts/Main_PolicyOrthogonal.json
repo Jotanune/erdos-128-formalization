@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyOrthogonal",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.040143600024749,
+  "source": "801a0c4b7c82bc316895666c4b18bac59603994248e57f6c06e9ccde3b339fed",
+  "olean": "eb9fb44e07143a632a8af5a3f16f150ada47f51659d3c109ecf1b556f4e42e75",
+  "output": "'SparseHalfSuite.ReplayBounds.eigen_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.form_combination' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.mass_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.select_mode' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

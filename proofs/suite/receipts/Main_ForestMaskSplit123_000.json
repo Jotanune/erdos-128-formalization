@@ -1,0 +1,14 @@
+{
+  "module": "Main_ForestMaskSplit123_000",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 26.997144899971317,
+  "source": "3b2ad55d50fb6a0c7f51e6e15ed456b46e16e14d553f0eddeff5f1a6f3ca29e0",
+  "olean": "ff44a37c5417687bfde77664207f13349d41cecb2ba395da5a556dd9ec986181",
+  "local_import_sha256": {
+    "Main_ForestArchiveBitCohort": "306bf3c5dd49912375d48ed04240bc81ee49378fe8c2d54576b7d849a37b1f02",
+    "Main_ForestArchiveUpperSplit123_000": "c3517b2ad98c5130c12da1af760fcd9c4285579e5dac3cdf6654b5cae2d7f8d3"
+  },
+  "output": "'SparseHalfSuite.Cuts.Archive.Historical.MaskSplit123_000.checked' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

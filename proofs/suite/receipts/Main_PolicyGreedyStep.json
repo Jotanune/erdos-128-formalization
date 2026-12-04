@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyGreedyStep",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.48268299998017,
+  "source": "6c8f97f36717cf56676493be73b3ba148def6fa1cbbda777fe73bb859075e9ae",
+  "olean": "1e95962fa400c6f645ae0a10cf8494fa74c22d02041a9dccedba1d8d5acc76fc",
+  "output": "'SparseHalfSuite.ReplayBounds.flat_policy_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.cheaper_step' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

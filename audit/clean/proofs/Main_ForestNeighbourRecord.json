@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "d43b15dc0eec275d17da4b0274be144474ec6c18567d58bd304c4a70a44f9312",
+  "olean": "82b360f30a94870707d1dd895864303a17cd7462bff083ef1e40b3ed5057cd70",
+  "threads": 1,
+  "seconds": 2.9661553389996698,
+  "output": "'SparseHalfSuite.Cuts.NeighbourExpressions.point_in_priceBox' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.NeighbourExpressions.record_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

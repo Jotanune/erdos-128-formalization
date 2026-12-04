@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredObservationKeys",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 2.592538600030821,
+  "source": "3ef3c6898d95506a1df2ab89bd6a3505b12de5687b3d3f1fcf101612335e8a8e",
+  "olean": "abadaed0da899a6c7431fb4258965b0926880b629ed06d0aecf00807169bcf71",
+  "local_import_sha256": {
+    "Main_ColoredCompressedWords": "1452fc61092647f6cd710915a1a008359d4788540aba8e1215600e6df869acb4"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.decoded_graph' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.simple_pull' does not depend on any axioms\n'SparseHalfSuite.ColoredCuts.FlagEncoder.simple_archive' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.decoded_mark' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.count_orbits' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

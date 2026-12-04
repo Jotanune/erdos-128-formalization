@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelCubeCollapse",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.476953699951991,
+  "source": "0fd286bd0fe190f71af48085cc9c7005ea94704eb29a76f62e4e7280a21fc12f",
+  "olean": "6238cea9073194cf77547e385cf7b2fde066b231190b0b1998e56843319614d1",
+  "output": "'SparseHalfSuite.Graphon.collapse_table' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.compress_cube' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.measured_cube_petersen' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

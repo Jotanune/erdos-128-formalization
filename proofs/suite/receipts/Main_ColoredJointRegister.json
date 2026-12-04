@@ -1,0 +1,18 @@
+{
+  "module": "Main_ColoredJointRegister",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 6.031468499975745,
+  "source": "ea5bbaf1d7027a12bc74a2166fd4f4be1d07218ac5634f9ca5f68f64a84f9f3c",
+  "olean": "618b4c62bcccd28728a60896418e76f70db316a35d36b82deaed357c183f4023",
+  "local_import_sha256": {
+    "Main_ColoredCollectionCase00": "0ef0169bc381f21d31f5f46094e66aab7482ec518b93e213f7ce23b08d1be1e4",
+    "Main_ColoredCollectionFirst": "32ead49207a1a95150c917cd6308a7d187a9dd770cb99baa9f33e13111e494e7",
+    "Main_ColoredDualBatch05": "4b81e28a2f6d503f6866e7c1c1706233944b657d6f5e7831c79df334359fc412",
+    "Main_ColoredDualBatch09": "e2fd8ad027ac7865bf15ff49c84231bbc4280098d5a119e9d5fe75ce7bc815a7",
+    "Main_ColoredDualBatch13": "698948f4372d33b8211c97f7b954c780cd554172e84753498abb17b90ec46d83",
+    "Main_ColoredJointReader": "44666151569a9dc55f93b605c60c95720a5ebaf7dca7f9b0877359fadc2f9f8a"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.all_negative' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive00.negative' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive01.negative' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive02.negative' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive03.negative' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive04.negative' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive05.negative' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive06.negative' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive07.negative' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive08.negative' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive09.negative' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive10.negative' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive11.negative' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive12.negative' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive13.negative' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive14.negative' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive15.negative' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive16.negative' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

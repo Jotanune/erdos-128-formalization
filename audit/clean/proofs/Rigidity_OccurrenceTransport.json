@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "494bddd0148b886712ed3cb08a7ab53ae30aa54e5b36d1dc6b2b09fc8228a240",
+  "olean": "41aec5d055a90a75db3535e05c1a048c3605a15a463a65e19c795aefc6539ed0",
+  "threads": 1,
+  "seconds": 2.828319611999177,
+  "output": "'SparseHalfSuite.Graphon.finite_regular_sites' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

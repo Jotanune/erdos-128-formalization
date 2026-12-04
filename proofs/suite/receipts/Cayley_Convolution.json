@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_Convolution",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.085419400013052,
+  "source": "26ca54c2226d43fca3a4001d0cc9d361c2b9b2b9febb982a99fdb9deaf422655",
+  "olean": "e1f1e1f417da863dbadb79f2f9ea8b05d9e7e22f6d6124d1623a3b3f580daf65",
+  "output": "'SparseHalfSuite.Regular.act_at' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.act_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.convolution_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.convolution_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.central_eigenspace' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.central_column' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

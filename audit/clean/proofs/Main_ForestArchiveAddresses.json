@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "a9c65c1b2ee360897cbb462dd4217da3cf63ef3a2dbadb2a2c0281fea8fe35d4",
+  "olean": "5fd07d6de940697e3e86d6400b8becd9b8a53c7187bff96503daa2cbb0d00c0c",
+  "threads": 1,
+  "seconds": 1.136503019999509,
+  "output": "'SparseHalfSuite.Cuts.Archive.digits_delimiter' depends on axioms: [propext]\n'SparseHalfSuite.Cuts.Archive.digits_empty' depends on axioms: [propext, Quot.sound]\n"
+}

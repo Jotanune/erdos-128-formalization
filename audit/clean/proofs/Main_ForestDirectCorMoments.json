@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "f9f091b8a8d23754cc9222cad9dd79a1e47291abbbca9f7ceaf525a9bcef2d4e",
+  "olean": "44ceae3751db720ff094484fa486133717010fa155b95424313ca662d75620f1",
+  "threads": 1,
+  "seconds": 2.5507968710007844,
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.Correlated.certified_moments' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.Correlated.smoother_prices' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

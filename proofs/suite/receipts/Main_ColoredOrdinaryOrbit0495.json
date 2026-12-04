@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredOrdinaryOrbit0495",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 46.63024920003954,
+  "source": "6eebc1218132648eefe0fd4cb026f5cf857877c2e807558af40bb5d39cd80185",
+  "olean": "a5b481515bf2665dd49c1eec53ca9666f9d060cbb41cded719c51224b98ad26d",
+  "local_import_sha256": {
+    "Main_ColoredPrimaryBatches": "ac2c436cf574352d88a565aba4eca0639751978b3b34e3e7ca7ee12335a1d7ce"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.ordinary_computed_0495' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.ordinary_0495' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

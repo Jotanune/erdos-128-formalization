@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestQuadratic",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.05754920002073,
+  "source": "960faafd65cbc6b920e22e964ffb8f28d33db195d83d61812c4c72a08f674f16",
+  "olean": "5d6675b51ce71bff58868310df085026a84fb3ffaf135bb73e10f318373e1e85",
+  "output": "'SparseHalfSuite.Cuts.quadratic_tail_encloses' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.quadratic_tail_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.enclosed_negative_moment' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

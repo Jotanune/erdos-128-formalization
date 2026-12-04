@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "c5a4ffc63e1f24bcdc41fd336d6b0c0088bb886ff2ae06d4c1df482d26d1b139",
+  "olean": "8ea8ec9386bc256b724c4fbef502818351b4d7b90ac07e6f5fac2033ad77c26a",
+  "threads": 1,
+  "seconds": 1.2805153129993414,
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.fold_amount' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.fold_size' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.fold_entries' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

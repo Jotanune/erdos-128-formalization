@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredMarkedOrbit",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.160402600013185,
+  "source": "218ab4d11cec634628093017b94cce53eb040f4cd6f69b9ec2c1ce9418cf0611",
+  "olean": "01f26ca65cc393e665be76f1f1dd3f07c029532d1d1c550d0df28e1fa30f200c",
+  "local_import_sha256": {
+    "Main_ColoredMarkedNumerators": "8adb7c51813177d9d73fa3621304ac027aa71ddf49d56fc74906e0fe794be94d",
+    "Main_ColoredHistogramLaw": "bc3ffcf51dbfbe37233aebe32c430a14efb6bda2a78b1856af790c62fb4d4b9c"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.mark_primitive_cast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.marked_enumeration_mean' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.MarkAtlas.normalized_expectation' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

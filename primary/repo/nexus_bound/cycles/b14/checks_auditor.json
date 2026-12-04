@@ -1,0 +1,296 @@
+{
+  "verified": true,
+  "code": "b14-audited-homothetic-restoration",
+  "global_coverage": 0,
+  "exclusion_status": "pending",
+  "payment_status": "pending",
+  "exact_controls": {
+    "uniform": {
+      "cut": "1/25",
+      "in_B11": false,
+      "h": [
+        "3/20",
+        "0",
+        "3/20",
+        "0",
+        "0"
+      ],
+      "complement": [
+        "0",
+        "3/20",
+        "0",
+        "3/20",
+        "0"
+      ],
+      "residual": [
+        "3/20",
+        "3/20",
+        "3/20",
+        "3/20",
+        "0"
+      ],
+      "U": "168237/20000000",
+      "normalized_U": "18693/800000",
+      "endpoint": "1/2",
+      "outcomes": {
+        "0": [
+          {
+            "physical": "3/100",
+            "upper": "768237/20000000",
+            "price": "3/100",
+            "constant": "3/100",
+            "U_factor": "1"
+          },
+          {
+            "physical": "3/100",
+            "upper": "768237/20000000",
+            "price": "3/100",
+            "constant": "3/100",
+            "U_factor": "1"
+          }
+        ],
+        "1/4": [
+          {
+            "physical": "3/80",
+            "upper": "138693/3200000",
+            "price": "3/80",
+            "constant": "3/80",
+            "U_factor": "25/36"
+          },
+          {
+            "physical": "1/40",
+            "upper": "98693/3200000",
+            "price": "1/40",
+            "constant": "1/40",
+            "U_factor": "25/36"
+          }
+        ],
+        "1/2": [
+          {
+            "physical": "1/25",
+            "upper": "218693/5000000",
+            "price": "1/25",
+            "constant": "1/25",
+            "U_factor": "4/9"
+          },
+          {
+            "physical": "1/50",
+            "upper": "118693/5000000",
+            "price": "1/50",
+            "constant": "1/50",
+            "U_factor": "4/9"
+          }
+        ]
+      },
+      "continuous_min": [
+        "118693/5000000",
+        "1/2"
+      ],
+      "B13_full_box": "768237/20000000",
+      "positive_energy_stress": null
+    },
+    "weighted": {
+      "cut": "1/50",
+      "in_B11": false,
+      "h": [
+        "3/40",
+        "0",
+        "9/40",
+        "0",
+        "0"
+      ],
+      "complement": [
+        "0",
+        "3/20",
+        "0",
+        "3/20",
+        "0"
+      ],
+      "residual": [
+        "3/40",
+        "3/20",
+        "9/40",
+        "3/20",
+        "0"
+      ],
+      "U": "168237/20000000",
+      "normalized_U": "18693/800000",
+      "endpoint": "1/2",
+      "outcomes": {
+        "0": [
+          {
+            "physical": "3/200",
+            "upper": "468237/20000000",
+            "price": "3/200",
+            "constant": "3/200",
+            "U_factor": "1"
+          },
+          {
+            "physical": "3/100",
+            "upper": "768237/20000000",
+            "price": "3/100",
+            "constant": "3/100",
+            "U_factor": "1"
+          }
+        ],
+        "1/4": [
+          {
+            "physical": "1/40",
+            "upper": "98693/3200000",
+            "price": "1/40",
+            "constant": "1/40",
+            "U_factor": "25/36"
+          },
+          {
+            "physical": "1/40",
+            "upper": "98693/3200000",
+            "price": "1/40",
+            "constant": "1/40",
+            "U_factor": "25/36"
+          }
+        ],
+        "1/2": [
+          {
+            "physical": "3/100",
+            "upper": "168693/5000000",
+            "price": "3/100",
+            "constant": "3/100",
+            "U_factor": "4/9"
+          },
+          {
+            "physical": "1/50",
+            "upper": "118693/5000000",
+            "price": "1/50",
+            "constant": "1/50",
+            "U_factor": "4/9"
+          }
+        ]
+      },
+      "continuous_min": [
+        "468237/20000000",
+        "0"
+      ],
+      "B13_full_box": "8487081/260000000",
+      "positive_energy_stress": [
+        {
+          "physical": "107/2304",
+          "upper": "107/2304",
+          "price": "7/192",
+          "constant": "7/192",
+          "U_factor": "25/36"
+        },
+        {
+          "physical": "331/11520",
+          "upper": "331/11520",
+          "price": "13/960",
+          "constant": "3/160",
+          "U_factor": "25/36"
+        }
+      ]
+    }
+  },
+  "dominance": {
+    "domain": {
+      "parameters": [
+        "U"
+      ],
+      "box": [
+        [
+          "168237/20000000",
+          "168237/20000000"
+        ]
+      ],
+      "constraints": [],
+      "strict": []
+    },
+    "predecessors": [
+      "B12-affine-cap-plus-price-prefix-on-the-same-C5-residual",
+      "B14-uniform-C5-same-witness-at-t-zero",
+      "b13-complementary-signed-prefix"
+    ],
+    "regimes": [
+      {
+        "relation": "stronger",
+        "where_nonnegative": [
+          {
+            "constant": "3/100",
+            "slopes": [
+              "0"
+            ]
+          },
+          {
+            "constant": "0",
+            "slopes": [
+              "0"
+            ]
+          },
+          {
+            "constant": "0",
+            "slopes": [
+              "0"
+            ]
+          }
+        ],
+        "where_positive": [
+          {
+            "constant": "1/100",
+            "slopes": [
+              "5/9"
+            ]
+          }
+        ],
+        "witness": [
+          "168237/20000000"
+        ],
+        "incumbent": "B14-uniform-C5-same-witness-at-t-zero"
+      },
+      {
+        "relation": "stronger",
+        "where_nonnegative": [
+          {
+            "constant": "3/100",
+            "slopes": [
+              "0"
+            ]
+          },
+          {
+            "constant": "0",
+            "slopes": [
+              "0"
+            ]
+          },
+          {
+            "constant": "0",
+            "slopes": [
+              "0"
+            ]
+          }
+        ],
+        "where_positive": [
+          {
+            "constant": "1/100",
+            "slopes": [
+              "5/9"
+            ]
+          }
+        ],
+        "witness": [
+          "168237/20000000"
+        ],
+        "incumbent": "b13-complementary-signed-prefix"
+      }
+    ],
+    "grid_counts": {
+      "stronger": 5,
+      "redundant": 0,
+      "weaker": 0
+    },
+    "incompatible": []
+  },
+  "scope_mutations_rejected": 5,
+  "nogo_checked": [
+    "NG-PC6-BORRADO-CINTURA-IMPAR-V62"
+  ],
+  "focus_receipt": "journal:focus:eec5b5d31f6b4245c8a900e4b18bca730ea396029816a7df60ccfe5d25e31c2c",
+  "evaluation_count": 0
+}

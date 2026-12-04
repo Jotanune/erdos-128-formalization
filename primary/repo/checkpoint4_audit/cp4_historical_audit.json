@@ -1,0 +1,397 @@
+{
+ "threshold": "489/20000",
+ "degree_floor": "489/5000",
+ "roots": [
+  {
+   "root": 0,
+   "source": "f67971aeaa4c2a591da64b2aa850fabf61830908954cf149890d84b224653d0b",
+   "modes": {
+    "alg": 1143,
+    "m1_shifted": 141,
+    "farkas": 3477,
+    "jb_cubic": 740,
+    "contrast": 269
+   },
+   "pending": 0,
+   "legacy_sign_independent": 0,
+   "candidate_count": 1293,
+   "non_candidates": 4477,
+   "A": 1293,
+   "B": 0,
+   "C": 0
+  },
+  {
+   "root": 1,
+   "source": "210eaa81ee571963bc8bade1d250f07cdff8a2923f94600101838964260687d3",
+   "modes": {
+    "m1_shifted": 1479,
+    "alg": 317,
+    "farkas": 18796,
+    "contrast": 282,
+    "jb_cubic": 653,
+    "farkas_J": 7
+   },
+   "pending": 123,
+   "legacy_sign_independent": 0,
+   "candidate_count": 18752,
+   "non_candidates": 2782,
+   "A": 18577,
+   "B": 175,
+   "C": 0
+  }
+ ],
+ "blocks": [
+  {
+   "root": 0,
+   "batch": 0,
+   "offset": 0,
+   "count": 500,
+   "sha256": "e4471f8a7cdd8863d87db65a11811582c57f29ab9988073fc3f129b4d0d4a536",
+   "file": "historical/root0_00000.jsonl"
+  },
+  {
+   "root": 0,
+   "batch": 0,
+   "offset": 500,
+   "count": 500,
+   "sha256": "54a3bef75bac71039b412f5c6caf5d01650f1377979b5c45c62ee42950cb62a6",
+   "file": "historical/root0_00500.jsonl"
+  },
+  {
+   "root": 0,
+   "batch": 1,
+   "offset": 1000,
+   "count": 293,
+   "sha256": "a30dc6e31567be4a8bb5292995d38b2e7086f536839fa1e1a80134e113deb8b7",
+   "file": "historical/root0_01000.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 0,
+   "offset": 0,
+   "count": 500,
+   "sha256": "7ea97842cd28331ec765765f88ad567c190a2c9aad9df6aa2831d6539c9587b9",
+   "file": "historical/root1_00000.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 0,
+   "offset": 500,
+   "count": 500,
+   "sha256": "ef729d4de529532857b621f5243b193ac17bbf8148060c2343ae4e61bb6f8fd3",
+   "file": "historical/root1_00500.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 1,
+   "offset": 1000,
+   "count": 500,
+   "sha256": "ccf9e9ee92126099347d3f719a4aa82098f3086dd20bbb3f19bf49abb7cd9e8a",
+   "file": "historical/root1_01000.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 1,
+   "offset": 1500,
+   "count": 500,
+   "sha256": "8fdc6d7018758a76df8d1420a7d9967e7bf2641a3af51abbd8184a620a05bef8",
+   "file": "historical/root1_01500.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 2,
+   "offset": 2000,
+   "count": 500,
+   "sha256": "f0fe8791bdbb96927fc65e2941304e7780b6266ba174af2407daedfc8daa63bf",
+   "file": "historical/root1_02000.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 2,
+   "offset": 2500,
+   "count": 500,
+   "sha256": "5cd340d079103fd48dbda6cfe411d1b90f6d573e5809c0c575450d1ab38b509e",
+   "file": "historical/root1_02500.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 3,
+   "offset": 3000,
+   "count": 500,
+   "sha256": "be833393d350dbeddf1d5940339593cd4d28030cd6c2847af123c7b2540e3632",
+   "file": "historical/root1_03000.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 3,
+   "offset": 3500,
+   "count": 500,
+   "sha256": "d295fe24c1ac3217e3c8f9a0f5512247cf732a8d1c1d34f264a7a59bbc052204",
+   "file": "historical/root1_03500.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 4,
+   "offset": 4000,
+   "count": 500,
+   "sha256": "107e913f2ba10ea81bcb1ab23dc3d0a81e9034bdf2f055d939df0a4aaf66ff39",
+   "file": "historical/root1_04000.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 4,
+   "offset": 4500,
+   "count": 500,
+   "sha256": "71a476623fa9ab597c608e1902bdc54474033efc750d20f3aa05be8e543dbdca",
+   "file": "historical/root1_04500.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 5,
+   "offset": 5000,
+   "count": 500,
+   "sha256": "be144a914170745c627f2eaf67ba868f3122bbd43c4856fccffe5b7b11751eac",
+   "file": "historical/root1_05000.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 5,
+   "offset": 5500,
+   "count": 500,
+   "sha256": "07dc9670d7102258e5d475b4ee3961b6cf27b5516e85fe525038b3aad0ee2556",
+   "file": "historical/root1_05500.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 6,
+   "offset": 6000,
+   "count": 500,
+   "sha256": "63e83dd747d33dc72c9ce9a0a3ca906656f8c2e95ec5bce4e94d548ecb16298d",
+   "file": "historical/root1_06000.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 6,
+   "offset": 6500,
+   "count": 500,
+   "sha256": "4fc244d1fe020c42b718d445bd09bec684ebb29d331ace1338511f85d3ac8dd7",
+   "file": "historical/root1_06500.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 7,
+   "offset": 7000,
+   "count": 500,
+   "sha256": "89fad9ff5edb976bb01a629343f6c80992ef0c160335460a2da2f96c86866e6c",
+   "file": "historical/root1_07000.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 7,
+   "offset": 7500,
+   "count": 500,
+   "sha256": "0d396006a0de42756a1846b9768d1d09f43629f8df3a2c3a467fe4cf377aa144",
+   "file": "historical/root1_07500.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 8,
+   "offset": 8000,
+   "count": 500,
+   "sha256": "d9ee3e5eeed7872ac170e3125664912998336cfba1712638f59687c314cc6517",
+   "file": "historical/root1_08000.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 8,
+   "offset": 8500,
+   "count": 500,
+   "sha256": "63db46cb7209bcc4b1aa9d218aa7a1210a0e6e933f39f4d949941e3c04237489",
+   "file": "historical/root1_08500.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 9,
+   "offset": 9000,
+   "count": 500,
+   "sha256": "d35a7591816530e3afadedb51395099add5a45c06fa3c0a6e0fb1b6dddb76791",
+   "file": "historical/root1_09000.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 9,
+   "offset": 9500,
+   "count": 500,
+   "sha256": "0ecdf5898a37eb1617d26f2ded0ec44898881f75761d3c0bd07386ce068ba32d",
+   "file": "historical/root1_09500.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 10,
+   "offset": 10000,
+   "count": 500,
+   "sha256": "002815818541ba6f5baaf5eeee355d2e8e27569558d1a491f8ca24fec66e32b9",
+   "file": "historical/root1_10000.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 10,
+   "offset": 10500,
+   "count": 500,
+   "sha256": "293b269e83cb042b465696b63836f56d1366c90c4cedee7b6414ecf0eaea4478",
+   "file": "historical/root1_10500.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 11,
+   "offset": 11000,
+   "count": 500,
+   "sha256": "88a8780425349ea9f7ebef2ad5a9d3c2ee33b8ef7626f422029ff2bc69cc7877",
+   "file": "historical/root1_11000.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 11,
+   "offset": 11500,
+   "count": 500,
+   "sha256": "9a5b5620e16ffc24647d759087d40d60f97eaffb9e74650c70461885ba31ccc9",
+   "file": "historical/root1_11500.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 12,
+   "offset": 12000,
+   "count": 500,
+   "sha256": "da6c4c494f1bb6ed8267f04872685b2e7caf6346d19d88d8ef6fccf752beeadb",
+   "file": "historical/root1_12000.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 12,
+   "offset": 12500,
+   "count": 500,
+   "sha256": "92a3b4e3f7274e441a4aaa3d46dd456aecc272a7b307dc62428652edb1347338",
+   "file": "historical/root1_12500.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 13,
+   "offset": 13000,
+   "count": 500,
+   "sha256": "771e50829f103458540fc224b47234e23640f7904d8e6f7a7007a5b366706205",
+   "file": "historical/root1_13000.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 13,
+   "offset": 13500,
+   "count": 500,
+   "sha256": "6cbcc715ad663a2d01bbd139738c2f010d30fa06513a40d646e1f2eaa0b95e60",
+   "file": "historical/root1_13500.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 14,
+   "offset": 14000,
+   "count": 500,
+   "sha256": "34c90e67fdd5197a0f512541aad6de2a57d6e8fe899893089861ae16e05aae86",
+   "file": "historical/root1_14000.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 14,
+   "offset": 14500,
+   "count": 500,
+   "sha256": "9eab663891aa82ba7153e41d392c9f691c0093cea24b238d77e3c9d0ec9e12cb",
+   "file": "historical/root1_14500.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 15,
+   "offset": 15000,
+   "count": 500,
+   "sha256": "851a0c8ffde1627e69eadc9858167f5a6b49cfaf32933da3fef5a7e3334888c5",
+   "file": "historical/root1_15000.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 15,
+   "offset": 15500,
+   "count": 500,
+   "sha256": "058e3e16ced6f93e5a0c837776027637e4e1d37f450abf3ea8048a87ef61dfcc",
+   "file": "historical/root1_15500.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 16,
+   "offset": 16000,
+   "count": 500,
+   "sha256": "71aa9bd783c556e599dbfc3fbd37d0df9759770b7462d0f43684f04ff03d06fa",
+   "file": "historical/root1_16000.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 16,
+   "offset": 16500,
+   "count": 500,
+   "sha256": "ff125171256d84a58a35ceecbb8d2cf2234795916646be0e01fb19a4d0cc8fd8",
+   "file": "historical/root1_16500.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 17,
+   "offset": 17000,
+   "count": 500,
+   "sha256": "67a27c03e6c63367501e37955ff180801f652da48a71a338f504b1c78b30c125",
+   "file": "historical/root1_17000.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 17,
+   "offset": 17500,
+   "count": 500,
+   "sha256": "3a5c5a8af2be5a122ca3590803e0532b6c6ff8aea6e2dda2f82f80962f4b3ca9",
+   "file": "historical/root1_17500.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 18,
+   "offset": 18000,
+   "count": 500,
+   "sha256": "fcaa6497edeef1fcd128801f6e9165a45cd41235711ba0035a11faec0745ddee",
+   "file": "historical/root1_18000.jsonl"
+  },
+  {
+   "root": 1,
+   "batch": 18,
+   "offset": 18500,
+   "count": 252,
+   "sha256": "d38ca217217c770af3f3c1877f8800d1729eab0f13568ac6a24c0d9d44a5cbe4",
+   "file": "historical/root1_18500.jsonl"
+  }
+ ],
+ "tests": [
+  "A: replay exacto conservando la celda completa [0,du] al evaluar la cola.",
+  "B: falla A y pasa el mismo testigo con W >= max(2T/x_hi,(4T-y_hi du)/x_hi,d_lo/h_hi).",
+  "C: ambos replays del testigo histórico quedan abiertos dentro de su partición adaptativa."
+ ],
+ "candidates_by_category_and_mode": {
+  "A": {
+   "farkas": 19356,
+   "jb_cubic": 514
+  },
+  "B": {
+   "farkas": 175
+  },
+  "C": {}
+ },
+ "legacy_sign_independent_all_leaves": 0,
+ "totals": {
+  "A": 19870,
+  "B": 175,
+  "C": 0
+ },
+ "broken_sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+ "generator": "4afd15dd93fdd7caa4dbecb75709af337579f42f2377611c9b5df872344e49b5",
+ "screen": "1cc1f7c091db8b65ffb9bb1d983d432107c370eab2a996522b25a43477d66f31"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredGeoKinds",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.259190700016916,
+  "source": "a35e8588d0fcaccdf7a89e9197460af6661f2708b3171d8556f02cdca46d7d84",
+  "olean": "db3f04197408755a40d3a8e52f1a48efd8841a25e96d3f5e41372463dff8ec57",
+  "local_import_sha256": {
+    "Main_ColoredBaseKinds": "437d154008733f74c83dfeb5f244891d049badbc80cc93038718c637855e78c1",
+    "Main_ColoredGeoEncoding": "915ced11ffbe766fb94646fb86fe6b65b4675f1ffa8b6325414e2b5ca46bddd3"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.label_moment' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

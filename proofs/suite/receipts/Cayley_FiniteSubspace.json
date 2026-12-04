@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_FiniteSubspace",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.371071599947754,
+  "source": "dd179ac55fccef0869f7d1f36c6674e2083de21a82fb6b33ad299b9a5108176d",
+  "olean": "4e880a32ca886f13d3ce64885a062a6e0f09bdf1159fda26d832cde632b58c49",
+  "output": "'SparseHalfSuite.Regular.leads_mono' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.leads_separate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.minimal_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

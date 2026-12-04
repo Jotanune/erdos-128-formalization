@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ChvatalHand",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.762531800020952,
+  "source": "dd51341a52d651c3be7b57d4f288ae755cf67b0d1e506c6e39049298e93d4a74",
+  "olean": "f31eb1a9b09bd6e6bfb2e6c000105366e6e2db45b65914a07906dcc5bbefa0d9",
+  "output": "'SparseHalfSuite.ChvatalModel.hand_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.fundamental_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

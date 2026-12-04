@@ -1,0 +1,13 @@
+{
+  "module": "Main_DensityFusionPack",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 2.1728517999872565,
+  "source": "bd37f30c319b3f11159646f0360653e4cd9ed1a293dc0bb14c4dfb5e2594352b",
+  "olean": "ad384df5741c24fe8b75efe50db8c4038b8468bffd157a11280df67a1f6dfb8e",
+  "local_import_sha256": {
+    "Main_DensityFusionAverage": "7858cf390abd53119716caec325570d7caabdd921d8943ab9f555235739af860"
+  },
+  "output": "'SparseHalfSuite.CubicLaw.flipPair_free' depends on axioms: [Quot.sound]\n'SparseHalfSuite.CubicLaw.energy_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubicLaw.merge_prices' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "78d57fb411d7c8ea060d0268e7ea2b0e779b1b1e0d0162f10aaa5d58cd1efb56",
+  "olean": "59241aa78af275b3770aa4aa53b15180f0d5c192f2eb36866f9f64b89c3ead4a",
+  "threads": 1,
+  "seconds": 1.8292988710018108,
+  "output": "'SparseHalfSuite.ReplayBounds.packed_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.empty_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.padded_trial_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.output_has_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

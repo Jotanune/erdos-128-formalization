@@ -1,0 +1,19 @@
+{
+  "cache_sha256": [
+    "8900622daa2bfb76c22f6158a87ee6093aec8e1e76d9640579941cb627b761d4",
+    "0897e1b66d7ec75dfeb981660fec60190eddb734043d4c3997c4f5e9cd4df8de",
+    "be5047ab4ffa3f496130c7a83331680d615135d373ad565b538ea3a969479013",
+    "1ed39c3c659060893bbdee7d0c7a736d01534e37a3a32dfe94b6db5bc16b1fab"
+  ],
+  "closure_sha256": "87886d2650cbe7707227805a1d5a4d94c3624d0afd63578eafe8f3b14ea7223a",
+  "compiler_sha256": "cbf5fd536e142ef1beaccf33f788fd8a7f3f29fb214e75c11319a8d8677b4b2b",
+  "compiler_switches": [],
+  "kind": "independent_reelaboration_with_identical_direct_inputs",
+  "olean": "8b7d3b076381b67bb0678c023a42ff288d65ea136cbbba300d4692a57a6e14fd",
+  "output": "'SparseHalfSuite.DirectCorBlock000_00.verified' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n",
+  "receipt": "build/lean-legacy-replay/Main_ForestDirectCorBlock000_00.independent.json",
+  "receipt_sha256": "7b25d287510549c9713a808529c845d9de0edfd11114487492dd9c3a646b58fe",
+  "runner_sha256": "4e436d7e230823af87c43dc6681fff2e9b9dcd3a3d2d9bc65a60726af38f8ab6",
+  "seconds": 11.508826400036924,
+  "threads": 1
+}

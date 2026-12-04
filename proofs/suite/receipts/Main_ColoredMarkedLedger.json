@@ -1,0 +1,15 @@
+{
+  "module": "Main_ColoredMarkedLedger",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.387088200019207,
+  "source": "0fc13d67e9c9042bedd51b8336251ca66ac51e7ab2baf173cf4bb0f8a8ce095c",
+  "olean": "30940720be05cdbf984358fa6da9c6ba919156a8266b47ef9c8a48965e918986",
+  "local_import_sha256": {
+    "Main_ColoredMarkedAssembly": "c272e56fe15536b9d04e3624e77c0559ba37f75292342ae7dcc912128874a615",
+    "Main_ColoredJointTapes": "3e007d4179e554b41cdae76aa14edaf2e6d46f72b1e299e8992fa9971c89e3da",
+    "Main_ColoredMeanLedger": "1c160acc49df3a2625705cd4744789a3a3e05379f7c835701dacbe3e5b076800"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.marked_collection' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.marked_payment' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

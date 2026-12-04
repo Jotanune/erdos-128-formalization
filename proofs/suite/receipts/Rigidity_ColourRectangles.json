@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ColourRectangles",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.588561500015203,
+  "source": "623b0fc542f983ba9b09b13e6939b61de0fdbfd503f538b75aa563d5f8bb84ae",
+  "olean": "f9fff211e87b8c79bdd403c8c4863674f64d5ea2ce7645a668c1aced39e98606",
+  "output": "'SparseHalfSuite.Graphon.rectangle_value_sections' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.rectangle_value_swap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.rectangle_value_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.ordered_colour_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,19 @@
+{
+  "module": "Main_ForestDirectCorVector001_017",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.893667399999686,
+  "source": "ebc61bcaa469b0e1180f2893931b56f5f962d4398793abf0b2a42b95bb79b357",
+  "olean": "a1ed541b4a02b194ae7cfe8a9bc3fafa05d0779a3054890e3a1f9b6db633270c",
+  "output": "'SparseHalfSuite.DirectCorVector001_017.checked' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.DirectCorVector001_017.verified' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n",
+  "native_build_manifest": "f734608e4877c69c8881cebe81e269cf57b44e07d664fdfbc854be5048be6af7",
+  "local_import_sha256": {
+    "Main_ForestVectorTables": "7f48747f1f8f7b95915e8659f0eac0858165519938badac854e1145cb0cc3ac7",
+    "Main_ForestDirectCorFrozenShelf": "65f2808506cc36713033676910cd098a542ec74394ebbbff578eeffaf82c8dbf"
+  },
+  "native_runner": "34d5cced875618bcf18d0aba5bc8b1689d48f72a398249b4f690fb1e2a63c687",
+  "original_runner": "f8228bb5aeaff0ee728551fab051e9d614f8cc2dcf2b690652c6657f5622f40f",
+  "native_log": "3007996fa55ea8b252e1da6360e38e9a9386313deb719063f29dc26f656f3193",
+  "additional_library_manifest": "b0b60b5c6c9fb479a7f875ca6406ff36904b5d36e27b389e07b78b138e565e54"
+}

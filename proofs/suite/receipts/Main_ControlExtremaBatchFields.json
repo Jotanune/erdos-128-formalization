@@ -1,0 +1,13 @@
+{
+  "module": "Main_ControlExtremaBatchFields",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.44672399997944,
+  "source": "fe2e1f7536e79fbe25df4e20acd580b16fcbdc531d432376ea4b132301ed866f",
+  "olean": "3cc49f94c1da9dc067a9e72398772581e43ed34950d3bba25249fd6c8e7e5fcf",
+  "local_import_sha256": {
+    "Main_ControlExtremaInstance": "4a25a9347322fd4d9243c910e4f765871399873eae7d6132807cf86f5d9fd57b"
+  },
+  "output": "'SparseHalfSuite.ControlExtrema.TableRow.price_from_pivots' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlExtrema.TableRow.price_from_packet' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestOuterTable",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.42712800001027,
+  "source": "34a0eefeba69b36e317ff0cccd4f764c582e590b613b8ad5d819531f2b34d342",
+  "olean": "7f9c93b2b4cf42cdfb5a3fb66cde382ccabf44251430ccd565ea22eadf391a76",
+  "output": "'SparseHalfSuite.Cuts.cast_qEnvelope' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.record_corner_cast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.record_cost_cast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.record_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

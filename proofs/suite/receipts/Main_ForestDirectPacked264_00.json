@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestDirectPacked264_00",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 18.578993600036483,
+  "source": "2ed5da39657970ea6aa1c73e663975ff5ba68c79e618a437a730816053ec0935",
+  "olean": "7b146e9b7cd2677e0e714994899822e3c7592ddfc971d6c54d67538379043518",
+  "output": "'SparseHalfSuite.DirectPacked264_00.checked' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

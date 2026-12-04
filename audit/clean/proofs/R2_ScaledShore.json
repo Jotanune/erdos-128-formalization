@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "1861160f494b6a1a2dd4eee44ef8c2083c7f6b207937e99a09ab75f83ba6bf65",
+  "olean": "930ae7c71d9cf4aa82c96bff9fa16ac8b30acb0fead82bceaa7284ed5643241c",
+  "threads": 1,
+  "seconds": 0.45076648499889416,
+  "output": "R2_ScaledShore.lean:8:39: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\nR2_ScaledShore.lean:9:60: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\nR2_ScaledShore.lean:5:0: warning: automatically included section variable(s) unused in theorem 'SparseHalf.R2.linearCross':\n  [LinearOrder R]\n  [Ring.IsOrdered R]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [LinearOrder R] [Ring.IsOrdered R] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\nR2_ScaledShore.lean:27:77: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\nR2_ScaledShore.lean:28:19: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\n'SparseHalf.R2.scaledShore' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

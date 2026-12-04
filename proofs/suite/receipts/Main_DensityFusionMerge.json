@@ -1,0 +1,13 @@
+{
+  "module": "Main_DensityFusionMerge",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.169529100006912,
+  "source": "4abb0c9a5f07d3f54008c1164cb149207f1b46a1851f5768b5be2b8b8f080246",
+  "olean": "38009fb22002206d8cff05b54eda8059f9e5bc0f8b7da5037b5da3903ff240a5",
+  "local_import_sha256": {
+    "Main_DensityFusionPack": "ad384df5741c24fe8b75efe50db8c4038b8468bffd157a11280df67a1f6dfb8e"
+  },
+  "output": "'SparseHalfSuite.CubicLaw.merge_packing' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

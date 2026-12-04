@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_UpperLaw",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.766780400008429,
+  "source": "322111a77549f861067a55cbaf153f168e0b60b5e44a42da8225f94bd5e97ac6",
+  "olean": "58216c3889c7844b6ba5e78a752abb231e892c5b72adb1620623bb29dcefe4c1",
+  "output": "'SparseHalfSuite.Balance.upper_price_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.covers_all_sites' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

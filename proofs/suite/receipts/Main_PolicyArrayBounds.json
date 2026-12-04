@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyArrayBounds",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.605404399975669,
+  "source": "4bc8efe75dec81f9feb589abf4e0f787ad173e76652d908fa5ccb643ce82ef8e",
+  "olean": "7ca4ab5406cc125e1e51bdabf84c4b2ef625cb38fd6e2f549acfa2a48a58f86e",
+  "output": "'SparseHalfSuite.ReplayBounds.list_range_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.finite_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.read_all' depends on axioms: [propext]\n'SparseHalfSuite.ReplayBounds.vec_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.vec_dot' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.vec_residual_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

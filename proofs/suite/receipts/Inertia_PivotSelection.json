@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_PivotSelection",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.117236599966418,
+  "source": "3f207fbf5f9ef677b80562e97bc9884ab0c4b91a7077b43550a7c0ebd49d0ec8",
+  "olean": "7a2d8200ea8537ed9c10b468740f143104607ca7860a594ab1e491b4745b79a5",
+  "output": "'SparseHalfSuite.PivotCensus.fold_univ' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PivotCensus.pivot_choice' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PivotCensus.per_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

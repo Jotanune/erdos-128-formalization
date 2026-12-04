@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredWedgeSource",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.145657200017013,
+  "source": "2116ee27d2484e08198ddd47b1de0d7818993a857884b13787df845badc10d8a",
+  "olean": "ca9e442a594098f6d8c30108d46cfd2f908845d05c40f06debba7a617ddfaa42",
+  "local_import_sha256": {
+    "Main_ColoredRegionalSource": "8a92752eabb8b51d03d2c4dd330bbd73780384e07d8208d31b70714736b3dda5"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.EarlierCutBounds.wedge' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

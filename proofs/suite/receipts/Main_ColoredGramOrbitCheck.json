@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredGramOrbitCheck",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.958412499981932,
+  "source": "d6b2067d6190602458499ec6104fb53d684a478449577af4d715db229f6ff259",
+  "olean": "0486687bdbb48a253824fa6e790ddeda24ebad23746a995a8caf920050e648e6",
+  "local_import_sha256": {
+    "Main_ColoredFlagEncoder": "829f754d597579c4dcb9ec6b46fa32ba957603105152e6bb57d9cbfaf6e3154e",
+    "Main_ColoredLedgerColumns": "5c6b2965b83cc461dbd80953b6e44aea5f5f69d69f299bc5f8c8c646cb640aa5"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.GramAtlas.orbit_counts' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.GramAtlas.block_sound' depends on axioms: [propext, Quot.sound]\n"
+}

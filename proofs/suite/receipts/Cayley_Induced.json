@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_Induced",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.828670200018678,
+  "source": "9779624c7c3fc7d034206f3c362a85a2ab0b451812f643b9901e2abf26ec2430",
+  "olean": "b8e7a59e7c926ef59bb0c9f6a85e1724ee091bb5e976ec29d93d11a51d7dd6e7",
+  "output": "'SparseHalfSuite.Induced.coset_eq' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Induced.shift_mk' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Induced.shift_mul' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Induced.shift_one' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Induced.rep_mk' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Induced.rep_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Induced.factor_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Induced.fourth_values' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Induced.phase_order' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Induced.character_at_origin' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,34 @@
+{
+  "event_ref": "journal:handoff:e0c9791b67ca1d7f2f8f6435aa99d025177cd047b87a08cfe32db3a6592ba75e",
+  "type": "handoff",
+  "schema_version": 1,
+  "role": "adversary",
+  "agent_id": "/root/adversary_b7",
+  "brief_sha256": "40f77a808bfa60b184b82a50e47c3e381d51a5e518b9b3c35881a3a7f202258f",
+  "input_ref": "journal:campaign:b07-interior-same-cut-right-mass:1:open:preflight",
+  "output_ref": "journal:campaign:b07-interior-same-cut-right-mass:1:open:preflight",
+  "commands_run": [
+    [
+      "nexus",
+      "status",
+      "."
+    ],
+    [
+      "nexus",
+      "focus",
+      "show",
+      "."
+    ],
+    [
+      "nexus",
+      "nogo",
+      "."
+    ]
+  ],
+  "wall_ms": 392117,
+  "evaluations": 0,
+  "obligation_key": "caa171c176c265f1d8d0c2cd5da0ba485d12bb717f79fc4bd0ab815fd7b9dc00",
+  "outcome": "survived",
+  "previous_handoff": "journal:handoff:d4de1519c730615baa54af92147c2542f17c64bf62f50a70d724ed844283f651",
+  "reported_wall_ms": 1151
+}

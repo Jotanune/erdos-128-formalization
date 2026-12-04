@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredCachedBase",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.254676199983805,
+  "source": "681dfff394371b68ae7582c7d9e24a64b5d2a5d8b72cb4cc7d8b5e727b6acc52",
+  "olean": "a7876f2a49f9e5344b949d4eeafb2c6c7f136230a2c50e2d64c270053af9f52e",
+  "local_import_sha256": {
+    "Main_ColoredEfficientOrbits": "79ff1490a463646d7f7918ff3e2a9f31d3823430604eedb3d65097bf892b1128"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.short4_real' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.short5_real' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.short2_real' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.shape_index' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.key_of_shape' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.prebase_real' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.key_label' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

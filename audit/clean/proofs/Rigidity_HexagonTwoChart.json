@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "7f6aa2be695359f5e81e028d2d2f3cc81676a57c27384d7223927ba2d12d4b4a",
+  "olean": "7a9b8de0a7f0eff3e627d0cfdba222cc275117046cf42614c8fe151fe4048a3d",
+  "threads": 1,
+  "seconds": 3.06154388700088,
+  "output": "'SparseHalfSuite.Graphon.Hexagon.Two.chart\u2080' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.Two.chart\u2081' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.Two.chart\u2082' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.Two.charts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.Two.between_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.Two.foreign' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.Two.ranks' depends on axioms: [propext]\n'SparseHalfSuite.Graphon.Hexagon.Two.names' depends on axioms: [propext]\n'SparseHalfSuite.Graphon.Hexagon.Two.disjoint_names' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "3052f64f6b0457936694a800353b0b1b787017c0c9adcda9acf807f41530b342",
+  "olean": "9ba0917efd1ae7e978a8181a62e464c1b9ec58ecdda49da518beef26651ab3cc",
+  "threads": 1,
+  "seconds": 3.089386546998867,
+  "output": "'SparseHalfSuite.Graphon.PatternTriangle.part_stable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.PatternTriangle.local_part_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.PatternTriangle.balanced_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

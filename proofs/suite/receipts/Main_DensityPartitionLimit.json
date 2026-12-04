@@ -1,0 +1,13 @@
+{
+  "module": "Main_DensityPartitionLimit",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.595306399976835,
+  "source": "445a9ef954c242177e49c3a613b1bbd0c7114b0785798da24a97d6ca1ff68670",
+  "olean": "fde7453ea2f2affea5dd351b5d54f30d27a9acd9c3d932f12bad8f3d6ebd53ef",
+  "local_import_sha256": {
+    "Main_CubicPartitions": "c464f7bcf885ea2d5a2265a68b8ccf167f60e700ac75b2d689dec301143fe052"
+  },
+  "output": "'SparseHalfSuite.CubicLaw.parts_limit_with_budgets' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

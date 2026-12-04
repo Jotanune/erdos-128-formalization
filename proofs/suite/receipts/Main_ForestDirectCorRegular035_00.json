@@ -1,0 +1,18 @@
+{
+  "module": "Main_ForestDirectCorRegular035_00",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.620045499992557,
+  "source": "7f7ffcb27434b32720b66e9241dfec721e01e930633b0aa542d60f3097cd2a61",
+  "olean": "478466695c8235e8a5af2c8ce3da7cd3ed762b936297dc0af3199b86b90e3dc5",
+  "output": "'SparseHalfSuite.DirectCorRegular035_00.verified' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n",
+  "native_build_manifest": "f734608e4877c69c8881cebe81e269cf57b44e07d664fdfbc854be5048be6af7",
+  "local_import_sha256": {
+    "Main_ForestDirectCorComplete": "cda83f3620c0b271a2432898bbb81d32eea1beec4827496301859ded6bfd624a"
+  },
+  "native_runner": "34d5cced875618bcf18d0aba5bc8b1689d48f72a398249b4f690fb1e2a63c687",
+  "original_runner": "f8228bb5aeaff0ee728551fab051e9d614f8cc2dcf2b690652c6657f5622f40f",
+  "native_log": "245f91a586017d6e7c61a0efbb1726f23ca40efc0dea275e52d7e12bc39045f4",
+  "additional_library_manifest": "2119522a1a7fe1b080c3d60cf78e47bbe488bf3bea534be52310bd56900dfb3f"
+}

@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "6c7a41285c8820fa9fd2f76be654ffc76fd23dc902328fd46ab05a3ea046aea9",
+  "olean": "7ce7dcf9d25092a91f633f5bdf424d3e474e4f92f3862c622faba940160e8561",
+  "threads": 1,
+  "seconds": 3.852311588001612,
+  "output": "'SparseHalfSuite.Graphon.BinaryStep.third_cost' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.Graphon.positive_surplus_cost' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

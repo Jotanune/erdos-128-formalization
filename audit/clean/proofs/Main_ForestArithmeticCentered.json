@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "1fb40ff6bfce1501721934b9b5293ae157a2518a4690ee573848c84e8da6bac0",
+  "olean": "b3ff332f99d0caca804459ea7b5c4bb7794bc1c24383f747ca464cc8cb1a5318",
+  "threads": 1,
+  "seconds": 3.859686967996822,
+  "output": "'SparseHalfSuite.ForestArithmetic.exists_interval_slope' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.difference_interval_contains' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.QInterval.midpoint_contains' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.centerAxis_contains' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.coordinateLine_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.Expr.centered_difference_contains' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.Expr.encloseCentered_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "bd2c5a150743579999272e0ac97586c12682b763428f685de0086cb78e9c2a20",
+  "olean": "98685a901aa64e9147250d3330e721bb625e9f9d4d836f7e05c06933b23e4fcd",
+  "threads": 1,
+  "seconds": 1.2276778340019519,
+  "output": "'SparseHalfSuite.VectorLast0_384_001.checked' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

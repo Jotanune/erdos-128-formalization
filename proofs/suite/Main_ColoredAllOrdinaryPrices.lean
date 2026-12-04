@@ -1,0 +1,48 @@
+import Main_ColoredOrdinaryOrbit0000
+import Main_ColoredOrdinaryOrbit0001
+import Main_ColoredOrdinaryOrbit0003
+import Main_ColoredOrdinaryOrbit0007
+import Main_ColoredOrdinaryOrbit0015
+import Main_ColoredOrdinaryOrbit0031
+import Main_ColoredOrdinaryOrbit0063
+import Main_ColoredOrdinaryOrbit0127
+import Main_ColoredOrdinaryOrbit0158
+import Main_ColoredOrdinaryOrbit0178
+import Main_ColoredOrdinaryOrbit0210
+import Main_ColoredOrdinaryOrbit0248
+import Main_ColoredOrdinaryOrbit0284
+import Main_ColoredOrdinaryOrbit0315
+import Main_ColoredOrdinaryOrbit0343
+import Main_ColoredOrdinaryOrbit0367
+import Main_ColoredOrdinaryOrbit0389
+import Main_ColoredOrdinaryOrbit0433
+import Main_ColoredOrdinaryOrbit0472
+import Main_ColoredOrdinaryOrbit0495
+import Main_ColoredOrdinaryOrbit0527
+import Main_ColoredOrdinaryOrbit0544
+import Main_ColoredOrdinaryOrbit0562
+import Main_ColoredOrdinaryOrbit0598
+import Main_ColoredOrdinaryOrbit0618
+import Main_ColoredOrdinaryOrbit0647
+import Main_ColoredOrdinaryOrbit0668
+import Main_ColoredOrdinaryOrbit0684
+import Main_ColoredOrdinaryOrbit0699
+import Main_ColoredOrdinaryOrbit0729
+import Main_ColoredOrdinaryOrbit0749
+import Main_ColoredOrdinaryOrbit0789
+import Main_ColoredOrdinaryOrbit0835
+import Main_ColoredOrdinaryOrbit0882
+import Main_ColoredOrdinaryOrbit0915
+import Main_ColoredOrdinaryOrbit0968
+import Main_ColoredOrdinaryOrbit0989
+import Main_ColoredOrdinaryOrbit1019
+import Main_ColoredAllOrbitRows
+namespace SparseHalfSuite.ColoredCuts.FlagEncoder
+open MaskCode IntegerLedger
+theorem all_ordinary_prices (cols:Array Column) (parsed:plainColumns=some cols):
+    ∀ k:Fin 1031,∃ c,cols[k.val]?=some c ∧ primaryCheck c (archive.plain k)=true:=
+  full_table cols (fun k c=>primaryCheck c (archive.plain k)) primaryBlock [1,2,4,8,16,32,64,31,20,32,38,36,31,28,24,22,44,39,23,32,17,18,36,20,29,21,16,15,30,20,40,46,47,33,53,21,30,12] (by decide)
+    ⟨ordinary_0000,ordinary_0001,ordinary_0003,ordinary_0007,ordinary_0015,ordinary_0031,ordinary_0063,ordinary_0127,ordinary_0158,ordinary_0178,ordinary_0210,ordinary_0248,ordinary_0284,ordinary_0315,ordinary_0343,ordinary_0367,ordinary_0389,ordinary_0433,ordinary_0472,ordinary_0495,ordinary_0527,ordinary_0544,ordinary_0562,ordinary_0598,ordinary_0618,ordinary_0647,ordinary_0668,ordinary_0684,ordinary_0699,ordinary_0729,ordinary_0749,ordinary_0789,ordinary_0835,ordinary_0882,ordinary_0915,ordinary_0968,ordinary_0989,ordinary_1019,True.intro⟩
+    (primary_table_read cols parsed)
+end SparseHalfSuite.ColoredCuts.FlagEncoder
+#print axioms SparseHalfSuite.ColoredCuts.FlagEncoder.all_ordinary_prices

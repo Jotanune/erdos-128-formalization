@@ -1,0 +1,10 @@
+{
+  "module": "Model_Pentagon",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.688238100032322,
+  "source": "3841786e872b0645f8ad8907a0c46a2409d4e9e7be52945c968c267539dfc9b4",
+  "olean": "bd821cf776dea9c80d7f7f3ead3d2f289b10d1bb80fd5070d03484d73083a891",
+  "output": "'SparseHalfSuite.FiniteCheck.Pentagon.enumeration' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.Pentagon.properties' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.Pentagon.exact_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

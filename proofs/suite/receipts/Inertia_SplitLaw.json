@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_SplitLaw",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.34239379997598,
+  "source": "0c406c2713b196297a222498d0de7b434c644c800d735677cb740820ec195412",
+  "olean": "1e154c43bb879546d4d6400f6cffb90315e920031b567b64b6ff651ef4c11401",
+  "output": "'SparseHalfSuite.PentagonGluing.embed_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonGluing.independent_sides' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

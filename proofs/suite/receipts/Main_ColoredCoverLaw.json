@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredCoverLaw",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 2.268042100011371,
+  "source": "c3c7bdc6d89a2846c5573f9a0787a96c914095fb5341a80aea1aa5121d88efc7",
+  "olean": "dcff4956c30081c7f443fa551fe6baf93de7ac71ee5bcd8c86498fab138f80cf",
+  "local_import_sha256": {
+    "Main_ColoredCoverData": "22529db425a5854a239526d5a24b6ce18f985f0f6ef47721fe02672bcdee5782"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.MaskCode.Atlas.covers' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.MaskCode.archived_cover' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.MaskCode.common_physical_law' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

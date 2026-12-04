@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_Balance",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.145286999992095,
+  "source": "1d7ef85f6944d9ad9e11e72ebde0b1277b94f008a4c64f0bb6dfe051dd5016bb",
+  "olean": "b228289e4df6f3e53fe750a738237b66f85975a5882d200bfc1a542531325c86",
+  "output": "'SparseHalfSuite.Balance.weighted_restore' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.first_variation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.balance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.ordinary_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

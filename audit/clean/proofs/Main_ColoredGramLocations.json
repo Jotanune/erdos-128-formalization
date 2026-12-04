@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "4bad32f25724f52d8a96ede62fe988a1489d8ad33146329ee482154d41270ed6",
+  "olean": "063f6aebfebe284230449c5dd098b9c8d4b5d6f6b633189fdfb9a8c408881312",
+  "threads": 1,
+  "seconds": 1.200743211000372,
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.gram_locations' depends on axioms: [propext, Lean.ofReduceBool]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.GramSlot.recovers' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.cell_unique' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n"
+}

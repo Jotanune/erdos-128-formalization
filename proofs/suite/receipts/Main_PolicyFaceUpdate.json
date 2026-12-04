@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyFaceUpdate",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.128553399990778,
+  "source": "c3dde8e6e9c9526055e104f45611b37f000406c0bcf1af41a45a857dd574cfdb",
+  "olean": "72b377a6708e8c35eb4c93420bc1d3665d2848e0f79398d95fbae21ccbeb64b9",
+  "output": "'SparseHalfSuite.ReplayBounds.flag_update' depends on axioms: [propext]\n'SparseHalfSuite.ReplayBounds.face_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

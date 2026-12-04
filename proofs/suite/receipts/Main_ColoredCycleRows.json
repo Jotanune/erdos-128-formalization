@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredCycleRows",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.505420400004368,
+  "source": "49abe7b1d1b2fd79d82a0ed8c459532e09eb39039e5db1e8377f644a082f0b3f",
+  "olean": "7d5e5c8c0187bf3b845ee443d6b1b2bddf532a055aac584287037d7b8d10ecec",
+  "output": "'SparseHalfSuite.ColoredCuts.bits_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.cycle_row_signs' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.physical_cycle_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

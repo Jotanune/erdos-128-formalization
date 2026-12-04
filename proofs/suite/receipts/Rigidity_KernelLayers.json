@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelLayers",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.987913500051945,
+  "source": "a87f5d01e5539fdde8a3bab84803019ac2c3758cf1c4066196edc176137624c0",
+  "olean": "c054ba721a0fbc6571239b9896bf8fdf39d9d62457400ee07523742432f0801f",
+  "output": "'SparseHalfSuite.Graphon.threshold_length' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.measurable_gate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.measurable_levelSet' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.layer_formula' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

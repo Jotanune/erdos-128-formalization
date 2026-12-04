@@ -1,0 +1,10 @@
+{
+  "module": "Main_FractionalCut",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.514452900039032,
+  "source": "55cfde1ed22495fb2194ddcf1b90fbc0f69a6c2fc853c66082440715571f506e",
+  "olean": "ce62bd1a3fa02e51b7343c91bf173ccf4b4926643dc4b980e9a451fd1f654652",
+  "output": "'SparseHalfSuite.Cuts.fractional_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.round_fractional_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.complementary_cut_balance' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

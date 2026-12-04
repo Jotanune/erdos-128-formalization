@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_SupportTests",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.979453800013289,
+  "source": "3cf2326f2031a89940285bf4ea1af1f9f807c7df94a527bf7f898c0f34f2fe61",
+  "olean": "86db613e014fecd0f8f65b3c89de32f38cf7e01133e723adf039a9edb619143d",
+  "output": "'SparseHalfSuite.ChvatalModel.Supports.primal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.dual_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,13 @@
+{
+  "module": "Main_RepairedModeNumeric",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 24.190607699973043,
+  "source": "c91b9e6d7f66cf919ec4ce7d50fbb5cbec7b2f64a94c3217d8ed71bb4e8cd217",
+  "olean": "2516a68f6802dee36d8dfbf21e2a2082a6e0dcfb0ef088afabac3835a3442597",
+  "local_import_sha256": {
+    "Main_RepairedModeData": "0e2543a28d184898cfd75019eb22a0fba91feaf745e53c6af9f1e5e7e2744c5a"
+  },
+  "output": "'SparseHalfSuite.RepairedPhysical.mode_data' depends on axioms: [propext]\n"
+}

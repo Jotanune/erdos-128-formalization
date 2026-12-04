@@ -1,0 +1,10 @@
+{
+  "module": "Main_IntervalRows",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.677065199997742,
+  "source": "f62cd09a223f89d65b050b9a8985f4a21e39876890406612b4016ee0cb393e82",
+  "olean": "cd44399dbcd6e4903a1dde40c30b8268e08decd0efa9179b474ed340f2797009",
+  "output": "'SparseHalfSuite.ReplayBounds.get_after' depends on axioms: [propext]\n'SparseHalfSuite.ReplayBounds.row_pass_exact' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ReplayBounds.read_row' depends on axioms: [propext]\n'SparseHalfSuite.ReplayBounds.rect_pass_frame' depends on axioms: [propext, Quot.sound]\n"
+}

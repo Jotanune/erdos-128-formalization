@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_CycleArc",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.71662139997352,
+  "source": "89bf24f93045eb959ca5db519576c1d11f89d824973db8c205c45f034101d051",
+  "olean": "37a4fd22ef643256e356357bd182be40561cb650f192718fbe99ffaaa9e4a47e",
+  "output": "'SparseHalfSuite.PentagonGluing.step_values' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.PentagonGluing.rotate_adj' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.PentagonGluing.left_path' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.PentagonGluing.right_path' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.PentagonGluing.arc_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonGluing.arc_coords' depends on axioms: [propext, Quot.sound]\n"
+}

@@ -1,0 +1,64 @@
+{
+  "lean": "4.21.0",
+  "required_module": "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+  "scope": {
+    "windows": [
+      "D:/",
+      "C:/Users",
+      "C:/Temp",
+      "C:/tmp",
+      "C:/AppData",
+      "C:/OneCraft-CI",
+      "C:/ProgramData",
+      "C:/Program Files",
+      "C:/Program Files (x86)"
+    ],
+    "ubuntu": [
+      "/home",
+      "/root",
+      "/opt",
+      "/usr",
+      "/tmp",
+      "/var",
+      "/srv"
+    ]
+  },
+  "readable_directories": {
+    "windows": 228621,
+    "ubuntu": 45644
+  },
+  "access_errors": {
+    "windows": 233,
+    "ubuntu": 0
+  },
+  "cache_headers": [
+    {
+      "path": "C:\\Users\\PC\\CHECKPOINT3_TOTAL_ERDOS128_20261123_121852\\01_SNAPSHOT_ORIGINAL_INMUTABLE\\A\\.aporithm\\research\\PAPER_FORMALIZACION_ERDOS128\\lean4\\.cache\\mathlib",
+      "commits": {
+        "05b58472fbb0a1a8a1b3e52bd0228e50afdcccb4": 791,
+        "c44e0c8ee63ca166450922a373c7409c5d26b00b": 1036
+      },
+      "measure_modules": []
+    },
+    {
+      "path": "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\r3_cache",
+      "commits": {
+        "631a537f57c55ee47ec4c54b3b2005410c95df4b": 1997
+      },
+      "measure_modules": []
+    },
+    {
+      "path": "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\PAPER_FORMALIZACION_ERDOS128\\lean4\\.cache\\mathlib",
+      "commits": {
+        "c44e0c8ee63ca166450922a373c7409c5d26b00b": 1036,
+        "05b58472fbb0a1a8a1b3e52bd0228e50afdcccb4": 791
+      },
+      "measure_modules": []
+    }
+  ],
+  "backup_volumes": 30,
+  "backup_members": 107117,
+  "objects": [],
+  "exit_code": 1,
+  "lean_output": ".tmp/MeasureProbe.lean:1:0: error: object file '/mnt/d/Proyectos/Mates/Erdos128/arxiv_suite_v2/lean_suite/.library/Mathlib/MeasureTheory/Integral/Bochner/Basic.olean' of module Mathlib.MeasureTheory.Integral.Bochner.Basic does not exist\n"
+}

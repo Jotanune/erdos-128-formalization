@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelOneRow",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.873209099983796,
+  "source": "8a57872545d6721908ab7ae4b38f94e0abd5bf9b3b0c3022d544ec7730b2039b",
+  "olean": "e9c40db0bac37b5656d3c7c0094ed387caa59637494c2aa490041943d3975911",
+  "output": "'SparseHalfSuite.Graphon.single_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.full_row' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

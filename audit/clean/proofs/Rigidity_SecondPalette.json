@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "8d0649b2598c802c9e4c33d2c9e2ba4b290e9efeab57a94481cd5affacd8ec25",
+  "olean": "66a8ffcf6a7e1d7b7975a8d3e24ff1de9f1784778d06de0bd23c781fe2c3caf9",
+  "threads": 1,
+  "seconds": 1.8680650499991316,
+  "output": "'SparseHalfSuite.Graphon.SecondOccurrence.absent_labels' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.colour_a' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.colour_b' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.hub_targets' depends on axioms: [propext, Quot.sound]\n"
+}

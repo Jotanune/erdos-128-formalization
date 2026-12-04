@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "47a9bf5c689c8be5e503d6789911c959f9359d5c257d2cdedfdc7a1e138900ac",
+  "olean": "ad6f806900bba429d623fd40d25d32868636471c1fda46a9c8ef7ee92c87be7f",
+  "threads": 1,
+  "seconds": 2.4519563849971746,
+  "output": "'SparseHalfSuite.Cuts.quotient_roof' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.signed_panel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.equal_panel_cover' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

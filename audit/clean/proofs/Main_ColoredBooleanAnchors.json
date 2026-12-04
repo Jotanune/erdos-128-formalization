@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "821761037922b1ce8885bd15e2aa6c2d0a0c4df2490d92a5a2b9ae766eb25ad4",
+  "olean": "b9bbbc67f33cffc6e6ac7e01f579ab16fc7d4d86044b1aa1800fa96507f10c1d",
+  "threads": 1,
+  "seconds": 3.8998651139991125,
+  "output": "'SparseHalfSuite.ColoredCuts.anchor_price_units' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.anchor_menu_cast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.AnchorPrice.physical' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

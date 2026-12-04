@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredFourLaw",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.448612299980596,
+  "source": "df7c89bd7043e99920b847934406e7e446446ca56922e4ea8eab1249453981dd",
+  "olean": "25906509f2ccb9f98a2b57422ad44c6e87210e9d25a224138ad5053a4659cdc1",
+  "output": "'SparseHalfSuite.ColoredCuts.four_pair_average' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.price_polynomial_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

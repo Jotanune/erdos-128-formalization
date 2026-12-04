@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "1f009e50d618fa1009a3d53d7f93f851be39c81b8d33462cd1d14eede5a2fe66",
+  "olean": "c548c5ad6a6fe2359eced037284937a357b9b169a669aaeb953e48fc9e5db237",
+  "threads": 1,
+  "seconds": 2.694445581000764,
+  "output": "'SparseHalfSuite.RepairedPhysical.positive_threshold_minima' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.shore_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.signed_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.oriented_involution' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.rescale_sets' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.modal_shore_minima' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

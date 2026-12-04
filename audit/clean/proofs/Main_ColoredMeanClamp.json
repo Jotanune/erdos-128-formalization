@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "8b818b0bbc1b68dc8221dd4cc2f0b8e7380b59e28a048307a90709bf46ee1ba9",
+  "olean": "39e7ed6cafe7a12834ba491977cf9ae79d5b5b5406f5fb8a2b5bf56da019bbef",
+  "threads": 1,
+  "seconds": 2.764546110000083,
+  "output": "'SparseHalfSuite.ColoredCuts.physical_mean_clamp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.fourth_coordinate_roof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

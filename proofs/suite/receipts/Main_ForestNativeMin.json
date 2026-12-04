@@ -1,0 +1,13 @@
+{
+  "module": "Main_ForestNativeMin",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 1.5070015999954194,
+  "source": "e168355e6e0f5aa4521a597060b009e7c0e5a693efca9b4991518f96aa819b89",
+  "olean": "92ac19a644cdeef47843e5b344ea5257341fedcb46adf7f2eb3200a14a8d8ea1",
+  "local_import_sha256": {
+    "Main_ForestArithmeticIntervals": "fec52c57fb052b225d18855e6a90e62f96d336e2e8e3ac90d05d86908b430d76"
+  },
+  "output": "'SparseHalfSuite.ForestArithmetic.NativeIntervals.mul_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,94 @@
+{
+  "type": "campaign",
+  "campaign": {
+    "branch": "b08-core-same-cut-density-tail",
+    "paradigm": "bcl-same-cut-density-conditioned-convex-complement",
+    "scope": "universal",
+    "purpose": "reduction",
+    "version": 1,
+    "claim": "For every finite simple triangle-free graph with normalized nonnegative real capacities, if the minimum interior cut energy i > 411/10000, every minimum cut has smaller-side mass 3/8 < x < 4339/10000, and P = E(w) <= 151/1000, then beta < 489/20000.",
+    "parent": null,
+    "bridge": "Split the connected B07 core on the total unordered-edge energy P = E(w). The shifted pure degree moment and the same-cut convex complement purchase certify P <= 151/1000. The complementary goal retains i > 411/10000, every minimum cut in 3/8 < x < 4339/10000 and P > 151/1000 at the same target 489/20000.",
+    "objects": [],
+    "fixed_base": false,
+    "new_leaves": 0,
+    "radius_only": false,
+    "phase": "open",
+    "repair_of": null,
+    "repair_note": "",
+    "pivot_from": null,
+    "domain": "erdos128-bound",
+    "family": "bcl-minimum-cut-upper-root-joint-moments",
+    "hypotheses": [
+      "finite-simple-triangle-free-graph",
+      "normalized-nonnegative-capacities",
+      "same-optimal-cut"
+    ],
+    "reopen_evidence": {},
+    "parameters": {
+      "edge_count": "unordered-once",
+      "mass_quota": "1/2",
+      "target": "489/20000",
+      "strict_cut_floor": "411/10000",
+      "strict_mass_band": [
+        "3/8",
+        "4339/10000"
+      ],
+      "density_cap": "151/1000",
+      "density_complement": "P>151/1000",
+      "uniform_regional_comparator": "48899/2000000",
+      "x_intervals": 8,
+      "source": "cycles/b08/strategy_strategist.md",
+      "evidence_sha256": {
+        "contract_strategist.md": "be6a8c8879c461ca761c04c8c8f1beeea77c1b2323508381a5a4a44094dbb29d",
+        "strategy_strategist.md": "2a7b1a843d852cd4c214a41f775cd419b9ad879f4354f941882b72e83b4a1d8f",
+        "density_tail_consumer.py": "b0dd924e2f9b21df17bb50d3bc90499e1e6f44069f6fb617ae1d8e917c4cead5",
+        "density_cap_151_1000_8_T489_20000.json": "214dff82ce430b23ad27a0bd88a56368f5dd43b64a54b39107b078f41146a537",
+        "density_cap_151_1000_8_T48899_2000000.json": "65635f9f8a87f2c623ef8c073a88abf5efb49c54b751b7b7d71d0985572a1279",
+        "density_cap_19_125_8.json": "f03412936aa9e12c0c971cff9ae22a9a7ea103f168a2ca6bcc1da70e9ee3e0b8"
+      }
+    },
+    "addresses": {},
+    "semantic": null,
+    "obligation_key": "e5ff8a769f1b33f23b7cc4fcfdd5f0aadb7c24a3819628bf37aa05297148ea81"
+  },
+  "decision": {
+    "allowed": true,
+    "reason": "Constructive triage does not apply.",
+    "tier": 3,
+    "autopsy": [],
+    "code": "deduction_verified"
+  },
+  "preflight": {
+    "allowed": true,
+    "reason": "Constructive triage does not apply.",
+    "tier": 3,
+    "autopsy": [],
+    "code": "deduction_verified"
+  },
+  "observation": {
+    "version": 1,
+    "tier": 3,
+    "paradigm": "bcl-same-cut-density-conditioned-convex-complement",
+    "zoo_digest": null,
+    "worst_physical": null,
+    "worst_analytic": null,
+    "reduced_dimension": false,
+    "scope_witness": "",
+    "failed_cause": null,
+    "repair": false,
+    "blocked": false,
+    "message": "Constructive triage does not apply.",
+    "objects": [],
+    "diagnosed": false,
+    "terminal_falsifier": false
+  },
+  "zoo": null,
+  "evaluation_count": 0,
+  "autopsy": [],
+  "failure_context": [],
+  "required_discriminators": [],
+  "promotable": true,
+  "event_ref": "journal:campaign:b08-core-same-cut-density-tail:1:open:preflight",
+  "event_sha256": "aa7ce312f47899455de65e9d8483af435ca7218e1d97e8a3b646deaf919010f6"
+}

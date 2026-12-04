@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredCoverData",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.222034399979748,
+  "source": "f62ae5b9eb078e6fd64368ff1afc9732271e5b14d249a7eeddd470b2941788ee",
+  "olean": "22529db425a5854a239526d5a24b6ce18f985f0f6ef47721fe02672bcdee5782",
+  "local_import_sha256": {
+    "Main_ColoredCoverWitness": "f610822ea37a57036dc7ffe5435f9763c82f28e148548b6cedfbc29a1ded1625"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.MaskCode.orbit_checks' depends on axioms: [propext, Lean.ofReduceBool]\n'SparseHalfSuite.ColoredCuts.MaskCode.dimensions' depends on axioms: [propext, Lean.ofReduceBool]\n'SparseHalfSuite.ColoredCuts.MaskCode.permutations_valid' depends on axioms: [propext, Lean.ofReduceBool]\n'SparseHalfSuite.ColoredCuts.MaskCode.uncolored_cover' depends on axioms: [propext, Lean.ofReduceBool]\n'SparseHalfSuite.ColoredCuts.MaskCode.colored_cover' depends on axioms: [propext, Lean.ofReduceBool]\n'SparseHalfSuite.ColoredCuts.MaskCode.marked_cover' depends on axioms: [propext, Lean.ofReduceBool]\n"
+}

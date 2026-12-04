@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "7d2efa57dacf4a20fa187b863cdc73495aff92fc0e274d837a945dcd94abe1e5",
+  "olean": "25c70ad9704c879df640f03068573652638786ad8ce647a130d0694cd434d5f4",
+  "threads": 1,
+  "seconds": 2.503161689997796,
+  "output": "'SparseHalfSuite.Graphon.outside_injective' depends on axioms: [propext]\n'SparseHalfSuite.Graphon.partition_sides' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.partition_core' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.measurable_partition' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

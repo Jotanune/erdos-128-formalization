@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyMachineMode",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.98452289996203,
+  "source": "2b94b75f1ce5cc2be80c7c84acfb3c0d9d75658471ac9ac34457f8da6f6ec3e1",
+  "olean": "d0f4cf977d610ecef742e53036887faf6dea244b1f8e678f2557113d69fdf18a",
+  "output": "'SparseHalfSuite.ReplayBounds.form_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.machine_mode' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

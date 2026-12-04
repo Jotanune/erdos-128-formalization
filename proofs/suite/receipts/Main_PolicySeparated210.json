@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicySeparated210",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 22.002562700014096,
+  "source": "bb5fa345d976ca410db0780fadaf20bd6277808fb09026be0c4710f2638a04d9",
+  "olean": "8adf2e79300a3e7065855b176c7ff466faf646837921130ed8f9befbe3ec754e",
+  "output": "'SparseHalfSuite.ReplayBounds.Separated210.bill' depends on axioms: [propext]\n'SparseHalfSuite.ReplayBounds.Separated210.physical_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

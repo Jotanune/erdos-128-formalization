@@ -1,0 +1,10 @@
+{
+  "module": "Main_CubicKernel",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.126812500006054,
+  "source": "2a2f2d294c5e3aa258431bddca2c5bf33317cae51b06f7055426e9d1be97b005",
+  "olean": "fb7a40f479d064b39a1b25e6544d10165719fead67b28d41b995bfca20e88ecb",
+  "output": "'SparseHalfSuite.CubicLaw.kernel_means' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubicLaw.kernel_quota_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

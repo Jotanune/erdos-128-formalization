@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredTriangularBlocks",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.400016099971253,
+  "source": "54f17cd3b013bad4a0d2731716f62712b70886a61c1272391db176a99ad41518",
+  "olean": "3fc4d1dd77187c1429ca3211a3399c79ed8aea28dcb9a88b6fa4e7a481ac39c4",
+  "output": "'SparseHalfSuite.ColoredCuts.upper_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.integer_gram_symm' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.packed_block_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "Main_ColoredSampledExtras",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 5.818650699977297,
+  "source": "17b9b99810f9e6b77367886f2486bb10946370c5be34d89b451a68f74c60f389",
+  "olean": "c4389f6d6677baf7a7df3e2f61d1c843e8d368395829fe1d360f1b90ee6bb153",
+  "local_import_sha256": {
+    "Main_ColoredSampledMoves": "e68a074abe2ec4b68e09450963485ab398b00331d34584c3e86325e1c60d2385",
+    "Main_ColoredDualLinearAlgebra": "9d4b2fbb3173bb8ff62529c8bba105e5a31aa1b6e442c51165358202c266e2bc",
+    "Main_ColoredJointTapes": "3e007d4179e554b41cdae76aa14edaf2e6d46f72b1e299e8992fa9971c89e3da"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.plain_formulas' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.sample_extras' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.sample_wedge' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ThirdPruning",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.559427100000903,
+  "source": "9daad2c5c3d9c6260c31093140b0689ba39ceb5fa00eff7338d8835f0597bf74",
+  "olean": "6a3c49c0f8a5e19b46687e4b3253354c569a15f784689019a20a5af4fd6dad35",
+  "output": "'SparseHalfSuite.Graphon.independent_square_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.prune_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

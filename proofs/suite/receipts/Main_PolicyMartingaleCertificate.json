@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyMartingaleCertificate",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.82476069999393,
+  "source": "7fe223ad026dfdc057c3b350ad3a1056908b33cd763d196c932a9e8b86596d8e",
+  "olean": "f956e85a2e249738cf5eb1aa7d73624c9dd3f8c347bfd9c9eba9f762a72d98d6",
+  "output": "'SparseHalfSuite.ReplayBounds.threshold_of_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.certificate_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.archived_tree_mean' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

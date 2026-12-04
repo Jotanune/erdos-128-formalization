@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredBooleanCuts",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.800262499949895,
+  "source": "31c0d79b98a7a263082e06df23f2ad05af26ec6e51c0460a2562862add190465",
+  "olean": "c399b1392c94b148c7978364566781b8c6aa0f89812ab9cb7f15fbc75e72e065",
+  "local_import_sha256": {
+    "Main_ColoredFlagCuts": "a95595a577fd573330702160de6bc653726ac07b7b0bcf8faddf6822968aabfc"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.deterministic_integer_prices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.split_integer_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

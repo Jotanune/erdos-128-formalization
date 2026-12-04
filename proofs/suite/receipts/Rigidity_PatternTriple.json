@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_PatternTriple",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.672081199998502,
+  "source": "3eb8c1c5811d8d519c81186178d1fd2abfd788871206cb76c0c07774e10f963a",
+  "olean": "2d2babebbe8a7a807fbe66c57cf5b7f6645ed378d47b81d7614200c1d284d13a",
+  "output": "'SparseHalfSuite.Graphon.PatternTriangle.different' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.PatternTriangle.parts_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.PatternTriangle.triple_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

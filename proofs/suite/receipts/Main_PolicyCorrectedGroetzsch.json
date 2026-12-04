@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyCorrectedGroetzsch",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 22.29641220002668,
+  "source": "67ce663ce0e33aedff278d877f0a318d877692fe6922921f49667e2a97bd57b0",
+  "olean": "1e992e24b5fc2668c2869addabde02f4eb321374658394963a314450d1747193",
+  "output": "'SparseHalfSuite.ReplayBounds.groetzsch_price_check' depends on axioms: [propext]\n'SparseHalfSuite.ReplayBounds.groetzsch_corrected_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

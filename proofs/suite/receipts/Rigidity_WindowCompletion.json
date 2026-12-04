@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_WindowCompletion",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.3684356000158,
+  "source": "a29a62614ea371804f4a80f22048a3ac9b83282d24851f38212e4eecb19b0234",
+  "olean": "f917732308cf264fd3183da12da08a857b3818f71727e6c4b8fb63544690b943",
+  "output": "'SparseHalfSuite.Graphon.graphon_completion_interior' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.limiting_equality' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

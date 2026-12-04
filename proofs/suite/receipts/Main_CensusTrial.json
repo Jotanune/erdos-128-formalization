@@ -1,0 +1,14 @@
+{
+  "module": "Main_CensusTrial",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.4370410999981686,
+  "source": "65115c2e5f2388ee6f9d085d067ba11136e7a6bf55c32a7542c2dda2c678b25a",
+  "olean": "aaaaf5b6f9829635af1541d62f91fb06290d1e2b5202809f1b154865f1905453",
+  "local_import_sha256": {
+    "Main_CensusGram": "b449884f67e581057769fe0c77fe1518bdeb61433287ac5ccadccf9c2ef98b9d",
+    "Main_CensusFold": "21aed0501dca24a3f0244ee028298bbffc0eac77dce6ff5291d587910e35da48"
+  },
+  "output": "'SparseHalfSuite.Census.row_cast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Census.row_parameters' depends on axioms: [propext]\n'SparseHalfSuite.Census.trial_corr' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Census.trial_off_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Census.scale_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

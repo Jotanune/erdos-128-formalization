@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "d6aa7edb471b17918c8d65fbbede63ccc9ab5ad9161f84366f94975cfeec7a89",
+  "olean": "e5b73d328ef89ecde710fb461a866a4a013fec75ba06fa12d5fa370a271e8ff6",
+  "threads": 1,
+  "seconds": 3.0984799310026574,
+  "output": "'SparseHalfSuite.PentagonGluing.induced_path' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonGluing.arc_halves' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

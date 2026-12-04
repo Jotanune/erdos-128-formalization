@@ -1,0 +1,13 @@
+{
+  "module": "Main_ForestCenteredRule",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.190145700005814,
+  "source": "67713c2f03818a36f94e8e46cb1b3a1cd82bb312c86943b0a46637a5b95727e7",
+  "olean": "56595af19642834b0bc61add00be8514688ad5f29c1842d8c1284544065fc803",
+  "local_import_sha256": {
+    "Main_ForestCenteredSlab": "c699f8b6b8cac83180903659e8cf597f83dac20eec36377664a7116aff7fb441"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.raw_rule_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

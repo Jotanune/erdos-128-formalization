@@ -1,0 +1,10 @@
+{
+  "module": "Main_CloneCompletion",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.415824300027452,
+  "source": "a874f53298df37bcfb6bc0b4be5f640dcefabee2793ef971a07ba2096d72b57f",
+  "olean": "5eccb3cbf6eddb13f4d7c406d531ebd0be1c644f122a608aca5a29a7c5d0d2ed",
+  "output": "'SparseHalfSuite.DegreeReduction.uniform_value' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DegreeReduction.subset_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DegreeReduction.finite_completion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DegreeReduction.copies_push' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DegreeReduction.cloned_completion' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

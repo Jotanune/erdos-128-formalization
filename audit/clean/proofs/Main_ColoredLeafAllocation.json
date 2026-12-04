@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "a249cb665c731feccca808a463b30891ed2b2b11c9ab9e29406c511f41ac4278",
+  "olean": "d210686018a98ac1116c13a3c7d9d1cb305f726b27df123a5ee96f60221b0343",
+  "threads": 1,
+  "seconds": 1.98669067100127,
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated01_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated02_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated03_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated04_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated05_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated06_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated07_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated08_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated09_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated10_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated11_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated12_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated13_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated14_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated15_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated_covers' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.physical_allocations' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocate_original' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

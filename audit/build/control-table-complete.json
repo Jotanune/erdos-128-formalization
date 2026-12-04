@@ -1,0 +1,386 @@
+{
+  "control_count": 70,
+  "exact_minima": 62,
+  "enclosures": 8,
+  "physical_upper_witnesses": 70,
+  "scope": "Physical half energies in the original normalized vertex capacities; each undirected edge is counted once.",
+  "annex_sha256": "701c23b568019b969438ab939711092b2c899df6f5dc231ac24ccde6d490f56a",
+  "source_receipts": {
+    "ordinary": "f1caa671e35ddeb6c2b4dcba4f70bacdffde414dd4b2272aa4427ae08b01c228",
+    "hundred_site": "42e4c355819ed8bb6f17540210e306cc5a5f1bb5aa9e413000cb2fd2f62383a4",
+    "rational_intervals": "a97636bbe1e084579cb67e89667aff82c11f2bce587ead3b423fa976360de406",
+    "physical_intervals": "060202ee8ef4406394527d5fb001d20f4bfc3e3d19d6fe77a3c6a5e8b93f5c7d"
+  },
+  "proofs": {
+    "Main_ControlExtremaBookOrdinary": {
+      "declaration": "SparseHalfSuite.ControlExtrema.fixed_costs",
+      "source": "76e0e43b07454622e97044dafb1af5da65fadd5bfa664262b73dbaf8a3380e4c",
+      "object": "484ea246915c1ec0a62b44727f22b17a5231ce1e18334f08107107418343aec5",
+      "receipt": "2480ccdb57e2d27f0be01e88bf8069ee970084e59f4fc7a4297bd2990973971f"
+    },
+    "Main_ControlExtremaHundreds": {
+      "declaration": "SparseHalfSuite.ControlExtrema.wagner_hundred",
+      "source": "1c8a1c13ed369079fc76dcd075339804f53100274cc55520ba75a750c77ae8e4",
+      "object": "a6a447865b0f3caa644f761d0f45b3e50c6eb73487d3f39805faa991fe7de2c9",
+      "receipt": "e988a499a687b56cd4caa844f244f941c96b551ab751ebcf87ece86e44f2dd11"
+    },
+    "Main_ControlIntervalsComplete": {
+      "declaration": "SparseHalfSuite.ControlIntervals.eight_physical_intervals",
+      "source": "2be59aea06eb636927d6305e2613e158ff48c13e671c67f5a292ccc5e7c293e4",
+      "object": "f974efe9820bb11a9ad3fd1e94b5ab0587588bad929cb4f5f744c442b6cb884f",
+      "receipt": "3dcc8c327218820c3880e744825c69a6f588e70adca4651286148930dfe2ee71"
+    }
+  },
+  "rows": {
+    "K2_5_1": {
+      "lower": "0",
+      "upper": "0",
+      "source": "ordinary"
+    },
+    "K2_3_1": {
+      "lower": "0",
+      "upper": "0",
+      "source": "ordinary"
+    },
+    "C5": {
+      "lower": "1/50",
+      "upper": "1/50",
+      "source": "ordinary"
+    },
+    "c5_duplicado": {
+      "lower": "0",
+      "upper": "0",
+      "source": "ordinary"
+    },
+    "C5plusK2": {
+      "lower": "1/125",
+      "upper": "1/125",
+      "source": "ordinary"
+    },
+    "Wagner": {
+      "lower": "1/64",
+      "upper": "1/64",
+      "source": "ordinary"
+    },
+    "Wagner_blowup": {
+      "lower": "143/10000",
+      "upper": "143/10000",
+      "source": "ordinary"
+    },
+    "g_bip3": {
+      "lower": "0",
+      "upper": "0",
+      "source": "ordinary"
+    },
+    "Petersen": {
+      "lower": "1/50",
+      "upper": "1/50",
+      "source": "ordinary"
+    },
+    "star10_winner": {
+      "lower": "0",
+      "upper": "0",
+      "source": "ordinary"
+    },
+    "Grotzsch379": {
+      "lower": "2599/143641",
+      "upper": "2599/143641",
+      "source": "ordinary"
+    },
+    "grotzsch": {
+      "lower": "1/121",
+      "upper": "1/121",
+      "source": "ordinary"
+    },
+    "Andrasfai4": {
+      "lower": "2/121",
+      "upper": "2/121",
+      "source": "ordinary"
+    },
+    "h14": {
+      "lower": "1/98",
+      "upper": "1/98",
+      "source": "ordinary"
+    },
+    "Andrasfai5": {
+      "lower": "3/196",
+      "upper": "3/196",
+      "source": "ordinary"
+    },
+    "G180_pert": {
+      "lower": "1541598764529/80000000000000",
+      "upper": "1541598764529/80000000000000",
+      "source": "ordinary"
+    },
+    "G200_pert": {
+      "lower": "193098591497523/10000000000000000",
+      "upper": "193098591497523/10000000000000000",
+      "source": "ordinary"
+    },
+    "g180": {
+      "lower": "629/32400",
+      "upper": "629/32400",
+      "source": "ordinary"
+    },
+    "g200": {
+      "lower": "779/40000",
+      "upper": "779/40000",
+      "source": "ordinary"
+    },
+    "g340": {
+      "lower": "2277/115600",
+      "upper": "2277/115600",
+      "source": "ordinary"
+    },
+    "Clebsch": {
+      "lower": "1/64",
+      "upper": "1/64",
+      "source": "ordinary"
+    },
+    "Clebsch_6_5": {
+      "lower": "55/3528",
+      "upper": "55/3528",
+      "source": "ordinary"
+    },
+    "clebsch_nr_3": {
+      "lower": "19/1250",
+      "upper": "19/1250",
+      "source": "ordinary"
+    },
+    "mycielski_wagner": {
+      "lower": "111/6400",
+      "upper": "111/6400",
+      "source": "ordinary"
+    },
+    "Andrasfai6": {
+      "lower": "9/578",
+      "upper": "9/578",
+      "source": "ordinary"
+    },
+    "mtf18_0000001": {
+      "lower": "0",
+      "upper": "0",
+      "source": "ordinary"
+    },
+    "mtf18_0167232": {
+      "lower": "1/108",
+      "upper": "1/108",
+      "source": "ordinary"
+    },
+    "mtf18_0175208": {
+      "lower": "5/324",
+      "upper": "5/324",
+      "source": "ordinary"
+    },
+    "mtf18_0334463": {
+      "lower": "1/162",
+      "upper": "1/162",
+      "source": "ordinary"
+    },
+    "mtf18_0501694": {
+      "lower": "1/162",
+      "upper": "1/162",
+      "source": "ordinary"
+    },
+    "mtf18_0668924": {
+      "lower": "1/108",
+      "upper": "1/108",
+      "source": "ordinary"
+    },
+    "mtf18_0836155": {
+      "lower": "1/81",
+      "upper": "1/81",
+      "source": "ordinary"
+    },
+    "mtf18_1003386": {
+      "lower": "1/162",
+      "upper": "1/162",
+      "source": "ordinary"
+    },
+    "mtf18_1170617": {
+      "lower": "1/324",
+      "upper": "1/324",
+      "source": "ordinary"
+    },
+    "mtf18_1337848": {
+      "lower": "0",
+      "upper": "0",
+      "source": "ordinary"
+    },
+    "MTF18_24755": {
+      "lower": "1/324",
+      "upper": "1/324",
+      "source": "ordinary"
+    },
+    "MTF18_115366": {
+      "lower": "1/324",
+      "upper": "1/324",
+      "source": "ordinary"
+    },
+    "MTF18_232763": {
+      "lower": "1/324",
+      "upper": "1/324",
+      "source": "ordinary"
+    },
+    "MTF18_237377": {
+      "lower": "1/81",
+      "upper": "1/81",
+      "source": "ordinary"
+    },
+    "MTF18_244102": {
+      "lower": "1/108",
+      "upper": "1/108",
+      "source": "ordinary"
+    },
+    "MTF18_298628": {
+      "lower": "1/108",
+      "upper": "1/108",
+      "source": "ordinary"
+    },
+    "MTF18_357209": {
+      "lower": "1/162",
+      "upper": "1/162",
+      "source": "ordinary"
+    },
+    "MTF18_395345": {
+      "lower": "1/324",
+      "upper": "1/324",
+      "source": "ordinary"
+    },
+    "MTF18_413362": {
+      "lower": "1/108",
+      "upper": "1/108",
+      "source": "ordinary"
+    },
+    "MTF18_460289": {
+      "lower": "1/162",
+      "upper": "1/162",
+      "source": "ordinary"
+    },
+    "MTF18_493038": {
+      "lower": "1/108",
+      "upper": "1/108",
+      "source": "ordinary"
+    },
+    "MTF18_505276": {
+      "lower": "1/162",
+      "upper": "1/162",
+      "source": "ordinary"
+    },
+    "MTF18_513471": {
+      "lower": "1/81",
+      "upper": "1/81",
+      "source": "ordinary"
+    },
+    "MTF18_552824": {
+      "lower": "1/81",
+      "upper": "1/81",
+      "source": "ordinary"
+    },
+    "MTF18_586932": {
+      "lower": "1/324",
+      "upper": "1/324",
+      "source": "ordinary"
+    },
+    "MTF18_590217": {
+      "lower": "1/162",
+      "upper": "1/162",
+      "source": "ordinary"
+    },
+    "MTF18_725942": {
+      "lower": "1/162",
+      "upper": "1/162",
+      "source": "ordinary"
+    },
+    "MTF18_765843": {
+      "lower": "1/162",
+      "upper": "1/162",
+      "source": "ordinary"
+    },
+    "MTF18_856361": {
+      "lower": "1/162",
+      "upper": "1/162",
+      "source": "ordinary"
+    },
+    "MTF18_898425": {
+      "lower": "1/108",
+      "upper": "1/108",
+      "source": "ordinary"
+    },
+    "MTF18_914831": {
+      "lower": "1/162",
+      "upper": "1/162",
+      "source": "ordinary"
+    },
+    "MTF18_1226304": {
+      "lower": "1/108",
+      "upper": "1/108",
+      "source": "ordinary"
+    },
+    "MTF18_1226379": {
+      "lower": "1/162",
+      "upper": "1/162",
+      "source": "ordinary"
+    },
+    "MTF18_1230876": {
+      "lower": "1/81",
+      "upper": "1/81",
+      "source": "ordinary"
+    },
+    "w240": {
+      "lower": "5/288",
+      "upper": "5/288",
+      "source": "ordinary"
+    },
+    "m28": {
+      "lower": "344172424777261201100983/34235767402680000000000000",
+      "upper": "384656937884/23109142996809",
+      "source": "physical_intervals"
+    },
+    "m30": {
+      "lower": "19034223459457601561803/1847080440200000000000000",
+      "upper": "1287667201/73883217608",
+      "source": "physical_intervals"
+    },
+    "Kalbfleisch35": {
+      "lower": "136986479654471231/14288400000000000000",
+      "upper": "44945/3684366",
+      "source": "physical_intervals"
+    },
+    "Exoo46": {
+      "lower": "529874388069/80000000000000",
+      "upper": "975813/100000000",
+      "source": "physical_intervals"
+    },
+    "hoffman_singleton": {
+      "lower": "3999776720949/400000000000000",
+      "upper": "27/2500",
+      "source": "physical_intervals"
+    },
+    "Mesner": {
+      "lower": "1924869000965851/118580000000000000",
+      "upper": "15/847",
+      "source": "physical_intervals"
+    },
+    "Higman_Sims": {
+      "lower": "7/400",
+      "upper": "7/400",
+      "source": "hundred_site"
+    },
+    "Wagner100": {
+      "lower": "143/10000",
+      "upper": "143/10000",
+      "source": "hundred_site"
+    },
+    "F5_4_S120": {
+      "lower": "3609856048969/400000000000000",
+      "upper": "8/625",
+      "source": "physical_intervals"
+    },
+    "F5_4_S118": {
+      "lower": "3579432981549/400000000000000",
+      "upper": "79/6250",
+      "source": "physical_intervals"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "module": "Main_ColoredGramsOnPacket",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.546191999979783,
+  "source": "4ddb5cb9554300b501b8f0caa0a012027028de0f514fc6e66e68681e18317f9f",
+  "olean": "98f3c6a75482740781278461f7dc7a123089b1fee47bd5e10b6a5d2bba62ce09",
+  "local_import_sha256": {
+    "Main_ColoredOriginalGrams00": "a2469fd97f6a9d322a0d4fc8d38dc797b514dcc76ec65566a3c12a1e8bf5548c",
+    "Main_ColoredOriginalGrams04": "efb8a4f878ae0e14bbd39f63b119f5b660425085f427b18e74a076ec155f37f7",
+    "Main_ColoredOriginalGrams08": "01d9f5a6bc246edcca237b7a685b17fa9adbbe3a99c543a20a859599b315bf41",
+    "Main_ColoredOriginalGrams12": "dab99d49c20800b9db3107da480ab81c8a9ec35319b29e367651385dfebab5e7",
+    "Main_ColoredOriginalGrams16": "a9f10e914937e4d64c0dcfa9da21bb4004892b35165458b6679e1e1234ff8184",
+    "Main_ColoredAllGramPrices": "fea4b32d466ba3b74158c4dd815d418a90bf0de92c3a83ebed364e2f21dab09c",
+    "Main_ColoredGramPayment": "7256b69225b04acb9fefdc7a49d65ed8cbc863dd89b5237066604c4240cdcc9a",
+    "Main_ColoredFrozenContext": "ccb3f93c52d8153489bb4e91c8253cb52d97b8ecf8062b6855cdebe71313fc35"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.packed_original' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.matching_entry' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.total_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.gram_payment' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

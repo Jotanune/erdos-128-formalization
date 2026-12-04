@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredProjectionPayment",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 2.619107600010466,
+  "source": "fe0c0cedaaa1292e8abb957f357b2f966af756bc81ee72c483e5ed38794e9da9",
+  "olean": "a13f03e8ed97af69a11c40eda70048853e4df08f24c1e20076b25602130211a3",
+  "local_import_sha256": {
+    "Main_ColoredAuxiliaryPrices": "3f7cbd8947aaa758848b7e3b026eca6325249c5de77bcb240c9e6038fc54e123",
+    "Main_ColoredLinearCharge": "4306ff54edef24e62cc08f54631d9944cece0049b0e017b35b11ef3359040edd"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.finite_owner_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.list_range_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.projection_payment' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

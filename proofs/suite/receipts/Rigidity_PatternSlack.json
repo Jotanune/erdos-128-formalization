@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_PatternSlack",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.563918000028934,
+  "source": "cbe1d10b6081be265ffa9c00f38f9e8a26a27206581a0c39ebe721a259686bf6",
+  "olean": "1017a2ed467b5b548e51e2296e9b7d6fa273906d824d8e791a12569a815f6866",
+  "output": "'SparseHalfSuite.Graphon.row_unused_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.row_pair_alpha' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

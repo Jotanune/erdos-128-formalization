@@ -1,0 +1,13 @@
+{
+  "module": "Main_ControlIntervalsData",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.055214899999555,
+  "source": "8699b582e25911ca2d6d15b8af43203e4206a0d3a41f1cb8b8fb06d37df4b946",
+  "olean": "aa4d0d82d3054163267bd038034667b8403b6e8b6aa141227ae04edf53f7a01f",
+  "local_import_sha256": {
+    "Main_ControlIntervalsPacked": "ff5ddeab69a2e5c95aa8a0e263bbbf774b321723b1bb63beb8bae8b04d82996f"
+  },
+  "output": "'SparseHalfSuite.ControlIntervals.tally_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlIntervals.row_facts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlIntervals.gram_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlIntervals.err_row' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlIntervals.in_span' depends on axioms: [propext, Quot.sound]\n"
+}

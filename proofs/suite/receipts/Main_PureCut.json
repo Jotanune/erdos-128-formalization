@@ -1,0 +1,10 @@
+{
+  "module": "Main_PureCut",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.012355699960608,
+  "source": "9217c7fd77164a26ded6d4e3c02e6bf87c1c707f981c0325e0a594718e42fb00",
+  "olean": "cfca6aa164f5dafe1ddc1c615447f1884b04b8748924e784125277bf92f61a9a",
+  "output": "'SparseHalfSuite.Cuts.split_move' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.purify_sites' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.minimum_from_unweighted' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.minimum_from_split' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

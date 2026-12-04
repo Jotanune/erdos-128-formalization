@@ -1,0 +1,24 @@
+{
+  "module": "Main_ColoredSmallOrbitData",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.788176900008693,
+  "source": "b6c38d8ba00d9be01656810af57ba92fc09467f9436a5e6889cc0256d868c71e",
+  "olean": "e4f98fce3f9ca7eb27ab2fe75d18b9942f30f87d4b361fec75a26e9c23a536e8",
+  "local_import_sha256": {
+    "Main_ColoredLower0Batch0000": "f2232c11b1de0d2bd16d77e641ddc6366184b15a4653b4327a13d6634c0f2f50",
+    "Main_ColoredLower0Batch0064": "1c90ce483ef2ad3ce12300c9788c33958c74bf49b242a08e187b3f4a62a3b9a0",
+    "Main_ColoredLower0Batch0192": "2719a3aefc640a83901c331f691f35802bdd70e50cec46af565865ebbc51e64b",
+    "Main_ColoredLower0Batch0448": "8f895cdf245dbac15d42b96659b518029aa952775fd65f992dec830e8b03dc38",
+    "Main_ColoredLower0Batch0768": "ed2656213e1812ef21890ae9d4786a997036801ad6f23eed0a8afbe21e756af1",
+    "Main_ColoredLower0Batch1088": "26886a4482e883dbfcc757e3814916245b5eb22f9cf36898eec1c315b850dc12",
+    "Main_ColoredLower1Batch0000": "afdc587381dbf04df0a615b817ced6e777b8d60d33a0f12d64c4566470c73ab8",
+    "Main_ColoredLower1Batch0064": "b904080b0c49b924c185a4dec891267dcd77eb43c5882dbd678f1bf72d3743b6",
+    "Main_ColoredLower1Batch0192": "38187abd2135ffdc7561d978aef16e6ec34a2800b5360e5cff5668286ba54aae",
+    "Main_ColoredLower3Batch0000": "1bd05212384c5bc6cf103028c559e8adb83498e4ab4922fb76867ddc80ec2d80",
+    "Main_ColoredLower3Batch0064": "9ee2898ba8eeeeccc437bbb596397efa6043aa6f0911583528586dbbaf8a1a51",
+    "Main_ColoredLower3Batch0192": "5fdb6b30c77d4f5b47c5ece212558cda99c54fe824bd6d6c65bf34c1c5be208c"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.fields0' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.fields1' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.fields2' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.fields3' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

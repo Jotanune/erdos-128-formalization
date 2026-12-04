@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_BaseFrame",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.98277770000277,
+  "source": "c2a6cddbd46c44f03f703ee3e34d2ba39b22fa5c4278f64a058d93e846578c06",
+  "olean": "1fba7114daaa2e5fe38cf22781677c819923a228cf37ddd24fd2636bdecfeb5f",
+  "output": "'SparseHalfSuite.Schur.image_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Schur.transpose_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Schur.pullback_form' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Schur.pendant_frame' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Schur.two_step_frame' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Schur.missing_frame' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Schur.negative_expected' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Schur.base_negative' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

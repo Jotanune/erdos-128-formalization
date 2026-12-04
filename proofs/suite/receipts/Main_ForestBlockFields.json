@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestBlockFields",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.619667699967977,
+  "source": "d5556c80aed353daadf9680ff97fa60ccc2d299eff6019f76312f6b4f96dee37",
+  "olean": "b3eeeae5a1d52e10a3056cb95f5a4cce0bab7f1f51be6195a91f572fc8905826",
+  "output": "'SparseHalfSuite.Cuts.first_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.left_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.first_shore_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.block_price_fields' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.block_physical_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

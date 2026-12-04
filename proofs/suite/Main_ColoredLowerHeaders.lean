@@ -1,0 +1,20 @@
+import Main_ColoredSmallBlocks
+import Main_ColoredSmallerCoverData
+namespace SparseHalfSuite.ColoredCuts.FlagEncoder
+def projectionKinds0:List CoreField:=[.threshold true 0 false,.threshold true 0 true,.threshold true 1 false,.threshold true 1 true,.threshold true 2 false,.threshold true 2 true,.threshold false 0 false,.threshold false 0 true,.threshold false 1 false,.threshold false 1 true,.threshold false 2 false,.threshold false 2 true,.pair]
+def projectionKinds1:List SubcutField:=[.smaller,.cut false 0 0 false,.cut false 0 0 true,.cut false 0 1 false,.cut false 0 1 true,.cut false 0 2 false,.cut false 0 2 true,.cut false 1 0 false,.cut false 1 0 true,.cut false 1 1 false,.cut false 1 1 true,.cut false 1 2 false,.cut false 1 2 true,.cut false 2 0 false,.cut false 2 0 true,.cut false 2 1 false,.cut false 2 1 true,.cut false 2 2 false,.cut false 2 2 true,.cubic false,.cubic true,.global false,.global true]
+def projectionKinds2:List CoreField:=[.threshold true 0 false,.threshold true 0 true,.threshold true 1 false,.threshold true 1 true,.threshold true 2 false,.threshold true 2 true,.threshold false 0 false,.threshold false 0 true,.threshold false 1 false,.threshold false 1 true,.threshold false 2 false,.threshold false 2 true,.pair]
+def projectionKinds3:List SubcutField:=[.smaller,.cut false 0 0 false,.cut false 0 0 true,.cut false 0 1 false,.cut false 0 1 true,.cut false 0 2 false,.cut false 0 2 true,.cut false 1 0 false,.cut false 1 0 true,.cut false 1 1 false,.cut false 1 1 true,.cut false 1 2 false,.cut false 1 2 true,.cut false 2 0 false,.cut false 2 0 true,.cut false 2 1 false,.cut false 2 1 true,.cut false 2 2 false,.cut false 2 2 true,.cubic false,.cubic true,.global false,.global true,.quota 0 false (some 0),.quota 0 false (some 1),.quota 0 false (some 2),.quota 0 false none,.quota 0 true (some 0),.quota 0 true (some 1),.quota 0 true (some 2),.quota 0 true none,.quota 1 false (some 0),.quota 1 false (some 1),.quota 1 false (some 2),.quota 1 false none,.quota 1 true (some 0),.quota 1 true (some 1),.quota 1 true (some 2),.quota 1 true none,.quota 2 false (some 0),.quota 2 false (some 1),.quota 2 false (some 2),.quota 2 false none,.quota 2 true (some 0),.quota 2 true (some 1),.quota 2 true (some 2),.quota 2 true none,.flip false 0 false,.flip false 0 true,.flip false 1 false,.flip false 1 true,.flip false 2 false,.flip false 2 true,.flip true 0 false,.flip true 0 true,.flip true 1 false,.flip true 1 true,.flip true 2 false,.flip true 2 true,.cut true 0 0 false,.cut true 0 0 true,.cut true 0 1 false,.cut true 0 1 true,.cut true 0 2 false,.cut true 0 2 true,.cut true 1 0 false,.cut true 1 0 true,.cut true 1 1 false,.cut true 1 1 true,.cut true 1 2 false,.cut true 1 2 true,.cut true 2 0 false,.cut true 2 0 true,.cut true 2 1 false,.cut true 2 1 true,.cut true 2 2 false,.cut true 2 2 true]
+theorem lower_headers : rankCheck lower5 (by decide)=true ∧ rankCheck lower4 (by decide)=true ∧ lowerHeader lower5 projectionKinds0 1250 (IntegerLedger.lowerTables[0]?.join)=true ∧ lowerHeader lower4 projectionKinds1 222 (IntegerLedger.lowerTables[1]?.join)=true ∧ lowerHeader lower4 projectionKinds3 222 (IntegerLedger.lowerTables[3]?.join)=true := by native_decide
+theorem rank5 : rankCheck lower5 (by decide)=true := lower_headers.1
+theorem rank4 : rankCheck lower4 (by decide)=true := lower_headers.2.1
+theorem head0 : lowerHeader lower5 projectionKinds0 1250 (IntegerLedger.lowerTables[0]?.join)=true := lower_headers.2.2.1
+theorem head1 : lowerHeader lower4 projectionKinds1 222 (IntegerLedger.lowerTables[1]?.join)=true := lower_headers.2.2.2.1
+theorem head3 : lowerHeader lower4 projectionKinds3 222 (IntegerLedger.lowerTables[3]?.join)=true := lower_headers.2.2.2.2
+end SparseHalfSuite.ColoredCuts.FlagEncoder
+#print axioms SparseHalfSuite.ColoredCuts.FlagEncoder.lower_headers
+#print axioms SparseHalfSuite.ColoredCuts.FlagEncoder.rank5
+#print axioms SparseHalfSuite.ColoredCuts.FlagEncoder.rank4
+#print axioms SparseHalfSuite.ColoredCuts.FlagEncoder.head0
+#print axioms SparseHalfSuite.ColoredCuts.FlagEncoder.head1
+#print axioms SparseHalfSuite.ColoredCuts.FlagEncoder.head3

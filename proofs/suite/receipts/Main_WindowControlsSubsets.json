@@ -1,0 +1,13 @@
+{
+  "module": "Main_WindowControlsSubsets",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.860734599991702,
+  "source": "95e86795af7bb77df534b2af2d56b3b71865b611539b063123df33e7c95384ea",
+  "olean": "f37f80bc1eb5d023287597536148f829c68dba809a10596f6353d41c1cd9cc58",
+  "local_import_sha256": {
+    "Finite_Half_Check": "2fc94112263828c893d086862f62bd3a2d5a7619778a221ba41193e6f9e44c57"
+  },
+  "output": "'SparseHalfSuite.CriticalControls.Subsets.edges_mono' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CriticalControls.Subsets.edges_insert' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.CriticalControls.Subsets.sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

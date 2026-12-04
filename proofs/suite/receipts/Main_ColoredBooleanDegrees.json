@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredBooleanDegrees",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.523431100009475,
+  "source": "a44183d3c5ed6470ae858d465cec008da9e5b589f92d548677459cd97182d509",
+  "olean": "0250a34d16f1d0a93180280a2cae9cf9a02738655bea7ba1bfbfdfb0e746c921",
+  "local_import_sha256": {
+    "Main_ColoredPhysicalPrices": "eea6ff678ce98d8b7fe0f0e6a7cdd7d61651eae54ee5a8a89f7ce07fccae1122",
+    "Main_ColoredPrimaryQuota": "a0abf5a675ef0a2b3639bd4598be38821b4f8ae7274592bf145f67e23eb9731d"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.integer_degree_prices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.flagged_large_shore' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

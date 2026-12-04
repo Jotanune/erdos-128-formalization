@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "32992cbcc52a3f30ed44aab659f1dd3650e1316f87103b54a99f6e10395ae5a4",
+  "olean": "f4ba8dc3f2171c7a4013256dffc8b90368a99b7ac27b48556bca9591aaa4ae2c",
+  "threads": 1,
+  "seconds": 2.0334668930008775,
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.Correlated.clip_tree_terminal' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'_private.Main_ForestDirectCorTree.0.SparseHalfSuite.Cuts.DirectPanels.Correlated.clipped_point' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

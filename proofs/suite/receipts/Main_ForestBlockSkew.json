@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestBlockSkew",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.960699199989904,
+  "source": "f4e663d3c27dfa68f61982551f580d60d0b1acdd1d2b935b7f27219a05e2d141",
+  "olean": "b16a1ed937930d353c5c8035d0b13093c2a2838846b42ff06d34f568e77532f5",
+  "output": "'SparseHalfSuite.Cuts.block_skew_purchase' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.physical_skew_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_PairedRelabel",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.116588399978355,
+  "source": "38fc61c641f2a0ec6529981de640fa702f92bfaca7a7f8182c811afdfdb018ea",
+  "olean": "aeb472768a7144688e5cb941c83b899866231288699405630ae0518de4bd4c12",
+  "output": "'SparseHalfSuite.ChvatalModel.Supports.Tet45.weights_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.Tet45.reindexed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.Tet45.reorder_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

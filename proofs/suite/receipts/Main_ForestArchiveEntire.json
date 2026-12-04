@@ -1,0 +1,32 @@
+{
+  "module": "Main_ForestArchiveEntire",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 20.20474680000916,
+  "source": "edba6c6b315c2f46074d2ce443d579bae9bd29c13e69351be967fa1c5f90bf61",
+  "olean": "6c080a56cade67370b13e165021c961e9c2769f7e27611cdecd1d1b2d8003db6",
+  "local_import_sha256": {
+    "Main_ForestArchiveCohort": "e86240769b12c8c5a49c165c9cf8a18ad02dcc0d372333e4d0184a61e99cbb83",
+    "Main_ForestMaskBaseline": "eddc70099aedfdca2988c3a9c32f32bd34f1ba04d28a903d54f1d70718ca2ef6",
+    "Main_ForestMaskDirect068_000": "d77dcafab07e5a9e98a82ee35fb85d938c1abb9784d9e0e065354fc730426b12",
+    "Main_ForestMaskCorFirst090_000": "479f555f0b97056adbeb3e63913c499ff76e9cf411b21b63eeae72291c810127",
+    "Main_ForestMaskSplit123_000": "ff44a37c5417687bfde77664207f13349d41cecb2ba395da5a556dd9ec986181",
+    "Main_ForestMaskCommon004_001": "9faeb4e945e7d01adeef70211d6b6c3e5ba38804cad9ee82fc1e4b01b9f2de19",
+    "Main_ForestMaskCommon004_000": "89bad2f4e57133a2fbc2b1cc0686a20891edb63422bfc23f59684bfcec2a234e",
+    "Main_ForestMaskDense008_003": "2806c3563787cf27d431c18a64e849ed16d74b2bbb2dd99dc4e79b90945eb191",
+    "Main_ForestMaskDense008_002": "a98c4a0fe345b09745d596879e410b698c925626b2ad29c482a297919058b5bd",
+    "Main_ForestMaskDense008_000": "8c33aed9e758ab4bbfe4f81462b71bb7e3721052093890c69352947a6bd5bd8d",
+    "Main_ForestMaskCommon004_002": "8c83efb7e5abd64d1cb00da93ef056c3d9bf2a6ae02aec085f57b26d351fc3b0",
+    "Main_ForestMaskDense008_001": "adf1b28d767ab0518870c6172d13443363dbec28a1f091067d86ce89ad420a24",
+    "Main_ForestMaskSupplement001_000": "a8ec00a32b02b13a33d0e3e188fdf2dfa425c1a1a84a8e5906755539cb61feaa",
+    "Main_ForestMaskCorSecond004_000": "2bca4841b9af611b442cf9020745dfc9c676ee69c3a4d43f29536b3abff0a06f",
+    "Main_ForestMaskCommon004_003": "fc8a49f7ed250fdbc29b9f1c0ed67858b2795eade47833fa8715f9670d683b56",
+    "Main_ForestMaskCorThird003_000": "b0fa5a13cd56c98949f89c51769c03194ad4a91cad187a37013e327fdc18ff54",
+    "Main_ForestMaskLast010_000": "a03e729db8f87067edcf490757051f6100d73e5ed0a99e86ebc09a94616ebce0",
+    "Main_ForestMaskLast010_001": "d19ae8ccfd7f8f874c5f636a11ae9fb80866f541d90516de172a6362ac4fd4f8",
+    "Main_ForestMaskLast010_002": "7f02236b149853bf382aa8971b7d30aa610a57b37f5c23f8a551e6d5f6373e6b",
+    "Main_ForestMaskEarly012_000": "3eb798b7b13c327b24604556c48ea835042c5895a76b5723cf84616a7b36291e"
+  },
+  "output": "'SparseHalfSuite.Cuts.Archive.Historical.Entire.full' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.Cuts.Archive.Historical.Entire.universal' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.Cuts.Archive.Historical.Entire.nominal' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

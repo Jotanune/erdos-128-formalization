@@ -1,0 +1,14 @@
+{
+  "module": "Main_ForestDirectCorPricedBook",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.414668999961577,
+  "source": "e524b97709e9fb6154ddb6ccf4d3f1584795094fc24107d5cc289b667682439d",
+  "olean": "c8b10cbb369dd64b84ff90c01e3eea55f629c71436bab1926cf35243cfc66089",
+  "local_import_sha256": {
+    "Main_ForestDirectCorLinkedRows": "bdc4a3b1ec82de0305d05eb363e1e4089fb130ca11aa38513107e9cd57588303",
+    "Main_ForestPricedTable": "e972c7ca2a90f9305b80953fe3b5308b549758142856d4b4a8a900324069c7be"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.Correlated.priced_book_ok' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

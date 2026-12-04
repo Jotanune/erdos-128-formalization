@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ChvatalInduced",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 17.023344700050075,
+  "source": "a15162f0066b63c4f5d38a2a693b7cd80188537d799e6791534e7ea98db659af",
+  "olean": "e62cf329d34fa2892c1511806b718645dbacfe3350a3fb1d42ff4dcf39c9cf5a",
+  "output": "'SparseHalfSuite.ChvatalModel.Supports.four_sets_maximal' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.independent_card' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.induced_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_CubicTrace",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.090354699990712,
+  "source": "ce4a76c4a4d7b29b4a257adb329149ca37869c925069ed24804370ab7b9fceca",
+  "olean": "c49030ac4fb7e2b34a6bfe1708d81bb280ce5495f6cf2aec0f900b65a66e41b2",
+  "output": "'SparseHalfSuite.CubicLaw.column_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubicLaw.kernel_gram' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubicLaw.edge_adjacent_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubicLaw.cubic_trace' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

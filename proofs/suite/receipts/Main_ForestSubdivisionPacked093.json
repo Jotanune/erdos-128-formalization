@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestSubdivisionPacked093",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 22.160495199961588,
+  "source": "c56cfda0c554e2648442e53fa6d482cd8f32edfb334d678474e37f2d6aa1968e",
+  "olean": "421a8ca422ed319cad37743d65c107185626576cd73ecb9fdc9cea98676460d6",
+  "output": "'SparseHalfSuite.DirectSubdivided093.checked' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

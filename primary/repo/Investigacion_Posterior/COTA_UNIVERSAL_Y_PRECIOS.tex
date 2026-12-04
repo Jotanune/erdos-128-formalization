@@ -1,0 +1,214 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm]{geometry}
+\usepackage{fontspec,amsmath,amsthm,amssymb,booktabs,xurl}
+\usepackage[unicode,hidelinks]{hyperref}
+\renewcommand{\proofname}{Demostración}
+\newtheorem{thm}{Teorema}[section]\newtheorem{prop}[thm]{Proposición}
+\newtheorem{lemma}[thm]{Lema}\newtheorem{cor}[thm]{Corolario}
+\newcommand{\E}{\mathbb E}\newcommand{\ind}{\mathbf1}
+\setlength{\parskip}{3pt}\setlength{\emergencystretch}{2em}
+\title{Una cota universal por el precio de completar un corte}
+\author{Proyecto Erdős 128 · investigación posterior al Checkpoint 1}
+\date{8 de noviembre de 2026}
+\begin{document}\maketitle
+\setcounter{section}{68}
+\section{Resultados y convenciones}
+Para un grafo finito simple sin triángulos $G$ damos a sus sitios capacidades positivas $w_v$ de suma uno. Una mitad física es $0\le f\le w$ con $\sum_v f_v=1/2$. Escribimos $E(f)=\sum_{uv\in E(G)}f_uf_v$ contando cada arista una vez, $\beta=\min_f E(f)$ y $\rho_G=2E(w)$. Denotamos por $i(G,w)$ el mínimo de la suma de las energías internas de los dos lados de un corte sin restricción de masas.
+
+\begin{thm}\label{t:global}
+Para todos estos grafos y capacidades se cumple $\beta<249/10000$. Si $i(G,w)\le1/25$, entonces $\beta\le3/125$. Más generalmente, para $i(G,w)\le401/10000$,
+\[
+ \beta\le \frac{3}{125}+\frac{43}{100}\bigl(i(G,w)-1/25\bigr)_+ .
+\]
+\end{thm}
+Para el umbral original, la sección 74 da un criterio exacto en función del coste del corte. La cota $3/125$ se aplica, en particular, siempre que $\rho_G\le0{,}2486$ o $\rho_G\ge0{,}3197$. La cifra $249/10000=0{,}0249$ mejora el $1/40$ auditado del proyecto y el candidato $623/25000=0{,}02492$ del expediente R346. El objetivo de Erdős es $1/50$. La prueba de la primera cota combina el argumento de momentos de CD1 con una elección nueva de capacidad según el precio, una segunda retirada dentro del residual y un certificado racional. Las dos cotas regionales de densidad para $i$ y su cota universal $I=2/47$ proceden del teorema 2 de Balogh, Clemen y Lidický, \href{https://arxiv.org/abs/2103.14179}{\emph{Max Cuts in Triangle-free Graphs}}. La transferencia a pesos y los extremos de las dos bandas se justifican en CD01 y X38 del checkpoint. Para la prueba universal basta la banda alta con desigualdad estricta.
+
+\paragraph{Otra entrada del checkpoint.}
+Si un independiente pesa al menos $x\in[1/3,1/2]$, el mínimo es a lo sumo
+\[
+ \psi(x)=
+ \begin{cases}
+ 3x^2/2-5x/4+9/32,&1/3\le x\le3/8,\\
+ x(1/2-x)/2,&3/8\le x\le1/2.
+ \end{cases}
+\]
+La segunda rama es el teorema 3.6 de Razborov y la primera procede de la parábola de su argumento de completación. CD1, sección 8, reconstruye ambas con capacidades divisibles y trata los independientes de masa superior a $1/2$. Véanse la \href{https://arxiv.org/abs/2104.09406}{fuente primaria} y las referencias internas al final de esta nota.
+
+\newpage
+\section{Cuánto cuesta el mejor corte}
+Elegir un corte minimizador $X,Y$, con $x=w(X)\le y=w(Y)$, $j=E(w|_Y)$ e $i=i(G,w)$. La energía en $X$ es $i-j$. Sea $b>0$ un umbral que no supera $\beta$. Poner
+\[
+ p=\frac1{2y},\quad q=1-p,\quad h=\frac xy,\quad k=4b,\qquad
+ \nu=w|_Y/y,\quad \mu=j/y^2,\quad r=2\mu .
+\]
+En $Y$, los grados $d_v$ se miden con $\nu$, y $e_v=\sum_{u\in N_Y(v)}\nu_u d_u$. Entonces $\E_\nu d=r$ y $\E_\nu e=\E_\nu d^2$. En la notación normalizada, $E_H(g)$ designa la energía de las masas $\nu_u g_u$, para fracciones $g_u\in[0,1]$. Toda selección en $Y$ de masa relativa $p$ cuesta al menos $b/y^2=kp^2$. En particular $j p^2\ge b$ y $\mu\ge k$. Borrar las aristas internas de $X$, aplicar $\psi$ y restaurarlas da $b\le i-j+\psi(x)$ cuando $x\ge1/3$.
+
+\begin{lemma}\label{l:puro}
+Para $q>0$ y $s=(\mu-kp^2)/q$ se tiene
+\[
+ e_v\le U_0(d_v)=
+ \begin{cases}\mu-k(1-d_v)^2,&d_v\le q,\\ s d_v,& d_v\ge q.\end{cases}
+\]
+Si $\mu-k+(k+\mu)^2/(1+k)<r^2$, entonces $jh\ge b$.
+\end{lemma}
+\begin{proof}
+Cuando $d\le q$, ocupar la fracción $p/(1-d)$ fuera de $N_Y(v)$. Cuando $d\ge q$, retirar una fracción $q/d$ del independiente $N_Y(v)$. Las dos energías son $(p/(1-d))^2(\mu-e_v)$ y $\mu-qe_v/d$. Para la segunda conclusión, $\E_\nu(e-d^2+rd)=r^2$. En la rama baja el máximo de $U_0(d)-d^2+rd$ sobre la recta es la expresión de la hipótesis. En la alta es $(s+r)^2/4$. Como $s\ge0$, resulta $s\ge r$. Reordenar $\mu-kp^2\ge2\mu q$ da $jh\ge b$.
+\end{proof}
+
+\paragraph{Comprobación escalar y transferencia.}
+Para $(b,I)=(249/10000,2/47)$ o $(3/125,401/10000)$ suponer $i\le I$. El caso $x\le1/3$ queda excluido por $p^2I<b$, y $x=1/2$ por $\beta\le i/2$. En $[1/3,1/2]$ tenemos $k\le\mu\le\min(I,I+\psi(x)-b)/(1-x)^2$. El verificador racional divide cada rama de $\psi$ en 256 intervalos $[a,e]$, sustituye su numerador por $\min(I,I+\psi(a)-b)$ y el denominador por $(1-e)^2$. Hasta ese extremo $\mu_+$ verifica derivada positiva de $\mu-k+(k+\mu)^2/(1+k)-4\mu^2$ y valor negativo en $\mu_+$. Para $b$ mayor que el umbral de referencia la función decrece en $k$ y la cota de $\mu$ sólo disminuye.
+
+Por el lema, $\beta\le x(i+\psi(x))$ si $\beta$ alcanza el umbral de referencia, aplicando el argumento con $b=\beta$. En $[1/3,3/8]$ el polinomio $x(I+\psi(x))$ es convexo y no alcanza el umbral en sus extremos para los dos pares. En $[3/8,1/2]$ se cumple
+\[
+ 3/125-x(1/25+\psi(x))=(x-2/5)^2(x/2+3/20).
+\]
+Para $i\le401/10000$ y $\beta\ge3/125$ se tiene $x<43/100$, pues $x(I+\psi(x))$ ya es menor que $3/125$ en $43/100$ y sigue decreciendo. Esto prueba la cota en función de $i$.
+
+\newpage
+\section{Un campo exterior con presupuesto común}
+En adelante $T=b=249/10000$, $I=2/47$ y suponemos $\beta\ge T$. Lo anterior exige $i>1/25$, por lo que BCL da $E(w)\le P=3197/20000$. Se tiene $3/8<x<43/100$ por el mismo argumento del polinomio con este $I$. Sea $c^0_v=w(N_X(v))/y$. Si se mueve $v\in Y$ al otro lado, la optimalidad del corte da $c^0_v\ge d_v$. Para toda arista $uv$ de $Y$, $c^0_u+c^0_v\le h$, por disjunción de las dos vecindades en $X$. Su media es el coste cruzado dividido por $y^2$, a lo sumo $(P-i)/y^2$.
+\begin{lemma}\label{l:campo}
+Existe un campo $c$ en $Y$ con $d\le c\le c^0$, $\E c\le C_0=(P-I)/y^2$, que para toda ocupación $g$ de masa relativa $q$ satisface
+\[
+      E_H(g)+\E(cg)\ge tq,\qquad
+      t=\frac{T-I+j}{y^2 q}.
+\]
+\end{lemma}
+\begin{proof}
+Si la media de $c^0$ supera $C_0$, reducir proporcionalmente el excedente $c^0-d$ hasta tener esa media. Es posible porque $P-I>2I\ge2j$. La reducción total es a lo sumo $(I-i)/y^2$. La mitad física formada por $X$ lleno y $\nu g$ escalada por $y$ costaba al menos $T$. Como $g\le1$, en la escala local la pérdida es a lo sumo esa reducción total. Si no hiciera falta reducir el campo, basta $i\le I$. El campo auxiliar sólo expresa una desigualdad necesaria para el original.
+\end{proof}
+Sea $z_v=\sum_{u\in N_Y(v)}\nu_u c_u$. Tenemos $\E z=\E(dc)$ y $z_v\le d_v(h-c_v)$. Para $d\ge q$, elegir $q/d$ de la vecindad en el lema da $z_v\ge td$ y, por tanto, $c_v\le h-t$. Para $d\le q$ tomar toda la vecindad y la fracción $\theta=(q-d)/(1-d)$ del resto. Su coste local con campo es
+\[
+ \theta^2\mu+\theta(1-\theta)e_v+(1-\theta)z_v+\theta\E c .
+\]
+Sustituir las cotas superiores de $e_v$ y $\E c$ y despejar. Con $v'=d-q$ y $C=(C_0+\mu-t-kp^2)/p$ resulta
+\[
+ z_v\ge L(d)=
+ \begin{cases}td+C v'+k(v')^2,&v'\le0,\\td,&v'\ge0.\end{cases}       \tag{1}
+\]
+
+\paragraph{Una segunda retirada.}
+En la rama baja fijar $R=Y\setminus N_Y(v)$. Su energía normalizada es al menos $k$, por el primer perfil de 70.1. Escribir $a=(q-d)/(1-d)$ y retirar en $R$ una cuota $a_0=\min(a,3k/2)$ con el lema de retirada 22.1. Dicho lema permite dejar energía a lo sumo $(1-2a_0)$ veces la energía original si $a_0\le3E(R)/2$ en escala normalizada. Escalar lo restante por $(1-a)/(1-a_0)$ produce la cuota pura $p$ con exterior vacío. De ahí
+\[
+ \mu-e_v\ge k(1-d)^2
+      \left(1+\frac{a_0^2}{1-2a_0}\right).
+\]
+Aquí $a\le q\le1/5$ y $3k/2\ge(1/5)/\sqrt2$. Así podemos usar $U(d)=U_0(d)-(k/2)(q-d)^2$ en la rama baja y $U=U_0$ en la alta. Esta segunda retirada se hace en el mismo residual $R$.
+
+\newpage
+\section{Selección simultánea de masa y precio}
+En el residual $Y$ fijamos $\ell=1/50$ y $\gamma=(q-\ell)/(1-\ell)$. Para todo $0\le a\le1$ con $\E_\nu a=\ell$, ocupar primero esas capacidades. Las restantes tienen masa $1-\ell$. Aplicar 26.1 a ese residual normalizado con cuota $\gamma$. La ley tiene baricentro $\gamma$ veces la capacidad restante y energía media local a lo sumo $(q-\ell)^3/[3(1-\ell)]$. Las aristas entre los dos perfiles y el campo exterior se evalúan exactamente por el baricentro. El coste es a lo sumo
+\[
+ W+\gamma C_0+\E_\nu\!\left[a\{(1-\gamma)c+\gamma d\}\right],
+ \qquad
+ W=(1-2\gamma)\ell^2/4+\frac{(q-\ell)^3}{3(1-\ell)} .              \tag{2}
+\]
+En efecto, la contribución de $a$ y del cruce con el resto es $(1-2\gamma)E_H(a)+\gamma\E(ad)$. Se usa Mantel ponderado $E_H(a)\le\ell^2/4$ y $\gamma<1/2$. El lema 71.1 se aplica a todas las realizaciones. En consecuencia el conjunto
+\[
+ \left\{(1-\gamma)c+\gamma d < (tq-W-\gamma C_0)/\ell\right\}
+\]
+tiene masa a lo sumo $\ell$. Si contuviera esa cantidad de masa por debajo del precio indicado, se podría elegir $a$ allí y la media de (2) quedaría por debajo de $tq$. La formulación con desigualdad débil de masa conserva validez en las fronteras.
+
+\paragraph{Coordenadas del certificado.}
+Sean $D=x(I+\psi(x))-T$, $Z=jh-T$. La sección 70 da $0\le Z\le D/y$. Parametrizar $Z=\xi D/y$, $0\le\xi\le1$, con cualquier $\xi$ si $D=0$. Definir
+\[
+ s=r+\sigma,\quad \sigma=\frac{Z}{y^2q},\qquad
+ \delta=h/2-t=\frac{(1-\xi)D}{xy^2q},\qquad
+ c_b=C_0-h/2=\frac{P-I-xy/2}{y^2}.
+\]
+Se cumple $\mu=(T+Z)/(xy)$ y $C=(c_b+\delta+(r+\sigma)q)/p$. Para cada sitio usar coordenadas $v=d-q,\ u=c-h/2$, con $g_0=r-q$. Escribir $J$ para el indicador de precio bajo de (2). La frontera de precio es la recta
+\[
+ u=L_0-\frac{\gamma}{1-\gamma}v,\qquad
+ L_0=\frac{-q\delta-\gamma c_b-W-\ell\gamma q}{\ell(1-\gamma)} .
+\]
+Los cuatro observables
+\[
+ F=U(d)-d^2,\qquad M=dc-L(d),\qquad c_b-u,\qquad\ell-J
+\]
+tienen esperanza no negativa. Esto usa respectivamente $\E e=\E d^2$, $\E z=\E(dc)$, la reducción del campo y la selección de precio. Además $\E(v-g_0)=0$. El certificado encuentra para cada par de parámetros $x,\xi$ constantes $B,H,K\ge0$ y $\lambda\in\mathbb R$ que verifican, en todo sitio posible,
+\[
+     F+B M+H(c_b-u)+K(\ell-J)+\lambda(v-g_0)<0 .                   \tag{3}
+\]
+Su promedio contradice las cuatro desigualdades. La guarda de precio procede de una mitad física con la cuota requerida; la separación opera después en dos variables por sitio.
+
+\newpage
+\section{Comprobación de los signos en el continuo}
+La raíz del árbol es $[3/8,43/100]\times[0,1]$ en $x,\xi$. En un intervalo $[a,e]$ para $x$ se acota el cúbico $D$ por los extremos de sus cuatro coeficientes de Bernstein
+\[
+ D(a),\quad D(a)+(e-a)D'(a)/3,\quad
+ D(e)-(e-a)D'(e)/3,\quad D(e).
+\]
+Una cota superior negativa elimina toda la caja. Si se continúa, imponer $D\ge0$ y acotar los parámetros de la sección 72 con intervalos racionales; $xy$ es creciente para $x\le1/2$.
+
+Para cada valor de $J$ y cada signo de $v$, el sitio está en un polígono. Siempre $u\ge q+v-h/2$, $|u|\le1$. En la rama baja $-q\le v\le0$, $u\le h/2$. En la alta $0\le v\le h/2+\delta-q$, $u\le\delta$. Añadir el semiplano de precio correspondiente, permitiendo la igualdad en ambos casos. En una caja se agranda cada semiplano con los extremos de los parámetros que lo hacen menos restrictivo. El signo conocido de $v$ permite escoger el extremo de la pendiente en la recta de precio.
+
+El miembro izquierdo de (3) es $a_0+a_1v+a_2v^2+(Bq-H+Bv)u$, con
+\[
+\begin{aligned}
+a_0&=g_0(q-\lambda)+q\sigma+Bq\delta+Hc_b+K(\ell-J),\\
+a_1^{\rm alto}&=r+\sigma-2q+\lambda+B\delta, &a_2^{\rm alto}&=-1,\\
+a_1^{\rm bajo}&=2kp-2q+\lambda+B(\delta-C), &a_2^{\rm bajo}&=-1-3k/2-Bk .
+\end{aligned}
+\]
+Se mayora $a_0$, se toma para $a_1$ el extremo que corresponde al signo de $v$, y se controla el intervalo de $Bq-H$ con $|u|\le1$. Si el polígono tiene interior, el máximo está también en la frontera por afinidad en $u$. En un segmento de frontera basta evaluar una cuadrática en sus extremos y en su vértice interior si es cóncava. Los segmentos degenerados se incluyen.
+
+\medskip
+\begin{center}\begin{tabular}{lr}
+\toprule
+Nodos del árbol & 14\,201\\
+Hojas excluidas por $D<0$ & 4\\
+Hojas con cuatro multiplicadores racionales & 7\,097\\
+Profundidad máxima & 16\\
+Mayor residuo certificado & $<-10^{-11}$\\
+\bottomrule\end{tabular}\end{center}
+La tabla se reproduce con \nolinkurl{verificar_momentos_de_precio.py} a partir de \nolinkurl{cajas_momentos_precio.jsonl}. Se comprueban ambas mitades de cada bisección, la ausencia de nodos extra y el signo estricto con fracciones. El contraste \nolinkurl{contrastar_momentos_de_precio.py} reconstruye los segmentos por intersección de rectas y comprueba la negatividad subdividiendo los coeficientes de Bernstein. Comparte los intervalos escalares y los multiplicadores. La búsqueda flotante sólo propone esas cuatro constantes por hoja. Con el promedio de (3) queda demostrado el primer enunciado de 69.1.
+
+\newpage
+\section{Un criterio de corte para el umbral original}
+\begin{thm}
+Poner $\tau=1/50$ y
+\[
+       I_*=\frac{9(31-3\sqrt{33})}{4150}.
+\]
+Todo grafo con $i(G,w)\le I_*$ tiene $\beta\le1/50$. En particular, en un contraejemplo estricto \emph{todo} corte debe dejar internamente más de $I_*>597/20000$ de energía. Para aplicar el criterio basta exhibir un corte de ese coste, aunque no se conozca el óptimo.
+\end{thm}
+\begin{proof}
+Suponer $\beta>\tau$ y elegir el corte mínimo. Se cumple $I_*<3/100$. Si $x\le3/8$, el lado grande a fracción $p\le4/5$ cuesta a lo sumo $(4/5)^2 I_*<\tau$. Si $x=1/2$, alguno de los lados cuesta a lo sumo $I_*/2$. En el resto $3/8<x<1/2$ podemos usar $\psi(x)=x(1/2-x)/2$ y $j\le\min(I_*,I_*+\psi(x)-\tau)$.
+
+Afirmamos que $\mu=j/(1-x)^2\le25I_*/9$. Para $x\le2/5$ sigue de $j\le I_*$. Para $x\ge2/5$ tomar la segunda cota para $j$. La derivada de $(I_*-\tau+\psi(x))/(1-x)^2$ tiene el signo de $2(I_*-\tau)+1/4-3x/4$, negativo en ese intervalo. En el punto $x=2/5$ se tiene $\psi(x)=\tau$ y coinciden ambas cotas.
+
+En 70.1, con $k=2/25$ y $r=2\mu$, la diferencia de la rama baja respecto de $r^2$, multiplicada por $25(1+k)$, es
+\[
+                   -83\mu^2+31\mu-2 .
+\]
+La menor raíz es $(31-3\sqrt{33})/166=25I_*/9$. La diferencia por tanto es no positiva. Como ahora \emph{todas} las mitades cuestan estrictamente más que $\tau$, ambas cotas puntuales $e_v<U_0(d_v)$ son estrictas, aun en $d_v=q$. Tomar medias obliga a $(s+r)^2/4>r^2$ y da $jh>\tau$.
+
+Para $x\le2/5$ se tiene $jh\le(2/3)I_*<\tau$. Para $x\ge2/5$, de $jh>\tau$ y la completación se deduciría $\tau<x(I_*+\psi(x))$. Sin embargo $x(3/100+\psi(x))$ decrece en $[2/5,1/2]$, pues su derivada $3/100+x/2-3x^2/2$ ya es negativa en $2/5$ y sigue decreciendo. En ese extremo vale $\tau$. Ambas ramas producen una contradicción.
+\end{proof}
+El criterio utiliza la completación y los perfiles puros. Sus hipótesis y su conclusión están expresadas en el mismo grafo, y admite pesos arbitrarios y órdenes ilimitados. Si la distancia a un grafo bipartito se certifica por un transporte o por una partición regional, puede pagarse con este presupuesto. Por encima de $I_*$ el paso del máximo de la parábola baja a $jh\ge\tau$ requiere información adicional.
+
+\newpage
+\section{Consecuencias, dependencias y casos finitos}
+\begin{cor}
+Si $\beta(G,w)>1/50$, existe un inducido de masa estrictamente superior a $100/149$ que sigue violando $1/50$ al normalizar sus capacidades y en el que todo corte no trivial $U,V$ satisface $E(U,V)>w(U)w(V)/50$ en la nueva escala.
+\end{cor}
+\begin{proof}
+Aplicar 58.1 con $c=\tau=1/50$ y la nueva cota universal $B_0=249/10000$. El cociente $(\tau-c/2)/(B_0-c/2)$ es $100/149$. La prueba de 58.1 subdivide sólo cuando la unión de mitades de los dos lados paga sus dos excesos locales y el cruce. Por ello el precio interior se mide después en ese mismo inducido. No se necesita maximalidad en capacidades.
+\end{proof}
+\paragraph{Qué aportaría una mejora del corte.}
+Si se certificase $i\le1/25+1/40000$ en toda la banda media, la transferencia de 69.1 daría $\beta\le0{,}02401075$ para todos los pesos. En el preprint de Ferudun, \href{https://arxiv.org/abs/2606.28041}{arXiv:2606.28041}, el defecto publicado usa densidades ordenadas y habría que dividirlo por dos. El control FERCTRL del checkpoint documenta entradas ausentes al reproducir el verificador por estados. Esta implicación es condicional. El teorema 69.1 utiliza de bipartización únicamente las cotas de BCL.
+
+\paragraph{Un cierre distinto para el Grötzsch ponderado.}
+En la máscara 15853 del Clebsch ordenar los cinco originales del ciclo como $(10,17,15,24,23)$, sus cinco sombras en el mismo orden como $(12,20,6,0,5)$ y su ápice como $27$. Las máscaras son palabras pares de cinco bits, adyacentes a distancia cuatro. Estas 55 comparaciones recuperan exactamente el Mycielski de $C_5$. Para todo peso en ese modelo, y para toda imagen homomorfa en el sentido $G\to H$, se tiene $\beta\le1/50$. Si la independencia ponderada del original es menor que $2/5$, la cota es estricta. El argumento interior aplica las guardas de 39 y 41 a este soporte. En su frontera hay a lo sumo diez tipos y se aplica 42.1. Los dos árboles completos se comprobaron por coeficientes y por polarización de las cúbicas.
+\begin{center}\begin{tabular}{lrrr}
+\toprule
+Prueba del modelo 15853 & Hojas & Multiplicadores & Refuerzos de igualdad\\
+\midrule
+Filas originales &236&60\,012&13\\
+Con interpolación &202&51\,600&14\\
+\bottomrule\end{tabular}\end{center}
+Los resultados se conservan en \nolinkurl{contraste_modelo_15853.json} y \nolinkurl{contraste_interpolado_15853.json}, con sus árboles y refuerzos. Los dos verificadores usan 286 monomios y 363 puntos de polarización. El censo de orden once conserva un caso pendiente, 71101.
+
+\paragraph{Fuentes y primera brecha.}
+La completación $\psi$ y la reducción pura se localizan en el fichero interno \nolinkurl{chatgpt_CD1_H8_20261025/CD1_PROOF_AND_HANDOFF.md}, SHA-256 \nolinkurl{b1c20562d7e5634dd93acca41e9a5672a4f89b4042ed9489a0dfcbad70310e0a}. R346 usa la optimalidad puntual del corte; las hojas de esta nota se reconstruyen desde sus propios perfiles. Las secciones 22 y 26 del proyecto dan la retirada pura y la ley centrada cúbica. Al pasar a $b=1/50$, el signo del lema 70.1 falla ya en $\mu=1/10$. Sin deducir $jh\ge b$ en el dominio real, la parametrización $Z\ge0$ de la sección 72 pierde su premisa. Las desigualdades físicas de precio y de retirada siguen disponibles con sus cuotas admisibles. Queda por controlar los casos con $jh<b$ o construir otra restitución que pague su déficit. Las hojas de la sección 73 sólo certifican el valor $T=249/10000$. Incluso con $Z\ge0$ en otro umbral, hay que volver a demostrar el signo de (3).
+\end{document}

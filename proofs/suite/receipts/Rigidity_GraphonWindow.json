@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_GraphonWindow",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.837150300038047,
+  "source": "0552bec06d5b99f790a68ffcc14c13e981fe9a47df6c8f8a72990e853af26b79",
+  "olean": "95a277f343684480e3e7da8a046516e131d26d1bc6b0c90923be25c39dd49bb2",
+  "output": "'SparseHalfSuite.Graphon.step_independent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.weighted_independence_window' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

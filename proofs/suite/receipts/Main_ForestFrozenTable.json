@@ -1,0 +1,14 @@
+{
+  "module": "Main_ForestFrozenTable",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.105386200011708,
+  "source": "d286c63a8e4d496296414b85313e22e8f688f27f03d9d421e9a6c32edf2d714e",
+  "olean": "ad02341fca6497546e28fe7a2ab2bf789164995e99598c7bc7acdfdb543d710a",
+  "local_import_sha256": {
+    "Main_ForestFrozenGrid": "eeca489ba3cc443735327232aec32f4001e68f99f2e051287f08ab7583b6a6fa",
+    "Main_ForestJointCorRow": "b9af7e2a9676ec11a3b394f8095c11092515f405671538f9c53f9d2a1de46b10"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.frozen_row_terminal' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.frozen_table_terminal' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

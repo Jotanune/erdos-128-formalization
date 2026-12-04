@@ -1,0 +1,10 @@
+{
+  "module": "Main_CompletionDraw",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 19.157560999970883,
+  "source": "96094bd81822a08eed8b6608795249d3801ddc2719e3785c5e5f325463f0c83e",
+  "olean": "70f5eb7490d13dc46bd895f4dc2a54731a78c9aabc8aa1e30650eeacd8bb284f",
+  "output": "'SparseHalfSuite.Completion.price_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Completion.half_purchase' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Completion.abundant_draw' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Completion.scarce_draw' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

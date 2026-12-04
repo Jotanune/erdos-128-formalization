@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_ArcEmbedding",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.096239799982868,
+  "source": "ac06970c535519b988bd8bd6db629256e9f8e0a0f0133cb020ff860330c2c991",
+  "olean": "0933ca9a06c45946d022686bda78eaec6e0b4e7e7b8952e05cca55b1cdff2e58",
+  "output": "'SparseHalfSuite.PentagonGluing.push_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonGluing.reindex_centered' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonGluing.law_implies_beta' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonGluing.normalize_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

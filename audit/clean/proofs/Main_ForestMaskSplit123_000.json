@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "673be8ac8e93a11408dad0a0fc2615c562f2c0143bc0406e5a6a838c4f2b0e10",
+  "olean": "ff44a37c5417687bfde77664207f13349d41cecb2ba395da5a556dd9ec986181",
+  "threads": 1,
+  "seconds": 22.44798969999829,
+  "output": "'SparseHalfSuite.Cuts.Archive.Historical.MaskSplit123_000.checked' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

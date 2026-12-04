@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_SampleIndependence",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.701841000001878,
+  "source": "6e59eb51d46eedae1479721ced8798e4e54fb519bda5f111fcaf07074d6d3116",
+  "olean": "3f94c7c5894c7468440d86a4ff17e08310471d7b5e95bbfded128c8b8df04149",
+  "output": "'SparseHalfSuite.Graphon.label_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.label_probability' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.label_independence' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.sample_alpha_radius' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

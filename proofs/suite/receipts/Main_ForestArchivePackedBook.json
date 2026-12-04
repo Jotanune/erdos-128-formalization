@@ -1,0 +1,14 @@
+{
+  "module": "Main_ForestArchivePackedBook",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.9226000000489876,
+  "source": "250dd2b4b85572ee8c9a75ee7010dab799c932f4f9c88a315209f11808c19dbe",
+  "olean": "7931fef62a37de8d752e3df7c70cef0604d18d25e60f1c3fbbedb7a479e42ddb",
+  "local_import_sha256": {
+    "Main_ForestArchiveFamilyTail": "d7f06c2c8e9e3cf990ed500df104984090b58a3861f5e1227a32e1aec337440f",
+    "Main_ForestJointDecode": "a068f50b723ab0a557c76ac39c75ebf05056457a097bc997d60ae583c11547a7"
+  },
+  "output": "'SparseHalfSuite.Cuts.Archive.ordinaryBook' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.Archive.oneJoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

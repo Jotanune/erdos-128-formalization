@@ -1,0 +1,13 @@
+{
+  "module": "Main_RepairedShoreReal",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.271380299993325,
+  "source": "28e0d2529e06ee2d493bed6dedf8330fc967cc92f9df28121511a3b9951bcff7",
+  "olean": "6909343510e875f485facf71f554f48ac85a402cfbe9cddcdef718633bf7161b",
+  "local_import_sha256": {
+    "Main_RepairedShorePrices": "b7b4e7884d0c1b2d54241158c0041c289593cdb0495f4646c128317d57e7e405"
+  },
+  "output": "'SparseHalfSuite.RepairedPhysical.cast_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.real_components' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelRowPurchase",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.655416499997955,
+  "source": "ba97071d91476e0ce79f83ea8a449fd1e4202f69d08351e5a73d10e61473f41d",
+  "olean": "c860a38e2cef8d7fb9f1c85e047db2cf6b6b151a6f2689740860102211b2733c",
+  "output": "'SparseHalfSuite.Graphon.three_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.row_purchase' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

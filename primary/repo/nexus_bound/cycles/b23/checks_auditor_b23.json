@@ -1,0 +1,44 @@
+{
+  "exterior_receipts": {
+    "b03": "journal:proof:certify:23c9bb5fb9818c91d7a2fc6377eaba2986fca9f103b16f1c2baa0d2404201256",
+    "b05": "journal:proof:certify:bbda7dbf5b61f872b49f50056b9e0ae8a05e07294faa596436b33546bc8ce76a",
+    "b07": "journal:proof:certify:5f3d2253b4941b033217f93aaffd0ee86ca3af3bda46f356e6f5f07155db0fdb",
+    "b08": "journal:proof:certify:05b5117e3e381932e52135315efb1b7e622ba90634fe3fea830e07035e687e8b",
+    "b09": "journal:proof:certify:edabcaa0dd727fbb431b1e50d6ec333ef0c830e7de5feeb63eeff4b332f3db8c"
+  },
+  "arithmetic": {
+    "section_cost": "77/5000",
+    "max_restore_quota": "49/2000",
+    "L04_at_degree_cap": "152779/6250000",
+    "regional_bound": "122031/5000000",
+    "margin": "219/5000000",
+    "subguard_bound": "3999/200000"
+  },
+  "dominance": {
+    "applicable_predecessor": [
+      "b23-archived-baseline"
+    ],
+    "not_entailed": [
+      "b09-oblique-exterior",
+      "b08-central-density-tail",
+      "b07-right-interior-exterior",
+      "b05-mass-exterior",
+      "b03-low-cut-exterior",
+      "L04-large-independent-set"
+    ],
+    "archived_baseline_gain": "469/5000000",
+    "incumbent": "49/2000 - 2^-7000000",
+    "target_below_incumbent": true,
+    "b09_disjoint_numerical_difference": "31/800000"
+  },
+  "controls": {
+    "scalar_centre": "pointwise guard checks only; graph realization not verified",
+    "physical_control": {
+      "wedge": false,
+      "minimum_cut_energy": 0,
+      "kernel_geodesic": 6,
+      "restore_fraction": "7/36",
+      "half_cost": "33761/324000000"
+    }
+  }
+}

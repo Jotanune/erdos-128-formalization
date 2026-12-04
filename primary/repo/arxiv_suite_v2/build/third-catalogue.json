@@ -1,0 +1,32 @@
+{
+  "graphs": 12,
+  "three_colourable": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+  ],
+  "support_cases": 256,
+  "feasible": 23,
+  "excluded": 233,
+  "representatives": [
+    0,
+    5,
+    9,
+    13,
+    27,
+    45,
+    54
+  ],
+  "primaries": {
+    "imports/meringer-12-4-4.asc": "e74dbadd21cddf15bf28e7a2712adaa47cfc7d5ff7039c4f881d70ae7374f93d",
+    "boundary_kernel_colours_r15_result.json": "f8bb2cbfeae7470f6eceb5478107626cba3ba365c828c3fd4e39e11caebcd013",
+    "counterexample-r13-h11-support-certificates.json": "87a6f0d95841fbb27f06fe795e7ad5a7dee24e704f21dd6656489d0428c3357e",
+    "h11_support_orbits_r13_result.json": "4b2200196950bf15591ca0def19218ce94aecf903ddad84df4af1329dbe5b037"
+  }
+}

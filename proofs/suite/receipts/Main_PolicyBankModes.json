@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyBankModes",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.810432500031311,
+  "source": "a7df3b3f66d30db067766b81a195b88f8673ad6566c98e9c514b16008825bfbd",
+  "olean": "8bcec38f076e3eb3aaf22457a68b71dca424ffee9dcb4b22b1bd42273f16ca74",
+  "output": "'SparseHalfSuite.ReplayBounds.stored_source' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ReplayBounds.physical_bank_mode' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

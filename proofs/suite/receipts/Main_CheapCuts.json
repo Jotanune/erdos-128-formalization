@@ -1,0 +1,10 @@
+{
+  "module": "Main_CheapCuts",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 19.917087999987416,
+  "source": "5c790c21ea29601fc18cf552003141a973a81c330e35fd25debf5c2c68e8d026",
+  "olean": "dd824c49c702fe6d05ee2983402b11926e95330f8e8b3a9eb0f99e353da77d8d",
+  "output": "'SparseHalfSuite.Cuts.cut_lottery' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.cheap_smaller' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.cheap_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_QuotaExtreme",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.150246300036088,
+  "source": "84d8af9191684801cef98fdfc53730b3342443dcf3091e950e6491e7d3152b92",
+  "olean": "12748530dc4a0a756650a48aca36cc66a02bd4d8a40e2edd034a436f01707bf9",
+  "output": "'SparseHalfSuite.quota_move' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.quota_extreme' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

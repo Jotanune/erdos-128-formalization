@@ -1,0 +1,13 @@
+{
+  "module": "Main_ForestArchivedDegreeTerminal",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.357394899998326,
+  "source": "0784432512b97cdf77033a7d660211f04fab6bc536e69bfc931044fd1cdf1a57",
+  "olean": "9b82f1a44a78ef4ec472f20fe2e45bba395513cabdc590929199cc5f79a4d707",
+  "local_import_sha256": {
+    "Main_ForestArchivedDegreeGrid": "c63e5d67aca376407bf4d490d0a955956df58e88619537d1daae7e175d90a956"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.archived_terminal_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

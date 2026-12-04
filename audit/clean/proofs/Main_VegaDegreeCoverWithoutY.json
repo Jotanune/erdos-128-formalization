@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "19cc7f657fe17b0939bfcae318fd639d8a940603084eac63f11bd413610f2a86",
+  "olean": "615c6f13442ca7baf646b0f4875af0ef12af6fa2451c20be9a855f7790123e8c",
+  "threads": 1,
+  "seconds": 8.394200394999643,
+  "output": "'_private.Main_VegaDegreeCoverWithoutY.0.SparseHalfSuite.VegaDegree.WithoutY.face1' depends on axioms: [propext]\n'_private.Main_VegaDegreeCoverWithoutY.0.SparseHalfSuite.VegaDegree.WithoutY.face2' depends on axioms: [propext]\n'_private.Main_VegaDegreeCoverWithoutY.0.SparseHalfSuite.VegaDegree.WithoutY.terminal' depends on axioms: [propext]\n'SparseHalfSuite.VegaDegree.WithoutY.all_degree_weights' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ThreeColourLevels",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.973709999991115,
+  "source": "bfaf8015c73ff85ffa4dbac2b67f90ccd66d1bd7d3c244ed6c34810b51ad695c",
+  "olean": "f294c2215355334514bd3633b8085195a3c8e6d0b26c3d94321332b155bbf74b",
+  "output": "'SparseHalfSuite.Graphon.ColourWalk.cyclic_or_equal' depends on axioms: [propext]\n'SparseHalfSuite.Graphon.ColourWalk.ordered_edge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.ColourWalk.monochrome_level' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.ColourWalk.earlier_level' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.ColourWalk.level_colour' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

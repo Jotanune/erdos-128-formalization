@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestPricedTable",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.735974500013981,
+  "source": "d35d1fffa8d63be2781284347618607d41c2e25e85bb37c5930ffddc88083e4b",
+  "olean": "e972c7ca2a90f9305b80953fe3b5308b549758142856d4b4a8a900324069c7be",
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.priced_ordinary_grid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.priced_smooth_grid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.priced_check_eq' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.priced_table_eq' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

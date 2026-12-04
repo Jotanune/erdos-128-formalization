@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "deb26c754ad6e301fd48f66bb1dfef2a7f722445fcb2e9bf3934f19f6a12c4a1",
+  "olean": "51ae58b62bffe85600a115610d8f1f759a2d723596ce4321ed7ebd322dcef0b2",
+  "threads": 1,
+  "seconds": 2.606103845999314,
+  "output": "R4_SphereContinuity.lean:12:0: warning: automatically included section variable(s) unused in theorem 'R4Sphere.valueAtMin':\n  [DecidableEq \u03b9]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq \u03b9] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\n'R4Sphere.sphereValue_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]\n'R4Sphere.bclnv_spherical_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'R4Sphere.ccz_spherical_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

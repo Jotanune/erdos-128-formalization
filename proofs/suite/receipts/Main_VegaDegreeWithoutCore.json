@@ -1,0 +1,13 @@
+{
+  "module": "Main_VegaDegreeWithoutCore",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 44.05078609997872,
+  "source": "f5b21cf23ea7d30e9a40e9f300613d8f5b854a757aa7004d72ea64d15bba64ab",
+  "olean": "9baa741cd29758719562ebd864156a61eff24f7795dff87b772393e3404e708d",
+  "local_import_sha256": {
+    "Main_VegaDegreeInteger": "264cf9c24132facfabea6fb1ab08dca9db238d676072691fc3215411c318c670"
+  },
+  "output": "'SparseHalfSuite.VegaDegree.WithoutCore.all_polar_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.VegaDegree.WithoutCore.physical_halves' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

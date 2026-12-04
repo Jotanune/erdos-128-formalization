@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestArithmeticTaylorDefinitions",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.55909110000357,
+  "source": "8757e8d8f18e1cd48cbef2d9e3e8218938beeb3e9f93011e5c5d3fe434e1c19e",
+  "olean": "6f87fcd06f9b0579d973f305e852f452a190f4c85fa4bc7967dc70ba17fe2ad9",
+  "output": "'SparseHalfSuite.ForestArithmetic.trackedCenter_contains' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.centerValueBox_contains' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.trackedCenter_nil' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.coordinateLine_self' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.trackedCenter_cons' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.coordinateDeviation_contains' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.taylorDeviation_nil' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.taylorDeviation_cons' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

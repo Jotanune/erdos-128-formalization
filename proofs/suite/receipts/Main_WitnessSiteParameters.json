@@ -1,0 +1,13 @@
+{
+  "module": "Main_WitnessSiteParameters",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.791282400023192,
+  "source": "6020046fc5811ac3545a941d980ab2b08b771969ed5438c72b53dd9496ae2661",
+  "olean": "6913db79eaf97f680fd8e59d06e016cf861035d6c7566ae3e22dc732751c0aa4",
+  "local_import_sha256": {
+    "Main_ForestArithmeticIntervals": "fec52c57fb052b225d18855e6a90e62f96d336e2e8e3ac90d05d86908b430d76"
+  },
+  "output": "'SparseHalfSuite.OneSite.params' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.OneSite.cellFor' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

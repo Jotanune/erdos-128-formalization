@@ -1,0 +1,191 @@
+{
+  "official_extractor": "43a69a80991aa854daaec1fc7dee200fee6e1687f0698641b65e862a40f7b73c",
+  "priced_manifest": "f734608e4877c69c8881cebe81e269cf57b44e07d664fdfbc854be5048be6af7",
+  "exports": [
+    "initialize_DirectForestIR",
+    "l_SparseHalfSuite_Cuts_DirectPanels_Correlated_clipTable",
+    "l_SparseHalfSuite_Cuts_DirectPanels_Correlated_clipTable___boxed",
+    "l_SparseHalfSuite_Cuts_DirectPanels_Correlated_finalTable",
+    "l_SparseHalfSuite_Cuts_DirectPanels_Correlated_finalTable___boxed"
+  ],
+  "targets": [
+    "SparseHalfSuite.Cuts.DirectPanels.Correlated.finalTable",
+    "SparseHalfSuite.Cuts.DirectPanels.Correlated.clipTable"
+  ],
+  "owner": {
+    "Main_ForestDirectDecode": {
+      "source": "1dbfdac4e1c1c02d975199ccf713743e066d1eb1fd4478761b470a4125318f1e",
+      "olean": "c0e0b9a937fe4815f36cf8ce2376edf84b61ddbf50a795a91f2c863ce08ef9aa"
+    },
+    "Main_ForestDirectCorCache": {
+      "source": "23f6df78983f2d4483a5170d3a62b4b069179a34318475c182691cc9adec17b3",
+      "olean": "69b3034736d8e3803b06f14d800fcd3a260dee18a28e9ad8d8f2a1a544173705"
+    },
+    "Main_ForestDirectCorTape": {
+      "source": "cfc3903e4d68cc65da7b086d941bfa31ac8cb60b68540eb9266ff22dc3b2432b",
+      "olean": "f4d3bde8fb2013fcc00553b88abe183cb22c119b0242a3bfef34165db1b35a86"
+    },
+    "Main_ForestThresholdBand": {
+      "source": "9dd9ac463a7c1ada73f39cf4ed7c69221f8e22fc60b85033d07aa6d9561ef113",
+      "olean": "425c51750125fc3612fe0e77698a9a4ec928ae504f21ef18b516c68b8e1ac34e"
+    },
+    "Main_ForestOuterTable": {
+      "source": "34a0eefeba69b36e317ff0cccd4f764c582e590b613b8ad5d819531f2b34d342",
+      "olean": "7f9c93b2b4cf42cdfb5a3fb66cde382ccabf44251430ccd565ea22eadf391a76"
+    },
+    "Mathlib.Algebra.Order.Ring.Unbundled.Rat": {
+      "source": "104c9154528b92ae52f83d136a48efe6f51c86785ae4581d43d948ee34e654da",
+      "olean": "dca713ddf5307c730e1e47547e079908b91c70ded51b2930d7a4f2f643e6467d"
+    },
+    "Mathlib.Order.Lattice": {
+      "source": "59257078248c7424aeaeb6797d38d588b4a681231057f7d30d0c2d89c2a4a329",
+      "olean": "5b79bebf5691a32ef8e855fc93bb9e0d27ac7d029e9681f9390c6900ac9cad42"
+    },
+    "Main_ForestNeighbourGeometry": {
+      "source": "b90cf6c3f14e08f92f7c5c8f170ffa7e76607f3d23185df51200bb0e0a31f5b2",
+      "olean": "4b387a762212f7989f57e3e101e31a925b4327e873654f4f77beece964f81624"
+    },
+    "Mathlib.Data.Fin.VecNotation": {
+      "source": "6a185df681deee9cb79fe20478ba06c6edf1d513562b2e70bd998f85d7f0e838",
+      "olean": "0afb2365f54975ba8110ddf2abcc55f7eba9b38c93fdb2866558c32ebecd259f"
+    },
+    "Main_ForestArithmeticJet": {
+      "source": "c69d0a2f210acda269366dff019e2ca7aae2add4d4d9ce51527076efdf8a3c48",
+      "olean": "28459278cadf36ca1b0644640d5ee9735c6e937c43dab525eafa66bfe0a5a678"
+    },
+    "Main_ForestArithmeticIntervals": {
+      "source": "5d8213a0478fce1c6c4c4ea355d44d5c1fccbb18c1bf454d4cb11d2dd3f40a7d",
+      "olean": "fec52c57fb052b225d18855e6a90e62f96d336e2e8e3ac90d05d86908b430d76"
+    },
+    "Main_ForestArithmeticCentered": {
+      "source": "348009133725af481eb7037d535301b1061efc60d58d361aef182ae87b5b0746",
+      "olean": "b3ff332f99d0caca804459ea7b5c4bb7794bc1c24383f747ca464cc8cb1a5318"
+    },
+    "Main_ForestArithmeticTaylorDefinitions": {
+      "source": "8757e8d8f18e1cd48cbef2d9e3e8218938beeb3e9f93011e5c5d3fe434e1c19e",
+      "olean": "6f87fcd06f9b0579d973f305e852f452a190f4c85fa4bc7967dc70ba17fe2ad9"
+    },
+    "Main_ForestArithmeticForwardJet": {
+      "source": "4b1f29e8292176ca85280f83ac4870a3fa58c2d120c37a9f0bfdade0522be8b9",
+      "olean": "1c225bf4d4430a4b866f34519a769f16f5fb5c667cc2bc90faea48f591ab7b81"
+    },
+    "Main_ForestArithmeticExpressions": {
+      "source": "3039af216f80725fea8cca46eafd9db7d6f2b72223910ee82a2edd129247b23b",
+      "olean": "9afe6bbcb6c1e5db800e04400ba443f0053775dc35566e3ffebe524376f14c24"
+    },
+    "Main_ForestNeighbourDomain": {
+      "source": "3e74519f1b16af51d34f05a832ca0e72d70ba656d295ec45f5ca8fa0c323974d",
+      "olean": "9f0ac6b239f57697c83587e2ba1825516d8b976940d93a19fac68323bd137256"
+    },
+    "Main_ForestDirectCorEmpty": {
+      "source": "0bd1b829fd28662f8b376503ebc054f4dd841ccac9fe29d98691257bed9627ce",
+      "olean": "2241ec517e1eb351baa3500ee5095ba2fc04797cb2352f8b49778807c9a4f2aa"
+    },
+    "Main_ForestDirectCorFast": {
+      "source": "d36f3daeac0210a5fa83bc7c4e2e7c7b6b8bcdaca3821f5c852e5a8a7773efdc",
+      "olean": "9ef9630fa42eba9192970192d6c91f063380b5eaace185b5d36146096edc2d6e"
+    },
+    "Main_ForestDirectFormulas": {
+      "source": "dd4fb1c2ed215d321f8602717216c72362c2b6e13ee30431f1f70371d2b619dd",
+      "olean": "8874cc8ffda1b1db94c70f222775281306df362b560220f71e7ed384e26ad584"
+    },
+    "Main_ForestDirectCorRange": {
+      "source": "c4d0a5f6d97c4bd9d86339b281a42cec4d31902c5c0570a2b53e676f08e1bfaf",
+      "olean": "69c96727fd616dab39d32fb7613ff1a39e260f7c53fd7cd4047216dc2b52afe5"
+    },
+    "Main_ForestDirectInputs": {
+      "source": "e3443ba408a6e15886e816ef4e67fc8b0abd6b1724f0e9aa54dba9c9dc172700",
+      "olean": "c2a115f8297569011f650eca3d04a36b489c754599c26d2ba589d61adf11be95"
+    },
+    "Main_ForestNeighbourThreshold": {
+      "source": "cdda3e19c82fd1418407dc37d921c667ef99b157f5da482b589a575641ca3d7e",
+      "olean": "2c68d0b74760a62de2541b75c2d42b689ad9d359bef9f5233f24d0c9ab55f52c"
+    },
+    "Main_ForestDirectCorMoments": {
+      "source": "9cee22ac03c1b707ae20ea044277e6a3070c1600b145fcae9ef23ea73565aab5",
+      "olean": "44ceae3751db720ff094484fa486133717010fa155b95424313ca662d75620f1"
+    },
+    "Main_ForestRationalPanel": {
+      "source": "bcecc4c930690070f69b2b9960f88fb485145095031841da53109d0049a92c3a",
+      "olean": "e24b3c296a92250103ded4a8feab45f06735516954b0621e866269c2c1bb43d0"
+    },
+    "Main_ForestPanelParameters": {
+      "source": "0e8c257f5b317ce4ad913c3d3b066b013e8627c5a5f00c66c4ed4d1431adc4b0",
+      "olean": "79a5a835b8fb146db28ec6c3f2c704c08a70623775b32f49f2544750784e7640"
+    },
+    "Main_ForestDirectCorComplete": {
+      "source": "26beaaba3dab3e0f221398055778d1fb48ef3567e248a7df2e678881b812059a",
+      "olean": "cda83f3620c0b271a2432898bbb81d32eea1beec4827496301859ded6bfd624a"
+    },
+    "Main_ForestDirectCeilings": {
+      "source": "6248b9699b311a77c3ec6e4943981efaebed702c83982774a4694df52acd68c8",
+      "olean": "73865130e57c2715bf1079b8b5c336613ea9305cf4f32e363c7bf9452692667a"
+    },
+    "Main_ForestDirectCorTreeDecode": {
+      "source": "61c05541992a80439a7fef3176dc16aa27e2a8fb6aec5aaf62669d3fc99b5952",
+      "olean": "d644742342cd5b25b1397a24b7b09993e3d5d3ea35e2e1a665e0f65a9e7a6ae5"
+    },
+    "Main_ForestNeighbourExpressions": {
+      "source": "106585fdf93c1835a901e2d3eddc10aa135d972e599e403d179dc2fd930b7a8f",
+      "olean": "6dda686419cde397319a2eeca6c0c6ddc8b6077398e077e80af2fdb37f51da71"
+    },
+    "Main_ForestNeighbourBandCheck": {
+      "source": "3dbec83efc9cbf6fa16f72d7e8319fdd42bfe13cf733c6e116a2828ef718db5b",
+      "olean": "942dc0805b6ab4b64d7f54c24627967dfd418fab342109e0c0f961e3438f2dc4"
+    },
+    "Main_ForestDirectCorTree": {
+      "source": "ab489d77742163519aaf8a3056bcd73b8c07db6caf5ae1d8d6a00a501b747104",
+      "olean": "f4ba8dc3f2171c7a4013256dffc8b90368a99b7ac27b48556bca9591aaa4ae2c"
+    },
+    "Main_ForestDirectWitness": {
+      "source": "63269953762c336c69250960b6a672d6fb86a6098b2139ea6df4f2d59e52858f",
+      "olean": "39362846cab1aeffdddbd080a5375caf75f5d7c1a8a2eac0aa4404dd3095a068"
+    },
+    "Main_ForestDirectPanelFit": {
+      "source": "182e843505be21a7d961afdca9d881ef6fa10bb7be124aec21565c1d57f1c485",
+      "olean": "383f62dd3f04e9c28890e546493f4e2d3afae8d03ec9e28511aafd4dc4e32cc9"
+    },
+    "Main_ForestDirectTerminal": {
+      "source": "bb908f6ce3b37e3bd75957234ed7a701a1a54e8d38ef0bf2d820eec9c878e920",
+      "olean": "7b6ec807da3748a07bba997e797a90f5296c148144025d1f87ea33b98647c1bf"
+    },
+    "Main_ForestDirectRows": {
+      "source": "33f8132b42037b925ba9b3b89c434e5295ba5f54df4bd28760de587f8c659784",
+      "olean": "728d8a69ffb989e00d670b6162a6dc0cd092021d0b30edac732fe5e930b4e5b9"
+    },
+    "Main_ForestDirectCorDensity": {
+      "source": "92bcde8d9fab2b86506370d6324f9e47ee14a24fe94e1f7b9b759ecdd580c2be",
+      "olean": "6e463ce92227e0be8b3ec32940b857c9a85110a11e7f2c7f75f0c938604f7ad7"
+    },
+    "Main_ForestDirectSplit": {
+      "source": "e26d46bb99df2b2b231b68074d1e761628c1020c70f7e980d7fc9774277bc3f6",
+      "olean": "34b48c59767dbe91eddc9d4dcb902781f252c580308951d53173fdaf50cad68f"
+    }
+  },
+  "compiler": "cbf5fd536e142ef1beaccf33f788fd8a7f3f29fb214e75c11319a8d8677b4b2b",
+  "linker": [
+    "gcc",
+    "-O2",
+    "-DNDEBUG",
+    "-fPIC",
+    "-shared",
+    "-I../joint-native/include",
+    "DirectForestIR.c",
+    "-L../joint-native",
+    "-lArchiveRat",
+    "-L../../../nexus_bound/.toolchains/lean-4.21.0-linux/lib/lean",
+    "-Wl,--version-script=direct_exports.map",
+    "-Wl,-z,defs",
+    "-lleanshared",
+    "-o",
+    "libDirectForestIR.so"
+  ],
+  "files": {
+    "DirectExtract.lean": "688e04373170e1b86b1ae774fba8ec4a95bd851c6aaa8b41c04478607e7765f4",
+    "DirectForestIR.c": "ba441f70a9bbb3cec56124ffb3fcd3cd13312231a77c205fe726ee0242963b94",
+    "DirectForestIR.symbols": "ebdcbd97897c79a35edfff615f00985215bd65f9b64cf565ee0a29024a72211f",
+    "direct_exports.map": "0c661fa1e53d003e0ced662c69977103582c89d3f15003fd0f9f95dc6db53e7c",
+    "libDirectForestIR.so": "c611740046955808dcb69320f2e6b470022b66596d0f57289ef79d214a3c3c61",
+    "extract-direct.log.json": "d0b1e79184190f570441fb8f6f0a7ca21e2982e5aa3cc382428682723d69be1d"
+  }
+}

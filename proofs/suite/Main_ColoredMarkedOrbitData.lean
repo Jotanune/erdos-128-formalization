@@ -1,0 +1,6 @@
+import Main_ColoredMarkedOrbit
+namespace SparseHalfSuite.ColoredCuts.FlagEncoder
+def markedAtlas : MarkAtlas := ⟨[(1,some (.buy false false 0)),(2,some (.buy false false 1)),(3,some (.buy false false 2)),(4,some (.buy false true 0)),(5,some (.buy false true 1)),(6,some (.buy false true 2)),(7,some (.buy true false 0)),(8,some (.buy true false 1)),(9,some (.buy true false 2)),(10,some (.buy true true 0)),(11,some (.buy true true 1)),(12,some (.buy true true 2)),(13,none),(14,some (.regime true)),(15,some (.saturated false)),(16,some (.saturated true)),(17,some (.threshold false true false)),(18,some (.threshold false true true)),(19,some (.threshold false false false)),(20,some (.threshold false false true)),(21,some (.threshold true true false)),(22,some (.threshold true true true)),(23,some (.threshold true false false)),(24,some (.threshold true false true))],#[14400000,8,4,8,8,4,8,8,4,8,8,4,8,2400000,2400000,16,48,60000,60000,60000,60000,60000,60000,60000,60000]⟩
+theorem marked_dimensions : markedAtlas.rows.length=24 ∧ markedAtlas.factors.size=25 := by decide +kernel
+end SparseHalfSuite.ColoredCuts.FlagEncoder
+#print axioms SparseHalfSuite.ColoredCuts.FlagEncoder.marked_dimensions

@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "f5cda48c7c2516c4f7d630f5f40fa0d51b0b30727b6c5ec4f58f2c331e558176",
+  "olean": "7f09d683fc399e3e7b2a80ddcafb47059d86c453cee4157aab54aff708374a64",
+  "threads": 1,
+  "seconds": 1.8655930109998735,
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.flag_some' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.GramSlot.flag_event' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.GramSlot.expectation_port' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.GramSlot.event_swap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.GramSlot.moment_symmetric' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestThresholdBand",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.879302699991968,
+  "source": "9dd9ac463a7c1ada73f39cf4ed7c69221f8e22fc60b85033d07aa6d9561ef113",
+  "olean": "425c51750125fc3612fe0e77698a9a4ec928ae504f21ef18b516c68b8e1ac34e",
+  "output": "'SparseHalfSuite.Cuts.shifted_in_band' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.interval_shore_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

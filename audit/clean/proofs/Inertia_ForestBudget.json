@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "2a9c1914eae6ad16be4269a9e24dd56021681d67cfc8f2d63abbe1bbac1f934c",
+  "olean": "0f9a481e7a82b7a8294addc06e77cba22e378011358468474cad76f6c2cef813",
+  "threads": 1,
+  "seconds": 2.8089650010006153,
+  "output": "'SparseHalfSuite.PentagonForest.debit_exclusive' does not depend on any axioms\n'SparseHalfSuite.PentagonForest.child_allowance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonForest.forest_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

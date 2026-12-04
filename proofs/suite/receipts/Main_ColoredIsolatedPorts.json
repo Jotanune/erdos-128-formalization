@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredIsolatedPorts",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 16.88194970000768,
+  "source": "5806aae9dd6efa6878b6e27429a7534fbf1a5d7955fa318b606086d513343e46",
+  "olean": "e4ba14a4ccc476dccca7b3f24c5e2d3d989a3ea173e493e8cf3c19c679f77f45",
+  "local_import_sha256": {
+    "Main_ColoredPrimaryAssignment": "505dfddd0951c934fcbe53dbea7211bbdb1b4ca34c9bbbbc78c3597daee583a3"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.selected_none' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.selected_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.bases_off' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.geos_off' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.simples_off' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.scalar_owner' depends on axioms: [propext, Lean.ofReduceBool]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.ordinary_parts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.constant_port' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.simple_port' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

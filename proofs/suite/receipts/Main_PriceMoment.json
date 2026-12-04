@@ -1,0 +1,10 @@
+{
+  "module": "Main_PriceMoment",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.812737100000959,
+  "source": "6a7fa28302157525761491e2225a1cd722bf1115f93d56fb04fb2e1ff920f4e0",
+  "olean": "32f3d00bcf35192d7c6d86373d81ab4b403cf303b0c6970a9215461f5211a2b9",
+  "output": "'SparseHalfSuite.Cuts.priced_tail' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.tail_average' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

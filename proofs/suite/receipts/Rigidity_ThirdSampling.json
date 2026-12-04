@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ThirdSampling",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 16.45990509999683,
+  "source": "918101f02277f42c421bf764dadea2737638b3ed6ad80a6028b015ab0322badb",
+  "olean": "eabf369bf2158a31f9d56cc8a83f28c1376a69d12b86375effc44a3062e110de",
+  "output": "'SparseHalfSuite.Graphon.regular_third_graphon' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.Graphon.unrestricted_third_window' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

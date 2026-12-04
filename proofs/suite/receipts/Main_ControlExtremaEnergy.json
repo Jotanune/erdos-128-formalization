@@ -1,0 +1,13 @@
+{
+  "module": "Main_ControlExtremaEnergy",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.571507500018924,
+  "source": "b015f8bef1486f3ca37f5831dd27b020303a79f0e29cafc0f4167e6b4d330c05",
+  "olean": "34ba86c7d9a493e568e003f3ce3106989566aafaaeac384d0736975ef7090967",
+  "local_import_sha256": {
+    "Main_ControlExtremaSearch": "967f3f9392b436098b06a9e29675bd8bf93ac327bffe1d240ae3a9cc9043472d"
+  },
+  "output": "'SparseHalfSuite.ControlExtrema.pairs_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlExtrema.outside_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlExtrema.lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlExtrema.linear_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlExtrema.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlExtrema.pairs_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlExtrema.total_all' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

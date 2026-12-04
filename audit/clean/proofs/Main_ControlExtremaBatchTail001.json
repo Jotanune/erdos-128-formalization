@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "f3376a81cb7bfb31895cd37423e0dcb5ba26daace488e2945081d9c4798c294d",
+  "olean": "5a44a5e1373fc47eb5560a05c4eab95339d3f92fa6be45a852da0fb2addafc84",
+  "threads": 1,
+  "seconds": 6.953975215001265,
+  "output": "'SparseHalfSuite.ControlExtrema.Last1.checked' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

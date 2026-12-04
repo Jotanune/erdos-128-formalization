@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_ForestDraw",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.437149400007911,
+  "source": "5abd4b227146f39f4d64a94c66d4e2bd90f249b46c620824ec7e9b556f7229a5",
+  "olean": "15ba06442d722c749da822f36591b6f335364e477e2e0e08fa87cdb22a0240c5",
+  "output": "'SparseHalfSuite.PentagonForest.draw_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonForest.draw_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonForest.per_child' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

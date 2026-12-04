@@ -1,0 +1,14 @@
+{
+  "module": "Main_ForestMaskCommon004_002",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.643901099974755,
+  "source": "2c29f6afdc52420ee32ddf60bc69837b6c390ea5ee3ff7d05a0464e665d91911",
+  "olean": "8c83efb7e5abd64d1cb00da93ef056c3d9bf2a6ae02aec085f57b26d351fc3b0",
+  "local_import_sha256": {
+    "Main_ForestArchiveBitCohort": "306bf3c5dd49912375d48ed04240bc81ee49378fe8c2d54576b7d849a37b1f02",
+    "Main_ForestArchiveUpperCommon004_002": "7b1f6b8ab71483db93d56ee45639a5cce73caa3eee70db87b0918faad9a93e87"
+  },
+  "output": "'SparseHalfSuite.Cuts.Archive.Historical.MaskCommon004_002.checked' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

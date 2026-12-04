@@ -1,0 +1,13 @@
+{
+  "module": "Main_ControlExtremaBatchSelect",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.308486800000537,
+  "source": "0b641c5a5c0f0a2bc1c7730a30343d0be5d24bdddf0c80e3cf6a227e9f1117b2",
+  "olean": "5f394dfa633507c509b670b1f4f6840104a8283ae3e41cbbe21d3e7869d44acf",
+  "local_import_sha256": {
+    "Main_ControlExtremaBatchData": "30e85829c6c538ae578a9748fb183607be5704ca671af55aa23ff54f41ff4e0b"
+  },
+  "output": "'SparseHalfSuite.ControlExtrema.group_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlExtrema.pivot_group_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

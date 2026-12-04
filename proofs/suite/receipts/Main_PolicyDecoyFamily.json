@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyDecoyFamily",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.108225299976766,
+  "source": "6f495565cec8073b9734fdf4930c623375d61ef786d73087bda3a90dd90ccf5f",
+  "olean": "457a274820098195ba1d16ca2ad4f17419a424350bb45562f850e985a5d2bd68",
+  "output": "'SparseHalfSuite.ReplayBounds.detached_masses' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.separated_terminal_costs' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "Main_ColoredFrozenContext",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 5.204968500009272,
+  "source": "d352827cffe7d0e5c08a5e3c75e906fe41660341157c89eeb3497de5f69c3f12",
+  "olean": "ccb3f93c52d8153489bb4e91c8253cb52d97b8ecf8062b6855cdebe71313fc35",
+  "local_import_sha256": {
+    "Main_ColoredOriginalRegions": "b6938b412508f798caffbf86f3a5ba4ae7c707eb7b946667131887456fad45a8",
+    "Main_ColoredCanonicalAssignment": "bd97f87beca1ee48473bb4e7f9c90353d73ed45666c849d43c2d91f48120234c",
+    "Main_ColoredWedgesOnLaw": "448e8f92f4605cf0a3bc30f8451f397d5209e0600bdf1e397ea494bd22169693"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.clipped' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.mass_bounds' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.ordinary' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.marked' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

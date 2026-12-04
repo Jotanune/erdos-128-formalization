@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestSiteDomain",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.480424599954858,
+  "source": "62f92e3b7a90431e25b541d40e4d7e4c14640586cd56f51b3402b0a292520aff",
+  "olean": "f145651c34dcba8edc0b9cee3e943cfbba3f3a07872ea34d3eb5ab8adf069917",
+  "output": "'SparseHalfSuite.Cuts.forest_degree_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.forest_site_domain' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_CubicQuotaIntervals",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 16.913453300017864,
+  "source": "66bf8ecd9f24840ab390532903482fd66836362e49a7da5c7225481a152d1c4b",
+  "olean": "ecc14f6da8be654005cc00134bd449ba800d891287840f13ef6ca18c61253337",
+  "output": "'SparseHalfSuite.CubicLaw.scaled_thirds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubicLaw.interpolated_thirds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubicLaw.scaled_halves' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubicLaw.reverse_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubicLaw.upper_quotas' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

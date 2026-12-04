@@ -1,0 +1,10 @@
+{
+  "module": "Main_RegionalGuards",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.61235949996626,
+  "source": "2828d743ea957f9a6fceba7a8558da0edbf48f0bbc8c3ed4903c69ddfc002d2b",
+  "olean": "f472424bb91c85114199b2e8ca9fde5ec47d22a2144fdaf6c8adf1d3a13a580b",
+  "output": "'SparseHalfSuite.TraceCut.at_connected_test' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.at_two_test' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.regional_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

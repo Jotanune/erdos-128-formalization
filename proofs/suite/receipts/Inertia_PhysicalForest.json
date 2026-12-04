@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_PhysicalForest",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.528347299958114,
+  "source": "c36ce039ed319d40f20bfb7b8546fa4fffd4b3f9bbfb483661419cbcb083b1fc",
+  "olean": "915e2fda79d0a19df0c2e0e8d79fdf2109aa58449af93b00047215132aeed503",
+  "output": "'SparseHalfSuite.PentagonForest.pack_at' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonForest.physical_interface' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonForest.physical_wires' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonForest.physical_forest' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

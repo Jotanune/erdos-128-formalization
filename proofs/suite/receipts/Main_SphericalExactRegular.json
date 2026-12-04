@@ -1,0 +1,15 @@
+{
+  "module": "Main_SphericalExactRegular",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.087867000023834,
+  "source": "85dd366487f7c9da942e4cf560c696e559b6f45025c9c8ba2b3d441a4b0855ae",
+  "olean": "f02ace67dd33bf844e48805b606abeb70a7dce72efc88c3a9817787a7cf7e1e7",
+  "local_import_sha256": {
+    "Model_Gram": "601af9e674b4e18952b79a5a2aa607ce076727f5c10917f95c543f988faad5d7",
+    "Main_SphericalHalf": "c1308f8c36931350e58c59b974cc540ac8913214fc165f03606f82b34d26a56e",
+    "Cayley_Bisection": "e5d082beaef72d8649e750863c019f1dde8fae1e2eb74e2674d7a86637278125"
+  },
+  "output": "'SparseHalfSuite.SphericalExact.gram_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.SphericalExact.uniform_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.SphericalExact.regular_values' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,152 @@
+{
+  "types": 1031,
+  "tables": {
+    "L_opt": {
+      "rows": 760,
+      "entries": 783560,
+      "denominator": 30
+    },
+    "L_deg": {
+      "rows": 760,
+      "entries": 783560,
+      "denominator": 75000
+    },
+    "G_cut1": {
+      "rows": 148,
+      "entries": 152588,
+      "denominator": 240
+    },
+    "G_nmove_0": {
+      "rows": 148,
+      "entries": 152588,
+      "denominator": 240
+    },
+    "G_nmove_1": {
+      "rows": 148,
+      "entries": 152588,
+      "denominator": 240
+    },
+    "G_cut2": {
+      "rows": 273,
+      "entries": 281463,
+      "denominator": 720
+    },
+    "G_ecut": {
+      "rows": 108,
+      "entries": 111348,
+      "denominator": 720
+    },
+    "G_enmoveA": {
+      "rows": 108,
+      "entries": 111348,
+      "denominator": 720
+    },
+    "G_enmoveB": {
+      "rows": 108,
+      "entries": 111348,
+      "denominator": 720
+    },
+    "P_H4": {
+      "rows": 56,
+      "entries": 57736,
+      "denominator": 30
+    },
+    "P_x2_H4": {
+      "rows": 56,
+      "entries": 57736,
+      "denominator": 30
+    },
+    "P_y2_H4": {
+      "rows": 56,
+      "entries": 57736,
+      "denominator": 30
+    },
+    "P_2xy_H4": {
+      "rows": 56,
+      "entries": 57736,
+      "denominator": 30
+    },
+    "P_P_H4": {
+      "rows": 56,
+      "entries": 57736,
+      "denominator": 30
+    },
+    "P_u_H4": {
+      "rows": 56,
+      "entries": 57736,
+      "denominator": 30
+    },
+    "P_i_H4": {
+      "rows": 56,
+      "entries": 57736,
+      "denominator": 30
+    },
+    "P_j_H4": {
+      "rows": 56,
+      "entries": 57736,
+      "denominator": 30
+    },
+    "P_eXY_H4": {
+      "rows": 56,
+      "entries": 57736,
+      "denominator": 30
+    },
+    "P_H5": {
+      "rows": 212,
+      "entries": 218572,
+      "denominator": 6
+    },
+    "P_x_H5": {
+      "rows": 212,
+      "entries": 218572,
+      "denominator": 6
+    },
+    "E_prop": {
+      "rows": 6,
+      "entries": 6186,
+      "denominator": 2880
+    },
+    "Y_prop": {
+      "rows": 6,
+      "entries": 6186,
+      "denominator": 360
+    },
+    "anc0": {
+      "rows": 148,
+      "entries": 152588,
+      "denominator": 9600000
+    },
+    "anc1": {
+      "rows": 148,
+      "entries": 152588,
+      "denominator": 9600000
+    },
+    "anc2": {
+      "rows": 148,
+      "entries": 152588,
+      "denominator": 9600000
+    },
+    "anc3": {
+      "rows": 148,
+      "entries": 152588,
+      "denominator": 9600000
+    },
+    "anc4": {
+      "rows": 148,
+      "entries": 152588,
+      "denominator": 9600000
+    },
+    "anc5": {
+      "rows": 148,
+      "entries": 152588,
+      "denominator": 9600000
+    }
+  },
+  "entries": 4525059,
+  "source_sha256": {
+    "round3_integer_base.pkl.gz": "fbec11ff1d31ea725c8e2ca28ea938bf98c052d5f9edff60c17a5e87b9958a97",
+    "round3_base.pkl.gz": "b1efe9711848fc0028b549ac8bb8fb7d4ef2b92f91623bb32482968a904f4668",
+    "engine_xy_n6.py": "358095d6db2b106121d3d541c8767cad47f71a4067fab38ca3c7237984e5ac4a",
+    "phase1_xy_repaired.py": "db22f27774a5ff6ecf7708ee29ff60c04ba1621fbd8da516e276aff9c67e9986"
+  }
+}

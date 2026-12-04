@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredLinearReaderLaw",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.985749199986458,
+  "source": "6f232f4a33d8bf9a6d4db53b36b37e3a5552bc4ec434e1398a34938590902c50",
+  "olean": "19be2e12ba06420cc15420b66b55614065447b3930d7a86ba2ff399f49a2fc33",
+  "local_import_sha256": {
+    "Main_ColoredFamilyPrice": "3b2a0a65653a72541b54e204487b5f40821ef6182ada84caac6cd6612ac7ca9c",
+    "Main_ColoredCollectionAmounts": "8ea8ec9386bc256b724c4fbef502818351b4d7b90ac07e6f5fac2033ad77c26a"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.formula_decoded' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.parsed_fold' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.typed_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

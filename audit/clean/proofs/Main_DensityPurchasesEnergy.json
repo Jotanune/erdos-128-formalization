@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "54928e954d25ab1b2a07e706039c8775e417f4d0465eb9f37e9dc37c3e90e9e8",
+  "olean": "c334f63df7e03af903f5dfe1dfc882dad761889e111ee95abaf49c62bbb2fdb6",
+  "threads": 1,
+  "seconds": 1.8399561709993577,
+  "output": "'SparseHalfSuite.DensityWindow.form_blend' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.energy_blend' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.energy_of_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

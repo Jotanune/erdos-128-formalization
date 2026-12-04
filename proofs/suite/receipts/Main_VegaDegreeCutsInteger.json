@@ -1,0 +1,13 @@
+{
+  "module": "Main_VegaDegreeCutsInteger",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.5850068000145257,
+  "source": "cbecf63b05cbdf3a6cf5bdab474c184b4b6a50c0ac42546fd9cf32b63bc6e9f5",
+  "olean": "c8d1a30f8a440c13b5e807a4a94dac41199478b9fb81ee0ca550848db905ee04",
+  "local_import_sha256": {
+    "Main_VegaDegreeConvex": "593c277d376cc390eccd056dc1e8182acd7c7bb08ff87ac7f3dc7e111c9b9394"
+  },
+  "output": "'SparseHalfSuite.VegaDegree.finite_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.VegaDegree.finite_segments' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

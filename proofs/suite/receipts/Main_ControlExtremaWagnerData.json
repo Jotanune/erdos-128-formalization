@@ -1,0 +1,14 @@
+{
+  "module": "Main_ControlExtremaWagnerData",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 17.345551599981263,
+  "source": "69d84bf4c18062ae92aa12a7282f57374095e88a3b9a07fb133f3cd698d6cd72",
+  "olean": "c6c46201c9fdcfab6d2b25a49b15c50c739a74f474a445c4d4a5e1d3f377682c",
+  "local_import_sha256": {
+    "Rigidity_ParityModel": "fa075e7ab1933e64161656c39fa13128dd141922e404c5999680f66840ecc38a",
+    "Main_ControlExtremaEnergy": "34ba86c7d9a493e568e003f3ce3106989566aafaaeac384d0736975ef7090967"
+  },
+  "output": "'SparseHalfSuite.ControlExtrema.WagnerHundred.bank_classes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlExtrema.WagnerHundred.reduced_value' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

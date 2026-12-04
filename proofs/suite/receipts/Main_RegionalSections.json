@@ -1,0 +1,10 @@
+{
+  "module": "Main_RegionalSections",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.522828600020148,
+  "source": "cd9a1015c06e5033ef1a1ccbaff130e76baa648fd5c6242efba58f76ee64a645",
+  "olean": "605041464dbeb5db1b7a6bdc6e786413fa1da6b6313072cb45458f0e02b7ddb2",
+  "output": "'SparseHalfSuite.TraceCut.row_on_set' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.cross_on_sets' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.independent_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.sections_add' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.cost_union' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.trace_independent' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.TraceCut.trace_intersection' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.TraceCut.trace_outside' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.weighted_split' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

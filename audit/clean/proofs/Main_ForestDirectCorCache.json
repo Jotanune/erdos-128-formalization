@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "3541e20beaa375dcd6ab4023beb58a4b2e5350a0b22e8a16c6caabf5a689cda4",
+  "olean": "69b3034736d8e3803b06f14d800fcd3a260dee18a28e9ad8d8f2a1a544173705",
+  "threads": 1,
+  "seconds": 1.4850088890016195,
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.Correlated.unary_fusion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.Correlated.binary_fusion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.Correlated.cached_fusion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.Correlated.cached_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

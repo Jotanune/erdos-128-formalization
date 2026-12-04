@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_PieceOddCycle",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.304354000021704,
+  "source": "20dfa8875e410ffed9c1eec1e01555305875ea8c6c2a7d30311b134ff597a35c",
+  "olean": "953459a161f0cf7fc32ad014ceb0124cf09e37754b8ed32f5602a0baf324000a",
+  "output": "'SparseHalfSuite.PetersenPieces.shortest_is_simple' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.removal_or_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

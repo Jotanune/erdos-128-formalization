@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_SecondExclusive",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.857592199987266,
+  "source": "1973857e6201749786679bb72c4842335c1b0781792dd3a9c3b2c56df65e171f",
+  "olean": "916fdda8b13e7d331a0af4327e7e2c95aa32d237b2e76423bb938c549689ede4",
+  "output": "'SparseHalfSuite.Graphon.SecondOccurrence.exclusive_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.saturated_second_cost' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

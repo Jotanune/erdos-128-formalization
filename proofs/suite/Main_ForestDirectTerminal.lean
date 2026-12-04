@@ -1,0 +1,51 @@
+import Main_ForestDirectCeilings
+import Main_ForestGlobalReader
+namespace SparseHalfSuite.Cuts.DirectPanels
+open Forest ForestArithmetic NeighbourExpressions
+noncomputable section
+
+def terminalCheck (b : OuterRecord) (d : PanelParameters) (v : MomentWitness) (n : ℕ):Bool:=
+  decide (regularBox b bandBottom ∧ b.zl≤b.zh ∧ 0<n ∧ v.bills d) &&
+  panelChecked b d && v.fieldsOk b && v.upperOk b d && decide (∀ k : Fin n,d.passes n k=true)
+
+theorem direct_panel_terminal (b : OuterRecord) (d : PanelParameters) (v : MomentWitness) (n : ℕ)
+    (test : terminalCheck b d v n=true) {T : ℚ} (lower : bandBottom≤T) (upper : T≤bandTop) :
+    JointBox (T:ℝ) b.box := by
+  intro x z i L point outer _
+  dsimp only
+  simp only [terminalCheck,Bool.and_eq_true,decide_eq_true_eq,and_assoc] at test
+  obtain ⟨reg,zz,np,bills,domain,moments,range,panels⟩:=test
+  have regT : regularBox b T:=⟨reg.1.trans lower,reg.2⟩
+  have inside:=entry_bounds b T lower upper regT zz point outer
+  obtain ⟨xp,xh,ic,edge,_,jn,cost⟩:=physical_prices b T lower regT zz point outer
+  let a:=cutAt T x z i L d.base.J d.base.bias d.base.dmax
+  have tlo:(bandBottom:ℝ)≤T:=Rat.cast_le.mpr lower
+  obtain ⟨fit,dcap⟩:=panel_physical b d tlo xp xh edge cost inside domain
+  have scalar:=certified_moments b d v tlo xp xh ic edge jn inside moments
+  have grid:=rational_degree_grid d a fit n np panels
+  have equality: a.i=i:=(cut_fields b d.base.J d.base.bias d.base.dmax xp xh (z:=z) (i:=i) (L:=L) (T:=T)).1
+  have rows:DirectBounds a i:=by
+    intro m phys
+    obtain ⟨lo,hi⟩:=certified_upper b d v inside range scalar phys
+    rcases bills with ⟨jp,bp,positive,pay,total⟩
+    have nonH : 0≤a.H:=Rat.cast_nonneg.mpr bp
+    apply charges_pass v.env a scalar phys lo hi (Rat.cast_nonneg.mpr jp)
+    · unfold MomentWitness.env tangentRoof
+      change (v.intercept:ℝ)+(4*(bandBottom:ℝ)*(v.star:ℝ)^2+
+        max 0 ((v.coeff:ℝ)-2*(4*(bandBottom:ℝ))*v.star)*v.upper+
+        min 0 ((v.coeff:ℝ)-2*(4*(bandBottom:ℝ))*v.star)*v.lo)≤(v.hLo:ℝ)*d.base.J
+      exact_mod_cast pay
+    · apply le_trans _ (mul_le_mul_of_nonneg_right fit.rMin nonH)
+      change 4*(((v.positive:ℝ)+max 0 (v.coeff:ℝ)*v.upper)/v.hLo)+2*(d.base.J:ℝ)≤(d.base.rlo:ℝ)*d.base.bias
+      exact_mod_cast total
+    · change 0≤(v.positive:ℝ)+max 0 (v.coeff:ℝ)*v.upper;exact_mod_cast positive
+  have inner : JointGridCover x (1-x) T (2*(shoreJ T x z/(1-x)^2)) (i-shoreJ T x z) L (i+x*(1-x)*L):=by
+    refine ⟨d.base.J,d.base.bias,d.base.dmax,3673/20000,i,equality.le,dcap,by norm_num [markedAmounts],?_,?_,fit.room,Or.inr rows,grid⟩
+    · exact fit.sPos.trans_le fit.sMin
+    · exact fit.pure.trans_le fit.rMin
+  rw [show 2*shoreJ (T:ℝ) x z/(1-x)^2=2*(shoreJ (T:ℝ) x z/(1-x)^2) by ring]
+  exact inner
+
+end
+end SparseHalfSuite.Cuts.DirectPanels
+#print axioms SparseHalfSuite.Cuts.DirectPanels.direct_panel_terminal

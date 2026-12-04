@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestMixedCertificates",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.621675300004426,
+  "source": "cabb66e839a645130ab5c6327ea5c0be80204f41dfb471b91d1864285facb9c8",
+  "olean": "f674591356e06ef221dbaae81e95ad3d63e8114aa04fd2000572d54d74b52958",
+  "output": "'SparseHalfSuite.Cuts.inherits_box' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.recorded_terminal_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.recorded_forest' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

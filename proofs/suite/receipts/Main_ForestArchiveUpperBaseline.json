@@ -1,0 +1,16 @@
+{
+  "module": "Main_ForestArchiveUpperBaseline",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 52.09139940002933,
+  "source": "d3ca5817f0a240b448af9da07e770de2d5ee25dc0ec760eb2f278908b3623a3c",
+  "olean": "eb90e9d7c3058e14db3aca2ca3ef28187a33d72c2ef52d5cd2371afab8ec912c",
+  "local_import_sha256": {
+    "Main_ForestArchiveFamilyBooks": "233f709dacfabb5664390338e3bacc49b53ea0b9a16bacb90773d4f90afc80ab",
+    "Main_ForestArchiveSelected": "6beb95a2053abd99e65d839e13ecd72ac244d00d26daae5179ac0b6ced5da540",
+    "Main_ForestArchiveAddresses": "5fd07d6de940697e3e86d6400b8becd9b8a53c7187bff96503daa2cbb0d00c0c",
+    "Main_ForestArchiveInstance": "25236c6815e10d51f33c620eb4a6844d71a5cc62ab077311a6e3bf1268746ce3"
+  },
+  "output": "'SparseHalfSuite.Cuts.Archive.Historical.UpperBaseline.accepted' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.Cuts.Archive.Historical.UpperBaseline.physical' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_HighSites",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.468917299993336,
+  "source": "49effd7191323c1c2f9da70eb0894d9b18eb8e6be4cf13a3313d710801bc52f2",
+  "olean": "fe43ca928687d2d659b088fca8214b587d7f361f06b1f4b04eacc5a0bb4e38d8",
+  "output": "'SparseHalfSuite.Deletion.shared_class' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Deletion.single_holes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.high_trace' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.high_nonedge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.high_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

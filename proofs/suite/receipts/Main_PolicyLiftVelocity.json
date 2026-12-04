@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyLiftVelocity",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.841580800013617,
+  "source": "3bd0be716a996301430d18b47649692a4a7a913057d5580414d1dd33a120be46",
+  "olean": "bd96ac4c383efcb2d3e01535cc6f690b0984ca4a1fca67d6c14681e5db25ba8b",
+  "output": "'SparseHalfSuite.ReplayBounds.label_injective' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ReplayBounds.lift_active' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.lift_inactive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.lift_charge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.opposite_boxes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.reverse_index' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.resize_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

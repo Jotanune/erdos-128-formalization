@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "b16031090bb92ab26f84ebddf55a8589d7379cd1b544e8b8bc72b88c24d5a274",
+  "olean": "6c32d5b9c4123c2aff8f75b4cb9054ce154440c069eb730b8f672495b8875f5a",
+  "threads": 1,
+  "seconds": 2.072960253000929,
+  "output": "'SparseHalfSuite.DensityWindow.diluted_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.explicit_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Model_PetersenSpectrum",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.101158900011797,
+  "source": "ae9d22b916a5744d25ee7d134e0227a668d76c8f651a0985db3f965a0ffd513c",
+  "olean": "f55ed59773fd083b91cf51316d2faef9090f806d4a2c4e3bf8e97fd286faadaf",
+  "output": "'SparseHalfSuite.FiniteCheck.Petersen.gram_entries' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.Petersen.least_mode' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.Petersen.strict_spectral_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

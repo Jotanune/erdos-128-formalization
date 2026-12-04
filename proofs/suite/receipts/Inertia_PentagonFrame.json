@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_PentagonFrame",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.446722400025465,
+  "source": "949c361911c28be82d5451cb4ca6b05ac4a5ecb42fc6b42ec53180128d03a3ec",
+  "olean": "78e302e46d39aa3e20f2c61e3294aa93e0cbee0e7579c6a2e0c6f89821590383",
+  "output": "'SparseHalfSuite.PentagonFrame.profiles' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonFrame.common_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonFrame.pendant_copy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonFrame.two_step_copy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonFrame.missing_copy' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,66 @@
+{
+  "candidate": {
+    "name": "b03-uniform-low-cut-extension",
+    "topic": "weighted-half-energy-in-first-step-low-cut-band",
+    "direction": "upper",
+    "envelope": "min",
+    "formulas": [
+      {
+        "constant": "489/20000",
+        "slopes": [
+          "0"
+        ]
+      }
+    ],
+    "hypotheses": [
+      "finite-simple-triangle-free-graph",
+      "normalized-nonnegative-capacities",
+      "same-optimal-cut"
+    ]
+  },
+  "semantic": {
+    "scope": "restricted",
+    "ledger": "restricted-family",
+    "impact": 39,
+    "hypotheses": [
+      "finite-simple-triangle-free-graph",
+      "normalized-nonnegative-capacities",
+      "same-optimal-cut"
+    ],
+    "external": [],
+    "masses": [],
+    "requires_mass": false,
+    "closes_front": null
+  },
+  "domain": {
+    "parameters": [
+      "i"
+    ],
+    "box": [
+      [
+        "401/10000",
+        "411/10000"
+      ]
+    ],
+    "constraints": [],
+    "strict": [
+      {
+        "constant": "-401/10000",
+        "slopes": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "certificate": {
+    "kind": "b03-audited-low-cut-extension",
+    "audit": "cycles/b03/audit.md",
+    "audit_sha256": "032db525ed2c7bfb83615dca3d8a522377fa2c847824cc85572411bd19de29cb",
+    "arithmetic": "cycles/b03/audit_certificate.py",
+    "scope": "401/10000 < i <= 411/10000",
+    "conclusion": "beta < 489/20000",
+    "full_guard": "0 <= i <= 411/10000 implies beta < 489/20000"
+  },
+  "campaign_ref": "journal:campaign:b03-uniform-low-cut:1:open:preflight",
+  "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413"
+}

@@ -1,0 +1,224 @@
+{
+  "type": "discovery",
+  "candidate": {
+    "name": "b05-shifted-pure-moment-lower-root",
+    "topic": "weighted-half-energy-in-b05-lower-root-high-cut",
+    "direction": "upper",
+    "envelope": "min",
+    "formulas": [
+      {
+        "constant": "488999/20000000",
+        "slopes": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "hypotheses": [
+      "finite-simple-triangle-free-graph",
+      "normalized-nonnegative-capacities",
+      "same-optimal-cut"
+    ]
+  },
+  "ledger": "externally-conditioned",
+  "domain": {
+    "parameters": [
+      "x",
+      "zeta_at_489_over_20000",
+      "i",
+      "L",
+      "alpha"
+    ],
+    "box": [
+      [
+        "749/2000",
+        "1499/4000"
+      ],
+      [
+        "9/16",
+        "11/16"
+      ],
+      [
+        "21/500",
+        "17/400"
+      ],
+      [
+        "47/100",
+        "12/25"
+      ],
+      [
+        "73/200",
+        "11/30"
+      ]
+    ],
+    "constraints": [],
+    "strict": []
+  },
+  "semantics": {
+    "scope": "restricted",
+    "ledger": "externally-conditioned",
+    "impact": 1,
+    "hypotheses": [
+      "finite-simple-triangle-free-graph",
+      "normalized-nonnegative-capacities",
+      "same-optimal-cut"
+    ],
+    "external": [
+      "Balogh–Clemen–Lidický, Max Cuts in Triangle-free Graphs, arXiv:2103.14179v1, Theorem 1.2(a,b)"
+    ],
+    "masses": [],
+    "requires_mass": false,
+    "closes_front": null
+  },
+  "certificate": {
+    "kind": "b05-audited-shifted-pure-moment",
+    "audit": "cycles/b05/audit.md",
+    "audit_sha256": "d4d3bed3702a3c66e7ed8695bcfe3529320c02928b9eeabef13dfd3ae631874a",
+    "arithmetic": "cycles/b05/audit_certificate.py",
+    "external": [
+      "Balogh–Clemen–Lidický, Max Cuts in Triangle-free Graphs, arXiv:2103.14179v1, Theorem 1.2(a,b)"
+    ],
+    "historical_producer_sha256": "f67971aeaa4c2a591da64b2aa850fabf61830908954cf149890d84b224653d0b",
+    "scope": "The submitted high-cut strip lies in lower-root leaf 197799, with zeta at 489/20000.",
+    "conclusion": "beta < 488999/20000000 on the submitted strip",
+    "winner_at_489_over_20000": "i > 411/10000 and selected minimum cut x <= 3/8 or x >= 23/50",
+    "tighter_replay_scope": "i in [411/10000,2/47] and selected minimum cut x in [1/3,3/8]",
+    "global_coverage": 0
+  },
+  "verification": {
+    "verified": true,
+    "code": "b05-exact-high-cut-lower-root-strict-regional-bound",
+    "regional_gain_over_root0_threshold": "1/20000000",
+    "regional_gain_over_base": "1001/20000000",
+    "checked_leaves_at_both_thresholds": 189,
+    "external": [
+      "Balogh–Clemen–Lidický, Max Cuts in Triangle-free Graphs, arXiv:2103.14179v1, Theorem 1.2(a,b)"
+    ],
+    "global_coverage": 0
+  },
+  "obligation_key": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118",
+  "campaign_ref": "journal:campaign:b05-high-cut-exterior-mass:1:open:preflight",
+  "semantic": {
+    "allowed": true,
+    "reason": "Semantic conventions verified.",
+    "tier": null,
+    "autopsy": [],
+    "code": ""
+  },
+  "dominance": {
+    "domain": {
+      "parameters": [
+        "x",
+        "zeta_at_489_over_20000",
+        "i",
+        "L",
+        "alpha"
+      ],
+      "box": [
+        [
+          "749/2000",
+          "1499/4000"
+        ],
+        [
+          "9/16",
+          "11/16"
+        ],
+        [
+          "21/500",
+          "17/400"
+        ],
+        [
+          "47/100",
+          "12/25"
+        ],
+        [
+          "73/200",
+          "11/30"
+        ]
+      ],
+      "constraints": [],
+      "strict": []
+    },
+    "predecessors": [
+      "accepted-universal-49-over-2000",
+      "archived-02445-root0-producer-conservative-comparator"
+    ],
+    "regimes": [
+      {
+        "relation": "stronger",
+        "where_nonnegative": [
+          {
+            "constant": "1/20000",
+            "slopes": [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          },
+          {
+            "constant": "0",
+            "slopes": [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          }
+        ],
+        "where_positive": [
+          {
+            "constant": "1/20000000",
+            "slopes": [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          }
+        ],
+        "witness": [
+          "2997/8000",
+          "5/8",
+          "169/4000",
+          "19/40",
+          "439/1200"
+        ],
+        "incumbent": "archived-02445-root0-producer-conservative-comparator"
+      }
+    ],
+    "grid_counts": {
+      "stronger": 3125,
+      "redundant": 0,
+      "weaker": 0
+    },
+    "incompatible": [
+      "archived-theorem-36-1",
+      "archived-low-cut-energy",
+      "archived-left-mass-proportional",
+      "archived-right-mass-envelope",
+      "archived-balanced-endpoint",
+      "archived-alpha-baseline",
+      "archived-alpha-first-step",
+      "archived-alpha-three-eighths",
+      "b03-certified-low-cut",
+      "b02-compact-cut-guard",
+      "archived-density-low-plus-low-cut",
+      "archived-density-high-plus-low-cut",
+      "archived-proportional-low-density",
+      "archived-v6-1221-over-50000"
+    ]
+  },
+  "verified": true,
+  "promoted": true,
+  "opens_campaign": true,
+  "impact": 1,
+  "event_ref": "journal:discovery:externally-conditioned:b05-shifted-pure-moment-lower-root",
+  "event_sha256": "5d2df352b1f1e830d6cbc55010c09c936e933386e92b17ab38320c11df12849a"
+}

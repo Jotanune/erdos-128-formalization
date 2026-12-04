@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredAuxiliaryOrbits",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.750327799993102,
+  "source": "fa5ce26535924f29e7a91dde38e571a39e942ef16b0b9bb41ca40697c1374770",
+  "olean": "3f7201c9d25406341a5eb5e793de17d3fd465e2c1f25395db89d88e4b84609c8",
+  "output": "'SparseHalfSuite.ColoredCuts.legal_aux_observation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.physical_core_mask' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.auxiliary_orbit_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

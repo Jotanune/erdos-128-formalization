@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelUnrelated",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.082499000011012,
+  "source": "a4b7327832f15f39b63a8196278adc13b21745e1dc60253279ed9dd775cda46d",
+  "olean": "1353ecf2189a29624793d6658263a0597c6af1b0a73cba232eb4c568f8ad9085",
+  "output": "'SparseHalfSuite.Graphon.fibre_gate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.unrelated_fibres' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

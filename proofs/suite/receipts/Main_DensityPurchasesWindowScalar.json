@@ -1,0 +1,15 @@
+{
+  "module": "Main_DensityPurchasesWindowScalar",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 6.600065700011328,
+  "source": "9caa8ceb1ec64aa292bad21ddff2ca96611320c0abb133de55331aa62593323f",
+  "olean": "531ae121aa49249e56d25d84a85fd5865d10ef53e59287627ceba867bda3d27e",
+  "local_import_sha256": {
+    "Main_DensityBernsteinNumerators": "454c5f61700e9d81b74dc0367ad3702ee8dde9069c59b428edb9944fa6312d15",
+    "Main_DensityBernsteinWindows": "6c32d5b9c4123c2aff8f75b4cb9054ce154440c069eb730b8f672495b8875f5a",
+    "Main_DensityPurchasesEliminate": "cc270ae88648e6d11158ec8a2093f6fbbb62e122c1acfdedf082df47326c1d62"
+  },
+  "output": "'SparseHalfSuite.DensityWindow.band_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.scalar_screen' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredGramPorts",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 5.276789099967573,
+  "source": "ab0e0e138de86898ebe383b7ea63bd46a6f2d1221541f20377171f10f9830fba",
+  "olean": "e20d527b33fc28e77304f70e4f54a14040c8b1a603a4c380f7463a35cda39adb",
+  "local_import_sha256": {
+    "Main_ColoredOrientedBuckets": "7179678341438018e5c30bf73a1cabce333eb15210990874c315d891eb42f8dd",
+    "Main_ColoredSparseOrbit": "243c9aa0764615f6621af9c7b507d6c2739927b1b139ef716c1f312ec3f6b099"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.GramSlot.label_port' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.outside_weight' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.gram_raw_port' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.GramSlot.port_price' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

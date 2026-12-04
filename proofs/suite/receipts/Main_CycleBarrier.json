@@ -1,0 +1,10 @@
+{
+  "module": "Main_CycleBarrier",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.875083599996287,
+  "source": "d9ebdacbc63b1db233c56b0c87134248d2835899f7746dd578e1c20ed6bcc876",
+  "olean": "eea1d82b9d7b38c697f852398d8b7b17e7fc6c446e4e80ff196da1bd87342c97",
+  "output": "'SparseHalfSuite.Cycle.graph_TF' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.cut_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

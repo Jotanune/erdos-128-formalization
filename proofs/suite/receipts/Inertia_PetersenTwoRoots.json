@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_PetersenTwoRoots",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.250154900015332,
+  "source": "24f6845aef2e90585ec5b9d7716cdf358cbd2f317c8f553ada84672f52883d8a",
+  "olean": "fae64795277591588ec6faca995b48bc95b30beca0b0850a0fdd98682a0ad6f3",
+  "output": "'SparseHalfSuite.PetersenPieces.interface_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.two_root_cross' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

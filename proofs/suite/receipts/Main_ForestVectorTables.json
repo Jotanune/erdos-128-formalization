@@ -1,0 +1,14 @@
+{
+  "module": "Main_ForestVectorTables",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.800739800033625,
+  "source": "7e4defddb851a3936c53cc86f5788c6b590d81caaa3e752341343af7c339e044",
+  "olean": "7f48747f1f8f7b95915e8659f0eac0858165519938badac854e1145cb0cc3ac7",
+  "local_import_sha256": {
+    "Main_ForestVectorJets": "1db39439e88669fc50e444842638ab4e861c3b605e66a67e1093b927c5ac4e69",
+    "Main_ForestDirectCorRequested": "e7b1f6f2693d24cd9b164b0969b316623ef1c7ed62714233d16e7ad34f8e8f8a"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.vector_piece_agrees' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.vector_table_agrees' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

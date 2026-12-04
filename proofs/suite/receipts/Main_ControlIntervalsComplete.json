@@ -1,0 +1,20 @@
+{
+  "module": "Main_ControlIntervalsComplete",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.014263799996115,
+  "source": "2be59aea06eb636927d6305e2613e158ff48c13e671c67f5a292ccc5e7c293e4",
+  "olean": "f974efe9820bb11a9ad3fd1e94b5ab0587588bad929cb4f5f744c442b6cb884f",
+  "local_import_sha256": {
+    "Main_ControlIntervalsCase00": "9478e62940dad02055025fc1cebe6978a8605506c2e95c84a8d7fb718cc3c087",
+    "Main_ControlIntervalsCase01": "348c8eff23e7335dc46b815b8e93673acf6d2edc6f9e245b406353fdf8f7b68b",
+    "Main_ControlIntervalsCase02": "690ff8329004a3fa0d78e595877f44862936b1d5b8e55356ac43094d40be4c4e",
+    "Main_ControlIntervalsCase03": "4efa9aa5f201e0e4fc174c3a8ddace22c3cc6a813a29f2c3086888ecfb973562",
+    "Main_ControlIntervalsCase04": "473b0f7dcd793e5209996b855606267c6efaddf42f27aa60ff9d175e57759beb",
+    "Main_ControlIntervalsCase05": "9e00ac61eb316974e9a1dc45bab7d421bc4b8f8f9f5c0b4fa66ab9d5bd30d551",
+    "Main_ControlIntervalsCase06": "faf61832f2fa9853b95d7a33f7e028c73f81efb7b14c9fce5aac3b16ae07e8e6",
+    "Main_ControlIntervalsCase07": "1078678c899361005bef1cb26e608c9cc32ea2b2ba023098f2a6b658df6bb63a"
+  },
+  "output": "'SparseHalfSuite.ControlIntervals.eight_physical_intervals' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

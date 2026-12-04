@@ -1,0 +1,13 @@
+{
+  "module": "Main_DensityPurchasesOccupancy",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.673569899983704,
+  "source": "d8747469fd65192df116b67d7f787fdbadce2122bf47c53d34708b6fcfb66be6",
+  "olean": "80bd5ec8b244e6929e8af9166311ee98d3babe5b0a354280320dbd5c66ebc5ca",
+  "local_import_sha256": {
+    "Main_DensityMatching": "14f6a0104ed328336309f709066177ea8440449bda2db7c27c60c8ea9706c419"
+  },
+  "output": "'SparseHalfSuite.DensityWindow.quota_digits' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.occupancy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.variance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

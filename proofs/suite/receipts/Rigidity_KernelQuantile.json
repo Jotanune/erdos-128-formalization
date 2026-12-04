@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelQuantile",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.808208399976138,
+  "source": "c5fa7bd649a9c70288b356e862c60458257ff7e724ddd8d422f55d4f09d76f77",
+  "olean": "431cb58379ba3248e78691ecd4bbbd6c42bea9315636f937a6f9420a40611c1e",
+  "output": "'SparseHalfSuite.Graphon.threshold_right' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.threshold_left_tail' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.purchase_quantile' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredPrimarySelectors",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.410854500019923,
+  "source": "96c0c87dd5ad08fd07c0ec237edb06d66138c47bac69d36d10664ae6c587b3d1",
+  "olean": "d3086d08fb82f2e1f60903e3a10336a902f98a126ed2f6c8e9398bdbec8522a1",
+  "local_import_sha256": {
+    "Main_ColoredPrimaryFieldLaw": "95068aea0d6b03aada0bbb773fed5bc96c9345de0df23637fd1ea518e5c141a3"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.selected_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.base_selected' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.geo_selected' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

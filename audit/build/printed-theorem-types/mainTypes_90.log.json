@@ -1,0 +1,30 @@
+{
+  "name": "mainTypes_90",
+  "command": [
+    "wsl",
+    "-d",
+    "Ubuntu-24.04",
+    "--user",
+    "root",
+    "--cd",
+    "/mnt/d/Proyectos/Mates/Erdos128/arxiv_suite_v2/build/printed-theorem-types",
+    "--exec",
+    "/usr/bin/timeout",
+    "-k",
+    "0.1",
+    "59",
+    "/usr/bin/unshare",
+    "--mount",
+    "--propagation",
+    "private",
+    "/bin/bash",
+    "./lean_native.sh",
+    "mainTypes_90.lean"
+  ],
+  "seconds": 1.9503488999907859,
+  "returncode": 0,
+  "threads": 1,
+  "timeout": 59,
+  "output": "TYPE SparseHalfSuite.Coarea.edge_inequality\nSparseHalfSuite.Coarea.edge_inequality : ∀ (x y : ℝ),\n  (if 0 ≤ x * y then Max.max (x ^ 2) (y ^ 2) else Max.max (x ^ 2) (y ^ 2) - Min.min (x ^ 2) (y ^ 2)) ≤\n    |x + y| * (|x| + |y|)\n'SparseHalfSuite.Coarea.edge_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]\nTYPE SparseHalfSuite.Coarea.weighted_integral\n@SparseHalfSuite.Coarea.weighted_integral : ∀ {J : Type} (S : Finset J) (p : J → ℝ) (F : J → ℝ → ℝ) (xs : List ℝ)\n  (a : ℝ),\n  (SparseHalfSuite.Coarea.integral xs a fun t => ∑ j ∈ S, p j * F j t) =\n    ∑ j ∈ S, p j * SparseHalfSuite.Coarea.integral xs a (F j)\n'SparseHalfSuite.Coarea.weighted_integral' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "source_sha256": "c9f9732d2d55cc77c6635bffe188871ead4d555766147e2e7a47236ef8172815"
+}

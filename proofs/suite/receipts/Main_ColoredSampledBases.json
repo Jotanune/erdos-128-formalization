@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredSampledBases",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.180284800007939,
+  "source": "814b26e1a79c62cf1148e110685407d6414b2ab84f07f999f053efb9f51f06fa",
+  "olean": "81327c1f4c35c53ede6b0af14d4f2bdf2e3fc96e1eb250263cf16f564814540f",
+  "local_import_sha256": {
+    "Main_ColoredPhysicalGates": "9d10bd11117cbb8d0deedee8b42ee5c9af2bd5f1d0bb8270cd394e63c2798cd5",
+    "Main_ColoredFrozenContext": "ccb3f93c52d8153489bb4e91c8253cb52d97b8ecf8062b6855cdebe71313fc35"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.mark_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.bool_iff' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.gate_four' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.gate_five' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.flag_move_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

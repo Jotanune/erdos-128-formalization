@@ -1,0 +1,13 @@
+{
+  "module": "Main_CenteredCensusPrice",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.348664999997709,
+  "source": "2cc7f544a0837cff25181ac270609eabe8c91738a4784fc9b190c0a0a8ab5ff9",
+  "olean": "e1829a3e285369ac1a44e0c0d4d140fada6dd1bdbb22d56510cee414bfe2a0f9",
+  "local_import_sha256": {
+    "Main_CenteredCensusPhysical": "721282e89b67d58c63ddc35b6e5e5e53d70fc5bdf46361abcdc21b82bbc834a7"
+  },
+  "output": "'SparseHalfSuite.CenteredCensus.physical_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CenteredCensus.physical_degree_band' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CenteredCensus.physical_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

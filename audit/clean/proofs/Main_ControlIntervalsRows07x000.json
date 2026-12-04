@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "e437de62f9280bc30f2c5759c9a53c4919bf90b475554420bddcc6bdf9456ff7",
+  "olean": "ee2f98a3a9f03bb45ddfe976d3c1707c663206cc505529db17db9d80474974e5",
+  "threads": 1,
+  "seconds": 4.4633705870000995,
+  "output": "'SparseHalfSuite.ControlIntervals.Case07.rows000' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

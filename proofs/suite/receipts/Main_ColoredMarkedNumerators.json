@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredMarkedNumerators",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.758168500033207,
+  "source": "2eebfb0f22243f3c4a121f6c0537dc7c4ee3bccf570d2660ec843f50508c1830",
+  "olean": "8adb7c51813177d9d73fa3621304ac027aa71ddf49d56fc74906e0fe794be94d",
+  "local_import_sha256": {
+    "Main_ColoredBooleanQuota": "b5c87be25898e5e390fc490203879c51fdc784bc1b20fff4b3c453e5adbdacfd",
+    "Main_ColoredArchiveFeatures": "1d34c2b8bdf3156b50e2af62d7ce00d94a7a4a7bf828f398a3d54ecd3bbb0d91"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.flagBit_cast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.mark_cast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.purchase_cast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.saturated_cast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.marked_units_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

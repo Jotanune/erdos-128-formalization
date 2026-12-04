@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "c384a74cbe06df7b2cc6bc10e1815bd11e375cd1e75569ab146787e65362a389",
+  "olean": "978cf6677018cf855b33f5323380fb1f55c82f27ddacbf5f6411eff1c79e1c25",
+  "threads": 1,
+  "seconds": 2.6340901229996234,
+  "output": "'SparseHalfSuite.CubePurchase.cube_metric' depends on axioms: [propext]\n'SparseHalfSuite.CubePurchase.layer_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubePurchase.buy_layer' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

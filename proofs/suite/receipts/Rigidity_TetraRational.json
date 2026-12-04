@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_TetraRational",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.340281500015408,
+  "source": "0318f48df8766b6f42366171782550003832392ad599eafb86e872c6ca13531d",
+  "olean": "816bbf37421d64cf3d03f301aa8a16a31e613e4c4000c186fe15beb4a99ef6e0",
+  "output": "'SparseHalfSuite.ChvatalModel.Tetra.cast_polar' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Tetra.rational_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Tetra.rational_bisection' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

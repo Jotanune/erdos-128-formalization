@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestDirectPacked204_00",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 20.45124109997414,
+  "source": "ab3f7463470c9bc90225143aac9c36308b995bbb9b05a00b0938895b2024fbd2",
+  "olean": "fce2d8b117924f6dad3290934443540f76059ca365967bf19fc97c5b5aee6dd0",
+  "output": "'SparseHalfSuite.DirectPacked204_00.checked' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

@@ -1,0 +1,66 @@
+{
+  "commit": "308445d7985027f538e281e18df29ca16ede2ba3",
+  "root": "Mathlib.Combinatorics.SimpleGraph.Basic",
+  "base_closure_sha256": "2129593cc088ca32aa18abb17b09310e6b27e4fbc2265a21bfea6b2509d3620c",
+  "image_sha256": "8900622daa2bfb76c22f6158a87ee6093aec8e1e76d9640579941cb627b761d4",
+  "records": {
+    "Mathlib.Combinatorics.SimpleGraph.Init": {
+      "blob": "349009999ed4357731f0ca9b242d326668df225b",
+      "source_sha256": "a5b72d768373db5d0674e4b959759abe63aabdfb311966f82fc375460c24a3e1",
+      "name": "Mathlib.Combinatorics.SimpleGraph.Init",
+      "imports": [
+        "Mathlib.Init",
+        "Aesop"
+      ],
+      "hash": "3310003324107285999",
+      "archive": "2def7e7c72c6e5ef.ltar",
+      "archive_sha256": "89e74e9de0b0e8ff9e04daa64dc2c3d1384f2d839a98f6d047ca0b9374d6b72f",
+      "olean_sha256": "e73f6e48e1cb5bbbec48ce37b210c0eb4071b37d489749b662a090c3c339205a"
+    },
+    "Mathlib.Data.Sym.Sym2.Init": {
+      "blob": "9c7fdd617d01774fc9f59279bee3f6fe53c25a49",
+      "source_sha256": "a4792a5c08bd1a4291e12a9e13c0d00e823645e6874a5653c2c83dfbc3a688ec",
+      "name": "Mathlib.Data.Sym.Sym2.Init",
+      "imports": [
+        "Mathlib.Init",
+        "Aesop"
+      ],
+      "hash": "1290752393132217418",
+      "archive": "11e9ac767da1944a.ltar",
+      "archive_sha256": "8f6b1fe0ebafaaf3f3b88cda4404fd6c6ef14ba5e2c90444ead1cd47a98fb21b",
+      "olean_sha256": "712603b9d85f8e3f5a1363b5b0e988a88a57d750b98d8ccbe3ac108727ef6562"
+    },
+    "Mathlib.Data.Sym.Sym2": {
+      "blob": "a01018a379b4cd7a861ece7c4616feb97cc62c65",
+      "source_sha256": "1241d2eb56b37f2bcd8fac57c98b1877182ba5b4fe348c8dd9ace043a75314eb",
+      "name": "Mathlib.Data.Sym.Sym2",
+      "imports": [
+        "Mathlib.Algebra.Group.Action.Pi",
+        "Mathlib.Data.Finset.Prod",
+        "Mathlib.Data.SetLike.Basic",
+        "Mathlib.Data.Sym.Basic",
+        "Mathlib.Data.Sym.Sym2.Init"
+      ],
+      "hash": "3251010985258407363",
+      "archive": "2d1de944393855c3.ltar",
+      "archive_sha256": "6d8fea41f390c930080e95b3867ed4786be63c10d736b88998066a11e7d071fd",
+      "olean_sha256": "0f8116e148b0ae98e31a8105877d231c53847b883d5cd773c30134f0ddc326a1"
+    },
+    "Mathlib.Combinatorics.SimpleGraph.Basic": {
+      "blob": "ecd4d958664116b8911eeb82812b34cba5ca614a",
+      "source_sha256": "4ae488e00352ce30d561946b10766a64c833dcc37974a2990b3069df18ddc5dc",
+      "name": "Mathlib.Combinatorics.SimpleGraph.Basic",
+      "imports": [
+        "Mathlib.Combinatorics.SimpleGraph.Init",
+        "Mathlib.Data.Finite.Prod",
+        "Mathlib.Data.Rel",
+        "Mathlib.Data.Set.Finite.Basic",
+        "Mathlib.Data.Sym.Sym2"
+      ],
+      "hash": "8174381125054781839",
+      "archive": "71713c52d18c598f.ltar",
+      "archive_sha256": "a09d8a7b03e03efa8897940cc3983f38a60546f9085e3cee63e40db13112abe0",
+      "olean_sha256": "af2cbd133b1534d000edcfb5b53ae150936d93774b894a09009b4057cbc56808"
+    }
+  }
+}

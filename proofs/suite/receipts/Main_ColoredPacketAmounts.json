@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredPacketAmounts",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.493737100041471,
+  "source": "1b302c7bbf2d75766bc2452a9fa9134622b1c41a2b2b13b6c67fb50d5a035df9",
+  "olean": "140d716e62b393a9087febc88d378fe47959cc363f7d934facb4d18a04e48b46",
+  "local_import_sha256": {
+    "Main_ColoredCollectionAmounts": "8ea8ec9386bc256b724c4fbef502818351b4d7b90ac07e6f5fac2033ad77c26a",
+    "Main_ColoredCollectionReader": "e20f5f940863724192d3c19239884c0d7c80675bc3cea874f4da970009e7875a"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.gram_fold' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.gram_account' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

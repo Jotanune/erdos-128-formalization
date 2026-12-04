@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyTreeUniversal",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.522969999990892,
+  "source": "8a119caf4cdcada2ff2db6aca0fceba20988342f1cadb555a80a26775d01aeca",
+  "olean": "63f755fc950f225bed4de8a2a121b4484ded74bb59d51802c64553eb04561246",
+  "output": "'SparseHalfSuite.ReplayBounds.leaf_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.all_tree_means' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

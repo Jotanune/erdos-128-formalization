@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestDirectSplit",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.14185360004194,
+  "source": "e26d46bb99df2b2b231b68074d1e761628c1020c70f7e980d7fc9774277bc3f6",
+  "olean": "34b48c59767dbe91eddc9d4dcb902781f252c580308951d53173fdaf50cad68f",
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.split_record_covers' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.split_panel_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

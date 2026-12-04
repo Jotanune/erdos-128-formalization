@@ -1,0 +1,10 @@
+{
+  "module": "Main_CubicPartitions",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.797388200007845,
+  "source": "bc371f60718b971fdd86214fcc8b213a1d1ccd1c69eba0603f4a832240d1d8b7",
+  "olean": "c464f7bcf885ea2d5a2265a68b8ccf167f60e700ac75b2d689dec301143fe052",
+  "output": "'SparseHalfSuite.CubicLaw.parts_quota' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubicLaw.parts_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

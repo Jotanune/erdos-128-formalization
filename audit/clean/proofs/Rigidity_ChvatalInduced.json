@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "7f3aaa4dacc2e9bf2889b2a645e173875372957548006946a9dcb8545549b482",
+  "olean": "e62cf329d34fa2892c1511806b718645dbacfe3350a3fb1d42ff4dcf39c9cf5a",
+  "threads": 1,
+  "seconds": 2.341053069001646,
+  "output": "'SparseHalfSuite.ChvatalModel.Supports.four_sets_maximal' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.independent_card' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.induced_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

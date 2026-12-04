@@ -1,0 +1,79 @@
+{
+  "event_ref": "journal:proof:certify:5f3d2253b4941b033217f93aaffd0ee86ca3af3bda46f356e6f5f07155db0fdb",
+  "schema_version": 1,
+  "type": "obligation_certification",
+  "obligation_key": "2521986a07263ccd79a80e07fa86943652c649013f63b6874bc111fa14f29dc2",
+  "verifier": "b07-rational-high-cut-interior-right",
+  "certificate": {
+    "kind": "b07-audited-rational-full-high-cut-interior-right",
+    "scope": "i(G,w) > 411/10000 and every minimum cut has smaller-side mass 3/8 < x < 23/50 and some minimum cut has smaller-side mass x >= 4339/10000",
+    "conclusion": "beta(G,w) < 489/20000",
+    "audit_handoff": "journal:handoff:6fd0cfff36f969234b75c6dccc9af60be3cd7edb6c31b4be49f3af8f74c527fc",
+    "audit_discovery_provenance": "journal:discovery:externally-conditioned:b07-tighter-uniform-interior-right-mass",
+    "lab_artifacts": {
+      "cycles/b07/audit.md": "5ad428e077fa8f7b011b21839777f773ef6b9d69e60cdb5a6d01e64bae5491c7",
+      "cycles/b07/audit_certificate.py": "32d0e641e8b0a65cf254edf2dd94c85fdfd253f588f559fe4fe0e5e7c9f9309b",
+      "cycles/b07/checks_auditor.json": "6deda6cb005fc3d3cb44e77ce8ed1dac126188aaf971bb5bef68a23e315de6f6",
+      "cycles/b07/handoff_auditor.json": "b4dd08752ffaef1b8898ae51643a87e0fa484c26d93924cf09520f223d93a3d0",
+      "cycles/b07/discovery_receipt_auditor.json": "2331d14d07a5491abf290498a79d3e718f7b9d16857d4ec9d7049d9b360a8e88"
+    },
+    "external": [
+      "Balogh–Clemen–Lidický, Max Cuts in Triangle-free Graphs, arXiv:2103.14179v1, Theorem 1.2(a,b)",
+      "Balogh–Clemen–Lidický, 10 Problems for Partitions of Triangle-free Graphs, arXiv:2203.15764v1, Theorems 1.1 and 1.6 via the weighted C26 centered law"
+    ]
+  },
+  "verified": true,
+  "verification": {
+    "verified": true,
+    "code": "b07-audited-rational-full-high-cut-interior-right",
+    "statement": "For every finite simple triangle-free graph G with normalized nonnegative real capacities w, if the minimum interior cut energy i(G,w) > 411/10000 and every minimum cut has a smaller side of mass 3/8 < x < 23/50 and some minimum cut has a smaller side of mass x >= 4339/10000, then beta(G,w) < 489/20000.",
+    "scope": "i(G,w) > 411/10000 and every minimum cut has smaller-side mass 3/8 < x < 23/50 and some minimum cut has smaller-side mass x >= 4339/10000",
+    "conclusion": "beta(G,w) < 489/20000",
+    "audit_handoff": "journal:handoff:6fd0cfff36f969234b75c6dccc9af60be3cd7edb6c31b4be49f3af8f74c527fc",
+    "audit_discovery_provenance": "journal:discovery:externally-conditioned:b07-tighter-uniform-interior-right-mass",
+    "lab_artifacts": {
+      "cycles/b07/audit.md": "5ad428e077fa8f7b011b21839777f773ef6b9d69e60cdb5a6d01e64bae5491c7",
+      "cycles/b07/audit_certificate.py": "32d0e641e8b0a65cf254edf2dd94c85fdfd253f588f559fe4fe0e5e7c9f9309b",
+      "cycles/b07/checks_auditor.json": "6deda6cb005fc3d3cb44e77ce8ed1dac126188aaf971bb5bef68a23e315de6f6",
+      "cycles/b07/handoff_auditor.json": "b4dd08752ffaef1b8898ae51643a87e0fa484c26d93924cf09520f223d93a3d0",
+      "cycles/b07/discovery_receipt_auditor.json": "2331d14d07a5491abf290498a79d3e718f7b9d16857d4ec9d7049d9b360a8e88"
+    },
+    "external": [
+      "Balogh–Clemen–Lidický, Max Cuts in Triangle-free Graphs, arXiv:2103.14179v1, Theorem 1.2(a,b)",
+      "Balogh–Clemen–Lidický, 10 Problems for Partitions of Triangle-free Graphs, arXiv:2203.15764v1, Theorems 1.1 and 1.6 via the weighted C26 centered law"
+    ],
+    "arithmetic": {
+      "target": "489/20000",
+      "alpha_margin": "67/12500000",
+      "closed_compact_cells": 256,
+      "compact_interval": [
+        "4339/10000",
+        "219/500"
+      ],
+      "compact_minima": {
+        "q_guard_slack": "488466526/7954521575",
+        "D_lower": "11140777815474285226/38644919286580704825",
+        "negative_price_slope_slack": "287039721584635653481737397252434940586647838517536193060035346502374656/44972246940700688328581442062855438857892986362220887305209291603628451",
+        "K_lower": "22816774833/2380737963058",
+        "linear_gap_in_normalized_J": "21250042211907050209902356023004571224/31788477736547891655995040323170190560923",
+        "convex_gap_in_normalized_J": "990444744313494691270730109844049739590588514203327/1093718148861602755876235939644381799076084537989282304",
+        "derived_i_floor_surplus_over_411_10000": "27493314457/30332928000000"
+      },
+      "cubic_interval": {
+        "left": "219/500",
+        "right": "23/50",
+        "right_open": true
+      },
+      "cubic_join_gap_in_beta": "1002367/396210000000",
+      "cubic_derivative_upper": "-2533947/14687500"
+    }
+  },
+  "closure": {
+    "closed": 3,
+    "percent": "100/3",
+    "open_frontier": [
+      "af02f958d53722adc46b0366bbf12ab6ad4238d54116aa71087601036558dd76",
+      "e5ff8a769f1b33f23b7cc4fcfdd5f0aadb7c24a3819628bf37aa05297148ea81"
+    ]
+  }
+}

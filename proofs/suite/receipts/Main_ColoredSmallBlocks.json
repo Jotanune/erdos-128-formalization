@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredSmallBlocks",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.673111299984157,
+  "source": "c46d49d44e1a89dfab9d9fcf41cc2f904a8cb9b237a5d519dbeb3e0bacb28afc",
+  "olean": "b45b317ff367e80e5289e0af5ed6a53ae17b02b96bc9817e0260da8811d07c56",
+  "local_import_sha256": {
+    "Main_ColoredSmallOrbit": "143ea5cd9c2053412def536b20a7b368890ba922b380b97cb976d062d510abf0",
+    "Main_ColoredTableCoverage": "8cbf789ef5d1ae6f7fb37ac879e2b98da174e1554bf5b177fe172b531719ba63"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.assemble_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

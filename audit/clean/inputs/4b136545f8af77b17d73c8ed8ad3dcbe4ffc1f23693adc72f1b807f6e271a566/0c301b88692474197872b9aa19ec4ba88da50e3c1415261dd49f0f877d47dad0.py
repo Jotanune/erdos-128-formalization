@@ -1,0 +1,312 @@
+"""Audit an extracted scientific release and reconstruct its proofs or bilingual papers."""
+import argparse
+from contextlib import contextmanager
+import hashlib
+import json
+import os
+import platform
+import re
+import shutil
+import subprocess
+import sys
+import time
+from pathlib import Path, PurePosixPath
+
+BASE=Path(__file__).resolve().parents[1]
+THREADS={k:"1" for k in ("OMP_NUM_THREADS","OPENBLAS_NUM_THREADS","MKL_NUM_THREADS","RAYON_NUM_THREADS")}
+MATHLIB="308445d7985027f538e281e18df29ca16ede2ba3"
+
+def check(ok,message):
+    if not ok:raise ValueError(message)
+
+def sha(path):
+    with path.open("rb") as f:return hashlib.file_digest(f,"sha256").hexdigest()
+
+def under(base,rel):
+    a=PurePosixPath(rel)
+    check(rel==a.as_posix() and a.parts and not a.is_absolute() and not (set(a.parts)&{"",".",".."}) and
+          not any(c in rel for c in ("\\",":","\0")),"Invalid relative path: "+rel)
+    p=base.joinpath(*a.parts)
+    check(p.resolve().is_relative_to(base) and all(not q.is_symlink() for q in (p,*[v for v in p.parents if v.is_relative_to(base)])),
+          "Path leaves the release: "+rel)
+    return p
+
+def integrity(m):
+    check(m["schema"]==1 and m["mathlib"]==MATHLIB and m["lean"]=="4.21.0","Unexpected environment")
+    for rel,item in m["files"].items():
+        p=under(BASE,rel)
+        check(p.is_file() and p.stat().st_size==item["bytes"] and sha(p)==item["sha256"],rel)
+    check(len(m["editions"])==8 and len(m["english_archives"])==4,"Edition counts")
+    for mod,rec in m["modules"].items():
+        check(re.fullmatch(r"[A-Za-z][A-Za-z_0-9]*",mod) and all(k in m["modules"] for k in rec["dependencies"]),mod)
+        original=json.loads(under(BASE,rec["receipt"]).read_bytes())
+        check(original["module"]==mod and original["source"]==m["files"][rec["source"]]["sha256"] and
+              original["olean"]==m["files"][rec["object"]]["sha256"],mod)
+    if m["status"]=="Verified scientific release":
+        gate=m["strict_verification"]
+        check(gate["returncode"]==0 and gate["command"]==["python","verify_suite.py","--check-report","--require-complete"],"Strict release gate")
+        check(m["files"]["audit/strict-verification.log"]["sha256"]==gate["log"],"Release log")
+        check(m["files"]["audit/lean_suite_manifest.json"]["sha256"]==gate["formal_manifest"],"Formal manifest")
+        catalogue=m["documentary_sources"]
+        ledger=json.loads(under(BASE,catalogue["portable_ledger"]).read_bytes())
+        decisions=json.loads(under(BASE,catalogue["decisions"]).read_bytes())
+        check(set(decisions["cards"])==set(ledger["cards"]) and len(ledger["cards"])==2046,"Catalogue identity")
+        rows=0
+        for group,name in catalogue["source_indexes"].items():
+            check(m["files"][name]["sha256"]==decisions["source_sha256"][group],name)
+            entries=json.loads(under(BASE,name).read_bytes())
+            if group=="monograph":entries=entries["records"]
+            for entry in entries:
+                raw=ledger["rows"][group+"/"+entry["id"]];card=ledger["cards"][raw]
+                fields={key:entry.get(value if group=="checkpoint" else key)
+                        for key,value in ledger["source_fields"].items()}
+                check(fields==card["statement_fields"],"Historical statement: "+raw)
+                h=card["one_verified_cited_object"]["sha256"]
+                check(m["files"][catalogue["objects"][h]]["sha256"]==h,"Historical source: "+raw)
+            rows+=len(entries)
+        check(rows==3319 and set(catalogue["cycles"])==set(decisions["cycles"])=={f"B{i:02}" for i in range(1,84)},"Catalogue populations")
+        for key,source in catalogue["cycles"].items():
+            hashes={m["files"][p]["sha256"] for p in source.values()}
+            decision=decisions["cycles"][key];check(decision["primary_sha256"] in hashes,key)
+            private=decision["locator"].get("private")
+            if private:check(private["sha256"] in hashes,key)
+    print(m["status"],len(m["files"]),"checked members,",len(m["modules"]),"Lean modules",flush=True)
+
+def sequence(mods,requested):
+    done=set();active=set();order=[]
+    def visit(n):
+        check(n in mods and n not in active,"Missing or cyclic module "+n)
+        if n in done:return
+        active.add(n)
+        for k in dict.fromkeys(mods[n]["dependencies"]+mods[n].get("compiler_dependencies",[])):visit(k)
+        active.remove(n);done.add(n);order.append(n)
+    for n in requested or sorted(mods):visit(n)
+    return order
+
+def identity(data):
+    return hashlib.sha256(json.dumps(data, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+
+
+def proof_scopes(m, order):
+    """The verifier-only identity is stable across editorial changes and unrelated new modules."""
+    files = m["files"]
+    environment = identity({"version": m["lean"], "mathlib": m["mathlib"], "pins": m["pins"],
+                            "caches": [(p,files[p]["sha256"]) for p in m["cache_precedence"]],
+                            "toolchain": {p:v["sha256"] for p,v in files.items() if p.startswith("runtime/toolchain/")}})
+    inputs = {}
+    for n in order:
+        cfg = m["modules"][n]
+        deps = sorted(set(cfg["dependencies"] + cfg.get("compiler_dependencies", [])))
+        native = [(flag, value if flag == "option" else files[value]["sha256"]) for flag, value in cfg["native_flags"]]
+        inputs[n] = identity({"format": 1, "environment": environment, "module": n,
+                              "source": files[cfg["source"]]["sha256"], "expected_object": files[cfg["object"]]["sha256"],
+                              "native": native, "imports": [(k, inputs[k]) for k in deps]})
+    return inputs
+
+
+def completed_run(journal, obj, scope, expected, output):
+    if not (obj.is_file() and journal.is_file()):
+        return False
+    record = json.loads(journal.read_bytes())
+    return (record.get("closure_sha256") == scope and record.get("olean") == expected == sha(obj)
+            and record.get("threads") == 1 and 0 < record.get("seconds", 0) <= 60
+            and record.get("output", "").strip() == output.strip())
+
+
+@contextmanager
+def host_slot(args):
+    # The optional caller is the Windows fair scheduler, outside the WSL mount namespace.
+    if not getattr(host_slot,"active",False) or Path(args[0]).name not in {"lean","gcc"}:
+        yield
+        return
+    token=str(time.monotonic_ns())
+    print("SLOT_REQUEST",token,flush=True)
+    check(sys.stdin.readline().strip()=="GRANT "+token,"Host scheduler disconnected before grant")
+    try:yield
+    finally:print("SLOT_DONE",token,flush=True)
+
+
+def proc(args,where,env,limit=60):
+    with host_slot(args):
+        start=time.monotonic()
+        p=subprocess.run(list(map(str,args)),cwd=where,env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,
+                         text=True,encoding="utf-8",errors="replace",timeout=limit)
+    if p.returncode:raise RuntimeError(f"{where}: {args[0]} returned {p.returncode}\n{p.stdout[-8000:]}")
+    return time.monotonic()-start,p.stdout
+
+def caches(m,work,env,mount):
+    images=[under(BASE,rel) for rel in m["cache_precedence"]]
+    merged=work/"mathlib";merged.mkdir(exist_ok=True)
+    if mount:
+        chosen=[]
+        for i,img in enumerate(images):
+            folder=work/f"cache-{i}";folder.mkdir(exist_ok=True)
+            proc(["mount","--no-mtab","-t","squashfs","-o","loop,ro",img,folder],work,env)
+            chosen.append(folder)
+        # Lean chooses a package root before opening its individual module.
+        # All Mathlib directories must be presented as one union.
+        proc(["mount","--no-mtab","-t","overlay","-o","ro,lowerdir="+":".join(map(str,chosen)),"overlay",merged],work,env)
+    else:
+        for i,img in enumerate(reversed(images)):
+            marker=work/f"expanded-layer-{i}.sha256";h=m["files"][img.relative_to(BASE).as_posix()]["sha256"]
+            if marker.exists():
+                check(marker.read_text()==h,"Cache revision changed; select a fresh workspace")
+                continue
+            subprocess.run(["unsquashfs","-processors","1","-no-progress","-no-xattrs","-force","-d",str(merged),str(img)],
+                           cwd=work,env=env,check=True)
+            marker.write_text(h)
+    return [merged]
+
+def rebuild_plugin(m,libname,work,env,lean):
+    """Regenerate the original compiler IR from freshly built owners, then relink its ELF."""
+    folder=work/"plugins";folder.mkdir(exist_ok=True)
+    spec=m["native_recipes"][libname];dest=folder/libname
+    expected=m["files"][spec["reference"]]["sha256"]
+    if dest.exists() and sha(dest)==expected:return dest
+    base=["gcc","-O2","-DNDEBUG","-fPIC","-shared","-I"+str(BASE/"native/include")]
+    syslib="-L"+str(BASE/"runtime/toolchain/lib/lean")
+    if libname=="libArchiveRat.so":
+        inputs=[str(under(BASE,x)) for x in spec["inputs"]]
+        cmd=base+inputs+[syslib,"-Wl,-z,defs","-lleanshared","-o",str(dest)]
+    else:
+        rebuild_plugin(m,"libArchiveRat.so",work,env,lean)
+        exe=under(BASE,spec["extractor"])
+        shutil.copyfile(exe,folder/exe.name)
+        proc([lean,"-j","1","--run",exe.name],folder,env)
+        for key in ("c","symbols"):
+            ref=under(BASE,spec[key])
+            check(sha(folder/ref.name)==m["files"][spec[key]]["sha256"],"Re-emitted IR differs: "+ref.name)
+        cmd=base+[Path(spec["c"]).name,"-L"+str(folder),"-lArchiveRat",syslib,
+                  "-Wl,--version-script="+str(under(BASE,spec["export"])),"-Wl,-z,defs","-lleanshared","-o",str(dest)]
+    proc(cmd,folder,env)
+    check(sha(dest)==expected,"Relinked ELF differs for "+libname+"; reproduce the GCC version in native/joint/build-manifest.json")
+    return dest
+
+def reuse_proof(source_work,work,name,scope,expected,output):
+    prior=source_work/"proofs"/(name+".json")
+    original=source_work/"objects"/(name+".olean")
+    if not completed_run(prior,original,scope,expected,output):return False
+    target=work/"objects"/(name+".olean")
+    partial=target.with_suffix(".pending")
+    shutil.copyfile(original,partial)
+    check(sha(partial)==expected,"Previous rebuild changed during copy: "+name)
+    partial.replace(target)
+    target=work/"proofs"/(name+".json")
+    partial=target.with_suffix(".pending")
+    shutil.copyfile(prior,partial);partial.replace(target)
+    check(completed_run(target,work/"objects"/(name+".olean"),scope,expected,output),name)
+    return True
+
+
+def prove(m,work,names,mount,archived_native,previous=None):
+    import resource
+    check(platform.system()=="Linux" and platform.machine()=="x86_64","Use Linux x86_64 (including WSL2)")
+    objs=work/"objects";sources=work/"source";logs=work/"proofs"
+    for p in (objs,sources,logs):p.mkdir(exist_ok=True)
+    env={**os.environ,**THREADS,"LC_ALL":"C.UTF-8","TMPDIR":str(work),"HOME":str(work)}
+    layers=caches(m,work,env,mount)
+    sysroot=BASE/"runtime/toolchain";lean=sysroot/"bin/lean"
+    # Shipped suite reference objects are solely comparison targets.
+    for layer in layers:
+        check(not {p.stem for p in layer.glob("*.olean")} & set(m["modules"]),"A reference suite object occurs in a dependency cache")
+    env.update(LEAN_PATH=os.pathsep.join(map(str,[*layers,objs])),LEAN_SYSROOT=str(sysroot))
+    dirs=[work/"plugins"]
+    if archived_native:dirs.extend([BASE/"native/joint",BASE/"native/direct"])
+    dirs.extend([sysroot/"lib/lean",sysroot/"lib"])
+    env["LD_LIBRARY_PATH"]=os.pathsep.join(map(str,dirs))
+    e,version=proc([lean,"--version"],sources,env)
+    check("version 4.21.0," in version and "6741444a63ee" in version,version)
+    rsoft,rhard=resource.getrlimit(resource.RLIMIT_STACK)
+    if rsoft!=resource.RLIM_INFINITY and rsoft<64<<20:
+        resource.setrlimit(resource.RLIMIT_STACK,(64<<20,rhard))
+    order=sequence(m["modules"],names)
+    scopes=proof_scopes(m,order)
+    fingerprint=sha(BASE/"SCIENTIFIC_MANIFEST.json")
+    for name in order:
+        cfg=m["modules"][name];got=m["files"][cfg["object"]]["sha256"]
+        loc=objs/(name+".olean");journal=logs/(name+".json")
+        ref=json.loads(under(BASE,cfg["receipt"]).read_bytes())
+        if completed_run(journal,loc,scopes[name],got,ref["output"]):
+            continue
+        if previous is not None and reuse_proof(previous,work,name,scopes[name],got,ref["output"]):
+            continue
+        src=sources/(name+".lean");shutil.copyfile(under(BASE,cfg["source"]),src)
+        check(sha(src)==m["files"][cfg["source"]]["sha256"],name)
+        temp=objs/(name+".pending.olean");flags=[]
+        for flag,lib in cfg["native_flags"]:
+            if flag=="option":
+                check(lib=="-Dinterpreter.prefer_native=true",lib);flags.append(lib)
+            else:
+                check(flag in ("--plugin","--load-dynlib") and lib.startswith("native/"),lib)
+                path=under(BASE,lib) if archived_native else rebuild_plugin(m,Path(lib).name,work,env,lean)
+                flags.append(flag+"="+str(path))
+        stack=["-s","65536"] if name.startswith(("Main_ForestArchiveUpper","Main_ForestArchiveUnion","Main_ForestMask","Main_ForestArchiveEntire")) else []
+        sec,out=proc([lean,"-j","1",*stack,*flags,"-o",temp,src.name],sources,env)
+        check(sha(temp)==got,"Rebuilt object hash differs for "+name)
+        check(out.strip()==ref["output"].strip(),"Output or axiom listing differs for "+name)
+        temp.replace(loc);rec={"release":fingerprint,"closure_sha256":scopes[name],"olean":got,"threads":1,"seconds":sec,"output":out}
+        tmp=journal.with_suffix(".pending");tmp.write_text(json.dumps(rec,indent=2)+"\n");tmp.replace(journal)
+        print(name,f"{sec:.3f}s",got,flush=True)
+    print("Rebuilt or verified previous isolated rebuild:",len(order),"Lean modules",flush=True)
+
+def documents(m,work):
+    binpath=BASE/"runtime/tex/bin/x86_64-linux"
+    env={**os.environ,**THREADS,"SOURCE_DATE_EPOCH":"1796256000","FORCE_SOURCE_DATE":"1","TZ":"UTC",
+         "HOME":str(work),"TMPDIR":str(work),"PATH":str(binpath)+os.pathsep+os.environ.get("PATH","")}
+    for label in ("TEXMFVAR","TEXMFCONFIG","TEXMFCACHE"):
+        env[label]=str(work/label);Path(env[label]).mkdir(exist_ok=True)
+    rebuilt={}
+    for job,record in m["editions"].items():
+        dst=work/job
+        attempt=0
+        while dst.exists():
+            attempt+=1
+            dst=work/(job+"-run-"+str(attempt))
+        dst.mkdir()
+        bibliography=record["directory"]+"/references.bib"
+        reference=record["directory"]+"/"+job+".bbl"
+        for rel in record["inputs"]:
+            if rel==reference and bibliography in m["files"]:continue
+            p=under(BASE,rel);suffix=p.relative_to(under(BASE,record["directory"]))
+            q=dst/suffix;q.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(p,q)
+        cmd=[binpath/"pdflatex","-halt-on-error","-file-line-error","-interaction=batchmode",job+".tex"]
+        proc(cmd,dst,env,180)
+        if bibliography in m["files"]:
+            shutil.copyfile(under(BASE,bibliography),dst/"references.bib")
+            proc([binpath/"bibtex",job],dst,env,180)
+            check(sha(dst/(job+".bbl"))==m["files"][reference]["sha256"],"Rebuilt bibliography differs: "+job)
+        for _ in range(2):proc(cmd,dst,env,180)
+        check(sha(dst/(job+".pdf"))==m["files"][record["pdf"]]["sha256"],"Rebuilt PDF differs: "+job)
+        rebuilt[job]=dict(source=record["directory"]+"/"+job+".tex",pdf=(dst/(job+".pdf")).relative_to(work).as_posix(),
+                          pdf_sha256=sha(dst/(job+".pdf")),bibliography_sha256=sha(dst/(job+".bbl")),
+                          regenerated_with_bibtex=bibliography in m["files"])
+        print(job,rebuilt[job]["pdf_sha256"],flush=True)
+    receipt=work/"paper-rebuild.json";tmp=receipt.with_suffix(".pending")
+    tmp.write_text(json.dumps(rebuilt,ensure_ascii=False,indent=2)+"\n",encoding="utf-8");tmp.replace(receipt)
+
+
+def cli():
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument("action",choices=("check","lean","papers"))
+    p.add_argument("modules",nargs="*");p.add_argument("--work",default="replay-work")
+    p.add_argument("--archived-native",action="store_true",help="Use the hash-pinned ELF instead of re-emitting its checked IR and recompiling it with GCC")
+    p.add_argument("--mount",action="store_true",help="Mount caches in an isolated Linux mount namespace")
+    p.add_argument("--reuse-replay",type=Path,metavar="WORK_DIRECTORY",help="Reuse matching journals from a previous trusted, independently run local rebuild")
+    p.add_argument("--host-scheduler",action="store_true",help=argparse.SUPPRESS)
+    a=p.parse_args();check(not sys.flags.optimize,"Run Python without -O")
+    host_slot.active=a.host_scheduler
+    check(not a.host_scheduler or a.action=="lean","The fair scheduler applies only to Lean")
+    if a.mount:
+        import ctypes
+        libc=ctypes.CDLL(None,use_errno=True)
+        if libc.unshare(0x00020000)!=0:
+            raise OSError(ctypes.get_errno(),"Cannot open a private mount namespace; omit --mount to extract the pinned images")
+        subprocess.run(["mount","--make-rprivate","/"],check=True)
+    m=json.loads((BASE/"SCIENTIFIC_MANIFEST.json").read_bytes());integrity(m)
+    if a.action=="check":return
+    check(re.fullmatch(r"replay-work(?:-[A-Za-z0-9_-]+)?",a.work),"Workspace name must start with replay-work")
+    work=under(BASE,a.work);work.mkdir(exist_ok=True)
+    if a.reuse_replay is not None:
+        check(a.action=="lean" and a.reuse_replay.is_dir(),"A previous local proof-replay directory is required")
+    if a.action=="lean":prove(m,work,a.modules,a.mount,a.archived_native,a.reuse_replay)
+    else:documents(m,work)
+if __name__=="__main__":cli()

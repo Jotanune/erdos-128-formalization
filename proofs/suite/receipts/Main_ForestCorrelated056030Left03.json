@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestCorrelated056030Left03",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.08185209997464,
+  "source": "e44d23835d6da211b5d508b4cbe7a828f4e4513997d312cf04c84aa746992abb",
+  "olean": "6cf84ff6b2e12df6836c83def15fa6e7d239fa161d31fdc6bef993ec35d96bd0",
+  "output": "'SparseHalfSuite.Correlated056030.left03_ok' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

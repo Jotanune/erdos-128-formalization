@@ -1,0 +1,13 @@
+{
+  "module": "Main_ForestGridBlocks",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.938523199991323,
+  "source": "e88e1b904c3113fc431d0644502fdc9e2b8a6be33588b12278eae48ab894dd3b",
+  "olean": "4a2501ba73fee882fb10750be8669ce096f6a0caed9fe471e57837bbc3a4f5c0",
+  "local_import_sha256": {
+    "Main_ForestFrozenTable": "ad02341fca6497546e28fe7a2ab2bf789164995e99598c7bc7acdfdb543d710a"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.portions_join' depends on axioms: [propext]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.portions_count' depends on axioms: [propext]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.walk_from_marked' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.pass_all_portions' depends on axioms: [propext, Quot.sound]\n"
+}

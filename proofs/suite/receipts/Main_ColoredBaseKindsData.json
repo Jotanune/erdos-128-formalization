@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredBaseKindsData",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.556184399989434,
+  "source": "531e9ff4efe6475bb0a63b2f2a42066e1f261ef20a0de1c013aa1cea41796943",
+  "olean": "59e1e124fa2cf4771933dbfcfb1735881fbea1637f8da98be4d0ba2755fca2a2",
+  "local_import_sha256": {
+    "Main_ColoredGeoKinds": "db3f04197408755a40d3a8e52f1a48efd8841a25e96d3f5e41372463dff8ec57"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.primitive_dimensions' depends on axioms: [propext, Lean.ofReduceBool]\n"
+}

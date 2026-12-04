@@ -1,0 +1,13 @@
+{
+  "module": "Main_CenteredCensusData",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.065765500010457,
+  "source": "c1c6d41e92e3afb5da6e60cd03b1d7a3308f700a3d4db8c4c46bdc15537980b5",
+  "olean": "bdf50b13676b310bdfb5208d91664d2d013001762e8c01c5033f56a4041e501a",
+  "local_import_sha256": {
+    "Main_CensusPrice": "b69448ff05472351a2d05fe5f6bf81c17d3b760d02ce866fb99000d79b705446"
+  },
+  "output": "'SparseHalfSuite.CenteredCensus.factorGram_sym' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CenteredCensus.residual_sym' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

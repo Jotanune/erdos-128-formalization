@@ -1,0 +1,15 @@
+{
+  "module": "Main_ColoredProjectionAssembly",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.0410313999745995,
+  "source": "acfd668ea21d3eaf729b96ecd01e9fde96d9ead353a5a6eeb7d887fd39fce082",
+  "olean": "103ef8cf46ec39dec16ce82f909b9709f9407b246037111855954a118fed4fa1",
+  "local_import_sha256": {
+    "Main_ColoredProjectionExpectation": "083388e346b64ce13a94aac1c41321b12d80b3c71702ecc9e4a6d44930a3c0cd",
+    "Main_ColoredProjectionOwners": "335d112b41217dd08458262add95e79aa785451df64e91e0c80cf65f251b7f52",
+    "Main_ColoredAuxiliaryPrices": "3f7cbd8947aaa758848b7e3b026eca6325249c5de77bcb240c9e6038fc54e123"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.auxMean_div' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.physical_projection' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

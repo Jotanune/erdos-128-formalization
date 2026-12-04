@@ -1,0 +1,54 @@
+{
+  "compiler_inputs": "f734608e4877c69c8881cebe81e269cf57b44e07d664fdfbc854be5048be6af7",
+  "symbols": 60,
+  "flags": [
+    "gcc",
+    "-O2",
+    "-DNDEBUG",
+    "-fPIC",
+    "-shared",
+    "-Iinclude",
+    "UpperArchiveIR.c",
+    "-L.",
+    "-lArchiveRat",
+    "-L../../../nexus_bound/.toolchains/lean-4.21.0-linux/lib/lean",
+    "-Wl,--version-script=upper-exports.map",
+    "-Wl,-z,defs",
+    "-lleanshared",
+    "-o",
+    "libUpperArchiveIR.so"
+  ],
+  "modules": {
+    "Main_Forest": {
+      "source": "e6ffdd926773efe801b764c9856412cab899c541439280d2d797ddd5c1c2aaab",
+      "olean": "38e142e23b4f0ecb90237585bf0f9ec2c864e5f82b221a7523a3c10f488bd745"
+    },
+    "Main_ForestArchiveSelected": {
+      "source": "e36c7c493906e44110d63faaca34109e3575fbb2860494074d75d1c266ff2a3f",
+      "olean": "6beb95a2053abd99e65d839e13ecd72ac244d00d26daae5179ac0b6ced5da540"
+    },
+    "Main_ForestArchiveShape": {
+      "source": "d0b270aebf44b9e3f9e9cb16533ff5671faddddb46c10289b55abb7885b262f7",
+      "olean": "3e22645e44fde3d33d35d4cdc23a4c34f5d4c50711f4cb6f8b26697d604e74d4"
+    },
+    "Main_ForestNumericWitness": {
+      "source": "80794b3822828c03c2fee04d84840ce437666c21cb3a265838cdc15b1829cc82",
+      "olean": "7571f3fd5eb7ba8c46930b0e4f26ee22b681d6385fe7f995357d7035a07bda8b"
+    },
+    "Main_ForestOuterTable": {
+      "source": "34a0eefeba69b36e317ff0cccd4f764c582e590b613b8ad5d819531f2b34d342",
+      "olean": "7f9c93b2b4cf42cdfb5a3fb66cde382ccabf44251430ccd565ea22eadf391a76"
+    },
+    "Main_ForestRoots": {
+      "source": "9711ef9a129e68fcdf6c7db6e0f84a3f9fb75ffbc94669152cdfb650bcf94fae",
+      "olean": "906ac4fa9e383092c7d6279cf89c34e9933c8b4625174e2120590905cbc49345"
+    }
+  },
+  "files": {
+    "UpperExtract.lean": "de5fa9b15ac2ae52711f8eb9670050fe3ec0489769c75c2cd036158620596ba3",
+    "UpperArchiveIR.c": "6dabeb347d33fe88f68438dae6e38cc3c15743549df454ce142a25d5d74efd70",
+    "UpperArchiveIR.symbols": "d56afd04af598138a32f90178563c08d70c2a3d3f890cd5e910ff08be4206e8d",
+    "upper-exports.map": "e8b50ae57e3e57c1fa3e738b8aedfadd4dbfb60bdf80bcc9aaa71617b1b64111",
+    "libUpperArchiveIR.so": "8a1d3cfb44d17b52f8c702c4fdce2bb3a380655f3ee94766ff24c5ae84557969"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyTreeLaw",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.796473699971102,
+  "source": "36d14be7b392872277188de3d9d40268b7829512d4846ccb70c613c8c8bf2367",
+  "olean": "69d73fdbb391ace9f98d7ee70d3d7ea572f6f9ac824338e036dedb28d8679b10",
+  "output": "'SparseHalfSuite.ReplayBounds.selected_tree_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.physical_tree_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

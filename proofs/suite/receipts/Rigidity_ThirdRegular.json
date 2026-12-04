@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ThirdRegular",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.19075690000318,
+  "source": "4ce450a1651a66d2075dc6e77697b0b77e85b5fe8ca0c7f5bd079cf0d42cc17f",
+  "olean": "717ef9421f33fe9db55a985e1302a8f67ab04e891c48c05ddac5b5eb9b602a67",
+  "output": "'SparseHalfSuite.Graphon.third_variance_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.third_regular_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

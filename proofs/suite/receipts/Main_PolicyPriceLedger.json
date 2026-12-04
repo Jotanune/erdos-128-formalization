@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyPriceLedger",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.62011719995644,
+  "source": "f3ae9de02c65d4c6cb28678bc3c64d16758094da051168cdf85ce3eb5d0b8602",
+  "olean": "e49f5f688b1f52e3e6858939d2967b579235296056b8e1a6687bbaf0350f8c22",
+  "output": "'SparseHalfSuite.ReplayBounds.row_price_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.graph_price_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

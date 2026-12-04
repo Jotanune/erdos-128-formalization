@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_HalfRegularCut",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.306072299950756,
+  "source": "7af8aa97deba8c4fdfd2a789c32b20ad80dbe20352118f4b198076e1fcab7417",
+  "olean": "ea5d8837576747bd7744fa209bdcea4224aa397ae50c6ca85c0b1bbcd98d366f",
+  "output": "'SparseHalfSuite.Graphon.complementary_neighbours' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.half_regular_edges' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

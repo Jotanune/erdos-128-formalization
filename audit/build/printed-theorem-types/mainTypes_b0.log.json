@@ -1,0 +1,30 @@
+{
+  "name": "mainTypes_b0",
+  "command": [
+    "wsl",
+    "-d",
+    "Ubuntu-24.04",
+    "--user",
+    "root",
+    "--cd",
+    "/mnt/d/Proyectos/Mates/Erdos128/arxiv_suite_v2/build/printed-theorem-types",
+    "--exec",
+    "/usr/bin/timeout",
+    "-k",
+    "0.1",
+    "59",
+    "/usr/bin/unshare",
+    "--mount",
+    "--propagation",
+    "private",
+    "/bin/bash",
+    "./lean_native.sh",
+    "mainTypes_b0.lean"
+  ],
+  "seconds": 17.79763379995711,
+  "returncode": 0,
+  "threads": 1,
+  "timeout": 59,
+  "output": "TYPE R4Sphere.bclnv_spherical_bound\n@R4Sphere.bclnv_spherical_bound : ∀ {ι : Type} [inst : Fintype ι] [DecidableEq ι],\n  R4Sphere.UnweightedSignlessBound (15 / 94) →\n    ∀ (A : R3Spectral.M ι),\n      R4Sphere.TF A →\n        ∀ w ∈ stdSimplex ℝ ι,\n          ∃ X ∈ R3Spectral.corr,\n            IsMinOn (R3Spectral.gramCost A w) R3Spectral.corr X ∧ R3Spectral.gramCost A w X ≤ 15 / 188\n'R4Sphere.bclnv_spherical_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\nTYPE R4Sphere.ccz_spherical_bound\n@R4Sphere.ccz_spherical_bound : ∀ {ι : Type} [inst : Fintype ι] [DecidableEq ι],\n  R4Sphere.UnweightedSignlessBound (7 / 50) →\n    ∀ (A : R3Spectral.M ι),\n      R4Sphere.TF A →\n        ∀ w ∈ stdSimplex ℝ ι,\n          ∃ X ∈ R3Spectral.corr,\n            IsMinOn (R3Spectral.gramCost A w) R3Spectral.corr X ∧ R3Spectral.gramCost A w X ≤ 7 / 100\n'R4Sphere.ccz_spherical_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\nTYPE R4Sphere.sphereFromUnweighted\n@R4Sphere.sphereFromUnweighted : ∀ {ι : Type} [inst : Fintype ι] [DecidableEq ι] (A : R3Spectral.M ι),\n  R4Sphere.TF A →\n    ∀ (c : ℝ),\n      R4Sphere.UnweightedSignlessBound c →\n        ∀ w ∈ stdSimplex ℝ ι,\n          ∃ X ∈ R3Spectral.corr, IsMinOn (R3Spectral.gramCost A w) R3Spectral.corr X ∧ R3Spectral.gramCost A w X ≤ c / 2\n'R4Sphere.sphereFromUnweighted' depends on axioms: [propext, Classical.choice, Quot.sound]\nTYPE SparseHalfSuite.ControlExtrema.higman_sims_hundred\nSparseHalfSuite.ControlExtrema.higman_sims_hundred : SparseHalfSuite.beta\n    (SparseHalfSuite.FiniteCheck.realMatrix (SparseHalfSuite.SphericalExact.adj R2Controls.g1))\n    (SparseHalfSuite.Regular.uniform (Fin 100)) =\n  7 / 400\n'SparseHalfSuite.ControlExtrema.higman_sims_hundred' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\nTYPE SparseHalfSuite.ControlExtrema.wagner_hundred\nSparseHalfSuite.ControlExtrema.wagner_hundred : SparseHalfSuite.beta\n    (fun i j => ↑(SparseHalfSuite.ControlExtrema.WagnerHundred.adjacency i j))\n    (SparseHalfSuite.ControlExtrema.weights (fun x => 1) 100) =\n  143 / 10000\n'SparseHalfSuite.ControlExtrema.wagner_hundred' depends on axioms: [propext, Classical.choice, Quot.sound]\nTYPE SparseHalfSuite.ReplayBounds.hybrid_cost\nSparseHalfSuite.ReplayBounds.hybrid_cost : ∀ (d : R2Replay.Data)\n  (starts : List SparseHalfSuite.ReplayBounds.SpectralStart) (corrected : Bool) (ps : List SpectralReplay.Proposal)\n  {a b : ℕ},\n  0 < b →\n    d.graph.valid = Bool.true →\n      SparseHalfSuite.ReplayBounds.CheckSpread d →\n        SparseHalfSuite.ReplayBounds.hybridBill d starts corrected ps a b = Bool.true →\n          SparseHalfSuite.ReplayBounds.HybridCost d starts corrected ps (↑a / ↑b)\n'SparseHalfSuite.ReplayBounds.hybrid_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\nTYPE SparseHalfSuite.SignLaw.cubic_window\n@SparseHalfSuite.SignLaw.cubic_window : ∀ {I Ω : Type} [inst : Fintype I] [DecidableEq I] [inst_2 : Fintype Ω]\n  (A : R3Spectral.M I),\n  R3Spectral.symm A →\n    (∀ (i j : I), 0 ≤ A i j) →\n      ∀ {w : R3Spectral.V I},\n        SparseHalfSuite.capacities w →\n          ∀ {X : R3Spectral.M I},\n            X ∈ R3Spectral.corr →\n              ∀ {p : Ω → ℝ},\n                SparseHalfSuite.capacities p →\n                  ∀ (s : Ω → R3Spectral.V I),\n                    (∀ (a : Ω) (i : I), s a i = 1 ∨ s a i = -1) →\n                      SparseHalfSuite.SignLaw.Angular p s X →\n                        SparseHalfSuite.SignLaw.GWRatio →\n                          (∀ (i : I), R3Spectral.row X w i = 0) →\n                            R3Spectral.form A w w ≤ 3197 / 10000 →\n                              R3Spectral.gramCost A w X ≤ 1 / 40 →\n                                ∑ i, ∑ j, w i * w j * |X i j| ^ 3 ≤ 1 / 50 →\n                                  SparseHalfSuite.beta A w ≤ 464617 / 20000000 ∧ SparseHalfSuite.beta A w < 3 / 125\n'SparseHalfSuite.SignLaw.cubic_window' depends on axioms: [propext, Classical.choice, Quot.sound]\nTYPE SparseHalfSuite.SphericalHalf.floor\n@SparseHalfSuite.SphericalHalf.floor : ∀ {I : Type} [inst : Fintype I] [DecidableEq I] {A : R3Spectral.M I},\n  R3Spectral.symm A →\n    (∀ (i : I), A i i = 0) →\n      (∀ (i j : I), 0 ≤ A i j) →\n        ∀ {w : R3Spectral.V I},\n          SparseHalfSuite.capacities w →\n            ∀ (median : ℝ),\n              Max.max 0 (R4Sphere.sphereValue A w / 4 - (∑ i, w i * |R3Spectral.row A w i - median|) / 4) ≤\n                SparseHalfSuite.beta A w\n'SparseHalfSuite.SphericalHalf.floor' depends on axioms: [propext, Classical.choice, Quot.sound]\nTYPE SparseHalfSuite.VegaDegree.minimum_degree_sparse\nSparseHalfSuite.VegaDegree.minimum_degree_sparse : SparseHalfSuite.VegaDegree.MaximalClassification →\n  SparseHalfSuite.VegaDegree.VegaRegularizers →\n    SparseHalfSuite.VegaDegree.AndrasfaiSparse →\n      ∀ {n : ℕ} (a : SparseHalfSuite.VegaDegree.Adj n),\n        SparseHalfSuite.VegaDegree.TriangleFree a →\n          (∀ (i : Fin n), 13 * n ≤ 38 * SparseHalfSuite.VegaDegree.degree a i) →\n            SparseHalfSuite.VegaDegree.SparseSubset a\n'SparseHalfSuite.VegaDegree.minimum_degree_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "source_sha256": "38e759a968c560983f61d1fe9c127536c17ebdf338d958cfa4ceac8e25e2c131"
+}

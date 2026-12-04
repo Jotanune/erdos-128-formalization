@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_PivotCensus",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 44,
+  "seconds": 3.2151314000366256,
+  "source": "31517b26feefbebe647f60b18014aa89afecabab771390dbfcea7414a0f2c832",
+  "olean": "e0fd35839653d54fbed0dcbebe083d1340cff0cea0ad54ef1612bc8e4c2e717f",
+  "output": "'SparseHalfSuite.PivotCensus.admissible' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.PivotCensus.exact_pivots' depends on axioms: [propext, Lean.ofReduceBool]\n"
+}

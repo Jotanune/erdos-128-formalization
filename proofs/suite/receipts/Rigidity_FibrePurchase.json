@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_FibrePurchase",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.792936200043187,
+  "source": "4d2c605caea1a41c591dd8da096737545fb93cf303ffc10d68881b1f920dba90",
+  "olean": "35a98dd2972f8b9ce360178ebbd1cd4880bd9d656d3c41e0e0a8f01456dc6043",
+  "output": "'SparseHalfSuite.FiniteRows.selected_fibres' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteRows.finite_pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

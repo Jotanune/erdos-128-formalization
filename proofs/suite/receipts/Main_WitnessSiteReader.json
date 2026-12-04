@@ -1,0 +1,13 @@
+{
+  "module": "Main_WitnessSiteReader",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.010459000011906,
+  "source": "149777e5da4f8ce4eb8f76b23a5f1dad34d0d3acf55e57bf47dbf4d86812d340",
+  "olean": "d380647b16156272703990b74f4669363040ddf6c89ceebcc1a81fec817d90d6",
+  "local_import_sha256": {
+    "Main_WitnessSiteRows": "81896402dc760d2873fe6cbac24c1f4ecad2098fb0e050a1be4bac22f165bd44"
+  },
+  "output": "'SparseHalfSuite.OneSite.all_row_slacks' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.OneSite.all_transport_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

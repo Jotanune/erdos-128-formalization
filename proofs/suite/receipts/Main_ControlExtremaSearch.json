@@ -1,0 +1,13 @@
+{
+  "module": "Main_ControlExtremaSearch",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.928766500030179,
+  "source": "16b2fb52af5006c1d0904b88de57464420f9f9c0580f7376ce65fa4525f239b9",
+  "olean": "967f3f9392b436098b06a9e29675bd8bf93ac327bffe1d240ae3a9cc9043472d",
+  "local_import_sha256": {
+    "Main_ControlExtremaPrices": "b405ac13b741414278ba2c74d79198df00f2fa3f86022e4307102c6739e7f400"
+  },
+  "output": "'SparseHalfSuite.ControlExtrema.stopped' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlExtrema.search_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

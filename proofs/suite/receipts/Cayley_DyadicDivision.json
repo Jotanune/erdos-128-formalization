@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_DyadicDivision",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.952062500000466,
+  "source": "3d3112bb105771f84ba6a43982f12ba8810396c6ac768902d8e92c05b15f1246",
+  "olean": "7b86b45f27e77d63e8431c2b3e47fa0f2e7cb9b79490e09ce29755adf39aebb6",
+  "output": "'SparseHalfSuite.Dyadic.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Dyadic.at_one_division' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Dyadic.divide_once' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Dyadic.divide_iterate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Dyadic.dyadic_binomial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Dyadic.even_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

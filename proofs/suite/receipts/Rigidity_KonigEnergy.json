@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KonigEnergy",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.123823999951128,
+  "source": "05d052465fa3631abc173b7b17ac0da295ad3a71721d37e005d195080b9726b5",
+  "olean": "d8fa5f82a8c9a02c9690eaff95f9b349ff461d165733c93ce4d0c41d81f5a0f9",
+  "output": "'SparseHalfSuite.Transport.weighted_columns' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Transport.opposite_energy_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

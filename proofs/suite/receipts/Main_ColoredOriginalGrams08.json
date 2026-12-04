@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredOriginalGrams08",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.9714647000073455,
+  "source": "6bb36cb78a86015232044987a785d338c41913dff9131affa60a3cff3f6b045a",
+  "olean": "01d9f5a6bc246edcca237b7a685b17fa9adbbe3a99c543a20a859599b315bf41",
+  "local_import_sha256": {
+    "Main_ColoredGramProgram": "8bb4197fbc0aee77213b43beb5833e398bb64bef7a6fa9568d3ef6b549e6aaa9",
+    "Main_ColoredJointRegister": "618b4c62bcccd28728a60896418e76f70db316a35d36b82deaed357c183f4023"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.original_grams_08' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

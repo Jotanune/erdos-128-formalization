@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestMixedReader",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.618195999995805,
+  "source": "fabd3e3a4e94c4e60d5f2743cb34d835167c30c469de4b61171256a0aa65ce08",
+  "olean": "2bd925fd89310d2b5e93b43dd8af83fd4380997a3db09f8dbc200c63353a9db0",
+  "output": "'SparseHalfSuite.Cuts.mixed_forest_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.mixed_forest_closed_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

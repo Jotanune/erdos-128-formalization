@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_RepairSites",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.987916600017343,
+  "source": "f5b55fba6eeea1a70ae622b281ffedff1f381d43f8221d3a84b8216c87aaafeb",
+  "olean": "1fac94cf167428cb5fd092364bd90a3b1bdee5f585f5e8adc25359f8db1b2e49",
+  "output": "'SparseHalfSuite.Graphon.repair_site_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.repair_site_independence' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

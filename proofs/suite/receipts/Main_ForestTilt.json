@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestTilt",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.829524000000674,
+  "source": "a45a0a84295898f04f6f4744c5814060aa9b0953b8f9c9ab5224304ef25831d2",
+  "olean": "ea2965e3d802a3e906b66eed00995cc887341f78d605ab2c268b7cd21a7128f4",
+  "output": "'SparseHalfSuite.Cuts.cut_after_mixing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.tilted_density' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.tilted_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

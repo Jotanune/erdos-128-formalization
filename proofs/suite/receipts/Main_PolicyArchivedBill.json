@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyArchivedBill",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.173538099974394,
+  "source": "31833b1e79a244600449a0c43f3f5c4525dda559f8c01b6e392a4ba6809574a8",
+  "olean": "3f6d04a05841d1b2012bba2b7aa4d656a7d1f1418b132d0ab0b4e4956caf5535",
+  "output": "'SparseHalfSuite.ReplayBounds.tree_bill_pass' depends on axioms: [propext, Lean.ofReduceBool]\n'SparseHalfSuite.ReplayBounds.option_bill' depends on axioms: [propext]\n'SparseHalfSuite.ReplayBounds.archived_bill' depends on axioms: [propext, Lean.ofReduceBool]\n"
+}

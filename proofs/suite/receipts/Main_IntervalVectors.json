@@ -1,0 +1,10 @@
+{
+  "module": "Main_IntervalVectors",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.262144999986049,
+  "source": "d20f72b6a6917e1ff138f6649e36a334477f6e7332aacc958c72207f7fdb93d0",
+  "olean": "2d3490d98303107fb76973e486547e94cc56b4729c2105af3f02df2c908f27c5",
+  "output": "'SparseHalfSuite.ReplayBounds.magnitude' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.absolute' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.clip' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.exclude_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.list_accumulate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.make_coord' depends on axioms: [propext]\n'SparseHalfSuite.ReplayBounds.sum_made' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.dot_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

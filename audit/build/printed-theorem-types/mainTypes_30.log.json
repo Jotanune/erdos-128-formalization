@@ -1,0 +1,30 @@
+{
+  "name": "mainTypes_30",
+  "command": [
+    "wsl",
+    "-d",
+    "Ubuntu-24.04",
+    "--user",
+    "root",
+    "--cd",
+    "/mnt/d/Proyectos/Mates/Erdos128/arxiv_suite_v2/build/printed-theorem-types",
+    "--exec",
+    "/usr/bin/timeout",
+    "-k",
+    "0.1",
+    "59",
+    "/usr/bin/unshare",
+    "--mount",
+    "--propagation",
+    "private",
+    "/bin/bash",
+    "./lean_native.sh",
+    "mainTypes_30.lean"
+  ],
+  "seconds": 2.8750293999910355,
+  "returncode": 0,
+  "threads": 1,
+  "timeout": 59,
+  "output": "TYPE R2Data.martingale_fails\nR2Data.martingale_fails : R2Data.expectationFails = Bool.true\n'R2Data.martingale_fails' depends on axioms: [propext, Lean.ofReduceBool]\nTYPE R4.repaired\nR4.repaired : R2Replay.Data → SpectralReplay.Proposal → List ℕ → Array ℕ → ℕ → ℕ → Bool\n'R4.repaired' depends on axioms: [propext, Quot.sound]\nTYPE SparseHalfSuite.TraceCut.sufficient_budgets\n@SparseHalfSuite.TraceCut.sufficient_budgets : ∀ {x z h δ : ℝ},\n  3 / 8 ≤ x →\n    x ≤ 4339 / 10000 →\n      0 ≤ z →\n        0 ≤ h →\n          δ ≤ x / 17 →\n            z ≤ 1 - x →\n              let F := (1 - x - z) * (x + 5 * δ) / 16 + 919 / 2500 * (z + h + δ) / 4;\n              (δ ≤ 11 / 500 ∧ z + h ≤ 17 / 500 → F ≤ 39024419 / 1600000000) ∧\n                (z + 5 * h / 3 ≤ 19 / 500 → F ≤ 331451097 / 13600000000)\n'SparseHalfSuite.TraceCut.sufficient_budgets' depends on axioms: [propext, Classical.choice, Quot.sound]\nTYPE SparseHalfSuite.optimal_half_convex_hull\n@SparseHalfSuite.optimal_half_convex_hull : ∀ {I : Type} [inst : Fintype I] [DecidableEq I] (A : R3Spectral.M I),\n  R3Spectral.symm A →\n    (∀ (i : I), A i i = 0) →\n      (∀ (i j : I), 0 ≤ A i j) →\n        ∀ (w : R3Spectral.V I),\n          SparseHalfSuite.capacities w →\n            ∀ f ∈ SparseHalfSuite.halves w,\n              SparseHalfSuite.energy A f = SparseHalfSuite.beta A w →\n                f ∈ (convexHull ℝ) (SparseHalfSuite.extremeHalves A w)\n'SparseHalfSuite.optimal_half_convex_hull' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "source_sha256": "1b24b3c8729aab2a623615046394cab89c9e04bde76ece56d1898e0dd2741a11"
+}

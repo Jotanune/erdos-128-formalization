@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredSeparatedPrices",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 5.517664800048806,
+  "source": "b0d1cd03180b0194f138156f03f36110a626eedd5cc14b6e98f0f797e6fdb5f0",
+  "olean": "e8987a0bfe36d5e1e942dedfb3b846aa8b11480f373342df66af0aa4f78abbaf",
+  "local_import_sha256": {
+    "Main_ColoredDualLinearAlgebra": "9d4b2fbb3173bb8ff62529c8bba105e5a31aa1b6e442c51165358202c266e2bc",
+    "Main_ColoredGramSum": "85c6a120e71a38a62e307f33818ef3c798209885203a3112871e7af8cc3a9db3"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.price_slices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.plain_base_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.plain_geo_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.anchor_index_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.anchor_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.scalar_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.product_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

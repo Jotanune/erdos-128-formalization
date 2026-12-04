@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_PatternPartition",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.152078899962362,
+  "source": "9cb47b058994fe06beddbc67de4f481434dac8d423e03bea96a0bfcdef92369a",
+  "olean": "d37e33d9d53992042f5d8966ee409f6feac495fb05afb75a6934e4872bae5ca0",
+  "output": "'SparseHalfSuite.Graphon.mem_membershipPattern' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.measurable_patternFibre' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.pattern_size' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.finite_pattern_cover' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.opposite_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

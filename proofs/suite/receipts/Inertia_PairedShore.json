@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_PairedShore",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.689382800017484,
+  "source": "bc49417f92e44d3fc0b94c5fd62cb601369035150a7c1536e77211e6cf7522bb",
+  "olean": "a44dbe0b5ef27cb4c111ed4bb96d943ccfe197ec592ec77aad5f1120a208180e",
+  "output": "'SparseHalfSuite.PathStructure.component_connected' does not depend on any axioms\n'SparseHalfSuite.PathStructure.paired_of_no_path' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PathStructure.remaining_contains_path' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

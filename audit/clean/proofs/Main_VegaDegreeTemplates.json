@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "6f0f0618805c520cd6542672550ee0c5874a241e9295cfae55ddbb7d0fff05e9",
+  "olean": "cfeafd6409287a3b3704836b21a4c322543bf4bc86d04da1a9e67e51fe528f66",
+  "threads": 1,
+  "seconds": 5.054903105999983,
+  "output": "'SparseHalfSuite.VegaDegree.template_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.VegaDegree.parameter_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'_private.Main_VegaDegreeTemplates.0.SparseHalfSuite.VegaDegree.labelled' does not depend on any axioms\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_TetraBisect",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.849920799955726,
+  "source": "a6fb30b5022852cc6806d23478b9e257939676cf96c3bd18c35ebf55b12480df",
+  "olean": "94dbef2825d82bdb39720e96c7e6ff0a43ff279d38c538113bd5f442e6a07568",
+  "output": "'SparseHalfSuite.ChvatalModel.Tetra.modified_moment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Tetra.modified_probability' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Tetra.covered_split' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

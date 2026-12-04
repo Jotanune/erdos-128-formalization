@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestInheritedIndex",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.194205200008582,
+  "source": "1fa24d4213654fd6f421309e55d572a0764da75cb4ea74382d8d803cfb927c1b",
+  "olean": "40d1fdbd707d0a19b3257cc27ba6ca2052d4b1cb6505e5bfee636015fe8a5316",
+  "output": "'SparseHalfSuite.Cuts.pure_index' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.neighbour_index' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

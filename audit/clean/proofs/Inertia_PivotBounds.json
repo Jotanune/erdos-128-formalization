@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "c73b3be395012477b1a5d13d5f7d31b4a2b594266c80af38bf6bd1aada7b6e3d",
+  "olean": "5e6d0431d2be8ec2a93374a8b8e9fced797e696210b57e7393aaca986f323b04",
+  "threads": 1,
+  "seconds": 0.7029282670009707,
+  "output": "'SparseHalfSuite.PivotCensus.below_trans' does not depend on any axioms\n'SparseHalfSuite.PivotCensus.gather_entry' depends on axioms: [propext]\n'SparseHalfSuite.PivotCensus.interface_bounds' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n"
+}

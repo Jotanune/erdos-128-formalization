@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_RotationCore",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 17.076941000006627,
+  "source": "c73f8c28bd86ad1ad16d3d589590ab12b322923f607a8f8bb7e364d5e975d280",
+  "olean": "2617fc72db7520ddfb794c69107a86e3f565ad441bcc39b7d42da9722b560760",
+  "output": "'SparseHalfSuite.Deletion.five_cycle_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.single_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.deletion_radius' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

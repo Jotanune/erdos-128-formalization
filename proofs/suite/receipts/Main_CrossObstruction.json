@@ -1,0 +1,10 @@
+{
+  "module": "Main_CrossObstruction",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.417660400038585,
+  "source": "ca2f17ba9659dd23fe5a2b1c6ee6867380c420bb463b2df819d1a1db5e212442",
+  "olean": "d5a6f6d06a75239f3ac7476c3ecf4709ae48f942a6e9760fb748abad78a3f6c9",
+  "output": "'SparseHalfSuite.Cuts.cross_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.degree_density' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.physical_cross' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

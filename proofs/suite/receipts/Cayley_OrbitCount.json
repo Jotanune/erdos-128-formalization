@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_OrbitCount",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.579160800029058,
+  "source": "f2a5208daa985f06940e05e40bb331ef18fcf3c56251a932fa449cdad4cfc4d9",
+  "olean": "e60eb6cb7da872ca4de8a3e8e6464dda0f24cf8c3f65274996b2e0b89a020d36",
+  "output": "'SparseHalfSuite.Regular.second_fixed_point' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.center_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

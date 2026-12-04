@@ -1,0 +1,13 @@
+{
+  "module": "Main_RepairedShoreLevels",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.808948200021405,
+  "source": "e1877ab5f867c4cfee32cb19be43db97cb0afaa3d146efd8c5a437b99d02219b",
+  "olean": "901a9d90e25b782654ec5b799a462aa4e646b77f27be9be4143082a4a7971e25",
+  "local_import_sha256": {
+    "Main_RepairedModeData": "0e2543a28d184898cfd75019eb22a0fba91feaf745e53c6af9f1e5e7e2744c5a"
+  },
+  "output": "'SparseHalfSuite.RepairedPhysical.rank_table' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.magnitude_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.rank_decreases' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.rank_weak' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.level_at' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.every_level' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.sign_matches' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

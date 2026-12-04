@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredDual",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.686033300007693,
+  "source": "afd0d6e1d910dd827fef8f99f6dbe1a46415bdca98ee518a6bb7ab96106f5e87",
+  "olean": "d910d07e5645f5a58433a210fb4177b78f3787c229ac80ffbaf803faa1af012e",
+  "output": "'SparseHalfSuite.ColoredCuts.conditional_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.rational_block' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.dual_fibre_test' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_OccurrenceColour",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.951338400016539,
+  "source": "0a9644e376be61c88b6c452942924fe64f69142b7b8aeff7204b4940aa1d1f50",
+  "olean": "701a3eee0649cd2ba64f0ab2672c84e62115bdd3d7f230b5cf2703e6c4c67397",
+  "output": "'SparseHalfSuite.Graphon.occurrence_colouring' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.BinaryStep.coloured_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

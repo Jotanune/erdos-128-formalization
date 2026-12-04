@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestOuterThreshold",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.943901199963875,
+  "source": "fe6e7a66c9e57268613639732508ee3fb1e0e18660d3134f59d6368194b132bf",
+  "olean": "77d7661fd6f13d0ea37794f1f1aebe4aa310ed647904a4d43711363616ca3319",
+  "output": "'SparseHalfSuite.Cuts.corner_cost_mono' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.outer_test_mono' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Model_Petersen",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 25.704110599996056,
+  "source": "6baabdec5eda8d85c8218fd3506bdf527ef31c54a138a87dfea749b4f8e5c87c",
+  "olean": "f13df23021910e0abcd9319ecfc9498ee3b54875d6b66660c3a3c800e7da1a93",
+  "output": "'SparseHalfSuite.FiniteCheck.Petersen.enumeration' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.Petersen.properties' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.Petersen.exact_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

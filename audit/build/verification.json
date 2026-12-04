@@ -1,0 +1,192 @@
+{
+  "status": "PASS",
+  "editions": {
+    "main_en": {
+      "pages": 40,
+      "numbered_statements": 22,
+      "figures": 4,
+      "sha256": "313c5303954ceb11bf975fe8c89175297a2388f7b3aaaf410f28792a79c39a8e",
+      "max_hbox_pt": 0,
+      "literal_fractions": 245,
+      "sections": [
+        "1",
+        "2",
+        "3",
+        "3.1",
+        "3.2",
+        "3.3",
+        "4",
+        "5",
+        "5.1",
+        "5.2",
+        "6",
+        "6.1",
+        "7",
+        "7.1",
+        "7.2",
+        "8",
+        "A",
+        "B"
+      ]
+    },
+    "main_es": {
+      "pages": 42,
+      "numbered_statements": 22,
+      "figures": 4,
+      "sha256": "5c65d352625511c2dd39fa18c49a0f2cd11caa64e19dfa8489a676de9452d13e",
+      "max_hbox_pt": 0,
+      "literal_fractions": 244,
+      "sections": [
+        "1",
+        "2",
+        "3",
+        "3.1",
+        "3.2",
+        "3.3",
+        "4",
+        "5",
+        "5.1",
+        "5.2",
+        "6",
+        "6.1",
+        "7",
+        "7.1",
+        "7.2",
+        "8",
+        "A",
+        "B"
+      ]
+    },
+    "cayley_en": {
+      "pages": 10,
+      "numbered_statements": 6,
+      "figures": 1,
+      "sha256": "9d441b1943e9432d1181c28749a998fee8734166bb148e98dfae360967e64795",
+      "max_hbox_pt": 0,
+      "literal_fractions": 10,
+      "sections": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "8.1",
+        "8.2",
+        "8.3",
+        "A"
+      ]
+    },
+    "cayley_es": {
+      "pages": 10,
+      "numbered_statements": 6,
+      "figures": 1,
+      "sha256": "098e27031e17d366b596739264246d45f533c2a5fe725a29762a192bb322a037",
+      "max_hbox_pt": 0,
+      "literal_fractions": 10,
+      "sections": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "8.1",
+        "8.2",
+        "8.3",
+        "A"
+      ]
+    },
+    "rigidity_en": {
+      "pages": 25,
+      "numbered_statements": 6,
+      "figures": 1,
+      "sha256": "84f880dfc01aafca57533ebd1d80f59b4def307024186114536a54ca147450fe",
+      "max_hbox_pt": 0,
+      "literal_fractions": 53,
+      "sections": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "6.1",
+        "7",
+        "A",
+        "B"
+      ]
+    },
+    "rigidity_es": {
+      "pages": 26,
+      "numbered_statements": 6,
+      "figures": 1,
+      "sha256": "285f698613f7155280c6d54e9b89c3733933584e6ac9bdf3b1b4ea51c1cce5c1",
+      "max_hbox_pt": 0,
+      "literal_fractions": 53,
+      "sections": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "6.1",
+        "7",
+        "A",
+        "B"
+      ]
+    },
+    "inertia_en": {
+      "pages": 15,
+      "numbered_statements": 5,
+      "figures": 1,
+      "sha256": "b41b0902c99e511c67da656d86f901eb0b5ca0f2e2fe883bb8d6e2bca7fc7cca",
+      "max_hbox_pt": 0,
+      "literal_fractions": 14,
+      "sections": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "8.1",
+        "8.2",
+        "8.3"
+      ]
+    },
+    "inertia_es": {
+      "pages": 16,
+      "numbered_statements": 5,
+      "figures": 1,
+      "sha256": "ef82c96fc67a5bc13dc3cdddc10da400ed1fef70bf462b4471b62701ea326634",
+      "max_hbox_pt": 0,
+      "literal_fractions": 14,
+      "sections": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "8.1",
+        "8.2",
+        "8.3"
+      ]
+    }
+  },
+  "new_modules": 2443,
+  "new_declarations": 7329,
+  "complete_mathematical_coverage": true,
+  "coverage_obligations": {},
+  "scope": "Compiled declarations and release integrity. Full mathematical coverage is tracked separately."
+}

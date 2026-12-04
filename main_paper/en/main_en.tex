@@ -1,0 +1,857 @@
+\pdfoutput=1
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,hmargin=1.38in,vmargin=1.0in,includeheadfoot]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,graphicx,booktabs,longtable,url}
+\urlstyle{same}
+\setlength{\emergencystretch}{1.2em}
+\allowdisplaybreaks
+\raggedbottom
+\newcommand{\bet}{\beta(G,w)}
+\newcommand{\sdp}{q_{\mathrm{SDP}}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\clip}{\operatorname{clip}}
+\newcommand{\mass}{\mathop{\rm mass}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\title[Sparse halves in triangle-free graphs]{Certified bounds, spectral level-set methods, and algorithmic barriers for sparse half-subgraphs in triangle-free graphs}
+\author{Javier N\'u\~nez Gallego-Albertos}
+% \address{}
+% \email{}
+\date{}
+\subjclass[2020]{05C35, 05C50, 90C22, 68V20}
+\keywords{Triangle-free graph, sparse half, signless Laplacian, maximum cut, rational certificate}
+\setlength{\emergencystretch}{2.2em}
+\begin{document}
+\begin{abstract}We study the least edge weight induced by half the mass of a triangle-free graph. Starting from an unweighted bound $\lambda_{\min}(D+A)\le cN$, we prove that the spherical semidefinite relaxation has value at most $c/2$ for every real weight, including boundary points of the simplex. The published signless Laplacian bound gives $15/188$; a stronger preprint gives $7/100$, with equality on the Higman--Sims graph. A separate application of the published maximum-cut theorem produces a physical half of energy below $3/125$ up to edge density $0.256$, and below $489/20000$ up to density $0.266$. The universal rational cutting-plane bound remains strictly below $49/2000-2^{-7000000}$. At the lower threshold $489/20000$, six-vertex colored inequalities reduce the frontier to sixteen original regions. Complementing the residual half certifies all forty-two fixed controls in the critical density interval. An explicit perturbation nevertheless defeats both the single-mode criterion and its repaired level-set alternative. Connected maximal examples also defeat greedy continuation after one or two spectral saturations. We distinguish these algorithmic obstructions from lower bounds on the optimal half, and distinguish the centered spherical relaxation from its uncentered counterpart. The conjectured universal upper bound $1/50$ remains open.\end{abstract}
+\maketitle
+\enlargethispage{\smallskipamount}
+\section{Introduction and main results}
+\label{sec:intro}
+Erdős asked whether every triangle-free graph on $n$ vertices contains $\lfloor n/2\rfloor$ vertices spanning at most $n^2/50$ edges. Balanced blow-ups of the pentagon explain the denominator. Dense graphs admit stronger structural arguments \cite{KS,NY}. Here the number of types is arbitrary and the quantity to be controlled is a quadratic function of the selected masses.
+
+Write $G=(V,E)$ for a finite simple triangle-free graph, $A$ for its adjacency matrix and $w\in\Delta_V$ for positive weights summing to one. Each edge occurs once in $E(f)=\sum_{ij\in E}f_i f_j$. Set $P_0=E(w)=\rho/2$ and $D_v=(Aw)_v$. A \emph{physical half} has $0\le f\le w$ and $\sum f_v=1/2$. Its least possible energy is $\bet$. For a cut $(X,Y)$ put
+\begin{equation}\label{eq:i}i(G,w)=\min_{X\sqcup Y=V}\bigl(E(w|_X)+E(w|_Y)\bigr).\end{equation}
+The density $\rho$ counts ordered adjacent pairs. A maximum cut minimizes \eqref{eq:i}. Krivelevich's $1/36$ and Razborov's $27/1024$ are published universal bounds \cite{Kri,Razborov}. Two public manuscripts give $131/5000$ and $2587/100000$ using a max-cut input \cite{Sarid,PublicCut}. Our first result also uses this input.
+
+In a November deposit, Sonny reports a bound of $253/10000$ from flags of order eight \cite{Sonny2026}. On 3 December 2026 Eriksson reported $259/10000$ at order seven and $251/10000$ at order eight, using inequalities rooted at two nonadjacent vertices \cite{Eriksson2026}. For each finite triangle-free graph on $n\ge1$ vertices the latter claim gives $\lfloor n/2\rfloor$ vertices spanning at most $(251/10000)n^2$ edges. Eriksson proves the sampling step on paper and checks the signs on the finite tables with rational arithmetic outside Lean. The deposit records two automated manuscript assessments. Our results are independent of these reported bounds.
+\begin{theorem}\label{t:forest}
+For every $(G,w)$ as above, $\bet<49/2000-2^{-7000000}$. In particular $\bet<49/2000$.
+\end{theorem}
+\begin{theorem}\label{t:floor}
+If a weight maximizes $\beta$ on a fixed graph with value $M$, each vertex in its support has $D_v\ge4M$.
+\end{theorem}
+\begin{theorem}\label{t:clip}
+In the density range $\rho\le3197/10000$, suppose a unit least signless mode, clipped to $[-1,1]$, has absolute mean at most $1/20$ and degree-weighted defect at most $1/50$. Then $\beta\le20291/846000$ by \cite{BCLNV}, or $\beta\le2133/98000$ using the preprint \cite{CCZ}.
+\end{theorem}
+\begin{theorem}\label{t:shore}
+Let $B\subseteq S$ have mass $b\ge s/2>0$, where $s=w(S)$, and put $R=V\setminus S$, $k=s/(2b)$. If $T_R$ bounds the least half-energy of the normalized residual graph, then $\beta\le(1-s)^2T_R+k^2e(B)+k\,c(B,R)$, with internal and crossing costs in the original weights.
+\end{theorem}
+\begin{theorem}\label{t:policy}
+The greedy policy $G^*$ and both terminal expectations of the centered policy $M^*$, defined in Section~\ref{sec:mart}, can exceed $1/50$ on weighted triangle-free graphs.
+\end{theorem}
+\begin{theorem}\label{t:sphere}
+Neither $i/\sdp$ nor $\beta/\sdp$ is bounded on odd cycles. In contrast, an optimal spherical embedding with $\sdp\le3/50$ and rounded root-mean-square imbalance at most $1/100$ gives $\beta\le237201/10000000$ if $\rho\le3197/10000$.
+\end{theorem}
+
+\begin{prop}\label{p:progress}
+At threshold $489/20000$ the rational exclusions reduce the initial 123 regions successively to 57, 44, 19 and 16. The last reduction closes 867 leaves, including three entire original regions, and leaves 3,208 leaves. The stronger cut threshold remains open.
+\end{prop}
+\begin{theorem}\label{t:transfer}
+Suppose $\lambda_{\min}(D_H+A_H)\le c|V(H)|$ for every nonempty finite unweighted triangle-free graph $H$. Then $\sdp(G,w)\le c/2$ throughout the closed weight simplex. The resulting bounds are $15/188$ from \cite{BCLNV} and $7/100$ from \cite{CCZ}; the latter is attained by uniform Higman--Sims.
+\end{theorem}
+\begin{theorem}\label{t:cutwindow}
+The published unweighted maximum-cut bound of \cite{BCL} implies $\beta<3/125$ whenever $\rho\le0.256$, and $\beta<489/20000$ whenever $\rho\le0.266$, for every real normalized weight.
+\end{theorem}
+\begin{theorem}\label{t:newresults}
+A centered Gram of cost at most $1/40$ and absolute cubic moment at most $1/50$ gives $\beta\le464617/20000000$ if $\rho\le3197/10000$. On bipartite graphs with $2/25\le D_v\le919/2500$, the centered optimum is at most $844561/12500000$. The two first-saturation hybrid policies, and their two-saturation variants, can all exceed $1/50$ on connected maximal triangle-free graphs.
+\end{theorem}
+Three companion articles give the structural background. In central Cayley graphs a flat least adjacency mode can produce an exact physical bisection. At an independence ratio of two fifths the graphon rigidity analysis singles out the pentagon and the Petersen graph under the extremal energy hypothesis. For finite supports the inertia bound forces at least four negative adjacency eigenvalues in a strict counterexample. These statements concern different extremal objects; the cut estimates below require neither centrality nor fixed rank.
+The residual complement gives $8639/364500$ on the last fixed control and brings the coverage to $42/42$. On a perturbation of that graph the best repaired one-mode payment is $4306971/164738000$, whereas a freely chosen quota costs $1224/82369$.
+\begin{center}\small\begin{tabular}{@{}ll@{}}\toprule
+Bound & Scope and evidence\\\midrule
+$49/2000-2^{-7000000}$ & Universal, cut theorem and rational cover\\
+$489/20000$ & Incomplete cover, 16 remaining regions\\
+$3/125$ & Sufficient spectral conditions, finite control bank\\
+$1/50$ & Conjectural globally, attained on the uniform pentagon\\\bottomrule
+\end{tabular}\end{center}
+Sections~\ref{sec:weight}--\ref{sec:flags} develop the cut argument. Sections~\ref{sec:spectral}--\ref{sec:sdp} examine three ways of turning spectral information into an actual half. Section~\ref{sec:lean} records the scope of formal verification. Rational certificate searches, adversarial exploration, verifier implementation and formalization in Lean 4.21.0 used computational and AI-assisted tools. Independent rational replays, kernel checks and their precise coverage are described below.
+% Personal declaration for the author to confirm before inclusion in the published text.
+% I independently reviewed and verified all mathematical statements, formal proofs and rational certificates in this paper.
+Figure~\ref{fig:bounds} locates the two cut thresholds relative to the published and regional estimates.
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/fig1_bounds.pdf}\caption{Universal, regional and conjectural thresholds, with the two density endpoints from the cut theorem.
+}\label{fig:bounds}\end{figure}
+
+
+\section{Weighted halves, minimum cuts and the degree of a maximizer}
+\label{sec:weight}
+Allow zero capacities temporarily. On an exchange line $f+t(e_u-e_v)$ the coefficient of $t^2$ in $E$ is $-A_{uv}$. Moving to the better endpoint therefore preserves a minimum and freezes at least one coordinate. Iteration leaves at most one partially occupied vertex. In the discrete problem with all weights $1/n$ and $n$ even, such an optimum is a subset. For odd $n$ the partial vertex has half its capacity; deleting it gives the required floor quota. Conversely rational weights are represented by independent twin classes in an arbitrarily large blow-up of even order. The energy of a selection depends only on the amount taken from each class. After doubling a common denominator an extreme physical half is integral in these units. Thus a discrete bound for every order gives the weighted bound on rational weights.
+\begin{lemma}\label{l:continuity}
+On the closed capacity simplex $\beta$ is $1/4$-Lipschitz in $\ell^1$. At a minimizing half, $(Af)_u\le(Af)_v$ whenever $f_u>0$, $f_v<w_v$ and $u\ne v$. Every optimal half is a convex combination of optimal halves with at most one partially occupied site.
+\end{lemma}
+\begin{proof}
+Clip an optimal half at the new capacities $w'$. The lost mass is at most $\sum_i(w_i-w'_i)_+=\|w-w'\|_1/2$. Restore it in proportion to the unused capacities. Clipping decreases the energy, and during restoration each local field is bounded by the total mass, at most $1/2$. Interchanging the weights gives the asserted constant. The initial derivative for a transfer from $u$ to $v$ is $(Af)_v-(Af)_u$, which is nonnegative at a minimum. At two partial sites either transfer is feasible, so the fields agree. The quadratic term $-A_{uv}t^2$ then forces the sites to be nonadjacent. Energy is constant along the feasible segment. Both endpoints have fewer partial sites and their convex combination recovers the original half, giving the claim by induction.
+\end{proof}
+Write $C=P_0-i$ for the maximum crossing weight. Flipping any set of sites changes the crossing weight by the weight of the former internal edges on its boundary minus that of the former crossing edges there. Every cut arises from such a flip, so these changes are all nonpositive precisely at a maximum cut. For a half $f$ put $C_f=f^\top A(w-f)$, $\ell=C-C_f$ and $\kappa=D^\top f-P_0$. Rounding one coordinate of $f$ at a time to zero or full capacity can only increase $C_f$ if the better endpoint is chosen, since the dependence is affine. Thus $\ell\ge0$. Expanding both energies gives $2\min\{E(f),E(w-f)\}=i+\ell-|\kappa|$.
+The cut minimum is also continuous, being a finite minimum. In a blow-up, the cost is affine in the occupancy of any one fibre. Rounding the fibres in turn proves the weighted form of \cite[Theorem 2]{BCL}: $i\le2/47$ everywhere, and $i\le1/25$ when $\rho\notin(0.2486,0.3197)$. Parts (a), (b) and (c) give the global, high-density and low-density statements, respectively. At the lower endpoint add vanishing isolated mass. At the upper endpoint mix toward the equal distribution on an edge $uv$ with $D_u+D_v\ge2\rho$; such an edge exists by the degree second moment. The linear density change is nonnegative, and if zero the quadratic change is positive since $\rho<1/2$. This supplies approximation from the required side.
+\begin{proof}[Proof of Theorem~\ref{t:floor}]
+Choose a maximizing weight on the closed simplex, discard its zero coordinates, and fix $v$ in its support. Remove $0<\varepsilon<w_v$ units there. After normalization the remaining graph has least half-energy at most $M$, by maximality on the original simplex. In original units take its optimal half $g$ and restore $\varepsilon/2$ at $v$. Capacity and quota hold. Simplicity gives
+\begin{equation}\label{eq:delete}
+ M\le E(g+\tfrac{\varepsilon}{2}e_v)
+ \le (1-\varepsilon)^2M+\tfrac{\varepsilon}{2}D_v .
+\end{equation}
+Subtract $M$, divide by $\varepsilon$ and let $\varepsilon$ decrease to zero. This proves the support bound.
+\end{proof}
+Write $x=w(X)\le y=w(Y)=1-x$. On $Y$ let $W=w(N(v)\cap X)/x$ and $d=w(N(v)\cap Y)/y$; on $X$ put $a=w(N(v)\cap Y)/y$. Moving a single vertex of a minimum cut cannot improve it, hence its crossing degree is at least half its total degree. A putative violator at threshold $T$ may first be maximized on its fixed graph. For this representative, in every minimum cut,
+\begin{equation}\label{eq:floor} xW+yd\ge4T,\qquad W\ge2T/x\quad(v\in Y),\qquad a\ge2T/y\quad(v\in X).\end{equation}
+These inequalities apply on the positive support and on nonempty sides. An isolated or edgeless support cannot violate a positive threshold.
+
+
+\section{Rational cutting planes and the remaining frontier}
+\label{sec:cut}
+A cut gives a half even when its larger side has the wrong mass. Write that mass as $(1+\omega)/2$ and let $p=w|_Y/(1+\omega)$. Choose $w-p$ with probability $1/(2+2\omega)$ and $p$ otherwise. Both outcomes are physical. Expanding the internal and crossing terms gives
+\begin{equation}\label{eq:cutlottery}
+\beta\le\E E(f)=\frac{i+\omega P_0}{2(1+\omega)^2}.
+\end{equation}
+There is a second family of halves obtained by filling an independent neighborhood, then buying only the mass needed from its complement. For independent mass $u\in[1/3,1/2]$ the completion bound is
+\[
+\psi(u)=\begin{cases}3u^2/2-5u/4+9/32&u\le3/8,\\u(1/2-u)/2&u\ge3/8.\end{cases}
+\]
+One way to obtain this envelope is to start with a maximum independent set of mass $\alpha$, adding sites of current field at most $1/2-\alpha$ until the quota is reached or no such site remains. At a stop of mass $b$, remaining sites having more than $b/2$ neighbors in the purchased set form an independent set. Of the others, take mass $1-\alpha-b$ and complete first from the neighborhood of a purchased vertex. Averaging this choice bounds the completion either by $\alpha(1/2-\alpha)/2$ or by $(1/2-\alpha)(b-\alpha)+b(1/2-b)/2$. Maximizing the latter over $b\ge\alpha$ gives the two pieces above. The quadratic remainder for a proportional fill of mass $h$ is at most $h^2/4$ by weighted Mantel.
+
+Put $j=E(w|_Y)$, $C=P_0-i$, $\ell=C/(xy)$ and $I=2/47$. The proportional half on $Y$ forces $j\ge4Ty^2$ in a violator. Making $X$ independent and restoring its internal edges in the same purchased half gives $j\le i+\psi(x)-T$ where the completion bound applies. The small-cut reduction gives $\beta\le3/125$ when $i\le1/25$; in its central branch one combines $\beta\le i-j+\psi(x)$ with $\beta\le xj/y$, eliminating $j$. For $x\ge3/8$ the equality at $x=2/5$ is accounted for by
+\[
+3/125-x(1/25+\psi(x))=(x-2/5)^2(x/2+3/20).
+\]
+Under $\beta\ge T=49/2000$, the cut and purchase inequalities reduce the search to $1/25<i\le I$, $P_0\le3197/20000$ and $1/3\le x\le23/50$. In particular $x\le1/3$ costs at most $9I/16$. At the other end $4T(1-x)^2+T-I-\psi(x)$ is positive and increasing from $23/50$. Parameterize $j$ by linear interpolation with parameter $z\in[0,1]$ between $4Ty^2$ and $\min(I,I+\psi(x)-T)$. The roots in $(x,z,i,\ell)$ differ only at $x=3/8$, the change of formula for $\psi$.
+Here are the details of the small-cut reduction. Suppose $i\le1/25$ and $\beta>b=3/125$. For $x\le1/3$ the proportional half costs at most $9i/16<b$, and at $x=1/2$ one shore costs at most $i/2$. For the remaining values put $\nu=w|_Y/y$, $\mu=j/y^2$, $r=2\mu$, $p=1/(2y)$, $q=1-p$ and $k=4b$. The inequalities $j\le i$ and $j\le i+\psi(x)-b$ give $\mu\le203/2000$. Indeed use the first up to $x=371/1000$. Up to $3/8$ the difference $(203/2000)(1-x)^2-1/25-\psi(x)+b$ is concave and positive at both ends. On the last branch its quadratic minimum is positive.
+
+For $v$ drawn from $\nu$, let $d=\nu(N_Y(v))$ and $e=\sum_{u\in N_Y(v)}\nu_u (A\nu)_u$. Double counting gives $\mathbb E d=r$ and $\mathbb E e=\mathbb E d^2$. If $d\le q$, buy a fraction $p/(1-d)$ outside the neighborhood. If $d\ge q$, remove a fraction $q/d$ of the neighborhood. Its independence gives $e\le\mu-k(1-d)^2$ in the first case and $e\le sd$ in the second, where $s=(\mu-kp^2)/q$. In the first case completing the square bounds $e-d^2+rd$ by $\mu-k+(k+\mu)^2/(1+k)<r^2$. The last difference with $r^2$ is increasing up to $203/2000$ and negative there. If $s<r$, the second case also gives $e-d^2+rd<r^2$, since $d\ge q>0$ and $(d-r)^2\ge0$. This contradicts the mean $r^2$. Thus $s\ge r$, or $xj\ge by$. Combining this with $b<i-j+\psi(x)$ gives $b<x(i+\psi(x))$. On $[1/3,3/8]$ the latter cubic with $i=1/25$ is convex and is less than $b$ at both ends. On $[3/8,1/2]$ the displayed factorization gives the contradiction.
+
+
+The same estimates allow a small excess in the cut. For $i\le401/10000$, the upper bound $203/2000$ still follows with the same breakpoints. Taking $b=\beta\ge3/125$ only decreases the low-degree bound, since $\mu-k+(k+\mu)^2/(1+k)$ decreases with $k$. Thus $b\le x(i+\psi(x))$. For $x\ge43/100$ the cubic on the right, with $i=401/10000$, is decreasing and already below $3/125$ at the endpoint. On the remaining interval the increase from $i=1/25$ costs at most $(43/100)(i-1/25)_+$. In particular,
+\[
+  i\le401/10000\quad\Longrightarrow\quad
+  \beta\le3/125+(43/100)(i-1/25)_+.
+\]
+
+A stronger density guard applies to the most expensive cuts. Let $i$ now be the minimum cost, and mix $w$ in proportion $t=1/42$ with the uniform distribution on the endpoints of an edge whose endpoint degrees sum to at least $2\rho$. Such an edge exists by the degree second moment. Every cut of the mixed weight costs at least $(1-t)^2i$, and its total density is at least $(1-t^2)\rho+t^2/2$. Consequently $(1-t)^2i>1/25$ implies $P_0<(3197/10000-t^2/2)/(2(1-t^2))$ by the high-density part of the cut theorem.
+
+To see how rounding the cut cost affects a purchase, give $Y$ the probability weights $\nu_v=w_v/y$. Write $d_v=\sum_{u\in N(v)\cap Y}\nu_u$ and $c^0_v=w(N(v)\cap X)/y$. Minimality of the cut gives $d_v\le c^0_v$ at every occupied site. Suppose a box supplies bounds $i\le I$ and $P\ge\max(P_0,3I)$. The mean prices are $\E c^0=(P_0-i)/y^2$ and $\E d=2j/y^2$. If the former exceeds $(P-I)/y^2$, interpolate from $c^0$ towards $d$ until the mean reaches this value. This is possible since $j\le i$. Otherwise keep $c=c^0$. In either case $d\le c\le c^0$ and $\E(c^0-c)\le(I-i)/y^2$. Every purchase uses a fraction between zero and one of each site, so its loss under the change of price is at most this same amount. Thus replacing $i$ by $I$ in the purchase budget is valid even when the box has positive width.
+
+There is a second use for the same site law. Choose $b\in X$ with probability $w_b/x$, write $l_b=\nu(N(b))$, and let $J_b$ be the energy remaining in $Y$ outside $N(b)$ under $\nu$. With $W_v=w(N(v)\cap X)/x$ and $r=\E d$, double counting gives $\bar J=\E_b J_b=r/2-\E(dW)$ and $\E_b l_b=\ell$. Some $b$ with $l_b<1$ satisfies $J_b/(1-l_b)\le\bar J/(1-\ell)$. Put $q=1-1/(2y)$, and let $D$ bound $d$ on the support. If $l_b<q$, the edges covered by $N(b)$ cost at most $qD$. If $l_b\ge q$, both $N(b)$ and its complement can supply a quota $q$. Indeed $l_b\ge1-q$ would give an independent physical half. Make the two purchases in proportion to the masses of the two sets. The expected crossing price is the original mean, and the extra internal charge per unit of purchased mass is $qJ_b/(1-l_b)$. These alternatives give the neighbourhood test on the whole box.
+
+A convex bound retains information lost in choosing a single root. Suppose $0<x=1-y<1/2$ and $\beta\ge T>0$. Put $B=T/y^2$, $\mu=E(w|_Y)/y^2$, $s=(\mu-B)/q$, $h=x/y$ and $\delta=(T-E(w|_X))/(y^2q)-h\ell$. For $a_b=1-l_b$ write $F_b=J_b/a_b$. Removing the fraction $q/a_b$ of the residual shore leaves a physical half, so $(a_b-q)(s-F_b)\ge B$ and $0\le F_b<s$. Filling $X$ and buying that same fraction gives a second half. On multiplying its cost inequality by $a_b$ and averaging over $b$, its mean crossing term divided by $y^2q$ is $h(\ell-\E W^2)$. Consequently
+\[
+  U=\max\{0,((1-\ell)\delta+h\operatorname{Var}(W))/q\}\le \E_b F_b<s,
+  \qquad \bar J\ge qU+\frac{BU}{s-U}.
+\]
+Indeed $a_b F_b\ge H(F_b)$ for the increasing convex function $H(f)=qf+Bf/(s-f)$ on $[0,s)$. Jensen's inequality gives the second bound. The tangent at any $0\le t<s$ therefore gives a linear inequality in $\E W^2$ and $\E(dW)$ by using $\bar J=\mu-\E(dW)$.
+
+In the joint-moment test the two dual rows bound $\bar J=\mathbb E_\nu[d(1/2-W)]$ and $\mathbb E_\nu[d|2W-1|]$ on this same minimum cut. To compare the candidate cuts, take a vertex of the smaller shore for which the residual edge mass $m$ is least. If $J$ bounds $\bar J$ and $D$ bounds the degree on the normalized larger shore, the degree-weighted Gram term saves at least $2(r-2m-4J)^2/[r(1-2m/D)]$ whenever $6J<r$ and $2J<D$. Keeping this same $m$ in the cost on the smaller shore allows both inequalities to be tested on a single residual interval. The available price for correcting the mass imbalance is $\max(0,P_0-4T)$.
+
+A complementary purchase can also be made after a partial restoration of the root neighborhood. Split the weights as $w=u+v+n$, where $u,v,n\ge0$, the support of $u+v$ is independent, $s=\sum u>0$, $c=\sum v$ and $s+c<1/2$. In a minimum cut, one can take $u$ and $v$ on the two parts of the neighborhood of a single root. Put $m=1-2s$, $r=m(v+n)/(1-s)$ and choose $0\le h\le r$ of mass $m/2$ with $E(h)\le U$. For $0\le t\le s/(1-s-2c)$ set $a=u+tv$ and $\gamma=(1-2s-2tc)/m$. Both $a+\gamma h$ and $a+\gamma(r-h)$ are physical halves. Indeed, the coefficients of $v,n$ in $w-a-\gamma r$ are $(s-t(1-s-2c))/(1-s)$ and $(s+2tc)/(1-s)$. Write $F_A(f,g)=f^\top A g$. Their respective cost bounds are
+\[
+  \gamma^2 U+\gamma F_A(a,h),\qquad
+  \gamma^2[U+E(r)-F_A(r,h)]+\gamma F_A(a,r-h).
+\]
+Both bounds have slack $\gamma^2(U-E(h))$. On the uniform pentagon take the neighbors of vertex $0$ in cyclic order, with $u=w|_{\{4\}}$, $v=w|_{\{1\}}$ and $h=r|_{\{0,2\}}$. For $U=168237/20000000$ the two bounds agree at $t=0$. At $t=1/2$ the complementary bound improves by $58693/4000000$ and its half has cost exactly $1/50$. This is a comparison on one fixed graph and one fixed residual half.
+
+A related exchange applies when the pair maximizes $F=\beta-\lambda(i-i_0)_+$ among triangle-free graphs of its order, where $\lambda\ge0$ and $i\ge i_0$. Fix a minimum cut $(X,Y)$, a vertex $a\in X$ and an independent set $J\subseteq Y$ anticomplete to $a$. Add every edge from $a$ to $J$. In $X$ delete $az$ whenever $z$ is already adjacent to $a$ and to some vertex of $J$. In $Y$ delete the edges between $J$ and $N_Y(a)$. Write $\mathcal D$ for the set of deleted edges and $H=\sum_{uv\in\mathcal D}w_uw_v$. Each old two-edge path that would complete a new triangle loses an edge, and a triangle using two new edges would require an edge of $J$. The marked cut of the edited graph costs $i-H$. If its optimum is $\beta'$ and $h$ is any half attaining it, maximality of $F$ and direct subtraction give
+\[
+  \beta'+\lambda\min\{H,i-i_0\}\le\beta,\qquad
+  E_G(h)-\beta'=\sum_{uv\in\mathcal D}h_uh_v-h_a\sum_{b\in J}h_b .
+\]
+A deleted edge incident to several of the new two-edge paths enters this sum once. Both costs are evaluated on the same half.
+There is also a choice of orientation for a centred purchase. Let $v$ be a capacity of mass $m>0$ and fix a quota $0<\delta\le m$. The cubic purchase gives mean energy at most $D=\delta^3/(3m)$. Alternatively, buy $g$ of mass $m-\delta$ and retain $v-g$. Both laws have mean $\delta v/m$. Since the expected cross term in $E(v-g)$ is $2(m-\delta)E(v)/m$, the second ceiling is $R=(2\delta-m)E(v)/m+(m-\delta)^3/(3m)$. Subtraction gives
+\[
+ D-R=\frac{2\delta-m}{m}\left(\frac{(m-2\delta)^2}{12}+\frac{m^2}{4}-E(v)\right).
+\]
+Weighted Mantel gives $4E(v)\le m^2$. Thus withdrawal strictly improves the cubic ceiling precisely when $m<2\delta$. The linear charges in both halves retain their original means.
+
+The same root also records which deviations of the degree lie in its neighbourhood. On the larger shore let $r=\mathbb E_\nu d$, $D=\mathbb E_\nu(d-r)_+=\mathbb E_\nu(r-d)_+$, and put $a_b=2\nu(N(b))-1$. Let $J_b$ be the true edge energy left in that shore outside $N(b)$, in the normalized weights $\nu$. For $S=\mathbf1_{N(b)}$ put $G_b=\mathbb E_\nu[S(r-d)_++(1-S)(d-r)_+]$. Subtracting $D$ gives $G_b-D=r\nu(N(b))-\mathbb E_\nu[Sd]=ra_b/2+J_b$, since the neighbours form an independent set. Also $0\le G_b\le2D$. If $0\le c\le J_b$, the chord between $0$ and $2D$ consequently gives $Dr(a_b)_+\le(D-c)_+G_b$. Averaging over the first root replaces $S$ in the expression for $G_b$ by its actual incidence probability $W$. This retains the correlation with $d$.
+
+A local application uses $T=1221/50000$. Write $j$ for the larger shore's internal edge mass, $L=\mathbb E_\nu W$, and define $z$ by $j=4Ty^2+z(2/47+x(1/2-x)/2-T-4Ty^2)$. If an original minimum cut has $(x,z,i,L)$ within $10^{-7}$ in each coordinate of $(411/1000,1/2,2/47,237/500)$, with $i\le2/47$, then $\beta<T$. The rational test prices the incidence term at $1/200$ and checks both endpoints in each of four bands of $\min_b J_b$. The duals are recorded in \texttt{anc/incidence-box.json}. An earlier affine test already covers this box at the same threshold.
+
+For a smaller cut budget the coefficient is affine. Suppose that a cut of a normalized triangle-free graph has internal cost at most $K$, where $3831/100000\le K\le 1/25$. Then $\beta\le c=9/1000+3K/8$, strictly if $K<1/25$. At the left endpoint this gives $\beta<18693/800000$. To see the strict bound, assume $\beta\ge c$. The two proportional purchases force the smaller shore mass into $[1/3,1/2)$. Put $\mu=j/(1-x)^2$ and let $M$ interpolate between $197/2000$ and $203/2000$ at the two endpoints in $K$. Comparing $j\le\min(K,K+\psi(x)-c)$ with $M(1-x)^2$ gives $\mu\le M$ by splitting at $371/1000$ and $3/8$. The low-degree branch of the one-site purchase would require $N(\mu,4c)\ge0$, where $N(u,k)=-(3+4k)u^2+(1+3k)u-k$. This polynomial increases up to $M$ on the relevant interval and all four Bernstein coefficients of $N(M,4c)$ are negative. The other branch gives $c\le x(K+\psi(x))$. For $x\le3/8$ the right side is strictly smaller than $c$ by convexity and the endpoint values. Above $3/8$ its difference from $c$, taken in the opposite order, is $(x-2/5)^2(x/2+3/20)+(x-3/8)(1/25-K)$. This proves strictness for $K<1/25$. The endpoint is the small-cut bound above. For a residual graph of mass $m>0$ the energy bound scales by $m^2$ after normalizing its cut. Restoring a deleted independent set also incurs its edge cost to the chosen half.
+
+\begin{proof}[Proof of Theorem~\ref{t:forest}]
+The finite step is a rational branch-and-bound case split on those two boxes. A split bisects one coordinate and keeps the common face in both children. At a leaf one either excludes feasible cut moments or exhibits a strict upper bound for a physical purchase. The moment tests sample a single vertex of $Y$ with probability $w_v/y$. Its coordinates $(d,W)$ obey $\E d=2j/y^2$, $\E W=\ell$ and $yd\le xW$. The paired purchase inequalities bound two observables using the same residual minimum. In a joint test the certificate gives two rows of five rational multipliers and two nonnegative ceilings. On each interval of $d$ the test bounds the dual polynomial over the permitted $W$, separating $W\le1/2$ from $W\ge1/2$ and keeping the square of the centered degree. The two ceilings are then substituted into the physical purchase bound. A negative Farkas combination is a contradiction in the moment system; an improving half has energy strictly below $T$. The certificate and its exact reader accompany the source.
+
+There are 99,073 splits and 99,075 terminal boxes, 189 in the smaller root and 98,886 in the other. The four-dimensional volume is $1/9400+51/235000=19/58750$. The rational replay exhausts the stack with no uncovered box. A separate reconstruction checks the geometry of the whole forest and a stratified sample of 49 leaf evaluations. The universal implication uses the complete replay and parts (a,b) of the published cut theorem.
+
+For clarity, write $(H_u,L_u)$ for an upper bound $2^{H_u}$ on the nominal numerator and denominator of $u$ and a drift bound $2^{L_u}\varepsilon$. Addition uses height $H_u+H_v+1$, multiplication and division use $H_u+H_v$. For a product a sufficient drift exponent is $\max(H_u+L_v,H_v+L_u)+2$. For a quotient with positive nominal denominator it is $\max(H_v+L_u,H_u+2H_v+L_v)+2$, provided $2^{L_v}\varepsilon\le2^{-H_v-1}$. These rules follow by expanding the increment and bounding the reciprocal away from its pole. A strict comparison survives if the negative exponent of $\varepsilon$ exceeds $H_u+H_v+\max(L_u,L_v)+2$. Minima and maxima inherit the larger drift. Root coordinates and centered coordinates require heights 56 and 57; the dual literals require 64. The accompanying height ledger records the maxima for the three paths below.
+
+For the explicit improvement keep the same two parameter roots while interpolating $j$ at the new $T$. For $T_0-T=\varepsilon$ a nonzero nominal rational of denominator at most $2^h$ has magnitude at least $2^{-h}$. Propagating the size and variation through the rational expressions gives sufficient separation exponents 265908 for scalar and refinement tests, 6272614 for direct moments, and 359183 for the joint dual tests. The estimates include denominator guards and the variation of the observable ceilings; the latter can be raised by $2^{92}\varepsilon$ before substitution. The outer exclusions persist above $4899/200000$. All three exponents are below $7000000$, so at $T=T_0-2^{-7000000}$ every terminal contradiction persists. This proves the pointwise strict inequality.
+\end{proof}
+At $T=489/20000$ a first partition closed 27,304 leaves. In a degree interval $[0,d_u]$ a failed sign at zero cannot by itself discard the positive degrees. Of 20,045 candidate leaves tested by exact fractions, 19,870 closed with the entire interval retained. The other 175 closed using \eqref{eq:floor}, with $4T=489/5000$. There were 0 broken leaves and 0 uses of an unchecked sign shortcut. The lower root contributed 1,293 candidates, all unconditional for this test; the upper root contributed 18,577 of the first kind and all 175 repairs. This distinction concerns the particular dual and subdivision on record.
+
+The first reduction left 57 of the 123 original regions. At the end of pruning, 44 regions remained, containing 5,888 leaves in 489 subboxes. An independent replay checked all 16,661/16,661 terminal exclusions, including 14 empty boxes, and recovered exactly those 5,888 leaves. Subsequent exclusions reduced the frontier to 19 original regions, with 4,075 leaves in 91 inherited subboxes. Every high-$j$ subbox with lower $z$-endpoint at least $3/4$ was closed.
+
+Figure~\ref{fig:frontier_489} shows the original boxes; its projection suppresses the other two cut coordinates.
+\begin{figure}[htbp]\centering\includegraphics[width=.94\linewidth]{figures/fig2_frontier_489.pdf}\caption{Original frontier and its projection after the first reductions (upper panel). The last stage leaves sixteen origins, with the leaf counts below.
+}\label{fig:frontier_489}\end{figure}
+\begin{prop}\label{p:laws}
+On three leaves of the preceding frontier the one-site moment relaxation admits rational probability laws with 7, 6 and 9 cell-labeled sites, respectively. The atom coordinates are evaluated pointwise and the cut parameters are enclosed over the box. All three laws have zero neighbor-transport deficit.
+\end{prop}
+\begin{proof}
+The three tables in \texttt{anc/site-laws.json} give the coordinates, masses and cell endpoints in exact fractions. The first two have 7 and 6 distinct coordinate pairs. In the third, the point $(14704/68625,1/2)$ belongs to two sites with respective $W$-intervals $[49/100,1/2]$ and $[1/2,51/100]$. Thus the third law has 9 labeled sites at 8 positions. Keeping the two masses separate preserves the original cell inequalities.
+
+Writing $p_i$ for the mass at $(d_i,W_i)$, in each table $\sum p_i=1$ and all row slacks are nonnegative. Put demand $p_i d_i$ on each copy of site $i$ in a bipartite flow network. Connect $i$ on the left to $j$ on the right with capacity $p_ip_j$ only if $W_i+W_j\le1$. In each table the flow value equals $\sum_i p_i d_i$ exactly. Indeed for each subset $S$ of left sites the table verifies $\sum_{i\in S}p_i d_i\le\sum_j\min(p_jd_j,\sum_{i\in S: W_i+W_j\le1}p_ip_j)$, the min-cut inequalities after eliminating the right sites. The conclusion concerns the box envelopes. Fixing every cut parameter to one common value defines a tighter problem. They do not specify a common system of neighborhoods. For a graph kernel $K$ on the opposite shore a triangle-free realization must also satisfy $A(v,v')\langle K(\cdot,v),K(\cdot,v')\rangle=0$. The exhibited laws explain why the tested inequalities alone do not close these leaves.
+\end{proof}
+
+
+\subsection{Two samples from the same cut}
+\label{sec:colored}
+The remaining improvement comes from sampling six vertices with replacement, remembering only which side of the original minimum cut each occupies. Conditional on $vv'\in E(Y)$, the traces of $v,v'$ in $X$ are disjoint. With $b$ sampled from $X$ the probability of missing both is $1-W_v-W_{v'}$. In a cycle of odd length $2l+1$ at most $l$ vertices can see $b$. Summing these probabilities over its edges gives at least one. On a pentagon this says $\sum_{v\in C_5}W_v\le2$. Thus the set $H=\{v\in Y:W_v>2/5\}$ contains no pentagon. Equality at the threshold belongs to the complement. This last assertion restricts the allowed marked types even when the averaged parity inequality is already implied by positivity.
+The second cut is taken \emph{inside the same $Y$}. Each original box under consideration has $2j/y^2<0.2486$. By part (c) of the cut theorem \cite{BCL}, $Y=A'\sqcup B'$ can be chosen with internal cost at most $y^2/25$ in the original weights. Orient it so $a=w(A')\le b=w(B')$. Put $h=1/2-x$ and $t=h-\theta a$, where $\theta=0,1/10,1/5$. The box bound $x\le4339/10000<4/9$ gives $h\ge y/10\ge a/5$ and $b\ge y/2>h$. For every profile $g\le w|_{B'}$ of mass $t$ we obtain complementary physical halves
+\begin{equation}\label{eq:coloredhalves}
+ w|_X+\theta w|_{A'}+g,\qquad
+ (1-\theta)w|_{A'}+w|_{B'}-g .
+\end{equation}
+Write $u=E(w|_X)$, let $e_A,e_B,e_{AB}$ be the three edge weights in $Y$ and write $C_{XA},C_{XB}$ for the two crossing weights. For the proportional purchase $g=(t/b)w|_{B'}$ the energies of \eqref{eq:coloredhalves} are $U_\pm+(t/b)L_\pm+(t/b)^2e_B$, where
+\begin{align*}
+ U_+&=u+\theta C_{XA}+\theta^2e_A, & L_+&=C_{XB}+\theta e_{AB},\\
+ U_-&=(1-\theta)^2e_A+(1-\theta)e_{AB}+e_B,&
+ L_-&=-(1-\theta)e_{AB}-2e_B .
+\end{align*}
+Multiplying the putative inequalities $E(f)\ge T$ by $b^2$ gives polynomial rows on the marked marginal. Sampling an extra site lifts the centered purchase inequalities on the same cut. A further necessary row is $(c-c_-)(c_+-c)\ge0$ for each parameter $c\in[c_-,c_+]$; its quadratic term is represented by disjoint samples. Thus one cannot replace their joint moments by unrelated extremal values.
+
+The coefficient in the centered purchase has a specific origin. On a triangle-free graph with normalized capacities $a$, every quota $q\in[0,1]$ admits a random profile $0\le f\le a$ of mass $q$, with $\E f=qa$ and $\E E(f)\le(163/500)q^3$. For $q=0$ take the zero profile. For $q>0$, remove independent sections of mass $q$ from residual neighbourhoods while the remaining mass is at least $2q$. Choose each removed section with probability $q$ and the final remainder with its own mass $m$. On this remainder the normalized quota is $v=q/m$; its expected energy is multiplied by $m^3$. If $v<1/2$, the new degrees are at most $v$.
+
+For $0<v\le32/125$, write $\kappa$ for the mean degree, $s=\kappa/v$. If $s\le13/20$, proportional occupancy costs at most $13v^3/40$. Otherwise sample a root $b$ with law $a$ and occupy the fraction $v+(93/157)(A_{bi}-D_b-D_i+\kappa)$ at site $i$. Centering gives exact quota and marginals. The degree bound keeps the fraction in $[0,1]$. With $K$ the centered adjacency operator in $L^2(a)$, the mean energy is $(\kappa v^2+(93/157)^2\operatorname{tr}K^3)/2$. The triangle trace vanishes. Applying the degree bound and $(1-D_i/v)(1-D_j/v)\ge0$ on edges gives $\operatorname{tr}K^3/v^3\le-s^3+3s(1-s)^3/(3-2s)$. Substitution gives at most $(163/500)v^3$ throughout $13/20\le s\le1$. For larger quotas one scales the centered thirds and halves from the partition theorems \cite[Theorems~1.1 and~1.6]{Partitions}, or interpolates with the full capacity. Above one half, the complement of a scaled centered half has mean energy $(2v-1)E(a)+4(1-v)^2 M$, with $M$ the mean cost at one half. One uses $M\le1/32$, strengthened to $7/300$ when $E(a)\ge49/200$ by the cut along a neighbourhood of large degree sum.
+
+Applied in $B'$ at relative quota $t/b$, this gives $\E E(g)\le(163/500)t^3/b$. Since every draw is physical and its mean is $(t/b)w|_{B'}$, both signs in \eqref{eq:coloredhalves} give the necessary inequalities
+\[
+       (U_\pm-T)b+tL_\pm+(163/500)t^3\ge0 .
+\]
+
+The geometric products admit a separate check on the same minimum cut. Order six samples as three pairs. On the first two pairs use the nine observables whose expectations are $1,x,x^2,y^2,xy,i,j,e(X,Y),P_0$. On the last pair record the number of sites in $X$ and whether there is an edge. Conditional on the fixed weighted graph, the three pairs are independent, including when a vertex is sampled twice. Each of the 45 unordered products therefore has expectation equal to the product of its two physical moments times the probability of the last-pair class. Each integer pair score is twice the normalized observable. Averaging over the $720$ orders thus gives denominator $2880$. Direct enumeration recovers all $278370$ integer entries on the $1031$ types and six last-pair classes. Lean proves the expectation identity from this finite coefficient table.
+
+A separate integer calculation recovers all $58767$ entries of the unmarked feature table and all $142248$ entries with an independent mark on the large shore. The $8107$ admissible subsets of the representatives give $5927$ marked types under their stabilizers. For each of the eight ordered root classes, condition on the colours and adjacency of the two roots. Two fresh draws then give the product $(A_0-D_v)(D_v-4T)$ in the degree window $4T\le D_v\le A_0$. The degree and crossing rows follow by the same conditioning. Exchanging the small-shore neighbours of the first root with the large-shore neighbours of the second gives another cut, whose expected pair cost is at least the minimum. Lean proves these four inequalities on the original sampling law, as well as the pentagon parity and zero triangle-overlap rows. For the independent mark $U=\{v\in Y:d_X(v)>x/2\}$, conditioning on the second root gives all eight signed threshold rows. Write $k=1/2-x$. If a class of mass $m$ can supply $k$, mix its proportional purchase with the purchase on all of $Y$. Two independent pairs of draws clear the two denominators in the expected energy. When $w(U)\le k$, buy all of $U$ and the remaining quota from $Y\setminus U$. Applying the calculation also to the complementary half gives the fourteen purchase rows under their respective mass conditions. Together with the two mass identities, these account for all twenty-four marked features on the same sampling law.
+
+The square terms use $k=0,2,4$ ordered roots and two independent extensions of $(6-k)/2$ sites. Conditional on the roots, the expected product of two copies of a flag score is the square of its conditional mean. An indicator of the prescribed root type can be included in the score. Lean proves the resulting positivity for the weighted sample, allowing repeated sites. An independent enumeration of the labelled extensions recovers all $19586938$ upper triangular coefficients of the $63$ blocks, including the zero entries. Ordering both extensions multiplies the integer numerator and denominator by the same factor $(((6-k)/2)!)^2$.
+
+The same sampling law gives the rows involving two-edge wedges. If $W_v$ and $d_v$ are the normalized degrees from $v\in Y$ into the small shore and its complement, respectively, the two unnormalized wedge counts are $yx^2\mathbb E_Y W_v^2$ and $xy^2\mathbb E_Y(d_v W_v)$. Thus the cubic purchase and both tangent inequalities use the same second moments. Conditioning on the first four draws leaves two independent draws for the geometric terms. A reference neighbourhood can be filled completely and the two shores outside it occupied at constant rates. The cost and squared mass are quadratic in the two rates, so their values at six interpolation points determine every such row. The same six-site law projects onto the four- and five-site tables by forgetting the last two draws or the last draw. The integer counts for all 28 basic tables were checked in this ordering.
+
+There are 1,031 unlabelled six-site colored types in the common marginal. A certificate assigns nonnegative rational multipliers to inequalities and supplies positive semidefinite multipliers by integer triangular factors $L$ divided by an integer scale. The matrix $LL^\top/S^2$ is positive semidefinite over the rationals, with rational $LDL^\top$ pivots $L_{ii}^2/S^2$ for a nonsingular factor. Where an extra marking has several preimages one takes the largest coefficient above each common type. If the resulting upper coefficient is strictly negative for every type, its expectation is negative for every law of total mass one. Each contribution from an inequality or Gram block has nonnegative expectation on an actual violator. This contradiction covers the whole parameter box, including its boundary.
+This eliminates 867 of the previous 4,075 leaves and three complete original regions. The current frontier is 3,208 leaves in 16 original regions. In the largest remaining region, with 797 leaves, an exact feasible marginal illustrates the next obstruction. For independent sampled positions with a fixed cut one must have $\Pr(XX)=\Pr(X)^2$. The rational marginal instead gives
+\begin{equation}\label{eq:pairgap}
+ \Pr(XX)-\Pr(X)^2 =
+ \frac{839889847257539029191083}{56250000000004500000000000090}>0 .
+\end{equation}
+The difference is about $1.49314\times10^{-5}$. It rules out a realization of this law by a single fixed weighted cut. It does not exclude other feasible laws in the box. In particular a mixture of cuts can produce a positive difference through the variance of their side masses.
+
+\subsection{Two regional bounds from traces on a minimum cut}
+\label{sec:trace-regions}
+Discard the vertices of weight zero. Write $D_S(v)=w(N(v)\cap S)$ and $\Delta=\max_v D_V(v)$. We work in the following part of the cut parameter space:
+\[
+ \begin{gathered}
+ 411/10000<i\le 2/47,\qquad 151/1000<P_0\le 3197/20000,\\
+ i+\tfrac3{20}(P_0-151/1000)>2/47 .
+ \end{gathered}
+\]
+In \emph{every} minimum cut the smaller shore must have mass in $(3/8,4339/10000)$. Fix one such cut $(X,Y)$ with $x=w(X)\le w(Y)$. Put $R=\{v\in Y:D_X(v)>8x/17\}$. In each round delete simultaneously those vertices whose degree in the remaining part of $R$ is at most $2w(R)/19$, keeping the initial threshold fixed. Write $K$ for the final set and $z=w(Y\setminus K)$.
+The graph on $K$ is bipartite. Indeed, the traces on $X$ of an odd cycle of length $\ell$ in $R$ have total mass at most $x(\ell-1)/2$, since the neighbours on the cycle of any fixed vertex of $X$ are independent. The defining inequality for $R$ thus excludes $\ell\le17$. On a shortest odd cycle of length $\ell\ge19$ in $K$, each vertex of $K$ has at most two neighbours. The cycle has no chord, and two neighbours of an exterior vertex must lie two steps apart since closing the odd arc through that vertex cannot shorten the cycle. Three positions cannot be pairwise two steps apart. Summing degrees along the cycle would now give both an upper bound $2w(K)$ and a strict lower bound $2\ell w(R)/19$.
+\emph{Connected core.} Suppose that for one minimum cut $K=A\sqcup B$ is connected and contains an edge, $w(A),w(B)\le3/10$, $z\le27/1000$ and, for every $v\in K$,
+\[
+ D_K(v)>1/10,\qquad D_X(v)\ge(x-\epsilon)/2,\qquad \epsilon=11/500 .
+\]
+If $\Delta\le A_0=919/2500$, then $\beta\le122031/5000000$. Under the stronger condition $z\le3/1000$ the bound becomes $3999/200000<1/50$.
+To see this, consider a geodesic between vertices of the same colour. If it has length at least eight, the vertices at positions $0,4,8$ have pairwise disjoint neighbourhoods in the opposite shore. Their combined mass exceeds $3/10$. Thus three two-edge steps suffice. In each step $a,b,a'$ the directed difference $N_X(a')\setminus N_X(a)$ avoids the disjoint traces of $a,b$ and has mass at most $\epsilon$. Fix an edge $uv$ with $u\in A$, $v\in B$, and put $C=N_X(u)$, $D=N_X(v)$, where $N_X(t)=N(t)\cap X$. In $A\cup D$ the only edges go between the two sets. The incidence into $D$ costs at most $\epsilon$ per unit of mass on $N_K(v)$ and at most $3\epsilon$ elsewhere in $A$. Consequently both $A\cup D$ and $B\cup C$ have cost at most $\epsilon(9/10-2/10)=77/5000$. Their common remainder has mass at most $z+\epsilon$. Scale the larger section down if its mass exceeds one half. Otherwise its deficit is at most $(z+\epsilon)/2$; buying that mass proportionally from the remainder costs at most $\Delta(z+\epsilon)/2$, by summing degrees on the purchased mass. Substitution gives both bounds.
+\emph{Two components.} In the remaining branch every minimum cut fails the connected-core conditions above. Suppose that for one minimum cut the core consists of precisely two components $K_j=A_j\sqcup B_j$ containing edges, with $m_j=w(K_j)$ and $m_1\ge m_2$. In each component every vertex must have degree strictly greater than half the mass of its opposite shore. Set
+\[
+ I=\sum_{j=1}^2 |w(A_j)-w(B_j)|,\qquad
+ \delta=x-2\min_{v\in K}D_X(v).
+\]
+All quantities refer to this same cut. If $\Delta\le A_0$ and the following budget holds, then
+\[
+ \beta\le F=\frac{(1-x-z)(x+5\delta)}{16}
+                 +\frac{A_0}{4}(z+I+\delta)\le2443/100000 .
+\]
+Take the two traces $S_1,S_2$ of the ends of an edge in $K_1$. They are disjoint, $0\le\delta<x/17$, and $e=x-w(S_1)-w(S_2)$ lies in $[0,\delta]$. The trace masses differ by at most $\delta-e$. Two vertices on the same shore of $K_1$ share a neighbour, by the strict degree condition. The preceding two-step estimate, now with $\delta$ in place of $\epsilon$, bounds the combined cost of pairing the traces with the opposite colours of $K_1$ by $\delta m_1$. For $K_2$ choose the cheaper of the two assignments. Their costs sum to at most $(x+\delta)m_2/2$, since each vertex has a neighbour with disjoint trace of mass at least $(x-\delta)/2$. The resulting disjoint sections have mean cost at most $\delta m_1/2+(x+\delta)m_2/8$, residual mass $r=z+e$ and mass difference $h\le I+\delta-e$.
+Give each section half the residual profile. Its edges to the sections and its internal edges then add at most $\Delta r/4$ to their mean cost, by the degree sum on the residual set. Transfer mass $h/2$ proportionally from the heavier profile to the lighter. Together they still sum to $w$, both now have mass one half, and the mean cost increases by at most $\Delta h/4$. Since $m_2\le(1-x-z)/2$ and $x-3\delta>0$, substitution yields $F$. Two sufficient budgets under the same structural hypotheses are $\delta\le11/500$ with $z+I\le17/500$, or $z+5I/3\le19/500$. Without the explicit degree cap either structural criterion (including its budget) still gives $\beta<T$, where $T=489/20000$: a putative $\beta\ge T$ forces $\Delta\le\alpha<A_0$ by the independent-set completion bound, whose value at $A_0$ is $152779/6250000<T$. The numerical bounds above use the explicit degree cap. Cuts failing both tests remain in the frontier.
+
+\emph{The surrounding cut regions.} The strict inequalities defining the region above come from separate estimates at the same target $T$. A cut of internal cost at most $411/10000$ suffices for $\beta<T$. If $i>411/10000$, a minimum cut whose smaller shore has mass $x\le3/8$ or $x\ge23/50$ again gives $\beta<T$. If the smaller-shore mass of every minimum cut lies in $(3/8,23/50)$ and at least one such mass is at least $4339/10000$, the sharper estimate is $\beta<488999/20000000$. Suppose from now on that $i>411/10000$ and that \emph{all} smaller minimum shores lie strictly between $3/8$ and $4339/10000$. Using the published max-cut bound, the range $P_0\le151/1000$ gives $\beta<48899/2000000$. For $P_0>151/1000$ the two density clauses of that theorem give $\beta<488899/20000000$ when $i+(3/20)(P_0-151/1000)\le2/47$. In particular the sloping boundary itself belongs to this last range.
+There is a second trace threshold in the strict region. Suppose that every minimum cut fails both preceding core tests and that $\beta\ge T$. For each oriented minimum define $R'=\{v\in Y:D_X(v)>2x/5\}$, $r=w(R')$, $z'=w(Y\setminus R')$ and $k=1/2-x$. Then $11/24<r\le1-x<5/8$, and $R'$ contains neither a triangle nor a pentagon. Indeed, each vertex of $X$ has at most two neighbours on a pentagon, whereas the five traces would have total mass greater than $2x$. If $r>1/2$, the proportional half in $R'$ forces $E(w|_{R'})\ge4Tr^2$. If $r\le1/2$, the cut inequalities force $x<2/5$, $k\le z'<4k/3$ and $E(w|_{Y\setminus R'})>6(z')^2/25$. Exact estimates exclude this last alternative at three successive ranges. The first is $P_0\le31/200$. For $P_0>31/200$ one can use $P_0\le79/500$ or $z'/k\ge16/15$. At $P_0>79/500$, $z'/k<16/15$, a pentagonal comparison for bipartization on the dense residue and two compensating purchases give the strict exclusion. Thus a surviving minimum must satisfy $r>1/2$. This conclusion concerns the trace threshold $2x/5$; the deletion defining $K$ starts at $8x/17$.
+
+\subsubsection*{A density window below \(23/1000\)}
+\label{sec:density-purchases}
+For finite weighted triangle-free graphs, $\beta<23/1000$ if $\rho\le13/50$. With the additional hypothesis $i\le1/25$ the conclusion holds up to $\rho=7/25$. Here $i$ is the minimum internal cost for the given weights. The improvement over the window obtained from a large cut alone uses independent neighbourhoods and the low-density part of \cite[Theorem~2]{BCL}.
+Write $T=23/1000$, $V=1243/10000$, and retain $P_0=\rho/2$. For $P_0<4T$ take $w/2$. On $4T\le P_0\le V$ we have $i\le1/25$. If $C=P_0-i$ and $t=1/(2y)$, the halves $t w|_Y$ and $w-t w|_Y$, taken with probabilities $1-t/2,t/2$, have expected cost $(tP_0-t^2 C)/2\le P_0^2/(8C)$. The function $P_0^2/[8(P_0-1/25)]$ increases on this interval; its value at $V$ is $T-6071/67440000$.
+For $V\le P_0\le13/100$ put $I=(400/1243)P_0$. Multiplying all weights by $b$ and placing $1-b$ at an isolated vertex multiplies $i$ and $P_0$ by $b^2$. Apply the low-density cut bound at $b^2P_0=V$ to find $i\le I$. On $13/100\le P_0\le7/50$ use the stated hypothesis $i\le I=1/25$. In either case choose a minimum cut and put $c=P_0-I$. The balanced case costs at most $i/2\le1/47$. Otherwise write $x=w(X)<1/2$, $y=1-x$, $h=1/2-x$, $j=E(w|_Y)$. A neighbourhood from $X$ meets $Y$ in mass at least $C/x\ge c/x$. Keep an independent portion $A$ of mass $a=c/x$, splitting a vertex into independent twins when necessary. If that mass reaches one half we are done. Since $c\ge843/10000>xh$, the remaining case has $h\le a<1/2$.
+We record the saving available on the residual block $R=Y\setminus A$, of mass $n=y-a$ and energy $J$. A triangle-free block of mass $kt$ can be split into $k$ profiles of mass $t$ whose total internal energy is at most $2t^2/5$. Remove independent profiles of mass $t$ until none remains. If the remainder has mass $mt$, every remaining neighbourhood has mass below $t$, and its energy is at most $mt^2/2$. Proportional division gives a first coefficient $d=1/2$. Given a coefficient $d$, split the remainder into $2m$ pieces of mass $t/2$ and merge a uniform random matching. For $m\ge2$ its expected cost divided by $t^2$ is at most $[d(2m-2)/4+m/2]/(2m-1)\le1/3+d/6$. For $m=1$ weighted Mantel gives $1/4$. Iteration tends to $2/5$, and the minimum exists by compactness of the finite allocation polytope.
+Take $k=12$ on $R$. To buy a fraction $p=h/n$ fill $\lfloor12p\rfloor$ random pieces and the fraction $\{12p\}$ of one further piece, using a uniform ordering. Each site keeps its proportional mean. The variance $v=p(1-p)-\{12p\}(1-\{12p\})/12$ satisfies $v\ge p(1-p)-1/48$, and two distinct labels have covariance $-v/11$. The energy expansion therefore saves at least $D=(v/11)(J-n^2/30)_+$ compared with proportional purchase, choosing the proportional profile whenever cheaper. The same saving holds at complementary quota.
+Put $s=1/2-a$, $G_0=y+h+h^2/s$ and $B=I/2+hP_0$. Under $\beta\ge T$, removing $h$ proportionally from $A$ or $R$ in the full shore $Y$ gives $j-h(j-J)/a\ge T$ and $js/n-hJs/n^2\ge T+D$. Combining with weights $as,n^2$ eliminates $J$. For the other shore fill $X$ and buy $h$ in either $A$ or $R$ with probabilities $a/y,n/y$. Its expected cost is at most $i-j+hC/y+h^2J/(yn)-(n/y)D$. Using the preceding upper bound on $J$ gives
+\[
+ j\ge2TG_0+2n^2D/s,\qquad
+ B\ge yi+hC\ge TG_0+j/2+n^2D/s.
+\]
+If $x\le17/50$, then $a\ge843/3400$ and $2TG_0\ge2T[41/50+(4/25)^2/(1/2-843/3400)]>(400/1243)(13/100)\ge I\ge j$. For the remaining values put $J_0=2(1-a/h)(B-TG_0)+aT/h\le J$. When $37/100\le x\le21/50$, we have $h\ge2/25$, $s>1/4$, $n\le63/100$ and $h-n^2/(48s)>0$. Exclusion follows from either of the strict signs
+\[
+ F=2TG_0-B>0,\qquad
+ F+\frac{2}{11}\left(h-\frac{n^2}{48s}\right)(J_0-n^2/30)>0 .
+\]
+Indeed, if the first sign fails, the second makes the positive part in $D$ effective. Put $S=xs$, $N=xn$, $H=(y+h)S+xh^2$. The respective polynomial numerators are $A_0=2TH-BS$ and
+\[
+\begin{aligned}
+ U&=x[2(xh-c)(BS-TH)+cTS]-N^2hS/30,\\
+ A_1&=264x^3hS A_0+(48xhS-N^2)U .
+\end{aligned}
+\]
+For $I=(400/1243)P_0$, take the subdivision points $340, 370, 392, 401, 420, 500$ in $1000x$. Use the full interval $V\le P_0\le13/100$ on each rectangle and take $A_0,A_1,A_1,A_1,A_0$ in that order. Rational lower bounds for their Bernstein coefficients are $10^{-5},3\cdot10^{-7},10^{-7},10^{-7},6\cdot10^{-6}$. For $I=1/25$ take $340, 380, 390, 500$ and $A_0$ throughout. The minima are $207/62500000$, $281/750000000$, $237/500000000$. These eight rational computations use bidegrees $(3,2)$ and $(10,5)$. They can be reproduced by sending each rectangle to the unit square and replacing each monomial $u^iv^j$ by its Bernstein coefficients $\binom{k}{i}\binom{l}{j}/[\binom{m}{i}\binom{n'}{j}]$ at index $(k,l)$ in bidegree $(m,n')$. Positivity follows by partition of unity. Lean checks the eight polynomial identities and constructs the physical halves in both windows. The bound up to $\rho=13/50$ uses the low-density cut theorem of \cite{BCL}. For $\rho\le7/25$ the specified cut of cost at most $1/25$ suffices.
+
+\subsection*{A cut of internal cost at most three eightieths}
+\label{sec:cheap-three-eightieths}
+If a cut of a finite triangle-free graph with real vertex weights has internal cost at most $I=3/80$, then $\beta<T=23/1000$, with no density restriction. Orient this cut so that $x=w(X)\le1/2$. Write $y=1-x$, $h=1/2-x$, $u=E(w|_X)$, $j=E(w|_Y)$ and let $C$ be its crossing cost. Suppose $\beta\ge T$. The proportional half of $Y$ gives $4Ty^2\le j\le I$, hence $x>9/25$. At $x=1/2$ the cheaper shore suffices. Put $m=C/x$ and take $a$ to be the maximum weight of a trace $N(b)\cap Y$. We have $m\le a\le2/5$ by the independent-set bound. If $m\le h$, the proportional cut lottery gives $\beta\le I/(4y)+xh^2/(4y^2)<T$. For $x\le3/8$ use $h\le7/50$ and $y\ge5/8$; for $x\ge3/8$ use $xh\le3y/40$.
+Thus $a\ge h$. For a heaviest trace, buy in the trace or its complement, first within $Y$ and then by adjoining $X$. Averaging these pairs cancels the cost of the residual shore and gives
+\[
+  W(a)=2T\bigl(y+h+h^2/(1/2-a)\bigr)\le\min(j,yI+hxm),
+  \qquad T\bigl(1+h/(1/2-a)\bigr)\le j.
+\]
+For $9/25\le x\le3/8$, $a\ge3/10$ would give $W(a)>I$. For $a\le3/10$ the tangent to $W$ at $3/10$ already exceeds $yI+hxa$. Hence $x>3/8$. Deleting the edges inside $X$, completing the resulting independent set and restoring its edges gives $u\ge u_0=T-xh/2$. Put $e=I+xh/2-T/x$, $d=m-y/2$ and $D=a-y/2$. The tangents at $y/2$ have slopes $b=8Th^2/x^2$ and $c=4Th/x^2$. Thus $bD,cD\le e$, $(hx-b)d\ge-ye$ and $u-u_0\le e-bD$. Since $hx>b$ and $d\le D$, we get $e\ge0$. Now $2xe=(2/5-x)(x^2-x/10-23/200)$ gives $3921/10000\le x\le2/5$ and $e\le(2/5-x)(x-3921/10000)<1/64000$. Substitution yields
+\[
+ -1/2500\le d\le D\le7/25000,\qquad
+ u-u_0\le11/500000,\qquad j\ge3449/100000.
+\]
+Draw $b$ from the normalized weights of $X$ and $v$ independently from those of $Y$. Let $a_b=w(N(b)\cap Y)$, $J_b=E(w|_{Y\setminus N(b)})$, $g_v=D_X(v)/x$. Filling the trace gives $J_b\le (y-a_b)[j-T(1+h/(1/2-a_b))]/h$. This upper bound is concave in $a_b$. Jensen's inequality and the preceding estimates give $\mathbb E J_b\le 37y^2/100000$. Filling $X$ and buying the residual quota outside the trace then gives $\operatorname{Var}(g_v)\le1/1250$ by averaging over $b$.
+Write $S_{bt}=2{\bf1}_{bt\in E}-1$ and $H_{bf}=\mathbb E_t S_{bt}S_{ft}$, with $f$ drawn like $b$ and $t$ like $v$. The mean absolute row and column biases are at most $2/625$ and $57/1000$. With $r=2j/y^2$ and $q=\mathbb E J_b/j$, the Gram inequality gives $\mathbb E H_{bf}^2\ge2r(1-q)(1-2q)_+^2\ge9/25$. Use signs $S_{bt}$ on $Y$ and $-S_{bv}S_{fv}$ on $X$. If $z'$ is the absolute mass imbalance and $i'$ the internal cost, averaging the crossing terms gives
+\[
+ \mathbb E z'\le y(2/625)+x(57/1000),\qquad
+ \mathbb E i'\le u+\mathbb E J_b+C/2-\tfrac{xy}4
+             \bigl(9/25-(2/625)(57/1000)\bigr).
+\]
+Each realization is a cut of the original graph and hence $2T(1+z')^2\le i'+P_0z'$. The two expectation bounds and $P_0\le I+C$ give $\mathbb E i'+(P_0-4T)_+\mathbb E z'<2T$, a contradiction.
+
+\subsection*{An independent class of large mass}
+\label{sec:heavy-fibre}
+Write $a=\alpha(G,w)$. If an independent class $Z$ of vertices with identical neighbourhoods has mass $p\ge a/2$, then $\beta(G,w)\le1/50$. A single vertex of weight at least $a/2$ is a special case.
+The independent-set completion bound deals with $a\ge2/5$. Otherwise let $h=w(N(Z))$, $C=V\setminus(Z\cup N(Z))$, $A=1-p-h$ and $t=E(w|_C)/A^2$. Both $p$ and $h$ are at most $a$, so $A>0$. For each vertex of $C$, its neighbours in $C$ together with $Z$ are independent. Averaging the resulting degree inequality gives $2At\le a-p$, hence $t\le U=a/(4-6a)$. Filling $Z$ and buying uniformly in $C$ costs $t(1/2-p)^2$. If $a\le7/20$ this is at most $1183/60800$; if $a>7/20$ and $t\le3/16$ it is at most $(3/16)(13/40)^2<1/50$.
+In the remaining case the normalized graph on $C$ has an independent set of mass at least $2t>3/8$, by averaging neighbourhoods. Its completion bound gives a half of cost at most $c=t/2-2t^2$. If $h\le p$, scale that half and fill $Z$, paying at most $c(1-2p)^2\le169/12800$. If $h>p$, take a half $g$ on $C$ with its original weights and set $\lambda=(h-p)/A$. Adjoin $Z$ either to $(1-\lambda)g+\lambda w|_C$ or to $w|_C-(1-\lambda)g$, with probabilities $1/(1+\lambda)$ and $\lambda/(1+\lambda)$. Both profiles have mass $1/2$. Their mean cost is at most $c(1-2h)^2+(h-p)tA$. Using $h\le a$, $p\ge a/2$, this is at most $B(t)=(1/2-3a/2+5a^2/4)t-2(1-2a)^2t^2$. On this interval $B'(t)\ge1/10-9/100>0$. With $z=2/5-a$ the last comparison is
+\[
+  \frac1{50}-B(U)=\frac{(2-5a)\bigl(44/25+z[155(z-14/155)^2+114/155]\bigr)}{50(4-6a)^2}\ge0 .
+\]
+
+\subsection*{A minimum-degree criterion}
+\label{sec:vega-degree}
+If a triangle-free graph on $n$ vertices has minimum degree at least $13n/38$, some set of $\lfloor n/2\rfloor$ vertices spans at most $n^2/50$ edges. To see this, complete the graph to a maximal triangle-free graph on the same vertices. The degree hypothesis survives, and deleting the added edges can only lower the cost of a half. For $n>0$ the minimum degree exceeds $n/3$. By the Brandt--Thomassé classification the completion is a proper blow-up of an Andrásfai or a Vega graph \cite[Theorem~5.1]{VegaWeights}. The Andrásfai case follows from the sparse-half theorem for graphs homomorphic to an Andrásfai graph \cite[Theorem~1.2]{BMRS}.
+Let $A$ be the adjacency matrix of a Vega graph $\Upsilon_d^{\mu\nu}$ and let $w$ give the relative sizes of the classes. Its positive regularizing vector $\Omega$ satisfies $A\Omega=k\mathbf1$ and $\sum_i\Omega_i=3k-1$, where $k=9d-6-\mu-\nu$ \cite[Fact~4.2]{VegaWeights}. Thus $\Omega^\top Aw=k$. For $d\ge3$ some degree is at most $k/(3k-1)\le19/56<13/38$. It remains to treat the four graphs with $d=2$. On each, set $c=13/38$ and consider the polytope $w\ge0$, $\sum_iw_i=1$, $Aw\ge c\mathbf1$. Write $s=k-(3k-1)c>0$. Before imposing $w\ge0$ the vertices are
+\[
+ U_j=(c/k)\Omega+(s/\Omega_j)A^{-1}e_j .
+\]
+Indeed, the barycentric coordinates are $\Omega_j((Aw)_j-c)/s$. The matrices are invertible. At most two of the constraints $w_i\ge0$ cut the simplex. A vertex of the intersection therefore has at most three positive barycentric coordinates. Solving on each such support for all choices of active cuts yields $11,13,32,32$ vertices, respectively, in the variants $(\mu,\nu)=(1,1),(0,0),(1,0),(0,1)$.
+At each vertex $W_i$ take the physical half $f_i$ in the ancillary table \texttt{vega-degree.json}. With $B(f,g)=f^\top Ag/2$, the maxima of $B(f_i,f_j)$ over all ordered pairs are $3/152$ for the eleven-site graph and $27/1444$ for each of the other three. The accompanying rational checker verifies the vertex enumeration, the capacities and masses of the profiles, and all $2{,}338$ polars. Lean independently verifies these tables, the coverage of all four degree polytopes and the passage back to a vertex set in the original graph. The three external inputs are the maximal-graph classification, the regularizing vectors and the Andrásfai sparse-half theorem. If $w=\sum_i\theta_i W_i$, then $\sum_i\theta_i f_i$ is a physical half of cost $\sum_{i,j}\theta_i\theta_j B(f_i,f_j)<1/50$. Distribute it within the classes of the blow-up. For odd $n$ discard half a unit of vertex mass; at the resulting integer quota, successive transfers between fractional sites round the profile to a set without increasing its cost.
+
+The same argument would reach the strict degree threshold $n/3$ if each fixed Vega template admitted a sparse half whenever every row of its weighted adjacency operator has degree at least $1/3$. This premise includes rows of zero-weight vertices of the fixed template. For $d=2$, the proposed calculation uses the large-independence bound of Razborov on one branch \cite[Corollary~3.7]{Razborov}. On the other branch we verified $2{,}356$ coefficient identities in $29$ sectors. Identifying every energy column with a feasible half on its entire sector, including the boundary cases in the twelve-site graphs, and checking the remaining analytic cases for $d\ge3$ are still required for this stronger conclusion.
+
+\subsection{Cuts of the high-trace residue}
+\label{sec:residual-recuts}
+Continue in the strict region above, supposing that every minimum cut fails both core criteria. At a fixed minimum write $R=R'$, $L=Y\setminus R$, $r=w(R)$ and $s=r-1/2$. For the tests below require $\alpha<919/2500$, $1/2<r\le1-x<5/8$, no pentagon in $R$ and $E(w|_R)\ge4Tr^2$. The alternatives are successive: after a test, retain only graphs for which every such minimum fails it. All data within a test must refer to one minimum and, when stipulated, to one partition of its residue.
+Pick a vertex of $X$ with probability $w_v/x$ and cut $R$ along its neighbourhood. The expected internal cost is
+\[
+ e r^2=\sum_{uv\in E(R)}w_uw_v\,\frac{x-D_X(u)-D_X(v)}x .
+\]
+Indeed, an edge stays on one shore precisely when neither endpoint is adjacent to the chosen vertex. Hence a partition $A\mid B$ exists with omitted weight $J=E(w|_A)+E(w|_B)\le er^2$. Put $H=G[A,B]$. Its mass expansion $\eta$ is the least boundary weight divided by the smaller of the two masses, over nontrivial cuts in its positive support. The same definition on an induced block gives its local expansion, with an empty infimum interpreted as infinity.
+First suppose $e\le1/100$. One may keep the two shores if $\eta\ge r/10$. Alternatively take two blocks of masses at least $r/3$, boundary weight $\kappa\le r^2/500$ in $H$ and local expansions at least $r/9$. Label the two shores within each block. For each vertex of $X$ its modal sign predicts as non-neighbours the shore with least prediction error by mass; ties are free. The labels must admit disagreement of the two signs on mass at most $x/64$. Join like-labelled shores. In both alternatives, writing $a,b$ for the final shore masses and $C_A,C_B$ for their crossing weights to $X$, require
+\[
+ |a-b|\le r/24,\qquad |C_B-C_A-(b-a)(r+x)/2|\le xr/24 .
+\]
+Two complementary physical halves then give $\beta<T$. A different exclusion uses a large defect: $e\ge7/500$ for $x\le2/5$, or $e\ge13/1000$ for $x\ge2/5$. Its purchase estimate uses a centred quota of mass $q$ in capacity of mass $m$, with expected energy at most $q^3/(3m)$ in the range of quotas used by the proof.
+Repartition $R$ with $J\le er^2$ and let $a$ be the smaller shore mass. The following sufficient tests again give $\beta<T$. Entries in the last column are joint lower bounds on $(a/r,\eta/r)$; any one pair suffices instead of the upper bound on $a$. Write $a_0=\max(13r/50+s/16,6r/25+s/4)$.
+\[
+\begin{array}{c|c|c}
+ &a & (a/r,\eta/r)\\ \hline
+x<2/5 & \le a_0 & (9/20,1/10),(21/50,1/9),(2/5,1/8)\\
+x\ge2/5 & \le6r/25+s/4 &(21/50,1/10),(2/5,1/9),(7/20,1/8)
+\end{array}
+\]
+For the next tests let a block of mass $r_i$ have labelled shore masses $r_i/2\pm\theta_i$. Write $\Theta=\sum_i|\theta_i|$ and let $h_i(v)\in\{-1,1\}$ be a modal sign. Expectations $b_i=\mathbb E h_i$ and $b_{12}=\mathbb E h_1h_2$ use mass on $X$ normalized to one. In one block it suffices that $e\le1/175$ and the total prediction error weighted by $w_v$ is at most $11xr/175$. For two blocks of local expansion at least $r/9$, use the five entries $(e_0,k_0,\vartheta,h,M)$ of the appropriate row:
+\[
+\begin{array}{c|ccccc}
+ x<2/5 &1/400&1/2000&1/1000&7/25&1/100\\
+ x\ge2/5 &1/350&1/1000&1/500&8/25&1/50
+\end{array}
+\]
+Require $(e,\kappa/r^2,\Theta/r)\le(e_0,k_0,\vartheta)$ coordinatewise, together with either $|b_{12}|\ge h$ or $|b_{12}|\le h$ and $\max_i|b_i|\le M$. Alternatively it suffices that $((J+\kappa)/r^2,9e+(1-|b_{12}|)/4+\Theta/r)$ be dominated by $(3/250,9/50)$, $(7/500,17/100)$ or $(1/200,1/5)$. A dominant block alone suffices when $|\theta_i|\le r/100$, its local expansion is at least $r/9$, and the upper bounds on $(e,\kappa/r^2)$ and lower bound on $r_i/r$ come from one triple $(1/350,1/1000,2/3)$, $(1/200,1/500,3/4)$ or $(1/100,1/500,17/20)$. Each test gives $\beta<T$.
+The median construction allows unrestricted modal signs when $e\le1/350$, $r\ge1/2+14e$, both blocks have mass at least $2r/5$ and local expansion at least $r/9$, $\kappa\le r^2/1000$ and $\Theta\le r/100$. A direct expansion test dispenses with balance altogether: it suffices that $\eta\ge r/7$ for $x<2/5$, or $\eta\ge r/9$ for $x\ge2/5$. Both arguments use $J\le er^2$. Finally the centred quota estimate excludes $e\ge\gamma$, where
+\[
+\gamma=
+\begin{cases}
+3/250-(2/25)(3/5-r),&x\ge2/5,\\
+1/175,&x<2/5,\ r\le13/25,\\
+3/250,&x<2/5,\ r>13/25 .
+\end{cases}
+\]
+These tests concern cuts admitting the specified witnesses. The remaining sixteen origins count boxes in the rational subdivision.
+
+\section{Structural reductions and order-eight flag algebra diagnostics}
+\label{sec:flags}
+The structural reduction at $1/50$ starts from a strict counterexample and asks which features can coexist on one marked cut. Write $\alpha$ for the largest independent mass. Completion gives $\alpha<2/5$, so $D_v\le\alpha$ by triangle-freeness. The cut inequalities require $i>\max(3/100,P_0/6)$ and $C<\min(1/6,5P_0/6)$. A minimum-support choice supplies additional information. For example, if $\beta=1/50+\gamma$, a vertex of mass $u$ has $D_v\ge2/25+(23/25)u+\gamma/u$. Indeed, remove the vertex and mass $u$ of its neighborhood, find a half on the smaller support, and restore the whole vertex. This gives $1/50+\gamma\le(1-2u)^2/50+u(D_v-u)$. If $D_v\le u$, remove its whole neighborhood and trim the remaining mass to $1-2u$; restoration then costs nothing across the boundary.
+
+Let $p=A(w|_X)$ and $a'=A(w|_Y)$, where the restriction is applied before multiplication. A useful marked moment and its reference scale are
+\[
+ h=6\left(yC-\sum_{v\in X}w_v(a'_v)^2-\sum_{v\in Y}w_vp_va'_v\right),
+ \qquad K=390625/4272489 .
+\]
+In the marked reduction, cut flips and the budget on $X$ force $h>273/5875>K/2$. For $K/2<h\le K$ one uses two independent samples of a triple in the same graph, so the resulting product moment is $h^2$. Positivity and eleven $x$-bands on each side of $\rho=0.2486$ exclude this range. The two higher cells $K<h\le3K/2$ and $3K/2<h<2K$ retain open parts, subject to the sharper envelope $h<17/100$. The latter does not eliminate either cell. Degree variance and the mass and crossing cost of independent neighborhoods further restrict the admissible cores. The small-cut and high-density reductions at intermediate thresholds cannot simply be used at $1/50$.
+
+The uncolored flag algebra relaxation gives a different picture. Its variables are densities of the 410 unlabeled triangle-free graphs on eight vertices. Nonnegative densities, consistency identities and positive semidefinite flag moments, together with the localizing inequalities under test, give 1,058 constraint rows in the reported model. In the block with four labeled vertices an exact change to symmetry coordinates diagonalizes the indicated component without loss. Asymmetric quadratic inequalities and localizations by degree variance and four-cycle density strengthen some boundary cells. An interior critical cell still gives numerical bounds in $[0.02900,0.02937]$ in the cut-theorem window. At the higher densities $[0.3660,0.3710]$ the tested relaxation first reports values in $[0.02384,0.02394]$, below $3/125$ without the external cut inequality. These are outputs of Clarabel with tolerance $10^{-7}$. In particular the interval endpoints are numerical diagnostics, not rational upper and lower certificates for the physical optimum.
+
+
+The choice of objective matters at small orders. At $\rho=0.3197$ the seven-vertex relaxation with a degree cap of $919/2500$ gave $0.045801$ for the minimum internal cut cost. The six-vertex model with two interchangeable colours gave $0.046261$ after the shore-mass and degree constraints were imposed. Distinguishing the two shores instead gives 1031 six-vertex types. Four families of physical purchases and subdivisions in the smaller shore mass still admitted numerical solutions at the target. Replacing the proportional purchase by its exact quartic at $x=0.4339$ gave a slack of about $3\cdot10^{-7}$ in a run flagged for low accuracy. Colouring the residual separately and forbidding induced pentagons there left 1025 types and gave positive solver slacks in both residual mass bands. These experiments concern relaxations of the cut.
+
+One can also mark an optimal physical half. At order six the largest numerical values of its energy were about $0.03058$; adding the symmetric two-neighbourhood purchases gave $0.030496$ on $[0.325,0.350]$. The asymmetric purchases at order seven still gave about $0.03097$ on that band. At order eight the interval there fell to $[0.02806,0.02828]$ after the four-label invariant block and the nonproportional purchases were included. Restoring all symmetry components changed the reported values by less than the last displayed decimal.
+
+A strengthening that does have a direct physical proof works for a union $U$ of sampled neighbourhoods, or indeed for any subprofile $u$ of $w$. Put $v=w-u$ and $m=\sum_i u_i$. Write $C(u,v)=u^\top A v$. The eight rational triples $(z,K,D)$ in \texttt{anc/mass-coefficients.json} satisfy
+\[
+ 4m^2\beta\le E(u)+K(m-z)^2 C(u,v)+D(m-z)^2E(v).
+\]
+For $m\ge1/2$ use $u/(2m)$. For $m<1/2$ take $u+tv$, where $t=(1/2-m)/(1-m)$. The two scalar comparisons $4m^2t\le K(m-z)^2$ and $4m^2t^2\le D(m-z)^2$ follow after clearing denominators and expanding in the two nonnegative barycentric coordinates of each rational subinterval. Lean verifies these coefficients and the associated half for every real $m$, including the endpoints. Numerically, these inequalities gave $[0.02434,0.02456]$ on $[0.360,0.371]$. Splitting also by the three-vertex path density brought the high-variance part of $[0.300,0.3197]$ down to $[0.02488,0.02525]$. The remaining maximum lay in the low-variance part.
+
+\section{Odd-clip repair, spectral level sets and coarea}
+\label{sec:spectral}
+On $L^2(w)$ put $Q=\diag(D)+A\diag(w)$, let $q$ be its least eigenvalue, and write
+\begin{equation}\label{eq:q}Q[z]=\langle z,Qz\rangle_w=\sum_{ij\in E}w_iw_j(z_i+z_j)^2\end{equation}
+for its quadratic form. For rational weights the normalized signless operator of a blow-up acts as $Q$ on fibre-constant functions and as multiplication by $D_v$ on contrasts within fibre $v$. Testing a single site gives $q\le D_v$ for each $v$, so the least eigenvalues coincide. Continuity of the symmetric matrix $\diag(D)+\diag(\sqrt w)A\diag(\sqrt w)$ extends this to real weights. Thus the published theorem of \cite{BCLNV} gives $q\le15/94$; the preprint \cite{CCZ} would give $q\le7/50$. These inputs are independent of the rational cutting planes.
+\begin{lemma}\label{l:repair}
+For $|u_v|\le1$ let $m=|\sum w_vu_v|$ and $V_u=\sum_v w_vD_v(1-u_v^2)$. Then
+\begin{equation}\label{eq:repair}8(1+m)^2\beta\le Q[u]+V_u+2\rho m.\end{equation}
+\end{lemma}
+\begin{proof}
+Reverse $u$ if necessary to make its mean $m$. Then $g=(u-m)/(1+m)$ is centered and lies in the unit box. Take $f^+=w(1+g)/2$ coordinatewise and $f^-=w-f^+$. Both are admissible. Put $B_0=Q[u]+V_u+2\rho m$ and $b_0=\langle D,u\rangle_w-\rho m$. Expanding on each edge gives
+\[
+ 8(1+m)^2 E(f^+)=B_0+2b_0,\qquad
+ 8(1+m)^2 E(f^-)=B_0-(2+4m)b_0 .
+\]
+At least one right-hand side is at most $B_0$, regardless of the sign of $b_0$.
+\end{proof}
+\begin{proof}[Proof of Theorem~\ref{t:clip}]
+For an odd $1$-Lipschitz map $\phi$, apply contraction to $tz_i,-tz_j$ in \eqref{eq:q}. This yields $Q[\phi(tz)]\le t^2 Q[z]$. Take $t=1$, $\phi$ equal to clipping and $z$ a unit least mode. In \eqref{eq:repair} set $A_0=c+1/50$, $B_1=2(3197/10000)$, where $c$ is the relevant bound on $q$. On $0\le m\le1/20$ the derivative of $(A_0+B_1m)/(1+m)^2$ has the sign of $B_1(1-m)-2A_0>0$ for both $c$. Substitution at $1/20$ gives respectively $20291/846000$ and $2133/98000$, both strictly below $3/125$.
+\end{proof}
+\begin{proof}[Proof of Theorem~\ref{t:shore}]
+The shore $B$ contributes $kw|_B$, of mass $s/2$, and $S\setminus B$ contributes zero. If $s<1$, rescale a half of the normalized residual by $1-s$; it contributes the remaining $(1-s)/2$. Its internal cost is at most $(1-s)^2T_R$. The other internal cost is exactly $k^2e(B)$ and the crossing cost is at most $k\,c(B,R)$ because every residual coordinate is at most its capacity. For $s=1$ the construction on $B$ alone suffices.
+\end{proof}
+\begin{cor}\label{c:two}
+With $T_R=49/2000$, the conditions $s\ge1/5$ and $e(B)+c(B,R)\le27/6250$ give $\beta\le1/50$. The conditions $s\ge1/10$ and $e(B)+c(B,R)\le1/250$ give $\beta\le4769/200000<3/125$.
+\end{cor}
+\begin{proof}
+Use $k\le1$ and bound $(1-s)^2$ by $16/25$ and $81/100$, respectively. The residual is triangle-free, so Theorem~\ref{t:forest} applies after normalization.
+\end{proof}
+\begin{prop}\label{p:coarea}
+For $S_t=\{v:z_v^2\ge t\}$ let $J_t$ be the weight of the same-sign edges within $S_t$ plus all edges leaving $S_t$. Then
+\begin{equation}\label{eq:coarea}
+ \int_0^\infty J_t\,dt\le\sqrt{Q[z]\sum_{ij\in E} w_iw_j(|z_i|+|z_j|)^2}.
+\end{equation}
+\end{prop}
+\begin{proof}
+For endpoint magnitudes $a\le b$, the boundary persists for length $b^2-a^2$. Equal signs contribute another $a^2$, making $b^2\le(a+b)^2$. Opposite signs cost $(b-a)(b+a)$. In both cases the edge integral is at most $|z_i+z_j|(|z_i|+|z_j|)$. Sum and apply Cauchy--Schwarz.
+\end{proof}
+The heavier sign shore has mass at least $w(S_t)/2$. Equation~\eqref{eq:coarea}, related to the dual Cheeger sweep \cite{Trevisan}, controls its edge payment, while recombination also charges the uncaptured mass. On 42 fixed controls in the critical window, minimizing the rational scale and recombination bounds certifies $41/42$ below $3/125$ and $31/42$ at most $1/50$. For the graph left by those two criteria, MTF18/175208, these tests give approximately $0.02902$ and exactly $3/98$, whereas enumeration gives $\beta=5/324$. The gap measures the loss in these certificates on a graph with a cheap physical half.
+
+The vertical gaps in Figure~\ref{fig:spectral_window} compare the cost of the criterion with the available information on the optimum.
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/fig3_spectral_window.pdf}\caption{Half energies and certified payments on the fixed density window. The separate perturbation illustrates the loss of the repaired criterion.
+}\label{fig:spectral_window}\end{figure}
+
+
+\subsection{Complementing the residual half}
+\label{sec:half-cross}
+In Theorem~\ref{t:shore} the crossing term charges every residual coordinate at full capacity. Yet a half $r$ on the residual with capacities $c=w|_R$ can be replaced by $c-r$. Both choices use precisely the same shore $B$. Write $D^R=A_R c$ and let $d_0$ be a median of $D^R$ with respect to the residual weights. The orientation difference is $E_R(r)-E_R(c-r)=(D^R)^\top(r-c/2)$, whose magnitude is at most $L_R=\frac12\sum_{v\in R}c_v|D^R_v-d_0|$. The crossing payments for the two choices sum to $k\,c(B,R)$. Consequently
+\begin{equation}\label{eq:halfcross}
+ \beta\le k^2e(B)+(1-s)^2T_R+\tfrac12L_R+\tfrac12 k\,c(B,R).
+\end{equation}
+Indeed take $r$ to attain the residual bound and average the two total energies. The residual average is at most $E_R(r)+L_R/2$, and the smaller total is at most the average. This use of complementation needs no symmetry of the original graph; regularity of the residual merely makes $L_R=0$.
+The exceptional uniform graph MTF18/175208 has 18 vertices, 48 edges and $\rho=8/27$. Its physical minimum is $5/324$. To see why the one-mode proof loses information, multiply its signless operator by 18. The least eigenvalue is the first zero of $x^4-26x^3+232x^2-812x+832$ in $(1.71183757,1.71183758)$. On the four equitable classes the quotient matrix is
+\[
+ \begin{pmatrix}8&1&1&0\\2&8&2&0\\2&2&6&2\\0&0&4&4\end{pmatrix}.
+\]
+In order of increasing magnitude the classes have sizes $8,4,4,2$. Only the third has positive sign in one orientation. At full saturation the absolute mean is $5/9$. Between saturation levels the clipped field is affine in the scale, so its physical repair is a quadratic divided by the square of a linear function. Endpoints, changes of sign of the mean and the at most one stationary scale in each interval exhaust all candidates. Rational isolation of the root and these comparisons give a minimum $0.0290205875\ldots$; the old level-set payment has minimum $3/98$. Both exceed $3/125$ although a cheap half exists. At the level of ten sites, $k=5/6$, $e(B)=1/81$, $c(B,R)=2/81$, and the eight-site residual is regular. Formula~\eqref{eq:halfcross} gives $8639/364500<3/125$. Together with the previous witnesses this certifies $42/42$ fixed controls in the critical interval.
+\begin{prop}\label{p:perturb}
+Even allowing \eqref{eq:halfcross}, the minimum of the two one-mode budgets can exceed $49/2000$ inside the critical interval. A free residual quota can certify a half below $1/50$ on that same example.
+\end{prop}
+\begin{proof}
+In the preceding graph give the sites integer capacities proportional to
+\[
+(34,32,31,30,32,32,32,32,32,32,32,33,31,32,34,29,32,32).
+\]
+The resulting density is $1191/4018$, and all degrees lie between $64/287$ and $193/574$. A rational inertia separator isolates the least mode. A residual bound encloses each coordinate. On scales between zero and eight, 24 interval leaves bound the rational expression for the clipped budget; above eight every coordinate has saturated. The twins numbered 16 and 17 (indices start at zero) have equal coordinates because the eigenspace is simple. The other absolute values are separated. Checking the 17 nonempty levels and their 18 admissible shores gives the best repaired budget $4306971/164738000$. Equality occurs for $S=\{5,6,16,17\}$, $B=\{16,17\}$, $L_R=3385/329476$, and the all-scale budget is no smaller. With the old crossing term the minimum is $4484721/164738000$. Instead take both twins in full and buy mass $1/2-w(B)$ in their complement. The resulting explicit feasible half costs $1224/82369$. The obstruction concerns a rule for choosing the quota, even on a known topology.
+\end{proof}
+\subsection{Density windows from bipartization}
+\begin{proof}[Proof of Theorem~\ref{t:cutwindow}]
+Suppose the unweighted cut theorem gives monochromatic cost at most $IN^2$ for all sufficiently large orders, with $I=2/47$. For rational capacities replace each site by its integer number of independent clones, scaling the common denominator to reach the required order. Compress a minimizing cut by recording the mass $a_i$ on one side of each fibre. The monochromatic cost is exactly $E(a)+E(w-a)$ since fibres are independent; splitting a fibre is allowed here. For real capacities use rational approximations and extract a convergent subsequence of splits in $[0,1]^V$. The limit satisfies $0\le a\le w$ and has cost $u\le I$ by continuity. Orient so the heavier side has mass $(1+m)/2$; the lottery in \eqref{eq:cutlottery} works for this fractional split as well, by the same quadratic expansion.
+If $\beta\ge T>0$ and $P_0\le B$, then $2T(1+m)^2\le u+P_0m\le I+Bm$. Completing the square gives the necessary condition $(B-4T)^2\ge8T(2T-I)$. For $(B,T)=(0.256/2,3/125)$ and $(0.266/2,489/20000)$ the reverse inequality is strict by direct rational substitution. Each contradiction constructs a physical half of smaller energy. The use of the unrestricted published cut bound, rather than a tail assumption, is what allows both endpoints to enter the critical interval.
+\end{proof}
+
+\section{Spectral martingales and complement correction}
+\label{sec:mart}
+Start at $f_0=w/2$. On the unfrozen coordinates choose a nonzero tangent direction $h$, $\sum h_i=0$, and go to the ends $f+ah,f-bh$ of its feasible chord. The probabilities $b/(a+b),a/(a+b)$ preserve the current half in expectation. Every step freezes a coordinate, so after at most $|V|-1$ steps at most one is interior. With conditional expectation $\E_k$, expansion of each edge and of the coordinate squares gives
+\begin{align}
+ \E_k E(f_{k+1})-E(f_k)&=ab\,h^\top Ah/2,\label{eq:mart}\\
+ \sum_{k<\tau}\E(\Delta f_{k,i})^2&=w_i^2/4-\E[f_{\tau,i}(w_i-f_{\tau,i})].\label{eq:var}
+\end{align}
+In \eqref{eq:var} we extend the stopped path by zero increments. Summing \eqref{eq:mart} starts the energy budget at $\rho/8$. The residual term in \eqref{eq:var} is genuine at a fractional terminal coordinate.
+\begin{prop}\label{p:median}
+Put $Y_f=D^\top(f-w/2)$ and let $d_0$ be a weighted median of the degrees. Then $Y_f=E(f)-E(w-f)$ and $\max_f|Y_f|=L=\frac12\sum w_i|D_i-d_0|$. For $L>0$ the cheaper orientation costs at most
+\begin{equation}\label{eq:pot}P(f)=E(f)-Y_f/2-Y_f^2/(2L).\end{equation}
+\end{prop}
+\begin{proof}
+The energy identity follows by expanding the complement. Subtract $d_0$ from each price; the quota makes no change to $Y_f$. The bound follows from $|f_i-w_i/2|\le w_i/2$, and filling the higher-price sites, splitting ties at the median, attains it. The exact cheaper cost is $E(f)-Y_f/2-|Y_f|/2$. Now $Y_f^2/L\le|Y_f|$.
+\end{proof}
+For $L=0$ put $P=E$. Otherwise the curvature of $P$ along $h$ is $h^\top Ah-(D^\top h)^2/L$. In an independent active face $U$ its least value per $\sum_Uh_i^2/w_i$ is exactly $-\sum_Uw_i(D_i-\bar D_U)^2/L$, with $\bar D_U=\sum_Uw_iD_i/w(U)$. Indeed subtract $\bar D_U$ in the scalar product and apply Cauchy--Schwarz; the direction $h_i=w_i(D_i-\bar D_U)$ attains equality when the variance is positive. These are global degrees: an independent face may still have expensive neighbors among its frozen coordinates.
+\begin{prop}\label{p:unoriented}
+Every law of halves with barycenter $w/2$ on a complete bipartite graph with smaller part of mass $b$ has expected energy at least $b(1/2-b)/2$ before terminal orientation.
+\end{prop}
+\begin{proof}
+Let $X$ be the mass purchased in the smaller part. Then $\E X=b/2$ and $E(f)=(1/2-b)X+X(b-X)$. The second term is nonnegative. On $K_2(5/6,1/6)$ the two endpoint halves attain equality in expectation, namely $1/36$.
+\end{proof}
+Localization is another obstruction. Give the vertices of $C_5\sqcup K_2$ weights $4/25$ and $1/10$ on the two components, respectively. A null signless mode vanishes on the odd cycle; a single odd clip leaves cost $5(2/25)^2=4/125$ there. Taking half of each component separately reaches $8/625$. For a ten-site star profile with integer capacities $(12,2,1,1,1,1,1,1,1,2)$ the chosen null mode is supported on the isolated site of mass $1/23$. The other sites must have common occupancy at least $21/44$. Their edge weight is $111/529$, giving the sharp clip cost $48951/1024144$. A multimode continuation reaches zero. In the first example, freezing three full pentagon vertices and emptying the other two leaves quota $1/50$ on an edge of mass $1/5$. The frozen cost is $16/625$ or $32/625$ according to their arrangement. The residual induced graph and its external prices coincide in these two states; induction using only its optimum normalized half loses both the quota and the accrued cost.
+
+On the Clebsch graph use the generators $1,2,4,8,15$ of $\mathbb F_2^4$ and the sum of the three minimum characters indexed by $7,11,13$. Their absolute levels have ratio $3:1$. With clipped magnitudes $a,b$ the six edge multiplicities give $1024E=40-4(a^2+3ab)\ge24$. At $a=b=1$ all sites freeze and the cost is $3/128$. A single flat character in the same eigenspace yields $1/64$. Hence specifying just the least eigenvalue does not determine the performance of this policy.
+
+To define $G_1,G_2,G_3$, minimize $h^\top Ah$ on the centered tangent with norm $\sum h_i^2/d_i=1$, taking $d_i=w_i$, $f_i(w_i-f_i)$, and $w_i\max(D_i^{U},10^{-10})$, respectively, where $D_i^{U}$ is the degree restricted to the active sites. The fourth direction centers a least signless mode of the active graph before multiplying by $w$. Choose the cheaper child in each case. On a weighted Grötzsch graph the first, third and fourth policies return $5749/287282$; the second returns $102573094978031/5000000000000000$ on a perturbed G180 profile. Both values exceed $1/50$. Interval certificates verify all 44 branch decisions, including the first blocker, spectral isolation and terminal energy.
+\begin{proof}[Proof of Theorem~\ref{t:policy}]
+Minimize the corrected curvature in the $w$-metric. The rule $G^*$ takes the child with smaller $P$ and returns the cheaper terminal orientation. The martingale $M^*$ samples with the chord probabilities; write $M_P=\E P(f_\tau)$ and $M_{\min}=\E\min(E(f_\tau),E(w-f_\tau))$. On the Grötzsch profile with integer weights $(261,300,219,300,267,215,56,305,65,202,300)$, the certified oriented greedy cost is $25381/1240020$. On a perturbed G180 the complete tree of 16,384 leaves gives
+\[
+ M_P\ge M_{\min}\ge806898503/40000000000>1/50.
+\]
+At a node an inertia separator and the residual of a rational trial vector enclose the least eigenline. Interval arithmetic then decides the blockers or bounds their hitting times and the branching probability. At a leaf take the minimum of the two rational energies; at an internal node choose the adverse endpoint of the probability interval. Backward evaluation checks 492 distinct directions and 16,383 branchings. Thus the bound concerns the expectation over the whole tree.
+\end{proof}
+The hybrid $H_1$ continues both orientations at the first saturation of a centered clip and retains the cheaper physical half, using greedy continuation. It attained at most $1/50$ on 70 controls and 2,000 adversarial proposals representing 1,872 distinct graphs with weights. Each returned feasible half certifies its own cost. The sampling procedure gives no estimate of the supremum over all inputs.
+
+
+The inertia test also gives a direct error estimate. On the active sites write $\langle x,y\rangle_d=\sum_i x_i y_i/d_i$. For the first three rules restrict to $\sum_i x_i=0$. The associated operator is $Lx=d\,(Ax-\langle d,Ax\rangle/\sum_i d_i)$, with the product taken coordinatewise and the pairing in the numerator the ordinary dot product. Eliminating the last coordinate gives stiffness entries $A_{ij}-A_{nj}-A_{in}$ and mass entries $\mathbf1_{i=j}/d_i+1/d_n$. For the fourth rule, work before centering with $d=w$ and $(Lx)_i=w_i(Ax)_i+D_i^U x_i$. Both operators are self-adjoint in their stated metric. Let $\alpha$ be a separator for which elimination gives exactly one negative pivot. Minimizing the Rayleigh quotient on the compact mass sphere gives a unit eigenvector $e$ below $\alpha$. Every vector orthogonal to $e$ has Rayleigh quotient at least $\alpha$, since otherwise a two-dimensional negative subspace would meet the positive hyperplane of the shifted form. For a trial $x$ at $t<\alpha$, put $y=x-\langle x,e\rangle_d e$ and $F=Lx-tx$. Then $(\alpha-t)\|y\|_d^2\le\langle y,F\rangle_d$. By Cauchy--Schwarz, every coordinate of $y$ has magnitude at most $\|F\|_d/(\alpha-t)$ when $0<d_i\le1$. This gives the padding used in the interval computation before centering the fourth direction.
+
+\subsection{Saturation on a component of small mass}
+The first move of the hybrid uses a least signless mode, subtracts its weighted mean, and moves from the midpoint to the first coordinate constraint in each orientation. The continuation minimizes the corrected potential or uses the first greedy rule; write $H_1^*$ and $H_1G_1$ for these two choices. There is a simple way to separate the first decision from the graph on which its success will be judged.
+\begin{prop}\label{p:lobe}
+Both single-saturation continuations and their two-saturation variants have cost greater than $1/50$ on some connected maximal triangle-free graphs of order sixteen.
+\end{prop}
+\begin{proof}
+First attach a disjoint edge of mass $\varepsilon=1/500$, distributed equally, to a connected nonbipartite core. A zero signless mode changes sign on the edge and vanishes on the core, since $\sum_{ij\in E}w_iw_j(u_i+u_j)^2=0$ forces alternation on every positive edge. Its mean vanishes. The first saturation exhausts the two endpoints and leaves precisely the midpoint on the core. Every subsequent energy there is multiplied by $(1-\varepsilon)^2$. The two terminal energies for the recorded core are $6319894381/310005000000$ and $10493649143/516675000000$.
+On the same eleven-vertex core, consider the two weight distributions proportional to the vectors \[\begin{gathered}(261,300,219,300,267,215,56,305,65,202,300),\\ (40,46,35,46,41,33,8,43,10,31,46).\end{gathered}\] For each of $\varepsilon\in\{1/500,1/200,1/100\}$, the costs divided by $(1-\varepsilon)^2$ are respectively $(25381/1240020,42143/2066700)$ and $(2599/143641,5749/287282)$, in the order $H_1^*,H_1G_1$. Both orientations attain the stated cost. At the first step on the residual core the two corrected potentials agree: interchanging the endpoints of the isolated edge takes one choice to the complement of the other.
+The connected witness replaces the isolated edge by a light lobe attached through its shadows. Its minimum weighted degree is $3/1625$ and its density is approximately $0.34264$. A rational inertia enclosure isolates the least mode; its squared mass on the lobe exceeds $0.999999$. Interval evaluation of the two first orientations followed by the prescribed walks gives, respectively,
+\[
+  \frac{8983691891}{436590375000},\qquad
+  \frac{1799061348869}{87318075000000}.
+\]
+After a second spectral saturation on the active sites, both continuations on this witness drop to $314150335951/17463615000000$. On a different maximal graph of the same order the four sign patterns for the two successive saturations, with each of the two terminal rules, give minima
+\[
+  \frac{34467748631}{1660489960000},\qquad
+  \frac{34232677671}{1660489960000}.
+\]
+Cross multiplication puts each of the last two values strictly above $1/50$, as it does for the single-saturation witness. The finite certificates determine the graph, rational weights, orientation comparisons and terminal bills; the trust boundary of their interval evaluation is described in Section~\ref{sec:lean}.
+\end{proof}
+The connected lobe witness lies outside the critical density interval. In a separate experiment restricted to that interval and minimum degree at least $2/25$, both policies stayed below $1/50$ in 4,140 proposals. The recorded maxima were $397491391/22083192482$ and $1776486665/104916392464$. This restricted experiment leaves the behavior on other weights in the same interval undetermined.
+
+
+A different restriction on a half uses a tuple of $m$ reference vertices. Vertices having the same adjacency pattern to the tuple must take the same fraction of their weight. Write $B_m$ for the least cost over the tuple and these fractions. Adding a reference refines the partition, so $\beta\le B_{m+1}\le B_m\le B_0=E(w)/4$. Splitting a vertex into independent twins preserves all these minima since the cell masses and all edge counts weighted by the two endpoint masses are unchanged. Conversely, one reference from each twin class distinguishes all classes. Averaging the occupied fractions of an unrestricted optimum within each class, with the original vertex weights, preserves its cost. On the uniform Higman--Sims graph the successive values for one through four references are $77/3042$, $5/224$, $27/1250$ and $1319/61250$. The last still exceeds $1/50$, whereas $\beta=7/400$. For the four-reference calculation, vertex transitivity fixes the first site. The stabilizer subgroup used in the enumeration has thirteen orbits on unordered pairs of the other sites. Adjoining one further site gives eleven distinct records of cell sizes and edge counts in the chosen ordering.
+
+To see why rational arithmetic suffices here, fix the mass of the cell with zero pattern. Every other cell is independent. Transferring mass between two partially occupied nonzero cells has nonpositive second derivative, so one can fill or empty one of them without increasing the cost. With at most one such cell left, feasibility gives an interval and the objective is quadratic there. For rational vertex weights the endpoints and coefficients are rational, as is any isolated stationary point. The qualification on the weights matters. On two disjoint edges $12,34$ take weights $((1-b)/10,b,9(1-b)/20,9(1-b)/20)$ with $0<b<1/2$ and use vertex $1$ as reference. If $y$ is the mass taken outside its neighbourhood, the cost is $41y^2/400+y/20$. It increases throughout the feasible interval, so every optimum takes the whole mass $b$ at vertex $2$, even when $b$ is irrational.
+
+\section{The spherical signless relaxation}
+\label{sec:sdp}
+For a positive semidefinite Gram matrix $X$ with unit diagonal define
+\begin{equation}\label{eq:sdp}
+ \sdp=\min_{X\succeq0,\ X_{ii}=1}\sum_{ij\in E}w_iw_j(1+X_{ij}).
+\end{equation}
+For unit vectors the summand is half the squared norm of their sum; using a quarter instead halves every value. A rank-one sign Gram pays twice the monochromatic cost of its cut, so $\sdp\le2i$. This relaxation uses a vector at every site, unlike the scalar Rayleigh minimum $q$.
+\begin{prop}\label{p:sdp}
+The physical floor is $\beta\ge\max(0,\sdp/4-L/2)$. Equality holds for the uniform Clebsch and Higman--Sims graphs at $1/64$ and $7/400$.
+\end{prop}
+\begin{proof}
+For any half let $g_i=2f_i/w_i-1$ and complete each scalar to a unit vector $(g_i,\sqrt{1-g_i^2}\,e_i)$ with its own orthogonal coordinate. The Gram has cost $2(E(f)+E(w-f))$. The difference between the two energies is at most $L$ in absolute value, proving the floor. In a uniform $d$-regular graph of order $n$ and least adjacency eigenvalue $-t$, positivity of $A+tI$ gives $\sdp\ge(d-t)/(2n)$ by taking the trace against $X$. For $(n,d,t)=(16,5,3),(100,22,8)$ balanced sign cuts attain this bound. Their energies agree under complementation since $L=0$.
+\end{proof}
+The census contains 1,945 entries. Two represent the same labelled Petersen graph, once with integer weights one and once with integer weights 300. Normalizing the weights leaves 1,944 labelled weighted graphs. The exact maximum of $\sdp$ is $7/100$, attained by Higman--Sims. Only a primal witness at or below $7/100$ is needed for each other graph. The witnesses are cuts or rational Gram factors whose missing diagonal norms can be filled privately. Dual enclosures used for individual comparisons subtract a rational Gram and absorb the absolute off-diagonal row sums of the residual in the diagonal; diagonal dominance then proves positivity. The finite maximum neither requires exact optimization for every graph nor gives a universal maximum.
+\begin{proof}[Proof of Theorem~\ref{t:sphere}]
+Put $n=2k+1$, $k\ge2$ and take uniform weights on $C_n$. In the first quadrant put $v_j=(k^2-j^2,2kj)/(k^2+j^2)$ for $0\le j\le k$. Reflect and reverse these directions to complete the semicircle, sharing its midpoint. Assign alternating signs along the sequence. The closing edge has zero cost and on each remaining edge
+\[
+ 1-v_j\cdot v_{j+1}=
+ \frac{2k^2}{(k^2+j^2)(k^2+(j+1)^2)}\le2/k^2 .
+\]
+Hence $\sdp\le4/(kn^2)$. It is positive since zero would require alternating antipodal vectors on an odd cycle. Every cut misses at least one edge and alternating signs attain $i=1/n^2$. An extreme half has $k$ full sites and one half-site. Its support contains an edge, of cost at least $1/(2n^2)$; $k$ alternating full sites and a half-site adjacent to just one of them attain equality. The ratios in the theorem exceed or equal $k/4$ and $k/8$, respectively.
+
+For the additive assertion round an optimal Gram by a uniform random hyperplane and write $u_i$ for the signs. The angular law of Goemans and Williamson \cite{GW}, applied to cut edges, gives $\E i(u)\le(1-\alpha)P_0+\alpha\sdp/2$ with $\alpha=439/500$ a valid lower bound for their ratio. Here $i(u)$ denotes the monochromatic cost of that particular cut. Its signed mean has absolute value $m$ and
+\[
+ \E m^2=\frac{2}{\pi}\sum_{i,j}w_iw_j\arcsin X_{ij}.
+\]
+The diagonal is included. Since $Q[u]=4i(u)$ and $V_u=0$, \eqref{eq:repair} and Cauchy--Schwarz give $2\beta\le(1-\alpha)P_0+\alpha\sdp/2+P_0\sqrt{\E m^2}$. Substitute $P_0\le3197/20000$, $\sdp\le3/50$ and $\sqrt{\E m^2}\le1/100$ to obtain $237201/10000000<3/125$.
+\end{proof}
+Figure~\ref{fig:sdp_policies} includes complete martingale trees for ten controls of order at most ten; larger controls use 128 sampled trajectories each.
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/fig4_sdp_policies.pdf}\caption{Control-bank comparison (upper panel), universal spherical ceilings under the respective inputs, and certified hybrid obstructions.
+}\label{fig:sdp_policies}\end{figure}
+
+
+\subsection{From the least signless eigenvalue to a spherical ceiling}
+\begin{proof}[Proof of Theorem~\ref{t:transfer}]
+Work first with positive $w$. The compact elliptope has a minimizing Gram matrix $X$. Choose a real vector $z$ and append one new coordinate to its unit vectors. For $s\in\mathbb R$ use the factors
+\[
+ a_i=\frac{1-s^2z_i^2}{1+s^2z_i^2},\qquad b_i=\frac{2sz_i}{1+s^2z_i^2},
+ \qquad X(s)=\diag(a)X\diag(a)+bb^\top .
+\]
+Since $a_i^2+b_i^2=1$, the curve stays feasible on both sides of zero. Set $d_i=-\sum_j A_{ij}w_jX_{ij}/w_i$. In the edge objective, $a_i=1-2s^2z_i^2+O(s^4)$ and $b_i=2sz_i+O(s^3)$. The coefficient of $2s^2$ is $(wz)^\top(A+\diag d)(wz)$, where products inside parentheses are coordinatewise. It is nonnegative by minimality. Positive weights let $wz$ range over the whole space. With $H=A-\diag d$ we have obtained
+\begin{equation}\label{eq:spheredual}
+ A+\diag d\succeq0,\qquad 2\sdp(G,w)=w^\top H w.
+\end{equation}
+Maximize $v^\top H v$ over the closed simplex, and write $\lambda$ for its value at a maximizer $v$. First variations between two positive coordinates give $(Hv)_i=\lambda$ throughout its support, by taking the weighted average. It remains to transfer the ordinary spectral hypothesis to that support.
+For rational $v$ clone vertex $i$ into $Nv_i$ independent twins. Decompose a test field on the clones into fibre means and fibrewise zero-mean fields. These spaces are orthogonal for the normalized counting norm and for the signless form. On the first space the form divided by the squared norm and by $N$ is the quotient of
+\[
+ Q_v[z]=\sum_{ij\in E}v_i v_j(z_i+z_j)^2,\qquad \|z\|_v^2=\sum v_i z_i^2.
+\]
+On each fibre fluctuation space the normalized eigenvalue is $(Av)_i$. If a fluctuation supplies the small eigenvalue, a field supported on its single original site has that same Rayleigh quotient. Hence there exists a unit $z$ on the support with $Q_v[z]\le c$. Approximate real $v$ by rational points on the same face. Multiplying coordinates by $\sqrt{v_i}$ makes the form on the unit sphere an ordinary symmetric matrix with diagonal $(Av)_i$ and off-diagonal entries $A_{ij}\sqrt{v_i v_j}$. Its least eigenvalue is continuous. This proves the assertion on every face, including a singleton.
+At the maximizing weight, $(Av)_i=\lambda+d_iv_i$ on active sites. Expanding $Q_v[z]$ now yields
+\[
+ c\ \ge Q_v[z]=\lambda+(vz)^\top(A+\diag d)(vz)\ \ge\lambda\ \ge w^\top H w.
+\]
+Equation \eqref{eq:spheredual} gives the claimed factor of two. Removing zero-weight sites leaves the minimum unchanged, since any Gram on the support extends by orthogonal unit vectors. The published signless bound of \cite{BCLNV} is $c=15/94$; the preprint \cite{CCZ} gives $c=7/50$. On uniform Higman--Sims the least eigenspace projector has constant diagonal by transitivity, and its normalized Gram attains the regular-graph lower bound $(22-8)/(2\cdot100)=7/100$.
+\end{proof}
+\subsection{What centering costs}
+Write $q_{\rm bal}$ for the same minimum with $Xw=0$, when feasible. In the uniform star $K_{1,5}$ the leaves must sum to the negative of the central vector. Taking the inner product with that vector gives $q_{\rm bal}=(5-1)/36=1/9$. One leaf opposite the center and two antipodal pairs attain feasibility. Without centering the star has zero cost. The previous perturbation has new last-coordinate mean $\sum_i w_i b_i$, which can be nonzero even for mean-zero $z$: equal weights and $(1,1,-2)$ give such an example. In addition, the auxiliary maximizing simplex has singleton faces on which there is no centered unit test field.
+\begin{prop}\label{p:bipcenter}
+In a bipartite graph with $2/25\le D_v\le\Delta=919/2500$ throughout the positive support there exists a centered Gram of rank at most three and cost at most $\Delta^2/2=844561/12500000$.
+\end{prop}
+\begin{proof}
+Write $a\le b$ for the shore masses and give the small shore the negative axial direction. Every atom has mass at most $\Delta$ because it has a neighbor. If all atoms on the large shore weigh at most $b/2$, vectors transverse to the axis with those lengths can close a polygon. Indeed the attainable resultant lengths for lengths $h_j$ form the interval $[\max(0,2\max h_j-\sum h_j),\sum h_j]$, by induction using the triangle inequality and continuous rotation. Give all large vertices axial projection $a/b$ and use this polygon for the other two coordinates. The cost is at most $a\Delta(1-a/b)$. With $a=1-b$ we have $a(1-a/b)=3-2b-1/b\le3-2\sqrt2<\Delta/2$.
+Otherwise let $h>b/2$ be the heavy atom and $r=b-h$. We have $r>0$ since $b\ge1/2>\Delta$, and $|h-r|\le a\le b$ since $h<1/2$. Two unit directions for the heavy and light parts can therefore give resultant $a$ on the axis. Their projections satisfy $U\ge X$ and $hU+rX=a$, with $X=(a^2+r^2-h^2)/(2ar)$. A neighborhood missing the heavy site costs at most $r(1-X)$ per unit of small-shore mass, with $ar(1-X)=(h^2-(a-r)^2)/2\le\Delta^2/2$. When it contains the heavy site its mean projection is at least $a/b$ since deletions have projection $X$; the previous bound $\Delta(1-a/b)$ applies. The larger of these two pointwise bounds, multiplied by $a$, proves the claim.
+\end{proof}
+To check a centered certificate, let $p$ be the deleted site, of integer weight $u_p>0$, and let $a$ be the vector of the other integer weights. The rational table gives a unit-diagonal Gram $R$ with $a^\top R a=u_p^2$. Positivity follows by subtracting a rational Gram and checking that the symmetric remainder is diagonally dominant with nonnegative diagonal. Append the column $-Ra/u_p$ and set the last diagonal entry to one. The new quadratic form at $(v,t)$ is $(v-ta/u_p)^\top R(v-ta/u_p)$, and the matrix kills the weight vector $(a,u_p)$. We evaluate its cost on the edges with normalized weights. For uniform Higman--Sims, the sign mode has mean zero because its eigenvalue differs from the degree. Its Gram attains the lower bound for the uncentered problem.
+
+All 1,703 archived search instances in the degree band have certified upper endpoints strictly below $7/100$. Adding the exact uniform Higman--Sims control gives maximum $7/100$ on the enlarged bank. Its density $0.22$ lies outside the additional critical density restriction. The unrestricted centered supremum in the degree band is unknown.
+\begin{prop}\label{p:cubicarc}
+If the same centered Gram has cost at most $1/40$ and $C_3=\sum_{ij}w_iw_j|X_{ij}|^3\le1/50$, then for $\rho\le3197/10000$ one has $\beta\le464617/20000000<3/125$.
+\end{prop}
+\begin{proof}
+For $0<t<1$ the derivative of $(\arcsin t-t)/t^3$ has the sign of $g=t/\sqrt{1-t^2}+2t-3\arcsin t$. Here $g(0)=0$ and $g'=(y-1)^2(y+2)$ for $y=(1-t^2)^{-1/2}$. The endpoint $t=1$ and oddness give $|\arcsin t-t|\le(\pi/2-1)|t|^3$. Since $Xw=0$ the linear contribution in the angular law cancels. Thus $\E m^2\le(1-2/\pi)C_3\le1/100$ using $\pi\le4$. In the preceding hyperplane estimate substitute $1/10$ for the root-mean-square imbalance and $1/40$ for the cost of this Gram. With $\alpha=439/500$ the stated fraction follows.
+\end{proof}
+
+
+\section{Formal verification and open problems}
+\label{sec:lean}
+The original spectral library contains 94 modules checked with Lean 4.21.0. Their source and compilation receipts give 75 modules using only standard foundations or an empty axiom list, including data modules, and 19 additionally relying on compiled Boolean evaluation through \texttt{Lean.ofReduceBool}. The latter split as nine in the initial development and five in each of the two extensions. The audited baseline of 53 modules contains 618 theorem and example checks (188 empty lists, 412 standard only and 18 using compiled evaluation). That declaration count belongs to the baseline. All 94 sources are free of unfinished proof placeholders. The standard foundational dependencies are propositional extensionality, quotient soundness and classical choice.
+The spherical transfer and the passage from a large cut to real weighted halves use only standard foundations, with the appropriate unweighted theorem as an explicit mathematical hypothesis. The code checks the implication all the way to arbitrary real capacities. It does not formalize the published proofs of the input theorems. For finite policy obstructions a different boundary applies. The interpreter checks the stated rational matrices, interval signs, inertia counts, orientation choices and terminal comparisons. Lean derives the real spectral enclosures and the costs of the resulting halves from these checks. The general projection lemma formulated in an eigenbasis takes that basis as a hypothesis. Hyperplane rounding uses the external angular law. Both roots of the cutting-plane forest were checked in Lean at the shifted threshold and independently replayed in rational arithmetic.
+Four questions remain. Can one exclude all sixteen surviving cut regions by enforcing joint realizability for two sites of the same cut? Can freely chosen residual quotas or several low modes yield a universal physical half below $3/125$ throughout the critical interval? What is the supremum of the centered spherical optimum on the degree band $[2/25,919/2500]$, and can an embedding there simultaneously control the angular moment used for rounding? Finally, does every triangle-free graph admit a physical half of cost at most $1/50$? The counterexamples above settle the proposed single-mode dichotomies and the stated hybrid rules, while leaving these four questions intact.
+
+\appendix
+\section{The fixed control bank}
+\label{app:bank}
+The columns below record the initial 70-control comparison. Updated window payments are in Figure~\ref{fig:spectral_window} and the ancillary window table.
+
+Of the 70 controls, $62/70$ have exact physical minima. Brackets in the $\beta$ column denote outward-rounded enclosures for the other eight. Entries in the table are in units of $10^{-3}$. The spherical column is the upper certificate for $\sdp/4$; in irregular graphs the physical lower certificate uses the dual lower value and subtracts $L/2$. Columns $G,H,U$ give physical energies for $G^*$, the better hybrid continuation and the multimode construction. Column $C$ gives the better of scale and recombination. Exact rational entries and both spherical endpoints are in the ancillary control table.
+
+The file \texttt{anc/physical-halves.json} gives the edges, weights and a half attaining the upper endpoint of each row. When the integer weights sum to $N$, we may choose a minimizer with at most one partially occupied site. Once the full sites and the partial site have been chosen, the quota fixes every occupancy and each $2Nf_i$ is integral. Thus the comparison with the proposed lower bound for $4N^2E(f)$ uses integers. A branch can be discarded as soon as the cost already incurred and the least cost of filling the remaining quota reach the lower bound. The hundred-site Wagner graph reduces to its eight twin classes. For Higman--Sims we use the exact spectral certificate in Section~\ref{sec:sdp}.
+\begingroup\small\setlength{\tabcolsep}{3.5pt}
+\begin{longtable}{@{}lrrrrrrr@{}}
+\toprule Graph & $n$ & $\beta$ & $\sdp/4$ & $G$ & $H$ & $U$ & $C$\\\midrule\endfirsthead
+\toprule Graph & $n$ & $\beta$ & $\sdp/4$ & $G$ & $H$ & $U$ & $C$\\\midrule\endhead
+\bottomrule\endfoot
+K2 3 1 & 2 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+K2 5 1 & 2 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+C5 & 5 & 20.0 & 9.5 & 20.0 & 20.0 & 20.0 & 20.0\\
+Duplicated $C_5$ & 6 & 0.0 & 8.2 & 0.0 & 0.0 & 10.3 & 2.7\\
+C5 + K2 & 7 & 8.0 & 6.1 & 8.0 & 12.8 & 12.8 & 15.7\\
+Wagner & 8 & 15.6 & 9.2 & 15.6 & 15.6 & 15.6 & 15.6\\
+Wagner blowup & 8 & 14.3 & 9.1 & 14.3 & 14.3 & 18.1 & 18.6\\
+g bip3 & 9 & 0.0 & 0.9 & 0.0 & 0.0 & 3.6 & 3.6\\
+Petersen & 10 & 20.0 & 12.4 & 20.0 & 20.0 & 20.7 & 20.7\\
+star10 (w) & 10 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+Andrasfai4 & 11 & 16.5 & 8.8 & 16.5 & 16.5 & 16.5 & 16.5\\
+Grötzsch379 & 11 & 18.1 & 11.4 & 18.1 & 18.4 & 20.2 & 20.2\\
+Grötzsch & 11 & 8.3 & 11.7 & 8.3 & 8.3 & 10.6 & 21.1\\
+Andrasfai5 & 14 & 15.3 & 8.5 & 15.3 & 15.3 & 15.3 & 15.3\\
+h14 & 14 & 10.2 & 6.0 & 10.2 & 10.2 & 14.0 & 11.5\\
+G180 pert & 15 & 19.3 & 13.2 & 19.3 & 19.3 & 21.1 & 21.3\\
+G200 pert & 15 & 19.3 & 13.1 & 19.3 & 19.3 & 20.5 & 20.9\\
+g180 & 15 & 19.4 & 13.0 & 19.4 & 19.4 & 20.0 & 20.0\\
+g200 & 15 & 19.5 & 13.1 & 19.5 & 19.5 & 20.1 & 20.1\\
+g340 & 15 & 19.7 & 12.5 & 19.7 & 19.7 & 20.4 & 20.4\\
+Clebsch & 16 & 15.6 & 15.6 & 15.6 & 15.6 & 15.6 & 15.6\\
+Clebsch 6 5 & 16 & 15.6 & 15.5 & 15.6 & 15.6 & 21.3 & 21.3\\
+clebsch nr 3 & 16 & 15.2 & 15.5 & 15.2 & 15.2 & 19.4 & 20.0\\
+Andrasfai6 & 17 & 15.6 & 8.3 & 15.6 & 15.6 & 15.6 & 15.6\\
+mycielski wagner & 17 & 17.3 & 11.7 & 18.8 & 17.3 & 25.2 & 23.4\\
+MTF18 115366 & 18 & 3.1 & 8.6 & 3.1 & 3.1 & 10.9 & 12.0\\
+MTF18 1226304 & 18 & 9.3 & 8.5 & 9.3 & 9.3 & 11.9 & 12.5\\
+MTF18 1226379 & 18 & 6.2 & 9.2 & 6.2 & 6.2 & 6.2 & 6.2\\
+MTF18 1230876 & 18 & 12.3 & 8.9 & 12.3 & 12.3 & 12.3 & 12.3\\
+MTF18 232763 & 18 & 3.1 & 8.6 & 6.2 & 3.1 & 5.8 & 7.5\\
+MTF18 237377 & 18 & 12.3 & 11.0 & 12.3 & 12.3 & 12.3 & 12.3\\
+MTF18 244102 & 18 & 9.3 & 11.0 & 9.3 & 9.3 & 9.3 & 9.3\\
+MTF18 24755 & 18 & 3.1 & 10.5 & 3.1 & 3.1 & 7.4 & 9.6\\
+MTF18 298628 & 18 & 9.3 & 10.9 & 9.3 & 9.3 & 9.3 & 9.3\\
+MTF18 357209 & 18 & 6.2 & 10.3 & 6.2 & 6.2 & 8.6 & 10.0\\
+MTF18 395345 & 18 & 3.1 & 8.7 & 3.1 & 3.1 & 12.2 & 12.3\\
+MTF18 413362 & 18 & 9.3 & 10.7 & 9.3 & 9.3 & 17.5 & 17.5\\
+MTF18 460289 & 18 & 6.2 & 10.3 & 6.2 & 6.2 & 7.5 & 7.5\\
+MTF18 493038 & 18 & 9.3 & 10.2 & 9.3 & 12.3 & 14.6 & 16.8\\
+MTF18 505276 & 18 & 6.2 & 11.0 & 6.2 & 6.2 & 6.2 & 6.2\\
+MTF18 513471 & 18 & 12.3 & 11.6 & 12.3 & 12.3 & 15.4 & 15.4\\
+MTF18 552824 & 18 & 12.3 & 11.9 & 12.3 & 12.3 & 20.0 & 20.0\\
+MTF18 586932 & 18 & 3.1 & 9.7 & 3.1 & 3.1 & 6.2 & 6.2\\
+MTF18 590217 & 18 & 6.2 & 10.3 & 6.2 & 6.2 & 6.2 & 6.2\\
+MTF18 725942 & 18 & 6.2 & 9.9 & 6.2 & 6.2 & 12.6 & 13.9\\
+MTF18 765843 & 18 & 6.2 & 10.0 & 6.2 & 6.2 & 10.8 & 13.8\\
+MTF18 856361 & 18 & 6.2 & 9.3 & 6.2 & 6.2 & 13.9 & 15.0\\
+MTF18 898425 & 18 & 9.3 & 10.8 & 12.3 & 12.3 & 15.0 & 16.7\\
+MTF18 914831 & 18 & 6.2 & 10.6 & 9.3 & 6.2 & 11.6 & 12.5\\
+MTF18/1 & 18 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+MTF18/167232 & 18 & 9.3 & 11.3 & 9.3 & 9.3 & 14.7 & 16.1\\
+MTF18/175208 & 18 & 15.4 & 12.3 & 15.4 & 15.4 & 25.3 & 29.0\\
+MTF18/334463 & 18 & 6.2 & 9.9 & 6.2 & 6.2 & 7.5 & 7.5\\
+MTF18/501694 & 18 & 6.2 & 10.6 & 6.2 & 6.2 & 11.8 & 12.5\\
+MTF18/668924 & 18 & 9.3 & 10.6 & 12.3 & 12.3 & 15.9 & 16.0\\
+MTF18/836155 & 18 & 12.3 & 10.9 & 12.3 & 12.3 & 16.8 & 18.2\\
+MTF18/1003386 & 18 & 6.2 & 9.1 & 6.2 & 6.2 & 6.2 & 6.2\\
+MTF18/1170617 & 18 & 3.1 & 9.4 & 3.1 & 3.1 & 8.5 & 9.6\\
+MTF18/1337848 & 18 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+w240 & 23 & 17.4 & 13.3 & 17.4 & 17.4 & 21.0 & 23.6\\
+m28 & 28 & [10.0,16.7] & 13.2 & 18.7 & 16.6 & 20.7 & 23.8\\
+m30 & 30 & [10.3,17.5] & 13.3 & 17.5 & 18.4 & 21.9 & 23.6\\
+Kalbfleisch35 & 35 & [9.5,12.2] & 12.5 & 12.2 & 12.2 & 12.2 & 15.0\\
+Exoo46 & 46 & [6.6,9.8] & 11.2 & 9.8 & 9.8 & 12.7 & 14.1\\
+Hoffman–Singleton & 50 & [9.9,10.8] & 10.0 & 10.8 & 11.2 & 11.5 & 11.5\\
+Mesner & 77 & [16.2,17.8] & 16.2 & 17.7 & 17.7 & 17.9 & 18.5\\
+Higman–Sims & 100 & 17.5 & 17.5 & 17.5 & 17.5 & 19.9 & 19.8\\
+Wagner100 & 100 & 14.3 & 9.1 & 14.3 & 14.3 & 18.1 & 18.6\\
+F5 4 S118 & 625 & [8.9,12.7] & 9.0 & 12.6 & 12.6 & 12.8 & 12.9\\
+F5 4 S120 & 625 & [9.0,12.8] & 9.1 & 12.8 & 12.8 & 13.0 & 13.0\\
+\end{longtable}\endgroup
+\section{Formal modules}
+\label{app:modules}
+Each entry identifies a module by its mathematical name. The two counts distinguish exported theorems (including generated auxiliary declarations) and checked examples. The last column records the union of their dependencies: $0$ means empty, $S$ standard foundations, $N$ compiled evaluation in addition, and a dash indicates a data-only module. A module classified $S$ may contain individual proofs with empty lists.
+\begingroup\small\setlength{\tabcolsep}{3.5pt}
+\begin{longtable}{@{}llrrr@{}}
+\toprule Module & Mathematical content & Thm. & Ex. & Ax.\\\midrule\endfirsthead
+\toprule Module & Mathematical content & Thm. & Ex. & Ax.\\\midrule\endhead
+\bottomrule\endfoot
+BankLarge & Large control witnesses & 0 & 8 & 0\\
+BankSmall & Small control witnesses & 0 & 124 & 0\\
+Barriers & Bipartite and clip obstructions & 26 & 0 & S\\
+Bridge & Projection and orientation & 21 & 0 & S\\
+Cayley118 & Cayley graph, 118 generators & 0 & 2 & 0\\
+Cayley120 & Cayley graph, 120 generators & 0 & 2 & 0\\
+Complement & Orientation and curvature & 27 & 0 & S\\
+Endpoints & Boundary hits & 14 & 0 & S\\
+Foundations & Quadratic step identities & 38 & 0 & S\\
+GreedyM1 & Greedy path, rule 1 & 2 & 0 & S\\
+GreedyM2 & Greedy path, rule 2 & 3 & 0 & S\\
+GreedyM2Data & Varying-metric input data & 0 & 0 & --\\
+GreedyM2Part0 & Varying-metric path, part 0 & 2 & 0 & S\\
+GreedyM2Part1 & Varying-metric path, part 1 & 2 & 0 & S\\
+GreedyM2Part2 & Varying-metric path, part 2 & 2 & 0 & S\\
+GreedyM2Part3 & Varying-metric path, part 3 & 2 & 0 & S\\
+GreedyM3 & Greedy path, rule 3 & 2 & 0 & S\\
+GreedyM4 & Greedy path, rule 4 & 2 & 0 & S\\
+GreedyTerminals & Terminal greedy energies & 0 & 8 & 0\\
+IntervalReplay & Rational interval arithmetic & 22 & 0 & S\\
+Median & Degree median and support & 33 & 0 & S\\
+Physical & Capacity and quota after repair & 25 & 0 & S\\
+TreeBarriers & Complete martingale tree & 2 & 0 & N\\
+Batch0 & Spherical witnesses, batch 0 & 2 & 0 & N\\
+Batch1 & Spherical witnesses, batch 1 & 2 & 0 & N\\
+Batch2 & Spherical witnesses, batch 2 & 2 & 0 & N\\
+Batch3 & Spherical witnesses, batch 3 & 2 & 0 & N\\
+Batch4 & Spherical witnesses, batch 4 & 2 & 0 & N\\
+Batch5 & Spherical witnesses, batch 5 & 2 & 0 & N\\
+Batch6 & Spherical witnesses, batch 6 & 2 & 0 & N\\
+Batch7 & Spherical witnesses, batch 7 & 2 & 0 & N\\
+Census & Primal witness interpreter & 6 & 0 & S\\
+Chords & Rational semicircle chords & 10 & 0 & S\\
+Coarea & Layer costs and level selection & 23 & 0 & S\\
+Controls & Regular graph witnesses & 5 & 0 & S\\
+Faces & Independent faces and twins & 19 & 0 & S\\
+Gluing & Physical recombination & 16 & 0 & S\\
+Gram & Gram positivity and residuals & 19 & 0 & S\\
+Greedy & Corrected greedy witness & 2 & 0 & S\\
+MartData & Martingale certificate data & 0 & 0 & --\\
+OddHalf & Optimal half on an odd cycle & 10 & 0 & S\\
+Replay & Corrected interval interpreter & 3 & 0 & S\\
+Rounding & Angular rounding budget & 15 & 0 & S\\
+ScaledShore & Mass-scaled shore costs & 7 & 0 & S\\
+SdpHalf & Spherical physical floor & 3 & 0 & S\\
+Sphere & Cuts and spherical Gram matrices & 32 & 0 & S\\
+Regional & Regional existence theorems & 15 & 0 & S\\
+Residual & Eigenline residual bound & 4 & 0 & S\\
+SchurStep & Schur congruence & 10 & 0 & S\\
+Stopping & Stopping and residual quotas & 4 & 0 & S\\
+Variation & Stopped quadratic variation & 21 & 0 & S\\
+Window & Exact regional constants & 9 & 0 & S\\
+WitnessCore & Control graph data & 0 & 0 & --\\
+\end{longtable}\endgroup
+
+Additional modules and reported dependencies.
+\begin{longtable}{lr}\toprule Mathematical content & Ax.\\\midrule\endhead
+All scales & N\\
+Arcsine moment & S\\
+Centered star & S\\
+Centered Gram & S\\
+Reduction to twins & S\\
+Elliptope variation & 0\\
+Simplex extremum & S\\
+First saturation & S\\
+Residual complement & S\\
+Interval bounds & 0\\
+Cubic regime & S\\
+Eighteen-site data & 0\\
+Equitable classes & N\\
+Repair data & 0\\
+Physical repairs & N\\
+Spherical criterion & S\\
+Variational obstruction & N\\
+Density interval & N\\
+Control witnesses & 0\\
+Bipartite bounds & S\\
+Bipartite Gram & S\\
+Centered dual & S\\
+Independent clones & S\\
+Compact Rayleigh minimum & S\\
+Density estimates & S\\
+Cut lottery & S\\
+Weighted signless graph & S\\
+Single-step barrier & N\\
+Single-step evaluation & S\\
+Connected lobe & N\\
+Double-saturation barrier & N\\
+Two-step intervals & S\\
+Lobe intervals & S\\
+Physical cuts & S\\
+Polygon closure & S\\
+Raw spectral mode & S\\
+Repaired dichotomy & N\\
+Repaired-shore intervals & S\\
+Disjoint components & N\\
+Spherical continuity & S\\
+Weighted cut transfer & S\\
+\bottomrule\end{longtable}
+\subsection*{Formal verification}
+The two archived trees contain 189 and 98,886 leaves. Their closed midpoint subdivisions have total volume $19/58750$. The smaller tree has been checked in full against the physical inequalities, throughout the interval containing the displaced target. On the larger tree the verified traversals identify 98,886 distinct leaves with enclosing boxes. Both children of each bisection contain the common boundary. In the seventeen two-colour duals, 115 row families account for all 76,196 positive linear multipliers, including 19,584 on the affine scalar rows. Using the original Gram factors and both projections, Lean verifies that the two charges have negative sum on each of the 100,759 admissible pairs of types. Taking expectations over the marked six-vertex sample preserves the strict inequality. On each branch the physical row expectations, the Gram blocks and the two projections give the opposite bound on that same sum. This contradiction excludes all 867 incoming leaves in their original boxes. The two closed branches both cover equality. The reduction uses a maximizer on its positive support, an oriented minimum cut, five earlier regional exclusions and the ordinary cut and balanced-partition theorems. The first mass exclusion applies to each smaller minimum shore. It places all such shores in $(3/8,23/50)$, as required before the upper endpoint can be reduced to $4339/10000$.
+
+For an interval enclosing a policy direction, Lean derives the existence of the physical eigenmode and a coordinate error bound from the inertia test and the residual. For each of the four rules, acceptance on a nonflat spectral face encloses the appropriate full or tangent eigenmode, with the final centering in the fourth rule. For all four walks, Lean constructs both physical endpoints at each step. It verifies the energy comparison, the constant energy in a tied flat face and the terminal cost. For the martingale tree, the physical hitting times determine the two transition probabilities. At a leaf the verifier takes the smaller of the two complementary energies. Induction proves the lower bound for every allowed choice of the corrected mode.
+
+For the corrected deterministic walk on the perturbed Grötzsch graph, the kernel checks both potential values at each decision and the terminal cost $25381/1240020$. On the two connected graphs of order sixteen it verifies triangle-freeness and a common neighbor for every missing edge. For the first graph the uncentered least signless mode has less than one millionth of its squared weighted norm on the eleven core vertices. The twelve signed paths on these graphs are checked by compiled evaluation. Their physical costs give the minima for each policy after one or two spectral steps. For the six measures on the disconnected graph, the kernel checks all twenty-four physical paths, including the tie resolved by the edge swap. The finite martingale tree also uses compiled evaluation.
+
+An extreme minimizer exists for every feasible quota in a finite capacity box. On the closed capacity simplex Lean proves attainment of the minimum, the exchange condition and the existence of an optimizer with at most one partial site. It also checks the quarter-Lipschitz bound, the degree floor and the minimum-cut flip, the cut lottery, the pentagon parity bound and both complementary purchases on the marked cut, including their quadratic costs. On a support of minimum order, deletion and restoration give the degree bound at each positive site. Four purchases on the same neighborhood and its residual imply that every cut of a strict counterexample at $1/50$ has internal cost greater than both $3/100$ and $P_0/6$. The lower bound from the spherical relaxation follows by completing a physical half to a Gram matrix, with one private coordinate per site. For odd clipping and residual recombination the proofs construct actual halves. Further formal results give the coarea inequality, the weighted median with ties, the centered bipartite barrier and the two unbounded ratios on odd cycles. The additive and cubic-moment estimates use the published angular law and approximation ratio. The checks for the uniform Clebsch and Higman--Sims graphs also identify their real half-energies and spherical optima. Their integer Gram factorizations have 256 and 10,000 entries. The larger finite table uses compiled evaluation. In the uncentered census the verifier constructs a real Gram for each of the 1,941 cuts and four rational factors. Together with the lower bound on Higman--Sims this proves the exact maximum on the archived entries. A separate computation on the centered face verifies the real Gram and the degree bounds for each of the 1,703 normalized labelled instances. The uniform Higman--Sims sign mode also attains the centered maximum on the enlarged bank. For the 42 fixed controls in the critical density interval, exact physical halves meet all 42 published budgets. Of these budgets, 31 are at most $1/50$.
+
+The cut theorem on ordinary graphs transfers to real weights, including both density endpoints. A cut of cost at most $1/25$ gives a half of cost at most $3/125$. For a putative violator at the displaced threshold, the four coordinates of a minimum cut lie in one of the two root boxes. The two degree moments are taken on this same cut. Complementary purchases on a neighborhood and its residual give the direct variance and price inequalities. Averaging the five terms of a dual row then bounds its observable on the physical site law. For the three rational laws on seven, six and nine sites, the checker verifies all 169 moment inequalities and all 704 transport cuts. In each case a rational flow attains the full demand. These are witnesses for the one-site relaxation. For the six-site marginal, its first two shore moments violate the product identity for independent draws on one fixed cut. The proof also covers the geometry of binary subdivision and the preservation of a strict sign under the recorded dyadic error bound. The numerical comparisons in individual leaves use the separate rational certificates.
+
+For the six-site refinement the kernel checks all 867 assignments to their enclosing boxes and the integer inequality on all marked refinements for each of the 17 dual certificates. The integer summands are obtained by exact upward rounding in the archived coefficient tables. It proves that averaging a row over the orderings of an independent sample preserves its expectation, including repeated vertices. On the secondary minimum, both one-vertex moves remain valid after nonnegative marking. Proportional purchases give the two quadratic rows; a centered family with a cubic energy budget gives the corresponding cubic rows. The two ordinary balanced partition theorems imply the centered cubic law for every quota in the closed interval. Lean constructs the finite law and applies it to both physical purchases. The ordinary and marked enumerations identify the row prices on all 1,031 and 5,927 types, respectively.
+
+For the finite spectral checks, Lean proves outward enclosure for the signed interval arithmetic, guarded division, clipping, scalar products, and the sum over unordered edges computed by the reader. For a symmetric matrix enclosed by the interval data, successful Schur elimination gives precisely one negative direction and a positive definite complementary subspace. Given an orthonormal generalized eigenbasis, the checked residual bounds the coordinate error in projection onto the unique low eigenmode. For an enclosed tangent direction, the endpoint test identifies the first wall reached by the real trajectory and encloses the coordinates there. The random-cut lottery and Jensen's inequality give the necessary bound in terms of the mean imbalance. The crossing discount is evaluated conditionally on the two large-shore sites. The purity bound for the degree-weighted cut follows by applying Cauchy--Schwarz to its bipartite block and bounding the off-diagonal squared mass of a Gram kernel. The charge inside the smaller shore and the corrected imbalance after proportional removal are also verified. For the cut determined by two independent marks, Lean evaluates the inside and crossing charges on the original incidence matrix. The lower bound from minimum-cut optimality and the lottery bound therefore apply to the same random cut, also when the second mark is degree-biased. The shore-mass exclusions continue to hold at the displaced threshold.
+
+For the direct and dual joint-moment tests, the formal proof starts at a minimum cut of the original graph. The direct calculation bounds the negative part of the degree fluctuation. The dual calculation bounds two observables by their affine price polynomials. Both use the same physical comparison on the residual interval. At the nominal threshold the six shore-energy leaves, the 1,049 cut-cost leaves and the 7,989 crossing-density leaves fit in 198 boxes excluded by the kernel. A further 925 pure-moment leaves fit in 385 such boxes. For 19,065 neighbourhood leaves, 132 variance leaves and two covariance leaves, 1,033 boxes suffice. Two variance leaves are each covered by a pair of closed intervals in the energy coordinate.
+
+These checks cover 29,168 leaves at the nominal threshold. A further 24 leaves with other original stopping rules lie inside the same boxes. Exact containment raises the total to 29,192. The inclusions are checked against the original tree by exact rational arithmetic. Splitting the shore mass and energy coordinates in another 502 boxes accounts for 1,500 further leaves. The direct moment test covers 18,897 further leaves in 16,632 boxes. Lean proves the passage from a rational box to the physical half and uses compiled evaluation for the 574,409 subintervals. At most two additional bisections per cell cover a further 13,130 leaves using 2,426,404 exact intervals.
+
+The original dual multipliers have also been replayed on 32 leaves, with 914 Bernstein intervals and 408 intervals for the remaining energy test. Ordinary interval arithmetic provided witnesses on 4,661 of the 20,076 candidate leaves for the joint moment test. Centered enclosures and further subdivisions supplied the remaining candidates. Their two grids and their energy panels were matched to the original boxes, coefficients and ceilings before formal replay. Together the Lean tests cover 99,075 distinct leaves throughout $[49/2000-2^{-40},49/2000]$, which contains the displaced threshold. The formal proof applies this cover at the displaced threshold on the closed simplex.
+
+For the six-site refinement, the two cubic rows and the twelve purchases with one or two reference vertices are derived from physical halves. Forgetting the last one or two draws gives the two auxiliary marginals. Lean also constructs the bipartition left by the fixed-threshold deletion in Section~\ref{sec:trace-regions}. It derives the two regional estimates from the incidences on a single cut and constructs the required halves in the original capacities. Both branches of the independent-set completion bound follow by stopping the sequence of purchases and averaging over its last section. At independence ratio at least $3/8$, a maximum independent set of mass $a\le 1/2$ gives a half of cost at most $a(1/2-a)/2$. At even uniform order an extreme optimum has integral occupancy, which also recovers the ordinary finite bound.
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

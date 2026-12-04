@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ChvatalLine27Degrees",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 21.626606000005268,
+  "source": "e5786cdbe6176121349de630908ec4648c40456e40cb91dbbdf001e2e20231b9",
+  "olean": "443bec38d977daa6f3d61986a9046f9ef0ef79d0240ed7ab2c7464900f6dedc5",
+  "output": "'SparseHalfSuite.ChvatalModel.Supports.Line27.fixed_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.Line27.capacity_line' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

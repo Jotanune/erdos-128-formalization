@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredMarkedOrbit4347",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 30.591954300005455,
+  "source": "23b4876766905ae04d74a2b151ccc41522e1ca9891df09fad5567f14973e6008",
+  "olean": "72bf972e5debcbbc0cc5ff652caed4907288fec51c3480b6e379b8e4253b3532",
+  "local_import_sha256": {
+    "Main_ColoredMarkedOrbitData": "71839d55d924cf8b6897cc0b009d6f4d5db498ccc64c7dfc55df89d71e1b1976"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.marked_4347' depends on axioms: [propext, Lean.ofReduceBool]\n"
+}

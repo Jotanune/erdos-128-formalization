@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "6d708fe4dc917090246c7b4c8cb45bd0e837b88ec25a93a7f12ea2872ed77619",
+  "olean": "e623bc7c9a1e8f5303356249039887a2e82f88d07bc8193501fa882b22253143",
+  "threads": 1,
+  "seconds": 5.013613731000078,
+  "output": "'SparseHalfSuite.ForestArithmetic.exists_unit_affine' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.quadratic_bernstein_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.cubic_bernstein_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.checkCubic_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.checkQuadratic_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

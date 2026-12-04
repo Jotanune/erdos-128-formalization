@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelBalancedSlice",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.220976900018286,
+  "source": "710c4ecff54c4165de59a934c0f8373f59490cc68a64fae2cb2f5f50c4a429b5",
+  "olean": "2261a0286fe30b8f60b0b1ddb4bd31fc084a0d62328188f141a9615ddacbc8a0",
+  "output": "'SparseHalfSuite.Graphon.balanced_slice_saving' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.balanced_slice_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

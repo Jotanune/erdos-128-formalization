@@ -1,0 +1,98 @@
+{
+  "target": "489/20000",
+  "strict_cut_floor": "411/10000",
+  "included_mass_intervals": [
+    [
+      "0",
+      "3/8"
+    ],
+    [
+      "23/50",
+      "1/2"
+    ]
+  ],
+  "exact_guards": {
+    "left_gap": "483/940000",
+    "right_gap_at_23_over_50": "356991/293750000",
+    "right_slope_at_23_over_50": "13047/125000",
+    "right_curvature": "2989/2500",
+    "psi_at_3_over_8": "3/128",
+    "shifted_moment_constants": [
+      [
+        "1/100",
+        "625489/4890000000",
+        "62652470414879/95648400000000000000"
+      ],
+      [
+        "1/50",
+        "2500489/4890000000",
+        "484714085864879/95648400000000000000"
+      ],
+      [
+        "3/100",
+        "1875163/1630000000",
+        "180082580979431/10627600000000000000"
+      ],
+      [
+        "1/25",
+        "10000489/4890000000",
+        "3814052399264879/95648400000000000000"
+      ]
+    ]
+  },
+  "lower_root": {
+    "box": [
+      [
+        "1/3",
+        "3/8"
+      ],
+      [
+        "0",
+        "1"
+      ],
+      [
+        "1/25",
+        "2/47"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    "replay_sha256": "21451838eeb69d6c5844f6d14db81fb9e3ec3dfedfed591f0d047401c127a35e",
+    "status": "covered",
+    "target": "489/20000",
+    "volume_scope": "lower root only, x in [1/3,3/8]",
+    "ignored_upper_events": 197771,
+    "lower_events": 377,
+    "counts": {
+      "original:minimo_comun": 60,
+      "one_cost_split": 29,
+      "shifted_pure_degree": 14,
+      "original:mitad_raiz_por_grado": 42,
+      "original:mitad_del_corte": 7,
+      "direct": 4,
+      "original:varianza": 27,
+      "bounded_repair": 4,
+      "original:momento_puro": 1,
+      "original:energia_del_lado": 1
+    },
+    "first_open": [],
+    "historical_sha256": "abec25edf3581f4887f3098cde36fd16aee854d9eb3c649bb99bd7d935f1d15f"
+  },
+  "archived_readers_sha256": {
+    "verificar_momentos_conjuntos.py": "947aee7c701afdc39baf915bf5ca74ba76182ab74dd677df2a4d723167896de2",
+    "verificar_minimo_comun.py": "0593d2b98355f89730e7b6c2aad113c3412451f03999fd26671f05af13277d71",
+    "refinar_coste_y_cruce.py": "8d4a32d36230a70606e47c1b7b9463336284b8457431d2e7bd69fb787cb04b2c",
+    "momentos_conjuntos.py": "c7d453f0244af490cf5f0ae9e91d5fe3bda20fc0ec3708ca7bb9c6e994f3a9f8",
+    "duales_polinomicos.py": "807b5ce4b216357c21a2d41f20a81e8b72d9469acc1802b47f9acb598e527837",
+    "intervalos_centrados.py": "4b608591ff50212bb7ed8b780e5c6e8ff25a63bbd895288d6c8bb0004d06ec6c",
+    "CERTIFICADO_024889/momentos_de_precio_y_cuota.py": "4b6439b1a6aa6a8f6fe4a425bcfb9f76b9525cbe2e254c157c2e70a8b9faa2fc"
+  },
+  "b03_receipt_sha256": "57f0e7adefef656da380ce1628b05e5e9947953e1582bdd756544e6d193c9737",
+  "historical_producer_artifact": {
+    "sha256": "f67971aeaa4c2a591da64b2aa850fabf61830908954cf149890d84b224653d0b",
+    "leaves": 5770,
+    "scope": "reference only; no replay of the provisional leaf claims"
+  }
+}

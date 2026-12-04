@@ -1,0 +1,13 @@
+{
+  "module": "Main_SphericalExactTables",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 2.7966509999823757,
+  "source": "3894170487fd1e7418e0b8388614cc81df8d919637d43381555cb9d90b2126e6",
+  "olean": "0b4ee69465c55803badaec726a2d6ca8413cf684d319c9461d288976002ce941",
+  "local_import_sha256": {
+    "Model_Gram": "601af9e674b4e18952b79a5a2aa607ce076727f5c10917f95c543f988faad5d7"
+  },
+  "output": "'SparseHalfSuite.SphericalExact.clebsch_table' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

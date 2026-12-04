@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredFlagCuts",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.655188399949111,
+  "source": "8f260542d77ba599332999cc171186b36fd5a587c510b3f714943682e38c23a1",
+  "olean": "a95595a577fd573330702160de6bc653726ac07b7b0bcf8faddf6822968aabfc",
+  "output": "'SparseHalfSuite.ColoredCuts.old_colour' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.deterministic_flags' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.edge_split_flags' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

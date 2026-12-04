@@ -1,0 +1,10 @@
+{
+  "module": "Main_SphericalHalf",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.749610400001984,
+  "source": "f04555cb33fbd85b7a56ae6fa501d06e9e6d965f55502112a0b9b39592066544",
+  "olean": "c1308f8c36931350e58c59b974cc540ac8913214fc165f03606f82b34d26a56e",
+  "output": "'SparseHalfSuite.SphericalHalf.private_corr' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.SphericalHalf.signed_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.SphericalHalf.gram_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.SphericalHalf.floor' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

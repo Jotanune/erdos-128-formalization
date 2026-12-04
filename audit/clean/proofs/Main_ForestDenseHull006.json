@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "e6417bcbc0c3cb4f6e2683f87f1eaafd705fe4b3b03f49301f9d1f039b9e19fa",
+  "olean": "071858b27423202c8e77265863933a82daf0fa9b86e92afb1001306270c53d4a",
+  "threads": 1,
+  "seconds": 11.919568602999789,
+  "output": "'SparseHalfSuite.DenseHull006.verified' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n"
+}

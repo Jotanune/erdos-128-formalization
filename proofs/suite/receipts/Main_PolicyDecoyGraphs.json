@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyDecoyGraphs",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.179684600036126,
+  "source": "5a39efc7b450cfb9f03806291b8c2c266ff82aef0f530880fd06bdb247c030bb",
+  "olean": "ca17fbef4ed4d12e0918cbc32ac8f413d1690666b0ed04cde750468c615f940f",
+  "output": "'SparseHalfSuite.ReplayBounds.six_graphs' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ReplayBounds.six_openings' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

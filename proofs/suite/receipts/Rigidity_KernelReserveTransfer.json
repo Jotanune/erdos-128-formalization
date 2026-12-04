@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelReserveTransfer",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.05227320000995,
+  "source": "78fc1b8c42fe51615dac90444b6955435c7f64cb265afebae7d61eeda610e48f",
+  "olean": "954c58413ea1c7a2e660f8dc281af6108d43cbc9c391db13d0c208247b1a8c5b",
+  "output": "'SparseHalfSuite.Graphon.make_reserve' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.degree_subset' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.degree_union' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "3c01948ebe3b962d858fd1179087ebf3f926484d74b3922fdae11615d79eff15",
+  "olean": "827933e44c2061b8fb40f0e1170e88589a2c612ecc2ed028f719ae915d23b038",
+  "threads": 1,
+  "seconds": 2.3264657330000773,
+  "output": "'SparseHalfSuite.Graphon.Table07.verified' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n"
+}

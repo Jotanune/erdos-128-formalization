@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "8d1d3ebdce77c43b2452aa788f57dd0a66fcfd11d2a244cb3ee1bf2fab5295cd",
+  "olean": "f5acc3af896d1760c9a0d80eed9cabe88cdeac3ff7797eac5635216f45b6029c",
+  "threads": 1,
+  "seconds": 3.109000599997671,
+  "output": "'SparseHalfSuite.Cuts.affine_forest_row' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.scalar_price_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.endpoint_purchase' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

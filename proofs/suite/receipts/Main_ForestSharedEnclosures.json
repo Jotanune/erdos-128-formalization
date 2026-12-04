@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestSharedEnclosures",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.44322849996388,
+  "source": "db86f0804d39a1086d85862513dce0b3af1c4447b9f1d6921d5aa7cf1df06c56",
+  "olean": "3032abd9d7745b1b61bf1405308670869cbc7a8c94e1835c071fa9646f375d41",
+  "output": "'SparseHalfSuite.ForestArithmetic.materialize_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.compactClip_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.interval_model_run' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.jet_model_run' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.shared_enclosures_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.shared_jets_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

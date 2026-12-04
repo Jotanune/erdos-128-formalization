@@ -1,0 +1,10 @@
+{
+  "module": "Main_RegionalCycleCount",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.510956099955365,
+  "source": "ab446d5b51fc98d76606484d07f4260b019f7c20c66e49863e7777a4f3b6d4f5",
+  "olean": "be3584021bd8f7f480a28bbd3e48e2626c139dc399c79ed6b35b7c02d9e8607a",
+  "output": "'SparseHalfSuite.TraceCut.trace_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.independence_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.short_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

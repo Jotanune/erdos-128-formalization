@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestNeighbourChecks",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.494754299987108,
+  "source": "3bc4eb3abe03b3c6f4abd4f967436a36794919e3ea9166a20e315b0a1f0a97db",
+  "olean": "1f826f77019d06cde5294cdd33e0e05eb43df9ee4bc144fc6c51426d3b3c2345",
+  "output": "'SparseHalfSuite.Cuts.NeighbourExpressions.marked_check_excludes' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.NeighbourExpressions.quadratic_check_excludes' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

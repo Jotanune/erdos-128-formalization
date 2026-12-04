@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "dd8a7906651eda20fad973ffc7a7c1c5e4b11259338c8429118fd74716597548",
+  "olean": "e8fca82ade23183c396e9d0b8c66f673269d783af086eb802c3587d26669769e",
+  "threads": 1,
+  "seconds": 3.109251483998378,
+  "output": "'SparseHalfSuite.Cuts.toggle_inverse' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Cuts.internal_edge_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.exact_cut_gain' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.minimum_iff_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

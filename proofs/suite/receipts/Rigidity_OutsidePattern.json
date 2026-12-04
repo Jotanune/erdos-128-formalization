@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_OutsidePattern",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.201082599989604,
+  "source": "6f9d2c42c14c57fcd9a3c3302ee57a83b841e9467e3e8e7fb00e7f7cbb52bdc6",
+  "olean": "b82794b98f8c8d4c9d83f3f034525a50e17db7af934bc229d3f4d2178796648b",
+  "output": "'SparseHalfSuite.Graphon.PatternTriangle.measurable_outer' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.PatternTriangle.outer_incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.PatternTriangle.outer_separate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.PatternTriangle.outer_away' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.PatternTriangle.outer_cross' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

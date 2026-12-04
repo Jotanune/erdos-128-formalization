@@ -1,0 +1,10 @@
+{
+  "module": "Main_CubicShortBound",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.155845100001898,
+  "source": "7bfa6dfc616336a9853ebbb44a740bb224fb5bb0d9e67a08e28f33f14ffa7450",
+  "olean": "b3cf316615bbf2258b6f3c6885677442737408740e9cd680e20a473099876414",
+  "output": "'SparseHalfSuite.CubicLaw.short_scalar_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubicLaw.short_centered_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

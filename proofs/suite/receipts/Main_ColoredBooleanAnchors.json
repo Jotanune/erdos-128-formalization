@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredBooleanAnchors",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.833325600018725,
+  "source": "29f81ebf4ebe1fbc1be1cca6fe851cb7b81a0a946fc9ba574bea4d2d3be96cb0",
+  "olean": "b9bbbc67f33cffc6e6ac7e01f579ab16fc7d4d86044b1aa1800fa96507f10c1d",
+  "local_import_sha256": {
+    "Main_ColoredAnchoredMenuRows": "bc2071f3077acb37090eb11ed003f13d7c09a3631824166171bf7b1f075d1d8f",
+    "Main_ColoredScalarRecord": "27eeb63bcf1ada40a8d3e8a4eaa4e0ee5118f069d94191b8e6a68f32cbd0db68"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.anchor_price_units' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.anchor_menu_cast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.AnchorPrice.physical' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

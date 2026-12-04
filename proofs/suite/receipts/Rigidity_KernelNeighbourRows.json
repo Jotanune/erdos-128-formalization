@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelNeighbourRows",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.010998800047673,
+  "source": "7f1ef8772dbdc7bd5073d36b0bc2100c0d31b42e0fe70c58821ee58df02eefa8",
+  "olean": "a7bdcd5e3c045b215341d04f12a7af40f9770f0e1459d221cf16af04c0cb8c29",
+  "output": "'SparseHalfSuite.Graphon.neighbours_stable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.neighbour_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.weighted_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

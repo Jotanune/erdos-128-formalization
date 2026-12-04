@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "abb79bdc4d473751b5590ca8d690911a6b92f8a8176304199eeba7cfb67e5ba0",
+  "olean": "e3b5469920066531be006fb9726d57d2eef9b9b6b7fdb193006025eab11441e1",
+  "threads": 1,
+  "seconds": 3.5199634640011936,
+  "output": "'SparseHalfSuite.Cuts.parabola_upper_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.concave_tangent_roof' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.direct_moment_enclosed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.direct_envelope_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "Main_CensusBatches",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.128291599976365,
+  "source": "ff17096e5ac309645299eb092514d8dfcf9db4de9c04ff00dad9e30c17b25633",
+  "olean": "7d97e4bee54bee717fed54aaa60f9870287e13b494d858b15ac087826db1cc4a",
+  "local_import_sha256": {
+    "Main_CensusPrice": "b69448ff05472351a2d05fe5f6bf81c17d3b760d02ce866fb99000d79b705446",
+    "Main_SphericalExactExamples": "2f012e611ba226362304ce8a34bd785cb0f71fd5dfab337cc3478eefc5045d53"
+  },
+  "output": "'SparseHalfSuite.Census.bank_checks' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.Census.bank_population' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.Census.bank_physical' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.Census.higman_member' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.Census.higman_value' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.Census.census_maximum' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "Main_ForestArchiveLower",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.71215239999583,
+  "source": "78ec977c104228f3406b1d17b8930f3909c88b4cbe6facfefe0d8a4841029f71",
+  "olean": "c3d554f0605b5498d2729ee30ea5c216f6fd05abdcaad807a6cddba08158c723",
+  "local_import_sha256": {
+    "Main_ForestArchiveBooks": "c61bc8478abb681c70499e239b0e6386469289efb9d5537117cdb75559df1a9a",
+    "Main_ForestArchiveInstance": "25236c6815e10d51f33c620eb4a6844d71a5cc62ab077311a6e3bf1268746ce3",
+    "Main_ForestDirectCorTreeSmallRoot_000": "69645838422dd32dadc54f13b96800436148fbcac34ba3b4d83c5f2cd9a81254"
+  },
+  "output": "'SparseHalfSuite.Cuts.Archive.Historical.lower_pass' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.Cuts.Archive.Historical.lower_root' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

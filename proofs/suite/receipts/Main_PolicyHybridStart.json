@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyHybridStart",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.15946359996451,
+  "source": "0e7f32f5e7ecdab10437edf10ba4df980b7de7a9debd78ffcd056c505011ab16",
+  "olean": "daa70c1ff0585c2f4361ddb39a1f19a9f8edc57db3bd5193bd1b5fdf8df920e5",
+  "output": "'SparseHalfSuite.ReplayBounds.signed_face' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.start_step_real' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

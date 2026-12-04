@@ -1,0 +1,608 @@
+{
+  "schema_version": 1,
+  "nodes": [
+    {
+      "key": "f1708f024cba01047e7a037a2959721c42158e6a794c300c6b5bfc924f36424a",
+      "statement": "Reach the universal weighted Erdős 128 bound beta(G,w) <= 1/50 through strictly decreasing certified rational bounds.",
+      "instance": "E128_UNIVERSAL_BOUND_RATCHET",
+      "hypotheses": [
+        "finite simple triangle-free graph",
+        "normalized nonnegative capacities"
+      ],
+      "representation": "full weighted sparse-half conclusion represented as a proposition",
+      "quantifier": "forall",
+      "parent_goal": null,
+      "status": "open",
+      "audited": false
+    },
+    {
+      "key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "statement": "There exists a rational C1 with 1/50 <= C1 < 49/2000 such that beta(G,w) <= C1 for every finite simple triangle-free graph and normalized nonnegative capacity.",
+      "instance": "BOUND_STEP_0",
+      "hypotheses": [
+        "finite simple triangle-free graph",
+        "normalized nonnegative capacities"
+      ],
+      "representation": "existential strict universal decrease, each unordered edge counted once",
+      "quantifier": "exists",
+      "parent_goal": "f1708f024cba01047e7a037a2959721c42158e6a794c300c6b5bfc924f36424a",
+      "status": "open",
+      "audited": true,
+      "reduction_plan": {
+        "target_open_goal": "f1708f024cba01047e7a037a2959721c42158e6a794c300c6b5bfc924f36424a",
+        "kind": "decomposition",
+        "complementary_gap": "After the first strict universal decrease, reach the final threshold 1/50."
+      }
+    },
+    {
+      "key": "af02f958d53722adc46b0366bbf12ab6ad4238d54116aa71087601036558dd76",
+      "statement": "Given a certified first strict universal bound below 49/2000, deduce beta(G,w) <= 1/50 universally, or continue with further reductions that eventually imply it.",
+      "instance": "BOUND_CONTINUATION_0",
+      "hypotheses": [
+        "finite simple triangle-free graph",
+        "normalized nonnegative capacities",
+        "BOUND_STEP_0 verified"
+      ],
+      "representation": "implication from first strict universal improvement to the final bound",
+      "quantifier": "forall",
+      "parent_goal": "f1708f024cba01047e7a037a2959721c42158e6a794c300c6b5bfc924f36424a",
+      "status": "open",
+      "audited": false,
+      "reduction_plan": {
+        "target_open_goal": "f1708f024cba01047e7a037a2959721c42158e6a794c300c6b5bfc924f36424a",
+        "kind": "decomposition",
+        "complementary_gap": "Prove existence of the first strict universal bound below 49/2000."
+      }
+    },
+    {
+      "key": "dd31202cc95a9c0a94f6e4055418b17022dd36b9eb1264426cf23969572a8b70",
+      "statement": "For every finite simple triangle-free graph G with normalized nonnegative real capacities w, if the minimum interior cut energy i(G,w) <= 411/10000, then beta(G,w) < 489/20000.",
+      "instance": "BOUND_STEP_0_B03_LOW_CUT",
+      "hypotheses": [
+        "finite simple triangle-free graph",
+        "normalized nonnegative capacities",
+        "minimum interior cut energy i(G,w) <= 411/10000"
+      ],
+      "representation": "real weighted physical half of mass 1/2, each unordered edge counted once",
+      "quantifier": "forall",
+      "parent_goal": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "status": "closed",
+      "audited": true,
+      "reduction_plan": {
+        "target_open_goal": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+        "kind": "decomposition",
+        "complementary_gap": "For minimum interior cut energy i(G,w) > 411/10000, prove beta(G,w) < 489/20000."
+      }
+    },
+    {
+      "key": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118",
+      "statement": "For every finite simple triangle-free graph G with normalized nonnegative real capacities w, if the minimum interior cut energy i(G,w) > 411/10000, then beta(G,w) < 489/20000.",
+      "instance": "BOUND_STEP_0_B03_HIGH_CUT",
+      "hypotheses": [
+        "finite simple triangle-free graph",
+        "normalized nonnegative capacities",
+        "minimum interior cut energy i(G,w) > 411/10000"
+      ],
+      "representation": "real weighted physical half of mass 1/2, each unordered edge counted once",
+      "quantifier": "forall",
+      "parent_goal": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "status": "open",
+      "audited": true,
+      "reduction_plan": {
+        "target_open_goal": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+        "kind": "decomposition",
+        "complementary_gap": "For minimum interior cut energy i(G,w) <= 411/10000, prove beta(G,w) < 489/20000."
+      }
+    },
+    {
+      "key": "3c1330ace3eb0c90dc7581b671763f3c246e42d152b536896f48d2bb365fe454",
+      "statement": "For every finite simple triangle-free graph G with normalized nonnegative real capacities w, if the minimum interior cut energy i(G,w) > 411/10000 and some minimum cut has a smaller side of mass x <= 3/8 or x >= 23/50, then beta(G,w) < 489/20000.",
+      "instance": "BOUND_STEP_0_B05_HIGH_CUT_EXTERIOR",
+      "hypotheses": [
+        "finite simple triangle-free graph",
+        "normalized nonnegative capacities",
+        "minimum interior cut energy i(G,w) > 411/10000"
+      ],
+      "representation": "real weighted physical half of mass 1/2, each unordered edge counted once",
+      "quantifier": "forall",
+      "parent_goal": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118",
+      "status": "closed",
+      "audited": true,
+      "reduction_plan": {
+        "target_open_goal": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+        "kind": "decomposition",
+        "complementary_gap": "For i(G,w) > 411/10000 and every minimum cut having smaller-side mass 3/8 < x < 23/50, prove beta(G,w) < 489/20000."
+      }
+    },
+    {
+      "key": "caa171c176c265f1d8d0c2cd5da0ba485d12bb717f79fc4bd0ab815fd7b9dc00",
+      "statement": "For every finite simple triangle-free graph G with normalized nonnegative real capacities w, if the minimum interior cut energy i(G,w) > 411/10000 and every minimum cut has a smaller side of mass 3/8 < x < 23/50, then beta(G,w) < 489/20000.",
+      "instance": "BOUND_STEP_0_B05_HIGH_CUT_INTERIOR",
+      "hypotheses": [
+        "finite simple triangle-free graph",
+        "normalized nonnegative capacities",
+        "minimum interior cut energy i(G,w) > 411/10000"
+      ],
+      "representation": "real weighted physical half of mass 1/2, each unordered edge counted once",
+      "quantifier": "forall",
+      "parent_goal": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118",
+      "status": "open",
+      "audited": true,
+      "reduction_plan": {
+        "target_open_goal": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+        "kind": "decomposition",
+        "complementary_gap": "For i(G,w) > 411/10000 and some minimum cut having smaller-side mass x <= 3/8 or x >= 23/50, prove beta(G,w) < 489/20000."
+      }
+    },
+    {
+      "key": "2521986a07263ccd79a80e07fa86943652c649013f63b6874bc111fa14f29dc2",
+      "statement": "For every finite simple triangle-free graph G with normalized nonnegative real capacities w, if the minimum interior cut energy i(G,w) > 411/10000 and every minimum cut has a smaller side of mass 3/8 < x < 23/50 and some minimum cut has a smaller side of mass x >= 4339/10000, then beta(G,w) < 489/20000.",
+      "instance": "BOUND_STEP_0_B07_INTERIOR_RIGHT",
+      "hypotheses": [
+        "finite simple triangle-free graph",
+        "normalized nonnegative capacities",
+        "minimum interior cut energy i(G,w) > 411/10000"
+      ],
+      "representation": "real weighted physical half of mass 1/2, each unordered edge counted once",
+      "quantifier": "forall",
+      "parent_goal": "caa171c176c265f1d8d0c2cd5da0ba485d12bb717f79fc4bd0ab815fd7b9dc00",
+      "status": "closed",
+      "audited": true,
+      "reduction_plan": {
+        "target_open_goal": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+        "kind": "decomposition",
+        "complementary_gap": "For every finite simple triangle-free graph G with normalized nonnegative real capacities w, if the minimum interior cut energy i(G,w) > 411/10000 and every minimum cut has a smaller side of mass 3/8 < x < 4339/10000, then beta(G,w) < 489/20000."
+      }
+    },
+    {
+      "key": "e5ff8a769f1b33f23b7cc4fcfdd5f0aadb7c24a3819628bf37aa05297148ea81",
+      "statement": "For every finite simple triangle-free graph G with normalized nonnegative real capacities w, if the minimum interior cut energy i(G,w) > 411/10000 and every minimum cut has a smaller side of mass 3/8 < x < 4339/10000, then beta(G,w) < 489/20000.",
+      "instance": "BOUND_STEP_0_B07_INTERIOR_CORE",
+      "hypotheses": [
+        "finite simple triangle-free graph",
+        "normalized nonnegative capacities",
+        "minimum interior cut energy i(G,w) > 411/10000"
+      ],
+      "representation": "real weighted physical half of mass 1/2, each unordered edge counted once",
+      "quantifier": "forall",
+      "parent_goal": "caa171c176c265f1d8d0c2cd5da0ba485d12bb717f79fc4bd0ab815fd7b9dc00",
+      "status": "open",
+      "audited": false,
+      "reduction_plan": {
+        "target_open_goal": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+        "kind": "decomposition",
+        "complementary_gap": "For every finite simple triangle-free graph G with normalized nonnegative real capacities w, if the minimum interior cut energy i(G,w) > 411/10000 and every minimum cut has a smaller side of mass 3/8 < x < 23/50 and some minimum cut has a smaller side of mass x >= 4339/10000, then beta(G,w) < 489/20000."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "event_ref": "journal:proof:link:f153311c8b75da73d5106e381560e9abbb635729c5800917e7f78d8b21e4446f",
+      "schema_version": 1,
+      "type": "obligation_link",
+      "goal": "f1708f024cba01047e7a037a2959721c42158e6a794c300c6b5bfc924f36424a",
+      "premises": [
+        "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+        "af02f958d53722adc46b0366bbf12ab6ad4238d54116aa71087601036558dd76"
+      ],
+      "kind": "decomposition",
+      "verifier": "lean",
+      "certificate": {
+        "kind": "lean4",
+        "file": "obligations/InitialRatchet.lean",
+        "theorem": "initialRatchet",
+        "project_root": "."
+      },
+      "licensed": true,
+      "verification": {
+        "verified": true,
+        "code": "lean_verified",
+        "kind": "lean4",
+        "source": "obligations/InitialRatchet.lean",
+        "theorem": "initialRatchet",
+        "source_sha256": "8dcc819a969c87256ae1dda760d57d3aba0c8e96bd1187190c2060a1ff8ca481",
+        "statement_sha256": "4ccc926c6c34956d017956ea766d61b2deace64d5e2d0001f5fcf253e4155539",
+        "audited_source_sha256": "94bb2c68fadd9f47b523196aab933019fd5ef2e4e13723f94c338000b4ebdef7",
+        "environment_sha256": "281cf65493a0b7788817a506c53ed58e080b647fcc2cbf0ff969342cbe3f2ae8",
+        "lean_version": "Lean (version 4.21.0, x86_64-w64-windows-gnu, commit 6741444a63ee, Release)",
+        "exit_code": 0,
+        "axioms": [],
+        "receipt_sha256": "5e4b460aeb18ffbfe819dba3b5a0fd529aef1849b6d978047c6c36dd6d2e44e5"
+      }
+    },
+    {
+      "event_ref": "journal:proof:link:0c11061d14c18e57c573ef9c2cd8dda035277154bfe725e7151342dcff4ff930",
+      "schema_version": 1,
+      "type": "obligation_link",
+      "goal": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "premises": [
+        "dd31202cc95a9c0a94f6e4055418b17022dd36b9eb1264426cf23969572a8b70",
+        "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118"
+      ],
+      "kind": "decomposition",
+      "verifier": "lean",
+      "certificate": {
+        "kind": "lean4",
+        "file": "cycles/b03/B03FirstDecrease.lean",
+        "theorem": "b03FirstDecrease",
+        "project_root": "."
+      },
+      "licensed": true,
+      "verification": {
+        "verified": true,
+        "code": "lean_verified",
+        "kind": "lean4",
+        "source": "cycles/b03/B03FirstDecrease.lean",
+        "theorem": "b03FirstDecrease",
+        "source_sha256": "82a5f6ca1e05973d4c12adf4c3091d7afdc702a1aa23a059a8b75fe200482213",
+        "statement_sha256": "c866b5fab17c9b291939a2fc3471dda046c9ca7958447629353ebbc1cf295e8d",
+        "audited_source_sha256": "bc237913f678a9695061e6c37a3b658645b400921f2f17759c72cd3b000f17f1",
+        "environment_sha256": "d87de0820155a9e544839412c4e536d98e86b13402eaf23040e6e2bdc17f31c9",
+        "lean_version": "Lean (version 4.21.0, x86_64-w64-windows-gnu, commit 6741444a63ee, Release)",
+        "exit_code": 0,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "receipt_sha256": "4fdaa04a82a8b6c1d466e9ad27903297a853d53b4ccde469163114a345ca5fd8"
+      }
+    },
+    {
+      "event_ref": "journal:proof:link:d3f1632967a9db03bc955d7239c7cf5d35978694606da5f2399b04b84e5f8615",
+      "schema_version": 1,
+      "type": "obligation_link",
+      "goal": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118",
+      "premises": [
+        "3c1330ace3eb0c90dc7581b671763f3c246e42d152b536896f48d2bb365fe454",
+        "caa171c176c265f1d8d0c2cd5da0ba485d12bb717f79fc4bd0ab815fd7b9dc00"
+      ],
+      "kind": "decomposition",
+      "verifier": "lean",
+      "certificate": {
+        "kind": "lean4",
+        "file": "cycles/b05/B05HighCutMass.lean",
+        "theorem": "b05HighCutMass",
+        "project_root": "."
+      },
+      "licensed": true,
+      "verification": {
+        "verified": true,
+        "code": "lean_verified",
+        "kind": "lean4",
+        "source": "cycles/b05/B05HighCutMass.lean",
+        "theorem": "b05HighCutMass",
+        "source_sha256": "1ee2eb5da928bce40bb8912796736b4ad7601d7e19ead5ed0d9298770a959a4e",
+        "statement_sha256": "362578a6b93708027eed1e98c75e2b9b0e2eb98d465399e9c6cdf5a00da0e233",
+        "audited_source_sha256": "6f70fab9f21ad81396ef691545c1eba846403fde13943799653fc4c586497e5d",
+        "environment_sha256": "d87de0820155a9e544839412c4e536d98e86b13402eaf23040e6e2bdc17f31c9",
+        "lean_version": "Lean (version 4.21.0, x86_64-w64-windows-gnu, commit 6741444a63ee, Release)",
+        "exit_code": 0,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "receipt_sha256": "9dcf0d8c8f32b1f0d0531c761f6380589b28762ad2e9be48f3ecb1c7f2d48d1f"
+      }
+    },
+    {
+      "event_ref": "journal:proof:link:b8e63251e5017ef22e932bc30e7141b48fe96bd2fa58ae895a3cd2f45d3a4b70",
+      "schema_version": 1,
+      "type": "obligation_link",
+      "goal": "caa171c176c265f1d8d0c2cd5da0ba485d12bb717f79fc4bd0ab815fd7b9dc00",
+      "premises": [
+        "2521986a07263ccd79a80e07fa86943652c649013f63b6874bc111fa14f29dc2",
+        "e5ff8a769f1b33f23b7cc4fcfdd5f0aadb7c24a3819628bf37aa05297148ea81"
+      ],
+      "kind": "decomposition",
+      "verifier": "lean",
+      "certificate": {
+        "kind": "lean4",
+        "file": "cycles/b07/B07InteriorCutMass.lean",
+        "theorem": "b07InteriorCutMass",
+        "project_root": "."
+      },
+      "licensed": true,
+      "verification": {
+        "verified": true,
+        "code": "lean_verified",
+        "kind": "lean4",
+        "source": "cycles/b07/B07InteriorCutMass.lean",
+        "theorem": "b07InteriorCutMass",
+        "source_sha256": "b8f05b4b2f7e1e66515e91e4b8ffff66e7e57b701d392627cd47542f4e081338",
+        "statement_sha256": "6e6a9af8dc7af304d28181ea594330ff8ca9e4077c2faaf8272f96d887496bbe",
+        "audited_source_sha256": "d3a1b870f3a1d7b9724f182a3c3abaaa2a882336e480dcafd49113df4347c2b7",
+        "environment_sha256": "d87de0820155a9e544839412c4e536d98e86b13402eaf23040e6e2bdc17f31c9",
+        "lean_version": "Lean (version 4.21.0, x86_64-w64-windows-gnu, commit 6741444a63ee, Release)",
+        "exit_code": 0,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "receipt_sha256": "ba87f661e8849186126935a1da8d9224679a09e7b8cf2c23e2d4f226c756a158"
+      }
+    }
+  ],
+  "certifications": [
+    {
+      "event_ref": "journal:proof:certify:23c9bb5fb9818c91d7a2fc6377eaba2986fca9f103b16f1c2baa0d2404201256",
+      "schema_version": 1,
+      "type": "obligation_certification",
+      "obligation_key": "dd31202cc95a9c0a94f6e4055418b17022dd36b9eb1264426cf23969572a8b70",
+      "verifier": "b03-rational-low-cut",
+      "certificate": {
+        "kind": "b03-audited-rational-full-low-cut",
+        "scope": "minimum interior cut energy i(G,w) <= 411/10000",
+        "conclusion": "beta(G,w) < 489/20000",
+        "audit_handoff": "journal:handoff:14fcea3cae62d99d0b9c84cd5651f32bb05f6747f22fdbf7f8e01a8c493f1ee6",
+        "audit_discovery": "journal:discovery:restricted-family:b03-uniform-low-cut-extension",
+        "lab_artifacts": {
+          "cycles/b03/audit.md": "032db525ed2c7bfb83615dca3d8a522377fa2c847824cc85572411bd19de29cb",
+          "cycles/b03/audit_certificate.py": "5bcedd47218ca2b0a4fd832682b8616a203f72d1fd41e6bcbd8fd373f162b9d5",
+          "cycles/b03/checks_auditor.json": "a3f43700ef7f132fbde42984b375c2ab03768a1f424bf390ec01335e3e8a5283",
+          "cycles/b03/handoff_auditor.json": "99e2bf164bb45f1771131caf6f5a98b9316b1dfead19d83403f3e59c32e01833",
+          "cycles/b03/discovery_receipt_auditor.json": "40c44fa7139c49661c47987304f105f1aacf6ae9f1bee41b78018b770eae3ddd"
+        },
+        "external_lemma_L04": {
+          "project_file": ".aporithm/research/PAPER_FORMALIZACION_ERDOS128/proof_audit/MAPA_COMPLETO_DE_LA_PRUEBA.md",
+          "sha256": "d9a02174d415d1a7caf7873550c634852a15929d38d139d7c925ecdd7a70d391"
+        }
+      },
+      "verified": true,
+      "verification": {
+        "verified": true,
+        "code": "b03_audited_rational_full_low_cut",
+        "scope": "minimum interior cut energy i(G,w) <= 411/10000",
+        "conclusion": "beta(G,w) < 489/20000",
+        "audit_handoff": "journal:handoff:14fcea3cae62d99d0b9c84cd5651f32bb05f6747f22fdbf7f8e01a8c493f1ee6",
+        "lab_artifacts": {
+          "cycles/b03/audit.md": "032db525ed2c7bfb83615dca3d8a522377fa2c847824cc85572411bd19de29cb",
+          "cycles/b03/audit_certificate.py": "5bcedd47218ca2b0a4fd832682b8616a203f72d1fd41e6bcbd8fd373f162b9d5",
+          "cycles/b03/checks_auditor.json": "a3f43700ef7f132fbde42984b375c2ab03768a1f424bf390ec01335e3e8a5283",
+          "cycles/b03/handoff_auditor.json": "99e2bf164bb45f1771131caf6f5a98b9316b1dfead19d83403f3e59c32e01833",
+          "cycles/b03/discovery_receipt_auditor.json": "40c44fa7139c49661c47987304f105f1aacf6ae9f1bee41b78018b770eae3ddd"
+        },
+        "external_lemma_L04": {
+          "project_file": ".aporithm/research/PAPER_FORMALIZACION_ERDOS128/proof_audit/MAPA_COMPLETO_DE_LA_PRUEBA.md",
+          "sha256": "d9a02174d415d1a7caf7873550c634852a15929d38d139d7c925ecdd7a70d391"
+        },
+        "arithmetic": {
+          "cut_cap": "411/10000",
+          "target": "489/20000",
+          "density_ceiling": "83/800",
+          "density_margins": [
+            "627/8000000",
+            "3427/8000000",
+            "2258273/5242880000"
+          ],
+          "moment_derivative_numerator_lower": "294863/500000",
+          "moment_upper": "-90271/878240000",
+          "contradiction_gaps": [
+            "213/160000",
+            "39/10000",
+            "159/640000",
+            "611091/67108864000"
+          ],
+          "minimum_contradiction_gap": "611091/67108864000"
+        }
+      }
+    },
+    {
+      "event_ref": "journal:proof:certify:bbda7dbf5b61f872b49f50056b9e0ae8a05e07294faa596436b33546bc8ce76a",
+      "schema_version": 1,
+      "type": "obligation_certification",
+      "obligation_key": "3c1330ace3eb0c90dc7581b671763f3c246e42d152b536896f48d2bb365fe454",
+      "verifier": "b05-rational-high-cut-exterior",
+      "certificate": {
+        "kind": "b05-audited-rational-full-high-cut-exterior",
+        "scope": "i(G,w) > 411/10000 and some minimum cut has smaller-side mass x <= 3/8 or x >= 23/50",
+        "conclusion": "beta(G,w) < 489/20000",
+        "audit_handoff": "journal:handoff:11b357eb23e5df7091a82a9c2347a0444e02fd018494aa1263853c71d97e5c55",
+        "audit_discovery_provenance": "journal:discovery:externally-conditioned:b05-shifted-pure-moment-lower-root",
+        "lab_artifacts": {
+          "cycles/b05/audit.md": "d4d3bed3702a3c66e7ed8695bcfe3529320c02928b9eeabef13dfd3ae631874a",
+          "cycles/b05/audit_certificate.py": "aac8dccc53f6cb2a687c04f2d59dbe690f1526be6aec4d77efcd5a2120d29758",
+          "cycles/b05/checks_auditor.json": "fa9a64a5fc4db240a75cc25289c04106f6c8fbf3772e33ff916ef8e54c1beddb",
+          "cycles/b05/handoff_auditor.json": "bb2b82b1f0e44d066050d783fd020af0f99a8b3effa60b7005b0f6800a38286f",
+          "cycles/b05/discovery_receipt_auditor.json": "d3a5859969afa29b9be76bb9a2cf3938fef770a074e4fe071f3c74fd417044e5"
+        },
+        "external": [
+          "Balogh–Clemen–Lidický, Max Cuts in Triangle-free Graphs, arXiv:2103.14179v1, Theorem 1.2(a,b)"
+        ]
+      },
+      "verified": true,
+      "verification": {
+        "verified": true,
+        "code": "b05-audited-rational-full-high-cut-exterior",
+        "scope": "i(G,w) > 411/10000 and some minimum cut has smaller-side mass x <= 3/8 or x >= 23/50",
+        "conclusion": "beta(G,w) < 489/20000",
+        "audit_handoff": "journal:handoff:11b357eb23e5df7091a82a9c2347a0444e02fd018494aa1263853c71d97e5c55",
+        "lab_artifacts": {
+          "cycles/b05/audit.md": "d4d3bed3702a3c66e7ed8695bcfe3529320c02928b9eeabef13dfd3ae631874a",
+          "cycles/b05/audit_certificate.py": "aac8dccc53f6cb2a687c04f2d59dbe690f1526be6aec4d77efcd5a2120d29758",
+          "cycles/b05/checks_auditor.json": "fa9a64a5fc4db240a75cc25289c04106f6c8fbf3772e33ff916ef8e54c1beddb",
+          "cycles/b05/handoff_auditor.json": "bb2b82b1f0e44d066050d783fd020af0f99a8b3effa60b7005b0f6800a38286f",
+          "cycles/b05/discovery_receipt_auditor.json": "d3a5859969afa29b9be76bb9a2cf3938fef770a074e4fe071f3c74fd417044e5"
+        },
+        "external": [
+          "Balogh–Clemen–Lidický, Max Cuts in Triangle-free Graphs, arXiv:2103.14179v1, Theorem 1.2(a,b)"
+        ],
+        "arithmetic": {
+          "target": "489/20000",
+          "root_events": 377,
+          "closed_lower_root_leaves": 189,
+          "replayed_lower_root": {
+            "counts": {
+              "original:minimo_comun": 60,
+              "one_cost_split": 29,
+              "shifted_pure_degree": 14,
+              "original:mitad_raiz_por_grado": 42,
+              "original:mitad_del_corte": 7,
+              "direct": 4,
+              "original:varianza": 27,
+              "bounded_repair": 4,
+              "original:momento_puro": 1,
+              "original:energia_del_lado": 1
+            },
+            "open": {},
+            "repairs": {
+              "198118": [
+                [
+                  1,
+                  "original:varianza"
+                ],
+                [
+                  1,
+                  "one_cost_split"
+                ]
+              ],
+              "198121": [
+                [
+                  1,
+                  "original:varianza"
+                ],
+                [
+                  1,
+                  "direct"
+                ]
+              ],
+              "198127": [
+                [
+                  1,
+                  "original:varianza"
+                ],
+                [
+                  1,
+                  "direct"
+                ]
+              ],
+              "198139": [
+                [
+                  1,
+                  "original:varianza"
+                ],
+                [
+                  1,
+                  "original:varianza"
+                ]
+              ]
+            },
+            "independence_cap": "919/2500"
+          },
+          "exterior_margins": [
+            "483/940000",
+            "356991/293750000",
+            "13047/125000",
+            "2989/2500"
+          ]
+        }
+      }
+    },
+    {
+      "event_ref": "journal:proof:certify:5f3d2253b4941b033217f93aaffd0ee86ca3af3bda46f356e6f5f07155db0fdb",
+      "schema_version": 1,
+      "type": "obligation_certification",
+      "obligation_key": "2521986a07263ccd79a80e07fa86943652c649013f63b6874bc111fa14f29dc2",
+      "verifier": "b07-rational-high-cut-interior-right",
+      "certificate": {
+        "kind": "b07-audited-rational-full-high-cut-interior-right",
+        "scope": "i(G,w) > 411/10000 and every minimum cut has smaller-side mass 3/8 < x < 23/50 and some minimum cut has smaller-side mass x >= 4339/10000",
+        "conclusion": "beta(G,w) < 489/20000",
+        "audit_handoff": "journal:handoff:6fd0cfff36f969234b75c6dccc9af60be3cd7edb6c31b4be49f3af8f74c527fc",
+        "audit_discovery_provenance": "journal:discovery:externally-conditioned:b07-tighter-uniform-interior-right-mass",
+        "lab_artifacts": {
+          "cycles/b07/audit.md": "5ad428e077fa8f7b011b21839777f773ef6b9d69e60cdb5a6d01e64bae5491c7",
+          "cycles/b07/audit_certificate.py": "32d0e641e8b0a65cf254edf2dd94c85fdfd253f588f559fe4fe0e5e7c9f9309b",
+          "cycles/b07/checks_auditor.json": "6deda6cb005fc3d3cb44e77ce8ed1dac126188aaf971bb5bef68a23e315de6f6",
+          "cycles/b07/handoff_auditor.json": "b4dd08752ffaef1b8898ae51643a87e0fa484c26d93924cf09520f223d93a3d0",
+          "cycles/b07/discovery_receipt_auditor.json": "2331d14d07a5491abf290498a79d3e718f7b9d16857d4ec9d7049d9b360a8e88"
+        },
+        "external": [
+          "Balogh–Clemen–Lidický, Max Cuts in Triangle-free Graphs, arXiv:2103.14179v1, Theorem 1.2(a,b)",
+          "Balogh–Clemen–Lidický, 10 Problems for Partitions of Triangle-free Graphs, arXiv:2203.15764v1, Theorems 1.1 and 1.6 via the weighted C26 centered law"
+        ]
+      },
+      "verified": true,
+      "verification": {
+        "verified": true,
+        "code": "b07-audited-rational-full-high-cut-interior-right",
+        "statement": "For every finite simple triangle-free graph G with normalized nonnegative real capacities w, if the minimum interior cut energy i(G,w) > 411/10000 and every minimum cut has a smaller side of mass 3/8 < x < 23/50 and some minimum cut has a smaller side of mass x >= 4339/10000, then beta(G,w) < 489/20000.",
+        "scope": "i(G,w) > 411/10000 and every minimum cut has smaller-side mass 3/8 < x < 23/50 and some minimum cut has smaller-side mass x >= 4339/10000",
+        "conclusion": "beta(G,w) < 489/20000",
+        "audit_handoff": "journal:handoff:6fd0cfff36f969234b75c6dccc9af60be3cd7edb6c31b4be49f3af8f74c527fc",
+        "audit_discovery_provenance": "journal:discovery:externally-conditioned:b07-tighter-uniform-interior-right-mass",
+        "lab_artifacts": {
+          "cycles/b07/audit.md": "5ad428e077fa8f7b011b21839777f773ef6b9d69e60cdb5a6d01e64bae5491c7",
+          "cycles/b07/audit_certificate.py": "32d0e641e8b0a65cf254edf2dd94c85fdfd253f588f559fe4fe0e5e7c9f9309b",
+          "cycles/b07/checks_auditor.json": "6deda6cb005fc3d3cb44e77ce8ed1dac126188aaf971bb5bef68a23e315de6f6",
+          "cycles/b07/handoff_auditor.json": "b4dd08752ffaef1b8898ae51643a87e0fa484c26d93924cf09520f223d93a3d0",
+          "cycles/b07/discovery_receipt_auditor.json": "2331d14d07a5491abf290498a79d3e718f7b9d16857d4ec9d7049d9b360a8e88"
+        },
+        "external": [
+          "Balogh–Clemen–Lidický, Max Cuts in Triangle-free Graphs, arXiv:2103.14179v1, Theorem 1.2(a,b)",
+          "Balogh–Clemen–Lidický, 10 Problems for Partitions of Triangle-free Graphs, arXiv:2203.15764v1, Theorems 1.1 and 1.6 via the weighted C26 centered law"
+        ],
+        "arithmetic": {
+          "target": "489/20000",
+          "alpha_margin": "67/12500000",
+          "closed_compact_cells": 256,
+          "compact_interval": [
+            "4339/10000",
+            "219/500"
+          ],
+          "compact_minima": {
+            "q_guard_slack": "488466526/7954521575",
+            "D_lower": "11140777815474285226/38644919286580704825",
+            "negative_price_slope_slack": "287039721584635653481737397252434940586647838517536193060035346502374656/44972246940700688328581442062855438857892986362220887305209291603628451",
+            "K_lower": "22816774833/2380737963058",
+            "linear_gap_in_normalized_J": "21250042211907050209902356023004571224/31788477736547891655995040323170190560923",
+            "convex_gap_in_normalized_J": "990444744313494691270730109844049739590588514203327/1093718148861602755876235939644381799076084537989282304",
+            "derived_i_floor_surplus_over_411_10000": "27493314457/30332928000000"
+          },
+          "cubic_interval": {
+            "left": "219/500",
+            "right": "23/50",
+            "right_open": true
+          },
+          "cubic_join_gap_in_beta": "1002367/396210000000",
+          "cubic_derivative_upper": "-2533947/14687500"
+        }
+      }
+    }
+  ],
+  "closed": [
+    "2521986a07263ccd79a80e07fa86943652c649013f63b6874bc111fa14f29dc2",
+    "3c1330ace3eb0c90dc7581b671763f3c246e42d152b536896f48d2bb365fe454",
+    "dd31202cc95a9c0a94f6e4055418b17022dd36b9eb1264426cf23969572a8b70"
+  ],
+  "node_count": 9,
+  "closed_count": 3,
+  "closure_percent": "100/3",
+  "open_frontier": [
+    "af02f958d53722adc46b0366bbf12ab6ad4238d54116aa71087601036558dd76",
+    "e5ff8a769f1b33f23b7cc4fcfdd5f0aadb7c24a3819628bf37aa05297148ea81"
+  ],
+  "roots": [
+    "f1708f024cba01047e7a037a2959721c42158e6a794c300c6b5bfc924f36424a"
+  ],
+  "blockers": [],
+  "root_connected_nodes": [
+    "2521986a07263ccd79a80e07fa86943652c649013f63b6874bc111fa14f29dc2",
+    "3c1330ace3eb0c90dc7581b671763f3c246e42d152b536896f48d2bb365fe454",
+    "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+    "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118",
+    "af02f958d53722adc46b0366bbf12ab6ad4238d54116aa71087601036558dd76",
+    "caa171c176c265f1d8d0c2cd5da0ba485d12bb717f79fc4bd0ab815fd7b9dc00",
+    "dd31202cc95a9c0a94f6e4055418b17022dd36b9eb1264426cf23969572a8b70",
+    "e5ff8a769f1b33f23b7cc4fcfdd5f0aadb7c24a3819628bf37aa05297148ea81",
+    "f1708f024cba01047e7a037a2959721c42158e6a794c300c6b5bfc924f36424a"
+  ],
+  "root_connected_closed_count": 3,
+  "root_closure_percent": "100/3",
+  "orphan_closed_count": 0,
+  "orphan_closed_nodes": [],
+  "licensed_root_reductions": 4,
+  "root_stagnation_cycles": 0
+}

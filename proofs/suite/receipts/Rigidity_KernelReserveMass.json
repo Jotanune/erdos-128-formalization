@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelReserveMass",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 18.25794889999088,
+  "source": "c277f37c7f336188f5aea9a018ad24ba3c3078ad53073e0ba2a48b4b15b306ed",
+  "olean": "26f07f598b69fea0c86f3d70bf142744ac2b6edfaf65af7c757dc9d8dbb1356d",
+  "output": "'SparseHalfSuite.Graphon.smaller_reserve' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.balance_quota' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.restrict_submass' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

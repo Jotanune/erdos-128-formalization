@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredExpectedCollection",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.720403800019994,
+  "source": "49f17f8f34aa1168f88d27556e96867515bb656aa6596a715db868e4b8381f11",
+  "olean": "daf86e78cd853d6132a9b8866161e51812e64eaed458d42adcdfe6c7c489df28",
+  "local_import_sha256": {
+    "Main_ColoredOrbitHistogram": "2fe8074e82c0b59288cb826a4e49b132253936199eff459b25a26574c4b8f9b8"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.single_charge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.list_charge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.collection_value' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.group_fold' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

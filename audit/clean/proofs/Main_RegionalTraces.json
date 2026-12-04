@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "b328c9c31d881858a19e3d70c2a769ba448b8a2e3964aca84b23f9d0de28c6c2",
+  "olean": "10ce15f8987d7ff8b979c77ab7d45c72902582095afb089e00af6ac11a95e481",
+  "threads": 1,
+  "seconds": 2.4359026919992175,
+  "output": "'SparseHalfSuite.TraceCut.mass_mono' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.mass_union' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.difference_chain' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.traces_disjoint' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.TraceCut.trace_step' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.triple_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.two_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

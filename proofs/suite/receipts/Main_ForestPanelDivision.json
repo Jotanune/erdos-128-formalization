@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestPanelDivision",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.01504060003208,
+  "source": "8ef334bcb3c38ffdc1aba784ae4dcb6cfc25346fa7c7b943ba248bfe5e79252b",
+  "olean": "ad6f806900bba429d623fd40d25d32868636471c1fda46a9c8ef7ee92c87be7f",
+  "output": "'SparseHalfSuite.Cuts.quotient_roof' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.signed_panel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.equal_panel_cover' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

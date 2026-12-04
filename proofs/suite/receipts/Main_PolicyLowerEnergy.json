@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyLowerEnergy",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.197639099962544,
+  "source": "393661d3b4ab9be9e89227c2e5d47508413d44fa485570da0986304ddd868506",
+  "olean": "974972563fbbb91282a48a823f76b26b2b6ff017c5f936862b4ba8b7beda2898",
+  "output": "'SparseHalfSuite.ReplayBounds.fold_add_edges' depends on axioms: [propext]\n'SparseHalfSuite.ReplayBounds.lower_integer_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.lower_physical_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

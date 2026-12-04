@@ -1,0 +1,10 @@
+{
+  "module": "Main_RegionalExclusions",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.394199500035029,
+  "source": "f112ce3f4b7fa7e3d6b39d9738d8722fff9c69f6c142b6c21cb07b7f97bf898d",
+  "olean": "156cfa9e5b8b916e07c16d301a7eb390bd49ef2755e92629dd4c8fe252d6da12",
+  "output": "'SparseHalfSuite.TraceCut.exclude_without_degree_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.sufficient_budgets' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

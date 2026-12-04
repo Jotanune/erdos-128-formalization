@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_HexagonFields",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.666154299979098,
+  "source": "05464c12ed99266aaa882063c52e5ec723ef2ce1f6cf5697a191fa8caa795f8f",
+  "olean": "2a7bf95d3f64d67c9e1db23c072be182fe2299cd946e23fe21f69e916fb4c039",
+  "output": "'SparseHalfSuite.Graphon.Hexagon.canonical_row' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.clean_indices' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.side_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

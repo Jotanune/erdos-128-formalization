@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "6cd0df83162b6fa3c7bf7e3bbd70b7f2efe3ddff131c3a72ccc5ce75af36a9ab",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "2c2cf1cb4726c45f9cb4b2c669934484cda4c03fbd762376ae4bbf303434d828",
+  "olean": "a017e696631f4c83b2035654feaeb3f96ef08f2abb042800c7d49010cd1142ca",
+  "threads": 1,
+  "seconds": 3.529102057000273,
+  "output": "'SparseHalfSuite.ChvatalModel.Supports.active_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.support_classification' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.viable_card' depends on axioms: [propext, Quot.sound]\n"
+}

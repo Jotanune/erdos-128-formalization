@@ -1,0 +1,40 @@
+{
+  "event_ref": "journal:handoff:d9a22d2ba239023659f961cc80882989b0a0683e06f3686def199bbc20ca99a4",
+  "type": "handoff",
+  "schema_version": 1,
+  "role": "adversary",
+  "agent_id": "adversary_b9",
+  "brief_sha256": "38af2a148d75650ede0e4b9312ec2ab4df2db8b2b1200c82f7527a7ec51e5dd1",
+  "input_ref": "journal:campaign:b09-dense-core-joint-cut-density-budget:1:open:preflight",
+  "output_ref": "journal:campaign:b09-dense-core-joint-cut-density-budget:1:open:preflight",
+  "commands_run": [
+    [
+      "nexus",
+      "nogo",
+      "."
+    ],
+    [
+      "nexus",
+      "focus",
+      "show",
+      "."
+    ],
+    [
+      "nexus",
+      "status",
+      "."
+    ],
+    [
+      "nexus",
+      "obligation",
+      "tree",
+      "."
+    ]
+  ],
+  "wall_ms": 404900,
+  "evaluations": 0,
+  "obligation_key": "b64c91d35bd2a93ce4cf31a9bd2cec440d6f322e455ea044dac4e5ed5cdabb2e",
+  "outcome": "survived",
+  "previous_handoff": "journal:handoff:016d539b8b0592350c35e5d2a0d7287dbac29826d5d8ad99a9fed8a313c26089",
+  "reported_wall_ms": 1706
+}

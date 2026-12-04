@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ChvatalFrame",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.409782900009304,
+  "source": "e83682d1e2c3b29775d379cdd2266ff93db7894a6c728a43c13a267b8577f464",
+  "olean": "2d3d0dd8a414ee3265267ff2f186555b4f6658bcaacf2ad488a50ab85cbb50a9",
+  "output": "'SparseHalfSuite.ChvatalModel.neighbours_exact' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ChvatalModel.row_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.total_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.fixed_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

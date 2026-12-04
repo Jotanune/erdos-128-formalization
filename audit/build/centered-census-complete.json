@@ -1,0 +1,266 @@
+{
+  "raw_proposals": 1731,
+  "distinct": 1703,
+  "distinct_labelled_normalized": 1703,
+  "heavy_perturbations": 12,
+  "other_reduced_faces": 1691,
+  "table_count": 17,
+  "tables_sha256": "77d6f7b5265de05655f189df53a40b9d8eff91f207f8837ea9dea6f781252553",
+  "primary_source_hashes": {
+    "r4_balance.json": "fcaf3dd5a1e29d29a85d7533f91db4a35a65714bfbea5be9c1f58e256650ee63",
+    "r4_balance_stress.json": "90077ed3dd5fc0f05cde15e9acae04486ec4eb9e01d7d352d4b413338b393ae7",
+    "r4_dual_search.json": "4b2f9418cfd4501510174fc0c6bb59c2d6f2b703cc32729fc3925cbb2b3a07ab",
+    "r4_faces.json": "f19dfa2cd17b23c731cbb0271cc3d4e975d6cfe2068044d95eef37dfc370e253",
+    "r4_faces.zip": "787a06c587f5fa5bb9d503968fe5bf28bc264c4ea7011de658444787fd4b7001",
+    "r4_hs_factors.zip": "785c926b2919d3b66698408d29a452f280ebbf12b7c5a3791ed553de67da5e2c",
+    "r4_faces.py": "24f0ddad6e70c35d25dfc535563aed5f2eaef43fc9a71a6dc12732645928cb95",
+    "r4_hs.py": "cc712fc6dec2cadee8cb156a2640eb0bae403ad14b31816b03433a06eddc2ce0",
+    "r4_results.json": "fb5d9b8737735378ec0e387eae77814def614c20e79d24bc3dcf56041400e06f"
+  },
+  "sdp": "centered",
+  "strict_threshold": "7/100",
+  "augmented_uniform_control": "Higman–Sims",
+  "maximum": "7/100",
+  "maximum_theorem": "SparseHalfSuite.CenteredCensus.enlarged_maximum",
+  "face_theorem": "SparseHalfSuite.CenteredCensus.physical_face",
+  "price_theorem": "SparseHalfSuite.CenteredCensus.physical_price",
+  "trust": "Numerical table acceptance and the terminal witness inherit compiled Lean evaluation. The general PSD, physical price, degree-band and centering implications use only standard foundations.",
+  "modules": {
+    "Main_CenteredCensusValue": {
+      "source": "06bc629ac0792416e3d0103fba28e8436ec990f1136881c264bcfd01cb01f176",
+      "olean": "e83906683e99e5a75c82eb95eba5abe5eee5cdb37654d998827a73a91c8c5343",
+      "receipt": "7256a98ae0e13a0212a2a74ff966a51cc4797beb1a7b5408ab4fb8e68e2e0d7e",
+      "seconds": 11.229377400013618,
+      "declarations": [
+        "SparseHalfSuite.CenteredCensus.centered_le",
+        "SparseHalfSuite.CenteredCensus.sphere_le_centered"
+      ]
+    },
+    "Main_CenteredCensusPSD": {
+      "source": "001077242dcf236d028c6b63288d0922f443cea9228a8f523fb2c0730847aa30",
+      "olean": "9362b66ef07c6f28f9768850f1d82b6a1f4646f9fafa055a69b1837852a36194",
+      "receipt": "bd2529b9faa01cc8278f8b7fee1c82585cbaffefb82f4ca745c9366f6ea9be99",
+      "seconds": 12.814514599973336,
+      "declarations": [
+        "SparseHalfSuite.CenteredCensus.diagonal_psd",
+        "SparseHalfSuite.CenteredCensus.gram_psd",
+        "SparseHalfSuite.CenteredCensus.restore_pivot"
+      ]
+    },
+    "Main_CenteredCensusData": {
+      "source": "c1c6d41e92e3afb5da6e60cd03b1d7a3308f700a3d4db8c4c46bdc15537980b5",
+      "olean": "bdf50b13676b310bdfb5208d91664d2d013001762e8c01c5033f56a4041e501a",
+      "receipt": "8f7867d0d9dca253e3a7501d7df77a1624d2159f1dcb14a1c4551d031eefa0bd",
+      "seconds": 12.065765500010457,
+      "declarations": [
+        "SparseHalfSuite.CenteredCensus.factorGram_sym",
+        "SparseHalfSuite.CenteredCensus.residual_sym"
+      ]
+    },
+    "Main_CenteredCensusPhysical": {
+      "source": "d2975570f0aeb18cb4a32b09acad73abedb59514fa3238e0b6e95557e4c1cc31",
+      "olean": "721282e89b67d58c63ddc35b6e5e5e53d70fc5bdf46361abcdc21b82bbc834a7",
+      "receipt": "314980160dd9ed18d882c7da714191a6809723b9f854f712c00409b3e38d75df",
+      "seconds": 12.14180139999371,
+      "declarations": [
+        "SparseHalfSuite.CenteredCensus.physical_face"
+      ]
+    },
+    "Main_CenteredCensusPrice": {
+      "source": "2cc7f544a0837cff25181ac270609eabe8c91738a4784fc9b190c0a0a8ab5ff9",
+      "olean": "e1829a3e285369ac1a44e0c0d4d140fada6dd1bdbb22d56510cee414bfe2a0f9",
+      "receipt": "3993dbf9a1f658c186c402bff4e8aa2188187e59b3c60a4a9749215a5926d436",
+      "seconds": 4.348664999997709,
+      "declarations": [
+        "SparseHalfSuite.CenteredCensus.physical_bound",
+        "SparseHalfSuite.CenteredCensus.physical_degree_band",
+        "SparseHalfSuite.CenteredCensus.physical_price"
+      ]
+    },
+    "Main_CenteredCensusHundred": {
+      "source": "901b46d562f939e2358d96bda419cf19d7f85b1add8d02d619c0c1d24556ad48",
+      "olean": "7b68e9a89924fcd2e94d0654bb90dc1902f39a13809efaf1f5913d3061de3fb4",
+      "receipt": "16e7bff37c8c84914f6f7628eb3a5817ab865ba8552000596c52b67dfb840ea8",
+      "seconds": 10.834715700009838,
+      "declarations": [
+        "SparseHalfSuite.CenteredCensus.higman_sims_centered"
+      ]
+    },
+    "Main_CenteredCensusSigned": {
+      "source": "625292fc322e3354d9d89cdaba019030affb311009b2375b2a1b2a9b1d8dc47a",
+      "olean": "f3280e39df5fe8251d7a2f9f93913fe529ea400ed5d85bc2cf14b87534d84a23",
+      "receipt": "17c0c2b1f6bd853ebe5e945a3c0bd3e07b82a28bd50fa92fee873376ae091c1d",
+      "seconds": 11.870157900033519,
+      "declarations": [
+        "SparseHalfSuite.CenteredCensus.higman_sims_trial",
+        "SparseHalfSuite.CenteredCensus.signed_centered_cost"
+      ]
+    },
+    "Main_CenteredCensusBatch000": {
+      "source": "026fbb29f249b3882b0169867fba78d605c57d71577a8150ad75214a52583a7d",
+      "olean": "5c07e04ed2e6b4575776ea488f01ec6fee5ef86dc5ef1cb1c4e29106d93decd9",
+      "receipt": "1a84615e5be304bd8aaf2f1bb8f94938117706d1c4f7ca8843443139de440cd4",
+      "seconds": 12.87152609997429,
+      "declarations": [
+        "SparseHalfSuite.CenteredCensus.Batch0.accepted"
+      ]
+    },
+    "Main_CenteredCensusBatch001": {
+      "source": "a46d5f62a365e1890fc2c7e726bf7525ca42c6060daa6f2572fa84c9f7d9bf38",
+      "olean": "cf3fd9a4c0f6af2de8d8769814c35741bb50d44963a312913bb2dba8c0f90606",
+      "receipt": "a6779afc8769281a2bd0b5ba0baab5b1c775ba9a354212edc5d9af9f44cf4dd4",
+      "seconds": 19.913690599962138,
+      "declarations": [
+        "SparseHalfSuite.CenteredCensus.Batch1.accepted"
+      ]
+    },
+    "Main_CenteredCensusBatch002": {
+      "source": "100899c1585525f3dab8afd866af9abd0232d1a64fb6fb61b5e625a49dd4ffda",
+      "olean": "a6619ca7c2090d56e6e566d5130fd945bdb7444bcc838ff6d21ef08beae459df",
+      "receipt": "607be4fbfa339a3bc48e31e08cd5334ccd57fb24aa199662b730630ea564ac68",
+      "seconds": 9.70815700001549,
+      "declarations": [
+        "SparseHalfSuite.CenteredCensus.Batch2.accepted"
+      ]
+    },
+    "Main_CenteredCensusBatch003": {
+      "source": "3b04567da788c174e3a46f2eedcc1b74959f5de7ef943dc31df261565b88acdd",
+      "olean": "34e1c0e98a4812f1917937e8ce8aad55f66faedd958e137baad0715033497fa9",
+      "receipt": "226e2c9157fae34a7248c1c9a31ab6fdeb3aff5c1189f6a947ff1eaac1b37839",
+      "seconds": 8.066663399979006,
+      "declarations": [
+        "SparseHalfSuite.CenteredCensus.Batch3.accepted"
+      ]
+    },
+    "Main_CenteredCensusBatch004": {
+      "source": "5ae32c0af2bbc442c2679936e68bc8355c16b833e5d8c784978e0a58502bda46",
+      "olean": "27831ea22e2695ca35b8fc5d09475674cb8bb2befadeed5e336b2bf43303d31e",
+      "receipt": "56c301b384a512fa8d7c7da4cd025fd442f24b3fab5f290984108d2c11c529ee",
+      "seconds": 9.468309099960607,
+      "declarations": [
+        "SparseHalfSuite.CenteredCensus.Batch4.accepted"
+      ]
+    },
+    "Main_CenteredCensusBatch005": {
+      "source": "cae7e9c43e10c949f04f951469e494afa79e88b25914ab65577b3b3800904254",
+      "olean": "e6987d72497b9621ddeffa7f3c2d0ad7ee651cd3b261065412998296aac70278",
+      "receipt": "9c9d011b1dc88dd003578f0e1c9ad1e60756e4838b425d1b092a2dd1e8db0fc2",
+      "seconds": 19.351061399967875,
+      "declarations": [
+        "SparseHalfSuite.CenteredCensus.Batch5.accepted"
+      ]
+    },
+    "Main_CenteredCensusBatch006": {
+      "source": "ef7b326e87fd1c4a8791464c30c860c2738fc2c6fde8a5b94be6db8d95ed98c7",
+      "olean": "70fcf7836398742c97eb144cae1b08c71ae54b644d89b1762ae59e622d89e7e3",
+      "receipt": "aaa2d0dcdd997258282f62c98788b7d6ed4dff33833b8c96bf516afb919c3d53",
+      "seconds": 17.34549939999124,
+      "declarations": [
+        "SparseHalfSuite.CenteredCensus.Batch6.accepted"
+      ]
+    },
+    "Main_CenteredCensusBatch007": {
+      "source": "824848c2e3d7ffedfb2081d4a77b4e53f809e81db23acb822ff29da462709c0d",
+      "olean": "6b9cc0fd2dd02d9f935dd0a91fe70feed4a987a8ba7b2797ed00d8bcec460b1e",
+      "receipt": "189e02ef1f61164779bf4e64128b22dbc26f55a76cb6ab0f706f97d2c45fcca6",
+      "seconds": 12.793940300005488,
+      "declarations": [
+        "SparseHalfSuite.CenteredCensus.Batch7.accepted"
+      ]
+    },
+    "Main_CenteredCensusBatch008": {
+      "source": "cc608578b80aba069fc46b27bb145151299cef1bc033ddac77d8e5ccc4558d6a",
+      "olean": "96b9b52a8b2b5266afccb6821f1bfc3fbc11b8cfc76e85f36d55dcbe8961a2f9",
+      "receipt": "b8930cf42f896815a9e6ddc12d473682283b95cead512d2ed3b6c4e98fb26caf",
+      "seconds": 12.472348800045438,
+      "declarations": [
+        "SparseHalfSuite.CenteredCensus.Batch8.accepted"
+      ]
+    },
+    "Main_CenteredCensusBatch009": {
+      "source": "ce09cb0ec655677a97bb2b15ed5a09f3b0d3d924cd254264062ab94cc3485abb",
+      "olean": "1a0400410b9cc7103085adfb137e024646b4fa63422e613361fe950c25494760",
+      "receipt": "fff8f9795ca8b40565d6a46941ab479ca2773a24dfcb62333672f776b6b77e5c",
+      "seconds": 16.387271199957468,
+      "declarations": [
+        "SparseHalfSuite.CenteredCensus.Batch9.accepted"
+      ]
+    },
+    "Main_CenteredCensusBatch010": {
+      "source": "259f58a4bc91d9de117cdc97208e76c4499d58d9c7d03163a7cb048f54c43081",
+      "olean": "c98c852b2938718636f565ad3728756981bbb5d847782dc33ae940158661c421",
+      "receipt": "4e7ceaf533ba5587052b84d34f628bbdde6599a504b13bd30411fcad1d032f55",
+      "seconds": 19.570095300034154,
+      "declarations": [
+        "SparseHalfSuite.CenteredCensus.Batch10.accepted"
+      ]
+    },
+    "Main_CenteredCensusBatch011": {
+      "source": "17e3ff1d785f22f48ae2a867c9d629a68578ad3cd76ba6e3700d6bac280d17e7",
+      "olean": "cdd5a6c5a4a5ba1bafd713f39b82e867bf9b6ec7325c4800638bfe9f0ab6a992",
+      "receipt": "54f27eaa985d016bf13657c2ffc7c90a065e1b5d4cec1837aa81ae66c5ef19ce",
+      "seconds": 19.38042319996748,
+      "declarations": [
+        "SparseHalfSuite.CenteredCensus.Batch11.accepted"
+      ]
+    },
+    "Main_CenteredCensusBatch012": {
+      "source": "9f016b0e4e4c3316862f7c4bf3c9bf1a9a3e9d6631ffa8319b20cbb9225aead0",
+      "olean": "96cc1fdaa11a5bf2c00140a46d720128a3eddccebafb206f8af9e305cb3ed83a",
+      "receipt": "a02b837664bfce2e39642af229079e83220c473c8bf12f783c0e0b92aacbf2e6",
+      "seconds": 20.681412699981593,
+      "declarations": [
+        "SparseHalfSuite.CenteredCensus.Batch12.accepted"
+      ]
+    },
+    "Main_CenteredCensusBatch013": {
+      "source": "0ab9f4f8f792644dbc7a6ecd586b36db7b011033811e10eff451a25a0b5485e6",
+      "olean": "7fc9e9ec7dc574d83a8a532dcc89737d7ffc6ab7caabca488fe5bd666917fad3",
+      "receipt": "06b05b705701a223f2684c163f1424acc9da28346fb52f070babb605791e9803",
+      "seconds": 15.34197489998769,
+      "declarations": [
+        "SparseHalfSuite.CenteredCensus.Batch13.accepted"
+      ]
+    },
+    "Main_CenteredCensusBatch014": {
+      "source": "30c9573f6984614a5dd8fb4c234552b3157f9b76be8867fbbeab2089bf6088e0",
+      "olean": "1a2a1aeab9de257e7be437c318c029b6c15240909c5c396f1c2f9c16bd622e31",
+      "receipt": "0eed5edca32b2f8cf27088b68934b127669cfc2c0c9cd874f957b19eea7ca00e",
+      "seconds": 12.11323060002178,
+      "declarations": [
+        "SparseHalfSuite.CenteredCensus.Batch14.accepted"
+      ]
+    },
+    "Main_CenteredCensusBatch015": {
+      "source": "3833cbd0a94b234e6006c7a3c5042890a4101432f0b40139509165d7c71a822b",
+      "olean": "4d26a077560e7be193fd854c9b51df9d1a041fb84d1f7583691b3128a15c6dab",
+      "receipt": "5baf0c23ac8a1749a455794eb4d5bc0432031bbd0bbbb1a95b12870afe52bd8e",
+      "seconds": 16.98149909998756,
+      "declarations": [
+        "SparseHalfSuite.CenteredCensus.Batch15.accepted"
+      ]
+    },
+    "Main_CenteredCensusBatch016": {
+      "source": "6ef296bed47419a3a6406eabe5c58dda4b280612168fa402b4c106601de1232f",
+      "olean": "5f9d61e8c797c32f67f147ecbf2d82d434a8eb93d79c3dab6b012c1d2f583fe6",
+      "receipt": "9a6de730f209827c36e68325062796908a32342618b7f95af22d246093f8cb72",
+      "seconds": 15.403548100031912,
+      "declarations": [
+        "SparseHalfSuite.CenteredCensus.Batch16.accepted"
+      ]
+    },
+    "Main_CenteredCensusBook": {
+      "source": "096e908ecb2ae218b878e7ba7cbb1ecfee543f435db1e35324198b5ca463955e",
+      "olean": "dff3707eec2e17d9e49fbb566d67b0398bec6f94c2899613b76bb6db7cb91221",
+      "receipt": "56eccd4a71716aa53e17415e136157d90eae9cdca2366b04bf400fcb2e5466a4",
+      "seconds": 12.844617200025823,
+      "declarations": [
+        "SparseHalfSuite.CenteredCensus.bank_checked",
+        "SparseHalfSuite.CenteredCensus.bank_degree_band",
+        "SparseHalfSuite.CenteredCensus.bank_strict",
+        "SparseHalfSuite.CenteredCensus.enlarged_maximum",
+        "SparseHalfSuite.CenteredCensus.population"
+      ]
+    }
+  }
+}

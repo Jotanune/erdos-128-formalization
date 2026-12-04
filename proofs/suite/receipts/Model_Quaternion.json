@@ -1,0 +1,10 @@
+{
+  "module": "Model_Quaternion",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.993854800006375,
+  "source": "c181f67227a52ada32aab3bbc6bdbc9e9fb83866c1beb89cd6dc6d6575a1dd8d",
+  "olean": "e5614e957506d585a05f6f3c567dde947868b692b60c5797885cb02d5e369107",
+  "output": "'SparseHalfSuite.FiniteCheck.Quaternion.relations' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.Quaternion.matching' depends on axioms: [propext]\n'SparseHalfSuite.FiniteCheck.Quaternion.occupied' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.Quaternion.exact_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

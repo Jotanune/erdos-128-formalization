@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ThirdIndependence",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.969768900016788,
+  "source": "57e4fc197d7b0ad6b286a8fd75c238c5996ac3311ddfcf11b4e1a86ac55ae0d3",
+  "olean": "bc253d7934fab65b46bfc894bf3e536f57350df77ae945c167bf09bde329fa53",
+  "output": "'SparseHalfSuite.Graphon.third_alpha_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.third_alpha_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

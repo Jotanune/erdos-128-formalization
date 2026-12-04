@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_PetersenShoreCases",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.142975000024308,
+  "source": "f17e72c83a1f25ae966c627b43135f4f5659e2c5153cc04f95ff4f51a72e90ec",
+  "olean": "56647241feb73d6169ea549057905b36112820eb2e1866db4e30181d90573031",
+  "output": "'SparseHalfSuite.PetersenPieces.pull_capacities' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.single_shore_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.ordered_shores_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.either_shores_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

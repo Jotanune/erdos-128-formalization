@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelAveragePurchase",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.454491000040434,
+  "source": "e71839e4c87688eedb72e4eddf684b2834a4b1d21a32b8ef2fe4842d79919dbe",
+  "olean": "16cf9e5c26a8becf65fef10b1f561f068b53b86736bf12515002b54e84c310e9",
+  "output": "'SparseHalfSuite.Graphon.integrable_charge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.average_purchase' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

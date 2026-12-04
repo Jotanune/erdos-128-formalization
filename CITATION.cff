@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite this scientific release and the individual papers used."
+title: "Certified bounds for Erdős Problem #128: formal proofs and exact certificates"
+type: software
+authors:
+  - family-names: "Núñez Gallego-Albertos"
+    given-names: "Javier"
+version: 1.0.0
+date-released: 2026-12-04
+url: "https://github.com/Jotanune/erdos-128-formalization"
+repository-code: "https://github.com/Jotanune/erdos-128-formalization"
+abstract: >-
+  Four bilingual research articles, Lean 4.21.0 formalizations and exact rational
+  certificates for sparse halves in triangle-free graphs. The universal bound
+  beta < 49/2000 - 2^(-7000000) uses explicit published maximum-cut inputs.
+  The conjectural bound 1/50 remains open. Formal declaration counts include
+  supporting definitions, data and lemmas, not only original mathematical results.
+keywords:
+  - "Erdős Problem 128"
+  - "triangle-free graphs"
+  - "sparse halves"
+  - "Lean 4"
+  - "rational certificates"

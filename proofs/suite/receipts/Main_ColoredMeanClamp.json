@@ -1,0 +1,15 @@
+{
+  "module": "Main_ColoredMeanClamp",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.553252700017765,
+  "source": "af696f6fb478c7058736c398c8a97ce19451c1f7f5596ed0e66503e81b0078dd",
+  "olean": "39e7ed6cafe7a12834ba491977cf9ae79d5b5b5406f5fb8a2b5bf56da019bbef",
+  "local_import_sha256": {
+    "Main_ConvexAverages": "9613f33be862c712d10fc4d27fed8ffcd3c7e4814e0a22bd694ba28c44723dcb",
+    "Main_ColoredMeanDegrees": "b995ca6cc6496d07fc28e73d00daada583ca9a5c4818707da858b6ffe0236de6",
+    "Main_ForestPanelDivision": "ad6f806900bba429d623fd40d25d32868636471c1fda46a9c8ef7ee92c87be7f"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.physical_mean_clamp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.fourth_coordinate_roof' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_HexagonCore",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.883738600008655,
+  "source": "a06e2fe1ebbe046fe43e7e0cbdbcbc9a721288bb9dd0cf4bab857705dcd55c41",
+  "olean": "17111ba835f037500a4bbca464ed56537727b5852b089affb88b07ec3e3daeb6",
+  "output": "'SparseHalfSuite.Graphon.Hexagon.core_distinct' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.cyclic_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.seen_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.core_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.core_pair_edge' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

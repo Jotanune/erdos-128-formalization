@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredPrimaryOwners",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.482738499995321,
+  "source": "17bb68c195e5fcabe37141b1500f9879d9b1027afda7b657c902d68cfc0fdbfa",
+  "olean": "bccb698d887d3a1fae3317c91d15491d2c8b123721bc6b0313129f469ffd366d",
+  "local_import_sha256": {
+    "Main_ColoredAxisGeometry": "0aec3fc8058d1834faac2de189ee99d7ca0850c40c11562b29101764d9172081",
+    "Main_ColoredPrimarySelectors": "d3086d08fb82f2e1f60903e3a10336a902f98a126ed2f6c8e9398bdbec8522a1"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.plain_geometry' depends on axioms: [propext, Lean.ofReduceBool]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.plain_coordinate' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.base_descriptor' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.geo_descriptor' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.key_in_range' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.plain_owner_unique' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n"
+}

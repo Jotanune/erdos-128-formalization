@@ -1,0 +1,10 @@
+{
+  "module": "Main_ClipContraction",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.279833899985533,
+  "source": "0bfe63139b81e2c55e4afa081b87dfaff0ed7ade4507b9e58fee721234086beb",
+  "olean": "e32aa91077d9f4375c53022836cc68ce132ec052257d16479394697071f3b672",
+  "output": "'SparseHalfSuite.OddRepair.clip_box' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.OddRepair.clip_odd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.OddRepair.clip_short' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.OddRepair.twice_en' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.OddRepair.clip_contracts' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

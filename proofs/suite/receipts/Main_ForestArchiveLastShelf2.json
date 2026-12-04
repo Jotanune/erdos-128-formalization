@@ -1,0 +1,16 @@
+{
+  "module": "Main_ForestArchiveLastShelf2",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.647879299998749,
+  "source": "0bdd61e75cf7f853e00fe0a7ad41e76ff268ced088b2dc8375cacaa5698dd535",
+  "olean": "aa0ebb2a4a70fcb5badf7d557595151fff1f9af89341f9f39ed2c766fa008d6e",
+  "local_import_sha256": {
+    "Main_ForestArchiveVectorBook": "fb86b82b6c96f366405412f3c607c4d2a4356fa31aced56dfd1beb71c9f4a71a",
+    "Main_ForestVectorLast1_072_024": "8f66cbe4eb5832cd2e45f78fc2ff560ea1c4381bd09d7218b95d865c96513afb",
+    "Main_ForestVectorLast1_096_024": "db2feff457c501ff61522289cd32b86f8f002cbf24fb6a9488ad48fca9ce1936",
+    "Main_ForestVectorLast1_120_024": "458849369db3a3485070cc685b719b1bcc803a1a75086972773772e8ac3d4c78"
+  },
+  "output": "'SparseHalfSuite.Cuts.Archive.Historical.LastPairs2.exactPairs' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

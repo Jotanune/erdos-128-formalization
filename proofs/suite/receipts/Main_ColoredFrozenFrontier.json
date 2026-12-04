@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredFrozenFrontier",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.324695499963127,
+  "source": "48e178dc89f332d157a3eea48ee16ae53bd0ef0c88128a137129e526bcd78ef9",
+  "olean": "3b1bb70a60f616a3917b1329f15020b8c36f078eb3688213e812eb0e6c8b9aa3",
+  "local_import_sha256": {
+    "Main_ColoredFrozenContext": "ccb3f93c52d8153489bb4e91c8253cb52d97b8ecf8062b6855cdebe71313fc35",
+    "Main_ColoredBatch": "cf09cde811773f8f33633d2a7f1d25e4ededb5dc89ffafab635902da65d8b2b0"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.gate_region_mem' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.FrontierPoint.attach' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

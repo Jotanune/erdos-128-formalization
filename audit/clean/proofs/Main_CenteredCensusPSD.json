@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "2b6747f0f27aace384a73c049d52b40fe81222c759425bab5e1da7465cafdce8",
+  "olean": "9362b66ef07c6f28f9768850f1d82b6a1f4646f9fafa055a69b1837852a36194",
+  "threads": 1,
+  "seconds": 2.5658547050006746,
+  "output": "'SparseHalfSuite.CenteredCensus.diagonal_psd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CenteredCensus.gram_psd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CenteredCensus.restore_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

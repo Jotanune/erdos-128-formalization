@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "233047de6334fe31a2518599d4cc948fb536c9c2b62155cd9fb3041379f537bf",
+  "olean": "6546222849e60992112a24611b6e65d54a96863917d887e2e3ba4f7c157b6bda",
+  "threads": 1,
+  "seconds": 2.077357778001897,
+  "output": "'SparseHalfSuite.Graphon.SecondOccurrence.fixed_anchors' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.middle_neighbours' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.different_core' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.anchor_targets' depends on axioms: [propext]\n'SparseHalfSuite.Graphon.SecondOccurrence.two_middle_blocks' depends on axioms: [propext, Quot.sound]\n"
+}

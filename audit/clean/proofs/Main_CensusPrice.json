@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "c9c9878f2330d82894d987e4d3531d0b0be0dc88b07b9468a531299052c36bc4",
+  "olean": "b69448ff05472351a2d05fe5f6bf81c17d3b760d02ce866fb99000d79b705446",
+  "threads": 1,
+  "seconds": 3.0146177030001127,
+  "output": "'SparseHalfSuite.Census.integer_list_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Census.tally_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Census.trial_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Census.bound_real' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

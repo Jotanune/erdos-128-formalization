@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredMarkedPurchases",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.03633750003064,
+  "source": "922cb9e8714eb75078312d7068c4998cc80f58c133bb0a92c51632f476668425",
+  "olean": "de39764866f2b011a293052bfdd74a30ded91b4b89dee187c105702a61b9db6f",
+  "output": "'SparseHalfSuite.ColoredCuts.actual_buy_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.actual_sat_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

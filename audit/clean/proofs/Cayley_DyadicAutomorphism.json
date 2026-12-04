@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "6282f906bca936d4276849037aafd1b906211bacd491167f33f4cbb90d3acd8d",
+  "olean": "a7e6d3b71cf97143b847ee300bb7dab92ff17b98b9ef13876745f3d323ee071e",
+  "threads": 1,
+  "seconds": 3.4662027189988294,
+  "output": "'SparseHalfSuite.Dyadic.primitive_exists' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Dyadic.phase_power' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Dyadic.odd_inverse' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Dyadic.odd_automorphism' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

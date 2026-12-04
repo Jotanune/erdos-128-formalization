@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyWitnessGraphs",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.09342559997458,
+  "source": "b9dd67e903b47c1ac6df37018dfc62004489ac4eefa9a64e9a87209f7fb860a5",
+  "olean": "53ac124015bfbe713ee038c34ecb80d680f94c893405c126e66558c3ac0275bc",
+  "output": "'SparseHalfSuite.ReplayBounds.one_opening_graph' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.two_opening_graph' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

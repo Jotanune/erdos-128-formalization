@@ -1,0 +1,14 @@
+{
+  "module": "Main_ForestSharedPolynomials",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.084678300016094,
+  "source": "083849d8330624d908def25574de062c6542ffd77763658828628d2c897a77d5",
+  "olean": "fe80af587d89c01e60258edab4b558647db6725697da9bacdd06d1f1a3b210fc",
+  "local_import_sha256": {
+    "Main_ForestSharedEnclosures": "3032abd9d7745b1b61bf1405308670869cbc7a8c94e1835c071fa9646f375d41",
+    "Main_ForestMixedDegreePanel": "36f58897d79a0289c620ccdf2470484378f9fd8ec1e9a4519e29a12710eab4f9"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.share_quadratic_eq' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.share_cubic_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

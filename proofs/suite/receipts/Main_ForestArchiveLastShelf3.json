@@ -1,0 +1,17 @@
+{
+  "module": "Main_ForestArchiveLastShelf3",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.785621699993499,
+  "source": "0c9464002cc21cba7db7c48dfb7ab4f72d6ffb08003af606ad5cc0f020b65923",
+  "olean": "4cea91301c373067b0d3f3877ea662fe0f6e02793c41dacb9b3bfa3e546c5627",
+  "local_import_sha256": {
+    "Main_ForestArchiveVectorBook": "fb86b82b6c96f366405412f3c607c4d2a4356fa31aced56dfd1beb71c9f4a71a",
+    "Main_ForestVectorLast1_144_024": "5a87ae828adc863c2b0d32d63d5b8f39dc3a13c5c8c959525eaf7bbae9f1338c",
+    "Main_ForestVectorLast1_168_024": "6ec2d28b8eb24a8682959ca7f1873555dba55016e7b2799fe150564fca18b6be",
+    "Main_ForestVectorLast1_192_024": "4e5991118a9f1e2c206ab775183ddaf43905dfce7c260bbbdc163b54ac613a0b",
+    "Main_ForestVectorLast1_216_017": "ef2b8448b6784c9b4e8b5fc14463a0d66d89c4c812a9fc2c3c6dc07111af6070"
+  },
+  "output": "'SparseHalfSuite.Cuts.Archive.Historical.LastPairs3.exactPairs' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

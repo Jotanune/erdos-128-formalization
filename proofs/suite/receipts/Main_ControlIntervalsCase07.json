@@ -1,0 +1,15 @@
+{
+  "module": "Main_ControlIntervalsCase07",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.415867100004107,
+  "source": "679721b191e586dd385eeee3508c6caebd798bd6ceb55f679e8ba56819275291",
+  "olean": "1078678c899361005bef1cb26e608c9cc32ea2b2ba023098f2a6b658df6bb63a",
+  "local_import_sha256": {
+    "Main_ControlIntervalsPhysical": "97cf646507e0adf28b41aa5c14381b3bb1fdf83567bf74c0a24bdd081e8d0441",
+    "Main_ControlIntervalsRows07x000": "ee2f98a3a9f03bb45ddfe976d3c1707c663206cc505529db17db9d80474974e5",
+    "Main_ControlIntervalsRows07x128": "b750935f2e6493a82edc342a30b9c07876680688fa17a901b6ab123f9ada67f1"
+  },
+  "output": "'SparseHalfSuite.ControlIntervals.Case07.header' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ControlIntervals.Case07.rows' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ControlIntervals.Case07.physical_interval' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

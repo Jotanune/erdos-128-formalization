@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredSaturatedRows",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.005117700027768,
+  "source": "c0db66bf513b9608026be0ef0ce3b1cd05b69aebde38f3ab51078a8417ff9964",
+  "olean": "4d88aa2baeb6a6a331c1fe301ff680e6d4c6d1102fabe9c39ff61c5e66a7c5fe",
+  "output": "'SparseHalfSuite.ColoredCuts.signed_exhausted_row' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.saturated_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

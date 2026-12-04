@@ -1,0 +1,13 @@
+{
+  "module": "Main_ForestJointFiber009_00",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 40.837045299995225,
+  "source": "2c022b984c81727893430db7cc8b68478b39ea02760887ee6f9cd99c7b5d4269",
+  "olean": "099f6ce50adfd1e9ecb5a89fdb9252fa5077fc259217a368ae1f768b078399ca",
+  "local_import_sha256": {
+    "Main_ForestDirectCorTreeDecode": "d644742342cd5b25b1397a24b7b09993e3d5d3ea35e2e1a665e0f65a9e7a6ae5"
+  },
+  "output": "'SparseHalfSuite.JointFiber009_00.verified' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

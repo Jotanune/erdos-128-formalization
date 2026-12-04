@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "2100fd79a374c8d8911ac6ca8eeef8698bd91e2d82e6f3affdff0302d7f0a5e7",
+  "olean": "96bb6b2934df02ffd5127f517054cd54cab31a1049e29bb386320d59fc736416",
+  "threads": 1,
+  "seconds": 2.5421335190003447,
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.observation_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.physical_choice' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

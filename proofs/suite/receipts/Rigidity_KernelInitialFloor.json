@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelInitialFloor",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.835910100024194,
+  "source": "74f91b6cf8be074b2a5352add88ca18f6635a6b59507d7e3359d3d60a83efc3b",
+  "olean": "be0809549380f8706b77af027462db80159c3956ff3f21ba6a21e89201846c5f",
+  "output": "'SparseHalfSuite.Graphon.cheap_extension_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.initial_floor' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

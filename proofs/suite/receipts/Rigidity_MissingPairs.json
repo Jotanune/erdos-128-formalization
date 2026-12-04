@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_MissingPairs",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 18.384877800010145,
+  "source": "c63b4776aa0e8f3914400edca36dea82ce3da1997d0dd021c771ae8cf40184ae",
+  "olean": "d6ba3dce19d8eddb0816e02964f072fbc6215ccac1645887abc114ef35b8c44b",
+  "output": "'SparseHalfSuite.Deletion.weighted_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.mean_holes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.label_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "Main_ColoredDualBatch13",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 21.874761999992188,
+  "source": "65f6ddc6f3fe5c692dd978275741b783ee5165298b5c00b4e0d2f0a3f077d343",
+  "olean": "698948f4372d33b8211c97f7b954c780cd554172e84753498abb17b90ec46d83",
+  "local_import_sha256": {
+    "Main_ColoredLedgerColumns": "5c6b2965b83cc461dbd80953b6e44aea5f5f69d69f299bc5f8c8c646cb640aa5",
+    "Main_ColoredLedgerOwner": "6b64342060c0bb23a86a426d3639b91034070eefb7bd56db28b353962b572d84",
+    "Main_ColoredCollectionData": "6a16445d772418015000531e7b1ef0066d8caea5741817de436d53f720705d2e"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.batch13' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive13.exact_charges' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive13.raw_weights' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive14.exact_charges' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive14.raw_weights' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive15.exact_charges' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive15.raw_weights' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive16.exact_charges' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive16.raw_weights' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

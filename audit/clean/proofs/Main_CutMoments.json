@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "52bab5ec78e01cb99a9f320032fbe92734bc59abbb0ae5fc7d4c2d3170c8fa98",
+  "olean": "2cf59cdf9ebb48ff8fe91bf433ae7a2e49e456080ea78f92c36cb4560c623c4d",
+  "threads": 1,
+  "seconds": 3.099586839998665,
+  "output": "'SparseHalfSuite.Cuts.shore_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.shore_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.priced_moments' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.support_guard' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.proportional_shore' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

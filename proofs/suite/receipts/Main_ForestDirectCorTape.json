@@ -1,0 +1,15 @@
+{
+  "module": "Main_ForestDirectCorTape",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 6.104736500012223,
+  "source": "cfc3903e4d68cc65da7b086d941bfa31ac8cb60b68540eb9266ff22dc3b2432b",
+  "olean": "f4d3bde8fb2013fcc00553b88abe183cb22c119b0242a3bfef34165db1b35a86",
+  "local_import_sha256": {
+    "Main_ForestCenteredCoordinates": "004d419be41a787dc39d04423724d2351b7d72b2992240d326f505f3256d1014",
+    "Main_ForestArithmeticForwardJet": "1c225bf4d4430a4b866f34519a769f16f5fb5c667cc2bc90faea48f591ab7b81",
+    "Main_ForestDirectTerminal": "7b6ec807da3748a07bba997e797a90f5296c148144025d1f87ea33b98647c1bf"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.Correlated.compose_eval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.Correlated.enclosure_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.Correlated.input_fits' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.Correlated.coords_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

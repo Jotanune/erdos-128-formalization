@@ -1,0 +1,49 @@
+{
+  "b03": {
+    "threshold": "489/20000",
+    "scope": "minimum interior cut energy i(G,w) <= 411/10000",
+    "source_files": 31,
+    "external": {
+      "project_file": ".aporithm/research/PAPER_FORMALIZACION_ERDOS128/proof_audit/MAPA_COMPLETO_DE_LA_PRUEBA.md",
+      "sha256": "d9a02174d415d1a7caf7873550c634852a15929d38d139d7c925ecdd7a70d391"
+    },
+    "receipt": "fda87cfb68872b616caf1ade0b6ddcac27f1189dfad7573ae83ce4db3fffcc68"
+  },
+  "b05": {
+    "threshold": "489/20000",
+    "scope": "i(G,w) > 411/10000 and some minimum cut has smaller-side mass x <= 3/8 or x >= 23/50",
+    "source_files": 41,
+    "external": [
+      "Balogh–Clemen–Lidický, Max Cuts in Triangle-free Graphs, arXiv:2103.14179v1, Theorem 1.2(a,b)"
+    ],
+    "receipt": "8361c9be429e633a50dbef5adceea42174f199816fb41da57b3e264b8b350dac"
+  },
+  "b07": {
+    "threshold": "488999/20000000",
+    "scope": "i(G,w) > 411/10000 and every minimum cut has smaller-side mass 3/8 < x < 23/50 and some minimum cut has smaller-side mass x >= 4339/10000",
+    "source_files": 31,
+    "external": [
+      "Balogh–Clemen–Lidický, Max Cuts in Triangle-free Graphs, arXiv:2103.14179v1, Theorem 1.2(a,b)",
+      "Balogh–Clemen–Lidický, 10 Problems for Partitions of Triangle-free Graphs, arXiv:2203.15764v1, Theorems 1.1 and 1.6 via the weighted C26 centered law"
+    ],
+    "receipt": "4f8bfd0bcc88d2796aa7219218093ac3a4a98dcfa39b57731985c44d115f72de"
+  },
+  "b08": {
+    "threshold": "48899/2000000",
+    "scope": "i(G,w) > 411/10000 and every minimum cut has smaller-side mass 3/8 < x < 4339/10000 and P=E(w) <= 151/1000",
+    "source_files": 42,
+    "external": [
+      "Balogh–Clemen–Lidický, Max Cuts in Triangle-free Graphs, arXiv:2103.14179v1, Theorem 1.2(a)"
+    ],
+    "receipt": "79c5ab6c5c67987bfff899de588919c85c525bf980a936545fea957f7d537212"
+  },
+  "b09": {
+    "threshold": "488899/20000000",
+    "scope": "i(G,w) > 411/10000 and every minimum cut has smaller-side mass 3/8 < x < 4339/10000 and P=E(w) > 151/1000 and i(G,w) + (3/20)(P - 151/1000) <= 2/47",
+    "source_files": 42,
+    "external": [
+      "Balogh–Clemen–Lidický, Max Cuts in Triangle-free Graphs, arXiv:2103.14179v1, Theorem 1.2(a,b)"
+    ],
+    "receipt": "d374fefbb614a847c7dc29261e247723c034fe5a0dfc7f070b22781bab1bc1c3"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestBoxDual",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.58422590000555,
+  "source": "688150672bd19ed0ec2e4dfea48f14b2de4079bb9e954e411962026527d4ec12",
+  "olean": "e73e565b83aad3a9365e305411a3356d685d7e9a7e07b8e5d70f7c4dc179e7b2",
+  "output": "'SparseHalfSuite.Cuts.forest_alpha_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.two_forest_observables' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

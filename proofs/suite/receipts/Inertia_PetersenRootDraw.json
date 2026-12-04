@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_PetersenRootDraw",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.707482900004834,
+  "source": "8c3b49a87da592f1f769ec361b1ee5236618f7f6249521188dec43b6e04dc9e7",
+  "olean": "fb994f568d4f496dcae4dac7e909b8b086a4cb0d74905736d3cf4332ca1979ee",
+  "output": "'SparseHalfSuite.PetersenPieces.minimum_draw' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.rooted_bipartite_cross' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

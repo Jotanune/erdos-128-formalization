@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_RotationEquality",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 16.030338099983055,
+  "source": "c73e6b7d5ed9423e35429d0fe15371ad11c17e5d838ccfabc944794b45db72a8",
+  "olean": "62e6f5d3713c4e163b5e59def29b0fc4e162227089cbc3a24c946036454e0109",
+  "output": "'SparseHalfSuite.Deletion.vanishing_rotations' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.equality_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.positive_entry' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "0c62155a66ce4325deca767c076fc620916d64df24756db1dffe7e531c097f72",
+  "olean": "fc7583922e3e815eeb1ab3bc929749393f018075ea09e319ed613bd154b11708",
+  "threads": 1,
+  "seconds": 2.354746672001056,
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.mem_markSet' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.complement_markSet' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.bool_member' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.bool_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.residual_fast_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.residual_shore' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.reference_fast_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

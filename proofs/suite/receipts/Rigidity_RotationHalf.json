@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_RotationHalf",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.575594900001306,
+  "source": "ed90283583f8ca9a5738584c90a15d7da540fe4c063403bb06ccb1451dbcb567",
+  "olean": "c7fd9802dd043f95c3e1a66ce5d72c8b003b6f0968598665f02165888ade7d43",
+  "output": "'SparseHalfSuite.Deletion.missing_form' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.rotation_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

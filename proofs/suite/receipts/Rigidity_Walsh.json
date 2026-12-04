@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_Walsh",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 18.04827120003756,
+  "source": "b4fe6f8e2ef339e18ea2039f3b12834f4ea38579faca135e13b58c8a1ec60531",
+  "olean": "2be02444814feda004d768987de5f7fe33623710c8a9658b00b7dd2fb9d16295",
+  "output": "'SparseHalfSuite.Cube.walsh_parseval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cube.normalized_parity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cube.cube_equality' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cube.invert_at_equality' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cube.hamming_purchase' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

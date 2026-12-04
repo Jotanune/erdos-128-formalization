@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "a0bd23d43c3edebddeb38e2401ef23af97aac143213d6c1bc2b2136e991ddc56",
+  "olean": "33c47f7ba41eedeb942a567dfd9ef7301e26e8349c5087c8b5417d5157aa5741",
+  "threads": 1,
+  "seconds": 2.1053022859996418,
+  "output": "'SparseHalfSuite.Cuts.secondary_shore_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.secondary_minimum_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

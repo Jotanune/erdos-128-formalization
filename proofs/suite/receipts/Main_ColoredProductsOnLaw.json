@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredProductsOnLaw",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.608965300023556,
+  "source": "80f5d21de8fe544fa5a7e60c309c8f3bcd849bea5f19e0bd45a04050e7f9d30f",
+  "olean": "f941a51ab8764a4d94f17e4afef1c7e21ef04ba5b4079de4610ccd9210343ae5",
+  "local_import_sha256": {
+    "Main_ColoredProductFactors": "4a7531464d1b21564580e1a75bb52125ee059d8baf595a429ec179817e9d4502"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.products_on_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredLinearCharge",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.609740399988368,
+  "source": "c6feedc4e572c15578a9df17d6cbd1738c267b83542078f3639c6077e3732a29",
+  "olean": "4306ff54edef24e62cc08f54631d9944cece0049b0e017b35b11ef3359040edd",
+  "local_import_sha256": {
+    "Main_ColoredExpectedCollection": "daf86e78cd853d6132a9b8866161e51812e64eaed458d42adcdfe6c7c489df28"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.flag_list' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.term_entries' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.term_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.swap_charges' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

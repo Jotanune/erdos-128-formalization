@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_HexagonLayers",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.35176309995586,
+  "source": "8c5cfea87f2dd0fed95cdf50149a9b123fe794805ddf41e8616866a4276c54a4",
+  "olean": "6ec11ac1d01332b6debf0d26809b09d04be33c104150f97e0c8cb6345771b56f",
+  "output": "'SparseHalfSuite.Graphon.Hexagon.layout' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.node_class_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.node_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "5a540e13293b6354db61400f786d045fb4145e632bde7cd47cf42f8c74a0af7f",
+  "olean": "9afe6bbcb6c1e5db800e04400ba443f0053775dc35566e3ffebe524376f14c24",
+  "threads": 1,
+  "seconds": 3.0731398060015636,
+  "output": "'SparseHalfSuite.ForestArithmetic.UnaryOp.enclose_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.BinaryOp.enclose_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.Expr.enclose_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.Expr.checkUpper_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.Expr.checkStrictUpper_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

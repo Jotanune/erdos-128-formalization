@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelCubeMarginals",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.986197000020184,
+  "source": "c61437e94f62012230827a0977cb79f1048470c32f1db44fc5e9b6a8c5a84fd8",
+  "olean": "07eb03efc5cabfde038bc8aa45904a73b142b590b6f0a65ca419bba6e00bf7d5",
+  "output": "'SparseHalfSuite.Graphon.narrow_bit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.marginals_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.cube_marginals' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

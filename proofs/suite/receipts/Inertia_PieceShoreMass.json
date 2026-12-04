@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_PieceShoreMass",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.853042999980971,
+  "source": "90b93e51a60f1e3401871c67303426e870cba45d4d34acf92ab701e8b7dad429",
+  "olean": "a2dfec3a0c121c3322309fa0e08a53172623fd0e410f47d58770c50ac52f85d4",
+  "output": "'SparseHalfSuite.PetersenPieces.shore_moment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.shore_ratio_guards' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

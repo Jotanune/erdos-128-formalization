@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "18c5499b3415e10b8d844e2216bba10ed8a6bd631086bde10d84f00d83fa4bde",
+  "olean": "b8a33a4d86d4a64ca4a3ddc34f856cf899e0afcbcfdcac6d661488695cd4988c",
+  "threads": 1,
+  "seconds": 1.5613052600019728,
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.reverse_flags' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.slot_points' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.oriented_slot' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.position_range' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n"
+}

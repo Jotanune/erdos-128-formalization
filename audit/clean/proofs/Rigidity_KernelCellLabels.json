@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "6711ac01a4ee2b9673592892e63b8d31a4e2a13967039a094d1317bfd5a9adda",
+  "olean": "ec4a7257bcf5f9054c683e5098378226a964b32d7d2cf3e23a196a03f547bbb5",
+  "threads": 1,
+  "seconds": 8.908709180999722,
+  "output": "'SparseHalfSuite.Graphon.code_rule' depends on axioms: [propext]\n'SparseHalfSuite.Graphon.cell_preimages' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.measurable_cellMap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.cell_domination' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

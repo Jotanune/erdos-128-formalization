@@ -1,0 +1,14 @@
+{
+  "module": "Main_DensityWindowComplete",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.338016699999571,
+  "source": "872715b2df8e07a7b487b8901314c668dececbb2f37e56ef1e2d23a1443ad7c2",
+  "olean": "2a4cab54e655273759eb1dd40cdccb517932afd4b139951e5bf1bdef161457af",
+  "local_import_sha256": {
+    "Main_DensityFusionCutDilution": "fd36d89493a6c3710ade644497041eb476f07bcefd403bc727da3ed3b1b93ac2",
+    "Main_DensityPurchasesWindow": "76721d79e76fd3b78097c75f99f5187a04917040468fdbc183823354ea2a753a"
+  },
+  "output": "'SparseHalfSuite.DensityWindow.density_thirteen_fiftieths' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.density_seven_twenty_fifths' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_Hyperplane",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 5.416086499986704,
+  "source": "f8485828ba2905cb5a0f3aa7f491f3e242b4751bfe0c4b01dc7ef2109893b80a",
+  "olean": "35e5542ce71bd3975ebbe8c99320fa270f03137f86bc0adb199c7106b0227571",
+  "output": "'SparseHalfSuite.SignLaw.pair_linear' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.SignLaw.weights_total' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.SignLaw.angular_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.SignLaw.additive_window' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

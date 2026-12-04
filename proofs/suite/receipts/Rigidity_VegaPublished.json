@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_VegaPublished",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.554393300029915,
+  "source": "2acb51b8d48e50ae2e00b9adae21b620d71ba5aace226e25f6f11a8518b5110e",
+  "olean": "a47e0fca4796a10ca5147664b702b60cec8ec1c15bf30fdfa4ae901a1a56f2ea",
+  "output": "'SparseHalfSuite.Graphon.Vega.clone_core' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Vega.published_core_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Vega.published_vega' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,13 @@
+{
+  "module": "Main_ForestDirectCorRequested",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.68759740004316,
+  "source": "fb97cf4c6324dbf78a24ea6d99e117cddfa7262419ad5b17f257c204e383013c",
+  "olean": "e7b1f6f2693d24cd9b164b0969b316623ef1c7ed62714233d16e7ad34f8e8f8a",
+  "local_import_sha256": {
+    "Main_ForestFrozenTable": "ad02341fca6497546e28fe7a2ab2bf789164995e99598c7bc7acdfdb543d710a"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.defer_side_agrees' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.defer_piece_agrees' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.deferred_cell_agrees' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.deferred_grid_agrees' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.deferred_table_agrees' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

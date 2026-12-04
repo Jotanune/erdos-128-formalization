@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_OccurrenceGraphon",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.607644599978812,
+  "source": "aea4adefba09f9001bf349b27cda1d22fff0053fe310334d55300c69ff5ef569",
+  "olean": "7ce7dcf9d25092a91f633f5bdf424d3e474e4f92f3862c622faba940160e8561",
+  "output": "'SparseHalfSuite.Graphon.BinaryStep.third_cost' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.Graphon.positive_surplus_cost' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

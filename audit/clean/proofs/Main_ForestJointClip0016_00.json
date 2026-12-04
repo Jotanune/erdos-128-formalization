@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "c58ac770ece59713657d918e470364dd7a323efd76b2f09ec7c5de0f6184bc0c",
+  "olean": "8be397a31d52b2f6af4110e1f9ba401071a6540dbc6ab6e98b407c9cc6faefda",
+  "threads": 1,
+  "seconds": 10.944822344001295,
+  "output": "'SparseHalfSuite.JointClip0016_00.verified' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

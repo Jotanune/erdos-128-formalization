@@ -1,0 +1,160 @@
+{
+  "native_manifest_sha256": "f734608e4877c69c8881cebe81e269cf57b44e07d664fdfbc854be5048be6af7",
+  "modules": [
+    {
+      "module": "BenchPlain",
+      "receipt": "native-six-plain.json",
+      "receipt_sha256": "067ed763efea573e38d150f2028841e249de4122757b119f7f64c577c493898a",
+      "statement": "SparseHalfSuite.NativeBenchPlain.checked",
+      "source_sha256": "80ac244d7561f1b636a30cbaef651396b5db8a5bb0e6907b0a7bb7b20e6212d3",
+      "olean_sha256": "316602cfd9f350c0dfd2bb58fd3368ba720ebd3195bc6f163547beabc79aa99f",
+      "wall_s": 51.3617588999914,
+      "events": [
+        34801,
+        34828,
+        34832,
+        34852,
+        34853,
+        34857
+      ],
+      "workloads": {
+        "34801": [
+          36,
+          4
+        ],
+        "34828": [
+          36,
+          4
+        ],
+        "34832": [
+          29,
+          12
+        ],
+        "34852": [
+          28,
+          64
+        ],
+        "34853": [
+          36,
+          4
+        ],
+        "34857": [
+          29,
+          12
+        ]
+      }
+    },
+    {
+      "module": "JointNativePlain0260x020n006",
+      "receipt": "JointNativePlain0260x020n006.receipt.json",
+      "receipt_sha256": "2b722148979c008d569db9d56210ef153c70f4b6b7d8100e7d1eba4c9825f340",
+      "statement": "SparseHalfSuite.JointNativePlain0260x020n006.certified",
+      "source_sha256": "c3fb603e7d9ab198e04246c0f0785cf7bbf2e748610805913d8f6cc76f7e3686",
+      "olean_sha256": "e7a8dd1e5da6841468342e21e8f57cdac16b80bbcd0216ef7bd234f73238aadd",
+      "wall_s": 40.73463040002389,
+      "events": [
+        162881,
+        162919,
+        162921,
+        162923,
+        162926,
+        162927
+      ],
+      "workloads": {
+        "162881": [
+          24,
+          4
+        ],
+        "162919": [
+          24,
+          4
+        ],
+        "162921": [
+          24,
+          12
+        ],
+        "162923": [
+          24,
+          32
+        ],
+        "162926": [
+          26,
+          4
+        ],
+        "162927": [
+          26,
+          4
+        ]
+      }
+    },
+    {
+      "module": "JointNativePlain0260x026n006",
+      "receipt": "JointNativePlain0260x026n006.receipt.json",
+      "receipt_sha256": "7d61e7ce1f400d7fd2e31f464ad2cd94d0bb3e404cf58e1d4e5b4a3009018440",
+      "statement": "SparseHalfSuite.JointNativePlain0260x026n006.certified",
+      "source_sha256": "65ec8ef79f04f2a64f49b72245a5eae65d213b307d9f9118c79dd37674113384",
+      "olean_sha256": "40cc8a9f4b8c17cdef605ae9c0e3535c6b0284abd93d82fca9561dc6b953b219",
+      "wall_s": 40.8797439999762,
+      "events": [
+        162929,
+        162936,
+        162937,
+        162943,
+        163048,
+        163050
+      ],
+      "workloads": {
+        "162929": [
+          20,
+          32
+        ],
+        "162936": [
+          26,
+          4
+        ],
+        "162937": [
+          26,
+          4
+        ],
+        "162943": [
+          27,
+          12
+        ],
+        "163048": [
+          20,
+          32
+        ],
+        "163050": [
+          20,
+          32
+        ]
+      }
+    }
+  ],
+  "leaf_count": 18,
+  "events": [
+    34801,
+    34828,
+    34832,
+    34852,
+    34853,
+    34857,
+    162881,
+    162919,
+    162921,
+    162923,
+    162926,
+    162927,
+    162929,
+    162936,
+    162937,
+    162943,
+    163048,
+    163050
+  ],
+  "logical_bridge": [
+    "priced_table_eq",
+    "shared_table_rows"
+  ],
+  "note": "Each event is counted once; these IDs must additionally be unioned with other mechanisms' IDs."
+}

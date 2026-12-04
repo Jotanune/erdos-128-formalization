@@ -1,0 +1,21 @@
+{
+  "joint_leaves": 20433,
+  "dual_rows": 40866,
+  "coefficient_entries": 204330,
+  "ceilings": 40866,
+  "price_modes": {
+    "centered": 786,
+    "centered-fast": 14367,
+    "upper-cut": 5103,
+    "varying-cut": 177
+  },
+  "assignment_sha256": "fb89e5b9f28f5790765050a547cdddccdd5b56c75bee2c6a44f0b6a190099bf3",
+  "forest_sha256": "abec25edf3581f4887f3098cde36fd16aee854d9eb3c649bb99bd7d935f1d15f",
+  "verifier_source_sha256": {
+    "duales_polinomicos.py": "807b5ce4b216357c21a2d41f20a81e8b72d9469acc1802b47f9acb598e527837",
+    "intervalos_centrados.py": "4b608591ff50212bb7ed8b780e5c6e8ff25a63bbd895288d6c8bb0004d06ec6c",
+    "verificar_momentos_conjuntos.py": "947aee7c701afdc39baf915bf5ca74ba76182ab74dd677df2a4d723167896de2",
+    "momentos_conjuntos.py": "c7d453f0244af490cf5f0ae9e91d5fe3bda20fc0ec3708ca7bb9c6e994f3a9f8"
+  },
+  "scope": "Coefficient decoding, signs, ceilings and recorded endpoint flags. These checks do not replay the degree-polynomial inequalities."
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_RandomCuts",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.493616099993233,
+  "source": "35460ad8f046160ac823cb6d0db21e8ae00a507a03cb8f4831b819da94971baf",
+  "olean": "9abb594da1b5d9980c1f6910b9bebc6cb5a327d55bddac35b5a586b0c9bf3722",
+  "output": "'SparseHalfSuite.Cuts.random_cut_conversion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.capped_skew' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyHybridWalk",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.25923700002022,
+  "source": "fc18629437cff11cf9bfa8a7e7caa8b24e66d27a7a31275d89bb53503ca92226",
+  "olean": "d2e0e304e7da25b5e089e3db8c1d0e33ec3a0fcf8ec6bc7ec73028185c513d47",
+  "output": "'SparseHalfSuite.ReplayBounds.starting_path' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.hybrid_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

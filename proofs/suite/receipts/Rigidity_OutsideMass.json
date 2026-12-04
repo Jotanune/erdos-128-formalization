@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_OutsideMass",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.336779699951876,
+  "source": "b6e73789ee5966b7d8d8221474390670602150973132c7c65544f1ebf4eca4d1",
+  "olean": "1d21d381718d412d2632de0e426df52e6a58deb59e93af48241b31481ef249d9",
+  "output": "'SparseHalfSuite.Graphon.PatternTriangle.outside_row' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.PatternTriangle.outer_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

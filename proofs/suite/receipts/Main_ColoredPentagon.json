@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredPentagon",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.818281100015156,
+  "source": "fa6a1cab51c67974c3a66d03d1583ca4073fc718044c371476d99b4b998d7269",
+  "olean": "1436779a536bb4c8864619528034c2651466a39474fdb96555b373b718237dfa",
+  "output": "'SparseHalfSuite.ColoredCuts.pentagon_trace' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.heavy_has_no_pentagon' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

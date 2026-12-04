@@ -1,0 +1,160 @@
+\pdfoutput=1
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,graphicx,booktabs,longtable,url}
+\urlstyle{same}
+\setlength{\emergencystretch}{1.2em}
+\allowdisplaybreaks
+\raggedbottom
+\newcommand{\bet}{\beta(G,w)}
+\newcommand{\sdp}{q_{\mathrm{SDP}}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\clip}{\operatorname{clip}}
+\newcommand{\mass}{\mathop{\rm mass}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\title[Spectral bisections]{Exact Spectral Bisection and Sparse Halves in Central Cayley Graphs}
+\author{Javier N\'u\~nez Gallego-Albertos}
+% \address{}
+% \email{}
+\date{}
+\subjclass[2020]{05C35, 05C50, 90C22, 68V20}
+\keywords{Cayley graph, bisection, monomial representation}
+\setlength{\textwidth}{28pc}\setlength{\textheight}{43pc}\linespread{1.08}\calclayout
+\setlength{\emergencystretch}{2.2em}
+\begin{document}
+\begin{abstract}For a central Cayley graph of a finite group of exponent dividing four, the least adjacency eigenvalue determines the minimum weight induced by half of the uniform vertex mass. For positive degree, a monomial model of a least representation supplies a sign function which attains the Rayleigh bound and gives two complementary optimal bisections. For central Cayley graphs of arbitrary finite two-groups this equality holds precisely when the least eigenvalue is rational. At exponent eight the first irrational case admits an explicit four-frequency rounding. We describe its exact loss, the transfer to weighted fibres of a homomorphism, and the obstruction to extending spectral equality to all vertex-transitive graphs.\end{abstract}
+\maketitle
+\section{Bisections at the spectral bound}
+Let $G=(V,E)$ be finite and simple. For normalized weights $w$ a physical half is a vector $0\le f\le w$ with $\sum f_i=1/2$. Write $\beta(G,w)$ for the minimum of $E(f)=\sum_{ij\in E} f_i f_j$ and $P_0=E(w)=\rho/2$. The question of Erdős asks for a half with $E(f)\le1/50$ in a triangle-free graph. The next formula concerns a class on which no search for the half is necessary.
+\begin{theorem}\label{c:four}
+Let $\Gamma$ be a finite group of exponent dividing four. Let $S=S^{-1}$ be a union of conjugacy classes, disjoint from the identity. Give $H=\operatorname{Cay}(\Gamma,S)$ uniform weights, write $n=|\Gamma|$, $d=|S|$, and let $\lambda$ be its least adjacency eigenvalue. Then
+\begin{equation}\label{c:identity}\beta(H,\mathbf1/n)=\frac{d+\lambda}{8n}.\end{equation}
+For $d>0$ the two shores of one bisection attain the minimum. In particular every triangle-free graph of this form satisfies $\beta\le15/752$.
+\end{theorem}
+Centrality always refers to the set $S$, so that right convolution by its indicator is a central element of the group algebra. Connectivity is unnecessary. The numerical conclusion uses the published bound on the signless Laplacian \cite{BCLNV}. The construction and the identity hold in the presence of triangles as well. A statement about physical halves needs both inequalities in \eqref{c:identity}: the spectral lower bound alone cannot provide an upper bound on the cost of a rounding.
+The certificate searches and preparation of verification code and text used computational and AI-assisted tools. Finite checks are identified separately from the analytic arguments.
+% Personal declaration for the author to confirm before inclusion in the published text.
+% I independently reviewed and verified all mathematical statements, formal proofs and rational certificates in this paper.
+\section{A variational criterion for regular graphs}
+Fix a nonempty $d$-regular graph of positive degree, and write $A$ for its ordinary adjacency matrix. The trace is zero and $d$ occurs, so $\lambda<0$. A half with uniform capacities corresponds exactly to $y=2nf-\mathbf1$ in the intersection of the cube $[-1,1]^n$ and the zero-sum hyperplane. Its energy is
+\begin{equation}\label{c:rayleigh}
+ E(f)=\frac{d}{8n}+\frac{y^\top A y}{8n^2}
+ \ \ge\ \frac{d}{8n}+\frac{\lambda\|y\|^2}{8n^2}
+ \ \ge\ \frac{d+\lambda}{8n}.
+\end{equation}
+\begin{lemma}\label{c:sign}
+Equality occurs exactly when the least eigenspace contains a sign vector. Such a vector is balanced, and its negative gives a second optimal half.
+\end{lemma}
+\begin{proof}
+Both inequalities must be equalities. The first requires $Ay=\lambda y$, the second requires $\sum_i y_i^2=n$, because $\lambda<0$. In the cube this forces $y_i=\pm1$ at every site. Conversely $A\mathbf1=d\mathbf1$ and symmetry give $\mathbf1^\top y=0$ for any least mode. A sign in that eigenspace therefore gives two admissible corners. Compactness supplies a minimizing $f$, so failure of the sign condition makes the lower bound strict.
+\end{proof}
+At an individual coordinate the eigenvalue of a sign eigenvector is an integer: $(Az)_i/z_i$ counts neighbors agreeing with $z_i$ minus neighbors disagreeing with it. In fact every vertex must have $(d+\lambda)/2$ neighbors on its own side. This equitable local condition explains why simply balancing a cut of small Rayleigh quotient need not give equality.
+\section{Monomial coordinates in a two-group}
+We give the two-group case of the classical monomiality argument \cite[Section 8.5]{Serre}.
+\begin{lemma}\label{c:mono}
+Every complex irreducible representation of a finite two-group is induced from a linear character of a subgroup. For exponent $m$, each group element in the resulting coset basis is a monomial matrix with entries in $\mu_m$ at its nonzero positions.
+\end{lemma}
+\begin{proof}
+Induct on the order. A nontrivial kernel permits passage to the quotient. The inverse images of the inducing subgroup and its character give the desired induction upstairs, since the coset spaces agree. An abelian group has only linear irreducibles. We may thus assume that the given representation $\pi$ is faithful and the group nonabelian.
+Let $Z$ be the center. The nontrivial two-group $\Gamma/Z$ has nontrivial center by its class equation. Choose a nonidentity central coset $xZ$. The group $K_0=\langle Z,x\rangle$ is abelian and normal, while $x$ is not central. Restriction to $K_0$ splits into simultaneous character spaces, for the representation can be made unitary by averaging. Their permutation under $\Gamma$ is transitive, since the sum over an orbit is invariant. There is more than one such space: otherwise $\pi(x)$ would be scalar and faithfulness would make $x$ central.
+The stabilizer $L$ of one space $U$ is proper and acts irreducibly on $U$. Indeed, the translates of a proper nonzero invariant subspace of $U$ would have proper direct sum in the translates of $U$. The latter translate spaces realize $\pi=\operatorname{Ind}_L^\Gamma U$. Apply induction inside $L$ and use transitivity of induction. If $\theta$ is the resulting linear character on $K$, write $gt=t'k$ for coset representatives. Then $\pi(g)e_t=\theta(k)e_{t'}$, and $k^m=1$ implies $\theta(k)^m=1$.
+\end{proof}
+\section{A sign without a balance correction}
+\begin{proof}[Proof of Theorem~\ref{c:four}]
+If $d=0$ every half is free. Otherwise Cauchy's theorem makes $\Gamma$ a two-group. In the regular representation, central convolution acts by the scalar $\lambda_\pi$ on each irreducible block by Schur's lemma. Each irreducible occurs in the regular representation, and inverse closure makes the scalars real. Choose a block for the least scalar. In the basis of Lemma~\ref{c:mono} fix a column $e$ and set $F(g)=\mathbf1^\top\pi(g)e$. Summing the column is important: an individual matrix entry may vanish, whereas the column always has exactly one nonzero entry.
+\[
+ \sum_{s\in S}F(gs)=\mathbf1^\top\pi(g)
+ \left(\sum_{s\in S}\pi(s)\right)e=\lambda F(g).
+\]
+All values of $F$ lie in $\{1,i,-1,-i\}$. Thus $z=\Re F+\Im F$ is a sign, and reality of $\lambda$ gives $Az=\lambda z$. Apply Lemma~\ref{c:sign}. Finally the ordinary signless Laplacian of the regular graph is $dI+A$. In the triangle-free case its least eigenvalue is at most $15n/94$ by \cite{BCLNV}. Division by $8n$ proves the final assertion.
+\end{proof}
+\section{The rationality criterion}
+\begin{theorem}\label{c:galois}
+With any finite two-group and a nonempty central inverse-closed connection set, equality in \eqref{c:identity} is equivalent to rationality of the least eigenvalue.
+\end{theorem}
+\begin{proof}
+A sign eigenvector forces integrality by the coordinate calculation. Conversely let $m$ denote the exponent and choose $F$ as before, now taking values in $\mu_m$. For every odd $j$, the map $\zeta_m\mapsto\zeta_m^j$ gives a field automorphism. Applying it to the linear eigenvalue equation shows that $F^j$ has eigenvalue $\sigma_j(\lambda)$. When $\lambda$ is rational all these eigenvalues coincide. Choose a sign $B$ on $\mu_m$ taking opposite values at opposite phases. Its discrete Fourier expansion contains only odd frequencies, since translating by $m/2$ negates $B$. Therefore $B(F)$ is a sign in the least eigenspace. Lemma~\ref{c:sign} completes the proof.
+\end{proof}
+The test concerns just one eigenvalue. For example $C_8$ has irrational eigenvalues, but its least eigenvalue is $-2$ and the alternating bisection has zero cost. Conversely no choice of basis or multiplicity can give equality when the least eigenvalue is irrational. A different question then becomes meaningful: how much does a bisection obtained from these same phases cost?
+\section{Eight phases and their Fourier weights}
+\begin{theorem}\label{c:octave}
+Suppose the exponent divides eight and $\lambda$ is irrational. Write $\lambda=a-b\sqrt2$ with $a,b\in\mathbb Z$, $b>0$. There is a bisection whose two shores each have cost $(d+a-b)/(8n)$.
+\end{theorem}
+\begin{proof}
+The least eigenvalue belongs to the real subfield of $\mathbb Q(\zeta_8)$ by the column equation, and it is an algebraic integer by the characteristic polynomial. Its conjugate $a+b\sqrt2$ is another eigenvalue, so the smaller root has $b>0$. Choose the column belonging to the identity coset: for $g=tk$ one has $F(g)=\theta(k)$. Uniform $g$ thus gives a uniform phase on $\operatorname{im}\theta$. If the image were contained in $\mu_4$ our earlier construction would give a least sign and force integrality. Hence all eight phases occur equally often.
+Give four consecutive phases sign $+1$ and the other four sign $-1$. The odd Fourier coefficients satisfy $|c_j|=1/(4|\sin(\pi j/8)|)$ by summing a geometric progression. Equal phase frequencies imply orthogonality of their characters on the graph. The modes $1,7$ carry weight $(2+\sqrt2)/4$ on $\lambda$, while modes $3,5$ carry weight $(2-\sqrt2)/4$ on its conjugate. Consequently the sign's Rayleigh quotient is
+\[
+  \frac{2+\sqrt2}{4}(a-b\sqrt2)+
+  \frac{2-\sqrt2}{4}(a+b\sqrt2)=a-b .
+\]
+Its mean is zero, so substitution into \eqref{c:rayleigh} gives the assertion.
+\end{proof}
+\begin{figure}[htbp]\centering\includegraphics[width=.94\linewidth]{figures/construction.pdf}\caption{Four consecutive positive phases on the octagon. The two odd frequency pairs lie in conjugate eigenspaces.}\label{fig:construction}\end{figure}
+For the Wagner graph take $\Gamma=\mathbb Z/8$ and $S=\{1,-1,4\}$. The eigenvalues are $2\cos(\pi j/4)+(-1)^j$, with minimum $-1-\sqrt2$. The theorem gives a shore of cost $1/64$. To see its optimality, move any two partially occupied sites in opposite directions until one saturates: the quadratic coefficient is $-A_{ij}\le0$, so at least one endpoint is as cheap. A minimizing half can thus be chosen as four vertices. Four independent vertices of the underlying cycle would form a parity class, but each such class contains antipodal edges in Wagner. One edge is necessary and the construction attains it.
+\section{Pullback to nonuniform capacities}
+\begin{prop}\label{c:fibres}
+Let $\phi:G\to H$ be a graph homomorphism to a triangle-free host covered by Theorem~\ref{c:galois} with rational least eigenvalue. If the fibre masses $m$ satisfy $\|m-\mathbf1/n\|_1\le1/4700$, then $\beta(G,w)\le1/50$.
+\end{prop}
+\begin{proof}
+A feasible half in capacities $p$ may be clipped to capacities $p'$ and refilled. The volume lost is at most $\sum(p_i-p_i')_+=\|p-p'\|_1/2$. Clipping cannot increase cost, and during refilling the field at any site is at most $1/2$ since total occupancy never exceeds the half quota. This costs at most $\|p-p'\|_1/4$. Apply this to a uniform optimal shore of $H$. Its new cost is bounded by $15/752+1/18800=1/50$.
+If $F_i$ is the occupancy on the host, use $f_v=w_v F_i/m_i$ on each positive fibre $i$ and zero otherwise. The total is $1/2$ and $f_v\le w_v$. For each host edge $ij$, the mass of pairs that are actually edges upstairs is at most $F_iF_j$. Summing over the host edges proves the assertion, including empty fibres.
+\end{proof}
+The pentagon shows one limitation of searching for a flat least mode. Its odd order prevents any binary balanced sign, although a physical half can occupy a fractional vertex. For the uniform Petersen graph the regular spectral expression is $1/80$, whereas the physical minimum is $1/50$. Transitivity by itself thus gives insufficient control over the coordinates of a least eigenvector. The central representation argument supplies precisely this missing coordinate condition.
+
+\section{Worked extremal and nonextremal modes}
+The existence proof can be read as a certificate of a bisection. Given a proposed sign $z$, two arrays suffice: the list of vertices on the positive shore and the list of signed neighbor counts. The latter is checked row by row. One must still certify that the common signed eigenvalue is the least one in order to claim optimality. For a central convolution the complete list of scalars can be obtained from characters without expanding the full adjacency matrix. Taking the trace in a block of dimension $d_\pi$ gives
+\[
+  \lambda_\pi=\frac1{d_\pi}\sum_{s\in S}\chi_\pi(s).
+\]
+In particular the degree of the representation in this denominator is unrelated to the graph degree. In the regular representation the scalar occurs with multiplicity at least $d_\pi^2$; coincident scalars on inequivalent blocks add their multiplicities. Only one least block is needed for the bisection. In its monomial basis the construction has the following concrete form. Choose one representative $t$ per left coset of the inducing subgroup $K$, write $g=tk$ uniquely, and label vertex $g$ by $\theta(k)$. This labels every vertex once. If $|K|$ is large, the fibre over each value of the character consists of entire cosets of $\ker\theta$ in each copy of $K$. Balance is a property of the global sign and requires no equality between the numbers of incident edges in two such fibres.
+\subsection{A quaternionic presentation}
+Take the group $Q_8$ and $S=\{-1\}$. The graph consists of the four pairs $\{g,-g\}$. Every linear character sends $-1$ to $1$, since $-1$ is a commutator. Thus a search restricted to linear characters of this presentation would see only the positive adjacency eigenvalue. The faithful two-dimensional representation takes
+\[
+ \pi(i)=\begin{pmatrix}i&0\\0&-i\end{pmatrix},
+ \qquad
+ \pi(j)=\begin{pmatrix}0&1\\-1&0\end{pmatrix}.
+\]
+The squares of both matrices are $-I$, and conjugation by $\pi(j)$ inverts $\pi(i)$, giving the defining relations. With $e$ the first coordinate vector, $F(-g)=-F(g)$ and hence $z(-g)=-z(g)$. Each edge changes sign. Both shores have zero energy, in agreement with $d+\lambda=0$. The role of the nonlinear representation is a feature of this group presentation; as an unlabelled graph the example is simply a matching.
+\subsection{Characters of the folded cube}
+A uniform model of Clebsch is the Cayley graph on $\mathbb F_2^4$ with the four coordinate vectors and their sum as generators. The character of a binary vector $u$ is $(-1)^{u\cdot x}$. For a vector of Hamming weight $j$ its scalar is $4-2j+(-1)^j$. The minimum is $-3$, reached for $j=3,4$. A least character cuts the graph into eight positive and eight negative sites. Each site has exactly one neighbor of its own sign since $(5-3)/2=1$. The positive shore consequently contains four edges, and its energy is $4/16^2=1/64$. The Rayleigh inequality shows that allowing partial occupancies cannot reduce this value.
+\subsection{The cost of a phase window}
+For an octagonal phase let $\zeta=\exp(2\pi i/8)$. Writing $B_k=1$ for $0\le k<4$ and $B_k=-1$ otherwise, the odd coefficient is
+\[
+ \widehat B(j)=\frac14\sum_{k=0}^3\zeta^{-jk}
+ =\frac{1-\zeta^{-4j}}{4(1-\zeta^{-j})}.
+\]
+Its even coefficients vanish. Translating the window multiplies each coefficient by a unit scalar, so none of the eight choices of starting phase changes the Rayleigh quotient. This invariance is particularly convenient if a phase labelling is determined only up to the inducing transversal. The two spectral components contribute as follows:
+\[
+ \begin{array}{c|c|c}
+ j & |\widehat B(j)|^2+|\widehat B(8-j)|^2 & \sigma_j(\lambda)\\ \hline
+ 1 &(2+\sqrt 2)/4 & a-b\sqrt2\\
+ 3 &(2-\sqrt 2)/4 & a+b\sqrt2
+ \end{array}
+\]
+The excess over the spectral lower bound is $b(\sqrt2-1)/(8n)$. It is a loss in the particular rounding construction. Optimality of that rounded sign requires a separate discrete argument, as in Wagner. For the absolute sparse-half threshold the sufficient inequality is $d+a-b\le4n/25$. The signless spectral estimate controls $d+a-b\sqrt2$ instead; if $b$ varies with the order it does not by itself control the rounding loss. This distinction already appears for the two connection sets on the same cyclic group of order eight.
+It is useful to spell out the separation from Petersen once more numerically, in terms of local fields. Uniform Petersen is cubic of order ten and $\lambda=-2$. Equality would require $(d+\lambda)/2=1/2$ same-sign neighbors per site. This is impossible even before one inspects the full eigenspace. The actual optimal shore induces two edges on five sites and costs $2/100$. This example has rational minimum, so dropping the two-group central Cayley hypothesis from the sufficiency direction of Theorem~\ref{c:galois} would give a false statement.
+
+\appendix\section{Checking an explicit shore}
+Suppose a connection table is given as a multiplication table and a list $S$. To verify a proposed optimal bisection one may proceed entirely with integer arithmetic once a lower spectral certificate is available. Given signs $z_g$, form the unsigned same-shore counts
+\[
+  h_g=\#\{s\in S:z_{gs}=z_g\}.
+\]
+If all $h_g=h$, then $Az=(2h-d)z$. Provided $2h-d<d$, summing the equation gives balance automatically; alternatively it can be checked by counting signs. To identify a least mode it suffices to check positive semidefiniteness of $A-(2h-d)I$. For an integer candidate this can be done by symmetric elimination: a positive diagonal pivot contributes an outer product and a Schur complement, a zero diagonal requires a zero row in a positive semidefinite matrix, and a negative pivot rejects the certificate. If the test succeeds then the positive shore has $nh/4$ edges. Dividing by $n^2$ gives $h/(4n)$, in agreement with \eqref{c:identity}. The two checks have different purposes: an equitable sign at a higher eigenvalue passes the neighbor-count check alone.
+The eight-phase construction calls for a different check. Here $h_g$ need not be constant. Confirm first that there are four positive sites per eight phases, counting multiplicities, and that the phases occur equally often. Sum the products of the signs over the ordered pairs $(g,gs)$, divide by $n$ and compare with $a-b$. This check establishes the stated bill of both shores; it never uses an equality condition in Rayleigh's inequality. For an even order, any proposed improvement over these shores can be taken to be a full subset, by the partial-coordinate exchange argument. The extra optimality argument for Wagner exploits exactly this finite alternative.
+
+\subsection*{Formal verification}
+Lean proves the bisection criterion for regular graphs. In the regular representation, central convolution preserves an irreducible subspace of its least eigenspace. Induction on the order of the group gives a monomial basis on the cosets of a character stabilizer. The resulting column gives a least sign in exponent dividing four. For a general two-group the proof constructs the odd automorphisms of the field generated by a primitive root of unity, by transport of integer polynomial relations. Odd Fourier inversion then gives the sign for every rational least eigenvalue. In exponent eight the conjugate column modes determine the quadratic coefficients and the stabilizer gives equal phase frequencies, yielding the stated cost of each shore. The quaternionic matching, Wagner, Clebsch and Petersen have separate proofs of their physical optima. The bound on the ordinary signless Laplacian enters only in the numerical corollary.
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

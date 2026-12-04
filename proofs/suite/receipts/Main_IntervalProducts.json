@@ -1,0 +1,10 @@
+{
+  "module": "Main_IntervalProducts",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.046765199978836,
+  "source": "5e0309c9ef35b2d4362fb309b7959a29a4fefd886b36c9887328ff5ec8a23cd3",
+  "olean": "f8461bea14bcdcbc225a213c030d0d0bf3a12e74d6e1dea96f7d9fa202c02315",
+  "output": "'SparseHalfSuite.ReplayBounds.affine_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.product' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.reciprocal_order' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

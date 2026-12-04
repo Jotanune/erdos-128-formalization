@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredFlagPositions",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 16.314508399984334,
+  "source": "e18fff99120642133de6eec408b2df0ddbdad62cab388193267917d5caa690e5",
+  "olean": "1a57a914a53ecdbf82836739c9081c0814820da458c17acfc90a1a2231432ef4",
+  "local_import_sha256": {
+    "Main_ColoredRootedGramPrice": "6084e5ec2e8c1a1e1d5cc4f9ec98ea9f4bc82863e4ca382359ac182234c504d7"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.position_of_flags' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.owner_from_tail' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.position_on_draw' depends on axioms: [propext, Quot.sound]\n"
+}

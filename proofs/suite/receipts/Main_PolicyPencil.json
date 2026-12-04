@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyPencil",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.626557599985972,
+  "source": "34d6ef5754f14d899a82d3212ad36f91af0faded1a000973a214572b79cc983c",
+  "olean": "e732257b86ab06928ba2be3b65c4fa2fba3cc3d43d43fbbddaceb5a5d21b897e",
+  "output": "'SparseHalfSuite.ReplayBounds.anchored_values' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.anchored_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.anchored_spans' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.anchored_image' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.coordinates_stiffness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.coordinates_metric' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.shifted_pencil' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

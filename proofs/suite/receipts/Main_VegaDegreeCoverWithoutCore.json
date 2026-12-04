@@ -1,0 +1,14 @@
+{
+  "module": "Main_VegaDegreeCoverWithoutCore",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 18.141206400003284,
+  "source": "d70770d74f85515908a3e1afc09abe069f1feea911cb2a7e528237a6cf94727e",
+  "olean": "4c021a82c6f8706dd0f53f1c47836c9e94522b2feeeafc8754c9d3070594e23d",
+  "local_import_sha256": {
+    "Main_VegaDegreeCutsInteger": "c8d1a30f8a440c13b5e807a4a94dac41199478b9fb81ee0ca550848db905ee04",
+    "Main_VegaDegreeDomainWithoutCore": "bb755c0768bee1ce1cd8117b108194c7f269ca934513dc578a7b48bdd812dc74"
+  },
+  "output": "'_private.Main_VegaDegreeCoverWithoutCore.0.SparseHalfSuite.VegaDegree.WithoutCore.face1' depends on axioms: [propext]\n'_private.Main_VegaDegreeCoverWithoutCore.0.SparseHalfSuite.VegaDegree.WithoutCore.face2' depends on axioms: [propext]\n'_private.Main_VegaDegreeCoverWithoutCore.0.SparseHalfSuite.VegaDegree.WithoutCore.terminal' depends on axioms: [propext]\n'SparseHalfSuite.VegaDegree.WithoutCore.all_degree_weights' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

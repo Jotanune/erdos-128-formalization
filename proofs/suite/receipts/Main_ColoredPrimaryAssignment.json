@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredPrimaryAssignment",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.968751300009899,
+  "source": "03247fb935de798ae123a45e82977b84f0c1ab363008f0d90da507df329e1d1a",
+  "olean": "505dfddd0951c934fcbe53dbea7211bbdb1b4ca34c9bbbbc78c3597daee583a3",
+  "local_import_sha256": {
+    "Main_ColoredPrimaryOwners": "bccb698d887d3a1fae3317c91d15491d2c8b123721bc6b0313129f469ffd366d"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.base_flag_cap' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.base_owns' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.geo_owns' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.ordinary_owns' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n"
+}

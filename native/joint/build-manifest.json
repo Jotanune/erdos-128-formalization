@@ -1,0 +1,240 @@
+{
+  "lean": "4.21.0",
+  "lean_binary_sha256": "cbf5fd536e142ef1beaccf33f788fd8a7f3f29fb214e75c11319a8d8677b4b2b",
+  "lean_runtime_sha256": "355e47c672a8e871c0fb3b7d997a2f83fe883313efe7fc2b4e65664543db3d7b",
+  "headers": {
+    "distribution": "https://github.com/leanprover/lean4/releases/download/v4.21.0/lean-4.21.0-linux.zip",
+    "bytes": "4650742-4679000/600043098",
+    "range_sha256": "cdf99cd6fa80ffb91c16016ebdfed2699d4e2df0ac8ac42b8f6abc75e0674426",
+    "index_tail_sha256": "4a132ab1243c9b9bc6de6650a22c99ba9a7d310df2ee2f854f3b3c23a28761ad",
+    "headers_sha256": {
+      "lean.h": "abdcc8c3ec8d846c7db741acb5876419d896673dd379d5aebc558084de169a46",
+      "config.h": "9db920de13a0936da07bf8c32cb5103774323a6570b63adcfd4d0aa4d99436c9",
+      "lean_libuv.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "version.h": "33a041c967e5b8414f81ada7e34c6408968e9e67866344867a59a4ab908732f2",
+      "lean_gmp.h": "f4dd6a073992fa8b9d776e9ff44b70133afdfd68f72823b19d1bfe63b247939d",
+      "mimalloc.h": "55c84879fd326e866ba8e61e245343d3b09bf3c9defcced1a6667b5beb51ab97"
+    }
+  },
+  "mathlib": "308445d7985027f538e281e18df29ca16ede2ba3",
+  "batteries": "8d2067bf518731a70a255d4a61b5c103922c772e",
+  "lake_manifest_sha256": "d4499bd09ec3c1c54f3083dee37838c93e64b82cba1283899c57204f9676e659",
+  "checked_objects": {
+    "Batteries.Data.Nat.Gcd": {
+      "source_sha256": "7755358e4367cc929436f0c6b748c026d89c2a31bf11cd5463fcc6f76fc25794",
+      "object_sha256": "a8f6e0b9aed0edea0fba9ff87c6f415d4aed80b29c8d9b5c4e30d779f94fdc00",
+      "official_archive": "fb112b9089b150d6.ltar",
+      "archive_sha256": "4c1e83333a4b1e3d1a55aa42b9fdaa078fdf61aa28177d5fe860bedaa8ea2cdf",
+      "cached_generated_C_sha256": "7272fe778a318526e235af14a4428b2120d9719836e6d72a752bb4a735ff6eda"
+    },
+    "Batteries.Data.Rat.Basic": {
+      "source_sha256": "1bb2b99f578d0ce601a07ed004648b297f532ae19704f8f867aeb4d2c2c84adf",
+      "object_sha256": "0f130c5e093b36496b9d6d631dbb13ab5b8f9ceffe2257cbdc9ef7ed194e2150",
+      "official_archive": "87e4d05e0840d69c.ltar",
+      "archive_sha256": "60a8e1b5796aa22fc5df2ea9a8a502d23b8d2a867f46f009c4e34d096a89b252",
+      "cached_generated_C_sha256": "c68654e37cf1e4982b14f73952c6720624c8a089915ddb3d4267b9e2d5ad7ae9"
+    },
+    "Main_ForestArchivedDegreeGrid": {
+      "source_sha256": "be393207909db6120c3eefd274b7b658d38124091bbf5727d72723898f9c9b55",
+      "object_sha256": "c63e5d67aca376407bf4d490d0a955956df58e88619537d1daae7e175d90a956"
+    },
+    "Main_ForestArchivedDegreeTerminal": {
+      "source_sha256": "0784432512b97cdf77033a7d660211f04fab6bc536e69bfc931044fd1cdf1a57",
+      "object_sha256": "9b82f1a44a78ef4ec472f20fe2e45bba395513cabdc590929199cc5f79a4d707"
+    },
+    "Main_ForestArithmeticBernstein": {
+      "source_sha256": "43a472601f772fa1f162503a7a6ce72902a971f8cc056d507d991c55c1261fb2",
+      "object_sha256": "e623bc7c9a1e8f5303356249039887a2e82f88d07bc8193501fa882b22253143"
+    },
+    "Main_ForestArithmeticCentered": {
+      "source_sha256": "348009133725af481eb7037d535301b1061efc60d58d361aef182ae87b5b0746",
+      "object_sha256": "b3ff332f99d0caca804459ea7b5c4bb7794bc1c24383f747ca464cc8cb1a5318"
+    },
+    "Main_ForestArithmeticExpressions": {
+      "source_sha256": "3039af216f80725fea8cca46eafd9db7d6f2b72223910ee82a2edd129247b23b",
+      "object_sha256": "9afe6bbcb6c1e5db800e04400ba443f0053775dc35566e3ffebe524376f14c24"
+    },
+    "Main_ForestArithmeticForwardJet": {
+      "source_sha256": "4b1f29e8292176ca85280f83ac4870a3fa58c2d120c37a9f0bfdade0522be8b9",
+      "object_sha256": "1c225bf4d4430a4b866f34519a769f16f5fb5c667cc2bc90faea48f591ab7b81"
+    },
+    "Main_ForestArithmeticIntervals": {
+      "source_sha256": "5d8213a0478fce1c6c4c4ea355d44d5c1fccbb18c1bf454d4cb11d2dd3f40a7d",
+      "object_sha256": "fec52c57fb052b225d18855e6a90e62f96d336e2e8e3ac90d05d86908b430d76"
+    },
+    "Main_ForestArithmeticJet": {
+      "source_sha256": "c69d0a2f210acda269366dff019e2ca7aae2add4d4d9ce51527076efdf8a3c48",
+      "object_sha256": "28459278cadf36ca1b0644640d5ee9735c6e937c43dab525eafa66bfe0a5a678"
+    },
+    "Main_ForestArithmeticJetBernstein": {
+      "source_sha256": "655ecfd1183efa2f136ccb5ac8f769164494f3586f8f67c9f45ebe746f2c21ea",
+      "object_sha256": "fef568b57ccfa97b6bb6e3cb3240df80bff1aeb8518238bdcd3e3bff447bf080"
+    },
+    "Main_ForestArithmeticTaylorDefinitions": {
+      "source_sha256": "8757e8d8f18e1cd48cbef2d9e3e8218938beeb3e9f93011e5c5d3fe434e1c19e",
+      "object_sha256": "6f87fcd06f9b0579d973f305e852f452a190f4c85fa4bc7967dc70ba17fe2ad9"
+    },
+    "Main_ForestBernsteinChoices": {
+      "source_sha256": "ef7d543377fdd4c32acc2bea2c3fb2a4a3ab7d951a4f61d5daee0132b32a425b",
+      "object_sha256": "86ae570abf410fc9d775c33dc60d7af7087e8bb62fe6b95c111db4a0840cc03c"
+    },
+    "Main_ForestCenteredSlab": {
+      "source_sha256": "6f9b910ac2b4e441a4ff6ef629d91db5cc70f6bc4bf95b4d72ae87e593056a46",
+      "object_sha256": "c699f8b6b8cac83180903659e8cf597f83dac20eec36377664a7116aff7fb441"
+    },
+    "Main_ForestDegreeSlabs": {
+      "source_sha256": "427fd4c63fb8e1a23f2bebbf4ed70befade246ebf15d87294be2ca0d1e661ca6",
+      "object_sha256": "071dd7b1c8e7afb59fd6488990483b0d8158218ab5254ab8b79f0c768aeec4a4"
+    },
+    "Main_ForestDirectDecode": {
+      "source_sha256": "1dbfdac4e1c1c02d975199ccf713743e066d1eb1fd4478761b470a4125318f1e",
+      "object_sha256": "c0e0b9a937fe4815f36cf8ce2376edf84b61ddbf50a795a91f2c863ce08ef9aa"
+    },
+    "Main_ForestDirectFormulas": {
+      "source_sha256": "dd4fb1c2ed215d321f8602717216c72362c2b6e13ee30431f1f70371d2b619dd",
+      "object_sha256": "8874cc8ffda1b1db94c70f222775281306df362b560220f71e7ed384e26ad584"
+    },
+    "Main_ForestDirectInputs": {
+      "source_sha256": "e3443ba408a6e15886e816ef4e67fc8b0abd6b1724f0e9aa54dba9c9dc172700",
+      "object_sha256": "c2a115f8297569011f650eca3d04a36b489c754599c26d2ba589d61adf11be95"
+    },
+    "Main_ForestDirectPanelFit": {
+      "source_sha256": "182e843505be21a7d961afdca9d881ef6fa10bb7be124aec21565c1d57f1c485",
+      "object_sha256": "383f62dd3f04e9c28890e546493f4e2d3afae8d03ec9e28511aafd4dc4e32cc9"
+    },
+    "Main_ForestJointDecode": {
+      "source_sha256": "e7527ee6e461895a0ee105b99c2f1a79404b0b9ebc9a31d367c3ddf21a065488",
+      "object_sha256": "a068f50b723ab0a557c76ac39c75ebf05056457a097bc997d60ae583c11547a7"
+    },
+    "Main_ForestMixedDegreePanel": {
+      "source_sha256": "309a1d6fa24123458f401e3f4c3d0cb04c0ead4fa9bc9af82634910cfead76af",
+      "object_sha256": "4737a634e041c23593f48bc66fc4b3f0ebfb0aa0e32eecb670c0359c79f1a518"
+    },
+    "Main_ForestNeighbourDomain": {
+      "source_sha256": "3e74519f1b16af51d34f05a832ca0e72d70ba656d295ec45f5ca8fa0c323974d",
+      "object_sha256": "9f0ac6b239f57697c83587e2ba1825516d8b976940d93a19fac68323bd137256"
+    },
+    "Main_ForestNeighbourGeometry": {
+      "source_sha256": "b90cf6c3f14e08f92f7c5c8f170ffa7e76607f3d23185df51200bb0e0a31f5b2",
+      "object_sha256": "4b387a762212f7989f57e3e101e31a925b4327e873654f4f77beece964f81624"
+    },
+    "Main_ForestNeighbourThreshold": {
+      "source_sha256": "cdda3e19c82fd1418407dc37d921c667ef99b157f5da482b589a575641ca3d7e",
+      "object_sha256": "2c68d0b74760a62de2541b75c2d42b689ad9d359bef9f5233f24d0c9ab55f52c"
+    },
+    "Main_ForestOuterTable": {
+      "source_sha256": "34a0eefeba69b36e317ff0cccd4f764c582e590b613b8ad5d819531f2b34d342",
+      "object_sha256": "7f9c93b2b4cf42cdfb5a3fb66cde382ccabf44251430ccd565ea22eadf391a76"
+    },
+    "Main_ForestPanelParameters": {
+      "source_sha256": "0e8c257f5b317ce4ad913c3d3b066b013e8627c5a5f00c66c4ed4d1431adc4b0",
+      "object_sha256": "79a5a835b8fb146db28ec6c3f2c704c08a70623775b32f49f2544750784e7640"
+    },
+    "Main_ForestPhysicalDegreeBox": {
+      "source_sha256": "f77c75e184454e6b6bc774b30be669cca1c657729a79e72f9d1fcbe99c27d5e0",
+      "object_sha256": "237261457db579f7e81141907fe3f6e5d7684886888d3a60e1f7ab3f3669f19a"
+    },
+    "Main_ForestPricedBernstein": {
+      "source_sha256": "7960754e3a6e493512fa7ce2626a57c2b83be8fea8a4664d19a403dbd01e80d0",
+      "object_sha256": "8e4961657eae4617dbf048fe099d711c4c44a1d19db4136c2068b58c8387e62e"
+    },
+    "Main_ForestPricedExpressions": {
+      "source_sha256": "5239e69da94e5907613d698a2706567ac33d7ef47712cc4bea9bceb728eb0328",
+      "object_sha256": "64491072fa70bdf8149327bcc4260821f8610aa5d853a496821d440a45153773"
+    },
+    "Main_ForestPricedGrid": {
+      "source_sha256": "e0c5514246b9c4d289c2c3eea7070e3bf14d36cacb6bfe12901830308f5271f3",
+      "object_sha256": "01e9291e2e42e2c79d68e0e64358ba8dd05e84209da4fd3a2de3892f1e133b79"
+    },
+    "Main_ForestPricedNodes": {
+      "source_sha256": "55d25d6d453dcfd1430ebeb47b5751aeb3da16d3c692e7f292113e3397ff57c8",
+      "object_sha256": "29bf545f64610b4cf6da7f99ecd71e4b2b237d50a08f1d74d7ab0fd4a4f03347"
+    },
+    "Main_ForestPricedTable": {
+      "source_sha256": "d35d1fffa8d63be2781284347618607d41c2e25e85bb37c5930ffddc88083e4b",
+      "object_sha256": "e972c7ca2a90f9305b80953fe3b5308b549758142856d4b4a8a900324069c7be"
+    },
+    "Main_ForestRationalPanel": {
+      "source_sha256": "bcecc4c930690070f69b2b9960f88fb485145095031841da53109d0049a92c3a",
+      "object_sha256": "e24b3c296a92250103ded4a8feab45f06735516954b0621e866269c2c1bb43d0"
+    },
+    "Main_ForestSharedEnclosures": {
+      "source_sha256": "db86f0804d39a1086d85862513dce0b3af1c4447b9f1d6921d5aa7cf1df06c56",
+      "object_sha256": "3032abd9d7745b1b61bf1405308670869cbc7a8c94e1835c071fa9646f375d41"
+    },
+    "Main_ForestThresholdBand": {
+      "source_sha256": "9dd9ac463a7c1ada73f39cf4ed7c69221f8e22fc60b85033d07aa6d9561ef113",
+      "object_sha256": "425c51750125fc3612fe0e77698a9a4ec928ae504f21ef18b516c68b8e1ac34e"
+    },
+    "Mathlib.Algebra.Order.Ring.Unbundled.Rat": {
+      "source_sha256": "104c9154528b92ae52f83d136a48efe6f51c86785ae4581d43d948ee34e654da",
+      "object_sha256": "dca713ddf5307c730e1e47547e079908b91c70ded51b2930d7a4f2f643e6467d"
+    },
+    "Mathlib.Data.Fin.VecNotation": {
+      "source_sha256": "6a185df681deee9cb79fe20478ba06c6edf1d513562b2e70bd998f85d7f0e838",
+      "object_sha256": "0afb2365f54975ba8110ddf2abcc55f7eba9b38c93fdb2866558c32ebecd259f"
+    },
+    "Mathlib.Order.Lattice": {
+      "source_sha256": "59257078248c7424aeaeb6797d38d588b4a681231057f7d30d0c2d89c2a4a329",
+      "object_sha256": "5b79bebf5691a32ef8e855fc93bb9e0d27ac7d029e9681f9390c6900ac9cad42"
+    }
+  },
+  "closure_declarations": 460,
+  "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "link_commands": [
+    [
+      "gcc",
+      "-O2",
+      "-DNDEBUG",
+      "-fPIC",
+      "-shared",
+      "-Iinclude",
+      "../../../agent_spectral_martingale/r3_mathlib/.lake/packages/batteries/.lake/build/ir/Batteries/Data/Nat/Gcd.c",
+      "../../../agent_spectral_martingale/r3_mathlib/.lake/packages/batteries/.lake/build/ir/Batteries/Data/Rat/Basic.c",
+      "-L../../../nexus_bound/.toolchains/lean-4.21.0-linux/lib/lean",
+      "-Wl,-z,defs",
+      "-lleanshared",
+      "-o",
+      "libArchiveRat.so"
+    ],
+    [
+      "gcc",
+      "-O2",
+      "-DNDEBUG",
+      "-fPIC",
+      "-shared",
+      "-Iinclude",
+      "NativeArchiveIR.c",
+      "-L.",
+      "-lArchiveRat",
+      "-L../../../nexus_bound/.toolchains/lean-4.21.0-linux/lib/lean",
+      "-Wl,--version-script=exports.map",
+      "-Wl,-z,defs",
+      "-lleanshared",
+      "-o",
+      "libNativeArchiveIR.so"
+    ]
+  ],
+  "archive_exports": [
+    "initialize_NativeArchiveIR",
+    "l_SparseHalfSuite_Cuts_DirectPanels_DegreeTape_pricedTable",
+    "l_SparseHalfSuite_Cuts_DirectPanels_DegreeTape_pricedTable___boxed"
+  ],
+  "proof_flags": [
+    "--load-dynlib=./libArchiveRat.so",
+    "--load-dynlib=./libNativeArchiveIR.so",
+    "--plugin=./libNativeArchiveIR.so",
+    "-Dinterpreter.prefer_native=true"
+  ],
+  "threads": 1,
+  "readme": "NativeExtract uses the existing checked IR for code generation only. Each proof imports the original objects as usual.",
+  "files": {
+    "NativeExtract.lean": "43a69a80991aa854daaec1fc7dee200fee6e1687f0698641b65e862a40f7b73c",
+    "NativeArchiveIR.symbols": "de2f6f2dce9d8b7d412390da6d3fa55fd304261a6a6cc14fd641c12b88e96719",
+    "NativeArchiveIR.c": "e4e7cdbe06ddae360aed46bfaf0a99946fcf0f390958cc71b666a6eaf9b56fba",
+    "exports.map": "4d2400102b974b35cc67efa20e553c2f2ffcb7aa0a8566afac70a2ae59a74b6e",
+    "libArchiveRat.so": "5d7056f1abc6018979dfdc3460c6ce4006f862aee19471d5649a6f292e73166e",
+    "libNativeArchiveIR.so": "dcc4def45cc818c892381e45b72cdaae411b642eec39dad43e656dc8233f56f1",
+    "lean_native.sh": "f8228bb5aeaff0ee728551fab051e9d614f8cc2dcf2b690652c6657f5622f40f"
+  }
+}

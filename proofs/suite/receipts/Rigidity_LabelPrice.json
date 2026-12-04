@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_LabelPrice",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.275853600003757,
+  "source": "42bf6420c8e2e8437e31e11ecf752579b864542db750c5b2c29b9bc31632f042",
+  "olean": "cd271535e136bda5fcc63dbcc2e1d4e8d6c286c0bf17d6641ccc227ee86363b7",
+  "output": "'SparseHalfSuite.Deletion.pentagon_prices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.opposite_prices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.two_cheapest' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

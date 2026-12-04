@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ChvatalLine27Hand",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 2.7002208000048995,
+  "source": "f3c701faa7338333b96c270c6e566203d648955b9338979a6914669244673a14",
+  "olean": "aa60085b23fa4b3d54b25b69c8fcb4bb1380659ea7de444cb319d745883e0fe7",
+  "output": "'SparseHalfSuite.ChvatalModel.Supports.Line27.physical_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.Line27.orbit_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_SparseMixture",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.019894599972758,
+  "source": "cd9ff1cf1d0d44437ea228e92abcae5105585153e5c6176209c9b319aa7ae8b4",
+  "olean": "f10b0795d136f29b555eb54448e5b80831418169e58806f878229da1a65441b3",
+  "output": "'SparseHalfSuite.Balance.reduce_active' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.sparse_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

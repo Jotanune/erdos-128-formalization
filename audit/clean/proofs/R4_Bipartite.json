@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "607133582aaa22e54fa033b52313e8602edf8b396e7d7021b3435d54cf179d8f",
+  "olean": "5257ca62ab01a9c87368d4899048ffa6ccdb80ae7cb1e795369b51f891b379ef",
+  "threads": 1,
+  "seconds": 10.75428146700142,
+  "output": "R4_Bipartite.lean:42:4: warning: try 'simp' instead of 'simpa'\nnote: this linter can be disabled with `set_option linter.unnecessarySimpa false`\nR4_Bipartite.lean:43:4: warning: try 'simp' instead of 'simpa'\nnote: this linter can be disabled with `set_option linter.unnecessarySimpa false`\nR4_Bipartite.lean:83:41: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'R4Bip.light' depends on axioms: [propext, Classical.choice, Quot.sound]\n'R4Bip.heavy' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

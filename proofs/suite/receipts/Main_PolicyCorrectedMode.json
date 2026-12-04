@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyCorrectedMode",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.93336119997548,
+  "source": "2513decee2eb2df32af6be7e521c3e491b5ede868240e55d046d6fd32ee5e061",
+  "olean": "5b5766bf52f446e06ff3108cc28508d6e0b237d9946f589e41513cc59f869785",
+  "output": "'SparseHalfSuite.ReplayBounds.corrected_spectral_mode' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

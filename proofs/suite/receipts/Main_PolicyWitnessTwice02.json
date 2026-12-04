@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyWitnessTwice02",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.069309099984821,
+  "source": "a2b576b43eca735f9bdd37da31e728033e8788ded17a67c6ad8bbe2b43bb5cc5",
+  "olean": "8ae016edad40d34ad7800cc3a1f4bd83771b41acd8bd0f2dde3d3bfe14f595de",
+  "output": "'SparseHalfSuite.ReplayBounds.Twice02.bill' depends on axioms: [propext, Lean.ofReduceBool]\n'SparseHalfSuite.ReplayBounds.Twice02.physical_cost' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

@@ -1,0 +1,13 @@
+{
+  "module": "Main_ForestArchiveRegistry",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.752101699996274,
+  "source": "5af82dda01f5e2ddfd4c0df64ef700dfcaf73b22955c1478809994fee06297dd",
+  "olean": "f231b3a900a3f096c3c92f4e320b52bcb0e4ba17bd4938cec8bbe32b9ce71010",
+  "local_import_sha256": {
+    "Main_ForestArchiveShape": "3e22645e44fde3d33d35d4cdc23a4c34f5d4c50711f4cb6f8b26697d604e74d4"
+  },
+  "output": "'SparseHalfSuite.Cuts.Archive.index_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.Archive.indexed_margin' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

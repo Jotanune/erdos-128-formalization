@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_TriangleKernel",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.856327399960719,
+  "source": "69bac4cf2344187f7fa469fc81a8e5139b2f99913766a3ac5e82def11a8b3cd5",
+  "olean": "939727e043fe967e26e8dc616be603ec27d597c45db4d38e6bfd050cd4130eb2",
+  "output": "'SparseHalfSuite.Graphon.triangle_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.disjoint_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

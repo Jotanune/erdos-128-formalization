@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "30b87ae7d6b356a973c74784bf7b581b4071d4d376535294573b3db32479f3b7",
+  "olean": "0d97500285a60cd7c03cb29da57d81b76e29994ce4ef408766db5fc642a00e0a",
+  "threads": 1,
+  "seconds": 2.9791602219993365,
+  "output": "'SparseHalfSuite.ForestArithmetic.Expr.eval_coordinateLine_at' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.coordinateLine_contains' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.Expr.derivative_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.Expr.derivative_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

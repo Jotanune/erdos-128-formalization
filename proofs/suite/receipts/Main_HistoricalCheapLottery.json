@@ -1,0 +1,14 @@
+{
+  "module": "Main_HistoricalCheapLottery",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.793339300027583,
+  "source": "3378997f617e12ff89e4b533606de4528bce9499b7050e2a217880eca49026d2",
+  "olean": "e2ebff60d0461e495a99af89fe3de3f985afb409fc96f989a46cd3c260ca2f23",
+  "local_import_sha256": {
+    "Main_HistoricalCheapMarks": "77e215301fa741e8a846883bb8c22f0a2218a356789a2514e373178e75c941a7",
+    "Main_MarkedLottery": "548a2653d30fac5e0658c44e02d0996bfa8ddf52b8da79f7c8a1270cba09bd06"
+  },
+  "output": "'SparseHalfSuite.CheapHistorical.discard_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CheapHistorical.lottery_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

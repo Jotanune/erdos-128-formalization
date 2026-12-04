@@ -1,0 +1,17 @@
+{
+  "module": "Main_ForestDirectCorJointPlainE0970F668BF0",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 17.885836399975233,
+  "source": "b79ae8f12c158caa57c5c6ae07a3aac8727a44b769ba6392b58e6b7f406d4395",
+  "olean": "d2e8f02fb87ce8a47b95cb7a738e1d4ae77847fafb661bb97fce16011eb569ea",
+  "output": "'SparseHalfSuite.DirectCorJointPlainE0970F668BF0.checked' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.DirectCorJointPlainE0970F668BF0.verified' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n",
+  "native_build_manifest": "f734608e4877c69c8881cebe81e269cf57b44e07d664fdfbc854be5048be6af7",
+  "local_import_sha256": {
+    "Main_ForestDirectCorShelves": "eed5311751251746ce0904374392f951cd42e465855c8ffe8ec3a6bd27aeb507"
+  },
+  "native_runner": "34d5cced875618bcf18d0aba5bc8b1689d48f72a398249b4f690fb1e2a63c687",
+  "original_runner": "f8228bb5aeaff0ee728551fab051e9d614f8cc2dcf2b690652c6657f5622f40f",
+  "native_log": "1e0f9ce4912b37e55c15d9fe797dfbc0636f83f43cacbb1e6accbc1b03ab8440"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_CutDomain",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.044779699994251,
+  "source": "69be0190c440c61ffb512ee68728ee588561c92cfdf83ac990c739ea8cb41cd6",
+  "olean": "4b9574b56e5f413bf27545505834cac2dc434a1cdd880e2e16c2a61e337fc3c5",
+  "output": "'SparseHalfSuite.Cuts.restore_edges' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.upper_completion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.physical_domain' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

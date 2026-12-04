@@ -1,0 +1,14 @@
+{
+  "module": "Main_SphericalExactExamples",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.419405599997845,
+  "source": "4575864e4b6cc5744ec8791ca001bf3fd330323b2a6d22b224f47252ac20a76e",
+  "olean": "2f012e611ba226362304ce8a34bd785cb0f71fd5dfab337cc3478eefc5045d53",
+  "local_import_sha256": {
+    "Main_SphericalExactRegular": "f02ace67dd33bf844e48805b606abeb70a7dce72efc88c3a9817787a7cf7e1e7",
+    "Main_SphericalExactHundred": "1b57d3217a7863e5bed2ff284e89abd39d8fa7f746f5bcdfaae14a89a43f65e9"
+  },
+  "output": "'SparseHalfSuite.SphericalExact.of_table' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.SphericalExact.clebsch_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.SphericalExact.higman_sims_exact' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

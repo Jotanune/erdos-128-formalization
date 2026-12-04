@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestResidual",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.845748099964112,
+  "source": "3681dc998b50fe7663ef8465da18e8ef8b6aadb0819d0bd739aeabf00b1f354f",
+  "olean": "c036d79eb33b21917818250cfa5d7f261f11d03c67dd6333454bda741e69ac02",
+  "output": "'SparseHalfSuite.Cuts.uncovered_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.mean_uncovered' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.select_residual_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

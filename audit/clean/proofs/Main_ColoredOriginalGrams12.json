@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "b205e1df1cdac2ebd7843e54990c52832bba1c5ba3f5e1f5b0d176bd16ab089d",
+  "olean": "dab99d49c20800b9db3107da480ab81c8a9ec35319b29e367651385dfebab5e7",
+  "threads": 1,
+  "seconds": 3.567839791998267,
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.original_grams_12' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

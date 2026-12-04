@@ -1,0 +1,198 @@
+{
+  "command": [
+    "gcc",
+    "-O2",
+    "-DNDEBUG",
+    "-fPIC",
+    "-shared",
+    "-Iinclude",
+    "VectorArchiveIR.c",
+    "-L.",
+    "-lArchiveRat",
+    "-L../../../nexus_bound/.toolchains/lean-4.21.0-linux/lib/lean",
+    "-Wl,--version-script=vector-exports.map",
+    "-Wl,-z,defs",
+    "-lleanshared",
+    "-o",
+    "libVectorArchiveIR.so"
+  ],
+  "symbols": 528,
+  "modules": {
+    "Main_ForestArchivedDegreeGrid": {
+      "source": "be393207909db6120c3eefd274b7b658d38124091bbf5727d72723898f9c9b55",
+      "olean": "c63e5d67aca376407bf4d490d0a955956df58e88619537d1daae7e175d90a956"
+    },
+    "Main_ForestArchivedDegreeTerminal": {
+      "source": "0784432512b97cdf77033a7d660211f04fab6bc536e69bfc931044fd1cdf1a57",
+      "olean": "9b82f1a44a78ef4ec472f20fe2e45bba395513cabdc590929199cc5f79a4d707"
+    },
+    "Main_ForestArithmeticCentered": {
+      "source": "348009133725af481eb7037d535301b1061efc60d58d361aef182ae87b5b0746",
+      "olean": "b3ff332f99d0caca804459ea7b5c4bb7794bc1c24383f747ca464cc8cb1a5318"
+    },
+    "Main_ForestArithmeticExpressions": {
+      "source": "3039af216f80725fea8cca46eafd9db7d6f2b72223910ee82a2edd129247b23b",
+      "olean": "9afe6bbcb6c1e5db800e04400ba443f0053775dc35566e3ffebe524376f14c24"
+    },
+    "Main_ForestArithmeticForwardJet": {
+      "source": "4b1f29e8292176ca85280f83ac4870a3fa58c2d120c37a9f0bfdade0522be8b9",
+      "olean": "1c225bf4d4430a4b866f34519a769f16f5fb5c667cc2bc90faea48f591ab7b81"
+    },
+    "Main_ForestArithmeticIntervals": {
+      "source": "5d8213a0478fce1c6c4c4ea355d44d5c1fccbb18c1bf454d4cb11d2dd3f40a7d",
+      "olean": "fec52c57fb052b225d18855e6a90e62f96d336e2e8e3ac90d05d86908b430d76"
+    },
+    "Main_ForestArithmeticJet": {
+      "source": "c69d0a2f210acda269366dff019e2ca7aae2add4d4d9ce51527076efdf8a3c48",
+      "olean": "28459278cadf36ca1b0644640d5ee9735c6e937c43dab525eafa66bfe0a5a678"
+    },
+    "Main_ForestArithmeticJetBernstein": {
+      "source": "655ecfd1183efa2f136ccb5ac8f769164494f3586f8f67c9f45ebe746f2c21ea",
+      "olean": "fef568b57ccfa97b6bb6e3cb3240df80bff1aeb8518238bdcd3e3bff447bf080"
+    },
+    "Main_ForestArithmeticTaylorDefinitions": {
+      "source": "8757e8d8f18e1cd48cbef2d9e3e8218938beeb3e9f93011e5c5d3fe434e1c19e",
+      "olean": "6f87fcd06f9b0579d973f305e852f452a190f4c85fa4bc7967dc70ba17fe2ad9"
+    },
+    "Main_ForestBernsteinChoices": {
+      "source": "ef7d543377fdd4c32acc2bea2c3fb2a4a3ab7d951a4f61d5daee0132b32a425b",
+      "olean": "86ae570abf410fc9d775c33dc60d7af7087e8bb62fe6b95c111db4a0840cc03c"
+    },
+    "Main_ForestCenteredSlab": {
+      "source": "6f9b910ac2b4e441a4ff6ef629d91db5cc70f6bc4bf95b4d72ae87e593056a46",
+      "olean": "c699f8b6b8cac83180903659e8cf597f83dac20eec36377664a7116aff7fb441"
+    },
+    "Main_ForestDegreeSlabs": {
+      "source": "427fd4c63fb8e1a23f2bebbf4ed70befade246ebf15d87294be2ca0d1e661ca6",
+      "olean": "071dd7b1c8e7afb59fd6488990483b0d8158218ab5254ab8b79f0c768aeec4a4"
+    },
+    "Main_ForestDirectCorCache": {
+      "source": "23f6df78983f2d4483a5170d3a62b4b069179a34318475c182691cc9adec17b3",
+      "olean": "69b3034736d8e3803b06f14d800fcd3a260dee18a28e9ad8d8f2a1a544173705"
+    },
+    "Main_ForestDirectCorFast": {
+      "source": "d36f3daeac0210a5fa83bc7c4e2e7c7b6b8bcdaca3821f5c852e5a8a7773efdc",
+      "olean": "9ef9630fa42eba9192970192d6c91f063380b5eaace185b5d36146096edc2d6e"
+    },
+    "Main_ForestDirectCorRequested": {
+      "source": "fb97cf4c6324dbf78a24ea6d99e117cddfa7262419ad5b17f257c204e383013c",
+      "olean": "e7b1f6f2693d24cd9b164b0969b316623ef1c7ed62714233d16e7ad34f8e8f8a"
+    },
+    "Main_ForestDirectCorTape": {
+      "source": "cfc3903e4d68cc65da7b086d941bfa31ac8cb60b68540eb9266ff22dc3b2432b",
+      "olean": "f4d3bde8fb2013fcc00553b88abe183cb22c119b0242a3bfef34165db1b35a86"
+    },
+    "Main_ForestDirectDecode": {
+      "source": "1dbfdac4e1c1c02d975199ccf713743e066d1eb1fd4478761b470a4125318f1e",
+      "olean": "c0e0b9a937fe4815f36cf8ce2376edf84b61ddbf50a795a91f2c863ce08ef9aa"
+    },
+    "Main_ForestDirectFormulas": {
+      "source": "dd4fb1c2ed215d321f8602717216c72362c2b6e13ee30431f1f70371d2b619dd",
+      "olean": "8874cc8ffda1b1db94c70f222775281306df362b560220f71e7ed384e26ad584"
+    },
+    "Main_ForestDirectInputs": {
+      "source": "e3443ba408a6e15886e816ef4e67fc8b0abd6b1724f0e9aa54dba9c9dc172700",
+      "olean": "c2a115f8297569011f650eca3d04a36b489c754599c26d2ba589d61adf11be95"
+    },
+    "Main_ForestDirectPanelFit": {
+      "source": "182e843505be21a7d961afdca9d881ef6fa10bb7be124aec21565c1d57f1c485",
+      "olean": "383f62dd3f04e9c28890e546493f4e2d3afae8d03ec9e28511aafd4dc4e32cc9"
+    },
+    "Main_ForestFrozenGrid": {
+      "source": "cc752ff37d3af1b2deeebe5cf8f11807c77aca82f1b5ec4c3b0db3ff2c92972c",
+      "olean": "eeca489ba3cc443735327232aec32f4001e68f99f2e051287f08ab7583b6a6fa"
+    },
+    "Main_ForestFrozenPolys": {
+      "source": "ac9020f0f607f8c4abf8aeea62e9c02edc8d56da5af2e0d816c5b626ca6563b5",
+      "olean": "c27ac30e5b97e073445ccbdd9a313c29ad824564ed1871d3442aea2429570800"
+    },
+    "Main_ForestFrozenTable": {
+      "source": "d286c63a8e4d496296414b85313e22e8f688f27f03d9d421e9a6c32edf2d714e",
+      "olean": "ad02341fca6497546e28fe7a2ab2bf789164995e99598c7bc7acdfdb543d710a"
+    },
+    "Main_ForestJointCorRow": {
+      "source": "d06a97960f91aa61cb3bbb6c061862de39fb28989ee6c2b7d1e0c299717388fb",
+      "olean": "b9af7e2a9676ec11a3b394f8095c11092515f405671538f9c53f9d2a1de46b10"
+    },
+    "Main_ForestJointDecode": {
+      "source": "e7527ee6e461895a0ee105b99c2f1a79404b0b9ebc9a31d367c3ddf21a065488",
+      "olean": "a068f50b723ab0a557c76ac39c75ebf05056457a097bc997d60ae583c11547a7"
+    },
+    "Main_ForestMixedDegreePanel": {
+      "source": "309a1d6fa24123458f401e3f4c3d0cb04c0ead4fa9bc9af82634910cfead76af",
+      "olean": "4737a634e041c23593f48bc66fc4b3f0ebfb0aa0e32eecb670c0359c79f1a518"
+    },
+    "Main_ForestNeighbourDomain": {
+      "source": "3e74519f1b16af51d34f05a832ca0e72d70ba656d295ec45f5ca8fa0c323974d",
+      "olean": "9f0ac6b239f57697c83587e2ba1825516d8b976940d93a19fac68323bd137256"
+    },
+    "Main_ForestNeighbourGeometry": {
+      "source": "b90cf6c3f14e08f92f7c5c8f170ffa7e76607f3d23185df51200bb0e0a31f5b2",
+      "olean": "4b387a762212f7989f57e3e101e31a925b4327e873654f4f77beece964f81624"
+    },
+    "Main_ForestNeighbourThreshold": {
+      "source": "cdda3e19c82fd1418407dc37d921c667ef99b157f5da482b589a575641ca3d7e",
+      "olean": "2c68d0b74760a62de2541b75c2d42b689ad9d359bef9f5233f24d0c9ab55f52c"
+    },
+    "Main_ForestOuterTable": {
+      "source": "34a0eefeba69b36e317ff0cccd4f764c582e590b613b8ad5d819531f2b34d342",
+      "olean": "7f9c93b2b4cf42cdfb5a3fb66cde382ccabf44251430ccd565ea22eadf391a76"
+    },
+    "Main_ForestPanelParameters": {
+      "source": "0e8c257f5b317ce4ad913c3d3b066b013e8627c5a5f00c66c4ed4d1431adc4b0",
+      "olean": "79a5a835b8fb146db28ec6c3f2c704c08a70623775b32f49f2544750784e7640"
+    },
+    "Main_ForestPhysicalDegreeBox": {
+      "source": "f77c75e184454e6b6bc774b30be669cca1c657729a79e72f9d1fcbe99c27d5e0",
+      "olean": "237261457db579f7e81141907fe3f6e5d7684886888d3a60e1f7ab3f3669f19a"
+    },
+    "Main_ForestPricedExpressions": {
+      "source": "5239e69da94e5907613d698a2706567ac33d7ef47712cc4bea9bceb728eb0328",
+      "olean": "64491072fa70bdf8149327bcc4260821f8610aa5d853a496821d440a45153773"
+    },
+    "Main_ForestPricedGrid": {
+      "source": "e0c5514246b9c4d289c2c3eea7070e3bf14d36cacb6bfe12901830308f5271f3",
+      "olean": "01e9291e2e42e2c79d68e0e64358ba8dd05e84209da4fd3a2de3892f1e133b79"
+    },
+    "Main_ForestPricedNodes": {
+      "source": "55d25d6d453dcfd1430ebeb47b5751aeb3da16d3c692e7f292113e3397ff57c8",
+      "olean": "29bf545f64610b4cf6da7f99ecd71e4b2b237d50a08f1d74d7ab0fd4a4f03347"
+    },
+    "Main_ForestRationalPanel": {
+      "source": "bcecc4c930690070f69b2b9960f88fb485145095031841da53109d0049a92c3a",
+      "olean": "e24b3c296a92250103ded4a8feab45f06735516954b0621e866269c2c1bb43d0"
+    },
+    "Main_ForestThresholdBand": {
+      "source": "9dd9ac463a7c1ada73f39cf4ed7c69221f8e22fc60b85033d07aa6d9561ef113",
+      "olean": "425c51750125fc3612fe0e77698a9a4ec928ae504f21ef18b516c68b8e1ac34e"
+    },
+    "Main_ForestVectorJets": {
+      "source": "86e782b437e9c214538e445b4cddafc0347c4e8f24c78f3ca27a5d00b950ddbd",
+      "olean": "1db39439e88669fc50e444842638ab4e861c3b605e66a67e1093b927c5ac4e69"
+    },
+    "Main_ForestVectorTables": {
+      "source": "7e4defddb851a3936c53cc86f5788c6b590d81caaa3e752341343af7c339e044",
+      "olean": "7f48747f1f8f7b95915e8659f0eac0858165519938badac854e1145cb0cc3ac7"
+    },
+    "Mathlib.Algebra.Order.Ring.Unbundled.Rat": {
+      "source": "104c9154528b92ae52f83d136a48efe6f51c86785ae4581d43d948ee34e654da",
+      "olean": "dca713ddf5307c730e1e47547e079908b91c70ded51b2930d7a4f2f643e6467d"
+    },
+    "Mathlib.Data.Fin.VecNotation": {
+      "source": "6a185df681deee9cb79fe20478ba06c6edf1d513562b2e70bd998f85d7f0e838",
+      "olean": "0afb2365f54975ba8110ddf2abcc55f7eba9b38c93fdb2866558c32ebecd259f"
+    },
+    "Mathlib.Order.Lattice": {
+      "source": "59257078248c7424aeaeb6797d38d588b4a681231057f7d30d0c2d89c2a4a329",
+      "olean": "5b79bebf5691a32ef8e855fc93bb9e0d27ac7d029e9681f9390c6900ac9cad42"
+    }
+  },
+  "files": {
+    "VectorExtract.lean": "371d9f8fb8ed4000a174b0f2d49758175532df36b6d3b0f2a5326a091c3c9c0e",
+    "VectorArchiveIR.c": "4a5f0a4fb8bff2ed5eb364509f56604fc022c28537a2c063ee835c4ca7c27ba6",
+    "VectorArchiveIR.symbols": "39b6566e9db0b6162b722c9896dad954783329dc1f451c5b903ac0938c3d5e37",
+    "vector-exports.map": "b3b89b4a9a728f2a949a6586d658646cb1ffd84ff6a24962a52643faf266e648",
+    "libVectorArchiveIR.so": "657bec703156fceb033712163c5451e450588b9248940672f212f6da74dd24d2"
+  },
+  "compiler_inputs": "f734608e4877c69c8881cebe81e269cf57b44e07d664fdfbc854be5048be6af7"
+}

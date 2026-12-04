@@ -1,0 +1,10 @@
+{
+  "module": "Main_ReducedPrices",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.442570100014564,
+  "source": "c3d5f5784743dce52b46dd088a93168f4875bee6c082b890e76ddad04fd5ca87",
+  "olean": "bd2a0ba0946d6eebe0416ba269d9a1920f5e36672d37603537e3ae18990fdf45",
+  "output": "'SparseHalfSuite.Cuts.reduced_price_exists' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.reduced_purchase' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

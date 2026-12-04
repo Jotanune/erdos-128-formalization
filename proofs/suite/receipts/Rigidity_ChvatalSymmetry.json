@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ChvatalSymmetry",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.645484500040766,
+  "source": "ef1091017f897a2bab69680650143f90a91f849d51338624a177642d13879052",
+  "olean": "8a9880160aabf4ecd6dac69ad2ea1217a9aede04028dd5db438098141dbeb404",
+  "output": "'SparseHalfSuite.ChvatalModel.reorder_facts' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ChvatalModel.symmetry_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.transform_0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.transform_1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.transform_2' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

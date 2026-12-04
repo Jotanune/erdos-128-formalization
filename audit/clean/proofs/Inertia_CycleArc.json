@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "534df1b4fde7d64184ff0328f9c59384d752fc303e4a547ccace091a8ef0dc8c",
+  "olean": "37a4fd22ef643256e356357bd182be40561cb650f192718fbe99ffaaa9e4a47e",
+  "threads": 1,
+  "seconds": 2.3546449950008537,
+  "output": "'SparseHalfSuite.PentagonGluing.step_values' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.PentagonGluing.rotate_adj' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.PentagonGluing.left_path' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.PentagonGluing.right_path' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.PentagonGluing.arc_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonGluing.arc_coords' depends on axioms: [propext, Quot.sound]\n"
+}

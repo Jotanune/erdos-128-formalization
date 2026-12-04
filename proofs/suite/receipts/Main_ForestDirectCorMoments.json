@@ -1,0 +1,13 @@
+{
+  "module": "Main_ForestDirectCorMoments",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.4738386000390165,
+  "source": "9cee22ac03c1b707ae20ea044277e6a3070c1600b145fcae9ef23ea73565aab5",
+  "olean": "44ceae3751db720ff094484fa486133717010fa155b95424313ca662d75620f1",
+  "local_import_sha256": {
+    "Main_ForestDirectCorEnclosure": "5fc1d39eb7364f66b37f5c952f8ff13bff67471d1bd43cca94d3dfd41a2e354b"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.Correlated.certified_moments' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.Correlated.smoother_prices' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

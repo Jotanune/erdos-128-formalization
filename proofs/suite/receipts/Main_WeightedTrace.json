@@ -1,0 +1,10 @@
+{
+  "module": "Main_WeightedTrace",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.714697399991564,
+  "source": "60615bdd6708f44a5c92f07907dc0108f4273eec6478614557717f63ccbc4e9c",
+  "olean": "65de5b29b5707caf497f6c5243718c537629fd7210e683c4c99a98110cee112a",
+  "output": "'SparseHalfSuite.Cuts.pair_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.weighted_trace' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

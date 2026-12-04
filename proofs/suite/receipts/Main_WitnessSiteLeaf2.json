@@ -1,0 +1,14 @@
+{
+  "module": "Main_WitnessSiteLeaf2",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 21.12031199998455,
+  "source": "f067c1a8034fb6df9f937373a6a8c478d8109f7e31adea385ef88bbfa656c178",
+  "olean": "618c054405c68a0eb7bf7ffbb5bbd07ccddb9dbcedd23c65ec1c560c06af075f",
+  "local_import_sha256": {
+    "Main_WitnessSiteData2": "aff1dd0ce226ea621107fd213125aed445c9d29b8d0f427bc3bbd56996812c5a",
+    "Main_WitnessSiteNetwork": "4384476205ab643b0189d9f43aa61cffbe7d3640d74338d3b1879c495b62eb76"
+  },
+  "output": "'SparseHalfSuite.OneSite.Leaf2.verified' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.OneSite.Leaf2.feasible' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

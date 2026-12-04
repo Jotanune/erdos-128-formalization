@@ -1,0 +1,10 @@
+{
+  "module": "Main_IntervalTrailing",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.347516099980567,
+  "source": "f40272d16f8750f42f4f6fda50a9803a9ada48003628b3dea2c937cfeaed0a84",
+  "olean": "5b3f1febca6fe539deed2a375bf28a9d4812e68b21660b85ee0b1519e76faf9e",
+  "output": "'SparseHalfSuite.ReplayBounds.suffix_mem' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.trailing_step' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

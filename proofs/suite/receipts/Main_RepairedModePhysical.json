@@ -1,0 +1,14 @@
+{
+  "module": "Main_RepairedModePhysical",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 40.586141400039196,
+  "source": "13842cbddb1799df36aba8f75d5c460000420cc27178aca082496a43d539fcc1",
+  "olean": "c5959fcc44f163bed3586f637cfa4fd1077cf1f6fbc72fdf04271ee9334025e1",
+  "local_import_sha256": {
+    "Main_RepairedModeNumeric": "2516a68f6802dee36d8dfbf21e2a2082a6e0dcfb0ef088afabac3835a3442597",
+    "Main_RepairedSimple": "d274b2b0a197c3fbf2a09c04f25be5132d105e5215209eb5ffeef800885443b4"
+  },
+  "output": "'SparseHalfSuite.RepairedPhysical.site_index' does not depend on any axioms\n'SparseHalfSuite.RepairedPhysical.site_weight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.archive_mode' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.mode_simple' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

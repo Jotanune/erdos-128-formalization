@@ -1,0 +1,35 @@
+{
+  "source_sha256": {
+    "round3_base.pkl.gz": "b1efe9711848fc0028b549ac8bb8fb7d4ef2b92f91623bb32482968a904f4668",
+    "round3_integer_base.pkl.gz": "fbec11ff1d31ea725c8e2ca28ea938bf98c052d5f9edff60c17a5e87b9958a97",
+    "round3_alt.pkl.gz": "281f7db0aaa33c62df99381c038dffda580c96eb399f1a45ea75f0218c0da88a",
+    "round3_integer_alt.pkl.gz": "c8ea4f37191683174c494a8cea716b56d7256885a20fe9b016ef32511a2d039e",
+    "round3_integer_cuts.pkl.gz": "c2490957c03c47a32ad3e5e59a094dab04c061cbbf2760b0153d81e0d4ec9536",
+    "round3_alternation.py": "974c7aa16e0aeb7cb7b88c03807b8be80c96e319890c60c1cc6dc754b0ff8f52",
+    "round3_ycuts.py": "b959910525469e77ed717cf62678bb349ec3ca9bc9d6640601fbbc0c2d2f0777"
+  },
+  "projections": {
+    "5": {
+      "marginal_types": 212,
+      "entries": 218572,
+      "labelled": 12416,
+      "denominator": 6,
+      "marked_types": 1250,
+      "admissible_masks": 1775,
+      "labelled_marked": 94272,
+      "rows": 13,
+      "entries_marked": 16250
+    },
+    "4": {
+      "marginal_types": 56,
+      "entries": 57736,
+      "labelled": 656,
+      "denominator": 30,
+      "marked_types": 222,
+      "admissible_masks": 311,
+      "labelled_marked": 3321,
+      "rows": 77,
+      "entries_marked": 17094
+    }
+  }
+}

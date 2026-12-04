@@ -1,0 +1,32 @@
+{
+  "six_types": 1031,
+  "psd_blocks": 63,
+  "cells": 19586938,
+  "nonzero": 61340,
+  "orders": {
+    "0": {
+      "root_classes": 1,
+      "extensions": 3,
+      "denominator": 20,
+      "integer_entries": 140216
+    },
+    "2": {
+      "root_classes": 6,
+      "extensions": 2,
+      "denominator": 180,
+      "integer_entries": 6823158
+    },
+    "4": {
+      "root_classes": 56,
+      "extensions": 1,
+      "denominator": 720,
+      "integer_entries": 12623564
+    }
+  },
+  "source_sha256": {
+    "round3_integer_base.pkl.gz": "fbec11ff1d31ea725c8e2ca28ea938bf98c052d5f9edff60c17a5e87b9958a97",
+    "round3_base.pkl.gz": "b1efe9711848fc0028b549ac8bb8fb7d4ef2b92f91623bb32482968a904f4668",
+    "engine_xy_n6.py": "358095d6db2b106121d3d541c8767cad47f71a4067fab38ca3c7237984e5ac4a",
+    "test_2color_n5.py": "abf7092e0c28a2e5f98f92d76b2c3257180f390b5c8a106e94163fd015b4a652"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_OptimalSlackLaw",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.099759400007315,
+  "source": "995d55eabc05606ee9510beccaf934e287e808ca945a8833d41d3be8d4e9cced",
+  "olean": "4a6fea8cae0b625fd5b5cdecb641bd7511649971cf7ce2c104f0822ca9aeba74",
+  "output": "'SparseHalfSuite.Balance.legal_label_direction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.optimal_slack_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

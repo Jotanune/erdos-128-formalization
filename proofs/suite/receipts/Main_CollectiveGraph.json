@@ -1,0 +1,10 @@
+{
+  "module": "Main_CollectiveGraph",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 9.550454999960493,
+  "source": "9469fc7638d947ddbb15e5c83d489efbfcd6fccfec2448df7e1c2d656bddfc0e",
+  "olean": "34e7c46c799866817077aeead555968fdcc64675507779fcb1e2a89726a60c05",
+  "output": "'SparseHalfSuite.Cuts.Collective.graph_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.Collective.edit_support' does not depend on any axioms\n"
+}

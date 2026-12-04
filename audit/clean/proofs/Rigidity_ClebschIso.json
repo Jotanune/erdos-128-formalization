@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "cd5a32361d3ffbec92dc64d8b2538e5d00fc831510d155784438aa362f9728de",
+  "olean": "1088b52b90b60076fd5425a1e58848696453b593a764a302f27e93ce01088a51",
+  "threads": 1,
+  "seconds": 1.6138574479991803,
+  "output": "'SparseHalfSuite.FiveNeighbours.clebsch_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiveNeighbours.rooted_isomorphism' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

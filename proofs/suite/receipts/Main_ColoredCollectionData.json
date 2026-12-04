@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredCollectionData",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.861376599990763,
+  "source": "41fd021a1ccd8c65e25b6547f33716f376ee99cc48a3e3b4d30209da7d5ed2be",
+  "olean": "6a16445d772418015000531e7b1ef0066d8caea5741817de436d53f720705d2e",
+  "local_import_sha256": {
+    "Main_ColoredCollectionReader": "e20f5f940863724192d3c19239884c0d7c80675bc3cea874f4da970009e7875a"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.extension_dimensions' depends on axioms: [propext,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

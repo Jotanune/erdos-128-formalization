@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "d94ccfac8cb1ce50210c024527213e90651e3d46db04cbf8ef7dc647a84bd5e9",
+  "olean": "89c8a91d1c826de42bd07d826227bde9b74211a0a3c17ec7bc114844e1ece40d",
+  "threads": 1,
+  "seconds": 1.539111188998504,
+  "output": "'SparseHalfSuite.ColoredCuts.Group09.cells00_included' does not depend on any axioms\n'SparseHalfSuite.ColoredCuts.Group09.cells01_included' does not depend on any axioms\n'SparseHalfSuite.ColoredCuts.Group09.strict_receipts' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

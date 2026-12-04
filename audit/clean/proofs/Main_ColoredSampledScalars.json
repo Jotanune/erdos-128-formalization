@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "b7e0b1f2bedbde2b34b98a5391715506a521e8fd547332cbb866eab21ff6c885",
+  "olean": "d6169e8685156b5865c7a151a73e6714ec202a93426d2e90b4d8b4cde5297de5",
+  "threads": 1,
+  "seconds": 9.735386186999676,
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.scalar_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.scalar_regroup' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.scalar_word' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.scalar_gate' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.scalar_point' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.sample_scalar' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredIndependentCover",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.145789600035641,
+  "source": "d9ae81e138940ebe0db752420137f068ad1cb164c4abdb0c98569d170b0e0243",
+  "olean": "610f2ec4fe10877bd45f94e10555dc4b6e0c49257ba0bf7baaeabcac44916520",
+  "output": "'SparseHalfSuite.ColoredCuts.admissible_marked_draw' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.independent_draw_cover' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

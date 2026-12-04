@@ -1,0 +1,10 @@
+{
+  "module": "Main_Core",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 19.888100300042424,
+  "source": "cc3c3899a54d55dc0530d22fdd80fb0a4f2b81e5c9fd0bae145d6d91d772192c",
+  "olean": "864d41ed507fe33770eb0ad7fd711e187c01b7341550d3bae12715f0a1ad4515",
+  "output": "'SparseHalfSuite.atom_row' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.atom_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.maximizer_degree_floor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.crossing_floor' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

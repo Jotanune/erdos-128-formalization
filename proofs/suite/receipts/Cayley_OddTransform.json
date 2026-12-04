@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_OddTransform",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.690723199979402,
+  "source": "684c65680494bc37d288d3f751523be357f5a1f593005c4ce65b83cc9c8a8ed6",
+  "olean": "20ada38e146338e98424e46a00e62b029195a281067e093898b3dce8377de6fd",
+  "output": "'SparseHalfSuite.OddTransform.geometric_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.OddTransform.inversion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.OddTransform.conjugate_mode' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.OddTransform.odd_mode' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

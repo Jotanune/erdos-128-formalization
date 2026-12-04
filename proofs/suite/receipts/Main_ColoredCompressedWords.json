@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredCompressedWords",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 2.9790121000260115,
+  "source": "07a883eeec14106f8f7e618b1b898bf00f4885ef0e58a865739a3a0d5c7c79ea",
+  "olean": "1452fc61092647f6cd710915a1a008359d4788540aba8e1215600e6df869acb4",
+  "local_import_sha256": {
+    "Main_ColoredHistogramLaw": "bc3ffcf51dbfbe37233aebe32c430a14efb6bda2a78b1856af790c62fb4d4b9c",
+    "Main_ColoredSparseOrbit": "243c9aa0764615f6621af9c7b507d6c2739927b1b139ef716c1f312ec3f6b099"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.compressFrom_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.compressed_prices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.repeated_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.weighted_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.histogram_ext' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

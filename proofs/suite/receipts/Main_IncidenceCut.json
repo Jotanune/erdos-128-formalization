@@ -1,0 +1,10 @@
+{
+  "module": "Main_IncidenceCut",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.941248700022697,
+  "source": "7a854808e756b39e547d3ec009e6c3e3aa9cba6a262585fd33065b688b7aa3d7",
+  "olean": "af7c641be55b5c707172da8867cb1ddd4251fd99181347092e518c3ca25659b3",
+  "output": "'SparseHalfSuite.Cuts.incidence_fubini' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.incidence_secant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.physical_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

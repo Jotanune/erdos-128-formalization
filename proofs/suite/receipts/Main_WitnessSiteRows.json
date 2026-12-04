@@ -1,0 +1,13 @@
+{
+  "module": "Main_WitnessSiteRows",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.313060799962841,
+  "source": "e102bae9e9229f29a943c4918b215c8a91d3b7d3e46c0abff3c3223dc0018931",
+  "olean": "81896402dc760d2873fe6cbac24c1f4ecad2098fb0e050a1be4bac22f165bd44",
+  "local_import_sha256": {
+    "Main_WitnessSiteParameters": "6913db79eaf97f680fd8e59d06e016cf861035d6c7566ae3e22dc732751c0aa4"
+  },
+  "output": "'SparseHalfSuite.OneSite.rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.OneSite.upperValue' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

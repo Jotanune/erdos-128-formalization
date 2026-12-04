@@ -1,0 +1,30 @@
+{
+  "name": "mainTypes_c0",
+  "command": [
+    "wsl",
+    "-d",
+    "Ubuntu-24.04",
+    "--user",
+    "root",
+    "--cd",
+    "/mnt/d/Proyectos/Mates/Erdos128/arxiv_suite_v2/build/printed-theorem-types",
+    "--exec",
+    "/usr/bin/timeout",
+    "-k",
+    "0.1",
+    "59",
+    "/usr/bin/unshare",
+    "--mount",
+    "--propagation",
+    "private",
+    "/bin/bash",
+    "./lean_native.sh",
+    "mainTypes_c0.lean"
+  ],
+  "seconds": 10.30999730003532,
+  "returncode": 0,
+  "threads": 1,
+  "timeout": 59,
+  "output": "TYPE SparseHalfSuite.crossing_floor\n@SparseHalfSuite.crossing_floor : ∀ {T M x y W d : ℝ},\n  0 < x → T ≤ M → 4 * M ≤ x * W + y * d → y * d ≤ x * W → 4 * T ≤ x * W + y * d ∧ 2 * T / x ≤ W\n'SparseHalfSuite.crossing_floor' depends on axioms: [propext, Classical.choice, Quot.sound]\nTYPE SparseHalfSuite.maximizer_degree_floor\n@SparseHalfSuite.maximizer_degree_floor : ∀ {ι : Type} [inst : Fintype ι] [DecidableEq ι] {A : R3Spectral.M ι},\n  R3Spectral.symm A →\n    (∀ (i j : ι), 0 ≤ A i j) →\n      ∀ {w : R3Spectral.V ι},\n        SparseHalfSuite.capacities w →\n          (∀ (p : R3Spectral.V ι), SparseHalfSuite.capacities p → SparseHalfSuite.beta A p ≤ SparseHalfSuite.beta A w) →\n            ∀ (v : ι), A v v = 0 → 0 < w v → 4 * SparseHalfSuite.beta A w ≤ R3Spectral.row A w v\n'SparseHalfSuite.maximizer_degree_floor' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "source_sha256": "59d21971a410382073d4315862913690261f742bda69e306bb68a598718c36b9"
+}

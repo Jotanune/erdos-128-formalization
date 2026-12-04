@@ -1,0 +1,10 @@
+{
+  "module": "Main_SiteMoments",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.989282900001854,
+  "source": "5089d68cee1c0e0abad4702f689b7c3c3f371cd611c6a7d7b97a21eaa4c97f6c",
+  "olean": "b6064279bc2f9ef84bc47cc82125f8c437350c808259a989de530a7a6c8cb219",
+  "output": "'SparseHalfSuite.Cuts.neighbor_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.neighbors_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.price_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.tail_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.averaged_variance' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

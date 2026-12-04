@@ -1,0 +1,10 @@
+{
+  "module": "Main_AffineCutScalar",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 28.132116699998733,
+  "source": "2f19ce87395f1bdf26370a20d1bcb1451018398f680d101732fd192d88a0970d",
+  "olean": "aa1812740f34d58ff0fafde720ab7513690db12f28792f387032e48330a0f9bc",
+  "output": "'SparseHalfSuite.Cuts.AffineResidual.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.AffineResidual.density' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.AffineResidual.pure_guard' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

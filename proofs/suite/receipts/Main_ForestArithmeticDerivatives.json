@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestArithmeticDerivatives",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.076551400008611,
+  "source": "c8e007dc6f900ff78fbc470bf9975abec976e9c59a9546edb916d065cf413b7f",
+  "olean": "0d97500285a60cd7c03cb29da57d81b76e29994ce4ef408766db5fc642a00e0a",
+  "output": "'SparseHalfSuite.ForestArithmetic.Expr.eval_coordinateLine_at' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.coordinateLine_contains' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.Expr.derivative_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.Expr.derivative_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "ae127bd1108519958a8207a14e2cc08843d88cf12f14952ce8203ba40e9ea4c6",
+  "olean": "605041464dbeb5db1b7a6bdc6e786413fa1da6b6313072cb45458f0e02b7ddb2",
+  "threads": 1,
+  "seconds": 3.4856670569970447,
+  "output": "'SparseHalfSuite.TraceCut.row_on_set' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.cross_on_sets' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.independent_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.sections_add' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.cost_union' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.trace_independent' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.TraceCut.trace_intersection' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.TraceCut.trace_outside' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.weighted_split' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_SupportAccepted",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.633106800029054,
+  "source": "5a75dceef0862160a5cb971e1a436225a3d4f49c8c34c46b2df6a73c4df35baf",
+  "olean": "a017e696631f4c83b2035654feaeb3f96ef08f2abb042800c7d49010cd1142ca",
+  "output": "'SparseHalfSuite.ChvatalModel.Supports.active_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.support_classification' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.viable_card' depends on axioms: [propext, Quot.sound]\n"
+}

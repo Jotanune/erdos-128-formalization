@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredLedgerCase04",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.905118000053335,
+  "source": "f5086a1c02e8d49ddba0d253f50f1b6b0e2219fc83231619dec3f0e475d35e6e",
+  "olean": "4abec0d11bc9bec9a8a3954a505865be2a38f7f8b654006f9247079a0c09ef27",
+  "local_import_sha256": {
+    "Main_ColoredLedgerColumns": "5c6b2965b83cc461dbd80953b6e44aea5f5f69d69f299bc5f8c8c646cb640aa5",
+    "Main_ColoredLedgerOwner": "6b64342060c0bb23a86a426d3639b91034070eefb7bd56db28b353962b572d84"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive04.exact_charges' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

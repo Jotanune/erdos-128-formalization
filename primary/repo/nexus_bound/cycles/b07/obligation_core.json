@@ -1,0 +1,17 @@
+{
+  "statement": "For every finite simple triangle-free graph G with normalized nonnegative real capacities w, if the minimum interior cut energy i(G,w) > 411/10000 and every minimum cut has a smaller side of mass 3/8 < x < 4339/10000, then beta(G,w) < 489/20000.",
+  "instance": "BOUND_STEP_0_B07_INTERIOR_CORE",
+  "hypotheses": [
+    "finite simple triangle-free graph",
+    "normalized nonnegative capacities",
+    "minimum interior cut energy i(G,w) > 411/10000"
+  ],
+  "representation": "real weighted physical half of mass 1/2, each unordered edge counted once",
+  "quantifier": "forall",
+  "parent_goal": "caa171c176c265f1d8d0c2cd5da0ba485d12bb717f79fc4bd0ab815fd7b9dc00",
+  "reduction_plan": {
+    "target_open_goal": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+    "kind": "decomposition",
+    "complementary_gap": "For every finite simple triangle-free graph G with normalized nonnegative real capacities w, if the minimum interior cut energy i(G,w) > 411/10000 and every minimum cut has a smaller side of mass 3/8 < x < 23/50 and some minimum cut has a smaller side of mass x >= 4339/10000, then beta(G,w) < 489/20000."
+  }
+}

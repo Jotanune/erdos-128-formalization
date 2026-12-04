@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_PatternExhaustion",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.726797499984968,
+  "source": "5b8dd712c12ef7f1f3927fe838da6f50eea4808ce1b6209e0697dd8399edb8c9",
+  "olean": "ff44c9ee12dc647572a819212ab7084e0a6cf31e6ee5bc8acb572200de44dc67",
+  "output": "'SparseHalfSuite.Graphon.saturated_pair_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.hub_pair_exhaustion' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

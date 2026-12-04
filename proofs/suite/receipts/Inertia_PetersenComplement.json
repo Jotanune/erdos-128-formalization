@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_PetersenComplement",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.373306199966464,
+  "source": "130a5169266fc1d0cdee9306a8caf59856c8551b938b09bddf35018f3f3053c2",
+  "olean": "996a1f7f1f7b3664d4e63cda9d816c0fcf714496d7f6218e0802768839243202",
+  "output": "'SparseHalfSuite.PetersenPieces.complementary_hands' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.PetersenPieces.cast_hand_cross' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.fixed_hand_seven' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,1473 @@
+{
+  "obligations": {
+    "nodes": 15,
+    "closed": 6,
+    "closure_percent": "40",
+    "open_frontier": [
+      "6dcc36780e98e1112987c983cd8c5a03ede68dcc5a01c1a17327397d54fa91f2",
+      "83379d3988b5537f3958c33257433e13ad0821c5184360a102af6431705a8eb1",
+      "af02f958d53722adc46b0366bbf12ab6ad4238d54116aa71087601036558dd76"
+    ]
+  },
+  "root_progress": {
+    "root_connected_nodes": [
+      "2521986a07263ccd79a80e07fa86943652c649013f63b6874bc111fa14f29dc2",
+      "3c1330ace3eb0c90dc7581b671763f3c246e42d152b536896f48d2bb365fe454",
+      "444200db6182bdd019e6a334a88171d845f118ae1373c873c2738b7a1d47ff07",
+      "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "6dcc36780e98e1112987c983cd8c5a03ede68dcc5a01c1a17327397d54fa91f2",
+      "762596de065e041141b19c54da41db2670fa0093448aa3adfa20c167a9201396",
+      "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118",
+      "7f7df7a3f7edd48dc95bda52afd756d715fc7511a54a64a1ca29ad40b270c514",
+      "83379d3988b5537f3958c33257433e13ad0821c5184360a102af6431705a8eb1",
+      "af02f958d53722adc46b0366bbf12ab6ad4238d54116aa71087601036558dd76",
+      "b64c91d35bd2a93ce4cf31a9bd2cec440d6f322e455ea044dac4e5ed5cdabb2e",
+      "caa171c176c265f1d8d0c2cd5da0ba485d12bb717f79fc4bd0ab815fd7b9dc00",
+      "dd31202cc95a9c0a94f6e4055418b17022dd36b9eb1264426cf23969572a8b70",
+      "e5ff8a769f1b33f23b7cc4fcfdd5f0aadb7c24a3819628bf37aa05297148ea81",
+      "f1708f024cba01047e7a037a2959721c42158e6a794c300c6b5bfc924f36424a"
+    ],
+    "root_connected_closed_count": 6,
+    "root_closure_percent": "40",
+    "orphan_closed_count": 0,
+    "orphan_closed_nodes": [],
+    "licensed_root_reductions": 7,
+    "root_stagnation_cycles": 4
+  },
+  "root_impact_policy": "strict-root",
+  "max_orphan_closed": 1,
+  "focus": {
+    "type": "focus",
+    "schema_version": 1,
+    "operation": "set",
+    "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+    "track": "cut-tilted-inductive-half-stationarity",
+    "depth_budget": 5,
+    "hypothesis": "Una violación de 2449/100000 admite un representante de menor soporte para un objetivo inclinado de corte que conserva las guardas a 489/20000, la restitución de incidencias y la saturación transversal de todo mínimo. Descartar ese representante usando ambos mecanismos.",
+    "stop_if": "Bajada universal racional auditada al excluir todos los representantes inclinados, o NO-GO terminal con alcance sobre el acoplamiento propuesto.",
+    "active": false,
+    "status": "budget_exhausted",
+    "cycles_consumed": 5,
+    "last_technical_progress": {
+      "event_ref": "journal:discovery:restricted-family:b14-homothetic-root-neighborhood-restoration",
+      "type": "discovery",
+      "obligation_key": "83379d3988b5537f3958c33257433e13ad0821c5184360a102af6431705a8eb1"
+    },
+    "event_ref": "journal:focus:eec5b5d31f6b4245c8a900e4b18bca730ea396029816a7df60ccfe5d25e31c2c"
+  },
+  "economics": {
+    "closed_obligations": 6,
+    "handoff_turns": 51,
+    "campaign_attempts": 15,
+    "precomputation_vetoes": 0,
+    "measured_evaluations": 0,
+    "unmetered_zoo_runs": 0,
+    "evaluations_per_closed_obligation": "0",
+    "agent_turns_per_closed_obligation": "17/2",
+    "precomputation_veto_rate": "0"
+  },
+  "handoffs": [
+    {
+      "event_ref": "journal:handoff:44f93b0114672a12ad544e3330f701476112ee3bafaf8e333973eed8dcc2ccde",
+      "role": "strategist",
+      "agent_id": "/root/strategist_b1",
+      "outcome": "proposed",
+      "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "output_ref": "journal:campaign:b01-joint-degree-budget:1:open:preflight",
+      "wall_ms": 348817,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:8a4a5effe61a52348fab30d518a7e83118e746c98713defb2584e82136acb716",
+      "role": "adversary",
+      "agent_id": "/root/adversary_b1",
+      "outcome": "survived",
+      "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "output_ref": "journal:campaign:b01-joint-degree-budget:1:open:preflight",
+      "wall_ms": 179805,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:ba2b1fcdd6ca461040e8f37dbc90ce5a487540e3ea3cd43734aa80594c321a54",
+      "role": "auditor",
+      "agent_id": "/root/auditor_b1",
+      "outcome": "approved",
+      "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "output_ref": "journal:discovery:restricted-family:b01-residual-discount-degree-chord",
+      "wall_ms": 282275,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:61944ce58029dfffaa7328aa1784b89c478797e169162fe0a0e32e752aeb96c0",
+      "role": "strategist",
+      "agent_id": "/root/strategist_b2",
+      "outcome": "proposed",
+      "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "output_ref": "journal:campaign:b02-positive-price-box:1:open:preflight",
+      "wall_ms": 443069,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:f36c601893301fdc41846a43715037459e470effff56435f321f52f194c98d68",
+      "role": "adversary",
+      "agent_id": "/root/adversary_b2",
+      "outcome": "survived",
+      "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "output_ref": "journal:campaign:b02-positive-price-box:1:open:preflight",
+      "wall_ms": 519549,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:99f4b60a10b0e464acb48a7f330736775271d1bd4a949c8d184d3f702a244877",
+      "role": "auditor",
+      "agent_id": "/root/auditor_b2",
+      "outcome": "rejected",
+      "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "output_ref": "journal:discovery:restricted-family:b02-positive-price-box",
+      "wall_ms": 432965,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:99f510f74d9c0f5ebd3a5bbada1819c4bb4b5e4ca1649fe66ad596cde77468e0",
+      "role": "strategist",
+      "agent_id": "/root/strategist_b3",
+      "outcome": "proposed",
+      "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "output_ref": "journal:campaign:b03-uniform-low-cut:1:open:preflight",
+      "wall_ms": 352296,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:6d7a8bf26d9cbe9d769c72908a2f05f1be97abf7dd74b9d01c63a0d497485a39",
+      "role": "adversary",
+      "agent_id": "/root/adversary_b3",
+      "outcome": "survived",
+      "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "output_ref": "journal:campaign:b03-uniform-low-cut:1:open:preflight",
+      "wall_ms": 360788,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:14fcea3cae62d99d0b9c84cd5651f32bb05f6747f22fdbf7f8e01a8c493f1ee6",
+      "role": "auditor",
+      "agent_id": "/root/auditor_b3",
+      "outcome": "approved",
+      "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "output_ref": "journal:discovery:restricted-family:b03-uniform-low-cut-extension",
+      "wall_ms": 440859,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:29cacb46a7a82a91bed6a1137e8e4de7be7195117ba7234f4e322ca9689a6578",
+      "role": "formalizer",
+      "agent_id": "/root/formalizer_b3",
+      "outcome": "formalized",
+      "obligation_key": "dd31202cc95a9c0a94f6e4055418b17022dd36b9eb1264426cf23969572a8b70",
+      "output_ref": "journal:proof:certify:23c9bb5fb9818c91d7a2fc6377eaba2986fca9f103b16f1c2baa0d2404201256",
+      "wall_ms": 217617,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:55654e3f08526613a273e5b4fadcbbd1ed00b39e5b37d88def13028e3ebab9b1",
+      "role": "strategist",
+      "agent_id": "/root/strategist_b4",
+      "outcome": "proposed",
+      "obligation_key": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118",
+      "output_ref": "journal:campaign:b04-high-cut-cubic-catalog:1:open:preflight",
+      "wall_ms": 506980,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:d16f6720d77afd68bbcb61bcf52fec52d5571ea8fe40c5e61e7fa0f79e1d02d9",
+      "role": "adversary",
+      "agent_id": "/root/adversary_b4",
+      "outcome": "survived",
+      "obligation_key": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118",
+      "output_ref": "journal:campaign:b04-high-cut-cubic-catalog:1:open:preflight",
+      "wall_ms": 257256,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:d8538913f759fbb1d766bbf9c89d5486903bb1f9354618fb95e328866aac5f91",
+      "role": "auditor",
+      "agent_id": "/root/auditor_b4",
+      "outcome": "approved",
+      "obligation_key": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118",
+      "output_ref": "journal:discovery:restricted-family:b04-lifted-conversion-at-three-twenty-fifths",
+      "wall_ms": 480684,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:f618b09378b8fd708114ec0f16160fa9b01bc03c3be3ed280e6a8fcadbb9162b",
+      "role": "strategist",
+      "agent_id": "/root/strategist_b5",
+      "outcome": "proposed",
+      "obligation_key": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118",
+      "output_ref": "journal:campaign:b05-high-cut-exterior-mass:1:open:preflight",
+      "wall_ms": 390498,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:62e28ae7bad9cdc15ed2dd2ffa52c305362de0a3466c6fe949ee1e3a5055c983",
+      "role": "adversary",
+      "agent_id": "/root/adversary_b5",
+      "outcome": "survived",
+      "obligation_key": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118",
+      "output_ref": "journal:campaign:b05-high-cut-exterior-mass:1:open:preflight",
+      "wall_ms": 386449,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:11b357eb23e5df7091a82a9c2347a0444e02fd018494aa1263853c71d97e5c55",
+      "role": "auditor",
+      "agent_id": "/root/auditor_b5",
+      "outcome": "approved",
+      "obligation_key": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118",
+      "output_ref": "journal:discovery:externally-conditioned:b05-shifted-pure-moment-lower-root",
+      "wall_ms": 546504,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:bb7954db2b89ae47a3f3af7549ceb9cd0125ce51aa9399cf4aa3380e8d943d3c",
+      "role": "formalizer",
+      "agent_id": "/root/formalizer_b5",
+      "outcome": "formalized",
+      "obligation_key": "3c1330ace3eb0c90dc7581b671763f3c246e42d152b536896f48d2bb365fe454",
+      "output_ref": "journal:proof:certify:bbda7dbf5b61f872b49f50056b9e0ae8a05e07294faa596436b33546bc8ce76a",
+      "wall_ms": 271435,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:2b65b6bfe9e595db3303b178e38dbe4cf33831867da49663c2049a94323c0117",
+      "role": "strategist",
+      "agent_id": "/root/strategist_b6",
+      "outcome": "proposed",
+      "obligation_key": "caa171c176c265f1d8d0c2cd5da0ba485d12bb717f79fc4bd0ab815fd7b9dc00",
+      "output_ref": "journal:campaign:b06-interior-complement-convex-budget:1:open:preflight",
+      "wall_ms": 476111,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:0d699aaeee858d1825a5e0008603b1aed0edc8514da30fbb4330e2c4a46a0e52",
+      "role": "adversary",
+      "agent_id": "/root/adversary_b6",
+      "outcome": "survived",
+      "obligation_key": "caa171c176c265f1d8d0c2cd5da0ba485d12bb717f79fc4bd0ab815fd7b9dc00",
+      "output_ref": "journal:campaign:b06-interior-complement-convex-budget:1:open:preflight",
+      "wall_ms": 376320,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:ec2e0801c14ab20b5b00cc52fbfff50217bf3834898b8e1a2180b2b6abb06611",
+      "role": "auditor",
+      "agent_id": "/root/auditor_b6",
+      "outcome": "approved",
+      "obligation_key": "caa171c176c265f1d8d0c2cd5da0ba485d12bb717f79fc4bd0ab815fd7b9dc00",
+      "output_ref": "journal:discovery:restricted-family:b06-convex-complement-tangent-at-seven-hundredths",
+      "wall_ms": 620357,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:d4de1519c730615baa54af92147c2542f17c64bf62f50a70d724ed844283f651",
+      "role": "strategist",
+      "agent_id": "/root/strategist_b7",
+      "outcome": "proposed",
+      "obligation_key": "caa171c176c265f1d8d0c2cd5da0ba485d12bb717f79fc4bd0ab815fd7b9dc00",
+      "output_ref": "journal:campaign:b07-interior-same-cut-right-mass:1:open:preflight",
+      "wall_ms": 420472,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:e0c9791b67ca1d7f2f8f6435aa99d025177cd047b87a08cfe32db3a6592ba75e",
+      "role": "adversary",
+      "agent_id": "/root/adversary_b7",
+      "outcome": "survived",
+      "obligation_key": "caa171c176c265f1d8d0c2cd5da0ba485d12bb717f79fc4bd0ab815fd7b9dc00",
+      "output_ref": "journal:campaign:b07-interior-same-cut-right-mass:1:open:preflight",
+      "wall_ms": 392117,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:6fd0cfff36f969234b75c6dccc9af60be3cd7edb6c31b4be49f3af8f74c527fc",
+      "role": "auditor",
+      "agent_id": "/root/auditor_b7",
+      "outcome": "approved",
+      "obligation_key": "caa171c176c265f1d8d0c2cd5da0ba485d12bb717f79fc4bd0ab815fd7b9dc00",
+      "output_ref": "journal:discovery:externally-conditioned:b07-tighter-uniform-interior-right-mass",
+      "wall_ms": 614020,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:79c280d1601f3b979c6976918d8015992fb9aa9f22b26858d02eb21a1dd05c0f",
+      "role": "formalizer",
+      "agent_id": "/root/formalizer_b7",
+      "outcome": "formalized",
+      "obligation_key": "2521986a07263ccd79a80e07fa86943652c649013f63b6874bc111fa14f29dc2",
+      "output_ref": "journal:proof:certify:5f3d2253b4941b033217f93aaffd0ee86ca3af3bda46f356e6f5f07155db0fdb",
+      "wall_ms": 256252,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:e0562fc7e6c0bb0d6774a542fc97e82f8c4bd523c6c1f9102f6b925820f52288",
+      "role": "strategist",
+      "agent_id": "strategist_b8",
+      "outcome": "proposed",
+      "obligation_key": "e5ff8a769f1b33f23b7cc4fcfdd5f0aadb7c24a3819628bf37aa05297148ea81",
+      "output_ref": "journal:campaign:b08-core-same-cut-density-tail:1:open:preflight",
+      "wall_ms": 361210,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:f8f962bb038f33b7c4bc7ae6bb971c81e5714e0d099a5e4a9c0a4f1c3cd28860",
+      "role": "adversary",
+      "agent_id": "adversary_b8",
+      "outcome": "survived",
+      "obligation_key": "e5ff8a769f1b33f23b7cc4fcfdd5f0aadb7c24a3819628bf37aa05297148ea81",
+      "output_ref": "journal:campaign:b08-core-same-cut-density-tail:1:open:preflight",
+      "wall_ms": 353723,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:b92b4546501057e8a0949726f4598fdcf3ca1c1a88f562291b99d4b2d8bf6af8",
+      "role": "auditor",
+      "agent_id": "auditor_b8",
+      "outcome": "approved",
+      "obligation_key": "e5ff8a769f1b33f23b7cc4fcfdd5f0aadb7c24a3819628bf37aa05297148ea81",
+      "output_ref": "journal:discovery:externally-conditioned:b08-tighter-uniform-central-density-tail",
+      "wall_ms": 417710,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:fb2d7ddb1573e35bc3ca9bc8b081f041390632fdf04d0e4858bcee13aa5137c8",
+      "role": "formalizer",
+      "agent_id": "formalizer_b8",
+      "outcome": "formalized",
+      "obligation_key": "7f7df7a3f7edd48dc95bda52afd756d715fc7511a54a64a1ca29ad40b270c514",
+      "output_ref": "journal:proof:certify:05b5117e3e381932e52135315efb1b7e622ba90634fe3fea830e07035e687e8b",
+      "wall_ms": 272470,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:016d539b8b0592350c35e5d2a0d7287dbac29826d5d8ad99a9fed8a313c26089",
+      "role": "strategist",
+      "agent_id": "strategist_b9",
+      "outcome": "proposed",
+      "obligation_key": "b64c91d35bd2a93ce4cf31a9bd2cec440d6f322e455ea044dac4e5ed5cdabb2e",
+      "output_ref": "journal:campaign:b09-dense-core-joint-cut-density-budget:1:open:preflight",
+      "wall_ms": 294226,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:d9a22d2ba239023659f961cc80882989b0a0683e06f3686def199bbc20ca99a4",
+      "role": "adversary",
+      "agent_id": "adversary_b9",
+      "outcome": "survived",
+      "obligation_key": "b64c91d35bd2a93ce4cf31a9bd2cec440d6f322e455ea044dac4e5ed5cdabb2e",
+      "output_ref": "journal:campaign:b09-dense-core-joint-cut-density-budget:1:open:preflight",
+      "wall_ms": 404900,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:3cae54431e07553703cb43dfe05f5afc9ed625686434ad34565ae3152f389813",
+      "role": "auditor",
+      "agent_id": "auditor_b9",
+      "outcome": "approved",
+      "obligation_key": "b64c91d35bd2a93ce4cf31a9bd2cec440d6f322e455ea044dac4e5ed5cdabb2e",
+      "output_ref": "journal:discovery:externally-conditioned:b09-tighter-dense-core-joint-budget",
+      "wall_ms": 396497,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:ff954af84efb7922fae34bce76f14b9a866c1cb8b285d54e3011d667d5926f8f",
+      "role": "formalizer",
+      "agent_id": "formalizer_b9",
+      "outcome": "formalized",
+      "obligation_key": "762596de065e041141b19c54da41db2670fa0093448aa3adfa20c167a9201396",
+      "output_ref": "journal:proof:certify:edabcaa0dd727fbb431b1e50d6ec333ef0c830e7de5feeb63eeff4b332f3db8c",
+      "wall_ms": 361938,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:42c6592e9f488214e4caaa8fc36c390d041b98ec2e186ac73be3dfdfb8bc02b7",
+      "role": "strategist",
+      "agent_id": "strategist_b10",
+      "outcome": "proposed",
+      "obligation_key": "6dcc36780e98e1112987c983cd8c5a03ede68dcc5a01c1a17327397d54fa91f2",
+      "output_ref": "journal:campaign:b10-core-price-prefix-direct-debit:1:open:preflight",
+      "wall_ms": 680758,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:c29dfd0b078056048a1cd185b1797d7221e435c63a367cb43a1689fee93d6e22",
+      "role": "adversary",
+      "agent_id": "adversary_b10",
+      "outcome": "survived",
+      "obligation_key": "6dcc36780e98e1112987c983cd8c5a03ede68dcc5a01c1a17327397d54fa91f2",
+      "output_ref": "journal:campaign:b10-core-price-prefix-direct-debit:1:open:preflight",
+      "wall_ms": 375334,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:8366442cb69ba64d822ed800262f7ab333afd1f65014ac77c84a4295e764cb59",
+      "role": "auditor",
+      "agent_id": "auditor_b10",
+      "outcome": "rejected",
+      "obligation_key": "6dcc36780e98e1112987c983cd8c5a03ede68dcc5a01c1a17327397d54fa91f2",
+      "output_ref": "journal:discovery:restricted-family:b10-direct-prefix-debit-on-separator-fiber",
+      "wall_ms": 400439,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:5534cf368515dda315582cc8c81e5ea06479fd6229a41317cba3da31f6d05dd5",
+      "role": "strategist",
+      "agent_id": "strategist_b11",
+      "outcome": "proposed",
+      "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "output_ref": "journal:campaign:b11-bound-step-pure-cut-tilted-selection:1:open:preflight",
+      "wall_ms": 401213,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:3a7c4026fccb07fedddeaf8debddd40609781fbb5bc5e4c9163f9d27cebf1119",
+      "role": "adversary",
+      "agent_id": "adversary_b11",
+      "outcome": "survived",
+      "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "output_ref": "journal:campaign:b11-bound-step-pure-cut-tilted-selection:1:open:preflight",
+      "wall_ms": 253217,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:468f91bfa64edeeb05a4a5b00426018b4a42568589e9d68268c494c211c7eb71",
+      "role": "auditor",
+      "agent_id": "auditor_b11",
+      "outcome": "approved",
+      "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "output_ref": "journal:discovery:externally-conditioned:b11-positive-cross-edge-exchange-drop",
+      "wall_ms": 445750,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:971684f9cf46ae5bff66119122fea7ead8f6ed14b94c1f6f8361f1febfc1a3c7",
+      "role": "formalizer",
+      "agent_id": "formalizer_b11",
+      "outcome": "formalized",
+      "obligation_key": "444200db6182bdd019e6a334a88171d845f118ae1373c873c2738b7a1d47ff07",
+      "output_ref": "journal:proof:certify:c3658366fda382d6141704dba2e8c78aec5137f2250a2d552e843719d9d0888e",
+      "wall_ms": 1343,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:6233358112fa09e14bdd557c23ee5658763131f256f2c8c34c608cd14c316341",
+      "role": "strategist",
+      "agent_id": "strategist_b12",
+      "outcome": "proposed",
+      "obligation_key": "83379d3988b5537f3958c33257433e13ad0821c5184360a102af6431705a8eb1",
+      "output_ref": "journal:campaign:b12-affine-cut-debit-prefix-selection:1:open:preflight",
+      "wall_ms": 533490,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:9ec36458a96832d5cbaeef0d0bde9c5ce923c045b189aa02e7bb2dee440c5a74",
+      "role": "adversary",
+      "agent_id": "adversary_b12",
+      "outcome": "survived",
+      "obligation_key": "83379d3988b5537f3958c33257433e13ad0821c5184360a102af6431705a8eb1",
+      "output_ref": "journal:campaign:b12-affine-cut-debit-prefix-selection:1:open:preflight",
+      "wall_ms": 268233,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:b87cb50d25c6a11a7f29bad6ee7356b7a6452882b1d24a9641eeeb875f0f77c2",
+      "role": "auditor",
+      "agent_id": "auditor_b12",
+      "outcome": "approved",
+      "obligation_key": "83379d3988b5537f3958c33257433e13ad0821c5184360a102af6431705a8eb1",
+      "output_ref": "journal:discovery:restricted-family:b12-affine-low-cut-residual-half-energy",
+      "wall_ms": 347723,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:d0ac5362909ee34cf108cbb1534b16a737078a997c282a838883863fa8bbbdd5",
+      "role": "strategist",
+      "agent_id": "strategist_b13",
+      "outcome": "proposed",
+      "obligation_key": "83379d3988b5537f3958c33257433e13ad0821c5184360a102af6431705a8eb1",
+      "output_ref": "journal:campaign:b13-complementary-signed-prefix:1:open:preflight",
+      "wall_ms": 434858,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:0875b5df9423b23178a822517fe0c9eecb2da9b171925c4e253ee88479b35adc",
+      "role": "adversary",
+      "agent_id": "adversary_b13",
+      "outcome": "survived",
+      "obligation_key": "83379d3988b5537f3958c33257433e13ad0821c5184360a102af6431705a8eb1",
+      "output_ref": "journal:campaign:b13-complementary-signed-prefix:1:open:preflight",
+      "wall_ms": 338526,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:33586a184b668aed7a0bfef0776c1876f5d0b4e33a48a09b7b24d02cd7cdad97",
+      "role": "auditor",
+      "agent_id": "auditor_b13",
+      "outcome": "approved",
+      "obligation_key": "83379d3988b5537f3958c33257433e13ad0821c5184360a102af6431705a8eb1",
+      "output_ref": "journal:discovery:restricted-family:b13-complementary-signed-prefix",
+      "wall_ms": 410817,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:f3898208beb748df4a1abac7e89fc06307e2227ddc67235ee5d9c80bfcb3a234",
+      "role": "strategist",
+      "agent_id": "strategist_b14",
+      "outcome": "proposed",
+      "obligation_key": "83379d3988b5537f3958c33257433e13ad0821c5184360a102af6431705a8eb1",
+      "output_ref": "journal:campaign:b14-homothetic-root-neighborhood-restoration:1:open:preflight",
+      "wall_ms": 422802,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:e763af4687a750821f95064ca6be952750ffb88557e2059f56fe136165bfb854",
+      "role": "adversary",
+      "agent_id": "adversary_b14",
+      "outcome": "survived",
+      "obligation_key": "83379d3988b5537f3958c33257433e13ad0821c5184360a102af6431705a8eb1",
+      "output_ref": "journal:campaign:b14-homothetic-root-neighborhood-restoration:1:open:preflight",
+      "wall_ms": 296415,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:cea31146eacb03f7dc8e246140201f4ac339295366f7b268fa66c628056bac59",
+      "role": "auditor",
+      "agent_id": "auditor_b14",
+      "outcome": "approved",
+      "obligation_key": "83379d3988b5537f3958c33257433e13ad0821c5184360a102af6431705a8eb1",
+      "output_ref": "journal:discovery:restricted-family:b14-homothetic-root-neighborhood-restoration",
+      "wall_ms": 371860,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:ca3f757bd2db520a17adb187494aa17da680f758bd26d9742e3a9305ccb3d170",
+      "role": "strategist",
+      "agent_id": "strategist_b15",
+      "outcome": "proposed",
+      "obligation_key": "83379d3988b5537f3958c33257433e13ad0821c5184360a102af6431705a8eb1",
+      "output_ref": "journal:campaign:b15-rooted-mean-price-with-aggregated-pure-profile:1:open:preflight",
+      "wall_ms": 488656,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:9d5e54fe8b902d01bceaf921ae795321e581010f69d6144e3f61a35887d15392",
+      "role": "adversary",
+      "agent_id": "adversary_b15",
+      "outcome": "survived",
+      "obligation_key": "83379d3988b5537f3958c33257433e13ad0821c5184360a102af6431705a8eb1",
+      "output_ref": "journal:campaign:b15-rooted-mean-price-with-aggregated-pure-profile:1:open:preflight",
+      "wall_ms": 254168,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:42d4a0582d9e96ae52b9b4a24788a7950f393b19682f32c798c692b69d9557a3",
+      "role": "auditor",
+      "agent_id": "auditor_b15",
+      "outcome": "rejected",
+      "obligation_key": "83379d3988b5537f3958c33257433e13ad0821c5184360a102af6431705a8eb1",
+      "output_ref": "journal:discovery:restricted-family:b15-root-budget-dominated-by-b04-b11-m3",
+      "wall_ms": 415222,
+      "evaluations": 0
+    }
+  ],
+  "domain": "erdos128-bound",
+  "journal_events": 190,
+  "zoo_digest": "189e157f175ed45b995c6cacfd98bc4b8216d302a923c0cf0b15f6dfd16f7726",
+  "archival": false,
+  "nogo_policy": "block-documented",
+  "diagnoses": [],
+  "closed_branches": [],
+  "active_tier_s": [
+    {
+      "branch": "b01-joint-degree-budget",
+      "campaign": {
+        "branch": "b01-joint-degree-budget",
+        "paradigm": "bcl-joint-degree-budget",
+        "scope": "universal",
+        "purpose": "reduction",
+        "version": 1,
+        "claim": "For the same cut and every reference b, G_b >= max(0, r*m_b+2*m), and E_pi G_b equals E_nu[W*(r-d)_+ + (1-W)*(d-r)_+].",
+        "parent": null,
+        "bridge": "A necessary condition for every putative excess on the upper root. Its incorporation in a continuous consumer and whole-root coverage remain open.",
+        "objects": [],
+        "fixed_base": false,
+        "new_leaves": 0,
+        "radius_only": false,
+        "phase": "open",
+        "repair_of": null,
+        "repair_note": "",
+        "pivot_from": null,
+        "domain": "erdos128-bound",
+        "family": "bcl-minimum-cut-upper-root-joint-moments",
+        "hypotheses": [
+          "finite-simple-triangle-free-graph",
+          "normalized-nonnegative-capacities",
+          "same-optimal-cut"
+        ],
+        "reopen_evidence": {},
+        "parameters": {
+          "edge_count": "unordered-once",
+          "proof": "b01-linear-incidence",
+          "source": "cycles/b01/strategy.md"
+        },
+        "addresses": {},
+        "semantic": null,
+        "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413"
+      },
+      "decision": {
+        "allowed": true,
+        "reason": "Constructive triage does not apply.",
+        "tier": 3,
+        "autopsy": [],
+        "code": "deduction_verified"
+      }
+    },
+    {
+      "branch": "b03-uniform-low-cut",
+      "campaign": {
+        "branch": "b03-uniform-low-cut",
+        "paradigm": "bcl-uniform-low-cut",
+        "scope": "universal",
+        "purpose": "reduction",
+        "version": 1,
+        "claim": "For every finite simple triangle-free graph with normalized nonnegative capacities, minimum internal cut energy i <= 411/10000 implies beta < 489/20000.",
+        "parent": null,
+        "bridge": "For BOUND_STEP_0 use witness 489/20000 and complementary low and high cut branches. The high-cut branch requires coverage at the same threshold.",
+        "objects": [],
+        "fixed_base": false,
+        "new_leaves": 0,
+        "radius_only": false,
+        "phase": "open",
+        "repair_of": null,
+        "repair_note": "",
+        "pivot_from": null,
+        "domain": "erdos128-bound",
+        "family": "bcl-minimum-cut-upper-root-joint-moments",
+        "hypotheses": [
+          "finite-simple-triangle-free-graph",
+          "normalized-nonnegative-capacities",
+          "same-optimal-cut"
+        ],
+        "reopen_evidence": {},
+        "parameters": {
+          "edge_count": "unordered-once",
+          "mass_quota": "1/2",
+          "source": "cycles/b03/strategy.md",
+          "certificate_sha256": "739463e2c99e4446819ab2b22ff2ff94aa44938fab56c001eed14b1a95c6a52e",
+          "cut_cap": "411/10000",
+          "target": "489/20000"
+        },
+        "addresses": {},
+        "semantic": null,
+        "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413"
+      },
+      "decision": {
+        "allowed": true,
+        "reason": "Constructive triage does not apply.",
+        "tier": 3,
+        "autopsy": [],
+        "code": "deduction_verified"
+      }
+    },
+    {
+      "branch": "b04-high-cut-cubic-catalog",
+      "campaign": {
+        "branch": "b04-high-cut-cubic-catalog",
+        "paradigm": "bcl-high-cut-cubic-catalog",
+        "scope": "universal",
+        "purpose": "reduction",
+        "version": 1,
+        "claim": "In the same-cut two-reference budget at T = 489/20000 on the high-cut branch, each of the 19 positive-tangency quadratic minorants in the B4 catalog admits the declared positive ordinate lift with the same slope and curvature.",
+        "parent": null,
+        "bridge": "Use the increased exact dual ceiling at 489/20000 on the unresolved high-cut boxes. Full coverage and prefix validation remain obligations.",
+        "objects": [],
+        "fixed_base": false,
+        "new_leaves": 0,
+        "radius_only": false,
+        "phase": "open",
+        "repair_of": null,
+        "repair_note": "",
+        "pivot_from": null,
+        "domain": "erdos128-bound",
+        "family": "bcl-minimum-cut-upper-root-joint-moments",
+        "hypotheses": [
+          "finite-simple-triangle-free-graph",
+          "normalized-nonnegative-capacities",
+          "same-optimal-cut"
+        ],
+        "reopen_evidence": {},
+        "parameters": {
+          "edge_count": "unordered-once",
+          "mass_quota": "1/2",
+          "target": "489/20000",
+          "strict_cut_floor": "411/10000",
+          "source": "cycles/b04/strategy.md",
+          "lifted_minorants": 19,
+          "cubic_constant": "163/500",
+          "certificate": "cycles/b04/catalog_certificate.json",
+          "certificate_sha256": "cda4a12c33cd4fe2104655a29f167bb184b10071608ce45f9b042728ff865feb"
+        },
+        "addresses": {},
+        "semantic": null,
+        "obligation_key": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118"
+      },
+      "decision": {
+        "allowed": true,
+        "reason": "Constructive triage does not apply.",
+        "tier": 3,
+        "autopsy": [],
+        "code": "deduction_verified"
+      }
+    },
+    {
+      "branch": "b05-high-cut-exterior-mass",
+      "campaign": {
+        "branch": "b05-high-cut-exterior-mass",
+        "paradigm": "bcl-exterior-mass-with-shifted-pure-moment",
+        "scope": "universal",
+        "purpose": "reduction",
+        "version": 1,
+        "claim": "For every finite simple triangle-free graph with normalized nonnegative real capacities and minimum interior cut energy i > 411/10000, if some minimum cut has smaller side of mass x <= 3/8 or x >= 23/50, then beta < 489/20000.",
+        "parent": null,
+        "bridge": "At the same target and on the same high-cut obligation, retain only 3/8 < x < 23/50. The remaining interior coverage and a licensed union are still required.",
+        "objects": [],
+        "fixed_base": false,
+        "new_leaves": 0,
+        "radius_only": false,
+        "phase": "open",
+        "repair_of": null,
+        "repair_note": "",
+        "pivot_from": null,
+        "domain": "erdos128-bound",
+        "family": "bcl-minimum-cut-upper-root-joint-moments",
+        "hypotheses": [
+          "finite-simple-triangle-free-graph",
+          "normalized-nonnegative-capacities",
+          "same-optimal-cut"
+        ],
+        "reopen_evidence": {},
+        "parameters": {
+          "edge_count": "unordered-once",
+          "mass_quota": "1/2",
+          "target": "489/20000",
+          "strict_cut_floor": "411/10000",
+          "exterior": [
+            "x <= 3/8",
+            "x >= 23/50"
+          ],
+          "source": "cycles/b05/strategy.md",
+          "certificate": "cycles/b05/exterior_certificate.json",
+          "certificate_sha256": "cf14d6c351395c926e49aa3733e36dcd8e5b6c1c43de4705a42babeb82bc0ea5"
+        },
+        "addresses": {},
+        "semantic": null,
+        "obligation_key": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118"
+      },
+      "decision": {
+        "allowed": true,
+        "reason": "Constructive triage does not apply.",
+        "tier": 3,
+        "autopsy": [],
+        "code": "deduction_verified"
+      }
+    },
+    {
+      "branch": "b06-interior-complement-convex-budget",
+      "campaign": {
+        "branch": "b06-interior-complement-convex-budget",
+        "paradigm": "bcl-same-cut-convex-complement-purchase",
+        "scope": "universal",
+        "purpose": "reduction",
+        "version": 1,
+        "claim": "For every finite simple triangle-free graph with normalized nonnegative real capacities, if beta >= 489/20000 and i > 411/10000, each minimum cut with smaller side of mass 3/8 < x < 23/50 satisfies U < s and Jbar >= q*U + (mu-s*q)*U/(s-U), with U = max(0, ((1-L)*delta + h*Var(W))/q) and the quantities in the B06 strategy. The same minimum residual m is at least max((1-alpha/y)*F0, H(F0)).",
+        "parent": null,
+        "bridge": "Replace the linear complement budget by its convex same-cut restriction and raise the lower endpoint of the same residual band when the two-output purchase applies. The rational comparison narrows the admissible moment budget on the connected interior obligation at 489/20000. Intermediate archive prefixes and full coverage still require proof.",
+        "objects": [],
+        "fixed_base": false,
+        "new_leaves": 0,
+        "radius_only": false,
+        "phase": "open",
+        "repair_of": null,
+        "repair_note": "",
+        "pivot_from": null,
+        "domain": "erdos128-bound",
+        "family": "bcl-minimum-cut-upper-root-joint-moments",
+        "hypotheses": [
+          "finite-simple-triangle-free-graph",
+          "normalized-nonnegative-capacities",
+          "same-optimal-cut"
+        ],
+        "reopen_evidence": {},
+        "parameters": {
+          "edge_count": "unordered-once",
+          "mass_quota": "1/2",
+          "target": "489/20000",
+          "strict_cut_floor": "411/10000",
+          "strict_mass_band": [
+            "3/8",
+            "23/50"
+          ],
+          "source": "cycles/b06/strategy_strategist.md",
+          "evidence_sha256": {
+            "strategy_strategist.md": "25bdb717561f34682c4f3684aa1f45b7a4de1f7acf19f8d272d4e7016bb1184f",
+            "strategist_landscape.json": "5a2dfa7e1cba98a6bccb7f0a26389101cfbeed533060c54d0c1aab0b75df2d98",
+            "complement_convex_budget.json": "d34ca116c898266373e45afba6a0e1472e278f66f70ba63413afb37dfedeae6a",
+            "complement_convex_witness.json": "a913b1dfe23cffdc02f4459cee9ae4c9d1e7313de588d40cd8d6a7c82d426160"
+          }
+        },
+        "addresses": {},
+        "semantic": null,
+        "obligation_key": "caa171c176c265f1d8d0c2cd5da0ba485d12bb717f79fc4bd0ab815fd7b9dc00"
+      },
+      "decision": {
+        "allowed": true,
+        "reason": "Constructive triage does not apply.",
+        "tier": 3,
+        "autopsy": [],
+        "code": "deduction_verified"
+      }
+    },
+    {
+      "branch": "b07-interior-same-cut-right-mass",
+      "campaign": {
+        "branch": "b07-interior-same-cut-right-mass",
+        "paradigm": "bcl-same-cut-original-conversion-convex-complement",
+        "scope": "universal",
+        "purpose": "reduction",
+        "version": 1,
+        "claim": "For every finite simple triangle-free graph with normalized nonnegative real capacities, if the minimum interior cut energy is i > 411/10000 and some minimum cut has smaller side of mass x >= 4339/10000, then beta < 489/20000.",
+        "parent": null,
+        "bridge": "Under the connected B05 interior antecedent, split on the existence of a minimum cut with smaller-side mass x >= 4339/10000. The same-cut convex complement and original conversion cover this case. The complementary obligation retains every minimum cut in 3/8 < x < 4339/10000. The B05 exterior is already licensed.",
+        "objects": [],
+        "fixed_base": false,
+        "new_leaves": 0,
+        "radius_only": false,
+        "phase": "open",
+        "repair_of": null,
+        "repair_note": "",
+        "pivot_from": null,
+        "domain": "erdos128-bound",
+        "family": "bcl-minimum-cut-upper-root-joint-moments",
+        "hypotheses": [
+          "finite-simple-triangle-free-graph",
+          "normalized-nonnegative-capacities",
+          "same-optimal-cut"
+        ],
+        "reopen_evidence": {},
+        "parameters": {
+          "edge_count": "unordered-once",
+          "mass_quota": "1/2",
+          "target": "489/20000",
+          "strict_cut_floor": "411/10000",
+          "certified_mass_band": [
+            "4339/10000",
+            "1/2"
+          ],
+          "new_interior_mass_band": [
+            "4339/10000",
+            "23/50"
+          ],
+          "cubic_join": "219/500",
+          "source": "cycles/b07/strategy_strategist.md",
+          "evidence_sha256": {
+            "strategy_strategist.md": "5712136da036108c742826df5ff13204c39389dac76d5e6b99937ec8ed348d9f",
+            "outer_interior_cutoff.py": "3a775e8f7dccf8c8e0a7123a49c98b1089374211d30652b38c33b52ebb99997e",
+            "outer_cutoff_4339_10000_1.json": "a312171e24b95f1019e1b3dc13cb9843c00376b3562d8c83298e511681e45d7d",
+            "outer_cut_checks.json": "04aac87d8b305f4719d39e0ac26529e9db4a9615e92523f9f4b97e5c4eaf54fe"
+          }
+        },
+        "addresses": {},
+        "semantic": null,
+        "obligation_key": "caa171c176c265f1d8d0c2cd5da0ba485d12bb717f79fc4bd0ab815fd7b9dc00"
+      },
+      "decision": {
+        "allowed": true,
+        "reason": "Constructive triage does not apply.",
+        "tier": 3,
+        "autopsy": [],
+        "code": "deduction_verified"
+      }
+    },
+    {
+      "branch": "b08-core-same-cut-density-tail",
+      "campaign": {
+        "branch": "b08-core-same-cut-density-tail",
+        "paradigm": "bcl-same-cut-density-conditioned-convex-complement",
+        "scope": "universal",
+        "purpose": "reduction",
+        "version": 1,
+        "claim": "For every finite simple triangle-free graph with normalized nonnegative real capacities, if the minimum interior cut energy i > 411/10000, every minimum cut has smaller-side mass 3/8 < x < 4339/10000, and P = E(w) <= 151/1000, then beta < 489/20000.",
+        "parent": null,
+        "bridge": "Split the connected B07 core on the total unordered-edge energy P = E(w). The shifted pure degree moment and the same-cut convex complement purchase certify P <= 151/1000. The complementary goal retains i > 411/10000, every minimum cut in 3/8 < x < 4339/10000 and P > 151/1000 at the same target 489/20000.",
+        "objects": [],
+        "fixed_base": false,
+        "new_leaves": 0,
+        "radius_only": false,
+        "phase": "open",
+        "repair_of": null,
+        "repair_note": "",
+        "pivot_from": null,
+        "domain": "erdos128-bound",
+        "family": "bcl-minimum-cut-upper-root-joint-moments",
+        "hypotheses": [
+          "finite-simple-triangle-free-graph",
+          "normalized-nonnegative-capacities",
+          "same-optimal-cut"
+        ],
+        "reopen_evidence": {},
+        "parameters": {
+          "edge_count": "unordered-once",
+          "mass_quota": "1/2",
+          "target": "489/20000",
+          "strict_cut_floor": "411/10000",
+          "strict_mass_band": [
+            "3/8",
+            "4339/10000"
+          ],
+          "density_cap": "151/1000",
+          "density_complement": "P>151/1000",
+          "uniform_regional_comparator": "48899/2000000",
+          "x_intervals": 8,
+          "source": "cycles/b08/strategy_strategist.md",
+          "evidence_sha256": {
+            "contract_strategist.md": "be6a8c8879c461ca761c04c8c8f1beeea77c1b2323508381a5a4a44094dbb29d",
+            "strategy_strategist.md": "2a7b1a843d852cd4c214a41f775cd419b9ad879f4354f941882b72e83b4a1d8f",
+            "density_tail_consumer.py": "b0dd924e2f9b21df17bb50d3bc90499e1e6f44069f6fb617ae1d8e917c4cead5",
+            "density_cap_151_1000_8_T489_20000.json": "214dff82ce430b23ad27a0bd88a56368f5dd43b64a54b39107b078f41146a537",
+            "density_cap_151_1000_8_T48899_2000000.json": "65635f9f8a87f2c623ef8c073a88abf5efb49c54b751b7b7d71d0985572a1279",
+            "density_cap_19_125_8.json": "f03412936aa9e12c0c971cff9ae22a9a7ea103f168a2ca6bcc1da70e9ee3e0b8"
+          }
+        },
+        "addresses": {},
+        "semantic": null,
+        "obligation_key": "e5ff8a769f1b33f23b7cc4fcfdd5f0aadb7c24a3819628bf37aa05297148ea81"
+      },
+      "decision": {
+        "allowed": true,
+        "reason": "Constructive triage does not apply.",
+        "tier": 3,
+        "autopsy": [],
+        "code": "deduction_verified"
+      }
+    },
+    {
+      "branch": "b09-dense-core-joint-cut-density-budget",
+      "campaign": {
+        "branch": "b09-dense-core-joint-cut-density-budget",
+        "paradigm": "bcl-same-cut-joint-cut-density-budget",
+        "scope": "universal",
+        "purpose": "reduction",
+        "version": 1,
+        "claim": "For every finite simple triangle-free graph with normalized nonnegative real capacities, if the minimum interior cut energy i > 411/10000, every minimum cut has smaller-side mass 3/8 < x < 4339/10000, and P = E(w) > 151/1000, then i + (3/20)(P - 151/1000) <= 2/47 implies beta < 489/20000.",
+        "parent": null,
+        "bridge": "Partition the attached B08 dense core by i + (3/20)(P - 151/1000) <= 2/47 and i + (3/20)(P - 151/1000) > 2/47. The first branch uses a common quota tangent and a common restitution tangent on each of eight mass intervals, then checks the endpoints of the BCL density range. The strict complement retains the same graph, i > 411/10000, every minimum cut in 3/8 < x < 4339/10000, P > 151/1000, and target 489/20000.",
+        "objects": [],
+        "fixed_base": false,
+        "new_leaves": 0,
+        "radius_only": false,
+        "phase": "open",
+        "repair_of": null,
+        "repair_note": "",
+        "pivot_from": null,
+        "domain": "erdos128-bound",
+        "family": "bcl-minimum-cut-upper-root-joint-moments",
+        "hypotheses": [
+          "finite-simple-triangle-free-graph",
+          "normalized-nonnegative-capacities",
+          "same-optimal-cut"
+        ],
+        "reopen_evidence": {},
+        "parameters": {
+          "edge_count": "unordered-once",
+          "mass_quota": "1/2",
+          "target": "489/20000",
+          "strict_cut_floor": "411/10000",
+          "strict_mass_band": [
+            "3/8",
+            "4339/10000"
+          ],
+          "strict_density_floor": "151/1000",
+          "density_upper_enclosure": "3197/20000",
+          "cut_budget": "i + (3/20)(P - 151/1000) <= 2/47",
+          "cut_budget_complement": "i + (3/20)(P - 151/1000) > 2/47",
+          "uniform_regional_comparator": "488899/20000000",
+          "x_intervals": 8,
+          "dependencies": [
+            "BCL 1.2(a,b)",
+            "B08 M1-M3 and centered restitution"
+          ],
+          "source": "cycles/b09/strategy_strategist.md",
+          "evidence_sha256": {
+            "joint_cut_density_contract.md": "80b91a36b889621b83d178141b2385a182deb134fd6b5bfeecfd1fde128c672d",
+            "strategy_strategist.md": "51085e5d576e92c7ad6c9486699d2ccdbd7400f39c4722d364267a945f0f4f96",
+            "joint_cut_density_budget.py": "c8817f334d273390792dfbbec5cf34f0763489a3244f744d6ff3a1e42be79c1f",
+            "joint_budget_certificate.py": "2668c6de7558a9668f4aff15e4975a8bce1f94770858c3d27c242ee642105d69",
+            "joint_budget_489_20000_3197_20000_8.json": "dab20ea885d1d7c0ad3b194c93c3251b555a640c79384930f75ada2ca96753e2",
+            "joint_budget_488899_20000000_3197_20000_8.json": "1a364a74a0f95b5df807ae981f2cdd2ca362c8a8fa33570664d2dbdd087fc387",
+            "../b08/audit.md": "7ae4a35f0b39c1c8d431b545616a797409547c57e6b39cdd20ff61396510b990",
+            "../b08/audit_certificate.py": "f46b0440ecaac85808010ea9f93998afab023b9dd2d2e637e2416a18a36facbb"
+          }
+        },
+        "addresses": {},
+        "semantic": null,
+        "obligation_key": "b64c91d35bd2a93ce4cf31a9bd2cec440d6f322e455ea044dac4e5ed5cdabb2e"
+      },
+      "decision": {
+        "allowed": true,
+        "reason": "Constructive triage does not apply.",
+        "tier": 3,
+        "autopsy": [],
+        "code": "deduction_verified"
+      }
+    },
+    {
+      "branch": "b10-core-price-prefix-direct-debit",
+      "campaign": {
+        "branch": "b10-core-price-prefix-direct-debit",
+        "paradigm": "bcl-same-cut-quantile-prefix-debit",
+        "scope": "universal",
+        "purpose": "reduction",
+        "version": 1,
+        "claim": "For every weighted graph in the attached B09 remaining core with beta >= 489/20000, the same minimum-cut site law satisfies E_nu[W*((m-W)*1_{W<theta}-(W-m)_+)] <= (m-theta)*q + theta*q*Jbar/(mu-dmax*q) for every theta <= m <= 1.",
+        "parent": null,
+        "bridge": "Apply exact-quota purchase on the independent neighborhood of each reference. Charge the positive excess price outside the cheap prefix and the same residual Jbar for references below quota. This gives a necessary constraint on the whole attached core's site law. The rational separating law is in the site-moment relaxation preceding the final conversion. No regional exclusion or bound change is claimed.",
+        "objects": [],
+        "fixed_base": false,
+        "new_leaves": 0,
+        "radius_only": false,
+        "phase": "open",
+        "repair_of": null,
+        "repair_note": "",
+        "pivot_from": null,
+        "domain": "erdos128-bound",
+        "family": "bcl-minimum-cut-upper-root-joint-moments",
+        "hypotheses": [
+          "finite-simple-triangle-free-graph",
+          "normalized-nonnegative-capacities",
+          "same-optimal-cut"
+        ],
+        "reopen_evidence": {},
+        "parameters": {
+          "edge_count": "unordered-once",
+          "mass_quota": "1/2",
+          "target": "489/20000",
+          "strict_core": [
+            "i>411/10000",
+            "all-minimum-cuts:3/8<x<4339/10000",
+            "P>151/1000",
+            "i+(3/20)(P-151/1000)>2/47"
+          ],
+          "dependencies": [
+            "weighted BCL 1.2(a)",
+            "L04 independence cap",
+            "B08 same-cut normalization"
+          ],
+          "materiality": "strict separation of the prior site-moment model before final conversion",
+          "source": "cycles/b10/strategy_strategist.md",
+          "evidence_sha256": {
+            "contract_strategist.md": "617db0e0e7725e9244ddc75bfe29a9e9d62a9e582cf459c9a5676456df1584d2",
+            "strategy_strategist.md": "91063e60d404523c65b9cb1486cb7994ba94fe91604773a9258ada0ac4e4430e",
+            "prefix_strategist_search.py": "4f56f9a939a7bca264d8884d9cb1ee3f60088945a29322521c715da56c0259c6",
+            "prefix_strategist_search.json": "ddf2a76bf8800511c425e628b4ce67bc3f00ad0b314732705a537a2e77b5f6b3",
+            "prefix_strategist_certificate.py": "be03c10c83221b756eb4c1c2ae86b92a8031336320b43d360b231c87c08580b7"
+          }
+        },
+        "addresses": {},
+        "semantic": null,
+        "obligation_key": "6dcc36780e98e1112987c983cd8c5a03ede68dcc5a01c1a17327397d54fa91f2"
+      },
+      "decision": {
+        "allowed": true,
+        "reason": "Constructive triage does not apply.",
+        "tier": 3,
+        "autopsy": [],
+        "code": "deduction_verified"
+      }
+    },
+    {
+      "branch": "b11-bound-step-pure-cut-tilted-selection",
+      "campaign": {
+        "branch": "b11-bound-step-pure-cut-tilted-selection",
+        "paradigm": "cut-tilted-inductive-half-stationarity",
+        "scope": "universal",
+        "purpose": "reduction",
+        "version": 1,
+        "claim": "If there exists a finite simple triangle-free graph with nonnegative real capacities of sum one and beta > 2449/100000, there exists a positive-capacity representative with F = beta - (1/40)*(i - 411/10000)_+ > 459729/18800000, of least possible order for that strict F threshold, maximizing F among all triangle-free graphs and normalized capacities of that order and breaking ties by the largest number of edges. This same representative satisfies the strict B09 complementary guards, the marked price law, cross saturation and edge exchange at every minimum cut, and the induced-subgraph incidence restitution and Hall extension stated in the B11 proof.",
+        "parent": null,
+        "bridge": "An audited exclusion of every representative satisfying the full coupled predicate implies beta <= 2449/100000 universally by contraposition. The bound is a rational witness for BOUND_STEP_0. The representative exclusion remains open; the continuation from the first decrease to 1/50 is a separate existing obligation.",
+        "objects": [],
+        "fixed_base": false,
+        "new_leaves": 0,
+        "radius_only": false,
+        "phase": "open",
+        "repair_of": null,
+        "repair_note": "",
+        "pivot_from": null,
+        "domain": "erdos128-bound",
+        "family": "bcl-minimum-cut-upper-root-joint-moments",
+        "hypotheses": [
+          "finite-simple-triangle-free-graph",
+          "normalized-nonnegative-capacities"
+        ],
+        "reopen_evidence": {},
+        "parameters": {
+          "edge_count": "unordered-once",
+          "mass_quota": "1/2",
+          "target": "2449/100000",
+          "regional_guard_threshold": "489/20000",
+          "cut_floor": "411/10000",
+          "cut_ceiling": "2/47",
+          "objective_deduction": "(1/40)*(i - 411/10000)_+",
+          "selection_floor": "459729/18800000",
+          "effective_restitution_threshold": "110103/4700000",
+          "uniform_undirected_hall_load": "174072843/2937500000",
+          "selection_order": [
+            "minimum order for F > floor",
+            "maximum F at that order",
+            "most edges"
+          ],
+          "dependencies": [
+            "weighted BCL 1.2(a,b)",
+            "L04 independent-set completion",
+            "BOUND_STEP_0_B03_LOW_CUT",
+            "BOUND_STEP_0_B05_HIGH_CUT_EXTERIOR",
+            "BOUND_STEP_0_B07_INTERIOR_RIGHT",
+            "BOUND_STEP_0_B08_DENSITY_TAIL",
+            "BOUND_STEP_0_B09_JOINT_BUDGET"
+          ],
+          "open_complement": "exclude all coupled B11 representatives, then reach 1/50",
+          "source": "cycles/b11/strategy_strategist.md",
+          "brief_sha256": "83b592218a1c68e499122de5a2d0effde9f8751fbb94736c00a5c5f1f3ba6488",
+          "evidence_sha256": {
+            "strategy_strategist.md": "a3102c7f0e6210b17a54ca0bd1549e0d76c240caf26b6f2fc92a1e9f5f7059c5",
+            "coupled_reduction_checks.py": "04d4eb7215e0ad034ff18f6cea6c1d93da16f7254fbef8e4309576b885786e6d",
+            "coupled_reduction_checks.json": "5cf0cb151a4a6f7c8b48b76d80dd782d1b5e50e1451077659eed4e437674d852",
+            "strategist_certificate.py": "457d6bb012907257e453f5478c4416f96475b8857b4706f1a307bb64a030caa1",
+            "pure_cut_cross_saturation.md": "a3183ef8adccb2666f4f41f20c3fb056ea8bf1176e47c940d8fde5edb50264b9",
+            "reserve_incidence_credit.md": "655847e08d2226145a794a2aeabf0ba909d48a8f3eab2261fec48f9aca2dcc6f",
+            "no_private_leaves.md": "3a3c72078580c8eda7f4c057ce2f6e93815e7836d8d7833a202d8cdc21c79533",
+            "tree_start.json": "8125f80009ba711c24f03c18d1fa059f4473befff2b22637ef00b8849fca64c0",
+            "../b03/audit.md": "032db525ed2c7bfb83615dca3d8a522377fa2c847824cc85572411bd19de29cb",
+            "../b05/audit.md": "d4d3bed3702a3c66e7ed8695bcfe3529320c02928b9eeabef13dfd3ae631874a",
+            "../b07/audit.md": "5ad428e077fa8f7b011b21839777f773ef6b9d69e60cdb5a6d01e64bae5491c7",
+            "../b08/audit.md": "7ae4a35f0b39c1c8d431b545616a797409547c57e6b39cdd20ff61396510b990",
+            "../b09/audit.md": "d2fdba84764ccd3710bbc7d7631e0a840edad48c1516076967fcd8db0a130869"
+          }
+        },
+        "addresses": {},
+        "semantic": null,
+        "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413"
+      },
+      "decision": {
+        "allowed": true,
+        "reason": "Constructive triage does not apply.",
+        "tier": 3,
+        "autopsy": [],
+        "code": "deduction_verified"
+      }
+    },
+    {
+      "branch": "b12-affine-cut-debit-prefix-selection",
+      "campaign": {
+        "branch": "b12-affine-cut-debit-prefix-selection",
+        "paradigm": "cut-tilted-inductive-half-stationarity",
+        "scope": "universal",
+        "purpose": "reduction",
+        "version": 1,
+        "claim": "Every B11 representative, at each marked minimum cut, has a nonempty J=N_Y(a) with feasible uniform deletion. For each J with feasible segment between its uniform deletion and its descending-price greedy deletion, the minimum of the independent affine cut debit plus prefix charge on that segment is strictly greater than B_*+(i-I_0)/40. The debit is (9/1000)m^2+(3/8)max((3831/100000)m^2,i_C(r)) on i_C(r)<=m^2/25 and the price is a cap for the same purchased half. The minimum uses finitely many thresholds and at most quadratic comparisons for rational input.",
+        "parent": null,
+        "bridge": "A proof that some joint debit and price pays for each B11 representative would discharge the open representative exclusion via the licensed B11 link. The required universal price payment remains open. This submission concerns only the necessary reduction with an independently bounded energy.",
+        "objects": [],
+        "fixed_base": false,
+        "new_leaves": 0,
+        "radius_only": false,
+        "phase": "open",
+        "repair_of": null,
+        "repair_note": "",
+        "pivot_from": null,
+        "domain": "erdos128-bound",
+        "family": "b11-marked-neighborhood-restitution",
+        "hypotheses": [
+          "finite-simple-triangle-free-graph",
+          "normalized-nonnegative-capacities",
+          "B11Representative",
+          "same-marked-minimum-cut"
+        ],
+        "reopen_evidence": {},
+        "parameters": {
+          "edge_count": "unordered-once",
+          "mass_quota": "1/2",
+          "target": "2449/100000",
+          "selection_floor": "459729/18800000",
+          "objective_deduction": "(i-I_0)_+/40",
+          "cut_floor": "411/10000",
+          "cut_ceiling": "2/47",
+          "energy_debit": "9/1000 + (3/8) max(3831/100000, i_C(r)/m^2)",
+          "energy_cap_domain": "i_C(r)/m^2 <= 1/25",
+          "exact_improvement_at_uniform_J": "(57/800000)*m^2 versus 3*m^2/128",
+          "source": "cycles/b12/strategy_strategist.md",
+          "brief_sha256": "6ac400a3c716155281c8312f3e6eaed6fc686d5edaf7aba10040f3c22d2634f4",
+          "empirical_probe": "cycles/b12/falsification_strategist.json",
+          "evidence_sha256": {
+            "strategy_strategist.md": "93ca875a58cd530b690f3b4cd3c595ef64b4fb2401bbfe753c53db0df7559c16",
+            "affine_restitution_checks.py": "1c81a651d8ae4952739c1501a61fcbd46d5cf09b69f73ff9d5d565acb8957c1e",
+            "affine_restitution_checks.json": "338a1d079e80d599aa6e3183ed0c8aafbaac0039e4a101452b81b798608a5572",
+            "contract_restitution.md": "fe2e7ed80c199ca103393e7f152231fed05f353e717c87feba0d963c1fed4f4e",
+            "tree_start.json": "23232dd1b59c751e0267fdadb3ced9b820620b2952c9192d22a22331312c85c4",
+            "../b11/representative_predicate.md": "a9fbe5be9698b6cc6f787056df71d709908ae74bbd730e0b8f10a2ea806e14bc",
+            "../b11/neighborhood_cut_budget.md": "f3b0671112ebbfe7d4c24cd0934b9bafe37d68a2ee0d2c8386309bfa808f9136",
+            "../b11/residual_pure_purchase.md": "8234cf9026bd4b2d1e2bbd90e95bb8f1f27da5bb2515f42af16f4c4fed1d93aa",
+            "../b11/bcl_tail_restitution.md": "f1255f05e63e0ef30eeec071c46f1b568526abcb23c921922df732bb549c7b28",
+            "../b11/link_receipt_formalizer.json": "56764ecbdae74fef739da7fa9bf7b63a8fcf7659990c016e9889b4e1d14356ec"
+          },
+          "open_complement": "force the same-J same-b joint debit-plus-price to pay in B11",
+          "budget": {
+            "initial_falsification_s": 5,
+            "script_s": 25,
+            "solver_time_limit_s": 15,
+            "lean_s": 45,
+            "gate_s": 60
+          }
+        },
+        "addresses": {},
+        "semantic": null,
+        "obligation_key": "83379d3988b5537f3958c33257433e13ad0821c5184360a102af6431705a8eb1"
+      },
+      "decision": {
+        "allowed": true,
+        "reason": "Constructive triage does not apply.",
+        "tier": 3,
+        "autopsy": [],
+        "code": "deduction_verified"
+      }
+    },
+    {
+      "branch": "b13-complementary-signed-prefix",
+      "campaign": {
+        "branch": "b13-complementary-signed-prefix",
+        "paradigm": "cut-tilted-inductive-half-stationarity",
+        "scope": "universal",
+        "purpose": "reduction",
+        "version": 1,
+        "claim": "For every B11 representative, every marked minimum cut and feasible marked J,b, if a box-constrained family of residual halves contains a half of energy at most U, then U plus the maximum over that family of min(p dot h, E(r)+p dot r-(Ar+p) dot h) is strictly above the B11 restitution threshold H. This maximum is a minimum of a one-parameter signed prefix. It is at most the old price prefix M, strictly so exactly when the minimum of (Ar) dot h on the price-maximizing face exceeds E(r)+p dot r-2M. A feasible protected independent and cheap-tail completion supplies a certified box family under its stated capacity and independence guards.",
+        "parent": null,
+        "bridge": "The verified necessary same-residual inequalities apply to B11_EXCLUSION. An affordable certified J,b for every representative would discharge it and activate the existing licensed reduction towards BOUND_STEP_0. This preflight certifies only the scoped operator, with no root closure or new obligation.",
+        "objects": [],
+        "fixed_base": false,
+        "new_leaves": 0,
+        "radius_only": false,
+        "phase": "open",
+        "repair_of": null,
+        "repair_note": "",
+        "pivot_from": null,
+        "domain": "erdos128-bound",
+        "family": "b11-marked-neighborhood-restitution",
+        "hypotheses": [
+          "finite-simple-triangle-free-graph",
+          "normalized-nonnegative-capacities",
+          "B11Representative",
+          "same-marked-minimum-cut"
+        ],
+        "reopen_evidence": {},
+        "parameters": {
+          "edge_count": "unordered-once",
+          "mass_quota": "1/2",
+          "target": "2449/100000",
+          "selection_floor": "459729/18800000",
+          "restitution_threshold": "B_*+(i-I_0)/40",
+          "brief_sha256": "4a8a1303d866545c74e3e35eb217e014030a224d3631f896b4c91a5dcc974054",
+          "source": "cycles/b13/strategy_strategist.md",
+          "empirical_probe": "cycles/b13/joint_price_checks.json",
+          "strict_functional_discriminator": "min_{p·h=M}(Ar)·h>E(r)+p·r−2M",
+          "open_complement": "certify and pay a same-J same-b family for every B11 representative",
+          "evidence_sha256": {
+            "contract_joint_price.md": "8136f8afdccdf056a73743526b6601752ab596c5f491e0b9596822b5f51b87e2",
+            "strategy_strategist.md": "b825fbc552d9a38881ca9cc79f553fcf6192f3a33e5971b0e163b63c3441605e",
+            "joint_price_checks.py": "72c3ee65b349a07ecbdd65e8add78ffd6179ff0d458c2cf35bd3cc769cd0c503",
+            "joint_price_checks.json": "7e9c4b71e6e02494b071f87303f28f1fac5dca33f50ebed5fe4d2046d7ae24bf",
+            "tree_start.json": "46f82a231ee54d3ae495054cd45e8cc94edd4b6ef90b463de1cd258d94230a89",
+            "../b11/representative_predicate.md": "a9fbe5be9698b6cc6f787056df71d709908ae74bbd730e0b8f10a2ea806e14bc",
+            "../b11/link_receipt_formalizer.json": "56764ecbdae74fef739da7fa9bf7b63a8fcf7659990c016e9889b4e1d14356ec",
+            "../b12/audit.md": "f00e0381e5c49ccc974f4b6d049b7d757aecc1ea5ad495e4497db750d20d70a5",
+            "../b12/scalar_repair_probe.json": "faa1e67ea5713698372a4126a9fbba4b8b487f7d8c01f5af1f86c49b6e84658e",
+            "../b12/price_separation_floor.md": "8e9c44b2630d924b3023ed4a49e6810257b4058e23598fc685018a1901a8b860",
+            "../b12/priced_pure_moment_next.md": "381df5a8e6d74f181fa13b82cf826832627b05cf96cfa0ac2cb84e184a924fed",
+            "../b12/priced_prescribed_independent_next.md": "a9084bf345aa7c971a35c7e0d2f3703498ff3790258866d72ab5386feefdf1de"
+          },
+          "budget": {
+            "initial_falsification_s": 5,
+            "script_s": 25,
+            "solver_time_limit_s": 15,
+            "lean_s": 45,
+            "gate_s": 60
+          }
+        },
+        "addresses": {},
+        "semantic": null,
+        "obligation_key": "83379d3988b5537f3958c33257433e13ad0821c5184360a102af6431705a8eb1"
+      },
+      "decision": {
+        "allowed": true,
+        "reason": "Constructive triage does not apply.",
+        "tier": 3,
+        "autopsy": [],
+        "code": "deduction_verified"
+      }
+    },
+    {
+      "branch": "b14-homothetic-root-neighborhood-restoration",
+      "campaign": {
+        "branch": "b14-homothetic-root-neighborhood-restoration",
+        "paradigm": "cut-tilted-inductive-half-stationarity",
+        "scope": "universal",
+        "purpose": "reduction",
+        "version": 1,
+        "claim": "For every B11 representative, marked minimum cut and root with nonempty J=N_Y(a), let X0=N_X(a), s=w(J), c=w(X0), m=1-2s and let r0 be the residual of the B12 uniform deletion. For every t in [0,min(1,s/(1-s-2c))], restoring w_J+t*w_X0 and deleting b_t=w-w_J-t*w_X0-gamma*r0 with gamma=(m-2tc)/m is feasible. The residual normalized capacities, cut and certified B12 test families are the same. Every h of residual half mass with E(h)<=U gives two physical original halves whose complete costs are bounded by the two explicit quadratic expressions in t, including U+E(r0)-(Ar0) dot h for the complement. Each pair of upper bounds must exceed H in both orientations for a representative.",
+        "parent": null,
+        "bridge": "A uniform affordable same-root, same-residual witness would discharge B11_EXCLUSION through the existing licensed reduction to BOUND_STEP_0. This open campaign checks the transport operator and exact controls while the coverage remains open.",
+        "objects": [],
+        "fixed_base": false,
+        "new_leaves": 0,
+        "radius_only": false,
+        "phase": "open",
+        "repair_of": null,
+        "repair_note": "",
+        "pivot_from": null,
+        "domain": "erdos128-bound",
+        "family": "b11-marked-neighborhood-restitution",
+        "hypotheses": [
+          "finite-simple-triangle-free-graph",
+          "normalized-nonnegative-capacities",
+          "B11Representative",
+          "same-marked-minimum-cut"
+        ],
+        "reopen_evidence": {},
+        "parameters": {
+          "edge_count": "unordered-once",
+          "mass_quota": "1/2",
+          "target": "2449/100000",
+          "restitution_threshold": "B_*+(i-I_0)/40",
+          "brief_sha256": "693adcbbeecb36902d5bb32a3b1aceded2466ea1193bbd566524f655f299d72e",
+          "source": "cycles/b14/strategy_strategist.md",
+          "empirical_probe": "cycles/b14/strategist_checks.json",
+          "test": "Compare the complete two-orientation charges on the same certified h and U.",
+          "open_complement": "select and pay a single rooted witness for every B11 representative",
+          "evidence_sha256": {
+            "contract_incidence_family.md": "a11bcdc93ad0bb08eaf8da961a602b7fd54f5f5fb3f33870e5c2a694425a21e8",
+            "strategy_strategist.md": "0a56150389c0dfe01c64fc7bd0ffc69ef0dc030c3be1455b3ecba7d66fa97c77",
+            "strategist_checks.py": "280365c31b9d965c90728ba46250c9c30f1fce4cd81926c0154cb9c7fba864e5",
+            "strategist_checks.json": "895867a972cea99643f5a395a855dc9376c57e9ccf1a163c0de5f3496fb80876",
+            "always_cheap_side_root.md": "f600e45e2e1ca2a61f61120322d4e7d67c2b07b780633ec9ebea55b7e3642f46",
+            "tree_start.json": "ca84600fb2f3157d7ed2791667c1b31867a44725cee723239f296fe1c0d41193",
+            "../b11/representative_predicate.md": "a9fbe5be9698b6cc6f787056df71d709908ae74bbd730e0b8f10a2ea806e14bc",
+            "../b11/link_receipt_formalizer.json": "56764ecbdae74fef739da7fa9bf7b63a8fcf7659990c016e9889b4e1d14356ec",
+            "../b12/strategy_strategist.md": "93ca875a58cd530b690f3b4cd3c595ef64b4fb2401bbfe753c53db0df7559c16",
+            "../b13/strategy_strategist.md": "b825fbc552d9a38881ca9cc79f553fcf6192f3a33e5971b0e163b63c3441605e",
+            "../b13/low_cut_constructive_witness_reserve.md": "765f0a8e9f82ea921e35dd1c9915f2682cfd90335e6ec98cf32c817cc464b07e",
+            "../b13/root_neighborhood_incidence_reserve.md": "03bedba8cdad85771f5f2c7a6511320adaccab4c3cc381093d501b8ea2ac15a7"
+          },
+          "budget": {
+            "initial_falsification_s": 5,
+            "script_s": 25,
+            "solver_time_limit_s": 15,
+            "lean_s": 45,
+            "gate_s": 60
+          }
+        },
+        "addresses": {},
+        "semantic": null,
+        "obligation_key": "83379d3988b5537f3958c33257433e13ad0821c5184360a102af6431705a8eb1"
+      },
+      "decision": {
+        "allowed": true,
+        "reason": "Constructive triage does not apply.",
+        "tier": 3,
+        "autopsy": [],
+        "code": "deduction_verified"
+      }
+    },
+    {
+      "branch": "b15-rooted-mean-price-with-aggregated-pure-profile",
+      "campaign": {
+        "branch": "b15-rooted-mean-price-with-aggregated-pure-profile",
+        "paradigm": "cut-tilted-inductive-half-stationarity",
+        "scope": "universal",
+        "purpose": "reduction",
+        "version": 1,
+        "claim": "For every finite simple triangle-free graph and normalized nonnegative real capacity satisfying B11Representative, there is no pair (C,a) with the following guard: a is in Y of the marked minimum cut C=(X,Y) of the same (G,w), x=w(X)<=w(Y)=1-x, q=1/2-x, J=N_Y(a), s=w(J), P_X=sum_{v in X} w_v(Aw_J)_v, x>=19/50, s>=q and x(i*s+q*P_X)<=T*s for T=489/20000. The physical half w_X+(q/s)w_J has mass 1/2 and energy strictly less than T under the assumed guard, using the aggregate L08 moment on the same Y.",
+        "parent": null,
+        "bridge": "Negate the existential paired-cut-and-root guard within each representative. The two cases partition B11_EXCLUSION, which is a premise in the existing licensed BOUND_STEP_0 link. Only the first case has a proposed proof.",
+        "objects": [],
+        "fixed_base": false,
+        "new_leaves": 0,
+        "radius_only": false,
+        "phase": "open",
+        "repair_of": null,
+        "repair_note": "",
+        "pivot_from": null,
+        "domain": "erdos128-bound",
+        "family": "b11-marked-neighborhood-restitution",
+        "hypotheses": [
+          "finite-simple-triangle-free-graph",
+          "normalized-nonnegative-capacities",
+          "B11Representative",
+          "same-marked-minimum-cut-and-root"
+        ],
+        "reopen_evidence": {},
+        "parameters": {
+          "edge_count": "unordered-once",
+          "mass_quota": "1/2",
+          "target": "2449/100000",
+          "local_energy_threshold": "489/20000",
+          "case_guard": "a is in Y of the marked minimum cut C=(X,Y) of the same (G,w), x=w(X)<=w(Y)=1-x, q=1/2-x, J=N_Y(a), s=w(J), P_X=sum_{v in X} w_v(Aw_J)_v, x>=19/50, s>=q and x(i*s+q*P_X)<=T*s for T=489/20000",
+          "open_complement": "For all marked minimum cuts C=(X,Y) of the same (G,w) with x=w(X)<=w(Y), and all a in Y, x<19/50 or s<q or T*s<x(i*s+q*P_X), with the same q,J,s,P_X,i,T.",
+          "brief_sha256": "cb9bd041da75bacceb8663ad3ff6407d35a317663079a0a6f59fb7ab4d7cc7cf",
+          "source": "cycles/b15/strategy_strategist.md",
+          "empirical_probe": "cycles/b15/strategist_checks.json",
+          "test": "Check the two pure-profile quadratics and the whole-X purchase on one marked cut.",
+          "evidence_sha256": {
+            "contract_high_cross_root.md": "b72a1a6fd3aa15c467773aede3f1bc3d2ac9bc6a347e9548ef4b09e9c878fea9",
+            "strategy_strategist.md": "b465f16c2354140a3dd5a4233fc22660655a81472f07e0155d929a3a46d4a65a",
+            "strategist_checks.py": "4b7f3c81795ea536bbaad6446eb032c72e5ff136b4e78f09b6e04caa6aa53b6b",
+            "strategist_checks.json": "0fa5b75af583c0d4f15a49bab74e2499bfa26af35858ee5a41ee7d7f457c9842",
+            "direct_incidence_region.md": "107b186026e89c0a961aa19b605b1bc3f3d6ae8eea3fba23bd60bc7137534163",
+            "direct_incidence_region.json": "d1ce2d4ad9509e04c620ecf661317b2f6c40974f09e15bbc373efa50ddeb2a96",
+            "retired_root_comparisons.json": "4863a8d18ce8ed786e21f8520499ce0b1460545f9115d76ef4c8aae8f679a7cf",
+            "tree_start.json": "72e8b367bc8c8929a79153d07150b5fb54a986566e0b0cadb5f164507a128959",
+            "../b11/representative_predicate.md": "a9fbe5be9698b6cc6f787056df71d709908ae74bbd730e0b8f10a2ea806e14bc",
+            "../b11/link_receipt_formalizer.json": "56764ecbdae74fef739da7fa9bf7b63a8fcf7659990c016e9889b4e1d14356ec",
+            "../b04/cubic_repair.md": "bfdf5b260d1df483283a86b13ca46addee650946348d4b0bb4c093594c73ced7",
+            "../b04/neighbor_price_variance.md": "ae9459d17f2c10a86fbfc0b77665b590777f24303760399b5eb308bad987d1a6",
+            "../../../.aporithm/research/VALIDACION_NUCLEO_02450_20261121/PAQUETE_REVISION_PRIVADA_02450.md": "4686f6b9f50997e454a1b1650dbf8c04ea96e72b27cbee57dbdd2565cc280600"
+          },
+          "budget": {
+            "initial_falsification_s": 5,
+            "script_s": 25,
+            "solver_time_limit_s": 15,
+            "lean_s": 45,
+            "gate_s": 60
+          }
+        },
+        "addresses": {},
+        "semantic": null,
+        "obligation_key": "83379d3988b5537f3958c33257433e13ad0821c5184360a102af6431705a8eb1"
+      },
+      "decision": {
+        "allowed": true,
+        "reason": "Constructive triage does not apply.",
+        "tier": 3,
+        "autopsy": [],
+        "code": "deduction_verified"
+      }
+    }
+  ],
+  "discriminators": []
+}

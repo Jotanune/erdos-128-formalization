@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestArithmeticExpressions",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.02041310002096,
+  "source": "3039af216f80725fea8cca46eafd9db7d6f2b72223910ee82a2edd129247b23b",
+  "olean": "9afe6bbcb6c1e5db800e04400ba443f0053775dc35566e3ffebe524376f14c24",
+  "output": "'SparseHalfSuite.ForestArithmetic.UnaryOp.enclose_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.BinaryOp.enclose_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.Expr.enclose_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.Expr.checkUpper_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.Expr.checkStrictUpper_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

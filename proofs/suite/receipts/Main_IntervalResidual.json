@@ -1,0 +1,10 @@
+{
+  "module": "Main_IntervalResidual",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.132077699992806,
+  "source": "ee9a45ba27d37005e47841c67eb3b3cb13ae03cabc214ac3bdfe1acec0cf05ba",
+  "olean": "b0c6e51002c16183278b0e7ed82e82ba03bcc1b129578ed97e0e7172edbcd6d3",
+  "output": "'SparseHalfSuite.ReplayBounds.residual_charge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.residual_fold' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.root_nonnegative' does not depend on any axioms\n'SparseHalfSuite.ReplayBounds.residual_radius' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

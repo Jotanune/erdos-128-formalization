@@ -1,0 +1,13 @@
+{
+  "module": "Main_DensityBernsteinNumerators",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 7.962391400011256,
+  "source": "be6ddb54b887c55ce1a4df38cb09439e8b001182cadc91adaa6b3f8db76ca834",
+  "olean": "454c5f61700e9d81b74dc0367ad3702ee8dde9069c59b428edb9944fa6312d15",
+  "local_import_sha256": {
+    "Main_DensityBernstein": "4c1f44f3b254185f7d8729ecfd90fa4dfeb3784c9a6b5175b5d8d89b95efc715"
+  },
+  "output": "'SparseHalfSuite.DensityWindow.signs_at_trace' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.low_trace_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.central_guard' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.corrected_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

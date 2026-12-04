@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredProjectionOwners",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 24.245177699951455,
+  "source": "de51dcf80a32beefe24f9ac582e42c35f36744d790cb033c9ff13c0284a8fc32",
+  "olean": "335d112b41217dd08458262add95e79aa785451df64e91e0c80cf65f251b7f52",
+  "local_import_sha256": {
+    "Main_ColoredSmallOrbitData": "e4f98fce3f9ca7eb27ab2fe75d18b9942f30f87d4b361fec75a26e9c23a536e8",
+    "Main_ColoredBaseKindsData": "59e1e124fa2cf4771933dbfcfb1735881fbea1637f8da98be4d0ba2755fca2a2"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.projection_owners' depends on axioms: [propext, Lean.ofReduceBool]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.physical_prefix_owner' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.projection_owner_5' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.projection_owner_4' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

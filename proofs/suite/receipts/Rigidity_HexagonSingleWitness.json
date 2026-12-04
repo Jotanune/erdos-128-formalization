@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_HexagonSingleWitness",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.788599799969234,
+  "source": "5789feac412bcedc311ef8171d38144ea71f32b5269b764edd469c4d35a369c7",
+  "olean": "60ecf6fb8efee5503c87801dcfd9c1805bbedc5b833b370ae8bbab8a53ec4e1d",
+  "output": "'SparseHalfSuite.Graphon.Hexagon.read_row' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.incompatible_ends' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.single_opposite_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

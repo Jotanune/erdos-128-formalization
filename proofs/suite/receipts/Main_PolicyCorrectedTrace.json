@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyCorrectedTrace",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.886934100009967,
+  "source": "1e6fd3c12dadd8642f3da307dee865eedb1b2c5bfd870d121648b8cdaf97427d",
+  "olean": "e0397a515c834b06c0b15a7ec30d0e6d1439944873cc656399cdedca139d9134",
+  "output": "'SparseHalfSuite.ReplayBounds.read_corrected_advance' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ReplayBounds.corrected_step_real' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

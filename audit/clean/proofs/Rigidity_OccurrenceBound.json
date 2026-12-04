@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "61e52f5fabf00945d33bcd37473f10f21707e4585a8f4ba48d064be951fb55e6",
+  "olean": "c40b548235c8ed83f7dd587b9a65ce532cec4ae1fa40848eed3a97fbe9bd6910",
+  "threads": 1,
+  "seconds": 3.5092320229996403,
+  "output": "'SparseHalfSuite.Graphon.six_occurrence_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.finite_regular_cost' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KonigActive",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 2.220292199985124,
+  "source": "caa6530b0176b03804e7631235014f2b0346874f14b8d003f98998f7e79c8163",
+  "olean": "b73bce2a43796f16deb8e64806a47c5bb95a38eccaf8af9c300e00a2407cb15b",
+  "output": "'SparseHalfSuite.Transport.opposite_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Transport.opposite_capacity_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

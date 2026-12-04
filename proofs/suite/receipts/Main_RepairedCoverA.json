@@ -1,0 +1,13 @@
+{
+  "module": "Main_RepairedCoverA",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 31.921707799949218,
+  "source": "215a1be59b1ec037aa44a0975c7686329927715c64b75f4f20b377691c109143",
+  "olean": "cf6475df2c837c7af5eb62c1ba60f10f6153144a5a87b62a43a284eb08903bf8",
+  "local_import_sha256": {
+    "Main_RepairedModeData": "0e2543a28d184898cfd75019eb22a0fba91feaf745e53c6af9f1e5e7e2744c5a"
+  },
+  "output": "'SparseHalfSuite.RepairedPhysical.scale_a' depends on axioms: [propext]\n"
+}

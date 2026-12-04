@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelSupport",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.203848900040612,
+  "source": "6fd71b7c58ebad77064effb6834ee269679cc6853359dc8318472ac67eecf90a",
+  "olean": "141a296b47661a285cb2e539d57607f9899ec7848b225841572223067f1294a2",
+  "output": "'SparseHalfSuite.Graphon.support_data' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.support_independent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.support_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.support_beta' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

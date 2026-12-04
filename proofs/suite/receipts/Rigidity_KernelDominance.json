@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelDominance",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.160847800027113,
+  "source": "83f27822360d94a8aa411fd8f581ab318bc307933bbddd43130b149320a6fd9a",
+  "olean": "58d821e9af90c7a4232f69d3eec234e56411907f3f58f60d9ad9d019194ca287",
+  "output": "'SparseHalfSuite.Graphon.trace_match' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.partition_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

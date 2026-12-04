@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestDirectFormulas",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.519543599977624,
+  "source": "dd4fb1c2ed215d321f8602717216c72362c2b6e13ee30431f1f70371d2b619dd",
+  "olean": "8874cc8ffda1b1db94c70f222775281306df362b560220f71e7ed384e26ad584",
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.eval0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.eval1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.eval2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.eval4' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.eval8' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.floorCheck_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.tape_add' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.tape_sub' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.tape_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.tape_div' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.tape_min' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.tape_max' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.tape_nat' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.tape_const' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

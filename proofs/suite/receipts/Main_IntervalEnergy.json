@@ -1,0 +1,10 @@
+{
+  "module": "Main_IntervalEnergy",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.247182399965823,
+  "source": "328bcdcb7081340fcdb3e9c0b99e90c30f1c4346e0322df3ef19542c399fde61",
+  "olean": "784f79e9dc3e25b7dcfb8c3fad59d3f81e70fba78132ef5e07848a647e4ba3be",
+  "output": "'SparseHalfSuite.ReplayBounds.sweep_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.graph_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

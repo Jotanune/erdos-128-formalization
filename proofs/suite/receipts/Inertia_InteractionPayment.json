@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_InteractionPayment",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.264811400033068,
+  "source": "15263d9b167a4786628d0f5ec684b62e3e8ebfe7ab541624e2207f56b17cc029",
+  "olean": "25e4d5ba2278361538b8780a129fffa2d048bf912cddbd4bb3107596808465f9",
+  "output": "'SparseHalfSuite.Balance.cross_payment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.interaction_fills' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

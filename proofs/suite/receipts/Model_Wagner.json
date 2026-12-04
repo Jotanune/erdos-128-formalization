@@ -1,0 +1,10 @@
+{
+  "module": "Model_Wagner",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.971178799984045,
+  "source": "5281943a4a10b50893b5b8438751abe486742d17df2719f7bd753f1824a62c58",
+  "olean": "411d13c6b177c99d17416bfd235025a9cc644c3c51e18895277618158133adfd",
+  "output": "'SparseHalfSuite.FiniteCheck.Wagner.enumeration' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.Wagner.properties' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.Wagner.exact_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

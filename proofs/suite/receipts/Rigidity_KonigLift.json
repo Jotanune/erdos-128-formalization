@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KonigLift",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.853011699975468,
+  "source": "f8a0af4ffc1bdc49ed467cf6b6c3979ad0d4d3816562ea9b12671e79c3c5b69a",
+  "olean": "fe2ae5a097a6ed618366c4d5b877abf673288f6d4be9291a6b9923f63235b139",
+  "output": "'SparseHalfSuite.Transport.extended_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Transport.extended_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Transport.deficit_transport' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

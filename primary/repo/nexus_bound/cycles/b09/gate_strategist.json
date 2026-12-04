@@ -1,0 +1,102 @@
+{
+  "type": "campaign",
+  "campaign": {
+    "branch": "b09-dense-core-joint-cut-density-budget",
+    "paradigm": "bcl-same-cut-joint-cut-density-budget",
+    "scope": "universal",
+    "purpose": "reduction",
+    "version": 1,
+    "claim": "For every finite simple triangle-free graph with normalized nonnegative real capacities, if the minimum interior cut energy i > 411/10000, every minimum cut has smaller-side mass 3/8 < x < 4339/10000, and P = E(w) > 151/1000, then i + (3/20)(P - 151/1000) <= 2/47 implies beta < 489/20000.",
+    "parent": null,
+    "bridge": "Partition the attached B08 dense core by i + (3/20)(P - 151/1000) <= 2/47 and i + (3/20)(P - 151/1000) > 2/47. The first branch uses a common quota tangent and a common restitution tangent on each of eight mass intervals, then checks the endpoints of the BCL density range. The strict complement retains the same graph, i > 411/10000, every minimum cut in 3/8 < x < 4339/10000, P > 151/1000, and target 489/20000.",
+    "objects": [],
+    "fixed_base": false,
+    "new_leaves": 0,
+    "radius_only": false,
+    "phase": "open",
+    "repair_of": null,
+    "repair_note": "",
+    "pivot_from": null,
+    "domain": "erdos128-bound",
+    "family": "bcl-minimum-cut-upper-root-joint-moments",
+    "hypotheses": [
+      "finite-simple-triangle-free-graph",
+      "normalized-nonnegative-capacities",
+      "same-optimal-cut"
+    ],
+    "reopen_evidence": {},
+    "parameters": {
+      "edge_count": "unordered-once",
+      "mass_quota": "1/2",
+      "target": "489/20000",
+      "strict_cut_floor": "411/10000",
+      "strict_mass_band": [
+        "3/8",
+        "4339/10000"
+      ],
+      "strict_density_floor": "151/1000",
+      "density_upper_enclosure": "3197/20000",
+      "cut_budget": "i + (3/20)(P - 151/1000) <= 2/47",
+      "cut_budget_complement": "i + (3/20)(P - 151/1000) > 2/47",
+      "uniform_regional_comparator": "488899/20000000",
+      "x_intervals": 8,
+      "dependencies": [
+        "BCL 1.2(a,b)",
+        "B08 M1-M3 and centered restitution"
+      ],
+      "source": "cycles/b09/strategy_strategist.md",
+      "evidence_sha256": {
+        "joint_cut_density_contract.md": "80b91a36b889621b83d178141b2385a182deb134fd6b5bfeecfd1fde128c672d",
+        "strategy_strategist.md": "51085e5d576e92c7ad6c9486699d2ccdbd7400f39c4722d364267a945f0f4f96",
+        "joint_cut_density_budget.py": "c8817f334d273390792dfbbec5cf34f0763489a3244f744d6ff3a1e42be79c1f",
+        "joint_budget_certificate.py": "2668c6de7558a9668f4aff15e4975a8bce1f94770858c3d27c242ee642105d69",
+        "joint_budget_489_20000_3197_20000_8.json": "dab20ea885d1d7c0ad3b194c93c3251b555a640c79384930f75ada2ca96753e2",
+        "joint_budget_488899_20000000_3197_20000_8.json": "1a364a74a0f95b5df807ae981f2cdd2ca362c8a8fa33570664d2dbdd087fc387",
+        "../b08/audit.md": "7ae4a35f0b39c1c8d431b545616a797409547c57e6b39cdd20ff61396510b990",
+        "../b08/audit_certificate.py": "f46b0440ecaac85808010ea9f93998afab023b9dd2d2e637e2416a18a36facbb"
+      }
+    },
+    "addresses": {},
+    "semantic": null,
+    "obligation_key": "b64c91d35bd2a93ce4cf31a9bd2cec440d6f322e455ea044dac4e5ed5cdabb2e"
+  },
+  "decision": {
+    "allowed": true,
+    "reason": "Constructive triage does not apply.",
+    "tier": 3,
+    "autopsy": [],
+    "code": "deduction_verified"
+  },
+  "preflight": {
+    "allowed": true,
+    "reason": "Constructive triage does not apply.",
+    "tier": 3,
+    "autopsy": [],
+    "code": "deduction_verified"
+  },
+  "observation": {
+    "version": 1,
+    "tier": 3,
+    "paradigm": "bcl-same-cut-joint-cut-density-budget",
+    "zoo_digest": null,
+    "worst_physical": null,
+    "worst_analytic": null,
+    "reduced_dimension": false,
+    "scope_witness": "",
+    "failed_cause": null,
+    "repair": false,
+    "blocked": false,
+    "message": "Constructive triage does not apply.",
+    "objects": [],
+    "diagnosed": false,
+    "terminal_falsifier": false
+  },
+  "zoo": null,
+  "evaluation_count": 0,
+  "autopsy": [],
+  "failure_context": [],
+  "required_discriminators": [],
+  "promotable": true,
+  "event_ref": "journal:campaign:b09-dense-core-joint-cut-density-budget:1:open:preflight",
+  "event_sha256": "f38ccb02d5b728426f02dfe3fac50c21783defda4d276be587e67e6e21864341"
+}

@@ -1,0 +1,13 @@
+{
+  "module": "Main_ForestDirectCorStripe005_001",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 22.6416898999596,
+  "source": "1e92eb3ea120acbd88631e58d8083fd32bd525489b29fa9704501d2210563805",
+  "olean": "397dd0f2c374ed80c98aae5f4fad5aaa832a9347ba991193d2c954d83b13795c",
+  "local_import_sha256": {
+    "Main_ForestDirectCorTreeDecode": "d644742342cd5b25b1397a24b7b09993e3d5d3ea35e2e1a665e0f65a9e7a6ae5"
+  },
+  "output": "'SparseHalfSuite.DirectCorStripe005_001.verified' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

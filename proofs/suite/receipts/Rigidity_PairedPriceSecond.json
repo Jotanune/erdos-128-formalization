@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_PairedPriceSecond",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.362890499993227,
+  "source": "899c55ed601b9ec022ad8c0bc7c7f5dc92fd1b0ce830b6c01e1809e0df261e00",
+  "olean": "81efc32ef7c413fd9fd20df36db65a16f1b69f6c51e133e83fa9446e943f40db",
+  "output": "'SparseHalfSuite.ChvatalModel.Supports.Tet45.polar_Second' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.Tet45.price_Second' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredCanonicalAssignment",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.576676699973177,
+  "source": "830f84a69421ab5f18879e549673b9083df21ea901fca8db3e8e6feccfb3f9f2",
+  "olean": "bd97f87beca1ee48473bb4e7f9c90353d73ed45666c849d43c2d91f48120234c",
+  "local_import_sha256": {
+    "Main_ColoredCoverLaw": "dcff4956c30081c7f443fa551fe6baf93de7ac71ee5bcd8c86498fab138f80cf"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.MaskCode.choose_spec' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.MaskCode.chosen_models' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.MaskCode.chosen_prices' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

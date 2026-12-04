@@ -1,0 +1,10 @@
+{
+  "module": "Main_CollectiveEnergy",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.173056800034828,
+  "source": "09401cbb12ff1fcf237d56c866ce756e5aebd3ef9e44d69fb48e2e44acd94482",
+  "olean": "3cdb820a026e796783cf6fadad5a04ed7d675ff70f516e7f4f38d2fab7852ce8",
+  "output": "'SparseHalfSuite.Cuts.Collective.mass_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.Collective.cutMass_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.Collective.energy_difference' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

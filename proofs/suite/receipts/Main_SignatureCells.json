@@ -1,0 +1,10 @@
+{
+  "module": "Main_SignatureCells",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.733726600010414,
+  "source": "8b83cb95a882ba21ba279960060ab01ffaac23bc7649449abd0e37069f4bf697",
+  "olean": "c0128d1813f275748387b4319f5ca1f7c12457e131edb05ce7159920b0b7cea8",
+  "output": "'SparseHalfSuite.Signatures.cell_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Signatures.positive_bit_independent' does not depend on any axioms\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestDegreeReference",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.017373400041834,
+  "source": "089570c79513ac7dcbf693b400516c4aef8163bee8ae53b23683f97ff8140b45",
+  "olean": "615b179c05bb40ad94a3f731f30797340f7f753786c4b7d9d8636b40ec9bb5b0",
+  "output": "'SparseHalfSuite.Cuts.pair_as_row' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.degree_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.degree_law_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.mean_root_residual' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.root_residual_equals' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

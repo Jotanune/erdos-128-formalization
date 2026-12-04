@@ -1,0 +1,74 @@
+{
+  "graphs": {
+    "Clebsch": {
+      "n": 16,
+      "ordered_gram_entries": 256,
+      "d": 5,
+      "shift": 3,
+      "basis_bias": 512,
+      "sign_mask": "26985",
+      "beta": "1/64",
+      "sphereValue": "1/16"
+    },
+    "Higman_Sims": {
+      "n": 100,
+      "ordered_gram_entries": 10000,
+      "d": 22,
+      "shift": 8,
+      "basis_bias": 30000,
+      "sign_mask": "1143473279611443785385939486454",
+      "beta": "7/400",
+      "sphereValue": "7/100"
+    }
+  },
+  "modules": {
+    "Main_SphericalExactRegular": {
+      "source": "85dd366487f7c9da942e4cf560c696e559b6f45025c9c8ba2b3d441a4b0855ae",
+      "object": "f02ace67dd33bf844e48805b606abeb70a7dce72efc88c3a9817787a7cf7e1e7",
+      "receipt": "35fdf54fb9a94c515b83b9e8b0294c47e584958e328431c108e814f646620728",
+      "endpoints": [
+        "SparseHalfSuite.SphericalExact.gram_lower",
+        "SparseHalfSuite.SphericalExact.regular_values",
+        "SparseHalfSuite.SphericalExact.uniform_bill"
+      ]
+    },
+    "Main_SphericalExactTables": {
+      "source": "3894170487fd1e7418e0b8388614cc81df8d919637d43381555cb9d90b2126e6",
+      "object": "0b4ee69465c55803badaec726a2d6ca8413cf684d319c9461d288976002ce941",
+      "receipt": "dfb128812940df061c8d54a571f9d4fc7d3d693591013276b2605062e13a5dc4",
+      "endpoints": [
+        "SparseHalfSuite.SphericalExact.clebsch_table"
+      ]
+    },
+    "Main_SphericalExactHundred": {
+      "source": "5dc7fa64d0afdcdef334f5790f8f21f7c3c42fcd9e335cc0a235150d74dd917a",
+      "object": "1b57d3217a7863e5bed2ff284e89abd39d8fa7f746f5bcdfaae14a89a43f65e9",
+      "receipt": "e0551e080bd697f50fa3f7889bd3f017310674ae1c6a769343ac80d3e882cbf0",
+      "endpoints": [
+        "SparseHalfSuite.SphericalExact.higman_sims_table"
+      ]
+    },
+    "Main_SphericalExactExamples": {
+      "source": "4575864e4b6cc5744ec8791ca001bf3fd330323b2a6d22b224f47252ac20a76e",
+      "object": "2f012e611ba226362304ce8a34bd785cb0f71fd5dfab337cc3478eefc5045d53",
+      "receipt": "1ffda148cbd676e36ad3a36a5a9850728cfba35a497fe5f70795524fe7b53257",
+      "endpoints": [
+        "SparseHalfSuite.SphericalExact.clebsch_exact",
+        "SparseHalfSuite.SphericalExact.higman_sims_exact",
+        "SparseHalfSuite.SphericalExact.of_table"
+      ]
+    }
+  },
+  "source_sha256": {
+    "bank.json": "7f5afc72c1836a36701cd49ceacfd73481a75a462cdc062a1eee45f2c1259ec3",
+    "potential.json": "e3db8984787c29f818fd9664dc17ab9f527fedf34365697e585a2b8381877329",
+    "R2_Controls.lean": "58cb3b801fd5617a403e7538db04a578aac59d4f5f3fbd45288eedb483ff90e4",
+    "r2_controls.py": "9fcc72bfad96d478abbf9c2341f1290ad19f5c3b7b665de0a617066c870c5ebe"
+  },
+  "ordinary_statements": [
+    "beta",
+    "R4Sphere.sphereValue"
+  ],
+  "physical_source": "Original g0/g1 adjacency matrices and unit weights",
+  "compiled_evaluation": "The 100 by 100 integer Gram table entails 1,000,000 centered integer products. Its single kernel-only attempt reached the 59 s limit. The compiled finite test is inherited only by the Higman–Sims equality."
+}

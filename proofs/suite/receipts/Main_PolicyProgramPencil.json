@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyProgramPencil",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.319347399985418,
+  "source": "c6879c307e1ff588dba3af6fffdb65ed99ee89a53299e8311f6131bd92eddf18",
+  "olean": "9ca23c609fe4d7cedb9304e907be49eab29a0f3cb2748e4ce733bd5cd0c2b322",
+  "output": "'SparseHalfSuite.ReplayBounds.inverse_at' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ReplayBounds.full_pencil_data' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.tangent_pencil_data' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

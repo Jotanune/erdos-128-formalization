@@ -1,0 +1,31 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+% \MRhref is called by the amsart/book/proc definition of \MR.
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{1}
+
+\bibitem{BMRS}
+Wiebke Bedenknecht, Guilherme~Oliveira Mota, Christian Reiher, and Mathias Schacht, \emph{On the local density problem for graphs of given odd-girth}, Journal of Graph Theory 90(2), 137--149, 2019, \url{https://doi.org/10.1002/jgt.22372}; arXiv:1609.05712.
+
+\bibitem{Lovasz}
+L{\'a}szl{\'o} Lov{\'a}sz, \emph{Large networks and graph limits}, Colloquium Publications, vol.~60, American Mathematical Society, 2012.
+
+\bibitem{VegaWeights}
+Tomasz {\L}uczak, Joanna Polcyn, and Christian Reiher, \emph{{Andr{\'a}sfai} and {Vega} graphs in {Ramsey}--{Tur{\'a}n} theory}, Journal of Graph Theory \textbf{98} (2021), no.~1, 57--80, \url{https://doi.org/10.1002/jgt.22682}.
+
+\bibitem{StrongBT}
+\bysame, \emph{Strong {Brandt}--{Thomass{\'e}} theorems}, 2024, arXiv:2406.10745v1, \url{https://arxiv.org/abs/2406.10745v1}.
+
+\bibitem{RegularTables}
+Markus Meringer, \emph{Connected 4-regular graphs on 12 vertices with girth at least 4}, University of Bayreuth, regular graph catalogue, \url{https://www.mathe2.uni-bayreuth.de/markus/REGGRAPHS/12_4_4.html}.
+
+\bibitem{NY}
+Sergey Norin and Liana Yepremyan, \emph{Sparse halves in dense triangle-free graphs}, Journal of Combinatorial Theory, Series B \textbf{115} (2015), 1--25, \url{https://doi.org/10.1016/j.jctb.2015.04.006}.
+
+\bibitem{Razborov}
+Alexander Razborov, \emph{More about sparse halves in triangle-free graphs}, Sbornik: Mathematics \textbf{213} (2022), no.~1, 109--128, \url{https://doi.org/10.1070/SM9615}; arXiv:2104.09406v2.
+
+\end{thebibliography}

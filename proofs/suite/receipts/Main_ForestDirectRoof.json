@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestDirectRoof",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.789987299998756,
+  "source": "e3973109b8060b4b6f4be9e097130d47398723eec909e35711a884ec3bad004e",
+  "olean": "e3b5469920066531be006fb9726d57d2eef9b9b6b7fdb193006025eab11441e1",
+  "output": "'SparseHalfSuite.Cuts.parabola_upper_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.concave_tangent_roof' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.direct_moment_enclosed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.direct_envelope_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

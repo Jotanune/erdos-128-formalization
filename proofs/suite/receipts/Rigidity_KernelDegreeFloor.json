@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelDegreeFloor",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.227198000007775,
+  "source": "a3a6b9bdded4e3f6b28dd754b2c495f0e29f74053713efa4853beae215fbcb9a",
+  "olean": "515260fb7831a10117af5c4c23076412083667442b85ed5823fa18bd7d050821",
+  "output": "'SparseHalfSuite.Graphon.extremal_binary_floor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.extremal_trace_floor' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "9bb1df55fdfce7cdf82e921ff8d510b32a0dc57c231514f9c9117e02d4eb1bef",
+  "olean": "203809c6690c1c2b3705c3aa9a5d6c7075615ff8fba834bc98b0d7552f38c7d1",
+  "threads": 1,
+  "seconds": 3.2268603119991894,
+  "output": "'SparseHalfSuite.Graphon.lookup_bits' depends on axioms: [propext]\n'SparseHalfSuite.Graphon.lookup_sides' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.narrow_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.narrow_core' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.word_bits' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.measurable_word' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

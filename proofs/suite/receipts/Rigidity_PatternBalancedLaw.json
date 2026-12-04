@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_PatternBalancedLaw",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.186431300011463,
+  "source": "bb6eb7ab55a6bc42e64521e052c791c56dcb2385acd45239e6a6db8d37b7800d",
+  "olean": "7b9641dfc9cd168ea078dbfc13408b996b8dcb0187216b05e5e3fd986b8f56b3",
+  "output": "'SparseHalfSuite.Graphon.PatternTriangle.balanced_pushforward' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

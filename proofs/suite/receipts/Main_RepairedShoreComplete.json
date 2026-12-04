@@ -1,0 +1,14 @@
+{
+  "module": "Main_RepairedShoreComplete",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.287220700003672,
+  "source": "9f8268b78be4279ba68f82160b981bb91fa76ea7e6a11be6a33822b43e08147e",
+  "olean": "7998e5c17da325f588ad8e0139fc1bc2cecd326c19307df35efd3663d3b7a63d",
+  "local_import_sha256": {
+    "Main_RepairedShoreTable": "a42e5425e44bef60a2629f706eb52c4c7c1b609f7256628a0ad69829a52e0f69",
+    "Main_RepairedShoreReal": "6909343510e875f485facf71f554f48ac85a402cfbe9cddcdef718633bf7161b"
+  },
+  "output": "'SparseHalfSuite.RepairedPhysical.levels_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.realized_levels' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.level_minima' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.at_winning_level' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.shore_minima' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

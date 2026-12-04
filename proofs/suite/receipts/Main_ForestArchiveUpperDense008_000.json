@@ -1,0 +1,24 @@
+{
+  "module": "Main_ForestArchiveUpperDense008_000",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.128181800013408,
+  "source": "ac347ee53e770079adb2038f7bc1636aaa7e2d678c7cacf4e6085c13eb286aea",
+  "olean": "d3a240ec4c5b4de45ce0427913e4de9015bd3b853a219724deb0dfc31bcae193",
+  "local_import_sha256": {
+    "Main_ForestArchiveSelected": "6beb95a2053abd99e65d839e13ecd72ac244d00d26daae5179ac0b6ced5da540",
+    "Main_ForestArchiveAddresses": "5fd07d6de940697e3e86d6400b8becd9b8a53c7187bff96503daa2cbb0d00c0c",
+    "Main_ForestArchiveFamilyTail": "d7f06c2c8e9e3cf990ed500df104984090b58a3861f5e1227a32e1aec337440f",
+    "Main_ForestArchiveInstance": "25236c6815e10d51f33c620eb4a6844d71a5cc62ab077311a6e3bf1268746ce3",
+    "Main_ForestDenseHull000": "0ba10254cdba0c5d96d281c6a3c45878592598df3d6066b1565dec868870d669",
+    "Main_ForestDenseHull001": "ca2fba99b8abb86a44b7b04ac7024a3e2856566a9c5c1277926be2444d0d4227",
+    "Main_ForestDenseHull002": "417353ef5f0d85dae3a94d77740b8e42c3b3113d0f0f76c02a8c75760ec5d2da",
+    "Main_ForestDenseHull003": "3bd2a5a7ba81bea6cf1b024b17a340c1fd32b3677afbc2f669562641b5e465dc",
+    "Main_ForestDenseHull004": "d508c8deda4faebdadbc32affcc1c8703851ca447efd17172a06f69c34a6ac4e",
+    "Main_ForestDenseHull005": "430ffd238f06a01233a65d184f4516869b5405ae85fcf242d4a5fc89f9b01cfa",
+    "Main_ForestDenseHull006": "071858b27423202c8e77265863933a82daf0fa9b86e92afb1001306270c53d4a",
+    "Main_ForestDenseHull007": "6b86ea3c55288dacf914a76b0b1f2fe4ec50b31897c1f920e63a9d27d4b73706"
+  },
+  "output": "'SparseHalfSuite.Cuts.Archive.Historical.UpperDense008_000.accepted' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.Cuts.Archive.Historical.UpperDense008_000.physical' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

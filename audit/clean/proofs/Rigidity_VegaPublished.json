@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "d236745f6c1a6a3e9bdb5e11335fb8d37f81faabfa2588305cac8258623cc5c1",
+  "olean": "a47e0fca4796a10ca5147664b702b60cec8ec1c15bf30fdfa4ae901a1a56f2ea",
+  "threads": 1,
+  "seconds": 3.92044259800241,
+  "output": "'SparseHalfSuite.Graphon.Vega.clone_core' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Vega.published_core_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Vega.published_vega' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

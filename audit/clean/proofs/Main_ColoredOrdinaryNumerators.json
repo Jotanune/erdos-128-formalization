@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "754ba73e7762de01c4928ee03cec1e00e75c1165ae4424441b90599b9a4a4d79",
+  "olean": "5f0eb734cf20d5115cbadd984516e624f9efb39ba80b0bfc01f313fd95513bbd",
+  "threads": 1,
+  "seconds": 3.4315325200004736,
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.rooted_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.cubic_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.parity_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.wedge_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

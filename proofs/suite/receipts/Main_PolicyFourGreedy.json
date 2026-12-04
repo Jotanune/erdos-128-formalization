@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyFourGreedy",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.45002430002205,
+  "source": "1e42d3698aa32236f405e58704b5b0af440b0d1e97ded4c0462632cecbe07df4",
+  "olean": "41f7fdacc2444343fc51e3c39852ebf2b0ff7a2c2731e80750c5dfa7e0ead902",
+  "output": "'SparseHalfSuite.ReplayBounds.first_greedy_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.second_greedy_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.third_greedy_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.fourth_greedy_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

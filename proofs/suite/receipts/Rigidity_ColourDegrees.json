@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ColourDegrees",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.898599799955264,
+  "source": "8af488f543cc159b7f83d9dd679bade34399236f23c4aa169eac6e6633cedb75",
+  "olean": "e530644b006994d5a0aef0ed94924984fd38a88626163219572d9db2dda237e6",
+  "output": "'SparseHalfSuite.Graphon.three_colour_masses' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.three_colour_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.oriented_colour_edge' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

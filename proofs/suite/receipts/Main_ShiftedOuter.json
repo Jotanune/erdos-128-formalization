@@ -1,0 +1,10 @@
+{
+  "module": "Main_ShiftedOuter",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.75376569997752,
+  "source": "7ac961f73298855cf6ce188db5de8746f79b8d55fccdcc7e4e6a0320276efb06",
+  "olean": "e467d5cda0c53f254c4af168741bd33fc537049a4dc5ba65e6f2757664e39124",
+  "output": "'SparseHalfSuite.Cuts.displaced_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.shifted_scalar_domain' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.shifted_outer_domain' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

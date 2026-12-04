@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "b119f26c9b45358e5047d7c92155502dece7d4f4ab74bfb6b53fd722804d6940",
+  "olean": "6007018ee834f1e088375d3b07a0e63998bc9d59684b3425adf0879bffb8abc4",
+  "threads": 1,
+  "seconds": 3.1085461279981246,
+  "output": "R3_Extremum.lean:18:0: warning: automatically included section variable(s) unused in theorem 'R3Spectral.form_add_right':\n  [DecidableEq \u03b9]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq \u03b9] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\nR3_Extremum.lean:28:0: warning: automatically included section variable(s) unused in theorem 'R3Spectral.form_add_left':\n  [DecidableEq \u03b9]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq \u03b9] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\nR3_Extremum.lean:36:0: warning: automatically included section variable(s) unused in theorem 'R3Spectral.form_symm':\n  [DecidableEq \u03b9]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq \u03b9] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\n'R3Spectral.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

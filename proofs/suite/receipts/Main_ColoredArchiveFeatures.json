@@ -1,0 +1,17 @@
+{
+  "module": "Main_ColoredArchiveFeatures",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.669181500037666,
+  "source": "cedb6043c0d1dec64bd4050585d02de487d07ff44f7ed8eb4606f38d222be5d6",
+  "olean": "1d34c2b8bdf3156b50e2af62d7ce00d94a7a4a7bf828f398a3d54ecd3bbb0d91",
+  "local_import_sha256": {
+    "Main_ColoredRootRows": "23e86c08f266f405a521ef69b59ed5bb992674ebc63eb4468b1601daf66dcf21",
+    "Main_ColoredReferenceOrbit": "c83045e9ce2e72b3cb40417572630a75c99ad39bc31437d54988a11f21e81d6b",
+    "Main_ColoredCubicOrbit": "86cb7193dccf052adb7b9c149617685c4dc817b219ba7d7ac133458232d0ed68",
+    "Main_ColoredCycleRows": "7d5e5c8c0187bf3b845ee443d6b1b2bddf532a055aac584287037d7b8d10ecec",
+    "Main_ColoredMarkedRows": "815c6ec825c852de285d531c9e38b477081eb648641d7db06314bb2975f94533"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.plain_feature_prices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.marked_feature_prices' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

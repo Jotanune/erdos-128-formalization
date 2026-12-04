@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "47a1977fe2750a32631e4509c3868740643c5a277e7ae70c7927b9cb08269851",
+  "olean": "a95595a577fd573330702160de6bc653726ac07b7b0bcf8faddf6822968aabfc",
+  "threads": 1,
+  "seconds": 2.5137820250020013,
+  "output": "'SparseHalfSuite.ColoredCuts.old_colour' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.deterministic_flags' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.edge_split_flags' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

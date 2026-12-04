@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "55565ece31bfe42aad90705eb1b7ce6e3f606e46a53871e49bae3d4b028bbe52",
+  "olean": "6fe353661d2910e5a8ed28cff474590f45ead90899ed973b94c3a5f7d9a0359d",
+  "threads": 1,
+  "seconds": 1.4649962510011392,
+  "output": "'SparseHalfSuite.TraceCut.descending' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.TraceCut.reaches_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.peeled_properties' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

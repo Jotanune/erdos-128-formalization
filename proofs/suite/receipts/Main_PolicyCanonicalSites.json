@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyCanonicalSites",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 9.98142700002063,
+  "source": "a2c1c444445d02e62ebfd2d57ac35086db4a70dd649833518d65f5a07ee3a45f",
+  "olean": "ef6dacbec7fcc7d91a717b1dd4d808e95d0d076ed3872efef6dcadff02bea281",
+  "output": "'SparseHalfSuite.ReplayBounds.canonical_initial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.canonical_endpoint' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ReplayBounds.singleton_bit' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ReplayBounds.mask_membership' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.decode_mask' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

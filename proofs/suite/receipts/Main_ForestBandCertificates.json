@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestBandCertificates",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.053642600018065,
+  "source": "2ec45a14aef2bfdf88ddff8ce5123941f6f88b968f18aa159cddcbd48194978b",
+  "olean": "5402925d8a2b4e41ecc7b3863423e69e9e09844522a4d4ddccbcf7e82ed3813f",
+  "output": "'SparseHalfSuite.Cuts.band_terminal_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.recorded_displaced_forest' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

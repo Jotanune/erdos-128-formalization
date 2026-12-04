@@ -1,0 +1,14 @@
+{
+  "module": "Main_ForestCenteredTerminal",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.572770600032527,
+  "source": "77aa55bf95c30a7f81ff83230ebc79f9d37c57d151e98878c21a9aeeb625ba32",
+  "olean": "1565edaf8f31e2554c51670ab1073177b25433b5af07dba1bc1abfff7b7b1083",
+  "local_import_sha256": {
+    "Main_ForestCenteredRule": "56595af19642834b0bc61add00be8514688ad5f29c1842d8c1284544065fc803",
+    "Main_ForestArchivedDegreeTerminal": "9b82f1a44a78ef4ec472f20fe2e45bba395513cabdc590929199cc5f79a4d707"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.raw_grid_receipt' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.raw_terminal_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

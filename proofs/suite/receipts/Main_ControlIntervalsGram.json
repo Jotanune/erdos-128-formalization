@@ -1,0 +1,13 @@
+{
+  "module": "Main_ControlIntervalsGram",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.221140499983449,
+  "source": "6a47012553eaab45c0e9ca3123ec43289bebc090b6a7262b83362552cf30b44b",
+  "olean": "576c71fd7b00e1d771a84beb025ede45dd8423e259b40baac473d1d938e53511",
+  "local_import_sha256": {
+    "Main_SphericalHalf": "c1308f8c36931350e58c59b974cc540ac8913214fc165f03606f82b34d26a56e"
+  },
+  "output": "'SparseHalfSuite.ControlIntervals.gram_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlIntervals.correlated_residual' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlIntervals.spherical_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlIntervals.physical_floor' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestPanelReader",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.522299799951725,
+  "source": "f103a00ae222fd30d195ab7e90e3a83d30568bec7b9469bd7004e4a16fbdb273",
+  "olean": "ac795dfa96aa1ad202de210154919af0e6c80333388b00d5d237d6d50ef9a5f4",
+  "output": "'SparseHalfSuite.Cuts.panel_charge_mono' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.rational_degree_grid' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,13 @@
+{
+  "module": "Main_CenteredCensusBatch012",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 20.681412699981593,
+  "source": "9f016b0e4e4c3316862f7c4bf3c9bf1a9a3e9d6631ffa8319b20cbb9225aead0",
+  "olean": "96cc1fdaa11a5bf2c00140a46d720128a3eddccebafb206f8af9e305cb3ed83a",
+  "local_import_sha256": {
+    "Main_CenteredCensusData": "bdf50b13676b310bdfb5208d91664d2d013001762e8c01c5033f56a4041e501a"
+  },
+  "output": "'SparseHalfSuite.CenteredCensus.Batch12.accepted' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

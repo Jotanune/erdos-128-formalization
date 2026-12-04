@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_LimitWindows",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.136393299966585,
+  "source": "ab703abe73c2bbcb0d52e14b7cd671d96ea230764cffa69699041ab55d0b5f96",
+  "olean": "3280662779573f798c3d965d34ad3874dc639f29d5d0e4100edcf99921af6327",
+  "output": "'SparseHalfSuite.KernelWindows.independence_window' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.KernelWindows.defect_window' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

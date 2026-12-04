@@ -1,0 +1,10 @@
+{
+  "module": "Model_Clebsch",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.041574399976525,
+  "source": "1ee4c6fdabbac56409bf76fed303baec8cd1b9954a9972a9bcd5cc9f0b9ee2c9",
+  "olean": "0a4a1da1ad7fce76c24643b5840d407b41424a0ac5971af268c2e465d287515f",
+  "output": "'SparseHalfSuite.FiniteCheck.Clebsch.symmetry' depends on axioms: [propext]\n'SparseHalfSuite.FiniteCheck.Clebsch.degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.Clebsch.fourier_sign' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.Clebsch.gram_entries' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.Clebsch.exact_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

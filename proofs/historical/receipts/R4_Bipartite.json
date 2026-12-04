@@ -1,0 +1,8 @@
+{
+ "module": "R4_Bipartite",
+ "source": "de597cf4b848c1d819dc916455be9429a9117aff75d1aefcee643edd622a5f73",
+ "olean": "5257ca62ab01a9c87368d4899048ffa6ccdb80ae7cb1e795369b51f891b379ef",
+ "seconds": 18.32799999997951,
+ "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+ "output": "R4_Bipartite.lean:42:4: warning: try 'simp' instead of 'simpa'\nnote: this linter can be disabled with `set_option linter.unnecessarySimpa false`\nR4_Bipartite.lean:43:4: warning: try 'simp' instead of 'simpa'\nnote: this linter can be disabled with `set_option linter.unnecessarySimpa false`\nR4_Bipartite.lean:83:41: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'R4Bip.light' depends on axioms: [propext, Classical.choice, Quot.sound]\n'R4Bip.heavy' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

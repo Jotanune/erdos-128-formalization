@@ -1,0 +1,31 @@
+{
+  "name": "extract-direct",
+  "command": [
+    "wsl",
+    "-d",
+    "Ubuntu-24.04",
+    "--user",
+    "root",
+    "--cd",
+    "/mnt/d/Proyectos/Mates/Erdos128/arxiv_suite_v2/build/forest-direct-cor-native",
+    "--exec",
+    "/usr/bin/timeout",
+    "-k",
+    "0.1",
+    "55",
+    "/usr/bin/unshare",
+    "--mount",
+    "--propagation",
+    "private",
+    "/bin/bash",
+    "./lean_native.sh",
+    "--run",
+    "DirectExtract.lean"
+  ],
+  "seconds": 13.119627300009597,
+  "returncode": 0,
+  "threads": 1,
+  "timeout": 55,
+  "output": "reading archived IR\nloaded original objects\n625 declarations\n",
+  "source_sha256": "688e04373170e1b86b1ae774fba8ec4a95bd851c6aaa8b41c04478607e7765f4"
+}

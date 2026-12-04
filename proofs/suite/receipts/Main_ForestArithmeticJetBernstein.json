@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestArithmeticJetBernstein",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 17.087648499989882,
+  "source": "655ecfd1183efa2f136ccb5ac8f769164494f3586f8f67c9f45ebe746f2c21ea",
+  "olean": "fef568b57ccfa97b6bb6e3cb3240df80bff1aeb8518238bdcd3e3bff447bf080",
+  "output": "'SparseHalfSuite.ForestArithmetic.coefficientForwardJets_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.rawWeightedFour_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.checkWeightedFour_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.checkJetParametricCubic_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.checkJetParametricQuadratic_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.checkJetParametricCubic_reject_reversed' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.checkJetParametricQuadratic_reject_reversed' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.JetBernsteinControls.cancellation_checked' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.JetBernsteinControls.cancellation_cubic_checked' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.JetBernsteinControls.degenerate_checked' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.JetBernsteinControls.repeated_axis_checked' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.JetBernsteinControls.signed_and_unused_fourth_checked' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

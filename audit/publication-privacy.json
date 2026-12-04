@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "counts": {
+    "payloads": 30526,
+    "bytes_inspected": 2098560269,
+    "git_files": 9252,
+    "official_pinned_layers": 4,
+    "reviewed_upstream_comment_examples": 2
+  },
+  "findings": [],
+  "oversize_git_files": [],
+  "support_members_authenticated": 8988,
+  "limitations": "Automated content audit plus selective source review. Official opaque dependency layers are authenticated against the frozen inventory; no claim that pattern matching proves the absence of all private content."
+}

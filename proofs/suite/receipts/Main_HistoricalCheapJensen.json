@@ -1,0 +1,14 @@
+{
+  "module": "Main_HistoricalCheapJensen",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.616733299975749,
+  "source": "4590c991be4aed4edaecbd0800d75a3c1d466826ffc9a39b67b8011ba0c03729",
+  "olean": "569ac05ff40534b97c614e1e1a645e8d748fa729ca609d3c5b0b19fa3a3f74f8",
+  "local_import_sha256": {
+    "Main_ConvexAverages": "9613f33be862c712d10fc4d27fed8ffcd3c7e4814e0a22bd694ba28c44723dcb",
+    "Main_ForestMarkBias": "b099c1010a131479f05577439a3ecbab14f006ea986b482cdd780954ee3508e2"
+  },
+  "output": "'SparseHalfSuite.CheapHistorical.av_mono' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CheapHistorical.affine_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CheapHistorical.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CheapHistorical.mean_residuals' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

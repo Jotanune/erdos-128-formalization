@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredMarkedFieldLaw",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.592012599983718,
+  "source": "5c4a9aeb07307f9db4865a880acf7f209b981c47e5263616513092e16752dcee",
+  "olean": "44376a5158ef11a1ac72b2a8402dd9d69fb5b58d1e1a729fa3932b4614d924c1",
+  "local_import_sha256": {
+    "Main_ColoredMarkedOrbit": "01f26ca65cc393e665be76f1f1dd3f07c029532d1d1c550d0df28e1fa30f200c",
+    "Main_ColoredSparseOrbit": "243c9aa0764615f6621af9c7b507d6c2739927b1b139ef716c1f312ec3f6b099"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.marked_field_price' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

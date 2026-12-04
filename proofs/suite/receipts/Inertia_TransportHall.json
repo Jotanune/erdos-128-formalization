@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_TransportHall",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.441984099976253,
+  "source": "156de819209f555d90975e41ac38578f1f9147f29fc18b5e3a35ec43f728cda6",
+  "olean": "7cf647af366a279ed4c0e1f430ec0cfeb969845f06049d14555236a117a56d80",
+  "output": "'SparseHalfSuite.Transport.real_hall' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Transport.symmetric_real_transport' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,5 @@
+import Main_ColoredLowerHeaders
+namespace SparseHalfSuite.ColoredCuts.FlagEncoder
+theorem lower_1_0000 : lowerBlock lower4 (by decide) projectionKinds1 SubcutField.num (IntegerLedger.lowerTables[1]?.join) 0 64=true := by native_decide
+end SparseHalfSuite.ColoredCuts.FlagEncoder
+#print axioms SparseHalfSuite.ColoredCuts.FlagEncoder.lower_1_0000

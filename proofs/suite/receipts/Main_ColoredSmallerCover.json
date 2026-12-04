@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredSmallerCover",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.231429399980698,
+  "source": "3f8c47c0f31987f042a7f805431f5463013aa0e8af30e7917868028eabecbfb4",
+  "olean": "801d616a7649ae3c09cdd2aad294266fb29095764348d4f1f8ed0ab955159f21",
+  "local_import_sha256": {
+    "Main_ColoredSmallerMasks": "ba2840d81dba61c38c3c79a87e7f5a88dc85533b5620d64c97ca6a110135e2c6"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.core_pass' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.SmallAtlas.covers' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

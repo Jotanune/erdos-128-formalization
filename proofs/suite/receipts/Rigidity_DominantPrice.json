@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_DominantPrice",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 16.648103200015612,
+  "source": "dacf06be8bb5ef5bb14ef6d707309521f4ba2b5dfb85a95ad571be208fda4e43",
+  "olean": "f558ecc9fb06ba1233aeed5d4b4cb035247a46c960da75bdc7e2254318a4af2a",
+  "output": "'SparseHalfSuite.Deletion.bad_mass_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.bad_mass_local' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.dominant_label' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

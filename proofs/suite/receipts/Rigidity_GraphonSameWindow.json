@@ -1,0 +1,13 @@
+{
+  "module": "Rigidity_GraphonSameWindow",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 5.044726399995852,
+  "source": "9214935c94c8af79e27c59df15c8adba4932d50d67d4449652874054d48f6997",
+  "olean": "ddec23bcc8ad320b212ecd7c916c047a159c3b9fd90daa0486b611e453eccab6",
+  "local_import_sha256": {
+    "Main_RegionalUnconditional": "01fa179b880d98c77cf613999daef7114d3c42c63a4cfd586efbc4d71af1381c"
+  },
+  "output": "'SparseHalfSuite.Graphon.finite_window_to_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.same_independence_window' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

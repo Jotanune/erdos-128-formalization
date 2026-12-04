@@ -1,0 +1,13 @@
+{
+  "module": "Main_VegaDegreeSimplex",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 1.9606991999899037,
+  "source": "76df090ca4222cab8c2d5687b07dc3af908551b0e9fc1fdcca7c13e95006374a",
+  "olean": "8df736b144dff4e680133cc397e1dcfe085f1317d476cc3b5365ca1809df9402",
+  "local_import_sha256": {
+    "Main_VegaDegreeInteger": "264cf9c24132facfabea6fb1ab08dca9db238d676072691fc3215411c318c670"
+  },
+  "output": "'SparseHalfSuite.VegaDegree.degree_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

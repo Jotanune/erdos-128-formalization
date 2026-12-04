@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredMaskCode",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.141983599984087,
+  "source": "163543a4e414f35ecae46064784e0cc21510c8073284c7a83938d435a3ac9804",
+  "olean": "63a0ff621f47f1b9158b5415bf778408e2989b9b1a00c50788c31deb0ebafda0",
+  "local_import_sha256": {
+    "Main_ColoredIndependentCover": "610f2ec4fe10877bd45f94e10555dc4b6e0c49257ba0bf7baaeabcac44916520"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.MaskCode.encode_lt' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.MaskCode.encode_at' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.MaskCode.index_symm' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.MaskCode.index_good' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.MaskCode.graph_at' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.MaskCode.represented' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

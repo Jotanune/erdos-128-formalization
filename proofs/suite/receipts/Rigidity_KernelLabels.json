@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelLabels",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.004195099987555,
+  "source": "e4f0877dc5e67fe7e7a7daea01386f3df5ae74704416d5df8062af8c47503d25",
+  "olean": "25c70ad9704c879df640f03068573652638786ad8ce647a130d0694cd434d5f4",
+  "output": "'SparseHalfSuite.Graphon.outside_injective' depends on axioms: [propext]\n'SparseHalfSuite.Graphon.partition_sides' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.partition_core' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.measurable_partition' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

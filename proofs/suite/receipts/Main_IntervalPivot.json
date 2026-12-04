@@ -1,0 +1,10 @@
+{
+  "module": "Main_IntervalPivot",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.772749499999918,
+  "source": "5061bf8b69106c7f64b998c631bb20d2a0b6672e70d4c54dd0ac2aab7f138617",
+  "olean": "25ddc43e306b759fc867f8abab8eab14071205f9a1f827d021b9a9460533a2ad",
+  "output": "'SparseHalfSuite.ReplayBounds.pivot_sign' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.schur_entry' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.scalar_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

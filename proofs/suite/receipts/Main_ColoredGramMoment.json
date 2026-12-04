@@ -1,0 +1,15 @@
+{
+  "module": "Main_ColoredGramMoment",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 2.8881581999594346,
+  "source": "91e101cfce04a78534a5fefdd7219cab3cd07393353752a841a938cb17b89a22",
+  "olean": "7f09d683fc399e3e7b2a80ddcafb47059d86c453cee4157aab54aff708374a64",
+  "local_import_sha256": {
+    "Main_ColoredGramPorts": "e20d527b33fc28e77304f70e4f54a14040c8b1a603a4c380f7463a35cda39adb",
+    "Main_ColoredCanonicalAssignment": "bd97f87beca1ee48473bb4e7f9c90353d73ed45666c849d43c2d91f48120234c",
+    "Main_ColoredMeanLedger": "1c160acc49df3a2625705cd4744789a3a3e05379f7c835701dacbe3e5b076800"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.flag_some' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.GramSlot.flag_event' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.GramSlot.expectation_port' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.GramSlot.event_swap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.GramSlot.moment_symmetric' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

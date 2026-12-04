@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredCollectionSemantics",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.972417599987239,
+  "source": "572d6b95ac95d309e098f9883115e7ac2abdbccad66cc57866bb4b7e35188aac",
+  "olean": "f6716ae2bbb9fe038a2f4e05ee325ab07c0af9a50cff456164a020eb7ca65f23",
+  "local_import_sha256": {
+    "Main_ColoredCollectionProgram": "51ee37237b64591604dc878b8bd592bbe48c8520bae354cca5cd1cb021f12b72",
+    "Main_ColoredFlagContraction": "26a6244fbbf0220368162695212de36484733dc04b5d5121c33b4f62e5fc0dbf"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.range_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.gram_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.normalized_gram' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

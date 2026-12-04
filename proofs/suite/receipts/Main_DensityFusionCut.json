@@ -1,0 +1,15 @@
+{
+  "module": "Main_DensityFusionCut",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.1118123000487685,
+  "source": "deb716001c7f1aff0c3e17c3bebd9d429c4a1b7c90450a1c0af90901b53fa1ca",
+  "olean": "c3011aab913966c361f33c094d88a8a975b5d0473dccdf20959e9b63627e32e1",
+  "local_import_sha256": {
+    "Main_DensityEndpoint": "e7db5b0a6b887e956b0dbe01e7fc80f495edb2caadee3af9e09fd9a670cdd1ca",
+    "Main_CheapCuts": "dd824c49c702fe6d05ee2983402b11926e95330f8e8b3a9eb0f99e353da77d8d",
+    "Main_DensityBernstein": "4c1f44f3b254185f7d8729ecfd90fa4dfeb3784c9a6b5175b5d8d89b95efc715"
+  },
+  "output": "'SparseHalfSuite.DensityWindow.low_density_from_shore' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.low_density_shore' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.low_density_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

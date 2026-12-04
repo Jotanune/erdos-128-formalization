@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredResidualPull",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.35086790000787,
+  "source": "156837ecb5a1ea5b2c9af4a55fd5ec113dde366b2ee10a85e7c4f9d8662e2d7b",
+  "olean": "03e6cf0f9a81d278df2f9a4c24f9e8a0f080a73a8a66941b10323c2d93475548",
+  "output": "'SparseHalfSuite.ColoredCuts.pre_shore_mem' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.kernel_pull' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "Main_ForestMaskDense008_002",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 17.15747040003771,
+  "source": "504e77d76266764348c8ce2ca5f45dc91975f6251eee788eac65adce1fd3250b",
+  "olean": "a98c4a0fe345b09745d596879e410b698c925626b2ad29c482a297919058b5bd",
+  "local_import_sha256": {
+    "Main_ForestArchiveBitCohort": "306bf3c5dd49912375d48ed04240bc81ee49378fe8c2d54576b7d849a37b1f02",
+    "Main_ForestArchiveUpperDense008_002": "5c55c6265ef67eb91a6b5a0e0bb7b54125b08f507ea59c5f7d385fc477cc9517"
+  },
+  "output": "'SparseHalfSuite.Cuts.Archive.Historical.MaskDense008_002.checked' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

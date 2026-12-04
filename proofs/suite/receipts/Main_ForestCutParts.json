@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestCutParts",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.129702400008682,
+  "source": "d603d8b3eb679054a67b5bb2b39755afdebf7238f928b2c8f6872a232a899c12",
+  "olean": "a988200c5c80dadea67fcd31f4890d10366171037594345f1cc2b1e72f21eb3e",
+  "output": "'SparseHalfSuite.Cuts.first_shore_image' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.physical_relabel_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.boolean_adjacency' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

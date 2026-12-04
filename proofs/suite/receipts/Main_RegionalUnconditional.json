@@ -1,0 +1,10 @@
+{
+  "module": "Main_RegionalUnconditional",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.316997200017795,
+  "source": "27bdaba80ca1623ab4ff66d6090c0b5f29e6747941fffd37803b9ed31ba0d597",
+  "olean": "01fa179b880d98c77cf613999daef7114d3c42c63a4cfd586efbc4d71af1381c",
+  "output": "'SparseHalfSuite.exclusion_from_regional_tests' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.independence_window_from_edit_neighbourhoods' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

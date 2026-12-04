@@ -1,0 +1,13 @@
+{
+  "module": "Main_CensusPrice",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.265876799996477,
+  "source": "b54d58e42f27e7eba78e7a50ce447e30a8531a422a2a08148a2c81cd8e6ffaa0",
+  "olean": "b69448ff05472351a2d05fe5f6bf81c17d3b760d02ce866fb99000d79b705446",
+  "local_import_sha256": {
+    "Main_CensusTrial": "aaaaf5b6f9829635af1541d62f91fb06290d1e2b5202809f1b154865f1905453"
+  },
+  "output": "'SparseHalfSuite.Census.integer_list_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Census.tally_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Census.trial_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Census.bound_real' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

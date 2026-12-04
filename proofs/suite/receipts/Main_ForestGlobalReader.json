@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestGlobalReader",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.429560700024012,
+  "source": "769ee6729b7472f53419ae224718ad5d290690df48b3cb54bd1227af8cb4af34",
+  "olean": "1d0d44c0ec61412a187f7a338a2d0a1ae02679ca06881a8867d9d10fee7113d7",
+  "output": "'SparseHalfSuite.Cuts.joint_forest_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.joint_forest_closed_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.forest_leaf_mono' depends on axioms: [propext]\n'SparseHalfSuite.Cuts.joint_box_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

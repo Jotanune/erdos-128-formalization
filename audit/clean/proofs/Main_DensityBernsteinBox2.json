@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "9afca2936ae210f333739b46a07106ba2df65d814dd2c612725e1978f4fb5dfe",
+  "olean": "4792063bc19174c40ab7678f89a1156392eb7116d0d5b2d04c6b5fb81f03defd",
+  "threads": 1,
+  "seconds": 9.043486881000717,
+  "output": "'SparseHalfSuite.DensityWindow.Box2.identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.Box2.positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_SmallSteps",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.145643099967856,
+  "source": "39531d6ac2f26225449e9c493414e639eae6a27d2a3f88f5259cd16ee7e6b19c",
+  "olean": "7c5893627a16e7dbe955b30f964350347222cd6f145dddea03572149cf304f1c",
+  "output": "'SparseHalfSuite.Balance.small_mono' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.small_or' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.finite_small_choice' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.small_quadratic_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.small_linear_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.small_slope_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "Main_DensityPurchasesTrace",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.1544297999935225,
+  "source": "6f3ac8a53da8cd7469a9ac377e8664665c2a21957763389a68ce41ef73e2e804",
+  "olean": "8928025b6aeaf930c08b7825da5939a48620f00f2b75a62f1587ab56732cef8b",
+  "local_import_sha256": {
+    "Main_DensityPurchasesPhysical": "30e89070f4b934c7073c9d76b86491cbeb16ee1161b182e4c34479ebf5f2e44d",
+    "Main_SitePurchases": "e19cd9cb894ad8c469b6f001b22c8e46439c9a8c2fd6ccd7465af13ea47990f6",
+    "Main_DensityBernstein": "4c1f44f3b254185f7d8729ecfd90fa4dfeb3784c9a6b5175b5d8d89b95efc715"
+  },
+  "output": "'SparseHalfSuite.DensityWindow.select_trace' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.residual_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

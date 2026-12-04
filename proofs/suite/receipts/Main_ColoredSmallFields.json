@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredSmallFields",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.25764889997663,
+  "source": "438d51ebe818aacd8bc10ba9c3922c1a3b0ddbe17905d6abcac963798bcbfe88",
+  "olean": "4e931eaa846b6ef1523cf89cafc47d839de7c4c01d50f15811cec731a001375c",
+  "local_import_sha256": {
+    "Main_ColoredSmallerMasks": "ba2840d81dba61c38c3c79a87e7f5a88dc85533b5620d64c97ca6a110135e2c6",
+    "Main_ColoredMarkedNumerators": "8adb7c51813177d9d73fa3621304ac027aa71ddf49d56fc74906e0fe794be94d"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.core_threshold_form' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.secondary_cut_form' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

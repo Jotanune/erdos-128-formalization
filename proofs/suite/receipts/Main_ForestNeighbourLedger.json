@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestNeighbourLedger",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.321847899991553,
+  "source": "7c4194ae2cbc5939b0a8bb5a280f617dd3fdf3a1b59eeb9350622a276fb40fd8",
+  "olean": "a0b33bba9d7410cd8538af18fd029070052f0b47a10b690d656e8b2b55a7b579",
+  "output": "'SparseHalfSuite.Cuts.two_cross_averages' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.neighbour_moment_ledger' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

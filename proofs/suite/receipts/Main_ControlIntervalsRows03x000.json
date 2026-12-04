@@ -1,0 +1,13 @@
+{
+  "module": "Main_ControlIntervalsRows03x000",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 16.5547130999621,
+  "source": "3b17211f675908732cd491cf3ea63d95f195f8a9b482550ae188462229cf4d85",
+  "olean": "897e8b9ab8d4df3b1b5cb91d4a4d0fb206308254ad30228796e7bc910b77e592",
+  "local_import_sha256": {
+    "Main_ControlIntervalsGraph03": "e5732a70195f0e9292d9fb296833e41dde00ebdb0ea7cba3b8059e1df046eef8"
+  },
+  "output": "'SparseHalfSuite.ControlIntervals.Case03.rows000' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredBooleanQuota",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 17.64319400000386,
+  "source": "a269c2fea08299218f52042423aa3f3102b6c6511bef4453da66dec083da1bde",
+  "olean": "b5c87be25898e5e390fc490203879c51fdc784bc1b20fff4b3c453e5adbdacfd",
+  "local_import_sha256": {
+    "Main_ColoredBooleanDegrees": "0250a34d16f1d0a93180280a2cae9cf9a02738655bea7ba1bfbfdfb0e746c921"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.integer_primary_quota' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

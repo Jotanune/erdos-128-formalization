@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "6cd0df83162b6fa3c7bf7e3bbd70b7f2efe3ddff131c3a72ccc5ce75af36a9ab",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "c9f7f18f16149b90a48cfcd091e4047258e4a7156a2264a157f469977d9a81a5",
+  "olean": "10cd4d9dc72b42a93482dbb2228377dad71ad5843ead7a8a5df8770bfbae1e99",
+  "threads": 1,
+  "seconds": 9.80324251500133,
+  "output": "'SparseHalfSuite.ChvatalModel.Supports.Tet13.check_r0001110' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.Tet13.valid_r0001110' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

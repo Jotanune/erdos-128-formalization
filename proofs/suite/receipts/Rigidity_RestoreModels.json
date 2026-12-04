@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_RestoreModels",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.756640199979302,
+  "source": "e19a9b93693a98acb05a28259da12750b2924bb8408395fa26d0183fd12452c3",
+  "olean": "b4bfb297e75e571a983a3beb6318f84a29a622e5358f99809ab2a93996ddf955",
+  "output": "'SparseHalfSuite.Graphon.cycle_tests' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.star_tests' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.restore_pentagon' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.restore_petersen' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

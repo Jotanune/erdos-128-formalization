@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_RegularBlock",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.878327700018417,
+  "source": "9a55a7fe3a631177ebfa0465c6293269ca9dd5ae8774ea92b663a782812f1045",
+  "olean": "6891eefffe08b5d8bf76a3dbdb1efbcc516bca9e7bf0b91b57d356fae50964e4",
+  "output": "'SparseHalfSuite.Regular.translate_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.right_translate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.central_regular' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.least_regular_block' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

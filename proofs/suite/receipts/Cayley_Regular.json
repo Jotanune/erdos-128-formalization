@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_Regular",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 19.1321957000182,
+  "source": "974d2be38778bac28f266b7a9040437573c74130828b8315db9ab7919135bd19",
+  "olean": "67a76d9d629f21918f40540ace182c51b7facdd8df8f848f463352ec49f77361",
+  "output": "'SparseHalfSuite.Regular.psd_null' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.shift_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.spectral_equality' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.uniform_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.corner_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.cube_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

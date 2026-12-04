@@ -1,0 +1,10 @@
+{
+  "module": "Main_RegionalOddWalk",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.406569400045555,
+  "source": "ed139512fd01b9e38ca1cc81de1bb02f864d0868b4a7a829b9550bd5d247c3b3",
+  "olean": "649f45febf9eaf921c7b4b02073998905bdb92e2e65b6753ea4e7e7f5f4b3fef",
+  "output": "'SparseHalfSuite.TraceCut.shortcut' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.at_most_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.color_from_parity' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

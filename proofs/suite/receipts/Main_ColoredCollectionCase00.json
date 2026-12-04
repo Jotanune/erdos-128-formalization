@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredCollectionCase00",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.57723639998585,
+  "source": "e9099dc8041db998c1beda5f270803bf375f3dd724d55591ee684e72c18f05af",
+  "olean": "0ef0169bc381f21d31f5f46094e66aab7482ec518b93e213f7ce23b08d1be1e4",
+  "local_import_sha256": {
+    "Main_ColoredLedgerCase00": "0383bfc2bb651eb926dd9b79fe428d4e9daa8c62bc7a2b10fdc145d8955e0011",
+    "Main_ColoredCollectionData": "6a16445d772418015000531e7b1ef0066d8caea5741817de436d53f720705d2e"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive00.raw_weights' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

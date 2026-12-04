@@ -1,0 +1,13 @@
+{
+  "module": "Main_HistoricalAtomAttach",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 5.608388799999375,
+  "source": "e50646dea7d489f1d8e8520830413fc7610db2d267a469666d4196d36481bbf8",
+  "olean": "d15295c0e4b95fb16652e116d5c02b8001c9824add1baf09a8a6fb487ef876f4",
+  "local_import_sha256": {
+    "Main_DensityPurchasesPhysical": "30e89070f4b934c7073c9d76b86491cbeb16ee1161b182e4c34479ebf5f2e44d"
+  },
+  "output": "'SparseHalfSuite.HeavyFibre.attach' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.HeavyFibre.uniform_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.HeavyFibre.core_bills' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

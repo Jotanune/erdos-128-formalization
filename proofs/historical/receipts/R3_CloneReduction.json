@@ -1,0 +1,8 @@
+{
+ "module": "R3_CloneReduction",
+ "source": "be6eb7cfb602e350723ff1b9f580f99d98f786dea20d4243fc44ca043c958d1d",
+ "olean": "ebeb054b13409c471eda0aa59c1f147fd3fa2a7ad57140ab7604374d296b5eb2",
+ "seconds": 9.875,
+ "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+ "output": "R3_CloneReduction.lean:21:0: warning: automatically included section variable(s) unused in theorem 'R3Spectral.cloneAdjacency':\n  [DecidableEq \u03b9]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq \u03b9] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\nR3_CloneReduction.lean:37:0: warning: automatically included section variable(s) unused in theorem 'R3Spectral.normSplit':\n  [DecidableEq \u03b9]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq \u03b9] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\nR3_CloneReduction.lean:49:0: warning: automatically included section variable(s) unused in theorem 'R3Spectral.lowComponent':\n  [DecidableEq \u03b9]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq \u03b9] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\n'R3Spectral.sevenHundredths' depends on axioms: [propext, Classical.choice, Quot.sound]\n'R3Spectral.lowComponent' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

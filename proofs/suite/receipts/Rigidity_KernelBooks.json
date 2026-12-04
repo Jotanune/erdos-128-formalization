@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelBooks",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.875661599973682,
+  "source": "0d1dfe758e71d2c8dc8359bf61cf660dc507a58488ae369714fe23055b0cd1ef",
+  "olean": "30ed2cde47ef8957f93ac849f841e2133c5b0ac542b37cab998fbbb8e05467a4",
+  "output": "'SparseHalfSuite.Graphon.star_power' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.book_power' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.degree_defect_stars' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

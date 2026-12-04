@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredTableCoverage",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.308547499997076,
+  "source": "ae8625645489088b18a38aa4c565651d9839efe538746e763989a52d633519d2",
+  "olean": "8cbf789ef5d1ae6f7fb37ac879e2b98da174e1554bf5b177fe172b531719ba63",
+  "local_import_sha256": {
+    "Main_ColoredCoverWitness": "f610822ea37a57036dc7ffe5435f9763c82f28e148548b6cedfbc29a1ded1625"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.MaskCode.block_at' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.MaskCode.block_parsed' depends on axioms: [propext, Quot.sound]\n"
+}

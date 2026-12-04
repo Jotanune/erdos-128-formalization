@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "48ce982c6d74ca66b09450c670e414c0b1a2eea8edccc02b99a8ca656c43bfa2",
+  "olean": "c0128d1813f275748387b4319f5ca1f7c12457e131edb05ce7159920b0b7cea8",
+  "threads": 1,
+  "seconds": 1.5991353829995205,
+  "output": "'SparseHalfSuite.Signatures.cell_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Signatures.positive_bit_independent' does not depend on any axioms\n"
+}

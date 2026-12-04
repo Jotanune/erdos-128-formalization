@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelMatching",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 16.62168289994588,
+  "source": "fe389d1397d9a855e32453925541bc2fdbe78dcfbdec4c27e8a0ce876009320e",
+  "olean": "a33030138cd040720e4034fc44a1a14d7e6ed00b15a69effd53c039680486972",
+  "output": "'SparseHalfSuite.Graphon.shore_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.matching_range' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.matching_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

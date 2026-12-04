@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "97662410877dc3f40b0e24e1c81b7b6009d664d76fb2b9af816cb9edce5f08a0",
+  "olean": "2142a8d4ca9b6e99a23ef0fdf27b69ffcbaf2899520650ade784395104680037",
+  "threads": 1,
+  "seconds": 3.7219680650014197,
+  "output": "'SparseHalfSuite.Graphon.saturated_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.rectangle_union_right' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.atom_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

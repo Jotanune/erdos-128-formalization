@@ -1,0 +1,10 @@
+{
+  "module": "Main_CutBoundary",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.3373768000165,
+  "source": "d7c0c05f4f2643c6b21fd2ee749caf5284eeff2ec35749627e58e560107d2691",
+  "olean": "e8fca82ade23183c396e9d0b8c66f673269d783af086eb802c3587d26669769e",
+  "output": "'SparseHalfSuite.Cuts.toggle_inverse' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Cuts.internal_edge_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.exact_cut_gain' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.minimum_iff_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

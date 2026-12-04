@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_TransportMinimum",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.725669100007508,
+  "source": "ebdf1b65053cdbdfecbc1a5124708afc0c4859e256e839084ba1abe2f74bf49e",
+  "olean": "f64c32fea506d0b7a94790c244374e2969751278ffdbc267f6093a716f8d0464",
+  "output": "'SparseHalfSuite.Transport.plan_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Transport.plans_compact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Transport.plans_minimize' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

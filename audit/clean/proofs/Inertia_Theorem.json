@@ -1,0 +1,19 @@
+{
+  "cache_sha256": [
+    "8900622daa2bfb76c22f6158a87ee6093aec8e1e76d9640579941cb627b761d4",
+    "0897e1b66d7ec75dfeb981660fec60190eddb734043d4c3997c4f5e9cd4df8de",
+    "be5047ab4ffa3f496130c7a83331680d615135d373ad565b538ea3a969479013",
+    "1ed39c3c659060893bbdee7d0c7a736d01534e37a3a32dfe94b6db5bc16b1fab"
+  ],
+  "closure_sha256": "06a66a2d8a7239b434ed7bcc61248358242054727212753e2263245a3c8754eb",
+  "compiler_sha256": "cbf5fd536e142ef1beaccf33f788fd8a7f3f29fb214e75c11319a8d8677b4b2b",
+  "compiler_switches": [],
+  "kind": "independent_reelaboration_with_identical_direct_inputs",
+  "olean": "f2e26da1258c0a437e538225b0c2c4d41fc151ce5044436ef084be49681274d2",
+  "output": "'SparseHalfSuite.InertiaTheorem.incident' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.InertiaTheorem.model_of_labels' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.InertiaTheorem.connected_model' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.InertiaTheorem.physical_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "receipt": "build/public-theorem-replay/Inertia_Theorem.independent.json",
+  "receipt_sha256": "b8c2ff4e1c29dcc9279d92a4ea359d412eeaf8de1ab7aaa883e8fcb1f0789539",
+  "runner_sha256": "4e436d7e230823af87c43dc6681fff2e9b9dcd3a3d2d9bc65a60726af38f8ab6",
+  "seconds": 11.100456500018481,
+  "threads": 1
+}

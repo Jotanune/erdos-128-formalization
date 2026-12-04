@@ -1,0 +1,10 @@
+{
+  "module": "Main_DegreeNormalization",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.587766699958593,
+  "source": "3783db4717b8c938598a20d2d673989ac876b6f45370c76622d7026a8360e1d5",
+  "olean": "f72884bdeabe881cc8cd3dbd45e7584787e3a80d09de1776e8c7636f49167e3b",
+  "output": "'SparseHalfSuite.Cuts.pair_swap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.pair_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.pair_order' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.gram_degree_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.normalized_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.normalized_loss' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "1c777552b4490546edf6d073a481cbc62fb558f4f386c5a2499577d46a1f1af4",
+  "olean": "bccb698d887d3a1fae3317c91d15491d2c8b123721bc6b0313129f469ffd366d",
+  "threads": 1,
+  "seconds": 1.7050493440001446,
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.plain_geometry' depends on axioms: [propext, Lean.ofReduceBool]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.plain_coordinate' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.base_descriptor' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.geo_descriptor' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.key_in_range' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.plain_owner_unique' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n"
+}

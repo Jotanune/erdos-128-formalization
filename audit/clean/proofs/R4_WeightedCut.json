@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "314efd7beec022648107a6c29e62602cfb63265ef94286eba5ae470c91870019",
+  "olean": "0c2db388fc5811aca652fb6cf07c1b1c667c2898ce3df41e2e18b13f9214269a",
+  "threads": 1,
+  "seconds": 7.62426024099841,
+  "output": "R4_WeightedCut.lean:15:0: warning: automatically included section variable(s) unused in theorem 'R4Rounding.costScale':\n  [DecidableEq \u03b9]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq \u03b9] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\nR4_WeightedCut.lean:54:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'R4Rounding.windowFromBCL' depends on axioms: [propext, Classical.choice, Quot.sound]\n'R4Rounding.realSplit' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

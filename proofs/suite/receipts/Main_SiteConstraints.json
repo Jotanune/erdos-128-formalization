@@ -1,0 +1,10 @@
+{
+  "module": "Main_SiteConstraints",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.478576400026213,
+  "source": "45b9df7759b321d7d0d8e7eed0350a22a1ad280ded4f0887e605d438dabeb83a",
+  "olean": "e087fd399f27f18f278a280bf5f18ad99cd43ef25d60f5e06e0ecb7143f7f044",
+  "output": "'SparseHalfSuite.Cuts.purchase_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.physical_site' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

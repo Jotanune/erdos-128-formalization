@@ -1,0 +1,65 @@
+{
+  "main": {
+    "source": {
+      "main_es.tex": "e62d823722325bc8dbe7ed53e1e04fa3ddb95fb4dd900295dbec95e9b8d3eb3d",
+      "main_es.bbl": "ac6db6bbaf5c68bbe5a30212c3ac146f9cb69da5f85b2127c6fec77cb5aaa7a0",
+      "figures/fig1_bounds.pdf": "7a3522720a687a931de5ac922c9c5b6227d7566d4cc8d3ea5fb847ecdbf4b9f3",
+      "figures/fig2_frontier_489.pdf": "62ad4a2a1986362386500a78a90cf168198cecb16a2b743e51ab53a5717764d7",
+      "figures/fig3_spectral_window.pdf": "c639967a8537f80367852266499e819d4641602d697d2e524e279384151584ed",
+      "figures/fig4_sdp_policies.pdf": "972dfa414257490463ea88ba727e9d6e6e3e9651252bf49372417b1e44994d56",
+      "anc/check-degree-profiles.py": "ffaab1e4c95df4d733dfa6f1036fcdbfe63a81f6af52c28c89f9e2ea87fd025c",
+      "anc/connected-walks.json": "ad4a625053a20acad2a8ec6c9a829d3653bbd5a2be766e6b33ae54f261267c6a",
+      "anc/controls.csv": "65dec414d50a8944b1976b73ed36abe5c3705aea128e623b9a3b1c0109de2a41",
+      "anc/double-saturation.json": "cf27bf104dac5fc64cc0a3bd1ad9601623b20d3dc89f6cbd6d0f10ad3a6bf3e2",
+      "anc/forest.zip": "e3cd1018dcec7c236a03626c1dec7c5daf39a1a7700405af6b67647e495c2629",
+      "anc/height-ledger.json": "76322b1fe17ff2f2e9c5dde5953ffd8078416689457c3c092be07c463bf6363a",
+      "anc/incidence-box.json": "42c37281d2b9a65ec1975f1c63731fe6a505a606db0185cf16f6c994aaf6f252",
+      "anc/mass-coefficients.json": "74ae77cc1226083c51b65ba27dd0030576f6d1bd3e2ded887286d864df820849",
+      "anc/perturbed-shores.json": "d23b6f64a9fe6fc7293fc493a04f468f1a50f4dc410192481a377a375a4e8b4b",
+      "anc/physical-halves.json": "701c23b568019b969438ab939711092b2c899df6f5dc231ac24ccde6d490f56a",
+      "anc/site-laws.json": "efb57eb69bff1b79f0776c157b709b1b49f7ed2d92e9683d3e7e2ceab8e7009f",
+      "anc/vega-degree.json": "e5591f05a7c5f8048dffbc93c4c1fa419506d935c56194e2ca8923a76cee72a6",
+      "anc/window.json": "ab56e3e2962dbd1fa4bec3468dded70cad0118a5c31c75350649e987ca632961"
+    },
+    "extracted": "build/main_es-clean-5jlywljo",
+    "distributed": "main_paper/es/main_es.pdf",
+    "sha256": "5c65d352625511c2dd39fa18c49a0f2cd11caa64e19dfa8489a676de9452d13e"
+  },
+  "cayley": {
+    "source": {
+      "cayley_es.tex": "c4139373a4a6b05845e0a2354f1f72d5f12774c7c73a43da4cf1ac29352c07d3",
+      "cayley_es.bbl": "e887d08b1ad4190bf6a178da3f78a66e2766ef1e17d939108982e93bb28cda29",
+      "figures/construction.pdf": "9e34ea4f0b3a27fefa352d379a79f36236ce1eba476c2be1e1f7d95d2ccbb243"
+    },
+    "extracted": "build/cayley_es-clean-dv0dbby2",
+    "distributed": "companions/companion_01_cayley/es/cayley_es.pdf",
+    "sha256": "098e27031e17d366b596739264246d45f533c2a5fe725a29762a192bb322a037"
+  },
+  "rigidity": {
+    "source": {
+      "rigidity_es.tex": "bb88a76b87f3b6062213450f441488da697fc46f078899611bef9f032e268f79",
+      "rigidity_es.bbl": "1569ef8ec8917fa3bb40ef9c959c638f44a9274f5a228f35b4d99b3a52d571d5",
+      "figures/construction.pdf": "e0c7574a224ca45d25b3a0b9a5a6918833fdc13228f6f843a713884a5f887ea8",
+      "anc/half-tetrahedra.json": "1db1525514fc618afe48151ec8ac97a7285799a4949739f4449285af7eaf14c9",
+      "anc/occurrence-tables.json": "59cdf006777f61e449fc4815903a396c2f89ac2c3b962d7baa5e5476ec3edbb0",
+      "anc/second-patterns.json": "29a3c83b994314478752a80ebb540a388aaa672e277b8fa6cac0d442ad309be0"
+    },
+    "extracted": "build/rigidity_es-clean-_eg4_iuz",
+    "distributed": "companions/companion_02_rigidity/es/rigidity_es.pdf",
+    "sha256": "285f698613f7155280c6d54e9b89c3733933584e6ac9bdf3b1b4ea51c1cce5c1"
+  },
+  "inertia": {
+    "source": {
+      "inertia_es.tex": "ec7b0ffd476f21cdb66a2d350fd8ffe6b10d8f4c310f5c570866d19c54c0773f",
+      "inertia_es.bbl": "f7eb66b0afb0c6975a29a6003b74768c22536d727128405f28718226ed30072a",
+      "figures/construction.pdf": "4fd88c49e5928c948667faaed5affe5d52baf0fdf9b73a26d49485b38cd2c302",
+      "anc/contact-tables.json": "6a7e0905282e16e45b21f8f26f5cb140ec6222088340c911774ac6e2cfc1a856",
+      "anc/paired-shores.json": "f3db79a17921c0d96dff81cca26c6a2b038e22c832a500659524acfe737443bc",
+      "anc/petersen-panels.json": "c519cf21d2de47800c9b94d8080a5c0b3810c10002018a3b1bf6348148d5c0eb",
+      "anc/twelve-site-tree.jsonl": "47c424e3dbbbbfa8539de7f6e177d70e1de2ac9bb744fb87de5bec39666fca8b"
+    },
+    "extracted": "build/inertia_es-clean-wbdeu92p",
+    "distributed": "companions/companion_03_inertia_structure/es/inertia_es.pdf",
+    "sha256": "ef82c96fc67a5bc13dc3cdddc10da400ed1fef70bf462b4471b62701ea326634"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_DensityEndpoint",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.94895789999282,
+  "source": "75ded699efad63cc482c429a877f1c797d935f02d8f8355770ad0ba5efef125a",
+  "olean": "e7db5b0a6b887e956b0dbe01e7fc80f495edb2caadee3af9e09fd9a670cdd1ca",
+  "output": "'SparseHalfSuite.Cuts.closed_low_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.path_prob' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.limit_from_shore' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.endpoint_low' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

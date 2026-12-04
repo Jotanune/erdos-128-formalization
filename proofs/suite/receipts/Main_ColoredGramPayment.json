@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredGramPayment",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 5.354263000015635,
+  "source": "67cdb98236398603af7569fe7b9d76fbe8a4ac78f31a4bbe2d69a80a35d050e0",
+  "olean": "7256b69225b04acb9fefdc7a49d65ed8cbc863dd89b5237066604c4240cdcc9a",
+  "local_import_sha256": {
+    "Main_ColoredGramMoment": "7f09d683fc399e3e7b2a80ddcafb47059d86c453cee4157aab54aff708374a64",
+    "Main_ColoredGramSum": "85c6a120e71a38a62e307f33818ef3c798209885203a3112871e7af8cc3a9db3"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.GramSlot.square_nonnegative' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.GramSlot.moment_bill' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.GramSlot.physical_payment' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

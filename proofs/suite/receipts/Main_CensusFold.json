@@ -1,0 +1,13 @@
+{
+  "module": "Main_CensusFold",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.295326200022828,
+  "source": "c99b901c4d99d7fc32a52f5dd764acd64c0ecfa7b96068307a3b2863e99da2e8",
+  "olean": "21aed0501dca24a3f0244ee028298bbffc0eac77dce6ff5291d587910e35da48",
+  "local_import_sha256": {
+    "Main_PolicyTerminalPhysical": "105597e739a63f56f91236eed77bb09ea2a63a12fbc5f4a981f81b3f4e0bd84c"
+  },
+  "output": "'SparseHalfSuite.Census.inner_charge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Census.outer_charge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Census.packet' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Census.dot_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

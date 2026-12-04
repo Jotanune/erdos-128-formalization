@@ -1,0 +1,13 @@
+{
+  "module": "Main_DensityPurchasesEliminate",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 5.6951533000101335,
+  "source": "f7d48e9c906ffa708ec6502ad80b9deb76b6a65032f4eaec2365ec2081d86c5c",
+  "olean": "cc270ae88648e6d11158ec8a2093f6fbbb62e122c1acfdedf082df47326c1d62",
+  "local_import_sha256": {
+    "Main_DensityBernstein": "4c1f44f3b254185f7d8729ecfd90fa4dfeb3784c9a6b5175b5d8d89b95efc715"
+  },
+  "output": "'SparseHalfSuite.DensityWindow.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.residual_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

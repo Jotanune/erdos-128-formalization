@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "3dd7de8c4377a5d23777a75439d57e1ca9966fa4ff16241956a488004e220646",
+  "olean": "7d97e4bee54bee717fed54aaa60f9870287e13b494d858b15ac087826db1cc4a",
+  "threads": 1,
+  "seconds": 2.951684956999088,
+  "output": "'SparseHalfSuite.Census.bank_checks' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.Census.bank_population' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.Census.bank_physical' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.Census.higman_member' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.Census.higman_value' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.Census.census_maximum' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n"
+}

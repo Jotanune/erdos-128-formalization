@@ -1,0 +1,14 @@
+{
+  "module": "Main_ForestCenteredSlab",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.12599189998582,
+  "source": "6f9b910ac2b4e441a4ff6ef629d91db5cc70f6bc4bf95b4d72ae87e593056a46",
+  "olean": "c699f8b6b8cac83180903659e8cf597f83dac20eec36377664a7116aff7fb441",
+  "local_import_sha256": {
+    "Main_ForestCenteredCoordinates": "004d419be41a787dc39d04423724d2351b7d72b2992240d326f505f3256d1014",
+    "Main_ForestArchivedDegreeGrid": "c63e5d67aca376407bf4d490d0a955956df58e88619537d1daae7e175d90a956"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.raw_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.raw_hinge' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_FixedCut",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.063489500025753,
+  "source": "08d4440125037379dd5c27ea0f8d10b6536242142b60866d645ad3642663311e",
+  "olean": "abd201ac5553001aac70a34fe69092d4babd8109e25825f99e24a5deb073b563",
+  "output": "'SparseHalfSuite.Cuts.fixed_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.observed_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.no_fixed_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.mixed_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

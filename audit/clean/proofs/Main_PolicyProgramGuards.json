@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "311d05f6c9f6c93ff0005760fb946541ea5f446704d01a4d3e30fda68d864f0e",
+  "olean": "dd48ada46c6f384803d7d642db00d837ca60b76c13b0847c47c29987371b7959",
+  "threads": 1,
+  "seconds": 1.76368147699759,
+  "output": "'SparseHalfSuite.ReplayBounds.point_trials' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.read_member' does not depend on any axioms\n'SparseHalfSuite.ReplayBounds.guard_mobility' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ReplayBounds.guard_survival' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ReplayBounds.fourth_mobility' depends on axioms: [propext]\n"
+}

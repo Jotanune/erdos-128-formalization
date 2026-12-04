@@ -1,0 +1,122 @@
+{
+  "protected_files": 117,
+  "protected_r1_lean": 29,
+  "new_lean": 24,
+  "slowest_lean_s": 32.421999999991385,
+  "distinct_graphs": 1945,
+  "fixed": 70,
+  "attack_proposals": 2000,
+  "exact_beta_fixed": 62,
+  "exact_beta_in_tables": 95,
+  "table_rows": 106,
+  "interval_beta_fixed": [
+    "Exoo46",
+    "F5_4_S118",
+    "F5_4_S120",
+    "Kalbfleisch35",
+    "Mesner",
+    "hoffman_singleton",
+    "m28",
+    "m30"
+  ],
+  "report_sha256": "03057f4471393177cefcb0488cffd3adf56e28d3aa9179aa7d057a87ffd29b34",
+  "research_log_sha256": "fd63a46f05bbf96dfac7697576106cbbbd08e0c29fd012f6e426ed1d462f4938",
+  "modules": {
+    "R2_Barriers": {
+      "source": "7ff37c248b1f7b079dad2a3d685127668e6025286ab81364a296082b51efc6de",
+      "olean": "73bc140115e8cf3696a287519c1556902c246b81facdc8c76fc7b0cbf7e718ac"
+    },
+    "R2_Batch0": {
+      "source": "75b51faa50e09e517a6fb0a2d39f6474d1096426f37e956017ba06800c8ef0d7",
+      "olean": "10e69c886f10cec74bb24c3814babb59889d3210ff535ce093510131e198a9f8"
+    },
+    "R2_Batch1": {
+      "source": "ce8ff627b92d916fa04aaa0864ef86c3ef401defa422658a11a20550e8e8cda3",
+      "olean": "0a287d644f72f38f2c726a96af42712dffc788dc836b17c76828df8163e14ad5"
+    },
+    "R2_Batch2": {
+      "source": "d69454cfd9c514371bc27fbc6b6a37a29e05e2be76a4b91ef9d21325c24b9c7a",
+      "olean": "0d7f15553cdc232034ba0d25626d801c078a45c2f086181ee698e04047d69e20"
+    },
+    "R2_Batch3": {
+      "source": "bccfb1d800f6db4d7df81f3601dff6f75f66154ed4f7995e7075b372d60c62b3",
+      "olean": "2c7b1d1f28c40b33cf5cdc183e86dd00f2c3103bc3faad0e7e0b8715818b8560"
+    },
+    "R2_Batch4": {
+      "source": "909632795179c659a34eac6969cf518559cf413c5d3fa538c7c02906e2e31c2f",
+      "olean": "bc0a3a38d0b5417e5d59838f7051a36f43b0c559bf4cae17ea62205c42e580be"
+    },
+    "R2_Batch5": {
+      "source": "4d39258db79abd35c80e858f0b722a3645674045ad79cc021c385debf1f421f0",
+      "olean": "3063064c24a74a6cd65cd35b894fe51c3eac02b936470fa88134527a56a5e5b1"
+    },
+    "R2_Batch6": {
+      "source": "dfda6682a57f260e1ca7f57e22e4f76e5c2c5aaec3f0d357e1b411d918bbf124",
+      "olean": "19f70c1f2e123dd132e9cde2304e4bc5912a3b67fca2c16ef03f5323c1814fbf"
+    },
+    "R2_Batch7": {
+      "source": "b6b9ecf9830d18cc6d930a1a2132c72e971dc82353b28732992b950b41e8b5fa",
+      "olean": "9ec79d956461b45426eebf1b3ca0eb0b827b64c363de3bd6c5f4dedad4d1bc00"
+    },
+    "R2_Census": {
+      "source": "c3ded30283c816fb03ce0642d10d06c022f20ba283d33ab2aca379aa0b12bf5d",
+      "olean": "bca831ae95f7c752bbde42d79e7f732138e9fdbc73d197967925cadb157d9258"
+    },
+    "R2_Chords": {
+      "source": "9b3fe485a6006d79908b0fd0482ae9887c7de1dd0ae1e6ccd59ad350425d2941",
+      "olean": "45069b999310c4023f4867a2c12f4999b27e274e80401124b789292a588bedd2"
+    },
+    "R2_Coarea": {
+      "source": "9a3c349b05a8ced16ea4ee90471f1da94dc63732573be14239700efb077475ad",
+      "olean": "2b77262018e0bc90657ebe408d3ac7c918bc331ccc0da08faa4907f1f426e577"
+    },
+    "R2_Controls": {
+      "source": "58cb3b801fd5617a403e7538db04a578aac59d4f5f3fbd45288eedb483ff90e4",
+      "olean": "6fcd8500ddda6704f051c63fcab5e35d95e82baa18351655b2cde243d00f01a7"
+    },
+    "R2_Faces": {
+      "source": "998a6be55e35864383c1a30b4f48657f9e778fdad4ae7f7c41f1bc87cb4a3c9e",
+      "olean": "34e11fb9609c7aafabef8fd184196fb1f18ef902147b4977780402f088ac6b2e"
+    },
+    "R2_Gluing": {
+      "source": "34e9f52c793094c97d7507f5b9769aa6ed148a911488e7f843fee9133c7fc8f1",
+      "olean": "cd3a1ac86f01447179e1a029ce8b6ac6edfec9287d25a6ba9c0e957044907d57"
+    },
+    "R2_Gram": {
+      "source": "dd73b63f2e05ac68ddfb71b61bb97c2de9b20e3539ba7ce5e2f4f4992be28f40",
+      "olean": "0779e4664f9e4f4e8e526f109dc464f954774498fb4c58e254e9567f09f8e5b9"
+    },
+    "R2_Greedy": {
+      "source": "a9b6268de5623948aa74ebd5545b2e169823f6636b0ee8ee8d6313e048edb2b9",
+      "olean": "82a7e2df3e7dbc95d9cf6c34eabf46ee08d33e2822b3d1d9fb8078f5af149ff1"
+    },
+    "R2_MartData": {
+      "source": "e8f92100fe5e84b2a67d99cd7222356bdf48655d8b5225e22d068faf4973659c",
+      "olean": "df070326016f118386ce82efc93b5b5c046244be0291ce82c3b7fef3648f239e"
+    },
+    "R2_OddHalf": {
+      "source": "92b880d685aebc054e556b590d0e065ec2e12d47c280efb2d139ee8e6644951d",
+      "olean": "55ad8844a341a01f7d0b309b8053bb178e0afebb8552267a674e25fe6c99f471"
+    },
+    "R2_Replay": {
+      "source": "67adf57cb3b846083b5de7e23d21c9d41be58c0184c4e9f9aaae8aee5c36da66",
+      "olean": "4fc9114fc6ad713f15d1d362a934c06f529563ba63f82a4491d47bb69e59bdc4"
+    },
+    "R2_Rounding": {
+      "source": "077a79613e57135cc8c8edb04e579cd26077b28557bcbcf5a6c955688ed1a4ff",
+      "olean": "5411cb3e52ef6bf6f2cb41cafe7f0fa042a8a68c7b11c7823f5e474fc6593184"
+    },
+    "R2_ScaledShore": {
+      "source": "7cdee614eb44c20c06bb71542275651a6dfbc5da315265f15727894e64cbe43e",
+      "olean": "930ae7c71d9cf4aa82c96bff9fa16ac8b30acb0fead82bceaa7284ed5643241c"
+    },
+    "R2_SdpHalf": {
+      "source": "2a11cd8dde4ab5ed90c9c9fb8f7bced81b24ffe5bad758fe1db5b592233eb8ce",
+      "olean": "b4eb3405368ec6278df7022e422db87ee991be613d5cb90073055e836d02f356"
+    },
+    "R2_Sphere": {
+      "source": "7c1db556c74a29d10ffcc5d7d37357afdb9b8ee3887bbce909ce3f19fda4d2a1",
+      "olean": "40f54bc040bfa5c38ef04a13b60cb03ba4b230ea3b281a378c662b32ad1e0152"
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "event_ref": "journal:proof:certify:edabcaa0dd727fbb431b1e50d6ec333ef0c830e7de5feeb63eeff4b332f3db8c",
+  "schema_version": 1,
+  "type": "obligation_certification",
+  "obligation_key": "762596de065e041141b19c54da41db2670fa0093448aa3adfa20c167a9201396",
+  "verifier": "b09-rational-dense-core-joint-budget",
+  "certificate": {
+    "kind": "b09-audited-rational-dense-core-joint-budget",
+    "scope": "i(G,w) > 411/10000 and every minimum cut has smaller-side mass 3/8 < x < 4339/10000 and P=E(w) > 151/1000 and i(G,w) + (3/20)(P - 151/1000) <= 2/47",
+    "conclusion": "beta(G,w) < 489/20000",
+    "audited_conclusion": "beta(G,w) < 488899/20000000",
+    "audit_handoff": "journal:handoff:3cae54431e07553703cb43dfe05f5afc9ed625686434ad34565ae3152f389813",
+    "audit_discovery_provenance": "journal:discovery:externally-conditioned:b09-tighter-dense-core-joint-budget",
+    "lab_artifacts": {
+      "cycles/b08/add_dense_core.json": "7a6dfdc9dc9762b121f2febb0e7b51dce4be992b6c50dac6217aff3b19ac14cf",
+      "cycles/b08/audit.md": "7ae4a35f0b39c1c8d431b545616a797409547c57e6b39cdd20ff61396510b990",
+      "cycles/b08/audit_certificate.py": "f46b0440ecaac85808010ea9f93998afab023b9dd2d2e637e2416a18a36facbb",
+      "cycles/b09/add_joint_budget.json": "a451d10a905492f25771874ed953d0e7770b1cd05224fdfbbe59e2b441c386df",
+      "cycles/b09/add_remaining_core.json": "5e13aefedb98b203ea4dbebeaf64d07a5f333f56e2a0556f2bbbe9c06ac1e8dc",
+      "cycles/b09/audit.md": "d2fdba84764ccd3710bbc7d7631e0a840edad48c1516076967fcd8db0a130869",
+      "cycles/b09/audit_certificate.py": "e268e14fad39c4784e909479cd0cd0e0e5107e776f0efd74e43d1b0069e728fe",
+      "cycles/b09/checks_auditor.json": "e82b158bcce5998a0dcdc9c5323cc3d9bf81dc88d0ae6875735b719a6966aa5d",
+      "cycles/b09/handoff_auditor.json": "51407e2a45439fd112914f3a4d3ee778d01540655f54fca2373f113ea58b5b1c",
+      "cycles/b09/discovery_receipt_auditor.json": "fbea45e6d80d286830f1015edfed99cf3384b1d3c13e280de24a566cde5eab34"
+    },
+    "external": [
+      "Balogh–Clemen–Lidický, Max Cuts in Triangle-free Graphs, arXiv:2103.14179v1, Theorem 1.2(a,b)"
+    ]
+  },
+  "verified": true,
+  "verification": {
+    "verified": true,
+    "code": "b09-audited-rational-dense-core-joint-budget",
+    "statement": "For every finite simple triangle-free graph G with normalized nonnegative real capacities w, if the minimum interior cut energy i(G,w) > 411/10000 and every minimum cut has a smaller side of mass 3/8 < x < 4339/10000 and P=E(w) > 151/1000 and i(G,w) + (3/20)(P - 151/1000) <= 2/47, then beta(G,w) < 489/20000.",
+    "scope": "i(G,w) > 411/10000 and every minimum cut has smaller-side mass 3/8 < x < 4339/10000 and P=E(w) > 151/1000 and i(G,w) + (3/20)(P - 151/1000) <= 2/47",
+    "conclusion": "beta(G,w) < 489/20000",
+    "audited_conclusion": "beta(G,w) < 488899/20000000",
+    "audit_handoff": "journal:handoff:3cae54431e07553703cb43dfe05f5afc9ed625686434ad34565ae3152f389813",
+    "audit_discovery_provenance": "journal:discovery:externally-conditioned:b09-tighter-dense-core-joint-budget",
+    "lab_artifacts": {
+      "cycles/b08/add_dense_core.json": "7a6dfdc9dc9762b121f2febb0e7b51dce4be992b6c50dac6217aff3b19ac14cf",
+      "cycles/b08/audit.md": "7ae4a35f0b39c1c8d431b545616a797409547c57e6b39cdd20ff61396510b990",
+      "cycles/b08/audit_certificate.py": "f46b0440ecaac85808010ea9f93998afab023b9dd2d2e637e2416a18a36facbb",
+      "cycles/b09/add_joint_budget.json": "a451d10a905492f25771874ed953d0e7770b1cd05224fdfbbe59e2b441c386df",
+      "cycles/b09/add_remaining_core.json": "5e13aefedb98b203ea4dbebeaf64d07a5f333f56e2a0556f2bbbe9c06ac1e8dc",
+      "cycles/b09/audit.md": "d2fdba84764ccd3710bbc7d7631e0a840edad48c1516076967fcd8db0a130869",
+      "cycles/b09/audit_certificate.py": "e268e14fad39c4784e909479cd0cd0e0e5107e776f0efd74e43d1b0069e728fe",
+      "cycles/b09/checks_auditor.json": "e82b158bcce5998a0dcdc9c5323cc3d9bf81dc88d0ae6875735b719a6966aa5d",
+      "cycles/b09/handoff_auditor.json": "51407e2a45439fd112914f3a4d3ee778d01540655f54fca2373f113ea58b5b1c",
+      "cycles/b09/discovery_receipt_auditor.json": "fbea45e6d80d286830f1015edfed99cf3384b1d3c13e280de24a566cde5eab34"
+    },
+    "external": [
+      "Balogh–Clemen–Lidický, Max Cuts in Triangle-free Graphs, arXiv:2103.14179v1, Theorem 1.2(a,b)"
+    ],
+    "budget_complement": "i + (3/20)(P - 151/1000) > 2/47 at beta < 489/20000 in the same B08 dense core",
+    "global_coverage": 0,
+    "arithmetic": {
+      "closed_mass_interval": [
+        "3/8",
+        "4339/10000"
+      ],
+      "closed_density_interval": [
+        "151/1000",
+        "3197/20000"
+      ],
+      "interval_count": 8,
+      "endpoint_checks_per_threshold": 16,
+      "target": "489/20000",
+      "target_minimum_gap": "188177229374581384030859162925542368372568373280192307600741248/271312593331636826539474605213536422336397295239441093620931198601",
+      "regional_target": "488899/20000000",
+      "regional_minimum_gap": "13673841821708697007395912909086132206422107109539367530782486621200792883/53795706705617561963517745946160553736965656485800656059850747516223105650000",
+      "gain_vs_composition": "101/20000000"
+    }
+  },
+  "closure": {
+    "closed": 5,
+    "percent": "500/13",
+    "open_frontier": [
+      "6dcc36780e98e1112987c983cd8c5a03ede68dcc5a01c1a17327397d54fa91f2",
+      "af02f958d53722adc46b0366bbf12ab6ad4238d54116aa71087601036558dd76"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredLower3Batch0000",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 6.01759599999059,
+  "source": "dc56a730de5c0d42ac09730fc22603f20cf86c08db31ee305036ac5d4f7b9a1f",
+  "olean": "1bd05212384c5bc6cf103028c559e8adb83498e4ab4922fb76867ddc80ec2d80",
+  "local_import_sha256": {
+    "Main_ColoredLowerHeaders": "a7f874797bbce7b9764b2dc5bb82de5324f02607d0531c35bf29eddf133a4c2e"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.lower_3_0000' depends on axioms: [propext, Lean.ofReduceBool]\n"
+}

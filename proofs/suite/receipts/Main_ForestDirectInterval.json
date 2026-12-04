@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestDirectInterval",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.521309400035534,
+  "source": "eb5de477bccd8da7a91e32b13d2149f7f2e821230021e62da083f3055df00aa5",
+  "olean": "f7638e621261700ba5ee7bd6db66c1c42a39ce220d31a9622ef529be04e29d39",
+  "output": "'SparseHalfSuite.Cuts.negative_part_range' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.vertex_min' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.vertex_max' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

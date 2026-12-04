@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredCollectedWeights",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.214508300006855,
+  "source": "53f69b524e0a36291c872d0b07a5ad6a154b9c18f4f6bce321bf7071a682bce3",
+  "olean": "908b4160d268c739095d73c8ce5d1d4d41796e7e98d81b683402f7b108557de1",
+  "output": "'SparseHalfSuite.ColoredCuts.collect_signed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.collected_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestArithmeticCentered",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.800679999985732,
+  "source": "348009133725af481eb7037d535301b1061efc60d58d361aef182ae87b5b0746",
+  "olean": "b3ff332f99d0caca804459ea7b5c4bb7794bc1c24383f747ca464cc8cb1a5318",
+  "output": "'SparseHalfSuite.ForestArithmetic.exists_interval_slope' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.difference_interval_contains' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.QInterval.midpoint_contains' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.centerAxis_contains' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.coordinateLine_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.Expr.centered_difference_contains' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.Expr.encloseCentered_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

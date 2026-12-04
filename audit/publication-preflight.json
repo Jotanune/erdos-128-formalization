@@ -1,0 +1,20 @@
+{
+  "command": [
+    "python",
+    "verify_suite.py",
+    "--check-report",
+    "--require-complete"
+  ],
+  "returncode": 0,
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "pypdf": "6.10.0",
+  "source": "Original final suite with original acceptance criteria; pinned PDF extraction environment.",
+  "log": "audit/publication-strict-pinned.log",
+  "checked_at_utc": "2026-12-04T08:34:24.332611+00:00",
+  "capsule": {
+    "name": "ERDOS128_SCIENTIFIC_RELEASE.tar.gz",
+    "bytes": 2379536456,
+    "sha256": "ccfe843e4683fb265c745950a84e3d5ba70925451b00a38fd8b2218a8089d088",
+    "matches_frozen_receipt": true
+  }
+}

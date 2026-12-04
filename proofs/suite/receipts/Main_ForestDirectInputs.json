@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestDirectInputs",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.279295400017872,
+  "source": "e3443ba408a6e15886e816ef4e67fc8b0abd6b1724f0e9aa54dba9c9dc172700",
+  "olean": "c2a115f8297569011f650eca3d04a36b489c754599c26d2ba589d61adf11be95",
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.entry_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.physical_prices' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

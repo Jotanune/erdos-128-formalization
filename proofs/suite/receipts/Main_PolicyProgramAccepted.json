@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyProgramAccepted",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.703333700017538,
+  "source": "d9c269277c1ebbb395a1f6f04194fcbbe635d9358c5c12f4c0b7c424da5aea16",
+  "olean": "25c022849a20fdbcd2e0a5decbfe6a003d1e58da23bcd0c9c2a4922e8549a15a",
+  "output": "'SparseHalfSuite.ReplayBounds.accepted_direction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.valid_active_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

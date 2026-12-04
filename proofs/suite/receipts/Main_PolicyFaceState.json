@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyFaceState",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.850107099977322,
+  "source": "6b8c3d4a4a7a2d31140441a1eeb285c6ff8907ce862d80f6cb794f42602d6dc4",
+  "olean": "49a20c49b7a4a6f92ce8d4a5e00262958300b637c2f46c2edf1d249123a741b8",
+  "output": "'SparseHalfSuite.ReplayBounds.graph_weight_read' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.initial_face' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

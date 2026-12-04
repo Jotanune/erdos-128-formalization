@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredPrimaryPorts",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.425673499994446,
+  "source": "ddb08b8df5548114f834e688136a94044c2341655511cdd3a011857aec37f7bb",
+  "olean": "39c19898c96230c59217d72f3269531695df829fddb091f1949b29a08c18702e",
+  "local_import_sha256": {
+    "Main_ColoredIsolatedPorts": "e4ba14a4ccc476dccca7b3f24c5e2d3d989a3ea173e493e8cf3c19c679f77f45",
+    "Main_ColoredPhysicalGates": "9d10bd11117cbb8d0deedee8b42ee5c9af2bd5f1d0bb8270cd394e63c2798cd5"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.base_port' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.geo_port' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

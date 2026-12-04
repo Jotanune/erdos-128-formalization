@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "c596846182eb8fc08dd3d75db4036d1fc36ff193e5ddd8ef8b9b0da09539ac92",
+  "olean": "436d3b288572118a187b1fd9178aee528be98d678b29a0e451bcd15d3bfe1c98",
+  "threads": 1,
+  "seconds": 4.177086440999119,
+  "output": "R4_Polygon.lean:28:19: warning: this tactic is never executed\nnote: this linter can be disabled with `set_option linter.unreachableTactic false`\nR4_Polygon.lean:28:19: warning: 'ring' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\nR4_Polygon.lean:29:15: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'R4Polygon.polygon' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

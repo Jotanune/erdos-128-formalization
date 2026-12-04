@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_VegaDistance",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.365150999976322,
+  "source": "9773498098ebea04945f679ceeed48752a63e04f8295ffbcda3ee45bf7bd8560",
+  "olean": "ff25a10df32980cb9a73b3b2ca8f96e93c2de36a47162eb29ea0e60ade5061f2",
+  "output": "'SparseHalfSuite.Graphon.Vega.matrix_simple' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Vega.profile_dist' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Vega.near_paired_profile' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

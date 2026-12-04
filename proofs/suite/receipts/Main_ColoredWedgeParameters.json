@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredWedgeParameters",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 5.8970420000259764,
+  "source": "857e60b2e1353a215803b04b3e2a781024120e8f681f4a0c8a3783aa7f3c3554",
+  "olean": "0670cd2684ef39b469e44440c13a6e58296149ac7d89af1b0aa3b5c68f2b89ac",
+  "local_import_sha256": {
+    "Main_ColoredClippedCoordinates": "14b4294a2cc979b52789cd24e9f59c77875e0c829d910043bb67cf0f7f2c3080",
+    "Main_ColoredWedgeBoxes": "ab169a580fd1a42e5d5175d28b4f6dbe56b189e3567b288925f2d7e23e40e6bd"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.Wedge.floor_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.Wedge.Budget.physical' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

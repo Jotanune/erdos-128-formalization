@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredLedgerOwner",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.792707299988251,
+  "source": "54dd7014e99f9a3c3714e107fc9c7cb960f7c459a0905503929b46c1fb19c40b",
+  "olean": "6b64342060c0bb23a86a426d3639b91034070eefb7bd56db28b353962b572d84",
+  "local_import_sha256": {
+    "Main_ColoredIntegerLedger": "399a57c618d87a245b7f06d7bfd3696295c6d985e4a9f7089304f590838cd81b"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.owner_decoded' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.owner_bound' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.size_check' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.joint_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

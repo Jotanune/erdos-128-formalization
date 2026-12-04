@@ -1,0 +1,15 @@
+{
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "inputs_manifest_sha256": "978349e0ee2e10ba24e46ee7490a22f9ae234cdca6875f944183e4efd51fc9ed",
+  "mathematical_fields": "All fields incl. source under audit, threshold, scope, external inputs and evidence hashes; duration excluded",
+  "output": [
+    "118 files verified for the five regional replays",
+    "b03 489/20000 d1440392928ba824d3462977249a56e19dbda998df9408709ddab9384dba6845 31 identical inputs",
+    "b05 489/20000 5a13dc1479e83ba663bd567fcf6cd293901febdcdde3d38e382b93bbd8a95d1f 41 identical inputs",
+    "b07 488999/20000000 a3d9e4d8501a344f5306015a0f4073f36ae192bad159ca0b7975e6d706185084 31 identical inputs",
+    "b08 48899/2000000 846012b784e7568e10817e98aadf2fe9b587c1d2a268865f47d5a3275b758fa4 42 identical inputs",
+    "b09 488899/20000000 338a2e0aef8452dede98d42a0bcaabdced840e264eafb7622b46ee5cabf434b4 42 identical inputs"
+  ],
+  "source_files": 111,
+  "status": "All five rational auditors reproduced with an isolated Linux Python import path"
+}

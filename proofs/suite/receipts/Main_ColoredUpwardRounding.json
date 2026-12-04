@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredUpwardRounding",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.797634999966249,
+  "source": "2b3f2f5e4155ddaf82e467506ea1dbbb239813f7df37ccf80c666b7b6eed4041",
+  "olean": "caf08c4f6f0b2167d170cdb78b8b4d5a1598519137e286d8a24e3d1d72bb426f",
+  "output": "'SparseHalfSuite.ColoredCuts.upward_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.upward_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

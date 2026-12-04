@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyDecoyWalk",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.42419799999334,
+  "source": "675ee8caa3d90e3c7e7863d2efb7c06e234be4e5325bbb0725b11f38e25d5d34",
+  "olean": "8ef7ac592c6362bf284a5bc69e33ec6ac1fea9ed9c7020ba039ba57fa2672311",
+  "output": "'SparseHalfSuite.ReplayBounds.corrected_from_open_edge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.decoy_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

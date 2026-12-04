@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestNumericWitness",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.326293100020848,
+  "source": "80794b3822828c03c2fee04d84840ce437666c21cb3a265838cdc15b1829cc82",
+  "olean": "7571f3fd5eb7ba8c46930b0e4f26ee22b681d6385fe7f995357d7035a07bda8b",
+  "output": "'SparseHalfSuite.Cuts.fits_box_sound' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Cuts.numeric_leaf_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

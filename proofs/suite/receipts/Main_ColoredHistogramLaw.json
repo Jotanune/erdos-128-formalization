@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredHistogramLaw",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.2737758999574,
+  "source": "d5c1ce557f0bd0bad96d52a6047a105f346d5d63d3b13ed3a55a93c58e8b83d7",
+  "olean": "bc3ffcf51dbfbe37233aebe32c430a14efb6bda2a78b1856af790c62fb4d4b9c",
+  "local_import_sha256": {
+    "Main_ColoredGramOrbitCheck": "0486687bdbb48a253824fa6e790ddeda24ebad23746a995a8caf920050e648e6",
+    "Main_ColoredCollectionSemantics": "f6716ae2bbb9fe038a2f4e05ee325ab07c0af9a50cff456164a020eb7ca65f23"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.incidence_append' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.incidence_flatMap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.labelled_histogram' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.normalized_orbit' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

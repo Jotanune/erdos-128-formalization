@@ -1,0 +1,857 @@
+\pdfoutput=1
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,hmargin=1.38in,vmargin=1.0in,includeheadfoot]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage{amsmath,amssymb,graphicx,booktabs,longtable,url}
+\urlstyle{same}
+\setlength{\emergencystretch}{1.2em}
+\allowdisplaybreaks
+\raggedbottom
+\newcommand{\bet}{\beta(G,w)}
+\newcommand{\sdp}{q_{\mathrm{SDP}}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\clip}{\operatorname{clip}}
+\newcommand{\mass}{\mathop{\rm mass}}
+\newtheorem{theorem}{Teorema}[section]
+\newtheorem{lemma}[theorem]{Lema}\newtheorem{prop}[theorem]{Proposición}
+\newtheorem{cor}[theorem]{Corolario}\renewcommand{\proofname}{Demostración}\renewcommand{\abstractname}{Resumen}\renewcommand{\figurename}{Figura}\renewcommand{\tablename}{Cuadro}\renewcommand{\refname}{Referencias}\renewcommand{\appendixname}{Apéndice}
+\numberwithin{equation}{section}
+\title[Mitades dispersas en grafos libres de triángulos]{Cotas certificadas, métodos espectrales por conjuntos de nivel y barreras algorítmicas para subgrafos medios dispersos en grafos libres de triángulos}
+\author{Javier N\'u\~nez Gallego-Albertos}
+% \address{}
+% \email{}
+\date{}
+\subjclass[2020]{05C35, 05C50, 90C22, 68V20}
+\keywords{Grafo libre de triángulos, mitad dispersa, laplaciano sin signo, corte máximo, certificado racional}
+\setlength{\emergencystretch}{2.2em}
+\begin{document}
+\begin{abstract}Estudiamos el menor peso de aristas que puede inducir la mitad de la masa de un grafo sin triángulos. A partir de una cota no ponderada $\lambda_{\min}(D+A)\le cN$ obtenemos el techo $c/2$ para la relajación semidefinida esférica en todo el símplex real de pesos, incluidas sus caras. El teorema publicado sobre el laplaciano sin signo da $15/188$; una prepublicación permite llegar a $7/100$, valor que alcanza el grafo de Higman--Sims. Por otra vía, el teorema de corte máximo proporciona mitades físicas de energía inferior a $3/125$ hasta densidad $0.256$ e inferior a $489/20000$ hasta densidad $0.266$. La cota universal racional sigue siendo estrictamente menor que $49/2000-2^{-7000000}$. Al rebajar el umbral a $489/20000$, las desigualdades bicolores de seis vértices dejan dieciséis regiones de origen pendientes. La elección entre una mitad residual y su complemento cubre los cuarenta y dos controles fijos de la franja crítica. Sin embargo, una perturbación explícita escapa tanto al criterio de un solo modo como a su alternativa reparada por niveles. También hay ejemplos maximales conexos en los que falla la continuación codiciosa tras una o dos saturaciones. Estas barreras conciernen al algoritmo elegido. La cota universal conjeturada $1/50$ permanece abierta.\end{abstract}
+\maketitle
+\section{Introducción y resultados principales}
+\label{sec:intro}
+El problema 128 de Erdős pide, en todo grafo de orden $n$ sin triángulos, un conjunto de $\lfloor n/2\rfloor$ vértices que induzca a lo sumo $n^2/50$ aristas. La constante ya aparece al sustituir por clases iguales los vértices de un pentágono. En el régimen denso se dispone de argumentos estructurales específicos \cite{KS,NY}. Nos interesa el caso de un número arbitrario de clases y de masas desiguales.
+
+Sea $G=(V,E)$ un grafo finito simple sin triángulos, de matriz de adyacencia $A$, y sea $w\in\Delta_V$ un sistema de pesos positivos de suma uno. Contamos una sola vez cada arista en $E(f)=\sum_{ij\in E}f_i f_j$ y escribimos $P_0=E(w)=\rho/2$, $D_v=(Aw)_v$. Llamaremos \emph{mitad física} a toda distribución $0\le f\le w$ de masa $1/2$. Su energía mínima se denota por $\bet$. Para los cortes $(X,Y)$ escribimos
+\begin{equation}\label{eq:i}i(G,w)=\min_{X\sqcup Y=V}\bigl(E(w|_X)+E(w|_Y)\bigr).\end{equation}
+La densidad $\rho$ cuenta pares ordenados adyacentes. Maximizar el corte equivale a minimizar \eqref{eq:i}. Entre las cotas universales publicadas figuran $1/36$, de Krivelevich, y $27/1024$, de Razborov \cite{Kri,Razborov}. Dos manuscritos públicos obtienen $131/5000$ y $2587/100000$ a partir de una estimación del corte máximo \cite{Sarid,PublicCut}. Esa estimación interviene asimismo en el primer teorema.
+
+En un depósito de noviembre, Sonny anuncia la cota $253/10000$ mediante banderas de orden ocho \cite{Sonny2026}. El 3 de diciembre de 2026 Eriksson presentó las cotas $259/10000$ en orden siete y $251/10000$ en orden ocho. El argumento parte de desigualdades con dos vértices no adyacentes como raíces \cite{Eriksson2026}. Según este último enunciado, en todo grafo finito sin triángulos de orden $n\ge1$ hay $\lfloor n/2\rfloor$ vértices que inducen a lo sumo $(251/10000)n^2$ aristas. El paso de muestreo se demuestra en el manuscrito y los signos de las tablas se comprueban con aritmética racional fuera de Lean. El depósito recoge dos evaluaciones automáticas del texto. Nuestras demostraciones son independientes de ambas cotas anunciadas.
+\begin{theorem}\label{t:forest}
+Para todo par $(G,w)$ se tiene $\bet<49/2000-2^{-7000000}$ y, en particular, $\bet<49/2000$.
+\end{theorem}
+\begin{theorem}\label{t:floor}
+Si un peso maximiza $\beta$ en un grafo fijo y el máximo vale $M$, cada vértice del soporte satisface $D_v\ge4M$.
+\end{theorem}
+\begin{theorem}\label{t:clip}
+Supóngase $\rho\le3197/10000$. Si un modo mínimo unitario del laplaciano sin signo, recortado a $[-1,1]$, tiene media de valor absoluto a lo sumo $1/20$ y defecto ponderado por grados a lo sumo $1/50$, entonces $\beta\le20291/846000$ por \cite{BCLNV}. El preprint \cite{CCZ} da $\beta\le2133/98000$ bajo las mismas hipótesis.
+\end{theorem}
+\begin{theorem}\label{t:shore}
+Sea $B\subseteq S$ de masa $b\ge s/2>0$, donde $s=w(S)$. Póngase $R=V\setminus S$ y $k=s/(2b)$. Si $T_R$ acota la energía mínima de una mitad del residual normalizado, se cumple $\beta\le(1-s)^2T_R+k^2e(B)+k\,c(B,R)$; ambos costes de aristas se miden con los pesos originales.
+\end{theorem}
+\begin{theorem}\label{t:policy}
+En grafos ponderados sin triángulos pueden superar $1/50$ tanto la política codiciosa $G^*$ como las dos esperanzas terminales de la política centrada $M^*$ de la sección~\ref{sec:mart}.
+\end{theorem}
+\begin{theorem}\label{t:sphere}
+En los ciclos impares no están acotados los cocientes $i/\sdp$ y $\beta/\sdp$. En cambio, para $\rho\le3197/10000$, una representación esférica óptima con $\sdp\le3/50$ y desequilibrio cuadrático medio de raíz a lo sumo $1/100$ tras el redondeo implica $\beta\le237201/10000000$.
+\end{theorem}
+
+\begin{prop}\label{p:progress}
+Para el umbral $489/20000$, las exclusiones racionales reducen sucesivamente las 123 regiones iniciales a 57, 44, 19 y 16. La última reducción cierra 867 hojas, entre ellas tres regiones de origen completas, y deja 3.208 hojas. La cota universal en este umbral sigue abierta.
+\end{prop}
+\begin{theorem}\label{t:transfer}
+Supóngase $\lambda_{\min}(D_H+A_H)\le c|V(H)|$ en todo grafo finito no vacío y sin triángulos $H$ con pesos uniformes. Entonces $\sdp(G,w)\le c/2$ en todo el símplex cerrado. De \cite{BCLNV} se obtiene $15/188$, y de \cite{CCZ}, $7/100$. Esta última cota se alcanza en Higman--Sims con pesos uniformes.
+\end{theorem}
+\begin{theorem}\label{t:cutwindow}
+La cota no ponderada de corte máximo de \cite{BCL} implica, para todo peso real normalizado, $\beta<3/125$ si $\rho\le0.256$ y $\beta<489/20000$ si $\rho\le0.266$.
+\end{theorem}
+\begin{theorem}\label{t:newresults}
+Si $\rho\le3197/10000$, un Gram centrado de coste a lo sumo $1/40$ y momento cúbico absoluto a lo sumo $1/50$ da $\beta\le464617/20000000$. En los bipartitos con $2/25\le D_v\le919/2500$, el óptimo centrado no supera $844561/12500000$. Las dos políticas híbridas de primera saturación y sus variantes de doble saturación pueden superar $1/50$ en grafos maximales conexos sin triángulos.
+\end{theorem}
+Los tres artículos compañeros desarrollan otros tantos aspectos estructurales. En ciertos grafos de Cayley centrales, un modo mínimo plano proporciona una bisección física exacta. Para masa independiente de dos quintos, la rigidez de grafones distingue el pentágono y el grafo de Petersen bajo la hipótesis de energía extremal. En un soporte finito, la cota de inercia obliga a que todo contraejemplo estricto tenga al menos cuatro autovalores negativos de adyacencia. Los argumentos de corte que siguen no requieren una acción de grupo ni una hipótesis de rango.
+Con el complemento residual se obtiene $8639/364500$ en el último control fijo y la cobertura alcanza $42/42$. En una perturbación del mismo grafo, el mejor pago unimodal reparado vale $4306971/164738000$, mientras que una cuota elegida libremente cuesta $1224/82369$.
+\begin{center}\small\begin{tabular}{@{}ll@{}}\toprule
+Cota & Ámbito y evidencia\\\midrule
+$49/2000-2^{-7000000}$ & Universal, teorema de corte y recubrimiento racional\\
+$489/20000$ & Recubrimiento parcial, 16 regiones pendientes\\
+$3/125$ & Condiciones espectrales suficientes, controles finitos\\
+$1/50$ & Conjetural en general, exacta en el pentágono uniforme\\\bottomrule
+\end{tabular}\end{center}
+En las secciones~\ref{sec:weight} a~\ref{sec:flags} se desarrolla el argumento de cortes. Las secciones~\ref{sec:spectral} a~\ref{sec:sdp} estudian tres modos de pasar de información espectral a una mitad física. La sección~\ref{sec:lean} delimita la parte formalizada. En la búsqueda de certificados, la exploración adversarial, la escritura del código verificador y la formalización en Lean 4.21.0 se emplearon herramientas de cálculo y de asistencia por IA. Más adelante se precisa el alcance de las comprobaciones racionales independientes y de la verificación formal.
+% Declaración personal que corresponde confirmar al autor antes de incorporarla al texto publicado.
+% He revisado y verificado de forma independiente todos los enunciados matemáticos, las demostraciones formales y los certificados racionales de este artículo.
+La figura~\ref{fig:bounds} sitúa los dos umbrales de corte respecto de las cotas publicadas y regionales.
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/fig1_bounds.pdf}\caption{Umbrales universales, regionales y conjeturales, con los dos extremos de densidad del teorema de corte.
+}\label{fig:bounds}\end{figure}
+
+
+\section{Mitades ponderadas, cortes mínimos y grado de un maximizador}
+\label{sec:weight}
+Admitamos provisionalmente pesos nulos. Sobre la recta $f+t(e_u-e_v)$ el coeficiente cuadrático de la energía es $-A_{uv}$. Entre los extremos admisibles hay, pues, uno que conserva el mínimo y fija una coordenada más. Al terminar queda a lo sumo un vértice ocupado en parte. Con pesos $1/n$ y $n$ par obtenemos un subconjunto; si $n$ es impar basta retirar el medio vértice para obtener la cuota entera inferior. En sentido inverso, con pesos racionales se sustituye cada vértice por una clase de gemelos independientes. La energía depende sólo de las masas elegidas en las clases. Duplicando un denominador común se realiza una mitad extrema mediante un conjunto de vértices en un grafo de orden par. Una cota válida en todo orden pasa así a los pesos racionales.
+\begin{lemma}\label{l:continuity}
+La función $\beta$ es $1/4$-Lipschitz en norma $\ell^1$ sobre el símplex cerrado de capacidades. En toda mitad minimizante se cumple $(Af)_u\le(Af)_v$ si $f_u>0$, $f_v<w_v$ y $u\ne v$. Cada mitad óptima es combinación convexa de mitades óptimas con a lo sumo un sitio parcialmente ocupado.
+\end{lemma}
+\begin{proof}
+Trunquemos una mitad óptima en las nuevas capacidades $w'$. La masa perdida es a lo sumo $\sum_i(w_i-w'_i)_+=\|w-w'\|_1/2$. Repongámosla en proporción a las capacidades aún libres. Al truncar baja el coste, y durante la reposición cada campo local está acotado por la masa total, a lo sumo $1/2$. Intercambiando los pesos se obtiene la constante anunciada. El traslado de masa de $u$ a $v$ tiene derivada inicial $(Af)_v-(Af)_u$, que en un mínimo debe ser no negativa. Entre dos sitios parciales cabe trasladar masa en ambos sentidos, luego los campos coinciden. El término cuadrático $-A_{uv}t^2$ obliga entonces a que $u$ y $v$ sean no adyacentes. La energía es constante en el segmento admisible. Sus extremos tienen menos sitios parciales y su combinación convexa recupera la mitad inicial, lo que permite concluir por inducción.
+\end{proof}
+Sea $C=P_0-i$ el peso máximo de las aristas que cruzan un corte. Al cambiar de orilla un conjunto de vértices, la ganancia es el peso de las aristas internas de su frontera menos el de las que ya cruzaban. Así se obtienen todos los cortes, de modo que el corte de partida es máximo si y sólo si todas las ganancias son no positivas. Para una mitad $f$, pongamos $C_f=f^\top A(w-f)$, $\ell=C-C_f$ y $\kappa=D^\top f-P_0$. Como $C_f$ es afín en cada coordenada, podemos redondearlas sucesivamente a cero o a su capacidad, escogiendo el extremo de mayor valor. Se sigue que $\ell\ge0$. El desarrollo de ambas energías da $2\min\{E(f),E(w-f)\}=i+\ell-|\kappa|$.
+El mínimo de corte, mínimo de un número finito de funciones continuas, también es continuo. En un soplado el coste es afín en la ocupación de cada clase, por lo que puede llevarse toda ella a un lado sin aumentar el coste. El teorema 2 de \cite{BCL} da así $i\le2/47$ siempre e $i\le1/25$ si $\rho\notin(0.2486,0.3197)$. Los apartados (a), (b) y (c) corresponden al caso general y a las colas alta y baja. Para aproximar el extremo inferior se añade masa aislada infinitesimal. En el superior se mezcla el peso con la distribución uniforme en una arista $uv$ con $D_u+D_v\ge2\rho$, cuya existencia se sigue del segundo momento del grado. La variación lineal de la densidad es no negativa y, si se anula, la cuadrática es positiva pues $\rho<1/2$.
+\begin{proof}[Demostración del teorema~\ref{t:floor}]
+Tomemos un peso maximizador en el símplex cerrado, eliminemos las coordenadas nulas y fijemos $v$ en el soporte. Retiramos $0<\varepsilon<w_v$ de su capacidad. Al normalizar la masa restante se obtiene otro punto del símplex original, de modo que su energía mínima es a lo sumo $M$. En las unidades originales, a su mitad óptima $g$ le añadimos $\varepsilon/2$ en $v$. Se respetan la cuota y las capacidades. Como no hay lazos,
+\begin{equation}\label{eq:delete}
+ M\le E(g+\tfrac{\varepsilon}{2}e_v)
+ \le (1-\varepsilon)^2M+\tfrac{\varepsilon}{2}D_v .
+\end{equation}
+Tras restar $M$ y dividir por $\varepsilon$, basta hacer tender $\varepsilon$ a cero.
+\end{proof}
+Escribamos $x=w(X)\le y=w(Y)=1-x$. En $Y$ sean $W=w(N(v)\cap X)/x$ y $d=w(N(v)\cap Y)/y$; en $X$ ponemos $a=w(N(v)\cap Y)/y$. Cambiar de lado un vértice de un corte mínimo no mejora el coste: el grado cruzado representa al menos la mitad del total. Si existe un ejemplo de energía al menos $T$, elegimos primero un maximizador en su grafo. En cualquier corte mínimo suyo se tiene
+\begin{equation}\label{eq:floor} xW+yd\ge4T,\qquad W\ge2T/x\quad(v\in Y),\qquad a\ge2T/y\quad(v\in X).\end{equation}
+Las desigualdades se aplican al soporte positivo y a lados de masa positiva. Un soporte sin aristas tiene energía mínima nula.
+
+
+\section{Planos de corte racionales y regiones pendientes}
+\label{sec:cut}
+Un corte proporciona una mitad aunque su lado mayor tenga masa distinta de la cuota. Escríbase esa masa como $(1+\omega)/2$ y tómese $p=w|_Y/(1+\omega)$. Elijamos $w-p$ con probabilidad $1/(2+2\omega)$ y $p$ en otro caso. Ambas realizaciones son mitades físicas. Al separar aristas interiores y cruzadas resulta
+\begin{equation}\label{eq:cutlottery}
+\beta\le\E E(f)=\frac{i+\omega P_0}{2(1+\omega)^2}.
+\end{equation}
+Otra familia de mitades se obtiene ocupando una vecindad independiente y completando sólo la masa que falta. Si se dispone de masa independiente $u\in[1/3,1/2]$, la cota de completación es
+\[
+\psi(u)=\begin{cases}3u^2/2-5u/4+9/32&u\le3/8,\\u(1/2-u)/2&u\ge3/8.\end{cases}
+\]
+Para obtener esta envolvente se parte de un independiente máximo de masa $\alpha$ y se añaden vértices cuyo campo actual no exceda $1/2-\alpha$. Si se alcanza la cuota ya se dispone de una mitad. En una parada de masa $b$, los vértices restantes que ven más de $b/2$ de la parte comprada forman un independiente. Entre los demás se reservan $1-\alpha-b$ unidades de masa y se completa empezando por la vecindad de un vértice ya comprado. Al promediar esa elección se obtiene como cota $\alpha(1/2-\alpha)/2$, o bien $(1/2-\alpha)(b-\alpha)+b(1/2-b)/2$. El máximo de esta última expresión para $b\ge\alpha$ da las dos ramas anteriores. Una compra proporcional de masa $h$ tiene coste interno a lo sumo $h^2/4$ por el lema ponderado de Mantel.
+
+Pongamos $j=E(w|_Y)$, $C=P_0-i$, $\ell=C/(xy)$ e $I=2/47$. La mitad proporcional en $Y$ obliga a que $j\ge4Ty^2$ en un supuesto contraejemplo. Si se borran las aristas de $X$ y se reponen en la misma mitad tras la compra, la completación da $j\le i+\psi(x)-T$ en su dominio. La reducción para cortes de coste pequeño da $\beta\le3/125$ si $i\le1/25$; en la rama central se elimina $j$ entre $\beta\le i-j+\psi(x)$ y $\beta\le xj/y$. Para $x\ge3/8$ la igualdad en $x=2/5$ se lee en
+\[
+3/125-x(1/25+\psi(x))=(x-2/5)^2(x/2+3/20).
+\]
+Bajo la hipótesis $\beta\ge T=49/2000$, las desigualdades de corte y de compra reducen el dominio a $1/25<i\le I$, $P_0\le3197/20000$ y $1/3\le x\le23/50$. En efecto, $x\le1/3$ cuesta a lo sumo $9I/16$; a partir de $23/50$ la expresión $4T(1-x)^2+T-I-\psi(x)$ es positiva y creciente. Para representar $j$ se interpola con parámetro $z\in[0,1]$ entre $4Ty^2$ y $\min(I,I+\psi(x)-T)$. El cambio de expresión de $\psi$ en $3/8$ fija la frontera común de las dos cajas iniciales en $(x,z,i,\ell)$.
+Demos el detalle para los cortes baratos. Supongamos $i\le1/25$ y $\beta>b=3/125$. Si $x\le1/3$, comprar proporcionalmente en la orilla mayor cuesta a lo sumo $9i/16<b$. Si $x=1/2$, basta la orilla de menor coste. En el intervalo restante escribamos $\nu=w|_Y/y$, $\mu=j/y^2$, $r=2\mu$, $p=1/(2y)$, $q=1-p$ y $k=4b$. De $j\le i$ y $j\le i+\psi(x)-b$ se obtiene $\mu\le203/2000$. Hasta $x=371/1000$ basta la primera cota. Entre ese punto y $3/8$, la diferencia $(203/2000)(1-x)^2-1/25-\psi(x)+b$ es cóncava y positiva en ambos extremos. En el último tramo es una cuadrática de mínimo positivo.
+
+Para $v$ de ley $\nu$, sean $d=\nu(N_Y(v))$ y $e=\sum_{u\in N_Y(v)}\nu_u(A\nu)_u$. Por doble conteo, $\mathbb E d=r$ y $\mathbb E e=\mathbb E d^2$. Cuando $d\le q$ compramos la fracción $p/(1-d)$ del exterior de la vecindad. Cuando $d\ge q$ retiramos de la vecindad la fracción $q/d$. Como la vecindad es independiente, en el primer caso $e\le\mu-k(1-d)^2$ y en el segundo $e\le sd$, donde $s=(\mu-kp^2)/q$. Completando el cuadrado en la primera rama se obtiene $e-d^2+rd\le\mu-k+(k+\mu)^2/(1+k)<r^2$. La diferencia entre el mayorante y $r^2$ crece hasta $203/2000$, donde aún es negativa. Si $s<r$, en la otra rama también tendríamos $e-d^2+rd<r^2$, pues $d\ge q>0$ y $(d-r)^2\ge0$. La esperanza del miembro izquierdo vale exactamente $r^2$. Se sigue que $s\ge r$, es decir, $xj\ge by$. Junto con $b<i-j+\psi(x)$ resulta $b<x(i+\psi(x))$. Para $i=1/25$ este último miembro es un polinomio convexo en $[1/3,3/8]$, de valor inferior a $b$ en ambos extremos. En $[3/8,1/2]$ basta la factorización anterior.
+
+
+El argumento admite un pequeño exceso en el coste del corte. Para $i\le401/10000$ se conserva el mayorante $203/2000$, con los mismos puntos de división. Podemos tomar $b=\beta\ge3/125$, pues al crecer $k$ decrece $\mu-k+(k+\mu)^2/(1+k)$. Obtenemos $b\le x(i+\psi(x))$. A partir de $x=43/100$, el polinomio del miembro derecho con $i=401/10000$ es decreciente y en el extremo inicial ya vale menos que $3/125$. En el intervalo que queda, el coste adicional respecto de $i=1/25$ es a lo sumo $(43/100)(i-1/25)_+$. En consecuencia,
+\[
+  i\le401/10000\quad\Longrightarrow\quad
+  \beta\le3/125+(43/100)(i-1/25)_+.
+\]
+
+Cuando el coste mínimo $i$ es suficientemente alto se puede afinar el límite de densidad. Mezclemos $w$, en proporción $t=1/42$, con la distribución uniforme en los extremos de una arista cuya suma de grados sea al menos $2\rho$. El segundo momento del grado garantiza la existencia de esa arista. Cada corte bajo los nuevos pesos cuesta al menos $(1-t)^2i$ y la densidad es al menos $(1-t^2)\rho+t^2/2$. Por el apartado de densidad alta del teorema de cortes, si $(1-t)^2i>1/25$ entonces $P_0<(3197/10000-t^2/2)/(2(1-t^2))$.
+
+Al redondear hacia arriba el coste del corte hay que conservar la factibilidad de las compras. Tomemos la probabilidad $\nu_v=w_v/y$ en $Y$ y escribamos $d_v=\sum_{u\in N(v)\cap Y}\nu_u$, $c^0_v=w(N(v)\cap X)/y$. Mover un solo vértice en el corte mínimo da $d_v\le c^0_v$ en el soporte. Sean $i\le I$ y $P\ge\max(P_0,3I)$ las cotas de la caja. Sabemos que $\E c^0=(P_0-i)/y^2$ y $\E d=2j/y^2$. Si la primera media supera $(P-I)/y^2$, interpolamos entre $c^0$ y $d$ hasta alcanzar ese valor, lo que permite la desigualdad $j\le i$. En el otro caso basta tomar $c=c^0$. El precio resultante satisface $d\le c\le c^0$ y $\E(c^0-c)\le(I-i)/y^2$. Como la compra ocupa a lo sumo la capacidad de cada sitio, su pérdida tampoco excede esa cantidad. La sustitución de $i$ por $I$ respeta, pues, el presupuesto de toda compra.
+
+La misma ley permite elegir el vértice de referencia. Muestreemos $b\in X$ con probabilidad $w_b/x$, pongamos $l_b=\nu(N(b))$ y llamemos $J_b$ a la energía de $\nu$ que queda en $Y$ al retirar $N(b)$. Si $W_v=w(N(v)\cap X)/x$ y $r=\E d$, el doble conteo da $\bar J=\E_b J_b=r/2-\E(dW)$ y $\E_b l_b=\ell$. Algún $b$ con $l_b<1$ verifica $J_b/(1-l_b)\le\bar J/(1-\ell)$. Sea $q=1-1/(2y)$ y acotemos por $D$ el grado $d$ en el soporte. Cuando $l_b<q$, las aristas cubiertas por $N(b)$ tienen coste a lo sumo $qD$. Si $l_b\ge q$, tanto la vecindad como su complemento admiten la cuota $q$, pues $l_b\ge1-q$ ya proporcionaría una mitad independiente. Elijamos una de las dos compras con probabilidad igual a la masa de su parte. El precio medio de cruce se conserva y el recargo interior por unidad comprada es $qJ_b/(1-l_b)$. De las dos alternativas sale el criterio de vecindad en la caja.
+
+La elección de una sola referencia pierde parte de la información. Supongamos $0<x=1-y<1/2$ y $\beta\ge T>0$. Pongamos $B=T/y^2$, $\mu=E(w|_Y)/y^2$, $s=(\mu-B)/q$, $h=x/y$ y $\delta=(T-E(w|_X))/(y^2q)-h\ell$. Sean $a_b=1-l_b$ y $F_b=J_b/a_b$. Al retirar la fracción $q/a_b$ de la parte residual queda una mitad física. Su coste impone $(a_b-q)(s-F_b)\ge B$, con $0\le F_b<s$. Se obtiene otra mitad llenando $X$ y comprando esa misma fracción. Multipliquemos la desigualdad de coste por $a_b$ y promediemos en $b$. La contribución del cruce, dividida por $y^2q$, vale $h(\ell-\E W^2)$, de donde
+\[
+  U=\max\{0,((1-\ell)\delta+h\operatorname{Var}(W))/q\}\le \E_b F_b<s,
+  \qquad \bar J\ge qU+\frac{BU}{s-U}.
+\]
+Para la segunda estimación basta observar que $a_b F_b\ge H(F_b)$, donde $H(f)=qf+Bf/(s-f)$ es creciente y convexa en $[0,s)$, y aplicar Jensen. La tangente en cualquier punto $0\le t<s$ proporciona entonces una desigualdad lineal en $\E W^2$ y $\E(dW)$ al sustituir $\bar J=\mu-\E(dW)$.
+
+Las dos filas duales de la prueba de momentos conjuntos mayoran $\bar J=\mathbb E_\nu[d(1/2-W)]$ y $\mathbb E_\nu[d|2W-1|]$ en un mismo corte mínimo. Elegimos en la orilla menor un vértice que minimice la masa residual de aristas $m$. Si $\bar J\le J$ y los grados en la orilla mayor normalizada están acotados por $D$, el término de Gram ponderado por grados aporta un descuento de al menos $2(r-2m-4J)^2/[r(1-2m/D)]$ siempre que $6J<r$ y $2J<D$. El coste dentro de la orilla menor conserva ese mismo $m$, por lo que un solo intervalo para el residuo sirve para las dos comparaciones. Para corregir el desequilibrio de masas se dispone de un precio $\max(0,P_0-4T)$.
+
+La compra complementaria admite una restitución parcial de la vecindad de la raíz. Escribamos $w=u+v+n$, con tres perfiles no negativos, soporte independiente para $u+v$, $s=\sum u>0$, $c=\sum v$ y $s+c<1/2$. En un corte mínimo se pueden tomar como $u$ y $v$ las dos partes de la vecindad de un mismo vértice. Sean $m=1-2s$, $r=m(v+n)/(1-s)$ y $0\le h\le r$ de masa $m/2$ con $E(h)\le U$. Para $0\le t\le s/(1-s-2c)$ pongamos $a=u+tv$ y $\gamma=(1-2s-2tc)/m$. Los perfiles $a+\gamma h$ y $a+\gamma(r-h)$ son mitades físicas. En efecto, los coeficientes de $v$ y $n$ en $w-a-\gamma r$ valen $(s-t(1-s-2c))/(1-s)$ y $(s+2tc)/(1-s)$. Si $F_A(f,g)=f^\top A g$, los respectivos costes quedan acotados por
+\[
+  \gamma^2 U+\gamma F_A(a,h),\qquad
+  \gamma^2[U+E(r)-F_A(r,h)]+\gamma F_A(a,r-h).
+\]
+La holgura en los dos casos es $\gamma^2(U-E(h))$. En el pentágono uniforme, numerado en orden cíclico, tomemos $u=w|_{\{4\}}$, $v=w|_{\{1\}}$ y $h=r|_{\{0,2\}}$. Con $U=168237/20000000$ las cotas coinciden en $t=0$. Al pasar a $t=1/2$ la cota del complemento disminuye en $58693/4000000$ y el coste de esa mitad es exactamente $1/50$. La comparación mantiene fijos el grafo y la mitad elegida en el residual.
+
+Otra comparación se obtiene si el par maximiza $F=\beta-\lambda(i-i_0)_+$ entre los grafos libres de triángulos de su orden, con $\lambda\ge0$ e $i\ge i_0$. En un corte mínimo $(X,Y)$, elijamos $a\in X$ y un independiente $J\subseteq Y$ sin vecinos de $a$. Unimos $a$ con todo $J$. Dentro de $X$ suprimimos $az$ cuando $z$ es vecino de $a$ y de algún sitio de $J$. Dentro de $Y$ suprimimos las aristas entre $J$ y $N_Y(a)$. Sean $\mathcal D$ las aristas suprimidas y $H=\sum_{uv\in\mathcal D}w_uw_v$. Todo camino antiguo de longitud dos que cerraría un nuevo triángulo pierde una arista. Un triángulo con dos aristas nuevas exigiría una arista interna en $J$. El corte elegido cuesta ahora $i-H$. Si $\beta'$ es el nuevo óptimo y $h$ una mitad que lo alcanza, la maximalidad de $F$ y el balance de aristas dan
+\[
+  \beta'+\lambda\min\{H,i-i_0\}\le\beta,\qquad
+  E_G(h)-\beta'=\sum_{uv\in\mathcal D}h_uh_v-h_a\sum_{b\in J}h_b .
+\]
+Una arista suprimida puede pertenecer a varios de los caminos considerados y contribuye una sola vez. Las dos energías se calculan sobre la misma mitad.
+Sea ahora $v$ una capacidad de masa $m>0$ y fijemos una cuota $0<\delta\le m$. La compra cúbica directa cuesta en media a lo sumo $D=\delta^3/(3m)$. También podemos retirar un perfil $g$ de masa $m-\delta$ y quedarnos con $v-g$. La ocupación media sigue siendo $\delta v/m$. Al desarrollar $E(v-g)$, el término cruzado tiene media $2(m-\delta)E(v)/m$, de modo que esta segunda compra admite el techo $R=(2\delta-m)E(v)/m+(m-\delta)^3/(3m)$. La diferencia se factoriza como
+\[
+ D-R=\frac{2\delta-m}{m}\left(\frac{(m-2\delta)^2}{12}+\frac{m^2}{4}-E(v)\right).
+\]
+Por la desigualdad ponderada de Mantel, $4E(v)\le m^2$. La retirada mejora estrictamente el techo cúbico exactamente cuando $m<2\delta$. En ambas mitades los términos lineales conservan su media.
+
+La misma referencia distingue las desviaciones de grado que caen dentro de su vecindad. En la orilla mayor pongamos $r=\mathbb E_\nu d$, $D=\mathbb E_\nu(d-r)_+=\mathbb E_\nu(r-d)_+$ y $a_b=2\nu(N(b))-1$. Denotemos por $J_b$ la energía de las aristas que quedan fuera de $N(b)$ en esa orilla, con los pesos normalizados $\nu$. Para $S=\mathbf1_{N(b)}$ escribamos $G_b=\mathbb E_\nu[S(r-d)_++(1-S)(d-r)_+]$. Restando $D$ y usando la independencia de la vecindad se obtiene $G_b-D=r\nu(N(b))-\mathbb E_\nu[Sd]=ra_b/2+J_b$. Además $0\le G_b\le2D$. La secante entre cero y $2D$ da por tanto $Dr(a_b)_+\le(D-c)_+G_b$ para $0\le c\le J_b$. Al promediar sobre la primera referencia se sustituye $S$ por su probabilidad de incidencia $W$ y se conserva la dependencia con el grado $d$.
+
+En una aplicación local se toma $T=1221/50000$. Sean $j$ la masa de aristas internas de la orilla mayor y $L=\mathbb E_\nu W$. La coordenada $z$ queda determinada por $j=4Ty^2+z(2/47+x(1/2-x)/2-T-4Ty^2)$. Si las coordenadas $(x,z,i,L)$ de un corte mínimo del grafo original distan a lo sumo $10^{-7}$, componente a componente, de $(411/1000,1/2,2/47,237/500)$ y se tiene $i\le2/47$, entonces $\beta<T$. El certificado racional asigna precio $1/200$ al término de incidencia y comprueba los dos extremos de cada una de las cuatro bandas de $\min_b J_b$. Los duales se recogen en \texttt{anc/incidence-box.json}. Una desigualdad afín anterior ya cubría esta caja con el mismo umbral.
+
+Para cortes de coste algo menor se obtiene una cota afín. Si un corte de un grafo normalizado libre de triángulos tiene coste interior a lo sumo $K$, con $3831/100000\le K\le 1/25$, entonces $\beta\le c=9/1000+3K/8$, con desigualdad estricta para $K<1/25$. En el extremo inferior queda $\beta<18693/800000$. Supongamos $\beta\ge c$. Las dos compras proporcionales sitúan la masa $x$ de la orilla menor en $[1/3,1/2)$. Sean $\mu=j/(1-x)^2$ y $M$ la función afín de $K$ con valores extremos $197/2000$ y $203/2000$. Al comparar $j\le\min(K,K+\psi(x)-c)$ con $M(1-x)^2$ en los intervalos delimitados por $371/1000$ y $3/8$, resulta $\mu\le M$. La rama de grado bajo de la compra en un sitio exigiría $N(\mu,4c)\ge0$, con $N(u,k)=-(3+4k)u^2+(1+3k)u-k$. En el intervalo pertinente este polinomio crece hasta $M$, y los cuatro coeficientes de Bernstein de $N(M,4c)$ son negativos. La otra rama impone $c\le x(K+\psi(x))$. Hasta $3/8$, la convexidad y los valores extremos dan una cota estrictamente menor que $c$. A la derecha, la diferencia $c-x(K+\psi(x))$ vale $(x-2/5)^2(x/2+3/20)+(x-3/8)(1/25-K)$. Esto prueba la desigualdad estricta para $K<1/25$. En el extremo superior basta la cota anterior para cortes pequeños. Si el grafo residual tiene masa $m>0$, se normaliza su corte y se multiplica la cota de energía por $m^2$. Restituir un independiente borrado requiere además pagar sus aristas hacia la mitad elegida.
+
+\begin{proof}[Demostración del teorema~\ref{t:forest}]
+La parte finita es una descomposición racional por ramificación y acotación de esas dos cajas. Cada bifurcación biseca una coordenada y conserva la cara común en ambos hijos. En una hoja se excluyen los momentos admisibles del corte o se acredita una compra física de energía estrictamente inferior a $T$. Los momentos corresponden a un vértice de $Y$ elegido con probabilidad $w_v/y$. Sus coordenadas $(d,W)$ satisfacen $\E d=2j/y^2$, $\E W=\ell$ e $yd\le xW$. Las desigualdades de compras emparejadas acotan dos observables conservando un mismo mínimo residual. En la prueba conjunta se suministran dos filas de cinco multiplicadores racionales y dos techos no negativos. Para cada intervalo de $d$ se acota el polinomio dual en el dominio de $W$, separando las ramas a ambos lados de $1/2$ y reteniendo el cuadrado del grado centrado. Los techos obtenidos se sustituyen en la desigualdad de compra física. Una combinación negativa de Farkas contradice la factibilidad de los momentos; una mitad de coste menor que $T$ contradice la hipótesis inicial. El certificado y su lector exacto acompañan a las fuentes.
+
+Hay 99.073 bifurcaciones y 99.075 cajas terminales, 189 en la primera raíz y 98.886 en la segunda. El volumen en dimensión cuatro vale $1/9400+51/235000=19/58750$. La lectura racional agota las cajas pendientes. Por una vía separada se reconstruyó la geometría entera y se cotejaron 49 evaluaciones terminales de una muestra estratificada. La conclusión universal utiliza el recorrido completo y los apartados (a,b) del teorema publicado de cortes.
+
+Para precisar el control de errores, sean $2^{H_u}$ una cota del numerador y denominador nominales y $2^{L_u}\varepsilon$ una cota de la variación de $u$. La suma admite altura $H_u+H_v+1$; para productos y cocientes basta $H_u+H_v$. Un exponente suficiente de variación del producto es $\max(H_u+L_v,H_v+L_u)+2$. En un cociente de denominador nominal positivo sirve $\max(H_v+L_u,H_u+2H_v+L_v)+2$ siempre que $2^{L_v}\varepsilon\le2^{-H_v-1}$. Se obtiene desarrollando los incrementos y alejando de cero el denominador perturbado. Una comparación estricta persiste si el exponente negativo de $\varepsilon$ excede $H_u+H_v+\max(L_u,L_v)+2$. Mínimos y máximos heredan la mayor variación. Para las coordenadas iniciales y centradas bastan alturas 56 y 57, respectivamente; para los coeficientes duales, 64. El registro de alturas anexo recoge los máximos de las tres vías que siguen.
+
+Para cuantificar la mejora se conservan las dos raíces de parámetros y se interpola $j$ al nuevo valor de $T$. Si $T_0-T=\varepsilon$, todo racional nominal no nulo de denominador a lo sumo $2^h$ tiene módulo al menos $2^{-h}$. Al propagar tamaños y variaciones por las expresiones racionales se obtienen exponentes suficientes de separación de 265908 en las pruebas escalares y de refinamiento, 6272614 en los momentos directos y 359183 en los duales conjuntos. Entran en el cálculo las guardas de los denominadores y la variación de los techos de los observables, que pueden aumentarse en $2^{92}\varepsilon$ antes de la sustitución. Las exclusiones exteriores se mantienen por encima de $4899/200000$. Los tres exponentes son menores que $7000000$ y, por tanto, con $T=T_0-2^{-7000000}$ persiste una contradicción en cada hoja.
+\end{proof}
+Al bajar a $T=489/20000$, la primera partición cerraba 27.304 hojas. En una celda de grado $[0,d_u]$, un descarte válido en cero no autoriza a eliminar los grados positivos. De 20.045 hojas candidatas comprobadas con fracciones exactas, 19.870 cierran conservando la celda íntegra y las otras 175 mediante \eqref{eq:floor}, con $4T=489/5000$. Se obtuvieron 0 hojas rotas y 0 aplicaciones de un atajo de signo sin verificar. La raíz inferior aportó 1.293 candidatas, todas del primer grupo; de la superior proceden 18.577 del primero y las 175 reparadas. La distinción concierne al dual y a la partición concretos del certificado.
+
+La primera reducción dejó 57 de las 123 regiones originales. Al terminar la poda quedaban 44 regiones, repartidas en 489 subcajas con 5.888 hojas. Una réplica independiente verificó las 16.661/16.661 exclusiones terminales, entre ellas 14 cajas vacías, y recuperó exactamente esas 5.888 hojas. Las exclusiones siguientes redujeron la frontera a 19 regiones originales, con 4.075 hojas en 91 subcajas heredadas. Se cerraron todas las subcajas de $j$ alto con extremo inferior en $z$ al menos $3/4$.
+
+La figura~\ref{fig:frontier_489} representa las cajas de origen prescindiendo de las otras dos coordenadas del corte.
+\begin{figure}[htbp]\centering\includegraphics[width=.94\linewidth]{figures/fig2_frontier_489.pdf}\caption{Frontera inicial y proyección tras las primeras reducciones (arriba). La última etapa deja dieciséis orígenes, con los números de hojas indicados abajo.
+}\label{fig:frontier_489}\end{figure}
+\begin{prop}\label{p:laws}
+En tres de las hojas pendientes hay leyes racionales con 7, 6 y 9 sitios, respectivamente, si cada sitio conserva la etiqueta de su celda. La relajación evalúa las coordenadas del átomo en el punto y usa envolventes de caja para los parámetros del corte. En las tres leyes se anula el déficit de transporte de vecinos.
+\end{prop}
+\begin{proof}
+En \texttt{anc/site-laws.json} se dan como fracciones las coordenadas, las masas y los extremos de cada celda. En las dos primeras tablas hay 7 y 6 pares de coordenadas distintos. En la tercera coinciden dos sitios en $(14704/68625,1/2)$, punto común de las bandas $[49/100,1/2]$ y $[1/2,51/100]$ de $W$. De ahí que los 9 sitios etiquetados ocupen 8 posiciones. Al distinguir sus masas se conservan las desigualdades originales de cada celda.
+
+Si $p_i$ es la masa de $(d_i,W_i)$, en cada tabla $\sum p_i=1$ y todas las holguras son no negativas. En dos copias de los sitios se asigna demanda $p_i d_i$ a cada copia de $i$; se permite transportar de $i$ a $j$ hasta $p_ip_j$ sólo si $W_i+W_j\le1$. En los tres casos el flujo alcanza exactamente $\sum_i p_i d_i$. En efecto, para cada conjunto izquierdo $S$ la tabla comprueba $\sum_{i\in S}p_i d_i\le\sum_j\min(p_jd_j,\sum_{i\in S:W_i+W_j\le1}p_ip_j)$, las desigualdades de corte mínimo tras eliminar los sitios derechos. La conclusión concierne a las envolventes de caja. Fijar todos los parámetros del corte en un punto común conduce a otro problema más restrictivo. Para realizarlas en un grafo hace falta además un sistema común de vecindades: si $K$ es su núcleo en el lado opuesto, la ausencia de triángulos exige $A(v,v')\langle K(\cdot,v),K(\cdot,v')\rangle=0$. Las leyes anteriores identifican la información que se pierde en las desigualdades ensayadas.
+\end{proof}
+
+
+\subsection{Dos muestras del mismo corte}
+\label{sec:colored}
+Para avanzar se muestrean seis vértices con reemplazamiento, conservando el lado que ocupan en el corte mínimo original. Si $vv'\in E(Y)$, las trazas de ambos vértices en $X$ son disjuntas. Un punto $b$ elegido en $X$ deja de verlos a ambos con probabilidad $1-W_v-W_{v'}$. En un ciclo de longitud $2l+1$, a lo sumo $l$ vértices pueden ver a $b$. La suma de esas probabilidades sobre las aristas del ciclo es al menos uno. En un pentágono resulta $\sum_{v\in C_5}W_v\le2$. Por consiguiente, $H=\{v\in Y:W_v>2/5\}$ no contiene pentágonos, asignando el nivel de igualdad al complemento. Esta exclusión restringe los tipos marcados aun cuando la desigualdad media de paridad ya se deduce de la positividad.
+El segundo corte se elige \emph{en el mismo $Y$}. En cada caja de origen se cumple $2j/y^2<0.2486$. Por el apartado (c) del teorema de cortes \cite{BCL}, existe $Y=A'\sqcup B'$ de coste interno a lo sumo $y^2/25$ en los pesos originales. Orientemos el corte con $a=w(A')\le b=w(B')$. Sean $h=1/2-x$ y $t=h-\theta a$, con $\theta=0,1/10,1/5$. La cota de caja $x\le4339/10000<4/9$ da $h\ge y/10\ge a/5$ y $b\ge y/2>h$. Para cualquier perfil $g\le w|_{B'}$ de masa $t$ se obtienen las mitades complementarias
+\begin{equation}\label{eq:coloredhalves}
+ w|_X+\theta w|_{A'}+g,\qquad
+ (1-\theta)w|_{A'}+w|_{B'}-g .
+\end{equation}
+Escribamos $u=E(w|_X)$; sean $e_A,e_B,e_{AB}$ los tres pesos de aristas en $Y$, y $C_{XA},C_{XB}$ los dos pesos cruzados. Con la compra proporcional $g=(t/b)w|_{B'}$, las energías de \eqref{eq:coloredhalves} valen $U_\pm+(t/b)L_\pm+(t/b)^2e_B$, donde
+\begin{align*}
+ U_+&=u+\theta C_{XA}+\theta^2e_A, & L_+&=C_{XB}+\theta e_{AB},\\
+ U_-&=(1-\theta)^2e_A+(1-\theta)e_{AB}+e_B,&
+ L_-&=-(1-\theta)e_{AB}-2e_B .
+\end{align*}
+Las desigualdades hipotéticas $E(f)\ge T$, multiplicadas por $b^2$, se convierten en filas polinómicas sobre la marginal marcada. Una muestra adicional levanta las desigualdades de compra centrada sobre el mismo corte. Para cada parámetro $c\in[c_-,c_+]$ se añade la condición necesaria $(c-c_-)(c_+-c)\ge0$, representando el término cuadrático mediante muestras disjuntas. De este modo se conserva la información conjunta necesaria.
+
+El coeficiente de la compra centrada procede de una estimación uniforme en la cuota. Para capacidades normalizadas $a$ en un grafo sin triángulos y $q\in[0,1]$, existe un perfil aleatorio $0\le f\le a$ de masa $q$ tal que $\E f=qa$ y $\E E(f)\le(163/500)q^3$. En cuota cero se toma el perfil nulo. Para $q>0$, mientras queden al menos $2q$ unidades de masa, se extrae de una vecindad residual una sección independiente de masa $q$, siempre que la haya. Cada sección se elige con probabilidad $q$ y el resto con probabilidad igual a su masa $m$. En el resto normalizado la cuota pasa a $v=q/m$ y la energía media se multiplica por $m^3$. Si $v<1/2$, todos los grados que quedan son a lo sumo $v$.
+
+Para $0<v\le32/125$, sea $\kappa$ el grado medio y $s=\kappa/v$. En $s\le13/20$ basta el perfil proporcional, de coste a lo sumo $13v^3/40$. En el resto se sortea $b$ según $a$ y se ocupa en $i$ la fracción $v+(93/157)(A_{bi}-D_b-D_i+\kappa)$. El centrado fija tanto la cuota como las marginales, y las cotas de grado dejan todas las fracciones en $[0,1]$. Si $K$ es la adyacencia centrada en $L^2(a)$, la energía media vale $(\kappa v^2+(93/157)^2\operatorname{tr}K^3)/2$. La traza de triángulos se anula. Por la cota de grado y la desigualdad $(1-D_i/v)(1-D_j/v)\ge0$ en cada arista resulta $\operatorname{tr}K^3/v^3\le-s^3+3s(1-s)^3/(3-2s)$. Al sustituir se obtiene $(163/500)v^3$ como mayorante en todo $13/20\le s\le1$. Las cuotas siguientes se cubren escalando las leyes centradas de tercios y mitades de los teoremas de partición \cite[teoremas~1.1 y~1.6]{Partitions}, o interpolándolas con la capacidad completa. Por encima de un medio, el complemento de una mitad centrada y escalada tiene energía media $(2v-1)E(a)+4(1-v)^2 M$, donde $M$ es el coste medio de la mitad. Se usa $M\le1/32$, que mejora a $7/300$ si $E(a)\ge49/200$ al cortar por una vecindad con suma de grados suficientemente grande.
+
+En $B'$, con cuota relativa $t/b$, resulta $\E E(g)\le(163/500)t^3/b$. Cada realización respeta las capacidades y su media es $(t/b)w|_{B'}$, de modo que las dos mitades de \eqref{eq:coloredhalves} imponen
+\[
+       (U_\pm-T)b+tL_\pm+(163/500)t^3\ge0 .
+\]
+
+Los productos geométricos se pueden cotejar en el corte mínimo original. Agrupemos las seis extracciones en tres parejas. En las dos primeras consideramos los nueve observables de medias $1,x,x^2,y^2,xy,i,j,e(X,Y),P_0$. En la última registramos cuántos sitios pertenecen a $X$ y si sus extremos son adyacentes. Fijado el grafo ponderado, las tres parejas son independientes incluso cuando se repite algún vértice. La media de cada uno de los 45 productos sin orden es, por tanto, el producto de los dos momentos físicos por la probabilidad de la clase de la última pareja. El valor entero de cada observable es el doble del normalizado, de modo que el promedio sobre las $720$ ordenaciones tiene denominador $2880$. La enumeración reproduce las $278370$ entradas enteras de los $1031$ tipos y las seis clases. Lean deduce de esta tabla finita la identidad de esperanzas.
+
+Otro recuento entero reproduce las $58767$ entradas de la tabla sin marcas y las $142248$ que corresponden a una marca independiente en la orilla mayor. En los representantes hay $8107$ subconjuntos admisibles, repartidos en $5927$ tipos marcados por la acción de sus estabilizadores. Fijados los colores de las dos raíces y la presencia o ausencia de la arista que las une, dos extracciones independientes dan el producto $(A_0-D_v)(D_v-4T)$ cuando $4T\le D_v\le A_0$. El mismo argumento integra el grado total y el grado hacia la orilla opuesta. Si se intercambian los vecinos de la primera raíz en la orilla menor y los de la segunda en la mayor, el coste del nuevo corte es al menos el del corte mínimo. Lean demuestra las cuatro desigualdades en las ocho clases de raíces ordenadas, junto con la paridad del pentágono y la anulación del solapamiento que formaría un triángulo. Para la marca independiente $U=\{v\in Y:d_X(v)>x/2\}$, al condicionar sobre la segunda raíz se obtienen las ocho desigualdades de signo. Sea $k=1/2-x$. Cuando una clase de masa $m$ admite la cuota $k$, se mezclan la compra proporcional en la clase y la compra proporcional en toda la orilla $Y$. Dos pares de extracciones independientes permiten eliminar los denominadores en el coste medio. Si $w(U)\le k$, se agota $U$ y se compra el resto en $Y\setminus U$. Al evaluar cada compra y su complementaria se obtienen catorce desigualdades, cada una bajo su condición de masa. Estas desigualdades, las ocho de signo y las dos identidades de masa explican las veinticuatro filas marcadas con una sola ley de muestreo.
+
+En cada bloque cuadrático se ordenan $k=0,2,4$ raíces y se extraen, independientemente, dos extensiones de $(6-k)/2$ sitios. Al fijar las raíces, la esperanza del producto de dos copias del mismo observable de bandera es el cuadrado de su media condicional. El indicador del tipo de las raíces puede incorporarse al observable. La prueba formal admite pesos reales y extracciones repetidas. La enumeración de las extensiones etiquetadas reproduce los $19586938$ coeficientes triangulares superiores de los $63$ bloques, incluidos los nulos. Al ordenar ambas extensiones, numerador y denominador adquieren el factor común $(((6-k)/2)!)^2$.
+
+Las filas correspondientes a dos aristas incidentes se obtienen con la misma ley de muestreo. Sean $W_v$ y $d_v$ los grados normalizados desde $v\in Y$ hacia la orilla menor y hacia $Y$. Las dos densidades sin normalizar son $yx^2\mathbb E_Y W_v^2$ y $xy^2\mathbb E_Y(d_v W_v)$. Por tanto, en la compra cúbica y en las dos desigualdades tangentes intervienen los mismos momentos de orden dos. Condicionando en los cuatro primeros vértices, quedan dos extracciones independientes para calcular los términos geométricos. También se puede llenar la vecindad de una referencia y, fuera de ella, tomar una proporción constante de cada orilla. El coste y el cuadrado de la masa son cuadráticos en ambas proporciones, de modo que basta interpolar en seis puntos. Al suprimir las dos últimas extracciones, o sólo la última, se obtienen las leyes de cuatro y cinco vértices. Con esta ordenación se comprobaron los recuentos enteros de las 28 tablas básicas.
+
+La marginal común comprende 1.031 tipos bicolores de seis sitios sin etiquetas. Cada certificado da multiplicadores racionales no negativos para las desigualdades y multiplicadores semidefinidos mediante factores triangulares enteros $L$ con una escala entera $S$. La matriz $LL^\top/S^2$ es semidefinida positiva sobre los racionales; para un factor no singular los pivotes de $LDL^\top$ son $L_{ii}^2/S^2$. Si un marcado adicional tiene varias preimágenes, se toma el mayor coeficiente sobre cada tipo común. Cuando todos esos techos son estrictamente negativos, su esperanza es negativa en cualquier ley de masa uno. Sin embargo, toda desigualdad y todo bloque de Gram aportan esperanza no negativa en un contraejemplo real. La contradicción cubre la caja entera, con sus caras.
+Se excluyen así 867 de las 4.075 hojas anteriores y se cierran tres regiones de origen completas. La frontera actual contiene 3.208 hojas en 16 regiones de origen. En la mayor, con 797 hojas, una marginal racional factible permite precisar la obstrucción siguiente. En dos posiciones independientes de un corte fijo debe cumplirse $\Pr(XX)=\Pr(X)^2$. La marginal da, en cambio,
+\begin{equation}\label{eq:pairgap}
+ \Pr(XX)-\Pr(X)^2 =
+ \frac{839889847257539029191083}{56250000000004500000000000090}>0 .
+\end{equation}
+La diferencia vale aproximadamente $1.49314\times10^{-5}$. Excluye la realización de esta ley mediante un único corte ponderado fijo. Queda por excluir cualquier otra ley factible en la caja. Una mezcla de cortes puede producir precisamente una diferencia positiva por la varianza de las masas de sus lados.
+
+\subsection{Dos cotas regionales mediante trazas sobre un corte mínimo}
+\label{sec:trace-regions}
+Restringimos el grafo al soporte positivo. Escribimos $D_S(v)=w(N(v)\cap S)$ y $\Delta=\max_v D_V(v)$. Consideremos la región dada por
+\[
+ \begin{gathered}
+ 411/10000<i\le 2/47,\qquad 151/1000<P_0\le 3197/20000,\\
+ i+\tfrac3{20}(P_0-151/1000)>2/47 .
+ \end{gathered}
+\]
+En \emph{cada} corte mínimo, la masa de la orilla menor debe pertenecer a $(3/8,4339/10000)$. Fijemos uno de estos cortes $(X,Y)$, orientado por $x=w(X)\le w(Y)$. Partimos de $R=\{v\in Y:D_X(v)>8x/17\}$. En cada paso retiramos a la vez los vértices cuyo grado en lo que queda de $R$ es a lo sumo $2w(R)/19$, con el umbral inicial fijo. Sean $K$ el conjunto final y $z=w(Y\setminus K)$.
+El grafo inducido por $K$ es bipartito. En efecto, las trazas en $X$ de un ciclo impar de longitud $\ell$ en $R$ suman a lo sumo $x(\ell-1)/2$, pues los vecinos de un vértice de $X$ forman un independiente en el ciclo. Por la definición de $R$ resulta $\ell>17$. Si hubiese en $K$ un ciclo impar mínimo de longitud $\ell\ge19$, sería inducido. Dos vecinos de un vértice exterior en el ciclo han de estar a dos pasos, ya que el arco impar, cerrado por ese vértice, no puede dar un ciclo más corto. Es imposible que tres posiciones disten dos a dos pasos. Cada vértice de $K$ tiene así a lo sumo dos vecinos en el ciclo, y la suma de grados sobre éste sería a la vez menor o igual que $2w(K)$ y estrictamente mayor que $2\ell w(R)/19$.
+\emph{Núcleo conexo.} Supongamos que en algún corte mínimo $K=A\sqcup B$ es conexo y contiene una arista, que $w(A),w(B)\le3/10$, $z\le27/1000$ y que, para todo $v\in K$,
+\[
+ D_K(v)>1/10,\qquad D_X(v)\ge(x-\epsilon)/2,\qquad \epsilon=11/500 .
+\]
+Con la hipótesis $\Delta\le A_0=919/2500$ se obtiene $\beta\le122031/5000000$. Si además $z\le3/1000$, se alcanza $3999/200000<1/50$.
+Una geodésica entre vértices del mismo color tiene longitud a lo sumo seis. De llegar a ocho, las vecindades de sus vértices en las posiciones $0,4,8$ serían disjuntas en la orilla opuesta y sumarían más de $3/10$. En cada paso doble $a,b,a'$, la diferencia $N_X(a')\setminus N_X(a)$ evita las trazas disjuntas de $a,b$ y pesa a lo sumo $\epsilon$. Fijemos una arista $uv$, con $u\in A$, $v\in B$, y escribamos $C=N_X(u)$, $D=N_X(v)$, donde $N_X(t)=N(t)\cap X$. Las aristas de $A\cup D$ van todas de $A$ a $D$. Por unidad de masa de $A$ su coste es a lo sumo $\epsilon$ en $N_K(v)$ y $3\epsilon$ fuera de esa vecindad. Cada una de las secciones $A\cup D$ y $B\cup C$ cuesta por tanto a lo sumo $\epsilon(9/10-2/10)=77/5000$. Queda masa a lo sumo $z+\epsilon$ fuera de ambas. Si la sección mayor pesa más de media unidad, la reducimos por homotecia. En otro caso le falta a lo sumo $(z+\epsilon)/2$, que podemos comprar en proporción a las capacidades restantes. Sumando los grados de la masa adquirida, el sobrecoste queda acotado por $\Delta(z+\epsilon)/2$. Se obtienen así las dos fracciones anunciadas.
+\emph{Dos componentes.} En la rama restante, todo corte mínimo incumple alguna de las condiciones del núcleo conexo. Supongamos que en uno de esos mínimos el núcleo consta exactamente de dos componentes con aristas, $K_j=A_j\sqcup B_j$, y sea $m_j=w(K_j)$, con $m_1\ge m_2$. En cada componente el grado de todo vértice ha de superar estrictamente la mitad de la masa de su orilla opuesta. Pongamos
+\[
+ I=\sum_{j=1}^2 |w(A_j)-w(B_j)|,\qquad
+ \delta=x-2\min_{v\in K}D_X(v).
+\]
+Todas las cantidades se calculan en ese mismo corte. Bajo la hipótesis $\Delta\le A_0$ y el presupuesto indicado a la derecha, se cumple
+\[
+ \beta\le F=\frac{(1-x-z)(x+5\delta)}{16}
+                 +\frac{A_0}{4}(z+I+\delta)\le2443/100000 .
+\]
+Tomemos como $S_1,S_2$ las trazas de los extremos de una arista de $K_1$. Son disjuntas, $0\le\delta<x/17$ y $e=x-w(S_1)-w(S_2)$ pertenece a $[0,\delta]$. Las masas de las trazas difieren a lo sumo en $\delta-e$. Dos vértices de una orilla de $K_1$ comparten vecino por la desigualdad estricta de grados. Aplicando la estimación del paso doble con $\delta$ en lugar de $\epsilon$, emparejar las trazas con los colores opuestos de $K_1$ cuesta en total a lo sumo $\delta m_1$. Elegimos para $K_2$ el más barato de los dos emparejamientos. Sus costes suman a lo sumo $(x+\delta)m_2/2$, pues cada vértice tiene un vecino de traza disjunta y masa al menos $(x-\delta)/2$. El coste medio de las dos secciones disjuntas queda por debajo o al nivel de $\delta m_1/2+(x+\delta)m_2/8$. La masa residual es $r=z+e$ y la diferencia de masas satisface $h\le I+\delta-e$.
+Repartamos por mitades el perfil residual entre las dos secciones. Al sumar los grados del residuo se ve que las aristas incidentes en él elevan el coste medio a lo sumo en $\Delta r/4$. Transferimos después una masa $h/2$, proporcionalmente, del perfil mayor al menor. Los perfiles siguen sumando $w$, ambos tienen ya masa un medio y el coste medio aumenta a lo sumo en $\Delta h/4$. Al sustituir $m_2\le(1-x-z)/2$ y $x-3\delta>0$ resulta la cota $F$. Con las mismas hipótesis estructurales bastan también cualquiera de estos dos presupuestos: $\delta\le11/500$ junto con $z+I\le17/500$, o bien $z+5I/3\le19/500$. Aun sin imponer el tope de grado, cada criterio estructural, con su presupuesto, da $\beta<T$, donde $T=489/20000$. En efecto, de $\beta\ge T$ se deduciría $\Delta\le\alpha<A_0$ por la cota de completación de independientes, que en $A_0$ vale $152779/6250000<T$. Las cotas numéricas anteriores sí emplean el tope de grado explícito. Los cortes que incumplen ambos criterios permanecen en la frontera.
+
+\emph{Las regiones contiguas.} Las desigualdades estrictas de la región anterior proceden de otras estimaciones al mismo umbral $T$. Basta un corte de coste interno a lo sumo $411/10000$ para que $\beta<T$. Si $i>411/10000$, también se obtiene $\beta<T$ cuando algún corte mínimo tiene orilla menor de masa $x\le3/8$ o $x\ge23/50$. Si las masas de las orillas menores de todos los cortes mínimos pertenecen a $(3/8,23/50)$ y al menos una alcanza $4339/10000$, se obtiene el margen más fino $\beta<488999/20000000$. Supongamos ahora que $i>411/10000$ y que la masa menor de \emph{cada} mínimo está estrictamente entre $3/8$ y $4339/10000$. Por la cota publicada de corte máximo, si $P_0\le151/1000$ se obtiene $\beta<48899/2000000$. Para $P_0>151/1000$, los dos apartados de densidad de ese teorema dan $\beta<488899/20000000$ bajo la condición $i+(3/20)(P_0-151/1000)\le2/47$, que incluye la propia frontera oblicua.
+En la región estricta interviene un segundo umbral de traza. Supongamos que en todo mínimo fallan ambos criterios de núcleo y que $\beta\ge T$. Para cada mínimo orientado sean $R'=\{v\in Y:D_X(v)>2x/5\}$, $r=w(R')$, $z'=w(Y\setminus R')$ y $k=1/2-x$. Se cumple $11/24<r\le1-x<5/8$ y el subgrafo en $R'$ carece de triángulos y pentágonos. En efecto, cada vértice de $X$ tiene a lo sumo dos vecinos en un pentágono, mientras que las cinco trazas pesarían en total más de $2x$. Si $r>1/2$, la mitad proporcional en $R'$ obliga a que $E(w|_{R'})\ge4Tr^2$. Para $r\le1/2$, las desigualdades del corte exigen $x<2/5$, $k\le z'<4k/3$ y $E(w|_{Y\setminus R'})>6(z')^2/25$. Esta alternativa se descarta mediante tres estimaciones sucesivas. La primera cubre $P_0\le31/200$. Si $P_0>31/200$, basta que $P_0\le79/500$ o que $z'/k\ge16/15$. En la parte restante, con $P_0>79/500$ y $z'/k<16/15$, una comparación pentagonal para el coste de bipartizar el residuo denso y dos compras compensadas dan la desigualdad estricta. Por tanto, en todo mínimo que subsista se cumple $r>1/2$. Esta conclusión corresponde al nivel de traza $2x/5$. El borrado que define $K$ comienza en $8x/17$.
+
+\subsubsection*{Una ventana de densidad por debajo de \(23/1000\)}
+\label{sec:density-purchases}
+Todo grafo finito ponderado sin triángulos satisface $\beta<23/1000$ si $\rho\le13/50$. Si además el coste interno mínimo $i$ de esa misma ponderación no excede $1/25$, la franja se prolonga hasta $\rho=7/25$. La mejora sobre la cota que se obtiene de un corte grande aprovecha la independencia de las vecindades y el apartado de baja densidad de \cite[Teorema~2]{BCL}.
+Pongamos $T=23/1000$, $V=1243/10000$ y conservemos $P_0=\rho/2$. Si $P_0<4T$ basta la mitad $w/2$. En $4T\le P_0\le V$ se tiene $i\le1/25$. Sean $C=P_0-i$ y $t=1/(2y)$. Al elegir las mitades $t w|_Y$ y $w-t w|_Y$ con probabilidades $1-t/2$ y $t/2$ resulta un coste medio $(tP_0-t^2 C)/2\le P_0^2/(8C)$. En el intervalo considerado crece $P_0^2/[8(P_0-1/25)]$, que en $V$ vale $T-6071/67440000$.
+Para $V\le P_0\le13/100$ tomemos $I=(400/1243)P_0$. Multiplicar los pesos por $b$ y depositar $1-b$ en un vértice aislado multiplica por $b^2$ tanto $P_0$ como $i$. La cota de corte en baja densidad, aplicada con $b^2P_0=V$, da $i\le I$. Si $13/100\le P_0\le7/50$ disponemos por hipótesis de $i\le I=1/25$. Fijemos en ambos casos un corte mínimo y sea $c=P_0-I$. Para un corte equilibrado basta una orilla de coste a lo sumo $i/2\le1/47$. En otro caso sean $x=w(X)<1/2$, $y=1-x$, $h=1/2-x$ y $j=E(w|_Y)$. Algún vértice de $X$ tiene en $Y$ una vecindad de masa al menos $C/x\ge c/x$. Retengamos de ella una porción independiente $A$ de masa $a=c/x$, desdoblando si hace falta un vértice en gemelos independientes. Si alcanza media unidad hemos terminado. Como $c\ge843/10000>xh$, queda $h\le a<1/2$.
+Necesitamos un ahorro en el resto $R=Y\setminus A$, de masa $n=y-a$ y energía $J$. Un bloque sin triángulos de masa $kt$ admite un reparto en $k$ perfiles de masa $t$ con energía interna total a lo sumo $2t^2/5$. Retiremos perfiles independientes de masa $t$ mientras los haya. Si quedan $mt$ unidades, cada vecindad residual pesa menos de $t$ y la energía del resto es a lo sumo $mt^2/2$. La división proporcional da un primer coeficiente $d=1/2$. Disponiendo de un coeficiente $d$, dividimos el resto en $2m$ piezas de masa $t/2$ y reunimos sus parejas según un emparejamiento uniforme. Para $m\ge2$, el coste medio dividido por $t^2$ no excede $[d(2m-2)/4+m/2]/(2m-1)\le1/3+d/6$. Para $m=1$ basta la cota ponderada de Mantel, $1/4$. Los coeficientes iterados tienden a $2/5$ y el mínimo se alcanza por compacidad del politopo de repartos.
+Repartamos $R$ en doce piezas. Para comprar la fracción $p=h/n$ ocupamos $\lfloor12p\rfloor$ piezas completas y la fracción $\{12p\}$ de la siguiente en una permutación uniforme. Cada sitio conserva su ocupación media. La varianza $v=p(1-p)-\{12p\}(1-\{12p\})/12$ es al menos $p(1-p)-1/48$ y la covarianza entre etiquetas distintas vale $-v/11$. Al desarrollar la energía resulta un ahorro mínimo $D=(v/11)(J-n^2/30)_+$ respecto de la compra proporcional, que podemos conservar cuando sea más barata. A la cuota complementaria le corresponde el mismo ahorro.
+Escribamos $s=1/2-a$, $G_0=y+h+h^2/s$ y $B=I/2+hP_0$. Supongamos $\beta\ge T$. Al retirar $h$ de forma proporcional en $A$ o en $R$ desde la orilla completa $Y$ se obtiene $j-h(j-J)/a\ge T$ y $js/n-hJs/n^2\ge T+D$. Los coeficientes $as,n^2$ eliminan $J$ en la combinación de ambas desigualdades. Llenemos ahora $X$ y compremos $h$ en $A$ o en $R$ con probabilidades $a/y,n/y$. El coste medio es a lo sumo $i-j+hC/y+h^2J/(yn)-(n/y)D$. Sustituyendo el techo anterior de $J$ se deduce
+\[
+ j\ge2TG_0+2n^2D/s,\qquad
+ B\ge yi+hC\ge TG_0+j/2+n^2D/s.
+\]
+Si $x\le17/50$, entonces $a\ge843/3400$ y $2TG_0\ge2T[41/50+(4/25)^2/(1/2-843/3400)]>(400/1243)(13/100)\ge I\ge j$. Para los demás valores pongamos $J_0=2(1-a/h)(B-TG_0)+aT/h\le J$. En $37/100\le x\le21/50$ se tiene $h\ge2/25$, $s>1/4$, $n\le63/100$ y $h-n^2/(48s)>0$. Para excluir la caja basta uno de los dos signos estrictos
+\[
+ F=2TG_0-B>0,\qquad
+ F+\frac{2}{11}\left(h-\frac{n^2}{48s}\right)(J_0-n^2/30)>0 .
+\]
+En efecto, si falla el primer signo, el segundo obliga a que sea positiva la diferencia que interviene en $D$. Sean $S=xs$, $N=xn$, $H=(y+h)S+xh^2$. Los numeradores polinómicos son, respectivamente, $A_0=2TH-BS$ y
+\[
+\begin{aligned}
+ U&=x[2(xh-c)(BS-TH)+cTS]-N^2hS/30,\\
+ A_1&=264x^3hS A_0+(48xhS-N^2)U .
+\end{aligned}
+\]
+Para $I=(400/1243)P_0$, dividimos $1000x$ en $340, 370, 392, 401, 420, 500$. En cada rectángulo se conserva el intervalo completo $V\le P_0\le13/100$ y empleamos, por orden, $A_0,A_1,A_1,A_1,A_0$. Todos los coeficientes de Bernstein están acotados inferiormente por $10^{-5},3\cdot10^{-7},10^{-7},10^{-7},6\cdot10^{-6}$ en sus respectivos rectángulos. Para $I=1/25$ usamos $340, 380, 390, 500$ y solo $A_0$; los mínimos son $207/62500000$, $281/750000000$, $237/500000000$. Las ocho cuentas racionales tienen bigrados $(3,2)$ y $(10,5)$. Para repetirlas basta llevar cada rectángulo al cuadrado unidad y sustituir el monomio $u^iv^j$ por su coeficiente de Bernstein $\binom{k}{i}\binom{l}{j}/[\binom{m}{i}\binom{n'}{j}]$ de índice $(k,l)$ y bigrado $(m,n')$. La partición de la unidad da la positividad buscada. En Lean se han comprobado las ocho identidades polinómicas y la construcción de las mitades físicas. Hasta $\rho=13/50$ se usa el teorema de corte en baja densidad de \cite{BCL}. Para $\rho\le7/25$ basta disponer en el grafo dado de un corte de coste interno a lo sumo $1/25$.
+
+\subsection*{Un corte de coste interior a lo sumo tres ochentavos}
+\label{sec:cheap-three-eightieths}
+Si un corte de un grafo finito sin triángulos con pesos reales tiene coste interior a lo sumo $I=3/80$, entonces $\beta<T=23/1000$ para cualquier densidad. Orientemos el corte de modo que $x=w(X)\le1/2$ y pongamos $y=1-x$, $h=1/2-x$, $u=E(w|_X)$, $j=E(w|_Y)$. Denotemos por $C$ su coste de cruce. Si $\beta\ge T$, la mitad proporcional de $Y$ da $4Ty^2\le j\le I$, luego $x>9/25$. Cuando $x=1/2$ basta la orilla más barata. Sean $m=C/x$ y $a$ el peso máximo de una traza $N(b)\cap Y$. Por la cota de independencia, $m\le a\le2/5$. Para $m\le h$, la lotería proporcional del corte da $\beta\le I/(4y)+xh^2/(4y^2)<T$. Hasta $x=3/8$ se usan $h\le7/50$ e $y\ge5/8$; a partir de ese punto se tiene $xh\le3y/40$.
+Queda $a\ge h$. Para una traza de peso máximo, compremos en ella o en su complemento, primero dentro de $Y$ y luego completando $X$. Al promediar cada pareja se elimina el coste de la parte residual, de donde
+\[
+  W(a)=2T\bigl(y+h+h^2/(1/2-a)\bigr)\le\min(j,yI+hxm),
+  \qquad T\bigl(1+h/(1/2-a)\bigr)\le j.
+\]
+Para $9/25\le x\le3/8$, si $a\ge3/10$ resulta $W(a)>I$. Si $a\le3/10$, ya la tangente a $W$ en $3/10$ supera $yI+hxa$. Por tanto $x>3/8$. Borremos las aristas de $X$, completemos el independiente así obtenido y repongamos las aristas en esa misma mitad. Resulta $u\ge u_0=T-xh/2$. Escribamos $e=I+xh/2-T/x$, $d=m-y/2$ y $D=a-y/2$. Las tangentes en $y/2$ tienen pendientes $b=8Th^2/x^2$ y $c=4Th/x^2$. Se obtiene $bD,cD\le e$, $(hx-b)d\ge-ye$ y $u-u_0\le e-bD$. Como $hx>b$ y $d\le D$, necesariamente $e\ge0$. La identidad $2xe=(2/5-x)(x^2-x/10-23/200)$ da $3921/10000\le x\le2/5$ y $e\le(2/5-x)(x-3921/10000)<1/64000$. De aquí se deduce
+\[
+ -1/2500\le d\le D\le7/25000,\qquad
+ u-u_0\le11/500000,\qquad j\ge3449/100000.
+\]
+Elijamos independientemente $b$ en $X$ y $v$ en $Y$ según los pesos normalizados respectivos. Sean $a_b=w(N(b)\cap Y)$, $J_b=E(w|_{Y\setminus N(b)})$ y $g_v=D_X(v)/x$. Al llenar la traza se obtiene $J_b\le (y-a_b)[j-T(1+h/(1/2-a_b))]/h$. El segundo miembro es cóncavo en $a_b$. Por Jensen y las estimaciones anteriores, $\mathbb E J_b\le37y^2/100000$. Si se llena $X$ y se compra fuera de la traza la cuota restante, al promediar en $b$ resulta $\operatorname{Var}(g_v)\le1/1250$.
+Pongamos $S_{bt}=2{\bf1}_{bt\in E}-1$ y $H_{bf}=\mathbb E_t S_{bt}S_{ft}$, donde $f$ se elige con la ley de $b$ y $t$ con la de $v$. Las medias de los sesgos absolutos por filas y columnas son a lo sumo $2/625$ y $57/1000$. Para $r=2j/y^2$ y $q=\mathbb E J_b/j$, la desigualdad de Gram da $\mathbb E H_{bf}^2\ge2r(1-q)(1-2q)_+^2\ge9/25$. Asignemos a $Y$ los signos $S_{bt}$ y a $X$ los signos $-S_{bv}S_{fv}$. Si $z'$ es el desequilibrio absoluto de masas e $i'$ el coste interior, al promediar el cruce se obtiene
+\[
+ \mathbb E z'\le y(2/625)+x(57/1000),\qquad
+ \mathbb E i'\le u+\mathbb E J_b+C/2-\tfrac{xy}4
+             \bigl(9/25-(2/625)(57/1000)\bigr).
+\]
+Cada realización es un corte del grafo original y satisface $2T(1+z')^2\le i'+P_0z'$. Las dos estimaciones en esperanza y $P_0\le I+C$ dan $\mathbb E i'+(P_0-4T)_+\mathbb E z'<2T$, contradicción.
+
+\subsection*{Una clase independiente de masa grande}
+\label{sec:heavy-fibre}
+Sea $a=\alpha(G,w)$. Si todos los vértices de un independiente $Z$ tienen la misma vecindad y su masa conjunta $p$ es al menos $a/2$, entonces $\beta(G,w)\le1/50$. En particular, basta que un solo vértice tenga peso al menos $a/2$.
+La cota de completación de independientes resuelve el caso $a\ge2/5$. Para $a<2/5$, pongamos $h=w(N(Z))$, $C=V\setminus(Z\cup N(Z))$, $A=1-p-h$ y $t=E(w|_C)/A^2$. Como $p,h\le a$, queda $A>0$. La vecindad en $C$ de cada uno de sus vértices forma, junto con $Z$, otro independiente. El promedio de estas restricciones da $2At\le a-p$ y, por tanto, $t\le U=a/(4-6a)$. Llenar $Z$ y comprar uniformemente en $C$ cuesta $t(1/2-p)^2$. Para $a\le7/20$ se obtiene a lo sumo $1183/60800$. Si $a>7/20$ y $t\le3/16$, basta la cota $(3/16)(13/40)^2<1/50$.
+En el caso restante, al promediar las vecindades de $C$ con los pesos normalizados se encuentra un independiente de masa al menos $2t>3/8$. La cota de completación proporciona allí una mitad de coste a lo sumo $c=t/2-2t^2$. Para $h\le p$ se escala esa mitad y se añade $Z$, con coste a lo sumo $c(1-2p)^2\le169/12800$. Para $h>p$, sea $g$ una mitad de $C$ en los pesos originales y sea $\lambda=(h-p)/A$. Se añade $Z$ al perfil $(1-\lambda)g+\lambda w|_C$ con probabilidad $1/(1+\lambda)$, y al perfil $w|_C-(1-\lambda)g$ con la probabilidad restante. En ambos casos la masa es $1/2$. El coste medio es a lo sumo $c(1-2h)^2+(h-p)tA$. Al sustituir $h\le a$ y $p\ge a/2$ se obtiene $B(t)=(1/2-3a/2+5a^2/4)t-2(1-2a)^2t^2$ como cota superior. Aquí $B'(t)\ge1/10-9/100>0$. Escribiendo $z=2/5-a$, basta la identidad
+\[
+  \frac1{50}-B(U)=\frac{(2-5a)\bigl(44/25+z[155(z-14/155)^2+114/155]\bigr)}{50(4-6a)^2}\ge0 .
+\]
+
+\subsection*{Un criterio de grado mínimo}
+\label{sec:vega-degree}
+Si un grafo sin triángulos de orden $n$ tiene grado mínimo al menos $13n/38$, contiene $\lfloor n/2\rfloor$ vértices que inducen a lo sumo $n^2/50$ aristas. Podemos añadir aristas hasta que el grafo sea maximal sin triángulos. El grado mínimo se conserva o aumenta, y cualquier mitad del grafo ampliado sirve en el de partida. Para $n>0$ se supera el umbral $n/3$ de la clasificación de Brandt y Thomassé. Por tanto, el grafo ampliado se obtiene de un grafo de Andrásfai o de Vega sustituyendo cada vértice por una clase independiente no vacía \cite[Teorema~5.1]{VegaWeights}. El teorema sobre grafos que admiten un homomorfismo a un grafo de Andrásfai resuelve el primer caso \cite[Teorema~1.2]{BMRS}.
+Sea $A$ la matriz de adyacencia de un grafo de Vega $\Upsilon_d^{\mu\nu}$ y sea $w_i$ la proporción de vértices de su clase $i$. Existe un vector positivo $\Omega$ con $A\Omega=k\mathbf1$ y $\sum_i\Omega_i=3k-1$, donde $k=9d-6-\mu-\nu$ \cite[Hecho~4.2]{VegaWeights}. La igualdad $\Omega^\top Aw=k$ obliga a que algún grado sea a lo sumo $k/(3k-1)$. Si $d\ge3$, esta cota no excede $19/56<13/38$. En cada una de las cuatro variantes de $d=2$ queda el politopo $w\ge0$, $\sum_iw_i=1$, $Aw\ge c\mathbf1$, con $c=13/38$. Escribamos $s=k-(3k-1)c>0$. Antes de cortar por $w\ge0$, los vértices del símplex son
+\[
+ U_j=(c/k)\Omega+(s/\Omega_j)A^{-1}e_j .
+\]
+En efecto, las coordenadas baricéntricas son $\Omega_j((Aw)_j-c)/s$. Las cuatro matrices son invertibles y a lo sumo dos condiciones $w_i\ge0$ cortan el símplex. En un vértice de la intersección quedan, pues, a lo sumo tres coordenadas baricéntricas positivas. Al resolver las ecuaciones de los cortes activos en cada soporte se obtienen $11,13,32,32$ vértices para $(\mu,\nu)=(1,1),(0,0),(1,0),(0,1)$, respectivamente.
+La tabla anexa \texttt{vega-degree.json} asigna a cada vértice $W_i$ una mitad física $f_i$. Para la forma polar $B(f,g)=f^\top Ag/2$, el mayor valor de $B(f_i,f_j)$ es $3/152$ en el grafo de once sitios y $27/1444$ en los otros tres. El verificador racional adjunto reconstruye los vértices, comprueba la capacidad y la masa de cada perfil y calcula los $2{.}338$ valores polares. Lean verifica por separado las tablas, la cobertura de los cuatro politopos y el paso a un conjunto de vértices del grafo original. Las entradas externas son la clasificación de los grafos maximales, los vectores regularizadores y el teorema sobre mitades dispersas para los grafos homomorfos a un grafo de Andrásfai. Si $w=\sum_i\theta_i W_i$, la mitad $\sum_i\theta_i f_i$ tiene coste $\sum_{i,j}\theta_i\theta_jB(f_i,f_j)<1/50$. Distribuyámosla entre los vértices de cada clase. Cuando $n$ es impar se retira media unidad de masa. Una vez entera la cuota, los traslados sucesivos entre sitios fraccionarios producen un conjunto de vértices sin aumentar el coste.
+
+El mismo argumento alcanzaría el umbral estricto $n/3$ si cada grafo de Vega fijado admitiera una mitad dispersa para todo peso que dé grado al menos $1/3$ en cada fila. La condición se impone incluso en los vértices de peso cero de la variante elegida. Para $d=2$, una rama utiliza la cota de Razborov para independencia grande \cite[Corolario~3.7]{Razborov}. En la rama restante hemos comprobado $2{.}356$ igualdades de coeficientes distribuidas en $29$ sectores. Para deducir la afirmación más fuerte queda por identificar cada columna de energía con una mitad admisible en la totalidad de su sector, incluidas las fronteras en los grafos de doce sitios, y revisar las compras analíticas para $d\ge3$.
+
+\subsection{Cortes en el residuo de traza alta}
+\label{sec:residual-recuts}
+Seguimos en la región estricta y suponemos que en cada mínimo fallan los dos criterios de núcleo. En un mínimo fijo escribimos $R=R'$, $L=Y\setminus R$, $r=w(R)$ y $s=r-1/2$. En lo que sigue exigimos $\alpha<919/2500$, $1/2<r\le1-x<5/8$, ausencia de pentágonos en $R$ y $E(w|_R)\ge4Tr^2$. Las pruebas se aplican sucesivamente. Después de cada una sólo quedan los grafos en los que falla para todos los mínimos de este tipo. Cada prueba se evalúa en un único mínimo y, cuando se especifique, en una misma partición del residuo.
+Al cortar $R$ por la vecindad de un vértice de $X$ elegido con probabilidad $w_v/x$, el coste interno esperado es
+\[
+ e r^2=\sum_{uv\in E(R)}w_uw_v\,\frac{x-D_X(u)-D_X(v)}x .
+\]
+Una arista permanece en una orilla si y sólo si ninguno de sus extremos es vecino del vértice elegido. Existe, pues, una partición $A\mid B$ con peso omitido $J=E(w|_A)+E(w|_B)\le er^2$. Sea $H=G[A,B]$. Su expansión $\eta$ es el mínimo, para cortes no triviales de su soporte positivo, del peso que atraviesa el corte dividido por la menor de las masas. Para la expansión local se toma el mismo cociente en el bloque inducido; el ínfimo vacío vale infinito.
+Supongamos primero $e\le1/100$. Se pueden conservar las orillas si $\eta\ge r/10$. La otra posibilidad es dividir $H$ en dos bloques de masa al menos $r/3$, frontera $\kappa\le r^2/500$ y expansión local al menos $r/9$. Se etiquetan las orillas de cada bloque. Para cada vértice de $X$ se predice como conjunto de no vecinos la orilla cuya discrepancia en masa sea menor, con libertad en los empates. Las etiquetas han de permitir que los signos discrepen en una masa a lo sumo $x/64$. Reunimos las orillas con igual etiqueta. En cualquiera de los dos casos, si $a,b$ son las masas finales y $C_A,C_B$ sus cruces con $X$, exigimos
+\[
+ |a-b|\le r/24,\qquad |C_B-C_A-(b-a)(r+x)/2|\le xr/24 .
+\]
+Dos mitades físicas complementarias dan entonces $\beta<T$. Otra exclusión aprovecha un defecto grande: $e\ge7/500$ si $x\le2/5$, o bien $e\ge13/1000$ si $x\ge2/5$. En esta estimación de compra se utiliza una cuota centrada de masa $q$ sobre capacidad de masa $m$, con energía esperada a lo sumo $q^3/(3m)$ en el intervalo de cuotas de la prueba.
+Volvamos a partir $R$ con $J\le er^2$ y llamemos $a$ a la masa menor. Las condiciones siguientes bastan también para obtener $\beta<T$. Cada par de la última columna da dos cotas inferiores simultáneas sobre $(a/r,\eta/r)$; basta uno cualquiera de los pares o la cota superior sobre $a$. Escribimos $a_0=\max(13r/50+s/16,6r/25+s/4)$.
+\[
+\begin{array}{c|c|c}
+ &a & (a/r,\eta/r)\\ \hline
+x<2/5 & \le a_0 & (9/20,1/10),(21/50,1/9),(2/5,1/8)\\
+x\ge2/5 & \le6r/25+s/4 &(21/50,1/10),(2/5,1/9),(7/20,1/8)
+\end{array}
+\]
+Para las pruebas siguientes, denotemos por $r_i/2\pm\theta_i$ las masas de las orillas etiquetadas de un bloque de masa $r_i$. Sean $\Theta=\sum_i|\theta_i|$ y $h_i(v)\in\{-1,1\}$ un signo modal. Las medias $b_i=\mathbb E h_i$ y $b_{12}=\mathbb E h_1h_2$ se toman respecto de la masa normalizada de $X$. Con un solo bloque basta $e\le1/175$ y que el error total de predicción, ponderado por $w_v$, sea a lo sumo $11xr/175$. Para dos bloques de expansión local al menos $r/9$ tomamos la fila correspondiente de parámetros $(e_0,k_0,\vartheta,h,M)$:
+\[
+\begin{array}{c|ccccc}
+ x<2/5 &1/400&1/2000&1/1000&7/25&1/100\\
+ x\ge2/5 &1/350&1/1000&1/500&8/25&1/50
+\end{array}
+\]
+Se pide $(e,\kappa/r^2,\Theta/r)\le(e_0,k_0,\vartheta)$ coordenada a coordenada y, además, o bien $|b_{12}|\ge h$, o bien $|b_{12}|\le h$ y $\max_i|b_i|\le M$. Como alternativa, basta que $((J+\kappa)/r^2,9e+(1-|b_{12}|)/4+\Theta/r)$ esté dominado por $(3/250,9/50)$, $(7/500,17/100)$ o $(1/200,1/5)$. Basta asimismo un bloque dominante con $|\theta_i|\le r/100$ y expansión local al menos $r/9$ cuando las cotas superiores de $(e,\kappa/r^2)$ y la inferior de $r_i/r$ proceden de una sola terna entre $(1/350,1/1000,2/3)$, $(1/200,1/500,3/4)$ y $(1/100,1/500,17/20)$. Cada prueba da $\beta<T$.
+La construcción con medianas admite cualesquiera signos modales si $e\le1/350$, $r\ge1/2+14e$, ambos bloques pesan al menos $2r/5$ y tienen expansión local al menos $r/9$, $\kappa\le r^2/1000$ y $\Theta\le r/100$. Una prueba directa mediante expansión prescinde del equilibrio de masas: basta $\eta\ge r/7$ para $x<2/5$, o $\eta\ge r/9$ para $x\ge2/5$. En ambas pruebas se emplea $J\le er^2$. Por último, la estimación de cuota centrada descarta $e\ge\gamma$, donde
+\[
+\gamma=
+\begin{cases}
+3/250-(2/25)(3/5-r),&x\ge2/5,\\
+1/175,&x<2/5,\ r\le13/25,\\
+3/250,&x<2/5,\ r>13/25 .
+\end{cases}
+\]
+Estas pruebas se refieren a los cortes que admiten los testigos indicados. Los dieciséis orígenes que subsisten cuentan cajas de la subdivisión racional.
+
+\section{Reducciones estructurales y álgebras de banderas de orden ocho}
+\label{sec:flags}
+A la escala $1/50$ la cuestión estructural es qué propiedades pueden darse a la vez en un mismo corte marcado de un contraejemplo estricto. Sea $\alpha$ la masa máxima de un independiente. La completación obliga a $\alpha<2/5$ y, al ser independiente cada vecindad, $D_v\le\alpha$. Las desigualdades del corte exigen $i>\max(3/100,P_0/6)$ y $C<\min(1/6,5P_0/6)$. Al elegir un soporte mínimo se obtiene además $D_v\ge2/25+(23/25)u+\gamma/u$ para un vértice de masa $u$, donde $\beta=1/50+\gamma$. Basta eliminar el vértice y masa $u$ de sus vecinos, comprar una mitad del soporte menor y reponer entero el vértice eliminado: se paga a lo sumo $(1-2u)^2/50+u(D_v-u)$. Si $D_v\le u$, se retira la vecindad completa y se ajusta la masa restante a $1-2u$; al reponer el vértice no hay coste de cruce.
+
+Sean $p=A(w|_X)$ y $a'=A(w|_Y)$. Un momento que permite organizar las restricciones del corte, junto con su escala de referencia, es
+\[
+ h=6\left(yC-\sum_{v\in X}w_v(a'_v)^2-\sum_{v\in Y}w_vp_va'_v\right),
+ \qquad K=390625/4272489 .
+\]
+En la reducción marcada, los intercambios del corte y el presupuesto de $X$ imponen $h>273/5875>K/2$. Para $K/2<h\le K$ se muestrean independientemente dos triples del mismo grafo, de manera que su momento producto vale $h^2$. La positividad, aplicada en once bandas de $x$ a cada lado de $\rho=0.2486$, excluye ese intervalo. Las dos celdas superiores, $K<h\le3K/2$ y $3K/2<h<2K$, conservan partes abiertas, aun con la envolvente más precisa $h<17/100$. La varianza de grados y las masas y costes cruzados de vecindades independientes delimitan más los posibles núcleos. Cada exclusión obtenida a un umbral intermedio conserva su propio umbral.
+
+La relajación sin colores usa como variables las densidades de los 410 grafos no etiquetados sin triángulos de orden ocho. La no negatividad, las identidades de consistencia, los momentos de banderas semidefinidos positivos y las desigualdades localizadoras ensayadas dan 1.058 filas de restricciones. En el bloque con cuatro vértices etiquetados un cambio exacto a coordenadas de simetría diagonaliza la componente estudiada sin pérdida. Las desigualdades cuadráticas asimétricas y las localizaciones por varianza del grado y densidad de cuadriláteros mejoran varias celdas de borde. En el interior de la ventana del teorema de cortes persisten valores numéricos en $[0.02900,0.02937]$. En densidades $[0.3660,0.3710]$ se obtiene por primera vez entre las pruebas realizadas una banda $[0.02384,0.02394]$ inferior a $3/125$ sin la desigualdad externa de corte. Son diagnósticos de Clarabel con tolerancia $10^{-7}$. Los extremos proceden de una relajación numérica; carecen de un certificado racional para el óptimo físico.
+
+
+En órdenes pequeños importa qué cantidad se optimiza. Para $\rho=0.3197$, la relajación sin colores de siete vértices, con grado a lo sumo $919/2500$, dio $0.045801$ como estimación del coste interior del corte mínimo. En seis vértices, con dos colores intercambiables y las restricciones sobre la masa de las orillas y los grados, se obtuvo $0.046261$. Al distinguir las dos orillas quedan 1031 tipos de seis vértices. Incluso con cuatro familias de compras físicas y subdivisiones en la masa de la orilla menor se obtuvieron soluciones numéricas en el umbral estudiado. Al usar el polinomio cuártico exacto de la compra proporcional en $x=0.4339$ quedó una holgura de unos $3\cdot10^{-7}$; el propio optimizador señaló precisión insuficiente. La coloración del residuo con prohibición de pentágonos inducidos deja 1025 tipos y dio holguras positivas en las dos bandas de masa del residuo. En todos estos ensayos el objetivo proviene del corte.
+
+Otra posibilidad es marcar una mitad física óptima. En seis vértices los mayores valores numéricos de su energía rondaban $0.03058$. Al incorporar las compras simétricas sobre dos vecindades se obtuvo $0.030496$ en $[0.325,0.350]$. Con compras asimétricas, el valor en siete vértices todavía rondaba $0.03097$ en esa banda. En ocho vértices bajó a $[0.02806,0.02828]$ al introducir el bloque invariante con cuatro etiquetas y las compras no proporcionales. Al restablecer las demás componentes de simetría se conservaron las cifras publicadas con cinco decimales.
+
+Uno de los refuerzos admite una prueba física para cualquier unión $U$ de vecindades marcadas y, más generalmente, para cualquier subperfil $u$ de $w$. Sean $v=w-u$, $m=\sum_i u_i$ y $C(u,v)=u^\top A v$. Para las ocho ternas racionales $(z,K,D)$ de \texttt{anc/mass-coefficients.json} se tiene
+\[
+ 4m^2\beta\le E(u)+K(m-z)^2 C(u,v)+D(m-z)^2E(v).
+\]
+Si $m\ge1/2$, basta tomar $u/(2m)$. Para $m<1/2$ compramos $u+tv$ con $t=(1/2-m)/(1-m)$. Las comparaciones $4m^2t\le K(m-z)^2$ y $4m^2t^2\le D(m-z)^2$ se obtienen quitando denominadores y desarrollando en las dos coordenadas baricéntricas de cada subintervalo racional. Lean comprueba sus coeficientes y la construcción de la mitad para todo $m$ real, incluidos los extremos. Estas desigualdades dieron numéricamente $[0.02434,0.02456]$ en la banda $[0.360,0.371]$. Al subdividir además por la densidad del camino de tres vértices, la parte de varianza alta de $[0.300,0.3197]$ cayó a $[0.02488,0.02525]$. El máximo quedó en la parte de varianza baja.
+
+\section{Reparación del recorte impar, conjuntos de nivel y coárea}
+\label{sec:spectral}
+En $L^2(w)$ consideramos $Q=\diag(D)+A\diag(w)$. Denotamos por $q$ su menor autovalor y por
+\begin{equation}\label{eq:q}Q[z]=\langle z,Qz\rangle_w=\sum_{ij\in E}w_iw_j(z_i+z_j)^2\end{equation}
+su forma cuadrática. Para pesos racionales, el operador sin signo normalizado del grafo soplado actúa como $Q$ en las funciones constantes por clase y como multiplicación por $D_v$ en los contrastes internos de la clase $v$. Al ensayar un vector coordenado resulta $q\le D_v$, luego coinciden los menores autovalores. La continuidad de la matriz simétrica $\diag(D)+\diag(\sqrt w)A\diag(\sqrt w)$ extiende el resultado a pesos reales. El teorema publicado de \cite{BCLNV} da así $q\le15/94$; con el preprint \cite{CCZ} se obtiene $q\le7/50$. Ninguna de estas dos entradas se deduce de los planos de corte racionales.
+\begin{lemma}\label{l:repair}
+Para $|u_v|\le1$ sean $m=|\sum w_vu_v|$ y $V_u=\sum_v w_vD_v(1-u_v^2)$. Se cumple
+\begin{equation}\label{eq:repair}8(1+m)^2\beta\le Q[u]+V_u+2\rho m.\end{equation}
+\end{lemma}
+\begin{proof}
+Cambiando el signo de $u$ podemos hacer que su media sea $m$. Entonces $g=(u-m)/(1+m)$ está centrado y toma valores en la caja unidad. Las distribuciones $f^+=w(1+g)/2$ y $f^-=w-f^+$ son mitades físicas. Con $B_0=Q[u]+V_u+2\rho m$ y $b_0=\langle D,u\rangle_w-\rho m$, el desarrollo arista a arista da
+\[
+ 8(1+m)^2 E(f^+)=B_0+2b_0,\qquad
+ 8(1+m)^2 E(f^-)=B_0-(2+4m)b_0 .
+\]
+Cualquiera que sea el signo de $b_0$, uno de los dos miembros derechos es a lo sumo $B_0$.
+\end{proof}
+\begin{proof}[Demostración del teorema~\ref{t:clip}]
+Si $\phi$ es impar y de Lipschitz uno, la contracción aplicada a $tz_i,-tz_j$ en \eqref{eq:q} da $Q[\phi(tz)]\le t^2Q[z]$. Elijamos $t=1$, el recorte ordinario y un modo mínimo de norma uno. En \eqref{eq:repair} pongamos $A_0=c+1/50$, $B_1=2(3197/10000)$, siendo $c$ la cota elegida para $q$. En $0\le m\le1/20$ el signo de la derivada de $(A_0+B_1m)/(1+m)^2$ es el de $B_1(1-m)-2A_0$, positivo en ambos casos. El extremo $1/20$ da, respectivamente, $20291/846000$ y $2133/98000$, ambas estrictamente menores que $3/125$.
+\end{proof}
+\begin{proof}[Demostración del teorema~\ref{t:shore}]
+Compramos $kw|_B$ en la orilla $B$ y nada en $S\setminus B$. Se obtienen así $s/2$ unidades. Si $s<1$, multiplicamos por $1-s$ una mitad del residual normalizado; aporta la masa $(1-s)/2$ que falta y cuesta a lo sumo $(1-s)^2T_R$. El coste dentro de $B$ es $k^2e(B)$ y las aristas cruzadas cuestan a lo sumo $k\,c(B,R)$ al estar cada coordenada residual limitada por su capacidad. En el caso $s=1$ basta la compra en $B$.
+\end{proof}
+\begin{cor}\label{c:two}
+Para $T_R=49/2000$, si $s\ge1/5$ y $e(B)+c(B,R)\le27/6250$, se obtiene $\beta\le1/50$. Si $s\ge1/10$ y $e(B)+c(B,R)\le1/250$, resulta $\beta\le4769/200000<3/125$.
+\end{cor}
+\begin{proof}
+Basta usar $k\le1$ y acotar $(1-s)^2$ por $16/25$ y $81/100$, respectivamente. El residual normalizado sigue libre de triángulos y admite la aplicación del teorema~\ref{t:forest}.
+\end{proof}
+\begin{prop}\label{p:coarea}
+Para $S_t=\{v:z_v^2\ge t\}$ sea $J_t$ el peso de las aristas internas de igual signo más el de todas las que salen de $S_t$. Entonces
+\begin{equation}\label{eq:coarea}
+ \int_0^\infty J_t\,dt\le\sqrt{Q[z]\sum_{ij\in E} w_iw_j(|z_i|+|z_j|)^2}.
+\end{equation}
+\end{prop}
+\begin{proof}
+Si los módulos de los extremos son $a\le b$, la arista permanece en la frontera durante $b^2-a^2$. Cuando los signos coinciden se añaden $a^2$, para un total $b^2\le(a+b)^2$; con signos opuestos el coste es $(b-a)(b+a)$. En ambos casos la integral por arista está acotada por $|z_i+z_j|(|z_i|+|z_j|)$. Sumando y aplicando Cauchy--Schwarz se obtiene la tesis.
+\end{proof}
+La orilla de signo más pesada tiene masa al menos $w(S_t)/2$. La fórmula~\eqref{eq:coarea}, emparentada con el barrido dual de Cheeger \cite{Trevisan}, controla su pago de aristas; la recombinación cobra además por la masa que queda fuera. En 42 controles fijos de la franja crítica, la mejor de las dos cotas racionales certifica $41/42$ casos por debajo de $3/125$ y $31/42$ a lo sumo $1/50$. En el control restante, MTF18/175208, los dos procedimientos dan aproximadamente $0.02902$ y exactamente $3/98$, mientras que la enumeración da $\beta=5/324$. La holgura procede aquí del criterio de certificación incluso con una mitad física barata conocida.
+
+En la figura~\ref{fig:spectral_window} se aprecia la distancia entre el criterio suficiente y la información disponible sobre el óptimo.
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/fig3_spectral_window.pdf}\caption{Energías de la mitad y costes certificados en la franja fija. La perturbación separada ilustra la pérdida del criterio reparado.
+}\label{fig:spectral_window}\end{figure}
+
+
+\subsection{Elección de orientación en el residual}
+\label{sec:half-cross}
+En el teorema~\ref{t:shore} el término cruzado cobra cada coordenada residual a capacidad completa. Pero la mitad residual $r$, de capacidades $c=w|_R$, puede sustituirse por $c-r$ sin cambiar la orilla $B$. Sea $D^R=A_Rc$ y tomemos una mediana $d_0$ de sus coordenadas con los pesos residuales. La diferencia de energías $E_R(r)-E_R(c-r)=(D^R)^\top(r-c/2)$ tiene módulo a lo sumo $L_R=\frac12\sum_{v\in R}c_v|D^R_v-d_0|$. Los dos pagos cruzados suman $k\,c(B,R)$. Por tanto,
+\begin{equation}\label{eq:halfcross}
+ \beta\le k^2e(B)+(1-s)^2T_R+\tfrac12L_R+\tfrac12 k\,c(B,R).
+\end{equation}
+Se elige $r$ que alcance la cota residual y se promedian las dos energías totales. El promedio dentro del residual es a lo sumo $E_R(r)+L_R/2$, y una de las mitades cuesta a lo sumo la media. La regularidad del residual permite tomar $L_R=0$, pero no es necesaria para el argumento.
+El control uniforme MTF18/175208 tiene 18 vértices, 48 aristas, $\rho=8/27$ y mínimo físico $5/324$. Para entender la pérdida del método unimodal conviene multiplicar el operador sin signo por 18. El menor autovalor es la primera raíz de $x^4-26x^3+232x^2-812x+832$, aislada en $(1.71183757,1.71183758)$. En las cuatro clases de la partición equitativa la matriz cociente es
+\[
+ \begin{pmatrix}8&1&1&0\\2&8&2&0\\2&2&6&2\\0&0&4&4\end{pmatrix}.
+\]
+Las clases, ordenadas por módulo creciente, tienen tamaños $8,4,4,2$. En una de las orientaciones sólo la tercera tiene signo positivo. Al saturar el modo completo la media tiene módulo $5/9$. Entre saturaciones el campo recortado depende afínmente de la escala y el coste de reparación es un cociente de una cuadrática por el cuadrado de una función afín. Basta ensayar los extremos, los cambios de signo de la media y el único punto estacionario posible en cada tramo. Aislando racionalmente la raíz y efectuando esas comparaciones se obtiene el mínimo $0.0290205875\ldots$; el antiguo coste por niveles tiene mínimo $3/98$. Ambos superan $3/125$. En el nivel de diez sitios, $k=5/6$, $e(B)=1/81$, $c(B,R)=2/81$, y los ocho sitios residuales forman un grafo regular. La fórmula~\eqref{eq:halfcross} da $8639/364500<3/125$. Junto con los demás testigos quedan certificados $42/42$ controles fijos de la franja crítica.
+\begin{prop}\label{p:perturb}
+Aun con \eqref{eq:halfcross}, el menor de los dos presupuestos unimodales puede exceder $49/2000$ en la franja crítica. En el mismo ejemplo una cuota residual libre certifica una mitad por debajo de $1/50$.
+\end{prop}
+\begin{proof}
+En el grafo precedente damos a los sitios capacidades enteras proporcionales a
+\[
+(34,32,31,30,32,32,32,32,32,32,32,33,31,32,34,29,32,32).
+\]
+La densidad resultante es $1191/4018$ y los grados están entre $64/287$ y $193/574$. Un separador racional de inercia aísla el modo mínimo; una cota del residuo encierra sus coordenadas. Entre las escalas cero y ocho bastan 24 hojas de intervalos para acotar la expresión racional del recorte. A partir de ocho todas las coordenadas están saturadas. Los gemelos 16 y 17, numerados desde cero, tienen coordenadas iguales por simplicidad del autoespacio. Los restantes módulos están separados. Al recorrer 17 niveles y sus 18 orillas admisibles, el menor presupuesto reparado es $4306971/164738000$. La igualdad se da en $S=\{5,6,16,17\}$, $B=\{16,17\}$, $L_R=3385/329476$, y el recorte a escala arbitraria tampoco baja de ese valor. Con el antiguo pago de frontera el mínimo es $4484721/164738000$. En cambio, al llenar los gemelos y comprar cuota $1/2-w(B)$ en el complemento, se obtiene una mitad factible de energía $1224/82369$. La obstrucción afecta a la elección de cuota, incluso fijada la topología.
+\end{proof}
+\subsection{Franjas de densidad a partir de la bipartización}
+\begin{proof}[Demostración del teorema~\ref{t:cutwindow}]
+Supongamos que en grafos no ponderados de orden suficientemente grande el coste monocromático es a lo sumo $IN^2$, con $I=2/47$. Para capacidades racionales sustituimos cada sitio por su número entero de clones independientes y ampliamos el denominador común hasta alcanzar el orden exigido. Comprimimos un corte mínimo guardando en $a_i$ la masa de una orilla de cada fibra. El coste monocromático vale $E(a)+E(w-a)$ por independencia de las fibras; aquí se permite repartir una fibra. Para pesos reales aproximamos por racionales y extraemos una subsucesión convergente de repartos en $[0,1]^V$. El límite satisface $0\le a\le w$ y tiene coste $u\le I$ por continuidad. Orientemos el reparto de modo que el lado mayor tenga masa $(1+m)/2$. El desarrollo cuadrático de \eqref{eq:cutlottery} sigue siendo válido con este reparto fraccionario.
+Si $\beta\ge T>0$ y $P_0\le B$, entonces $2T(1+m)^2\le u+P_0m\le I+Bm$. Al completar el cuadrado resulta necesaria la desigualdad $(B-4T)^2\ge8T(2T-I)$. Para $(B,T)=(0.256/2,3/125)$ y $(0.266/2,489/20000)$ la sustitución racional da la desigualdad estricta opuesta. En cada caso la construcción proporciona una mitad de coste menor que el umbral. La cota publicada de corte sin restricción de densidad permite que ambos extremos penetren en la franja crítica.
+\end{proof}
+
+\section{Martingalas espectrales y corrección por el complemento}
+\label{sec:mart}
+Partimos de $f_0=w/2$. En las coordenadas libres se elige una dirección tangente no nula $h$ de suma cero. Los extremos de su cuerda admisible son $f+ah,f-bh$. Al tomar probabilidades $b/(a+b),a/(a+b)$ se conserva en esperanza la mitad actual. En cada paso se fija al menos una coordenada y, a más tardar en $|V|-1$ pasos, queda a lo sumo una interior. Expandiendo los productos por aristas y los cuadrados de las coordenadas se obtiene
+\begin{align}
+ \E_k E(f_{k+1})-E(f_k)&=ab\,h^\top Ah/2,\label{eq:mart}\\
+ \sum_{k<\tau}\E(\Delta f_{k,i})^2&=w_i^2/4-\E[f_{\tau,i}(w_i-f_{\tau,i})].\label{eq:var}
+\end{align}
+En \eqref{eq:var} se prolonga la trayectoria detenida por incrementos nulos. Al sumar \eqref{eq:mart} el presupuesto de energía parte de $\rho/8$. Si queda una coordenada fraccionaria, subsiste el término de defecto en \eqref{eq:var}.
+\begin{prop}\label{p:median}
+Sea $Y_f=D^\top(f-w/2)$ y sea $d_0$ una mediana ponderada de los grados. Se tiene $Y_f=E(f)-E(w-f)$ y $\max_f|Y_f|=L=\frac12\sum w_i|D_i-d_0|$. Para $L>0$ la orientación de menor energía cuesta a lo sumo
+\begin{equation}\label{eq:pot}P(f)=E(f)-Y_f/2-Y_f^2/(2L).\end{equation}
+\end{prop}
+\begin{proof}
+El desarrollo de la energía del complemento da la identidad. Restar $d_0$ a todos los precios deja $Y_f$ invariante por la cuota. La cota se sigue de $|f_i-w_i/2|\le w_i/2$; se alcanza llenando los sitios de precio alto y repartiendo los empates en la mediana. El menor coste exacto es $E(f)-Y_f/2-|Y_f|/2$. Basta usar $Y_f^2/L\le|Y_f|$.
+\end{proof}
+Si $L=0$ se toma $P=E$. En otro caso la curvatura en dirección $h$ es $h^\top Ah-(D^\top h)^2/L$. En una cara activa independiente $U$, el mínimo por unidad de $\sum_U h_i^2/w_i$ vale exactamente $-\sum_Uw_i(D_i-\bar D_U)^2/L$, donde $\bar D_U=\sum_Uw_iD_i/w(U)$. Restar $\bar D_U$ en el producto escalar permite aplicar Cauchy--Schwarz; si la varianza es positiva, la dirección $h_i=w_i(D_i-\bar D_U)$ da la igualdad. Se trata de los grados globales: las coordenadas ya fijadas pueden encarecer una cara independiente.
+\begin{prop}\label{p:unoriented}
+En un bipartito completo de lado menor de masa $b$, toda ley de mitades con baricentro $w/2$ tiene energía esperada al menos $b(1/2-b)/2$ antes de elegir la orientación terminal.
+\end{prop}
+\begin{proof}
+Si $X$ es la masa comprada en el lado menor, entonces $\E X=b/2$ y $E(f)=(1/2-b)X+X(b-X)$. El segundo término es no negativo. En $K_2(5/6,1/6)$ la ley de los dos extremos da la igualdad en esperanza, con valor $1/36$.
+\end{proof}
+La localización del modo da otra obstrucción. En $C_5\sqcup K_2$ demos peso $4/25$ a cada vértice del ciclo y $1/10$ a los de la arista. Un modo nulo se anula en el ciclo impar; su recorte deja allí un coste $5(2/25)^2=4/125$. Al tomar media masa de cada componente por separado se alcanza $8/625$. En un perfil de estrella de diez sitios con capacidades enteras $(12,2,1,1,1,1,1,1,1,2)$ se elige un modo nulo apoyado en el sitio aislado, de masa $1/23$. Los demás sitios tienen ocupación común al menos $21/44$ y peso total de aristas $111/529$, de donde sale el coste óptimo del recorte $48951/1024144$. Una continuación con varios modos alcanza cero. En el primer ejemplo, al llenar tres vértices del pentágono y vaciar los otros dos sólo queda cuota $1/50$ en una arista de masa $1/5$. Según qué vértices se hayan llenado, se llevan pagados $16/625$ o $32/625$. El inducido restante y sus precios externos son idénticos: al invocar sólo su mitad normalizada se pierden la cuota y el coste acumulado.
+
+Para el grafo de Clebsch se usan los generadores $1,2,4,8,15$ de $\mathbb F_2^4$ y la suma de los tres caracteres mínimos de índices $7,11,13$. Los niveles absolutos están en razón $3:1$. Si tras el recorte sus módulos valen $a,b$, las seis multiplicidades de aristas dan $1024E=40-4(a^2+3ab)\ge24$. En $a=b=1$ quedan fijos todos los vértices, con coste $3/128$. Un carácter plano del mismo espacio propio da $1/64$. El menor autovalor por sí solo no determina el comportamiento de esa regla.
+
+Para definir $G_1,G_2,G_3$ minimizamos $h^\top Ah$ en el tangente centrado con norma $\sum h_i^2/d_i=1$, usando, por orden, $d_i=w_i$, $f_i(w_i-f_i)$ y $w_i\max(D_i^{U},10^{-10})$, donde $D_i^{U}$ es el grado restringido a los sitios activos. La cuarta regla centra primero un modo mínimo sin signo del subgrafo activo y multiplica después por $w$. En cada paso se toma el hijo de menor energía. En un Grötzsch ponderado las reglas primera, tercera y cuarta dan $5749/287282$; la segunda da $102573094978031/5000000000000000$ en un perfil G180 perturbado. Ambas fracciones superan $1/50$. Se verificaron por intervalos las 44 decisiones de rama, incluidos el primer contacto, el aislamiento espectral y la energía terminal.
+\begin{proof}[Demostración del teorema~\ref{t:policy}]
+Minimicemos la curvatura corregida en la métrica de $w$. La regla $G^*$ elige el hijo con menor $P$ y al final devuelve la orientación más barata. La martingala $M^*$ conserva las probabilidades de la cuerda; escribimos $M_P=\E P(f_\tau)$ y $M_{\min}=\E\min(E(f_\tau),E(w-f_\tau))$. Con capacidades $(261,300,219,300,267,215,56,305,65,202,300)$ sobre el grafo de Grötzsch, el coste codicioso orientado certificado es $25381/1240020$. En un G180 perturbado, las 16.384 hojas del árbol completo dan
+\[
+ M_P\ge M_{\min}\ge806898503/40000000000>1/50.
+\]
+En cada nodo un separador de inercia y el residuo de un vector racional encierran la recta propia mínima. Mediante intervalos se verifican los contactos con la caja o se acotan sus tiempos y la probabilidad de cada salto. En una hoja se toma el mínimo de dos energías racionales y en un nodo interior se elige el extremo adverso del intervalo de probabilidad. El recorrido hacia atrás comprueba 492 direcciones distintas y 16.383 bifurcaciones. La desigualdad se refiere así a la esperanza del árbol entero.
+\end{proof}
+La política híbrida $H_1$ continúa ambas orientaciones en la primera saturación de un recorte centrado y retiene la mitad más barata tras la continuación codiciosa. Dio a lo sumo $1/50$ en 70 controles y en 2.000 propuestas adversariales correspondientes a 1.872 grafos ponderados distintos. Cada mitad factible acredita su propio coste. Este muestreo deja sin determinar el supremo sobre todas las entradas.
+
+
+La prueba de inercia permite acotar directamente el error. En los sitios activos tomamos el producto escalar $\langle x,y\rangle_d=\sum_i x_i y_i/d_i$. Para las tres primeras reglas se impone $\sum_i x_i=0$. El operador correspondiente es $Lx=d\,(Ax-\langle d,Ax\rangle/\sum_i d_i)$, donde el producto exterior al paréntesis se toma por coordenadas y el numerador usa el producto escalar ordinario. Al eliminar la última coordenada, las entradas de la forma cuadrática son $A_{ij}-A_{nj}-A_{in}$ y las de la métrica son $\mathbf1_{i=j}/d_i+1/d_n$. En la cuarta regla, antes de centrar, se tiene $d=w$ y $(Lx)_i=w_i(Ax)_i+D_i^U x_i$. En ambos casos el operador es autoadjunto para la métrica indicada. Sea $\alpha$ un separador cuya eliminación da un único pivote negativo. El mínimo del cociente de Rayleigh en la esfera compacta de masa da un vector propio unitario $e$ por debajo de $\alpha$. En su complemento ortogonal el cociente es al menos $\alpha$, pues un plano negativo cortaría el hiperplano positivo de la forma desplazada. Para un vector de prueba $x$ y un valor $t<\alpha$, sean $y=x-\langle x,e\rangle_d e$ y $F=Lx-tx$. Entonces $(\alpha-t)\|y\|_d^2\le\langle y,F\rangle_d$. Por Cauchy--Schwarz las coordenadas de $y$ tienen valor absoluto a lo sumo $\|F\|_d/(\alpha-t)$ si $0<d_i\le1$. Esta es la ampliación de los intervalos que precede al centrado de la cuarta dirección.
+
+\subsection{Saturación en una componente de masa pequeña}
+La política híbrida parte de un modo mínimo sin signo, le resta su media ponderada y sale del punto medio hasta topar con una restricción de capacidad, en ambos sentidos. La continuación escoge el potencial corregido o la primera regla codiciosa. Denotaremos las dos elecciones por $H_1^*$ y $H_1G_1$. La primera decisión puede quedar confinada a una parte del grafo cuyo peso apenas influye en la energía terminal.
+\begin{prop}\label{p:lobe}
+Cada una de las dos continuaciones tras una saturación, y también sus variantes con dos saturaciones, supera $1/50$ en algún grafo maximal sin triángulos de orden dieciséis.
+\end{prop}
+\begin{proof}
+Añadamos a un núcleo conexo no bipartito una arista disjunta de masa $\varepsilon=1/500$, repartida por igual. Si la forma $\sum_{ij\in E}w_iw_j(u_i+u_j)^2$ se anula, los valores alternan sobre cada arista positiva. El modo nulo se concentra así en la arista añadida y tiene media cero. El primer movimiento satura sus extremos y deja el núcleo en el punto medio. En lo sucesivo sus energías llevan el factor $(1-\varepsilon)^2$. Los dos costes terminales en el núcleo del certificado son $6319894381/310005000000$ y $10493649143/516675000000$, con el factor ya incluido.
+En el mismo núcleo de once vértices consideremos los dos sistemas de pesos proporcionales a los vectores \[\begin{gathered}(261,300,219,300,267,215,56,305,65,202,300),\\ (40,46,35,46,41,33,8,43,10,31,46).\end{gathered}\] Para cada masa $\varepsilon\in\{1/500,1/200,1/100\}$, al dividir por $(1-\varepsilon)^2$ se obtienen los pares de costes $(25381/1240020,42143/2066700)$ y $(2599/143641,5749/287282)$, en el orden $H_1^*,H_1G_1$. El signo de la primera apertura es indiferente. Cuando se mueve por primera vez el núcleo residual, permutar los extremos de la arista aislada transforma una de las elecciones en el complemento de la otra, por lo que empatan en potencial corregido.
+En el ejemplo conexo, un lóbulo ligero enlazado por vértices sombra sustituye a la arista aislada. El grado ponderado mínimo es $3/1625$ y la densidad es aproximadamente $0.34264$. Una inclusión racional de inercia aísla el modo mínimo; más de $0.999999$ de su masa cuadrática se concentra en el lóbulo. La evaluación por intervalos de las dos orientaciones y de sus continuaciones da, respectivamente,
+\[
+  \frac{8983691891}{436590375000},\qquad
+  \frac{1799061348869}{87318075000000}.
+\]
+Una segunda saturación espectral en los sitios activos rebaja ambos costes a $314150335951/17463615000000$ en este ejemplo. En otro grafo maximal del mismo orden se certifican las cuatro combinaciones de signos de las saturaciones sucesivas para cada regla terminal. Los mínimos son
+\[
+  \frac{34467748631}{1660489960000},\qquad
+  \frac{34232677671}{1660489960000}.
+\]
+Al multiplicar en cruz se obtiene en los dos casos una desigualdad estricta por encima de $1/50$, como en el testigo de una saturación. Los certificados finitos fijan las aristas, los pesos racionales, las comparaciones de orientación y las energías terminales. La sección~\ref{sec:lean} precisa qué verifica el intérprete de intervalos.
+\end{proof}
+El ejemplo del lóbulo conexo cae fuera de la franja crítica. En otra exploración, restringida a dicha franja y a grado mínimo al menos $2/25$, las dos políticas quedaron por debajo de $1/50$ en 4.140 propuestas. Sus máximos observados fueron $397491391/22083192482$ y $1776486665/104916392464$. Para otros pesos de la misma franja queda por determinar el comportamiento de estas reglas.
+
+
+Una mitad también puede escogerse a partir de $m$ vértices de referencia, imponiendo la misma proporción de ocupación a los vértices que tienen el mismo patrón de adyacencia a esas referencias. Sea $B_m$ el menor coste al variar las referencias y las proporciones. Una referencia adicional refina la partición, de donde $\beta\le B_{m+1}\le B_m\le B_0=E(w)/4$. Al desdoblar un vértice en gemelos independientes se conservan las masas de las celdas y las sumas de los productos de pesos sobre sus aristas. Por ello se conservan todos los mínimos. Si se toma un representante de cada clase de gemelos, las referencias distinguen todas las clases. Basta entonces promediar dentro de cada una las proporciones de ocupación de un óptimo sin restricciones, ponderándolas por las capacidades. En el grafo de Higman--Sims con pesos uniformes, una, dos, tres y cuatro referencias dan respectivamente $77/3042$, $5/224$, $27/1250$ y $1319/61250$. Incluso el último valor supera $1/50$, mientras que $\beta=7/400$. Para el cálculo con cuatro referencias se fija la primera por transitividad. El subgrupo del estabilizador empleado tiene trece órbitas sobre los pares no ordenados de vértices restantes. Al añadir un cuarto sitio resultan once registros distintos de tamaños de celda y recuentos de aristas con la ordenación elegida.
+
+La aritmética racional basta en este ejemplo. Fijada la masa que se toma en la celda de patrón nulo, todas las demás celdas son independientes. Al transferir masa entre dos celdas no nulas parcialmente ocupadas, la segunda derivada del coste es no positiva. Se puede, pues, llenar o vaciar una de ellas sin encarecer la mitad. Cuando a lo sumo queda una celda no nula parcial, la cuota determina un intervalo y el coste es cuadrático. Con pesos racionales son racionales sus coeficientes, los extremos del intervalo y los puntos estacionarios aislados. La hipótesis sobre los pesos es necesaria. Considérense dos aristas disjuntas $12,34$, con pesos $((1-b)/10,b,9(1-b)/20,9(1-b)/20)$, donde $0<b<1/2$. Respecto del vértice $1$, si se toman $y$ unidades de masa fuera de su vecindad, el coste vale $41y^2/400+y/20$. Como crece en todo el intervalo factible, cada óptimo toma la masa completa $b$ del vértice $2$, que puede ser irracional.
+
+\section{La relajación esférica del laplaciano sin signo}
+\label{sec:sdp}
+Sobre las matrices de Gram semidefinidas positivas de diagonal unidad definimos
+\begin{equation}\label{eq:sdp}
+ \sdp=\min_{X\succeq0,\ X_{ii}=1}\sum_{ij\in E}w_iw_j(1+X_{ij}).
+\end{equation}
+Para vectores unitarios el sumando es la mitad del cuadrado de la norma de su suma. La convención que usa un cuarto reduce todos los valores a la mitad. El Gram de rango uno de un corte cuesta dos veces su peso monocromático y, por tanto, $\sdp\le2i$. Aquí se asigna un vector unitario a cada sitio, mientras que el mínimo escalar de Rayleigh $q$ sólo fija una norma global.
+\begin{prop}\label{p:sdp}
+Se cumple $\beta\ge\max(0,\sdp/4-L/2)$. En los grafos uniformes de Clebsch y de Higman--Sims se alcanza la igualdad, con valores $1/64$ y $7/400$.
+\end{prop}
+\begin{proof}
+Dada una mitad, se completa cada $g_i=2f_i/w_i-1$ a vector unitario $(g_i,\sqrt{1-g_i^2}\,e_i)$ mediante una coordenada ortogonal propia. El Gram resultante cuesta $2(E(f)+E(w-f))$. La diferencia de ambas energías tiene módulo a lo sumo $L$, lo cual prueba el piso. En un grafo uniforme $d$-regular de orden $n$ y menor autovalor de adyacencia $-t$, la positividad de $A+tI$, al tomar su producto traza con $X$, da $\sdp\ge(d-t)/(2n)$. Para $(n,d,t)=(16,5,3),(100,22,8)$ hay cortes equilibrados que alcanzan esa cota. Las dos orientaciones tienen la misma energía puesto que $L=0$.
+\end{proof}
+El censo contiene 1.945 entradas. Dos de ellas representan el mismo grafo de Petersen etiquetado, con pesos enteros constantes 1 y 300. Al normalizar los pesos quedan 1.944 grafos ponderados etiquetados. El máximo exacto de $\sdp$ vale $7/100$ y lo alcanza Higman--Sims. En los demás basta un testigo primal de valor a lo sumo $7/100$. Se usan cortes o factores de Gram racionales completando las normas diagonales mediante coordenadas privadas. Para las comparaciones individuales, los certificados duales restan un Gram racional y absorben en la diagonal las sumas por filas de los valores absolutos del residuo fuera de la diagonal. La dominancia diagonal acredita entonces la positividad. La exactitud del máximo finito no exige conocer exactamente cada óptimo individual.
+\begin{proof}[Demostración del teorema~\ref{t:sphere}]
+Sean $n=2k+1$, $k\ge2$, y los pesos uniformes en $C_n$. En el primer cuadrante tomamos $v_j=(k^2-j^2,2kj)/(k^2+j^2)$ para $0\le j\le k$. Reflejamos estas direcciones en el eje vertical y las recorremos en orden inverso hasta completar la semicircunferencia, contando una sola vez su punto medio. Asignamos signos alternos. La arista de cierre cuesta cero y en las restantes se usa
+\[
+ 1-v_j\cdot v_{j+1}=
+ \frac{2k^2}{(k^2+j^2)(k^2+(j+1)^2)}\le2/k^2 .
+\]
+Resulta $\sdp\le4/(kn^2)$; el valor cero obligaría a alternar vectores antípodas en un ciclo impar. Todo corte deja al menos una arista monocromática y la alternancia da $i=1/n^2$. Una mitad extrema ocupa $k$ sitios enteros y otro por mitad. Su soporte contiene una arista, de coste al menos $1/(2n^2)$; se alcanza ese valor ocupando $k$ sitios alternos y medio sitio adyacente a uno solo de ellos. Los dos cocientes son, pues, al menos $k/4$ y $k/8$.
+
+Para la cota aditiva redondeamos un Gram óptimo mediante un hiperplano aleatorio uniforme, de signos $u_i$. La ley angular de Goemans y Williamson \cite{GW}, aplicada a las aristas cortadas, da $\E i(u)\le(1-\alpha)P_0+\alpha\sdp/2$ con $\alpha=439/500$ como minorante de su razón. Aquí $i(u)$ es el coste monocromático de ese corte concreto. El valor absoluto de la media de los signos es $m$ y
+\[
+ \E m^2=\frac{2}{\pi}\sum_{i,j}w_iw_j\arcsin X_{ij}.
+\]
+La suma incluye la diagonal. Como $Q[u]=4i(u)$ y $V_u=0$, de \eqref{eq:repair} y Cauchy--Schwarz se deduce $2\beta\le(1-\alpha)P_0+\alpha\sdp/2+P_0\sqrt{\E m^2}$. Sustituyendo $P_0\le3197/20000$, $\sdp\le3/50$ y $\sqrt{\E m^2}\le1/100$ queda $237201/10000000<3/125$.
+\end{proof}
+La figura~\ref{fig:sdp_policies} emplea árboles completos en diez controles de orden a lo sumo diez y medias de 128 trayectorias por grafo en los controles de orden mayor.
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/fig4_sdp_policies.pdf}\caption{Comparación sobre los controles (arriba), techos esféricos universales bajo las hipótesis respectivas y obstrucciones certificadas de las políticas híbridas.
+}\label{fig:sdp_policies}\end{figure}
+
+
+\subsection{Del autovalor mínimo sin signo al techo esférico}
+\begin{proof}[Demostración del teorema~\ref{t:transfer}]
+Supongamos positivos los pesos. La compacidad del eliptopo da una matriz de Gram minimizante $X$. Fijemos un vector real $z$ y añadamos una coordenada a los vectores unitarios. Para $s\in\mathbb R$ tomemos los factores
+\[
+ a_i=\frac{1-s^2z_i^2}{1+s^2z_i^2},\qquad b_i=\frac{2sz_i}{1+s^2z_i^2},
+ \qquad X(s)=\diag(a)X\diag(a)+bb^\top .
+\]
+La identidad $a_i^2+b_i^2=1$ mantiene la curva en el eliptopo a ambos lados de cero. Pongamos $d_i=-\sum_j A_{ij}w_jX_{ij}/w_i$. Al sustituir $a_i=1-2s^2z_i^2+O(s^4)$ y $b_i=2sz_i+O(s^3)$ en el coste de las aristas, el coeficiente de $2s^2$ es $(wz)^\top(A+\diag d)(wz)$, con producto coordenada a coordenada. La minimalidad lo hace no negativo y la positividad de los pesos permite recorrer todo el espacio. Para $H=A-\diag d$ se obtiene
+\begin{equation}\label{eq:spheredual}
+ A+\diag d\succeq0,\qquad 2\sdp(G,w)=w^\top H w.
+\end{equation}
+Maximicemos $v^\top H v$ en el símplex cerrado y llamemos $\lambda$ al valor en un máximo $v$. Las variaciones entre dos coordenadas positivas igualan los valores de $(Hv)_i$ en el soporte. Su promedio ponderado es $\lambda$. Falta trasladar a este soporte la hipótesis espectral ordinaria.
+Para $v$ racional desdoblemos $i$ en $Nv_i$ gemelos independientes. Todo campo en los clones se descompone en medias de fibra y fluctuaciones de media cero. Ambos espacios son ortogonales para la norma de conteo normalizada y para la forma sin signo. En el primero, el cociente de Rayleigh dividido por $N$ es el de
+\[
+ Q_v[z]=\sum_{ij\in E}v_i v_j(z_i+z_j)^2,\qquad \|z\|_v^2=\sum v_i z_i^2.
+\]
+En las fluctuaciones de una fibra el autovalor normalizado vale $(Av)_i$. Si de ahí procede el autovalor pequeño, el campo apoyado sólo en el sitio original tiene el mismo cociente. Existe por tanto un $z$ unitario en el soporte con $Q_v[z]\le c$. Aproximemos los pesos reales por racionales de la misma cara. Al multiplicar cada coordenada por $\sqrt{v_i}$ obtenemos sobre la esfera ordinaria una matriz de diagonal $(Av)_i$ y entradas exteriores $A_{ij}\sqrt{v_i v_j}$. Su autovalor mínimo es continuo. La conclusión vale en toda cara, incluso de un solo sitio.
+En el peso maximizante vale $(Av)_i=\lambda+d_iv_i$ en los sitios activos. Al desarrollar la forma hallamos
+\[
+ c\ \ge Q_v[z]=\lambda+(vz)^\top(A+\diag d)(vz)\ \ge\lambda\ \ge w^\top H w.
+\]
+La ecuación \eqref{eq:spheredual} explica el factor dos. Se pueden suprimir los sitios de peso nulo, pues cualquier Gram sobre el soporte se extiende mediante vectores unitarios ortogonales. En el teorema publicado de \cite{BCLNV} se toma $c=15/94$; en la prepublicación \cite{CCZ}, $c=7/50$. Por transitividad, el proyector sobre el autoespacio mínimo de Higman--Sims tiene diagonal constante. Su normalización alcanza la cota inferior regular $(22-8)/(2\cdot100)=7/100$.
+\end{proof}
+\subsection{El coste de imponer centroide nulo}
+Sea $q_{\rm bal}$ el mismo mínimo bajo la condición $Xw=0$, cuando existe. En la estrella uniforme $K_{1,5}$ los cinco vectores de las hojas deben sumar el opuesto del vector central. El producto escalar con éste da $q_{\rm bal}=(5-1)/36=1/9$. Bastan una hoja opuesta al centro y dos pares antipodales para realizar la configuración. Sin centrado el coste es cero. En la perturbación anterior la media de la coordenada añadida vale $\sum_i w_i b_i$ y puede ser distinta de cero para $z$ de media nula; bastan los pesos iguales y $(1,1,-2)$. Además el símplex auxiliar tiene caras de un solo sitio, sin campos unitarios centrados.
+\begin{prop}\label{p:bipcenter}
+En un grafo bipartito con $2/25\le D_v\le\Delta=919/2500$ en el soporte positivo existe un Gram centrado de rango a lo sumo tres y coste a lo sumo $\Delta^2/2=844561/12500000$.
+\end{prop}
+\begin{proof}
+Sean $a\le b$ las masas de las orillas. Asignemos a la menor el sentido axial negativo. Todo átomo pesa a lo sumo $\Delta$ porque tiene algún vecino. Si ningún átomo de la orilla mayor supera $b/2$, sus longitudes permiten cerrar un polígono transversal. En efecto, los módulos de las resultantes de longitudes $h_j$ llenan el intervalo $[\max(0,2\max h_j-\sum h_j),\sum h_j]$, por inducción, desigualdad triangular y rotación continua. Demos a los vértices de esta orilla proyección axial $a/b$ y usemos el polígono en las otras dos coordenadas. El coste es a lo sumo $a\Delta(1-a/b)$. Como $a=1-b$, se tiene $a(1-a/b)=3-2b-1/b\le3-2\sqrt2<\Delta/2$.
+En el otro caso sea $h>b/2$ el átomo pesado y $r=b-h$. Se tiene $r>0$ porque $b\ge1/2>\Delta$, y $|h-r|\le a\le b$ por ser $h<1/2$. Dos direcciones unitarias para el átomo pesado y el resto pueden dar resultante axial $a$. Sus proyecciones satisfacen $U\ge X$, $hU+rX=a$ y $X=(a^2+r^2-h^2)/(2ar)$. Una vecindad que omita el átomo pesado cuesta a lo sumo $r(1-X)$ por unidad de masa de la orilla pequeña, con $ar(1-X)=(h^2-(a-r)^2)/2\le\Delta^2/2$. Si lo contiene, su proyección media es al menos $a/b$, pues sólo se han retirado vectores de proyección $X$. Vale entonces la cota anterior $\Delta(1-a/b)$. Al multiplicar el mayor de ambos límites por $a$ se obtiene el resultado.
+\end{proof}
+Para comprobar un certificado centrado, sea $p$ el sitio eliminado, de peso entero $u_p>0$, y sea $a$ el vector de los demás pesos enteros. La tabla racional da un Gram $R$ de diagonal unidad con $a^\top R a=u_p^2$. Su positividad se comprueba restando un Gram racional y verificando que el residuo es simétrico, de diagonal no negativa y diagonalmente dominante. Para completar la matriz se añade la columna $-Ra/u_p$ y se fija la última entrada diagonal en uno. La nueva forma cuadrática vale $(v-ta/u_p)^\top R(v-ta/u_p)$ sobre el vector $(v,t)$, y la matriz anula el vector de pesos $(a,u_p)$. El coste se evalúa sobre las aristas con los pesos normalizados. En el control uniforme de Higman--Sims, el modo de signos $+1,-1$ tiene media cero, pues su valor propio es distinto del grado. Su Gram alcanza la cota inferior del problema sin centrar.
+
+En las 1.703 instancias archivadas en la banda de grados, todos los extremos superiores certificados quedan estrictamente por debajo de $7/100$. El máximo del banco ampliado con el control uniforme de Higman--Sims es $7/100$. Su densidad $0.22$ cae fuera de la franja crítica adicional. Se desconoce el supremo centrado en toda la banda de grados.
+\begin{prop}\label{p:cubicarc}
+Si un mismo Gram centrado tiene coste a lo sumo $1/40$ y $C_3=\sum_{ij}w_iw_j|X_{ij}|^3\le1/50$, entonces para $\rho\le3197/10000$ vale $\beta\le464617/20000000<3/125$.
+\end{prop}
+\begin{proof}
+En $0<t<1$ la derivada de $(\arcsin t-t)/t^3$ tiene el signo de $g=t/\sqrt{1-t^2}+2t-3\arcsin t$. Se tiene $g(0)=0$ y $g'=(y-1)^2(y+2)$ para $y=(1-t^2)^{-1/2}$. El valor en $t=1$ y la imparidad dan $|\arcsin t-t|\le(\pi/2-1)|t|^3$. La condición $Xw=0$ anula el término lineal de la ley angular. Por tanto $\E m^2\le(1-2/\pi)C_3\le1/100$, usando $\pi\le4$. En la estimación anterior por hiperplanos se sustituye la raíz cuadrática media por $1/10$ y el coste de este Gram por $1/40$. Con $\alpha=439/500$ resulta la fracción enunciada.
+\end{proof}
+
+
+\section{Verificación formal y problemas abiertos}
+\label{sec:lean}
+La biblioteca espectral original consta de 94 módulos comprobados con Lean 4.21.0. Los recibos de fuente y compilación sitúan 75 módulos, incluidos los de datos, en la clase de fundamentos estándar o lista vacía. Otros 19 usan además evaluación booleana compilada mediante \texttt{Lean.ofReduceBool}: nueve en el desarrollo inicial y cinco en cada ampliación. En los 53 módulos iniciales se auditaron 618 teoremas y ejemplos (188 con lista vacía, 412 sólo con fundamentos estándar y 18 con evaluación compilada). Este recuento por declaración corresponde al desarrollo inicial. Las 94 fuentes carecen de marcadores de prueba pendiente. Los fundamentos estándar son la extensionalidad proposicional, la corrección de los cocientes y la elección clásica.
+Tanto la transferencia esférica como el paso de un corte grande a mitades con pesos reales emplean únicamente fundamentos estándar e introducen el teorema no ponderado correspondiente como hipótesis matemática explícita. El desarrollo comprueba la implicación hasta las capacidades reales arbitrarias. Las pruebas publicadas de las hipótesis son entradas externas. En las barreras finitas, el intérprete comprueba las matrices racionales, los signos por intervalos, la inercia, las decisiones de orientación y las comparaciones terminales. Lean deduce de los intervalos las afirmaciones sobre los modos reales y los costes de las mitades construidas. El lema general de proyección con una base propia declara esa base como hipótesis. La ley angular del redondeo por hiperplanos es una entrada externa. Las dos raíces del bosque de cortes se verificaron en Lean al umbral desplazado y se recorrieron también con aritmética racional independiente.
+Quedan cuatro cuestiones. ¿Es posible excluir las dieciséis regiones de corte restantes imponiendo realizabilidad conjunta a dos sitios del mismo corte? ¿Bastan las cuotas residuales libres o la combinación de varios modos bajos para garantizar una mitad de coste inferior a $3/125$ en toda la franja crítica? ¿Cuál es el supremo del óptimo esférico centrado en la banda de grados $[2/25,919/2500]$, y puede controlarse a la vez el momento angular del redondeo? Por último, ¿admite todo grafo sin triángulos una mitad física de coste a lo sumo $1/50$? Los contraejemplos anteriores resuelven el estatuto de las dicotomías unimodales y de las reglas híbridas formuladas aquí.
+
+\appendix
+\section{Banco fijo de controles}
+\label{app:bank}
+Las columnas recogen la comparación inicial de los 70 controles. La figura~\ref{fig:spectral_window} y la tabla anexa de la franja incorporan los pagos actualizados.
+
+De los 70 controles se conoce el mínimo físico exacto en $62/70$. Los corchetes de la columna $\beta$ delimitan inclusiones redondeadas hacia fuera en los otros ocho. La unidad de la tabla es $10^{-3}$. La columna esférica recoge el certificado superior de $\sdp/4$; para minorar la energía física en un grafo irregular se usa el valor dual inferior y se resta $L/2$. Las columnas $G,H,U$ dan las energías de $G^*$, la mejor continuación híbrida y la construcción con varios modos. La columna $C$ escoge entre la escala y la recombinación. La tabla de datos anexa conserva las fracciones y ambos extremos esféricos.
+
+En \texttt{anc/physical-halves.json} se dan las aristas, los pesos y una mitad de coste igual al extremo superior de cada fila. Si los pesos enteros suman $N$, basta buscar un minimizador con un solo sitio parcial a lo sumo. Una vez elegidos los sitios llenos y el sitio parcial, la cuota determina todas las ocupaciones y los $2Nf_i$ son enteros. Por tanto, $4N^2E(f)$ se compara con el umbral en aritmética entera. Se descarta una rama cuando las aristas ya pagadas y el coste mínimo de completar la cuota alcanzan la cota inferior. El grafo de Wagner de cien sitios se reduce a sus ocho clases de gemelos. En Higman--Sims se aplica el certificado espectral exacto de la sección~\ref{sec:sdp}.
+\begingroup\small\setlength{\tabcolsep}{3.5pt}
+\begin{longtable}{@{}lrrrrrrr@{}}
+\toprule Grafo & $n$ & $\beta$ & $\sdp/4$ & $G$ & $H$ & $U$ & $C$\\\midrule\endfirsthead
+\toprule Grafo & $n$ & $\beta$ & $\sdp/4$ & $G$ & $H$ & $U$ & $C$\\\midrule\endhead
+\bottomrule\endfoot
+K2 3 1 & 2 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+K2 5 1 & 2 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+C5 & 5 & 20.0 & 9.5 & 20.0 & 20.0 & 20.0 & 20.0\\
+c5 duplicado & 6 & 0.0 & 8.2 & 0.0 & 0.0 & 10.3 & 2.7\\
+C5 + K2 & 7 & 8.0 & 6.1 & 8.0 & 12.8 & 12.8 & 15.7\\
+Wagner & 8 & 15.6 & 9.2 & 15.6 & 15.6 & 15.6 & 15.6\\
+Wagner blowup & 8 & 14.3 & 9.1 & 14.3 & 14.3 & 18.1 & 18.6\\
+g bip3 & 9 & 0.0 & 0.9 & 0.0 & 0.0 & 3.6 & 3.6\\
+Petersen & 10 & 20.0 & 12.4 & 20.0 & 20.0 & 20.7 & 20.7\\
+star10 (w) & 10 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+Andrasfai4 & 11 & 16.5 & 8.8 & 16.5 & 16.5 & 16.5 & 16.5\\
+Grötzsch379 & 11 & 18.1 & 11.4 & 18.1 & 18.4 & 20.2 & 20.2\\
+Grötzsch & 11 & 8.3 & 11.7 & 8.3 & 8.3 & 10.6 & 21.1\\
+Andrasfai5 & 14 & 15.3 & 8.5 & 15.3 & 15.3 & 15.3 & 15.3\\
+h14 & 14 & 10.2 & 6.0 & 10.2 & 10.2 & 14.0 & 11.5\\
+G180 pert & 15 & 19.3 & 13.2 & 19.3 & 19.3 & 21.1 & 21.3\\
+G200 pert & 15 & 19.3 & 13.1 & 19.3 & 19.3 & 20.5 & 20.9\\
+g180 & 15 & 19.4 & 13.0 & 19.4 & 19.4 & 20.0 & 20.0\\
+g200 & 15 & 19.5 & 13.1 & 19.5 & 19.5 & 20.1 & 20.1\\
+g340 & 15 & 19.7 & 12.5 & 19.7 & 19.7 & 20.4 & 20.4\\
+Clebsch & 16 & 15.6 & 15.6 & 15.6 & 15.6 & 15.6 & 15.6\\
+Clebsch 6 5 & 16 & 15.6 & 15.5 & 15.6 & 15.6 & 21.3 & 21.3\\
+clebsch nr 3 & 16 & 15.2 & 15.5 & 15.2 & 15.2 & 19.4 & 20.0\\
+Andrasfai6 & 17 & 15.6 & 8.3 & 15.6 & 15.6 & 15.6 & 15.6\\
+mycielski wagner & 17 & 17.3 & 11.7 & 18.8 & 17.3 & 25.2 & 23.4\\
+MTF18 115366 & 18 & 3.1 & 8.6 & 3.1 & 3.1 & 10.9 & 12.0\\
+MTF18 1226304 & 18 & 9.3 & 8.5 & 9.3 & 9.3 & 11.9 & 12.5\\
+MTF18 1226379 & 18 & 6.2 & 9.2 & 6.2 & 6.2 & 6.2 & 6.2\\
+MTF18 1230876 & 18 & 12.3 & 8.9 & 12.3 & 12.3 & 12.3 & 12.3\\
+MTF18 232763 & 18 & 3.1 & 8.6 & 6.2 & 3.1 & 5.8 & 7.5\\
+MTF18 237377 & 18 & 12.3 & 11.0 & 12.3 & 12.3 & 12.3 & 12.3\\
+MTF18 244102 & 18 & 9.3 & 11.0 & 9.3 & 9.3 & 9.3 & 9.3\\
+MTF18 24755 & 18 & 3.1 & 10.5 & 3.1 & 3.1 & 7.4 & 9.6\\
+MTF18 298628 & 18 & 9.3 & 10.9 & 9.3 & 9.3 & 9.3 & 9.3\\
+MTF18 357209 & 18 & 6.2 & 10.3 & 6.2 & 6.2 & 8.6 & 10.0\\
+MTF18 395345 & 18 & 3.1 & 8.7 & 3.1 & 3.1 & 12.2 & 12.3\\
+MTF18 413362 & 18 & 9.3 & 10.7 & 9.3 & 9.3 & 17.5 & 17.5\\
+MTF18 460289 & 18 & 6.2 & 10.3 & 6.2 & 6.2 & 7.5 & 7.5\\
+MTF18 493038 & 18 & 9.3 & 10.2 & 9.3 & 12.3 & 14.6 & 16.8\\
+MTF18 505276 & 18 & 6.2 & 11.0 & 6.2 & 6.2 & 6.2 & 6.2\\
+MTF18 513471 & 18 & 12.3 & 11.6 & 12.3 & 12.3 & 15.4 & 15.4\\
+MTF18 552824 & 18 & 12.3 & 11.9 & 12.3 & 12.3 & 20.0 & 20.0\\
+MTF18 586932 & 18 & 3.1 & 9.7 & 3.1 & 3.1 & 6.2 & 6.2\\
+MTF18 590217 & 18 & 6.2 & 10.3 & 6.2 & 6.2 & 6.2 & 6.2\\
+MTF18 725942 & 18 & 6.2 & 9.9 & 6.2 & 6.2 & 12.6 & 13.9\\
+MTF18 765843 & 18 & 6.2 & 10.0 & 6.2 & 6.2 & 10.8 & 13.8\\
+MTF18 856361 & 18 & 6.2 & 9.3 & 6.2 & 6.2 & 13.9 & 15.0\\
+MTF18 898425 & 18 & 9.3 & 10.8 & 12.3 & 12.3 & 15.0 & 16.7\\
+MTF18 914831 & 18 & 6.2 & 10.6 & 9.3 & 6.2 & 11.6 & 12.5\\
+MTF18/1 & 18 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+MTF18/167232 & 18 & 9.3 & 11.3 & 9.3 & 9.3 & 14.7 & 16.1\\
+MTF18/175208 & 18 & 15.4 & 12.3 & 15.4 & 15.4 & 25.3 & 29.0\\
+MTF18/334463 & 18 & 6.2 & 9.9 & 6.2 & 6.2 & 7.5 & 7.5\\
+MTF18/501694 & 18 & 6.2 & 10.6 & 6.2 & 6.2 & 11.8 & 12.5\\
+MTF18/668924 & 18 & 9.3 & 10.6 & 12.3 & 12.3 & 15.9 & 16.0\\
+MTF18/836155 & 18 & 12.3 & 10.9 & 12.3 & 12.3 & 16.8 & 18.2\\
+MTF18/1003386 & 18 & 6.2 & 9.1 & 6.2 & 6.2 & 6.2 & 6.2\\
+MTF18/1170617 & 18 & 3.1 & 9.4 & 3.1 & 3.1 & 8.5 & 9.6\\
+MTF18/1337848 & 18 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0\\
+w240 & 23 & 17.4 & 13.3 & 17.4 & 17.4 & 21.0 & 23.6\\
+m28 & 28 & [10.0,16.7] & 13.2 & 18.7 & 16.6 & 20.7 & 23.8\\
+m30 & 30 & [10.3,17.5] & 13.3 & 17.5 & 18.4 & 21.9 & 23.6\\
+Kalbfleisch35 & 35 & [9.5,12.2] & 12.5 & 12.2 & 12.2 & 12.2 & 15.0\\
+Exoo46 & 46 & [6.6,9.8] & 11.2 & 9.8 & 9.8 & 12.7 & 14.1\\
+Hoffman–Singleton & 50 & [9.9,10.8] & 10.0 & 10.8 & 11.2 & 11.5 & 11.5\\
+Mesner & 77 & [16.2,17.8] & 16.2 & 17.7 & 17.7 & 17.9 & 18.5\\
+Higman–Sims & 100 & 17.5 & 17.5 & 17.5 & 17.5 & 19.9 & 19.8\\
+Wagner100 & 100 & 14.3 & 9.1 & 14.3 & 14.3 & 18.1 & 18.6\\
+F5 4 S118 & 625 & [8.9,12.7] & 9.0 & 12.6 & 12.6 & 12.8 & 12.9\\
+F5 4 S120 & 625 & [9.0,12.8] & 9.1 & 12.8 & 12.8 & 13.0 & 13.0\\
+\end{longtable}\endgroup
+\section{Módulos formales}
+\label{app:modules}
+Cada fila identifica un módulo por su nombre matemático. Se cuentan por separado los teoremas exportados (incluidas las declaraciones auxiliares generadas) y los ejemplos comprobados. La última columna recoge la unión de sus dependencias: $0$ indica lista vacía, $S$ fundamentos estándar, $N$ evaluación compilada adicional y el guion un módulo que sólo contiene datos. Un módulo de clase $S$ puede incluir pruebas individuales con lista vacía.
+\begingroup\small\setlength{\tabcolsep}{3.5pt}
+\begin{longtable}{@{}llrrr@{}}
+\toprule Módulo & Contenido matemático & Teor. & Ej. & Ax.\\\midrule\endfirsthead
+\toprule Módulo & Contenido matemático & Teor. & Ej. & Ax.\\\midrule\endhead
+\bottomrule\endfoot
+BankLarge & Testigos grandes & 0 & 8 & 0\\
+BankSmall & Testigos pequeños & 0 & 124 & 0\\
+Barriers & Barreras bipartitas y del recorte & 26 & 0 & S\\
+Bridge & Proyección y orientación & 21 & 0 & S\\
+Cayley118 & Grafo de Cayley, 118 generadores & 0 & 2 & 0\\
+Cayley120 & Grafo de Cayley, 120 generadores & 0 & 2 & 0\\
+Complement & Orientación y curvatura & 27 & 0 & S\\
+Endpoints & Contacto con la frontera & 14 & 0 & S\\
+Foundations & Identidades cuadráticas del paso & 38 & 0 & S\\
+GreedyM1 & Recorrido codicioso, regla 1 & 2 & 0 & S\\
+GreedyM2 & Recorrido codicioso, regla 2 & 3 & 0 & S\\
+GreedyM2Data & Datos de la métrica variable & 0 & 0 & --\\
+GreedyM2Part0 & Recorrido de métrica variable 0 & 2 & 0 & S\\
+GreedyM2Part1 & Recorrido de métrica variable 1 & 2 & 0 & S\\
+GreedyM2Part2 & Recorrido de métrica variable 2 & 2 & 0 & S\\
+GreedyM2Part3 & Recorrido de métrica variable 3 & 2 & 0 & S\\
+GreedyM3 & Recorrido codicioso, regla 3 & 2 & 0 & S\\
+GreedyM4 & Recorrido codicioso, regla 4 & 2 & 0 & S\\
+GreedyTerminals & Energías codiciosas terminales & 0 & 8 & 0\\
+IntervalReplay & Aritmética de intervalos racionales & 22 & 0 & S\\
+Median & Mediana de grados y soporte & 33 & 0 & S\\
+Physical & Capacidades y cuota reparadas & 25 & 0 & S\\
+TreeBarriers & Árbol completo de la martingala & 2 & 0 & N\\
+Batch0 & Testigos esféricos, lote 0 & 2 & 0 & N\\
+Batch1 & Testigos esféricos, lote 1 & 2 & 0 & N\\
+Batch2 & Testigos esféricos, lote 2 & 2 & 0 & N\\
+Batch3 & Testigos esféricos, lote 3 & 2 & 0 & N\\
+Batch4 & Testigos esféricos, lote 4 & 2 & 0 & N\\
+Batch5 & Testigos esféricos, lote 5 & 2 & 0 & N\\
+Batch6 & Testigos esféricos, lote 6 & 2 & 0 & N\\
+Batch7 & Testigos esféricos, lote 7 & 2 & 0 & N\\
+Census & Intérprete de testigos primales & 6 & 0 & S\\
+Chords & Cuerdas racionales & 10 & 0 & S\\
+Coarea & Costes de capas y selección de nivel & 23 & 0 & S\\
+Controls & Testigos en grafos regulares & 5 & 0 & S\\
+Faces & Caras independientes y gemelos & 19 & 0 & S\\
+Gluing & Recombinación física & 16 & 0 & S\\
+Gram & Positividad de Gram y residuos & 19 & 0 & S\\
+Greedy & Testigo codicioso corregido & 2 & 0 & S\\
+MartData & Datos del certificado del árbol & 0 & 0 & --\\
+OddHalf & Mitad óptima en el ciclo impar & 10 & 0 & S\\
+Replay & Intérprete de intervalos corregido & 3 & 0 & S\\
+Rounding & Presupuesto del redondeo angular & 15 & 0 & S\\
+ScaledShore & Costes de orilla a escala & 7 & 0 & S\\
+SdpHalf & Piso físico esférico & 3 & 0 & S\\
+Sphere & Cortes y matrices esféricas & 32 & 0 & S\\
+Regional & Existencia en dominios regionales & 15 & 0 & S\\
+Residual & Residuo de la dirección propia & 4 & 0 & S\\
+SchurStep & Congruencia de Schur & 10 & 0 & S\\
+Stopping & Parada y cuotas residuales & 4 & 0 & S\\
+Variation & Variación cuadrática detenida & 21 & 0 & S\\
+Window & Constantes regionales exactas & 9 & 0 & S\\
+WitnessCore & Datos de grafos de control & 0 & 0 & --\\
+\end{longtable}\endgroup
+
+Módulos adicionales y dependencias declaradas.
+\begin{longtable}{lr}\toprule Contenido matemático & Ax.\\\midrule\endhead
+Todas las escalas & N\\
+Momento del arcoseno & S\\
+Estrella centrada & S\\
+Gram centrado & S\\
+Reducción por gemelos & S\\
+Variación del eliptopo & 0\\
+Extremo en el símplex & S\\
+Primera saturación & S\\
+Complemento residual & S\\
+Cotas por intervalos & 0\\
+Régimen cúbico & S\\
+Datos de dieciocho sitios & 0\\
+Clases equitativas & N\\
+Datos de reparación & 0\\
+Reparaciones físicas & N\\
+Criterio esférico & S\\
+Obstrucción variacional & N\\
+Intervalo de densidad & N\\
+Testigos de control & 0\\
+Cotas bipartitas & S\\
+Gram bipartito & S\\
+Dual centrado & S\\
+Clones independientes & S\\
+Mínimo de Rayleigh compacto & S\\
+Estimaciones de densidad & S\\
+Sorteo de corte & S\\
+Grafo ponderado sin signo & S\\
+Barrera de un paso & N\\
+Evaluación de un paso & S\\
+Lóbulo conexo & N\\
+Barrera de dos saturaciones & N\\
+Intervalos de dos pasos & S\\
+Intervalos del lóbulo & S\\
+Cortes físicos & S\\
+Cierre poligonal & S\\
+Modo espectral inicial & S\\
+Dicotomía reparada & N\\
+Intervalos de orilla reparada & S\\
+Componentes disjuntas & N\\
+Continuidad esférica & S\\
+Transferencia de cortes & S\\
+\bottomrule\end{longtable}
+\subsection*{Verificación formal}
+Los dos árboles del certificado tienen 189 y 98.886 hojas. Al dividir por el punto medio y conservar ambas fronteras, sus cajas suman un volumen de $19/58750$. En el árbol menor se han comprobado todas las desigualdades físicas para el intervalo que contiene el umbral desplazado. En el árbol mayor, los recorridos verificados identifican 98.886 hojas distintas con sus correspondientes cajas. La frontera común pertenece a ambos hijos de cada subdivisión. Las 115 familias de filas de los diecisiete duales bicolores reúnen los 76.196 multiplicadores lineales positivos, de los que 19.584 corresponden a filas escalares afines. Con los factores de Gram originales y ambas proyecciones, Lean comprueba que la suma de las dos cargas es negativa en cada uno de los 100.759 pares admisibles de tipos. La desigualdad sigue siendo estricta al tomar esperanzas sobre la muestra marcada de seis vértices. En cada rama, las esperanzas de las filas físicas, los bloques de Gram y las dos proyecciones dan la cota opuesta para esa misma suma. La contradicción excluye las 867 hojas de entrada en sus cajas originales. Ambas ramas cerradas cubren la igualdad. La reducción utiliza un maximizador sobre su soporte positivo, un corte mínimo orientado, cinco exclusiones regionales previas y los teoremas ordinarios de corte y de partición equilibrada. La primera exclusión en masa sitúa la orilla menor de cada corte mínimo en $(3/8,23/50)$. Así se cumple la hipótesis que permite reducir el extremo superior a $4339/10000$.
+
+A partir de la prueba de inercia y del residuo, Lean demuestra la existencia del modo propio de la política y acota el error de cada coordenada. En las cuatro políticas, cuando se acepta un paso espectral sobre una cara no plana se obtiene un recinto del modo propio correspondiente, con el centrado final en la cuarta política. En los cuatro recorridos, Lean construye los dos extremos físicos de cada paso. Comprueba la elección por energía, su constancia en las caras planas con empate y el coste terminal. En el árbol de la martingala, los tiempos de llegada a la frontera fijan las dos probabilidades. En cada hoja se toma el menor coste de las mitades complementarias. La inducción da la cota inferior para cualquier elección admisible del modo corregido.
+
+En el grafo de Grötzsch perturbado, el núcleo compara los dos valores del potencial en cada decisión determinista y verifica el coste final $25381/1240020$. En los dos ejemplos conexos de orden dieciséis comprueba que no hay triángulos y halla un vecino común para cada par no adyacente. En el primero de esos grafos, los once vértices del núcleo reúnen menos de una millonésima de la norma ponderada al cuadrado del modo mínimo antes de centrarlo. Los doce recorridos con signo se comprueban por evaluación compilada. Sus costes físicos dan el mínimo de cada política tras uno o dos pasos espectrales. El árbol finito de la martingala también usa evaluación compilada.
+
+Toda caja finita con cuota factible admite un minimizador extremo. En el símplex cerrado de capacidades se han formalizado la existencia del mínimo, la condición de intercambio y la elección de una mitad óptima con un sitio parcial a lo sumo. La prueba incluye la constante de Lipschitz de un cuarto, el piso de grado, el cambio de orilla en un corte mínimo, la lotería de corte, la paridad del pentágono y la construcción de las dos mitades complementarias del corte marcado con sus costes cuadráticos. En soporte de orden mínimo, la supresión y la restitución de masa dan la cota de grado en cada sitio positivo. Cuatro compras sobre la misma vecindad y su complemento demuestran que en todo contraejemplo estricto a $1/50$ el coste interno de cualquier corte supera tanto $3/100$ como $P_0/6$. La cota inferior esférica se obtiene completando la mitad a una matriz de Gram con una coordenada privada por sitio. Las demostraciones del recorte impar y de la recombinación construyen las mitades correspondientes. También se justifican la coárea, la mediana ponderada en presencia de empates, la barrera centrada en bipartitos y el crecimiento de ambos cocientes en ciclos impares. Las estimaciones aditiva y de momento cúbico emplean la ley angular y la razón de aproximación publicadas. En los grafos uniformes de Clebsch e Higman--Sims se identifican también las energías de las mitades y los óptimos esféricos reales. Sus factorizaciones enteras de Gram tienen 256 y 10.000 entradas. La tabla mayor utiliza evaluación compilada. Para el censo sin centrar, el verificador construye un Gram real a partir de cada uno de los 1.941 cortes y de los cuatro factores racionales. La cota inferior de Higman--Sims da el máximo exacto sobre las entradas del censo. En el problema con centrado se comprueban por separado el Gram real y las cotas de grado de los 1.703 casos etiquetados con pesos normalizados. El modo de signos de Higman--Sims uniforme alcanza también el máximo centrado del banco ampliado. En los 42 controles fijos de la franja crítica se exhiben mitades físicas que satisfacen los 42 presupuestos publicados. De estos presupuestos, 31 son a lo sumo $1/50$.
+
+El teorema de cortes para grafos ordinarios se extiende a pesos reales, incluidos los dos extremos del intervalo de densidad. De un corte de coste a lo sumo $1/25$ se obtiene una mitad de coste a lo sumo $3/125$. Si se violase el umbral desplazado, las cuatro coordenadas de un corte mínimo pertenecerían a una de las dos cajas iniciales. Los dos momentos de grado corresponden a ese mismo corte. Las compras complementarias sobre una vecindad y su resto dan las desigualdades de varianza y precio. La media de los cinco términos de una fila dual acota el observable bajo la ley física. En las tres leyes racionales de siete, seis y nueve sitios, el verificador comprueba las 169 desigualdades de momentos y los 704 cortes de transporte. En los tres casos un flujo racional satisface toda la demanda. Estas leyes son testigos de la relajación de un sitio. En la marginal de seis sitios, los dos primeros momentos de la orilla contradicen la identidad de producto del muestreo independiente sobre un corte fijo. Se han comprobado la cobertura por subdivisión binaria y la conservación del signo estricto bajo la cota diádica del error. Las comparaciones numéricas de cada hoja remiten a los certificados racionales.
+
+Para el refinamiento de seis sitios, el núcleo verifica la inclusión de las 867 hojas en las cajas asignadas y comprueba, para cada uno de los 17 certificados duales, la desigualdad entera de todos los refinamientos marcados. Los sumandos proceden del redondeo exacto por exceso en las tablas de coeficientes. El promedio sobre las ordenaciones de una muestra independiente conserva la esperanza de cada fila, también al repetirse vértices. En el mínimo secundario son válidos ambos movimientos de un vértice, incluso tras ponderarlos por marcas no negativas. La compra proporcional da las dos filas cuadráticas y una ley centrada con presupuesto cúbico da las filas cúbicas. A partir de los dos teoremas de partición equilibrada de grafos ordinarios, Lean construye la ley cúbica centrada en toda cuota del intervalo cerrado y la aplica a las dos compras físicas. La enumeración ordinaria identifica los precios de las filas en los 1.031 tipos; la enumeración marcada hace lo mismo en sus 5.927 tipos.
+
+En el verificador espectral finito se demuestra que los intervalos contienen los valores reales después de cada operación aritmética, división con denominador separado de cero, recorte, producto escalar y suma sobre las aristas sin orientación. Para una matriz simétrica compatible con los intervalos, la eliminación de Schur aceptada determina una única dirección negativa y un complemento definido positivo. A partir de una base propia ortonormal del problema generalizado, el residuo acota el error de cada coordenada al proyectar sobre el único modo bajo el separador. Para una dirección tangente encerrada por intervalos se verifica qué cara alcanza primero la trayectoria real y en qué intervalos quedan entonces sus coordenadas. La lotería del corte y la desigualdad de Jensen dan la cota necesaria en función del desequilibrio medio. El descuento de cruce se calcula condicionando a los dos sitios de la orilla mayor. La cota de pureza del corte ponderado por grados se obtiene aplicando Cauchy--Schwarz al bloque bipartito y acotando el peso cuadrático de los bloques cruzados del núcleo de Gram. Se verifican el coste interior de la orilla menor y el desequilibrio tras la retirada proporcional. Para el corte que determinan las dos marcas independientes, la matriz de incidencias del grafo da tanto los costes internos como el de cruce. La comparación con el corte mínimo y la desigualdad de la lotería se aplican así al mismo corte aleatorio, incluso al elegir la segunda marca con probabilidad proporcional al grado. Las exclusiones por masa de orilla persisten al desplazar el umbral.
+
+Las pruebas directa y dual de momentos conjuntos parten de un corte mínimo del grafo original. La primera acota la parte negativa de la fluctuación de grado. La segunda utiliza los polinomios afines del precio para mayorar dos observables. Ambas comparan los mismos cortes físicos en cada intervalo del residuo. Para el umbral nominal, las seis hojas de energía de orilla, las 1.049 de coste del corte y las 7.989 de densidad de cruce están contenidas en 198 cajas excluidas por el núcleo. Otras 925 hojas de momento puro quedan cubiertas por 385 cajas. Para las 19.065 hojas de vecindad, las 132 de varianza y las dos de covarianza bastan 1.033 cajas. En dos hojas de varianza se divide el intervalo de energía en sus dos mitades cerradas.
+
+Estos cotejos abarcan 29.168 hojas al umbral nominal. Otras 24 hojas, con reglas de parada originales distintas, están contenidas en las mismas cajas. La inclusión exacta eleva el total a 29.192. Las inclusiones se cotejan con el árbol original en aritmética racional exacta. Al subdividir las coordenadas de masa y energía de la orilla en otras 502 cajas se cubren 1.500 hojas más. El criterio directo de momentos añade 18.897 hojas en 16.632 cajas. Lean demuestra el paso de la caja racional a la mitad física y comprueba por evaluación compilada los 574.409 subintervalos. Con dos bisecciones por celda a lo sumo se cubren otras 13.130 hojas mediante 2.426.404 intervalos exactos.
+
+Se han comprobado también los multiplicadores duales originales en 32 hojas, con 914 intervalos de Bernstein y 408 intervalos para la prueba de energía. La aritmética de intervalos ordinaria proporcionó testigos para 4.661 de las 20.076 hojas candidatas a la prueba conjunta de momentos. Para las demás se obtuvieron testigos mediante cotas centradas y subdivisiones adicionales. Antes de la comprobación formal se cotejaron las dos particiones y los intervalos de energía con las cajas, los coeficientes y los techos originales. En conjunto, las pruebas en Lean cubren 99.075 hojas distintas en todo el intervalo $[49/2000-2^{-40},49/2000]$, que contiene el umbral desplazado. La prueba formal aplica esta cobertura al umbral desplazado en el símplex cerrado.
+
+En el refinamiento de seis sitios, las dos filas cúbicas y las doce compras con uno o dos vértices de referencia se deducen de mitades físicas. Las dos marginales auxiliares se obtienen al omitir la última extracción o las dos últimas. La formalización también construye la bipartición que deja el borrado con umbral fijo de la sección~\ref{sec:trace-regions}. De las incidencias en un mismo corte se deducen las dos cotas regionales mediante mitades que respetan las capacidades originales. Para prescindir del tope de grado se demuestran las dos ramas de la cota de completación. El promedio sobre la última sección comprada da, para un independiente máximo de masa $3/8\le a\le1/2$, una mitad de coste a lo sumo $a(1/2-a)/2$. En orden par y con pesos uniformes, un óptimo extremo ocupa vértices enteros y da también la cota discreta. En las seis ponderaciones del ejemplo disconexo, el núcleo comprueba los veinticuatro recorridos físicos y el empate que explica la permutación de los extremos de la arista.
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

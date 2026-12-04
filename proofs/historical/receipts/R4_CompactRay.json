@@ -1,0 +1,8 @@
+{
+ "module": "R4_CompactRay",
+ "source": "1248c821d2c586a13dde79dfe4100ba53bcd59b08a8998530b84d898ce7e14e6",
+ "olean": "35a633b6c3ed477852797383cfbce43a6f859e0eb8a4f2ecaeefe93e551ae2d0",
+ "seconds": 9.25,
+ "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+ "output": "R4_CompactRay.lean:8:0: warning: automatically included section variable(s) unused in theorem 'R4Sphere.sphereCompact':\n  [DecidableEq \u03b9]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq \u03b9] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\n'R4Sphere.weightedGood' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

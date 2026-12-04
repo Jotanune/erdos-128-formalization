@@ -1,0 +1,14 @@
+{
+  "module": "Main_ForestArchiveVectorBook",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.062417300010566,
+  "source": "a1ed3406837a24ce3514619917d1685de86e567257ba5feb572b749169f12f3f",
+  "olean": "fb86b82b6c96f366405412f3c607c4d2a4356fa31aced56dfd1beb71c9f4a71a",
+  "local_import_sha256": {
+    "Main_ForestVectorTables": "7f48747f1f8f7b95915e8659f0eac0858165519938badac854e1145cb0cc3ac7",
+    "Main_ForestArchiveFamilyTail": "d7f06c2c8e9e3cf990ed500df104984090b58a3861f5e1227a32e1aec337440f"
+  },
+  "output": "'SparseHalfSuite.Cuts.Archive.pair_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

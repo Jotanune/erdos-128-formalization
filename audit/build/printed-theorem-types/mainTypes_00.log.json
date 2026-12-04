@@ -1,0 +1,30 @@
+{
+  "name": "mainTypes_00",
+  "command": [
+    "wsl",
+    "-d",
+    "Ubuntu-24.04",
+    "--user",
+    "root",
+    "--cd",
+    "/mnt/d/Proyectos/Mates/Erdos128/arxiv_suite_v2/build/printed-theorem-types",
+    "--exec",
+    "/usr/bin/timeout",
+    "-k",
+    "0.1",
+    "59",
+    "/usr/bin/unshare",
+    "--mount",
+    "--propagation",
+    "private",
+    "/bin/bash",
+    "./lean_native.sh",
+    "mainTypes_00.lean"
+  ],
+  "seconds": 13.168857600016054,
+  "returncode": 0,
+  "threads": 1,
+  "timeout": 59,
+  "output": "TYPE R4Bip.bipartiteGram\n@R4Bip.bipartiteGram : ∀ {L R : Type} [inst : Fintype L] [inst_1 : Fintype R] [DecidableEq R] (u : L → ℝ) (w : R → ℝ)\n  (J : L → Finset R),\n  (∀ (i : L), 0 ≤ u i) →\n    (∀ (i : R), 0 ≤ w i) →\n      (∀ (i : R), w i ≤ R4Bip.cap) →\n        ∀ (a b : ℝ),\n          ∑ i, u i = a →\n            ∑ i, w i = b →\n              0 < a →\n                a ≤ b →\n                  a + b = 1 →\n                    (∀ (i : L), ∑ j ∈ J i, w j ≤ R4Bip.cap) →\n                      ∃ G ∈ R3Spectral.corr,\n                        (∀ (i : L ⊕ R), R3Spectral.row G (Sum.elim u w) i = 0) ∧\n                          ∑ i, u i * ∑ j ∈ J i, w j * (1 + G (Sum.inl i) (Sum.inr j)) ≤ R4Bip.cap ^ 2 / 2\n'R4Bip.bipartiteGram' depends on axioms: [propext, Classical.choice, Quot.sound]\nTYPE R4Bip.reassemble\nR4Bip.reassemble : ∀ (cross inside mono q : ℝ),\n  cross ≤ R4Bip.cap ^ 2 / 2 → inside ≤ 2 * mono → q ≤ cross + inside → q ≤ 844561 / 12500000 + 2 * mono\n'R4Bip.reassemble' depends on axioms: [propext, Classical.choice, Quot.sound]\nTYPE SparseHalfSuite.OneSite.three_frontier_laws\nSparseHalfSuite.OneSite.three_frontier_laws : SparseHalfSuite.OneSite.Certified SparseHalfSuite.OneSite.Leaf0.data 7 7\n    56 ∧\n  SparseHalfSuite.OneSite.Certified SparseHalfSuite.OneSite.Leaf1.data 6 6 56 ∧\n    SparseHalfSuite.OneSite.Certified SparseHalfSuite.OneSite.Leaf2.data 9 8 57\n'SparseHalfSuite.OneSite.three_frontier_laws' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "source_sha256": "ace211ffdb2d51262a974245c840d7d080a9baf91446677f294c3a431b2b6b74"
+}

@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "f4c2b198675c65a3da01f0ca4f0076532cf409fc4056fe80a40eb1ea10e67040",
+  "olean": "63c14981673c01e7e931dc770307a0ea297213d187b9bd0426254f4c0fe3c684",
+  "threads": 1,
+  "seconds": 3.0372205630010285,
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.product_corners' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.scalar_degree_tests' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.degree_receipt_of_tests' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ThirdCompletion",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.840284100035205,
+  "source": "d02c6e15df7d820083f6077d1ddf3d5ca3d758c980b67c1912e99c8f6bd97f7e",
+  "olean": "529811760ae7975b4707b7ccee54dd0f8c41f3011117fc710f20031c3376fbf1",
+  "output": "'SparseHalfSuite.Graphon.maximal_extension_edges' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.finite_extension_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

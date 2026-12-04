@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "9b233ce5abf279bba4a9917a32883b158b4a516e5fea1124d31cd6c17bee4b44",
+  "olean": "60a623015327ea481283b75865fb914bed263adecb9cd44a11b4999f3837ec59",
+  "threads": 1,
+  "seconds": 7.299453854000603,
+  "output": "'SparseHalfSuite.Graphon.rectangle_union_left' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.enlarge_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.full_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.cheap_below_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.maximal_stops' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

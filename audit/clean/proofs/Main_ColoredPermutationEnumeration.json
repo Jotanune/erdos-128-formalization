@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "bf6c23379e2b2d7326fdb95d9c4166ad989aaa0a1a7490f93c7a1d28ce70d4fa",
+  "olean": "d598e7a04723a046e0efaf412beb74cff59ac2d4dce78bba350e8b0b2cd913ce",
+  "threads": 1,
+  "seconds": 2.4030440030001046,
+  "output": "'SparseHalfSuite.ColoredCuts.MaskCode.permutation_ranks' depends on axioms: [propext, Lean.ofReduceBool]\n'SparseHalfSuite.ColoredCuts.MaskCode.enumeration_mean' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

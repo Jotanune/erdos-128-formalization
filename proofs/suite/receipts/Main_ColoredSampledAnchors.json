@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredSampledAnchors",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 5.023595299979206,
+  "source": "adac05f59fff92916331fa70c4d38633e85bfd799114ec52c36c3e0a5f355a8b",
+  "olean": "7d380fbfe3d1525913d56e2e0da8b2ab845f2d8746b70c077e87f97d0bfbf1b6",
+  "local_import_sha256": {
+    "Main_ColoredSeparatedPrices": "e8987a0bfe36d5e1e942dedfb3b846aa8b11480f373342df66af0aa4f78abbaf",
+    "Main_ColoredSampledMoves": "e68a074abe2ec4b68e09450963485ab398b00331d34584c3e86325e1c60d2385"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.anchor_site' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.sample_anchor' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

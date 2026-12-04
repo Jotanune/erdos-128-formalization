@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestNeighbourEstimate",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.839846799965017,
+  "source": "cb9bc8853200dfc7a348bd47d39821663a04f79b3c75a86940233b1411cdb5d0",
+  "olean": "502d13b2809f26507933223e29d757a200ffec76a8c770eab7dba4b6b4d3c6d8",
+  "output": "Try this: ring_nf\n'SparseHalfSuite.Cuts.NeighbourExpressions.marked_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.NeighbourExpressions.quadratic_estimates' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

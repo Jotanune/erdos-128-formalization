@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_OctagonShore",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.767833499994595,
+  "source": "762defa1fc0655772b413460ab006811b3573721c02d352cec5d3a8472d9703c",
+  "olean": "0d14e9bddebbdf100cdf192a84c7b0215c9cf3f12af2c2a680c6f75527791a2f",
+  "output": "'SparseHalfSuite.Octagon.phase_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Octagon.shore_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

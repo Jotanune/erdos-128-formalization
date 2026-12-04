@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredSampledPrimary",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.69468339998275,
+  "source": "b140c7ad67cb616e5bb11d83903e7bf7df514e23adfe8e846e195d882276a99f",
+  "olean": "3738c4ea298f1a728a5128039a2eb0904db833f553f6764e69e8b1b0afbda392",
+  "local_import_sha256": {
+    "Main_ColoredSampledQuotas": "e1f0651cbd7a43ed9053dc84f2501d476ef505974ea76a69bbe39650338421bc"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.pair_gate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.primary_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.sample_primary' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

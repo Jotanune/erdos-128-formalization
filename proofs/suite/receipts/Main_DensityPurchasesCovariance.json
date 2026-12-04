@@ -1,0 +1,14 @@
+{
+  "module": "Main_DensityPurchasesCovariance",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.2116490000043996,
+  "source": "cc380d837e2431bc87a8276bcc103f265626602e7bdc0291307831c9073acade",
+  "olean": "9c42c279e49dcc8691a275e0580c568e6e0264982376d6516b2522d9fe30674e",
+  "local_import_sha256": {
+    "Main_DensityPurchasesPermutation": "66c44fb27a497662758ba827470f42386aa67fffc8c81d486120e50e15e6dc4b",
+    "Main_DensityPurchasesEnergy": "c334f63df7e03af903f5dfe1dfc882dad761889e111ee95abaf49c62bbb2fdb6"
+  },
+  "output": "'SparseHalfSuite.DensityWindow.centered_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.mean_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

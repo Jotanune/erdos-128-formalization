@@ -1,0 +1,13 @@
+{
+  "module": "Main_ForestDirectCorEnclosure",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.269804799987469,
+  "source": "97cfe7363048a30e530b90dd4b19e71fa1be7fa3f12a6bd4283a8199ac1b8093",
+  "olean": "5fc1d39eb7364f66b37f5c952f8ff13bff67471d1bd43cca94d3dfd41a2e354b",
+  "local_import_sha256": {
+    "Main_ForestDirectCorTape": "f4d3bde8fb2013fcc00553b88abe183cb22c119b0242a3bfef34165db1b35a86"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.Correlated.Physical.limits' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.Correlated.matching_coordinates' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

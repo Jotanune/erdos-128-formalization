@@ -1,0 +1,8 @@
+{
+  "module": "R3_BalancedStar",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "seconds": 22.390999999974156,
+  "source": "87aeb26dd0e887a945ec225247cd6a426da2310fcbce40de9252d6bb7748b4e1",
+  "olean": "22401b2170dd2d24ebe81168e1d3392190eaaa228e092f5babe62a23d54a76b2",
+  "output": "R3_BalancedStar.lean:13:26: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\nR3_BalancedStar.lean:14:42: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\nR3_BalancedStar.lean:15:23: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\n'SparseHalf.R3.starPrice' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

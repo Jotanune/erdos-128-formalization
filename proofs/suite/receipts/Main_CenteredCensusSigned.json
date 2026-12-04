@@ -1,0 +1,13 @@
+{
+  "module": "Main_CenteredCensusSigned",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.870157900033519,
+  "source": "625292fc322e3354d9d89cdaba019030affb311009b2375b2a1b2a9b1d8dc47a",
+  "olean": "f3280e39df5fe8251d7a2f9f93913fe529ea400ed5d85bc2cf14b87534d84a23",
+  "local_import_sha256": {
+    "Main_SphericalExactExamples": "2f012e611ba226362304ce8a34bd785cb0f71fd5dfab337cc3478eefc5045d53"
+  },
+  "output": "'SparseHalfSuite.CenteredCensus.signed_centered_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CenteredCensus.higman_sims_trial' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

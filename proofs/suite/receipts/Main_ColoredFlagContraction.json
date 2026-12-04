@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredFlagContraction",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.747399999992922,
+  "source": "8780a92857b9f97cbb9b378d94d85a2775a9e7e1ec2b2b9ba6085799313241bb",
+  "olean": "26a6244fbbf0220368162695212de36484733dc04b5d5121c33b4f62e5fc0dbf",
+  "output": "'SparseHalfSuite.ColoredCuts.flag_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.orbit_gram_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

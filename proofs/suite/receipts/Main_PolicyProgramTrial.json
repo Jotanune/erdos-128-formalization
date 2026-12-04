@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyProgramTrial",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.765218699991237,
+  "source": "8862f5316e4639d57b1ded534f61e256176259eb0d5ea9b3a4e4f5585d4ce02a",
+  "olean": "f1541ccc70e898cf038b59334ebfd04e43c05ace2d49684b31eafc0f086f5e04",
+  "output": "'SparseHalfSuite.ReplayBounds.fold_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.sum_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.sum_avoids_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.raw_trial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.full_trial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.get_pushed_last' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.get_pushed_old' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ReplayBounds.tangent_trial' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

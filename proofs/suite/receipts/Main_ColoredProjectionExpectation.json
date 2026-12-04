@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredProjectionExpectation",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.7956161000183783,
+  "source": "8230e737c71179a6066d209c6788fa6b4882d06ed2a210bb73703b82f82243a2",
+  "olean": "083388e346b64ce13a94aac1c41321b12d80b3c71702ecc9e4a6d44930a3c0cd",
+  "local_import_sha256": {
+    "Main_ColoredSmallOrbitLaw": "0d0fed4a7d4f07dc0b0463b655b6afd65067c946fbdfaca99c7c5b6232aa7f78",
+    "Main_ColoredMeanLedger": "1c160acc49df3a2625705cd4744789a3a3e05379f7c835701dacbe3e5b076800"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.projection_numerator' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.projection_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

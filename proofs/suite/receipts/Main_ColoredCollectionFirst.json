@@ -1,0 +1,17 @@
+{
+  "module": "Main_ColoredCollectionFirst",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.06740629998967,
+  "source": "497e6971ae08c90df06fd35f7e1d3411f98f30beffea760a88752e58f3eb5467",
+  "olean": "32ead49207a1a95150c917cd6308a7d187a9dd770cb99baa9f33e13111e494e7",
+  "local_import_sha256": {
+    "Main_ColoredLedgerCase01": "5017a3aee8b3093cd695b05afd324d33ca3c4e92511c1efdc9dd2f2aad5ad1b1",
+    "Main_ColoredCollectionData": "6a16445d772418015000531e7b1ef0066d8caea5741817de436d53f720705d2e",
+    "Main_ColoredLedgerCase02": "a5b60a62a771ecf367ba297fcaa04bb2414de17bd69238430fe5ef4a480e0212",
+    "Main_ColoredLedgerCase03": "84012be5f27134a48360c37aa87db0ebfe13cf3a82ad9a47220010add9a12a66",
+    "Main_ColoredLedgerCase04": "4abec0d11bc9bec9a8a3954a505865be2a38f7f8b654006f9247079a0c09ef27"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.batch01' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive01.raw_weights' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive02.raw_weights' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive03.raw_weights' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive04.raw_weights' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

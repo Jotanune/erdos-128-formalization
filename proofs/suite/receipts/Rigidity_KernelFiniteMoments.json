@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelFiniteMoments",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.89255210000556,
+  "source": "94c0dbe31b0f8128eeb6a0a90ad7dcc2a98e441c6ada6c50a1252edd70fbbb25",
+  "olean": "3902e53112319e5f94c56983e68a88ab68c0bd4c94d3045b66abded106bcfbb8",
+  "output": "'SparseHalfSuite.Graphon.finite_label_integral' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.finite_model_moments' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.all_positive_labels' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.all_positive_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,13 @@
+{
+  "module": "Main_DensityMatching",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 9.936955400044098,
+  "source": "fa2ea5044b8ca78652f56110d8223fa2458c836204927184ca68b9c9a30959a6",
+  "olean": "14f6a0104ed328336309f709066177ea8440449bda2db7c27c60c8ea9706c419",
+  "local_import_sha256": {
+    "Main_CubicPartitions": "c464f7bcf885ea2d5a2265a68b8ccf167f60e700ac75b2d689dec301143fe052"
+  },
+  "output": "'SparseHalfSuite.CubicLaw.relabelPartner_ne' depends on axioms: [Quot.sound]\n'SparseHalfSuite.CubicLaw.equal_partner_fibres' depends on axioms: [propext, Classical.choice, Quot.sound]\n'_private.Main_DensityMatching.0.SparseHalfSuite.CubicLaw.swap_partner' depends on axioms: [propext, Quot.sound]\n"
+}

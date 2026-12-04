@@ -1,0 +1,396 @@
+{
+  "result": "verified",
+  "theorem": "SparseHalfSuite.OneSite.three_frontier_laws",
+  "primary_sha256": {
+    "generador_02445.py": "4afd15dd93fdd7caa4dbecb75709af337579f42f2377611c9b5df872344e49b5",
+    "round2_bern.py": "a3ee0baea570cfd1b2e11723204c072c741c432bd75a8228376718ab57ce00b0",
+    "round2_twosides.py": "06d34eeeb10d7796e2c09f2fc1d4ce177db90cdae0c9e59ebc2b02fa03cbe4c3",
+    "round2_edgecouple.py": "31f397661169ced7d338d883f7d8b20fe13b69dbd665042c3cbe5ee901931bdb",
+    "round2_neighbor.py": "4bbd81daacd045e131f257f840cec99ad0cce2ee4ae5b210d54f5e566334111b",
+    "round2_diagnose.py": "4f66b24d46491b070aca609e0e7c3963c924aa221cd5784c3080efa22b0c6262",
+    "round2_atoms_6.json": "896be97260a91d46ca58b7041f291ee248a8649d14130deebf3b5a938996fc43",
+    "round2_final_flow.json": "d7f104c458981a344e09bec5c2ca8bfb0ebacbb55fa35e9338abb9c12d3ea733",
+    "site-laws.json": "efb57eb69bff1b79f0776c157b709b1b49f7ed2d92e9683d3e7e2ceab8e7009f"
+  },
+  "numerical_evaluation": "Lean 4.21.0 kernel reduction on all three original finite instances",
+  "transport_scope": "Pointwise rational capacities, saturated rational marginals and Hall inequalities for every subset",
+  "instances": [
+    {
+      "origin": "72.2",
+      "leaf": "0",
+      "path": "",
+      "box": [
+        [
+          "317/800",
+          "167/400"
+        ],
+        [
+          "1/2",
+          "9/16"
+        ],
+        [
+          "457539859/11069440000",
+          "2/47"
+        ],
+        [
+          "15/32",
+          "31/64"
+        ]
+      ],
+      "mass_band": [
+        "2149/5825",
+        "3068/5825"
+      ],
+      "neighbour_case": [
+        "103/200",
+        "121/856",
+        "mass"
+      ],
+      "sites": 7,
+      "positions": 7,
+      "rows": 56,
+      "cuts": 128,
+      "minimum_row_slack": "78975723496918788723779035187063022013763041226263212571083118790498503235030104396/53089229441717511739996884609466738401220786049433468593215244239632304789979387205525",
+      "demand": "257920658516546323404767597085376114095934572868947596300836167708260908628810845264/1179760654260389149777708546877038631138239689987410413182560983102940106443986382345",
+      "deficit": "0",
+      "coefficient_matrix": "78b2c2e2b7d5293ef4a7b8b99a6fc63eae916d3dc38c6fbfac8b1671f9a5b750",
+      "row_slacks": "0f4c4ca2950f5e07b72ba1dc5ca22511faf208b4b33c409a9df3052cfaf99a40",
+      "cut_slacks": "53af2b5b6506a84d29e6591d7fabfd95bd807b1196438eb72705516f4972d7e1",
+      "flow_denominator_units": "35392819627811674493331256406311158934147190699622312395476829493088203193319591470350",
+      "flow_numerators": "2e89465644d68e242624f23b9a40ce64d2f5b03db6c7e5d7f9c8d9970faadd71",
+      "physical": "SparseHalfSuite.OneSite.Leaf0.feasible"
+    },
+    {
+      "origin": "72.3",
+      "leaf": "0",
+      "path": "",
+      "box": [
+        [
+          "317/800",
+          "167/400"
+        ],
+        [
+          "1/2",
+          "9/16"
+        ],
+        [
+          "775043/18800000",
+          "2/47"
+        ],
+        [
+          "31/64",
+          "849576/1713385"
+        ]
+      ],
+      "mass_band": [
+        "2149/5825",
+        "3068/5825"
+      ],
+      "neighbour_case": [
+        "103/200",
+        "121/856",
+        "mass"
+      ],
+      "sites": 6,
+      "positions": 6,
+      "rows": 56,
+      "cuts": 64,
+      "minimum_row_slack": "15995234819468129627394810110624938517333658313509478242478136150334384/10752350896007366520145764747102429116441367962367271899775258680644488225",
+      "demand": "2350691569246979173042608001733704503071560473785257631899311269877407716/10752350896007366520145764747102429116441367962367271899775258680644488225",
+      "deficit": "0",
+      "coefficient_matrix": "9581298a0b95bb6a01156041e87f6420673b2b744b30c5710a4bbbc74f478090",
+      "row_slacks": "b4ab56abc49572adc483d2d62d248b079e003216b8e6410b889e6c8dbf47d7aa",
+      "cut_slacks": "086c75ae58d87b4807cd3aed362df45ea6e3570405b1eb315884e5bbe79f031c",
+      "flow_denominator_units": "64514105376044199120874588482614574698648207774203631398651552083866929350",
+      "flow_numerators": "0983afda5baa1dd551d1e795e37e46686020bc22cebc86412a8d9be9177a8f69",
+      "physical": "SparseHalfSuite.OneSite.Leaf1.feasible"
+    },
+    {
+      "origin": "78.2",
+      "leaf": "593",
+      "path": "",
+      "box": [
+        [
+          "167/400",
+          "137/320"
+        ],
+        [
+          "1/2",
+          "9/16"
+        ],
+        [
+          "775043/18800000",
+          "203978501/4812800000"
+        ],
+        [
+          "565347579/1170442880",
+          "4460274/9144085"
+        ]
+      ],
+      "mass_band": [
+        "460521709991875/1154102317356448",
+        "2535667447332073/4616409269425792"
+      ],
+      "neighbour_case": [
+        "103/200",
+        "121/856",
+        "mass"
+      ],
+      "sites": 9,
+      "positions": 8,
+      "rows": 57,
+      "cuts": 512,
+      "minimum_row_slack": "21408225826616938778532201287835906681109589805854387781292134497471713796004900359116605140053778950231523/22366049064812253685083998091822814322079962305767671279042620213607063219339419390961573951838367654366928110",
+      "demand": "5425041627516181795051293530576721479053392126013764235412717696643344976198793116357703707602037729800294/27975646133953277066338319052723529889408242472835471264106793483780037649605686001838675173530356514273625",
+      "deficit": "0",
+      "coefficient_matrix": "f6215c61428f955a56d13026eeee97b47ba1904504e7ad78b2582968ada347e5",
+      "row_slacks": "9b79dab5ac47297712bf068404c547e52e7e001f90247840a4210aa0f5512b84",
+      "cut_slacks": "06690e216798903eec4ada665c4860c935fd44598e8a5e36e99c888d8d7a57ca",
+      "flow_denominator_units": "167853876803719662398029914316341179336449454837012827584640760902680225897634116011032051041182139085641750",
+      "flow_numerators": "78e46cf3406ac6be8b24c83011153c0ab6fc92d1b7d1376e6ff4833a50173de8",
+      "physical": "SparseHalfSuite.OneSite.Leaf2.feasible"
+    }
+  ],
+  "modules": {
+    "Main_WitnessSiteParameters": {
+      "source": "6020046fc5811ac3545a941d980ab2b08b771969ed5438c72b53dd9496ae2661",
+      "object": "6913db79eaf97f680fd8e59d06e016cf861035d6c7566ae3e22dc732751c0aa4",
+      "receipt": "f62af731d79d02f754da3e508644e3c50449073da46532c4de8a26570908e542",
+      "seconds": 10.791282400023192,
+      "imports": {
+        "Main_ForestArithmeticIntervals": "fec52c57fb052b225d18855e6a90e62f96d336e2e8e3ac90d05d86908b430d76"
+      },
+      "declarations": {
+        "SparseHalfSuite.OneSite.params": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SparseHalfSuite.OneSite.cellFor": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Main_WitnessSiteRows": {
+      "source": "e102bae9e9229f29a943c4918b215c8a91d3b7d3e46c0abff3c3223dc0018931",
+      "object": "81896402dc760d2873fe6cbac24c1f4ecad2098fb0e050a1be4bac22f165bd44",
+      "receipt": "b4bd38160c7c6f3be0c5b16fdb8b3c23e7f8cefdaeb7c44d5e2dfe40ba089a1e",
+      "seconds": 3.313060799962841,
+      "imports": {
+        "Main_WitnessSiteParameters": "6913db79eaf97f680fd8e59d06e016cf861035d6c7566ae3e22dc732751c0aa4"
+      },
+      "declarations": {
+        "SparseHalfSuite.OneSite.rows": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SparseHalfSuite.OneSite.upperValue": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Main_WitnessSiteReader": {
+      "source": "149777e5da4f8ce4eb8f76b23a5f1dad34d0d3acf55e57bf47dbf4d86812d340",
+      "object": "d380647b16156272703990b74f4669363040ddf6c89ceebcc1a81fec817d90d6",
+      "receipt": "04a6c133133402149e492de0ca5e15f70f4ce9ce21288ba368215045a1a6a02b",
+      "seconds": 11.010459000011906,
+      "imports": {
+        "Main_WitnessSiteRows": "81896402dc760d2873fe6cbac24c1f4ecad2098fb0e050a1be4bac22f165bd44"
+      },
+      "declarations": {
+        "SparseHalfSuite.OneSite.all_row_slacks": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SparseHalfSuite.OneSite.all_transport_cuts": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Main_WitnessSiteTransport": {
+      "source": "76983208615a278db4e9f8b824518e7419d1a0179068b992634da38ff32e6131",
+      "object": "1e7ae455130ed71a98877e4eb92f5291a1125f2e4e9f62b463799c9765194ace",
+      "receipt": "a1ceb5f8473b23b9cfc244040f2830dbc2e4c4a0db9717fe429c3c8a0c37e6b7",
+      "seconds": 10.776736100029666,
+      "imports": {
+        "Main_WitnessSiteReader": "d380647b16156272703990b74f4669363040ddf6c89ceebcc1a81fec817d90d6"
+      },
+      "declarations": {
+        "SparseHalfSuite.OneSite.physical_margins": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Main_WitnessSiteNetwork": {
+      "source": "8764504e811b1947b1004103ffcb57d25724476f13388f26dda7c258accee857",
+      "object": "4384476205ab643b0189d9f43aa61cffbe7d3640d74338d3b1879c495b62eb76",
+      "receipt": "9b6c41dc032b4aabeba6df032ae5b2be77e6f0cbfda6b3bfadb52593149dad2b",
+      "seconds": 10.692731599963736,
+      "imports": {
+        "Main_WitnessSiteTransport": "1e7ae455130ed71a98877e4eb92f5291a1125f2e4e9f62b463799c9765194ace"
+      },
+      "declarations": {
+        "SparseHalfSuite.OneSite.hall": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Main_WitnessSiteComplete": {
+      "source": "671d189c2ee587a0e80e3ad051df4627e77c14dcceb5569b521b6f7acef86d7a",
+      "object": "0aaa087c6e39fcf9c2bfd20317cdba5b4b9a52b23a53c2953dead8edfbff47cf",
+      "receipt": "5a3accc8a9f8f3b49ecadc95ba28f939f9fa5165eea185ff320bb5a8093fb917",
+      "seconds": 9.650435100018512,
+      "imports": {
+        "Main_WitnessSiteLeaf0": "5e8131ced593b453e3c4b905bd6cd8d3d71334f7673735251c49116ce6b19136",
+        "Main_WitnessSiteLeaf1": "0c61ee7e280b2f31850234c9b2167a21bb78db4592c7a28cfc871fb3a39ebc9c",
+        "Main_WitnessSiteLeaf2": "618c054405c68a0eb7bf7ffbb5bbd07ccddb9dbcedd23c65ec1c560c06af075f"
+      },
+      "declarations": {
+        "SparseHalfSuite.OneSite.boundary_pair": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SparseHalfSuite.OneSite.probabilities": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SparseHalfSuite.OneSite.three_frontier_laws": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Main_WitnessSiteData0": {
+      "source": "6f7f391ca843948415c4e5ccb6774c61bad31d162802c3f52563e568cfac1944",
+      "object": "a0773ee3e0e3494c05c135a6734a9f0cef982a0f5c953752a2288c582ea5418a",
+      "receipt": "fe000190e24a6fe8de415e4f2590c77920e64cb0dbd06eab306a9f1f15774072",
+      "seconds": 11.110588399984408,
+      "imports": {
+        "Main_WitnessSiteReader": "d380647b16156272703990b74f4669363040ddf6c89ceebcc1a81fec817d90d6"
+      },
+      "declarations": {
+        "SparseHalfSuite.OneSite.Leaf0.data": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Main_WitnessSiteLeaf0": {
+      "source": "1f9636f4c20f3f0f20bfcfdc8ef80114e7001ee0a81793d01a989778d71722c9",
+      "object": "5e8131ced593b453e3c4b905bd6cd8d3d71334f7673735251c49116ce6b19136",
+      "receipt": "6d49dec86cc2bc2e22b7b5d48eb0ad694e38a4526e7ef3675ad60de0e2beefe9",
+      "seconds": 16.61545360001037,
+      "imports": {
+        "Main_WitnessSiteData0": "a0773ee3e0e3494c05c135a6734a9f0cef982a0f5c953752a2288c582ea5418a",
+        "Main_WitnessSiteNetwork": "4384476205ab643b0189d9f43aa61cffbe7d3640d74338d3b1879c495b62eb76"
+      },
+      "declarations": {
+        "SparseHalfSuite.OneSite.Leaf0.verified": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SparseHalfSuite.OneSite.Leaf0.feasible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Main_WitnessSiteData1": {
+      "source": "8abc17ebefb478dad206b97b8e8103214a1520a23f4eb62f8d33d16202544055",
+      "object": "cdd6bd88c0a7e71b96ddf2d5fdf23df4f48b96d6082902174b778a5a53e95a15",
+      "receipt": "65eac2bf438007ff0b4a8c8314f615068193b55928ec771d5f7a21c06381996e",
+      "seconds": 10.49577420001151,
+      "imports": {
+        "Main_WitnessSiteReader": "d380647b16156272703990b74f4669363040ddf6c89ceebcc1a81fec817d90d6"
+      },
+      "declarations": {
+        "SparseHalfSuite.OneSite.Leaf1.data": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Main_WitnessSiteLeaf1": {
+      "source": "7ca29b2f87d6bb94f6ac01b233962fbba94285b3fd4c2792584684843f278c2b",
+      "object": "0c61ee7e280b2f31850234c9b2167a21bb78db4592c7a28cfc871fb3a39ebc9c",
+      "receipt": "76f8b64c99ef26195bb508ae24785918d7b04ad0a6cefc1831aea5ce0aee98c5",
+      "seconds": 15.00093390000984,
+      "imports": {
+        "Main_WitnessSiteData1": "cdd6bd88c0a7e71b96ddf2d5fdf23df4f48b96d6082902174b778a5a53e95a15",
+        "Main_WitnessSiteNetwork": "4384476205ab643b0189d9f43aa61cffbe7d3640d74338d3b1879c495b62eb76"
+      },
+      "declarations": {
+        "SparseHalfSuite.OneSite.Leaf1.verified": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SparseHalfSuite.OneSite.Leaf1.feasible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Main_WitnessSiteData2": {
+      "source": "0a94b42a9bed870786bd49430f25d2a1ecab1c8c5da6d68613f449a714391c37",
+      "object": "aff1dd0ce226ea621107fd213125aed445c9d29b8d0f427bc3bbd56996812c5a",
+      "receipt": "c1c24638885f02b20f24f0c1311f6fcb9556dacc3263f303957269d13e3d8d9d",
+      "seconds": 11.726380700012669,
+      "imports": {
+        "Main_WitnessSiteReader": "d380647b16156272703990b74f4669363040ddf6c89ceebcc1a81fec817d90d6"
+      },
+      "declarations": {
+        "SparseHalfSuite.OneSite.Leaf2.data": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Main_WitnessSiteLeaf2": {
+      "source": "f067c1a8034fb6df9f937373a6a8c478d8109f7e31adea385ef88bbfa656c178",
+      "object": "618c054405c68a0eb7bf7ffbb5bbd07ccddb9dbcedd23c65ec1c560c06af075f",
+      "receipt": "d27efc68e8fcf0c59840516be09c03d1f6519b11e416028165ddfacf4967757c",
+      "seconds": 21.12031199998455,
+      "imports": {
+        "Main_WitnessSiteData2": "aff1dd0ce226ea621107fd213125aed445c9d29b8d0f427bc3bbd56996812c5a",
+        "Main_WitnessSiteNetwork": "4384476205ab643b0189d9f43aa61cffbe7d3640d74338d3b1879c495b62eb76"
+      },
+      "declarations": {
+        "SparseHalfSuite.OneSite.Leaf2.verified": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SparseHalfSuite.OneSite.Leaf2.feasible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  },
+  "compiled_sites": {},
+  "compiled_consequences": [],
+  "external_mathematical_hypotheses": []
+}

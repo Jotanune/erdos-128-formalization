@@ -1,0 +1,14 @@
+{
+  "module": "Main_ForestDirectCorFrozenShelf",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 16.76717790000839,
+  "source": "4ab5c0c8eef6df03b9c753114dd6068ba880687178c32e8eb41021702124054f",
+  "olean": "65f2808506cc36713033676910cd098a542ec74394ebbbff578eeffaf82c8dbf",
+  "local_import_sha256": {
+    "Main_ForestFrozenTable": "ad02341fca6497546e28fe7a2ab2bf789164995e99598c7bc7acdfdb543d710a",
+    "Main_ForestDirectCorShelves": "eed5311751251746ce0904374392f951cd42e465855c8ffe8ec3a6bd27aeb507"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.Correlated.frozen_shelf_law' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

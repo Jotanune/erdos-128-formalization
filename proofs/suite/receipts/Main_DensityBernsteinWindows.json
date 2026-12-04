@@ -1,0 +1,20 @@
+{
+  "module": "Main_DensityBernsteinWindows",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 2.639576399989892,
+  "source": "8685041e677c22a0fd308825671bf1d2c46d815da19e31fe033fcc1b627b954b",
+  "olean": "6c32d5b9c4123c2aff8f75b4cb9054ce154440c069eb730b8f672495b8875f5a",
+  "local_import_sha256": {
+    "Main_DensityBernsteinBox0": "842f7d410a3a19fd08d369f96fda07160343035e214c748775f529b8cd1e8d2d",
+    "Main_DensityBernsteinBox1": "2997749f9292a78fd422c8b51348122b3e44e2a1316b0492b79d936ef5034564",
+    "Main_DensityBernsteinBox2": "4792063bc19174c40ab7678f89a1156392eb7116d0d5b2d04c6b5fb81f03defd",
+    "Main_DensityBernsteinBox3": "4b31d4c74b9160b7e28e22293af1f7c048faf1ba07a98211f3a5deb397a840a2",
+    "Main_DensityBernsteinBox4": "9c93e27ac0e26ad1a53bb0692617a22b14928f6bd0eb93bc7fb89bc101d4c621",
+    "Main_DensityBernsteinBox5": "4b1f6e6d99c067d02a679a95cb141d71c72d64e19de661c410f1d88066beae48",
+    "Main_DensityBernsteinBox6": "69d723a693373de29b86b2c55d4e7753c37ea3fe1ecfb4614d27b35cda346eff",
+    "Main_DensityBernsteinBox7": "410ab30e7d54d006996f148e37aebf2c872d858ec4e674d387199bf682696c93"
+  },
+  "output": "'SparseHalfSuite.DensityWindow.diluted_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.explicit_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

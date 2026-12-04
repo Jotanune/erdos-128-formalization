@@ -1,0 +1,10 @@
+{
+  "module": "Main_SpectralSeparation",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.928760499984492,
+  "source": "4dde6ba09f984b2c516bb9a60a604934b575339b8089687af68d439fb5ebd534",
+  "olean": "178d8e78ec01d7ac3c51f9195147fbdae3c72b69bcc975e526f509ca47ee3f2b",
+  "output": "'SparseHalfSuite.ReplayBounds.unique_below' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.complement_norm' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

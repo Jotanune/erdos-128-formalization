@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelFibreDegree",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.362859399989247,
+  "source": "4c6464c310374a30d0ab369ef6e2e6196e4f3cdf18c55a3ceba3f0025f3c12c4",
+  "olean": "392a5a56e485bd2ef072ea6a3376c79f8cf45d6cc035151c466e37587bd2a35a",
+  "output": "'SparseHalfSuite.Graphon.fibre_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.matched_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

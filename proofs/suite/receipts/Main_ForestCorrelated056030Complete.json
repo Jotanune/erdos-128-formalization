@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestCorrelated056030Complete",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.425092299992684,
+  "source": "c1a0cbeed7ed5c4e76e3eb2e02440e210e61c65fb7fc772c51707e75c87aee9e",
+  "olean": "6799d20b3f3c56d441512621c545f42ff94bd83b9309a2513d07660ce530eb8f",
+  "output": "'SparseHalfSuite.Correlated056030.left_grid' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.Correlated056030.right_grid' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.Correlated056030.verified' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.Correlated056030.terminal' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

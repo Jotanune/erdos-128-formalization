@@ -1,0 +1,16 @@
+{
+  "module": "Main_HistoricalAtomFibre",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 5.343670000031125,
+  "source": "878a446ecb18a55209b77131c657d96c4d0094ec08b63886413894b0228d1306",
+  "olean": "2698bdefd557ea7db0d7aefa63b86ee0c2a4c75a95eb1afab25d1f310d96ca06",
+  "local_import_sha256": {
+    "Main_HistoricalAtomNeighbour": "622ae3c412541850679f9b3012059b46a6ad2742a8b76429a92f50a726cd4d39",
+    "Main_HistoricalAtomAttach": "d15295c0e4b95fb16652e116d5c02b8001c9824add1baf09a8a6fb487ef876f4",
+    "Main_HistoricalAtomScalar": "70847fd52c842f2e5df811b1f7aa5eb1abe7431b217ae79375d4953ca6483e40",
+    "Rigidity_ThreeBlocks": "f8e895b59893d598539251897d21d09c234cf2c7123d2f111da3d049ba31667b"
+  },
+  "output": "'SparseHalfSuite.HeavyFibre.heavy_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.HeavyFibre.heavy_atom' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

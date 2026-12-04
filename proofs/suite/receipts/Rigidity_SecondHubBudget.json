@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_SecondHubBudget",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.34752439998556,
+  "source": "4519507204ca94be0f71850d8855c269810a303b6bdc59035c886fb21f61981d",
+  "olean": "6e4f1d35e6c867819d5ecb0d88d1f7ba26d73cacb7d93a542556f6db93b709de",
+  "output": "'SparseHalfSuite.Graphon.SecondOccurrence.unpaid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.hub_exhaustion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.hub_half_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

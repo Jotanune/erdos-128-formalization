@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "1f8c96891328849f6c6775121a44a4ed95a3b64d498860f42d5f2da1027634f8",
+  "olean": "1365ab58def26fd79de08f64d61f3a389118c005be0a76974c4f1a365e11b39e",
+  "threads": 1,
+  "seconds": 3.552993510002125,
+  "output": "'SparseHalfSuite.Cuts.purity_cell_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.interior_cell_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.signed_cell_discount' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.capped_charge_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_RegionalPeel",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.586214899958577,
+  "source": "d98e585df898aaaac98d73ac8424ae70bcb3799fbc1724ac56c9e133d6fb6642",
+  "olean": "6fe353661d2910e5a8ed28cff474590f45ead90899ed973b94c3a5f7d9a0359d",
+  "output": "'SparseHalfSuite.TraceCut.descending' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.TraceCut.reaches_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.peeled_properties' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

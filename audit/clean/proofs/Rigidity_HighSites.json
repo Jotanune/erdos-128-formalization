@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "96dd5af39eed5762350e2aea6c5cb21a7bf37e82b763613c8f45f163f10a60f4",
+  "olean": "fe43ca928687d2d659b088fca8214b587d7f361f06b1f4b04eacc5a0bb4e38d8",
+  "threads": 1,
+  "seconds": 4.453965589997097,
+  "output": "'SparseHalfSuite.Deletion.shared_class' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Deletion.single_holes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.high_trace' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.high_nonedge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.high_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

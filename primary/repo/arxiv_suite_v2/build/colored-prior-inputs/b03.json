@@ -1,0 +1,52 @@
+{
+  "cycle": 3,
+  "threshold": "489/20000",
+  "scope": "minimum interior cut energy i(G,w) <= 411/10000",
+  "reader_sha256": "50e65c8a570f7ce5875b29a3b73b4a210d5bd5d731bbff7265e8fddb75bdc4a4",
+  "checked_fields": [
+    "arithmetic",
+    "proof_profiles",
+    "prior_guards",
+    "checkpoint"
+  ],
+  "evidence_sha256": "d1440392928ba824d3462977249a56e19dbda998df9408709ddab9384dba6845",
+  "inputs_sha256": {
+    ".aporithm/research/COMPLETADO_02445_20261121/ckpt_root1.json": "210eaa81ee571963bc8bade1d250f07cdff8a2923f94600101838964260687d3",
+    ".aporithm/research/COTA_GLOBAL_0249/AUDITORIA_ACOPLAMIENTO_DEL_CONTRASTE.md": "fb4078242ec07564a5e082a5e6c2cde8311a0b1ef9bf874dd9255c6acb2ba28c",
+    ".aporithm/research/COTA_GLOBAL_0249/COTA_POR_DOS_REFERENCIAS.md": "88e261d0b00b7c2722e4539c5ead45a8cccb7487e692dfb5c66f96910136efff",
+    ".aporithm/research/PAPER_FORMALIZACION_ERDOS128/proof_audit/MAPA_COMPLETO_DE_LA_PRUEBA.md": "d9a02174d415d1a7caf7873550c634852a15929d38d139d7c925ecdd7a70d391",
+    ".aporithm/research/VALIDACION_NUCLEO_02450_20261121/PAQUETE_REVISION_PRIVADA_02450.md": "4686f6b9f50997e454a1b1650dbf8c04ea96e72b27cbee57dbdd2565cc280600",
+    "Investigacion_Posterior/COTA_UNIVERSAL_Y_PRECIOS.tex": "bda2253ab64a69e5bc40422158ab7b87ce211d8807ee24b476928f08aef213b1",
+    "nexus_bound/.venv/Lib/site-packages/nexus/__init__.py": "a77e28a7eaa304c8bca5768f909ee02979bf65e7f42bb5644cdf898a920d1ac3",
+    "nexus_bound/.venv/Lib/site-packages/nexus/coverage.py": "d458a28c6e502b74d2965583cab0523a57b16b829c2b8fa624b5e8fcfe30f06a",
+    "nexus_bound/.venv/Lib/site-packages/nexus/domain.py": "5bdaa9c8f047578f937e5878964150765fef456f7ba96269ea41e94bb4d74189",
+    "nexus_bound/.venv/Lib/site-packages/nexus/dominance.py": "60b9194c98cb61cf25b5719430b105787cd340dfa0b75c835b6e79efda89a172",
+    "nexus_bound/.venv/Lib/site-packages/nexus/focus.py": "52ed1c5ea71dffb2d2cfe4d374098c62e0738cf90f42b37be94d3aa315c1306a",
+    "nexus_bound/.venv/Lib/site-packages/nexus/formats.py": "ad8e7faa337284a546067e31eca2a3711b229ff1055d1f258e4f9a24efe4f59b",
+    "nexus_bound/.venv/Lib/site-packages/nexus/harness.py": "3bb030519f84bec7b7dba102fdef2116c48fe47c5b70a1948f474d530d9c0798",
+    "nexus_bound/.venv/Lib/site-packages/nexus/inputs.py": "74d14fc06245a508c6214ee304a8450043aa86fffc7c8198ff090a300fc119dc",
+    "nexus_bound/.venv/Lib/site-packages/nexus/leverage.py": "a8b39ae28dabc9f7c5a97db6e05bbfe115e6dbdfbe4f82942283317586f2fa74",
+    "nexus_bound/.venv/Lib/site-packages/nexus/nogo.py": "4faec721f2d742c46ae67ac917ae616b1002299c616d6ffb4971d7c57f9d48b7",
+    "nexus_bound/.venv/Lib/site-packages/nexus/policy.py": "78ecf5cc720621fd6a59a86160e1013e61168e62913fced6742f659410d4a9ab",
+    "nexus_bound/.venv/Lib/site-packages/nexus/ports.py": "fe5fb1468ff8258bf5e1e87a282157263bf8d74095129360db34a5829ad8eab1",
+    "nexus_bound/.venv/Lib/site-packages/nexus/semantic.py": "f362018776c5c267c0cc831099800d6853a2ae43824d4aee86ba29055ccbd828",
+    "nexus_bound/.venv/Lib/site-packages/nexus/space.py": "208df8fcd9a8473e09a2d6baa2a41f99c07d38248f8b96ba165043d996bb7e4e",
+    "nexus_bound/.venv/Lib/site-packages/nexus/zoo.py": "6e9ae64f5b64174ff94ecf8393e37ec4af24499167734393227e29cd26e1e9f3",
+    "nexus_bound/PINCH_POINT_AUDIT.md": "476b23398dbc188dc2014c21bc6bfa466b4ee8a4387d33ee64ec40feeea5e039",
+    "nexus_bound/cycles/b02/audit.md": "45b942df79c42e0430710fc39a1d3100373bbce7268c544af32f7e5eb4af9054",
+    "nexus_bound/cycles/b02/compact_cut_guard.md": "3da21d36c6bc31568b342dbca758f5a2eeac731e30e9ddee7dfcec576f3066cf",
+    "nexus_bound/cycles/b03/audit.md": "032db525ed2c7bfb83615dca3d8a522377fa2c847824cc85572411bd19de29cb",
+    "nexus_bound/cycles/b03/audit_certificate.py": "5bcedd47218ca2b0a4fd832682b8616a203f72d1fd41e6bcbd8fd373f162b9d5",
+    "nexus_bound/cycles/b03/certify_receipt_formalizer.json": "57f0e7adefef656da380ce1628b05e5e9947953e1582bdd756544e6d193c9737",
+    "nexus_bound/cycles/b03/checks_auditor.json": "a3f43700ef7f132fbde42984b375c2ab03768a1f424bf390ec01335e3e8a5283",
+    "nexus_bound/cycles/b03/discovery_receipt_auditor.json": "40c44fa7139c49661c47987304f105f1aacf6ae9f1bee41b78018b770eae3ddd",
+    "nexus_bound/cycles/b03/handoff_auditor.json": "99e2bf164bb45f1771131caf6f5a98b9316b1dfead19d83403f3e59c32e01833",
+    "nexus_bound/cycles/b03/strategy.md": "82dd020240325f96e6b551f96be6baa25bd9602966458bfe423b94ddf4eea708"
+  },
+  "external": {
+    "project_file": ".aporithm/research/PAPER_FORMALIZACION_ERDOS128/proof_audit/MAPA_COMPLETO_DE_LA_PRUEBA.md",
+    "sha256": "d9a02174d415d1a7caf7873550c634852a15929d38d139d7c925ecdd7a70d391"
+  },
+  "seconds": 0.09299999999348074,
+  "provenance": "original rational checks and literal receipt comparison"
+}

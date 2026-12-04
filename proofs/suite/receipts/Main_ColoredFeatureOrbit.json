@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredFeatureOrbit",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 9.858186000026762,
+  "source": "ebf029b9f45af25c1de059b1415b62457034bfff8369ec0901d2a39e6e9d46d8",
+  "olean": "3e9a9969e2bcf369cee444fe7cf2cfc6d20a41bc82ed07427d6347d3a1c10ea4",
+  "output": "'SparseHalfSuite.ColoredCuts.feature_rename' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.feature_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_AtomAnchor",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.645873700035736,
+  "source": "873432eb36bfa38882863f07aec12f5491daa2b07b7400ecbe8e67dcd863b706",
+  "olean": "1cca37e2b3fbd9279ea05674e4c0ec9ba8ab35ed33b0394f05b56e43b9e1c876",
+  "output": "'SparseHalfSuite.Graphon.binary_neighbour_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.atom_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

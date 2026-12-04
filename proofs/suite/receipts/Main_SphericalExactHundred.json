@@ -1,0 +1,13 @@
+{
+  "module": "Main_SphericalExactHundred",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.943948599975556,
+  "source": "5dc7fa64d0afdcdef334f5790f8f21f7c3c42fcd9e335cc0a235150d74dd917a",
+  "olean": "1b57d3217a7863e5bed2ff284e89abd39d8fa7f746f5bcdfaae14a89a43f65e9",
+  "local_import_sha256": {
+    "Main_SphericalExactTables": "0b4ee69465c55803badaec726a2d6ca8413cf684d319c9461d288976002ce941"
+  },
+  "output": "'SparseHalfSuite.SphericalExact.higman_sims_table' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

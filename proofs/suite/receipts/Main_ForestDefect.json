@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestDefect",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.744700499984901,
+  "source": "7f8604e71d6565f797f4398cecfbbe627414a5d0a0792e933849312285746a10",
+  "olean": "d6e9805d664c73fba279af2dce089397a20f23358174b6703ede2eb47a9aa639",
+  "output": "'SparseHalfSuite.Cuts.crossing_defect_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.crossing_defect_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "029e244f13faf88e9acef204a121fc68966b8096c255ce861633249a79d77390",
+  "olean": "f270343e32fe39341e9d0b804f54ba177eeddb2902fc5836e16dd4a3d64bc7b0",
+  "threads": 1,
+  "seconds": 2.982897370999126,
+  "output": "'SparseHalfSuite.PentagonGluing.ten_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonGluing.ten_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonGluing.path_law' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.PentagonGluing.physical_path_cut' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

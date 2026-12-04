@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_CycleCutLaw",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.1495221000514,
+  "source": "3ac95cdb7a70ab91c84dfe98335844163e5a854e50ad71830ee3330ea51e64a5",
+  "olean": "e5b73d328ef89ecde710fb461a866a4a013fec75ba06fa12d5fa370a271e8ff6",
+  "output": "'SparseHalfSuite.PentagonGluing.induced_path' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonGluing.arc_halves' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

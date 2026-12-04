@@ -1,0 +1,10 @@
+{
+  "module": "Main_ConvexEnvelope",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 18.123131099971943,
+  "source": "843f72f59ae57c6499695b1fbd908b59ed01eb7b887dae3556b3ac5c4b4c4360",
+  "olean": "d611b8fec9ba50060a32f4ec65f09d869014c9b44e2e826ae259445c7fbba3ac",
+  "output": "'SparseHalfSuite.Cuts.residual_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.convex_residual_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

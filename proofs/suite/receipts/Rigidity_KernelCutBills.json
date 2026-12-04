@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelCutBills",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.35946020000847,
+  "source": "53824b676e1915d18fd6d11556f8f2fc5e6bad57e13d37c8accc0066843c7672",
+  "olean": "c0de985c12cce106bc13df00662f4fbba64d464619a60311a057373704bfe285",
+  "output": "'SparseHalfSuite.Graphon.rectangle_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.rectangle_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.rectangle_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.rectangle_independent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.rectangle_mantel' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

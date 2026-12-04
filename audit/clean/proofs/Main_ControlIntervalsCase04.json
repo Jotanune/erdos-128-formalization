@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "d588de2fc2e00e8651d9bde342a1c78b646ccee4119ec81b79426315ccfe8d4a",
+  "olean": "473b0f7dcd793e5209996b855606267c6efaddf42f27aa60ff9d175e57759beb",
+  "threads": 1,
+  "seconds": 2.2446696639999573,
+  "output": "'SparseHalfSuite.ControlIntervals.Case04.header' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlIntervals.Case04.rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlIntervals.Case04.physical_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

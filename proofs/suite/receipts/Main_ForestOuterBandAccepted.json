@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestOuterBandAccepted",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.823321699979715,
+  "source": "6eea6eac7992353b973b528187aeaa8cefef79db0ff80355db914c89cfc7ce9d",
+  "olean": "f71d6ce576be42eec509613a5f9a1797b319d4aa20162e8cbf0d91e52720cb4c",
+  "output": "'SparseHalfSuite.OuterBand.all_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.OuterBand.all_thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

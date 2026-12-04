@@ -1,0 +1,15 @@
+{
+  "module": "Main_ForestVectorLast1_072_024",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 5.941780299996026,
+  "source": "69838add9a89ce42233da5184b4424bef02551bffc516d5e593ca02e54bdf9e6",
+  "olean": "8f66cbe4eb5832cd2e45f78fc2ff560ea1c4381bd09d7218b95d865c96513afb",
+  "output": "'SparseHalfSuite.VectorLast1_072_024.checked' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n",
+  "local_import_sha256": {
+    "Main_ForestVectorTables": "7f48747f1f8f7b95915e8659f0eac0858165519938badac854e1145cb0cc3ac7"
+  },
+  "native_build_manifest": "b0b60b5c6c9fb479a7f875ca6406ff36904b5d36e27b389e07b78b138e565e54",
+  "native_log": "7b256198b8ad7b1958f14117445c80a019d18acf4c1bd1ed01ceca829c4e1548"
+}

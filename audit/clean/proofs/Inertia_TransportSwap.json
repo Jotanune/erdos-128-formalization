@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "2bcfdd58a1455e9bcef167d12b45d15b87005e82b3903321fd0fcdbb4a6ec96a",
+  "olean": "cc4e21ffd0384ca01c5f7ffa18c4fe3a8a2b6736f63fe7c5a7a2def6dc25bb02",
+  "threads": 1,
+  "seconds": 3.2698413519974565,
+  "output": "'SparseHalfSuite.Transport.move_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Transport.move_incoming' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Transport.loss_change' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Transport.maximal_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

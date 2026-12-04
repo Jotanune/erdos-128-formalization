@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "89590080ca7c695d4de7432c0dfdaef8bd9e7e0b0286046663a68ddf3d45a9c8",
+  "olean": "52e77e1c3ecf29ef67f2504c8c654b5cb8d9d0594e7d68c23aa30fbc2c5d307b",
+  "threads": 1,
+  "seconds": 4.042193176999717,
+  "output": "'SparseHalfSuite.ForestArithmetic.Expr.eval_substitute' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.Expr.checkUpper_substitute_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.checkParametricCubic_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.checkParametricQuadratic_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.checkParametricCubic_reject_reversed' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.checkParametricQuadratic_reject_reversed' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.parametric_negative_control' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.parametric_degenerate_control' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.parametric_shared_parameter_control' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

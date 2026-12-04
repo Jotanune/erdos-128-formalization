@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyCorrectedPair",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.097600000037346,
+  "source": "c9fe767a32132be024ba87a6a4415df2563fb856fdf4b79a098f73cde9e19c0c",
+  "olean": "1293199f8197176eda48c529e176abaf912cc27d75a4e8aead8d626854c59959",
+  "output": "'SparseHalfSuite.ReplayBounds.corrected_motion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.strict_corrected_child' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

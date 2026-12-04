@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "c0aa4056c867e102765d0a17ad4f7f5d22ba678122b5b0169b6bc065e4fc37da",
+  "olean": "967f3f9392b436098b06a9e29675bd8bf93ac327bffe1d240ae3a9cc9043472d",
+  "threads": 1,
+  "seconds": 2.0017698429983284,
+  "output": "'SparseHalfSuite.ControlExtrema.stopped' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlExtrema.search_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

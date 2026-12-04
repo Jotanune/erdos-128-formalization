@@ -1,0 +1,17 @@
+{
+  "module": "Main_HistoricalCheapComplete",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 20.413411000045016,
+  "source": "22d9f297d9d1b0b9b208016fa3ef212b927e652a3751d7e71d6da588be9b2558",
+  "olean": "e5522c3710fdac4a98a6649ea807e2f30bb08113aa310b7e7954f756debb54ad",
+  "local_import_sha256": {
+    "Main_HistoricalCheapDouble": "bcb636dc60f68392440dcdf9e9bc5c27f76da5ee69149ed3a24037f3a8ecb4b8",
+    "Main_DensityPurchasesPhysical": "30e89070f4b934c7073c9d76b86491cbeb16ee1161b182e4c34479ebf5f2e44d",
+    "Main_HistoricalCheapMeans": "830c4b9def57c92dcad2e37e92276dea488f9dd3a0dffc54daffb6fae117a780",
+    "Main_HistoricalCheapLottery": "e2ebff60d0461e495a99af89fe3de3f985afb409fc96f989a46cd3c260ca2f23",
+    "Main_HistoricalCheapReduction": "601dbc2ac2dd214bd6dc0f39fe94cd1cf204f31dd1023b59aace595842d8c282"
+  },
+  "output": "'SparseHalfSuite.CheapHistorical.concentrated_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CheapHistorical.cut_three_eightieths' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

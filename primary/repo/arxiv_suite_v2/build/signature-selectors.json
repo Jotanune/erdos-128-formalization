@@ -1,0 +1,25 @@
+{
+  "graph": "Higman-Sims",
+  "weights": "uniform",
+  "references": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "minima": [
+    "77/3042",
+    "5/224",
+    "27/1250",
+    "1319/61250"
+  ],
+  "quotient_keys": 11,
+  "source_sha256": "871580577482d71c283f18e3b8de045f792d0a50be184451d268bce7bbb43d74",
+  "audited_functions": [
+    "build_higman_sims_and_auts",
+    "canonical_quotient_key",
+    "exact_Bm_for_A_frac",
+    "verify_phase_CD_higman_sims_falsification"
+  ],
+  "archived_audit_sha256": "0ff25a7414e81d28efbcff326b2aee2faf944dcb4cf3ce28be34eecf1eaa1b69"
+}

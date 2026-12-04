@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "75191c42f325a92e6c36263a79b14991a1b8c2b3ab2ffb7513ba17b1555de9a0",
+  "olean": "d92d30cf11d13bf12c56cad8c6ae96009445030290f1082b2a400f631f31d368",
+  "threads": 1,
+  "seconds": 1.7988820570026292,
+  "output": "'SparseHalfSuite.ColoredCuts.integrate_last' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.marked_last_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

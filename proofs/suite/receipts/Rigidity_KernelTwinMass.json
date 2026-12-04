@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelTwinMass",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.293434799998067,
+  "source": "85eeccf55c9a73257af598ec93d18aefe3e5e5df60447c7337b1716f7ee866e8",
+  "olean": "6b77cfa0493dd15df933a3a155c7fa72be40aa7a071557a6e8a7222f0d1d1c6a",
+  "output": "'SparseHalfSuite.Graphon.common_integral' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.common_atom_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

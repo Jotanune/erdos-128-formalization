@@ -1,0 +1,30 @@
+{
+  "name": "mainTypes_80",
+  "command": [
+    "wsl",
+    "-d",
+    "Ubuntu-24.04",
+    "--user",
+    "root",
+    "--cd",
+    "/mnt/d/Proyectos/Mates/Erdos128/arxiv_suite_v2/build/printed-theorem-types",
+    "--exec",
+    "/usr/bin/timeout",
+    "-k",
+    "0.1",
+    "59",
+    "/usr/bin/unshare",
+    "--mount",
+    "--propagation",
+    "private",
+    "/bin/bash",
+    "./lean_native.sh",
+    "mainTypes_80.lean"
+  ],
+  "seconds": 12.087656199990306,
+  "returncode": 0,
+  "threads": 1,
+  "timeout": 59,
+  "output": "TYPE SparseHalfSuite.ControlExtrema.fixed_costs\nSparseHalfSuite.ControlExtrema.fixed_costs : ∀ (j : Fin 60),\n  (SparseHalfSuite.ControlExtrema.fixedControl j).betaValue =\n    ↑(SparseHalfSuite.ControlExtrema.fixedControl j).num / ↑(SparseHalfSuite.ControlExtrema.fixedControl j).den\n'SparseHalfSuite.ControlExtrema.fixed_costs' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\nTYPE SparseHalfSuite.CriticalControls.changed_physical\nSparseHalfSuite.CriticalControls.changed_physical : SparseHalfSuite.beta\n      (SparseHalfSuite.CriticalControls.adjacency SparseHalfSuite.CriticalControls.changedGraph)\n      (SparseHalfSuite.CriticalControls.caps SparseHalfSuite.CriticalControls.changedGraph) ≤\n    1224 / 82369 ∧\n  SparseHalfSuite.CriticalControls.bill SparseHalfSuite.CriticalControls.changedGraph\n        (SparseHalfSuite.CriticalControls.actual SparseHalfSuite.CriticalControls.changedGraph\n          SparseHalfSuite.CriticalControls.changedFree) =\n      1224 / 82369 ∧\n    3 / 125 < 4306971 / 164738000\n'SparseHalfSuite.CriticalControls.changed_physical' depends on axioms: [propext, Classical.choice, Quot.sound]\nTYPE SparseHalfSuite.CriticalControls.distinct_budgets\nSparseHalfSuite.CriticalControls.distinct_budgets : SparseHalfSuite.CriticalControls.correctedComponents\n      SparseHalfSuite.CriticalControls.fixedGraph [1, 4, 5, 6, 7, 8, 10, 13, 16, 17] [7, 8, 10, 13, 16, 17] (1 / 6) =\n    (12389 / 364500, 8639 / 364500, 0) ∧\n  SparseHalfSuite.CriticalControls.correctedComponents SparseHalfSuite.CriticalControls.changedGraph [5, 6, 16, 17]\n      [16, 17] (78 / 287) =\n    (4484721 / 164738000, 4306971 / 164738000, 3385 / 329476)\n'SparseHalfSuite.CriticalControls.distinct_budgets' depends on axioms: [propext, Classical.choice, Quot.sound]\nTYPE SparseHalfSuite.CriticalControls.same_edges_different_weights\nSparseHalfSuite.CriticalControls.same_edges_different_weights : SparseHalfSuite.CriticalControls.fixedGraph.rows =\n    SparseHalfSuite.CriticalControls.changedGraph.rows ∧\n  SparseHalfSuite.CriticalControls.fixedGraph.units ≠ SparseHalfSuite.CriticalControls.changedGraph.units ∧\n    2 *\n          SparseHalfSuite.CriticalControls.bill SparseHalfSuite.CriticalControls.fixedGraph\n            (SparseHalfSuite.CriticalControls.weight SparseHalfSuite.CriticalControls.fixedGraph) =\n        8 / 27 ∧\n      2 *\n          SparseHalfSuite.CriticalControls.bill SparseHalfSuite.CriticalControls.changedGraph\n            (SparseHalfSuite.CriticalControls.weight SparseHalfSuite.CriticalControls.changedGraph) =\n        1191 / 4018\n'SparseHalfSuite.CriticalControls.same_edges_different_weights' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\nTYPE SparseHalfSuite.SignLaw.additive_window\n@SparseHalfSuite.SignLaw.additive_window : ∀ {I Ω : Type} [inst : Fintype I] [DecidableEq I] [inst_2 : Fintype Ω]\n  (A : R3Spectral.M I),\n  R3Spectral.symm A →\n    (∀ (i j : I), 0 ≤ A i j) →\n      ∀ {w : R3Spectral.V I},\n        SparseHalfSuite.capacities w →\n          ∀ {X : R3Spectral.M I},\n            X ∈ R3Spectral.corr →\n              ∀ {p : Ω → ℝ},\n                SparseHalfSuite.capacities p →\n                  ∀ (s : Ω → R3Spectral.V I),\n                    (∀ (a : Ω) (i : I), s a i = 1 ∨ s a i = -1) →\n                      SparseHalfSuite.SignLaw.Angular p s X →\n                        SparseHalfSuite.SignLaw.GWRatio →\n                          R3Spectral.form A w w ≤ 3197 / 10000 →\n                            R3Spectral.gramCost A w X ≤ 3 / 50 →\n                              √(SparseHalfSuite.SignLaw.avg p fun a => |SparseHalfSuite.OddRepair.moment w (s a)| ^ 2) ≤\n                                  1 / 100 →\n                                SparseHalfSuite.beta A w ≤ 237201 / 10000000 ∧ SparseHalfSuite.beta A w < 3 / 125\n'SparseHalfSuite.SignLaw.additive_window' depends on axioms: [propext, Classical.choice, Quot.sound]\nTYPE SparseHalfSuite.extreme_optimum\n@SparseHalfSuite.extreme_optimum : ∀ {ι : Type} [inst : Fintype ι] [DecidableEq ι] {A : R3Spectral.M ι},\n  R3Spectral.symm A →\n    (∀ (i : ι), A i i = 0) →\n      (∀ (i j : ι), 0 ≤ A i j) →\n        ∀ {w : R3Spectral.V ι},\n          SparseHalfSuite.capacities w →\n            ∃ f ∈ SparseHalfSuite.halves w,\n              SparseHalfSuite.energy A f = SparseHalfSuite.beta A w ∧ (SparseHalfSuite.partialSites w f).card ≤ 1\n'SparseHalfSuite.extreme_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]\nTYPE SparseHalfSuite.first_order_half\n@SparseHalfSuite.first_order_half : ∀ {ι : Type} [inst : Fintype ι] [DecidableEq ι] {A : R3Spectral.M ι},\n  R3Spectral.symm A →\n    (∀ (i : ι), A i i = 0) →\n      (∀ (i j : ι), 0 ≤ A i j) →\n        ∀ {w f : R3Spectral.V ι},\n          f ∈ SparseHalfSuite.halves w →\n            (∀ g ∈ SparseHalfSuite.halves w, SparseHalfSuite.energy A f ≤ SparseHalfSuite.energy A g) →\n              ∀ {u v : ι}, u ≠ v → 0 < f u → f v < w v → R3Spectral.row A f u ≤ R3Spectral.row A f v\n'SparseHalfSuite.first_order_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "source_sha256": "1da19577bdc7938fbec10dd82ae7c90764542acd4b2269b7294dc5fb511e52eb"
+}

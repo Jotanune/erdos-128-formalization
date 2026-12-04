@@ -1,0 +1,16 @@
+{
+  "module": "Main_ColoredBaseKinds",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.907246400020085,
+  "source": "020b8e324b4152f87a64489bc538ed9aacd7f17fdba5ab415c95815b1e0f0fc6",
+  "olean": "437d154008733f74c83dfeb5f244891d049badbc80cc93038718c637855e78c1",
+  "local_import_sha256": {
+    "Main_ColoredBooleanCuts": "c399b1392c94b148c7978364566781b8c6aa0f89812ab9cb7f15fbc75e72e065",
+    "Main_ColoredBooleanAnchors": "b9bbbc67f33cffc6e6ac7e01f579ab16fc7d4d86044b1aa1800fa96507f10c1d",
+    "Main_ColoredBooleanQuota": "b5c87be25898e5e390fc490203879c51fdc784bc1b20fff4b3c453e5adbdacfd",
+    "Main_ColoredFlagEncoder": "829f754d597579c4dcb9ec6b46fa32ba957603105152e6bb57d9cbfaf6e3154e"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.move_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

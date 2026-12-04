@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "8aeaed12d0fb096884b1e94a6fcc9dccc6f5ab5f2885f1a093499065ad5d03b4",
+  "olean": "e8987a0bfe36d5e1e942dedfb3b846aa8b11480f373342df66af0aa4f78abbaf",
+  "threads": 1,
+  "seconds": 2.9207765969986212,
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.price_slices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.plain_base_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.plain_geo_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.anchor_index_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.anchor_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.scalar_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.product_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

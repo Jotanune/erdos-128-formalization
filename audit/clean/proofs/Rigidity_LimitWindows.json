@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "dbda25114ee4a0eb82e51d35b3e729989d2ef7384923e63f0779462ce3381a34",
+  "olean": "3280662779573f798c3d965d34ad3874dc639f29d5d0e4100edcf99921af6327",
+  "threads": 1,
+  "seconds": 1.7075682760005293,
+  "output": "'SparseHalfSuite.KernelWindows.independence_window' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.KernelWindows.defect_window' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

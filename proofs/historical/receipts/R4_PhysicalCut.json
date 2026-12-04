@@ -1,0 +1,8 @@
+{
+ "module": "R4_PhysicalCut",
+ "source": "29e88e4a3335736b502291e729e3093ba81dc662b13053cfa4622fd97ff0e86a",
+ "olean": "54b59dc157909153f8cc6eda63502298f86f36d1bab0c4d7ef251d9c43067f74",
+ "seconds": 12.26500000001397,
+ "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+ "output": "'R4Rounding.usingBCLCut' depends on axioms: [propext, Classical.choice, Quot.sound]\n'R4Rounding.usingSphereCut' depends on axioms: [propext, Classical.choice, Quot.sound]\n'R4Rounding.physicalCut' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

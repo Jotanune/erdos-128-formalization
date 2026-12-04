@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestCoordinates",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.90651970001636,
+  "source": "48bef2fa3bd6b0946d24ea8eb59c98f81188ccdbc09c8dad32d1bc3c1b15bc7a",
+  "olean": "b40a649a8aa18512b46dcba173d9eacb5fdd046fac379b8e2cecf5cd27d97271",
+  "output": "'SparseHalfSuite.Cuts.envelope_decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.independence_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.shore_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

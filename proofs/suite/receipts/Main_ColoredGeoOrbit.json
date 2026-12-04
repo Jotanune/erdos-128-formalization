@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredGeoOrbit",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.033868900034577,
+  "source": "e3dc130cdf787ab6919266d4694e71fd6708c8ddd58295bdb6c34f6bb255f1e7",
+  "olean": "e3c007a121e923368d6a721abd647443c170fbbc33434bbbb7aa521e8f4ecdb6",
+  "output": "'SparseHalfSuite.ColoredCuts.orbit_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.geometric_orbit_average' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

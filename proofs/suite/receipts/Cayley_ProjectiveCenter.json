@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_ProjectiveCenter",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.083955399983097,
+  "source": "622b898b03fd2e0fb3a8eac2051a141ebd177ec70f733e14518b58ebf4d3b338",
+  "olean": "582708945e79f975142082c47d1654e6164ab3ba36819ace8bb5e1bf61d69a09",
+  "output": "'SparseHalfSuite.Regular.undo' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.scalars_normal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.projective_center' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

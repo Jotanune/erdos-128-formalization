@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "150cd36d31e4074ec069446b09ff64e9c7765e84e6d74817c93d850d90abffb4",
+  "olean": "d611b8fec9ba50060a32f4ec65f09d869014c9b44e2e826ae259445c7fbba3ac",
+  "threads": 1,
+  "seconds": 2.5356465299992124,
+  "output": "'SparseHalfSuite.Cuts.residual_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.convex_residual_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

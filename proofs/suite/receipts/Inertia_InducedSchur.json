@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_InducedSchur",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 16.639681199972983,
+  "source": "a038a122063bec55cb0e6acbf41d8db27f9931bd42c722fd14242a11bb705a5b",
+  "olean": "9a5b7dfa9b3f4ffa8f613968e6d2aeacc87f863d8f14d1cef2546b59f01af373",
+  "output": "'SparseHalfSuite.Schur.inverse_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Schur.induced_schur' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

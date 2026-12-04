@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "b5b3d36940995cc31376fa8ecb70f40a1c8a63d01a59a48c5b2f6e19358b5b98",
+  "olean": "6f7ce879c8f47a8ab9fb5f247904cace949c16480e23a1e9f2725ddc81eb58ed",
+  "threads": 1,
+  "seconds": 2.609576836999622,
+  "output": "R4_CenteredDual.lean:48:0: warning: automatically included section variable(s) unused in theorem 'R4Dual.gramWeakDual':\n  [DecidableEq \u03b9]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq \u03b9] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\n'R4Dual.projectionDual' depends on axioms: [propext, Classical.choice, Quot.sound]\n'R4Dual.gramWeakDual' depends on axioms: [propext, Classical.choice, Quot.sound]\n'R4Dual.finitePenaltyFails' depends on axioms: [propext, Classical.choice, Quot.sound]\n'R4Dual.freshFailsToCenter' depends on axioms: [propext, Classical.choice, Quot.sound]\n'R4Dual.penaltyTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

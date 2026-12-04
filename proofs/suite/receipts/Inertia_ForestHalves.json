@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_ForestHalves",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.934273799997754,
+  "source": "3d7314de356bfa6425eaa208e91ba8ca6445a007e29c743264834eddc76bf7ec",
+  "olean": "2616dbc6f03d85723b4709163d89e786fad3615febf7de91575aef354827ecbe",
+  "output": "'SparseHalfSuite.PentagonForest.piece_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonForest.mean_cross' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonForest.per_edge' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

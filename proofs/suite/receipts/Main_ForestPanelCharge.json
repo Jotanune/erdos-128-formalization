@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestPanelCharge",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.443095399998128,
+  "source": "e4d97c4c686542b69e436c83498779a7485fff6a6328238962864a84b787f61c",
+  "olean": "4c54e48f98ac8c324491a9cf199aa0cb89dae296f5be416d4d14df8a97c667fd",
+  "output": "'SparseHalfSuite.Cuts.panel_edge_charge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.panel_inside_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

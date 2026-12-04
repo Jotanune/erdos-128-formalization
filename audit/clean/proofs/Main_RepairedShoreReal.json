@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "d4ce655316129da034293a0bb822558a3387e513cae6ba3b07d0ffcf48ff6e8a",
+  "olean": "6909343510e875f485facf71f554f48ac85a402cfbe9cddcdef718633bf7161b",
+  "threads": 1,
+  "seconds": 1.586137100999622,
+  "output": "'SparseHalfSuite.RepairedPhysical.cast_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.real_components' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

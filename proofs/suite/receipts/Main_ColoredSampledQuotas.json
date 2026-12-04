@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredSampledQuotas",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 5.207107900001574,
+  "source": "a851d179c713edcb889ecef5ba4b4567287f88071db428c7e3cabe28c47307cf",
+  "olean": "e1f0651cbd7a43ed9053dc84f2501d476ef505974ea76a69bbe39650338421bc",
+  "local_import_sha256": {
+    "Main_ColoredSampledMoves": "e68a074abe2ec4b68e09450963485ab398b00331d34584c3e86325e1c60d2385",
+    "Main_ColoredDualLinearAlgebra": "9d4b2fbb3173bb8ff62529c8bba105e5a31aa1b6e442c51165358202c266e2bc"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.bit_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.mass_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.sample_mass' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.big_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.sample_large' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

@@ -1,0 +1,363 @@
+{
+  "result": "verified",
+  "lean": "4.21.0",
+  "type_register_sha256": "4696d79de8aa6fb77d41d29a55eaa46b72d35f46f21b6a7f58d2d19e482a8af1",
+  "types": {
+    "SparseHalfSuite.HeavyFibre.attach": "theorem attach {K : M I} (sy : symm K) {w Z r : V I} (hw : capacities w) {p A k : ℝ} (ctx : Context K w Z r p A) (g : V I) (box : ∀ i,0≤g i ∧ g i≤r i) (k0 : 0≤k) (k1 : k≤A) (half : p+k*(∑ i,g i)=1/2) : beta K w≤k^2*energy K g",
+    "SparseHalfSuite.HeavyFibre.uniform_bill": "theorem uniform_bill {K : M I} (sy : symm K) {w Z r : V I} (hw : capacities w) {p h A : ℝ} (ctx : Context K w Z r p A) (p1 : p≤1/2) (h1 : h≤1/2) (all : A=1-p-h) : beta K w≤energy K r*(1/2-p)^2",
+    "SparseHalfSuite.HeavyFibre.core_bills": "theorem core_bills {K : M I} (sy : symm K) {w Z r : V I} (hw : capacities w) {p h A c : ℝ} (ctx : Context K w Z r p A) (_p0 : 0≤p) (p1 : p≤1/2) (h1 : h≤1/2) (mass : A=1-p-h) (cheap : beta K r≤c) : (h≤p → beta K w≤c*(1-2*p)^2) ∧ (p<h → beta K w≤c*(1-2*h)^2+(h-p)*(energy K r)*A)",
+    "SparseHalfSuite.HeavyFibre.heavy_fibre": "theorem heavy_fibre (sy : Symmetric E) (ir : Irreflexive E) (tf : TriangleFree E) {w : V I} (hw : capacities w) (Z : Finset I) (v : I) (member : v∈Z) (iz : Independent E Z) (twins : ∀ i∈Z,∀ k,E i k ↔ E v k) (heavy : ∀ F, Independent E F → value w F≤2*value w Z) : beta (matrixOf E) w≤1/50",
+    "SparseHalfSuite.HeavyFibre.heavy_atom": "theorem heavy_atom (sy : Symmetric E) (ir : Irreflexive E) (tf : TriangleFree E) {w : V I} (hw : capacities w) (v : I) (heavy : ∀ F,Independent E F→value w F≤2*w v) : beta (matrixOf E) w≤1/50",
+    "SparseHalfSuite.HeavyFibre.dense_core": "theorem dense_core (sy : Symmetric E) (ir : Irreflexive E) (tf : TriangleFree E) {r : V I} (law : capacities r) {t : ℝ} (total : energy (matrixOf E) r=t) (high : 3/16<t) (low : t≤1/4) : beta (matrixOf E) r≤t/2-2*t^2",
+    "SparseHalfSuite.HeavyFibre.trace_budget": "theorem trace_budget (sy : Symmetric E) (tf : TriangleFree E) (w : V I) {a : ℝ} (upper : ∀ F,Independent E F→value w F≤a) (Z C : Finset I) (iz : Independent E Z) (dis : Disjoint Z C) (separate : ∀ i∈Z,∀ j∈C,¬ E i j) (v : I) : row (matrixOf E) (shore w C) v≤a-value w Z",
+    "SparseHalfSuite.HeavyFibre.scalar_cap": "theorem scalar_cap {a p h A t : ℝ} (a0 : 0≤a) (a1 : a≤2/5) (p0 : a/2≤p) (h1 : h≤a) (A0 : 0<A) (masses : A=1-p-h) (degree : 2*A*t≤a-p) : t≤upper a",
+    "SparseHalfSuite.HeavyFibre.envelope_limit": "theorem envelope_limit {a : ℝ} (_al : 7/20≤a) (ah : a≤2/5) : envelope a (upper a)≤1/50",
+    "SparseHalfSuite.HeavyFibre.dense_envelope": "theorem dense_envelope {a p h A t b : ℝ} (al : 7/20≤a) (ah : a≤2/5) (p0 : a/2≤p) (pp : p≤a) (_h0 : 0≤h) (h1 : h≤a) (Aeq : A=1-p-h) (tl : 3/16≤t) (th : t≤upper a) (small : h≤p → b≤(t/2-2*t^2)*(1-2*p)^2) (large : p<h → b≤(t/2-2*t^2)*(1-2*h)^2+(h-p)*t*A) : b≤1/50",
+    "SparseHalfSuite.HeavyFibre.uniform_or_dense": "theorem uniform_or_dense {a p t b : ℝ} (_a0 : 0≤a) (ah : a≤2/5) (p0 : a/2≤p) (p1 : p≤a) (t0 : 0≤t) (th : t≤upper a) (uniform : b≤t*(1/2-p)^2) : b≤1/50 ∨ (7/20<a ∧ 3/16<t)",
+    "SparseHalfSuite.CheapHistorical.concentrated_exclusion": "theorem concentrated_exclusion (E : I→I→Prop) [DecidableRel E] (sy : Symmetric E) (ir : Irreflexive E) (tf : TriangleFree E) {w : V I} (hw : capacities w) (S : Finset I) (budget : insideCost (matrixOf E) w S≤3/80) (bad : 23/1000≤beta (matrixOf E) w) : let K:=matrixOf E let x:=value w S let y:=1-x let h:=1/2-x let X:=shore w S let Y:=shore w Sᶜ let m:=form K X Y/x 49/125≤x → x≤2/5 → y/2-1/2500≤m → (∀ b,row K Y b≤y/2+7/25000) → tau-x*h/2≤energy K X → energy K X≤tau-x*h/2+11/500000 → cap+x*h/2-tau/x≤1/64000 → 3449/100000≤energy K Y → False",
+    "SparseHalfSuite.CheapHistorical.cut_three_eightieths": "theorem cut_three_eightieths (E : I→I→Prop) [DecidableRel E] (sy : Symmetric E) (ir : Irreflexive E) (tf : TriangleFree E) {w : V I} (hw : capacities w) (S : Finset I) (budget : insideCost (matrixOf E) w S≤3/80) : beta (matrixOf E) w<23/1000",
+    "SparseHalfSuite.CheapHistorical.concentration": "theorem concentration {x a m j u : ℝ} (low : 3/8≤x) (high : x<1/2) (short : a<1/2) (mm : m≤a) (paid : u+j≤cap) (restore : tau≤u+x*(1/2-x)/2) (pure : 2*tau*(1-x+(1/2-x)+(1/2-x)^2/(1/2-a))≤j) (mixed : 2*tau*(1-x+(1/2-x)+(1/2-x)^2/(1/2-a))≤(1-x)*cap+(1/2-x)*x*m) (second : tau*(1+(1/2-x)/(1/2-a))≤j) : 49/125≤x ∧ x≤2/5 ∧ (1-x)/2-1/2500≤m ∧ a≤(1-x)/2+7/25000 ∧ u≤tau-x*(1/2-x)/2+11/500000 ∧ cap+x*(1/2-x)/2-tau/x≤1/64000 ∧ 3449/100000≤j",
+    "SparseHalfSuite.CheapHistorical.edge_bit": "theorem edge_bit (i j : I) : bit (edge E i j)=matrixOf E i j",
+    "SparseHalfSuite.CheapHistorical.duplicated": "theorem duplicated (sy : Symmetric E) (w X Y π ν : V I) (p : capacities π) (v : capacities ν) {x y : ℝ} (xp : 0≤x) (yp : 0≤y) (ym : x+y=1) (split : ∀ i,w i=X i+Y i) (Xw : ∀ i,x*π i=X i) (Yw : ∀ i,y*ν i=Y i) : let k i j:=bit (edge E i j) let A:=blockGraph k k k let W:=mixedMass x y π ν beta A W=beta (matrixOf E) w ∧ energy A W=energy (matrixOf E) w",
+    "SparseHalfSuite.CheapHistorical.pair_energy": "theorem pair_energy (K : M I) (w : V I) : pairSum w K=2*energy K w",
+    "SparseHalfSuite.CheapHistorical.row_mean": "theorem row_mean (ν : V I) (i : I) : average ν (fun j=>bit (edge E i j))=row (matrixOf E) ν i",
+    "SparseHalfSuite.CheapHistorical.mark_energy": "theorem mark_energy (ν : V I) (b : I) : localResidual ν (edge E) (edge E) b=energy (matrixOf E) (fun j=>ν j-neighborMass (matrixOf E) ν b j)",
+    "SparseHalfSuite.CheapHistorical.av_mono": "theorem av_mono (π : V I) (law : capacities π) {f g : V I} (ord : ∀ i,0<π i→f i≤g i) : average π f≤average π g",
+    "SparseHalfSuite.CheapHistorical.affine_mean": "theorem affine_mean (π : V I) (law : capacities π) (f : V I) (k b : ℝ) : average π (fun i=>k*f i+b)=k*average π f+b",
+    "SparseHalfSuite.CheapHistorical.tangent": "theorem tangent {v z f B q s : ℝ} (vp : q<v) (zp : q<z) (b0 : 0≤B) (q0 : 0≤q) (budget : B≤(v-q)*(s-f)) : f≤(s-B/(z-q))+B/(z-q)^2*(v-z) ∧ v*f≤z*(s-B/(z-q))+(s+B*q/(z-q)^2)*(v-z)",
+    "SparseHalfSuite.CheapHistorical.mean_residuals": "theorem mean_residuals (π : V I) (law : capacities π) (a F : V I) {z q B s : ℝ} (room : ∀ i,q<a i) (mean : average π a=z) (zp : q<z) (b0 : 0≤B) (q0 : 0≤q) (budget : ∀ i,B≤(a i-q)*(s-F i)) : average π F≤s-B/(z-q) ∧ average π (fun i=>a i*F i)≤z*(s-B/(z-q))",
+    "SparseHalfSuite.CheapHistorical.discard_bill": "theorem discard_bill (P : X→X→Bool) (R : X→Y→Bool) (π : V X) (p : capacities π) (ν : V Y) (v : capacities ν) : pairSum π (fun i j=>bit (P i j)*average ν (fun k=>bit (!(R i k) && !(R j k))))≤ pairSum π (fun i j=>bit (P i j))",
+    "SparseHalfSuite.CheapHistorical.lottery_exclusion": "theorem lottery_exclusion [DecidableEq X] [DecidableEq Y] (P : X→X→Bool) (Q : Y→Y→Bool) (R : X→Y→Bool) (ps : ∀ i j,P i j=P j i) (qs : ∀ i j,Q i j=Q j i) (π : V X) (ν : V Y) (p : capacities π) (v : capacities ν) (small : ∀ i j,P i j=true → ∀ u,¬(R i u=true ∧ R j u=true)) (large : ∀ i j,Q i j=true → ∀ a,¬(R a i=true ∧ R a j=true)) {x y m : ℝ} (xl : 49/125≤x) (xh : x≤2/5) (ym : x+y=1) (mh : m≤y/2+7/25000) : let S a i:=signedBit (R a i) let L:=average π (fun a=>average ν (fun i=>bit (R a i))) let A:=blockGraph (fun i j=>bit (P i j)) (fun i j=>bit (Q i j)) (fun i j=>bit (R i j)) let w:=mixedMass x y π ν x^2/2*pairSum π (fun i j=>bit (P i j))≤1511/500000 → energy A w≤3/80+x*m → y*L=m → average π (fun a=>|average ν (S a)|)≤2/625 → average ν (fun i=>|average π (fun a=>S a i)|)≤57/1000 → 93/500≤pairSum ν (fun i j=>bit (Q i j)) → average π (localResidual ν Q R)≤37/100000 → 23/1000≤beta A w → False",
+    "SparseHalfSuite.CheapHistorical.biases": "theorem biases (π : V X) (p : capacities π) (ν : V Y) (v : capacities ν) (R : X→Y→Bool) {m y : ℝ} (yl : 3/5≤y) (ml : y/2-1/2500≤m) (mh : m≤y/2+7/25000) : let l a:=average ν (fun i=>bit (R a i)) let W i:=average π (fun a=>bit (R a i)) (∀ a,0<π a→y*l a≤y/2+7/25000) → average ν W=m/y → average ν (fun i=>(W i)^2)-(m/y)^2≤1/1250 → average π (fun a=>|average ν (fun i=>signedBit (R a i))|)≤2/625 ∧ average ν (fun i=>|average π (fun a=>signedBit (R a i))|)≤57/1000",
+    "SparseHalfSuite.CheapHistorical.gram_bound": "theorem gram_bound (π : V X) (p : capacities π) (ν : V Y) (v : capacities ν) (R : X→Y→Bool) (Q : Y→Y→Bool) (admissible : ∀ i j,Q i j=true → ∀ a,¬ (R a i=true ∧ R a j=true)) (dense : 93/500≤pairSum ν (fun i j=>bit (Q i j))) (rem : average π (localResidual ν Q R)≤37/100000) : 9/25≤average ν (fun i=>average ν (fun j=>(gram π (fun a k=>signedBit (R a k)) i j)^2))",
+    "SparseHalfSuite.CheapHistorical.physical_means": "theorem physical_means (K : M I) (tf : R4Sphere.TF K) (X ν : V I) (x0 : ∀ i,0≤X i) (law : capacities ν) {x y h m j : ℝ} (xl : 49/125≤x) (xh : x≤2/5) (ym : x+y=1) (hm : x+h=1/2) (mx : (∑ i,X i)=x) (density : j=y^2*energy K ν) (cross : form K ν X=x*m/y) (ml : y/2-1/2500≤m) (mh : m≤y/2+7/25000) (paid : j-(23/1000)*y/x≤1/64000) (u1 : energy K X≤23/1000-x*h/2+11/500000) (bad : 23/1000≤beta K (fun i=>X i+y*ν i)) : let π (i : I):=X i/x let W (i : I):=row K X i/x let J (i : I):=energy K (fun k=>ν k-neighborMass K ν i k) average π J≤37/100000 ∧ average ν (fun i=>(W i)^2)-(m/y)^2≤1/1250 ∧ average ν W=m/y",
+    "SparseHalfSuite.CheapHistorical.residual_price": "theorem residual_price {x y h m j : ℝ} (xl : 49/125≤x) (xh : x≤2/5) (ym : x+y=1) (hm : x+h=1/2) (ml : y/2-1/2500≤m) (mh : m≤y/2+7/25000) (paid : j-(23/1000)*y/x≤1/64000) : let q:=h/y let B:=(23/1000)/y^2 let z:=(y-m)/y let s:=(j/y^2-B)/q s-B/(z-q)≤1/1400",
+    "SparseHalfSuite.CheapHistorical.price_variance": "theorem price_variance {x y h m u S : ℝ} (xl : 49/125≤x) (xh : x≤2/5) (ym : x+y=1) (hm : x+h=1/2) (ml : y/2-1/2500≤m) (mh : m≤y/2+7/25000) (u1 : u≤23/1000-x*h/2+11/500000) (second : ((23/1000)-u)*(y-m)≤h^2*y/1400+h*x*(m-y*S)) : S-(m/y)^2≤1/1250",
+    "SparseHalfSuite.CheapHistorical.light_impossible": "theorem light_impossible {x i C : ℝ} (low : 9/25≤x) (high : x<1/2) (budget : i≤cap) (light : C≤x*(1/2-x)) (lottery : tau≤(i+2*(1/2-x)*(i+C))/(2*(1+2*(1/2-x))^2)) : False",
+    "SparseHalfSuite.CheapHistorical.middle_impossible": "theorem middle_impossible {x a m j : ℝ} (low : 9/25≤x) (high : x≤3/8) (short : a<1/2) (mm : m≤a) (paid : j≤cap) (pure : 2*tau*(1-x+(1/2-x)+(1/2-x)^2/(1/2-a))≤j) (mixed : 2*tau*(1-x+(1/2-x)+(1/2-x)^2/(1/2-a))≤(1-x)*cap+(1/2-x)*x*m) : False",
+    "SparseHalfSuite.CheapHistorical.reduced": "theorem reduced (E : I→I→Prop) [DecidableRel E] (sy : Symmetric E) (ir : Irreflexive E) (tf : TriangleFree E) {w : V I} (hw : capacities w) (S : Finset I) (small : value w S≤1/2) (paid : insideCost (matrixOf E) w S≤cap) (bad : tau≤beta (matrixOf E) w) : let A:=matrixOf E let x:=value w S let y:=1-x let h:=1/2-x let X:=shore w S let Y:=shore w Sᶜ let m:=form A X Y/x 49/125≤x ∧ x≤2/5 ∧ y/2-1/2500≤m ∧ (∀ b,row A Y b≤y/2+7/25000) ∧ tau-x*h/2≤energy A X ∧ energy A X≤tau-x*h/2+11/500000 ∧ cap+x*h/2-tau/x≤1/64000 ∧ 3449/100000≤energy A Y"
+  },
+  "modules": {
+    "Main_HistoricalAtomAttach": {
+      "source": "e50646dea7d489f1d8e8520830413fc7610db2d267a469666d4196d36481bbf8",
+      "olean": "d15295c0e4b95fb16652e116d5c02b8001c9824add1baf09a8a6fb487ef876f4",
+      "receipt": "d586d12498799a8bca875923ab52224d1d074ea6692dcbaf9ddee7e3bdab560a",
+      "declarations": [
+        "SparseHalfSuite.HeavyFibre.attach",
+        "SparseHalfSuite.HeavyFibre.uniform_bill",
+        "SparseHalfSuite.HeavyFibre.core_bills"
+      ]
+    },
+    "Main_HistoricalAtomFibre": {
+      "source": "878a446ecb18a55209b77131c657d96c4d0094ec08b63886413894b0228d1306",
+      "olean": "2698bdefd557ea7db0d7aefa63b86ee0c2a4c75a95eb1afab25d1f310d96ca06",
+      "receipt": "37d78c8ae1b5f0a6cdd4f2ead1ce93cac5e4ebb4a29d2d0bc38358992d5a4917",
+      "declarations": [
+        "SparseHalfSuite.HeavyFibre.heavy_fibre",
+        "SparseHalfSuite.HeavyFibre.heavy_atom"
+      ]
+    },
+    "Main_HistoricalAtomNeighbour": {
+      "source": "48cf2e68bab183cc951f977055cf32963fe500a1ac8640e05f5d970151082fcd",
+      "olean": "622ae3c412541850679f9b3012059b46a6ad2742a8b76429a92f50a726cd4d39",
+      "receipt": "3b55455915140c496b945d461d69ac5faa73c297a10b37d16d766dfb442c5898",
+      "declarations": [
+        "SparseHalfSuite.HeavyFibre.dense_core",
+        "SparseHalfSuite.HeavyFibre.trace_budget"
+      ]
+    },
+    "Main_HistoricalAtomScalar": {
+      "source": "cac2497c2191b5aeefd1010cc12526f7854d43c3ba0edcb1206e6b0af8a2fd12",
+      "olean": "70847fd52c842f2e5df811b1f7aa5eb1abe7431b217ae79375d4953ca6483e40",
+      "receipt": "eba43403e2fde097c3f719df23a27c61d9545e940266c619bbd8b3043c9fac55",
+      "declarations": [
+        "SparseHalfSuite.HeavyFibre.scalar_cap",
+        "SparseHalfSuite.HeavyFibre.envelope_limit",
+        "SparseHalfSuite.HeavyFibre.dense_envelope",
+        "SparseHalfSuite.HeavyFibre.uniform_or_dense"
+      ]
+    },
+    "Main_HistoricalCheapComplete": {
+      "source": "22d9f297d9d1b0b9b208016fa3ef212b927e652a3751d7e71d6da588be9b2558",
+      "olean": "e5522c3710fdac4a98a6649ea807e2f30bb08113aa310b7e7954f756debb54ad",
+      "receipt": "80fa853c84e69abbafe643c009e86ec3bb1f39c08d623e1d5fb377412ac2219f",
+      "declarations": [
+        "SparseHalfSuite.CheapHistorical.concentrated_exclusion",
+        "SparseHalfSuite.CheapHistorical.cut_three_eightieths"
+      ]
+    },
+    "Main_HistoricalCheapConcentration": {
+      "source": "49456972009129fd24f858c0cfa6d21c2d49e7506a13300e82c389bea0f4991e",
+      "olean": "8c75f0a55f76bfd38d4e8d68bbf69fdfdabca6b8a930fde9f2254985fa71bbeb",
+      "receipt": "87802a32029bc744606d3653cc060f3dc90c8b44f4ba1b76a367be2344ffada0",
+      "declarations": [
+        "SparseHalfSuite.CheapHistorical.concentration"
+      ]
+    },
+    "Main_HistoricalCheapDouble": {
+      "source": "a7f2376651853a46ad5950afb1b588ffc4423cfc9271a74e21a122eec4763029",
+      "olean": "bcb636dc60f68392440dcdf9e9bc5c27f76da5ee69149ed3a24037f3a8ecb4b8",
+      "receipt": "a9ad620c968423ce76c538ebd39dd18f329bf2e83571344b5fdebea3f9792cb6",
+      "declarations": [
+        "SparseHalfSuite.CheapHistorical.edge_bit",
+        "SparseHalfSuite.CheapHistorical.duplicated",
+        "SparseHalfSuite.CheapHistorical.pair_energy",
+        "SparseHalfSuite.CheapHistorical.row_mean",
+        "SparseHalfSuite.CheapHistorical.mark_energy"
+      ]
+    },
+    "Main_HistoricalCheapJensen": {
+      "source": "4590c991be4aed4edaecbd0800d75a3c1d466826ffc9a39b67b8011ba0c03729",
+      "olean": "569ac05ff40534b97c614e1e1a645e8d748fa729ca609d3c5b0b19fa3a3f74f8",
+      "receipt": "636359c7aa7072350c38bd40a86d5442906017a9ae45ce0b68622abef8b2a750",
+      "declarations": [
+        "SparseHalfSuite.CheapHistorical.av_mono",
+        "SparseHalfSuite.CheapHistorical.affine_mean",
+        "SparseHalfSuite.CheapHistorical.tangent",
+        "SparseHalfSuite.CheapHistorical.mean_residuals"
+      ]
+    },
+    "Main_HistoricalCheapLottery": {
+      "source": "3378997f617e12ff89e4b533606de4528bce9499b7050e2a217880eca49026d2",
+      "olean": "e2ebff60d0461e495a99af89fe3de3f985afb409fc96f989a46cd3c260ca2f23",
+      "receipt": "327b3e311f0a96b8855d70a0e162976a5c194e45bded18aacf515e1d4ded23e6",
+      "declarations": [
+        "SparseHalfSuite.CheapHistorical.discard_bill",
+        "SparseHalfSuite.CheapHistorical.lottery_exclusion"
+      ]
+    },
+    "Main_HistoricalCheapMarks": {
+      "source": "22e5916c2c00ef0d83485f12f2be54452051ec982563e17c26246d5eade21313",
+      "olean": "77e215301fa741e8a846883bb8c22f0a2218a356789a2514e373178e75c941a7",
+      "receipt": "fa3281ab4c545466eee6170959e70b673f2442fe788d434c5faea59c64da647a",
+      "declarations": [
+        "SparseHalfSuite.CheapHistorical.biases",
+        "SparseHalfSuite.CheapHistorical.gram_bound"
+      ]
+    },
+    "Main_HistoricalCheapMeans": {
+      "source": "2b17cbb9ff88de8531653ead5589dfa85b26921c87555b150a1f3f0dceebf1ff",
+      "olean": "830c4b9def57c92dcad2e37e92276dea488f9dd3a0dffc54daffb6fae117a780",
+      "receipt": "6b5526663277363874dab436ddac0e91c687599d011e25aae5c45758ad679c8a",
+      "declarations": [
+        "SparseHalfSuite.CheapHistorical.physical_means"
+      ]
+    },
+    "Main_HistoricalCheapPrices": {
+      "source": "8c9a8087c7ba3508dd5e4fe806b61175c5c1b0f6d074b74e0e5293cbad521283",
+      "olean": "79e6d9638e35c570264538bcc95596e2e710270ccc92a9af45d1cb304c79ff5f",
+      "receipt": "95a1825c3e6f9c3ac6ed5570c78b49ac8bb0a4fa8074d27021f72ec99a19a728",
+      "declarations": [
+        "SparseHalfSuite.CheapHistorical.residual_price",
+        "SparseHalfSuite.CheapHistorical.price_variance"
+      ]
+    },
+    "Main_HistoricalCheapRange": {
+      "source": "641e45e472a9e7ced729a60cdaeec94b070b17c61757b9c05f67dd39587358ce",
+      "olean": "7200a296490b94372a1b70ec653e40b59bf66458f3f7e292e64aaaed4e56b8ca",
+      "receipt": "69ca92ab301a2011f27d283de5fd6c8b4e1500e553af87bec3a3afba38e2d983",
+      "declarations": [
+        "SparseHalfSuite.CheapHistorical.light_impossible",
+        "SparseHalfSuite.CheapHistorical.middle_impossible"
+      ]
+    },
+    "Main_HistoricalCheapReduction": {
+      "source": "7162a19c1deaa6a0c48b1cd83564389337f67cfeb69f7ec48f33fd3275eec56e",
+      "olean": "601dbc2ac2dd214bd6dc0f39fe94cd1cf204f31dd1023b59aace595842d8c282",
+      "receipt": "1542a6419c399e643dcc6eb1cad8be3027c1986ec3a6e2ad22c50b95a57a951e",
+      "declarations": [
+        "SparseHalfSuite.CheapHistorical.reduced"
+      ]
+    }
+  },
+  "records": {
+    "MONEST-IS07": {
+      "statement": "Si un átomo o clase independiente de gemelos globales pesa al menos $\\alpha/2$ en un TF ponderado, entonces $\\beta\\le1/50$. En un estricto $\\max_v w_v<\\alpha/2<1/5$.",
+      "primary": [
+        {
+          "path": "C:\\Users\\PC\\CHECKPOINT3_TOTAL_ERDOS128_20261123_121852\\01_SNAPSHOT_ORIGINAL_INMUTABLE\\A\\Checkpoint1\\05_LATEX\\CHECKPOINT1_ERDOS128.tex",
+          "sha256": "ffdc9d22a4f80da5bfd6d417eeb4f61a99777600f863ffd4e1caf6fe7cbe83d7",
+          "locator": "Teorema IS07, líneas 267–299"
+        },
+        {
+          "path": "C:\\Users\\PC\\CHECKPOINT3_TOTAL_ERDOS128_20261123_121852\\01_SNAPSHOT_ORIGINAL_INMUTABLE\\B\\erdos128\\exchange_r32_razborov_2104_09406v2_source.pdf",
+          "sha256": "c9ffc6b1eca473bbe2b405488b60d03369d0160d9fd25533a5dc17616d28d734",
+          "locator": "Teorema 3.6 y corolario 3.7"
+        }
+      ],
+      "lean_endpoints": {
+        "SparseHalfSuite.HeavyFibre.heavy_atom": "theorem heavy_atom (sy : Symmetric E) (ir : Irreflexive E) (tf : TriangleFree E) {w : V I} (hw : capacities w) (v : I) (heavy : ∀ F,Independent E F→value w F≤2*w v) : beta (matrixOf E) w≤1/50",
+        "SparseHalfSuite.HeavyFibre.heavy_fibre": "theorem heavy_fibre (sy : Symmetric E) (ir : Irreflexive E) (tf : TriangleFree E) {w : V I} (hw : capacities w) (Z : Finset I) (v : I) (member : v∈Z) (iz : Independent E Z) (twins : ∀ i∈Z,∀ k,E i k ↔ E v k) (heavy : ∀ F, Independent E F → value w F≤2*value w Z) : beta (matrixOf E) w≤1/50"
+      },
+      "external_mathematical_hypotheses": [],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "primary_exchange_records": [
+        {
+          "id": "AT2",
+          "archive": "lote-0036.zip",
+          "member": "digests/counterexample-r16-atom-alpha.md",
+          "sha256": "bdcc2c1bec960ebd4bc767b9ec6a8dc59b8140f6693daf5399be0e9bba0c57d0",
+          "bytes": 3959,
+          "first_line": 1,
+          "last_line": 113
+        },
+        {
+          "id": "AT2R",
+          "archive": "lote-0034.zip",
+          "member": "counterexample-r16-atom-alpha-audit.json",
+          "sha256": "94c53e0c46a3ef51a9eb02ef917da5689dfe188ed7e8e721b72b794a39ae19c8",
+          "bytes": 655,
+          "first_line": 1,
+          "last_line": 11
+        }
+      ]
+    },
+    "MONCOT-CUT380": {
+      "statement": "Si un TF ponderado admite un corte de coste interno \\(\\le3/80\\), entonces \\(\\beta<23/1000\\).",
+      "primary": [
+        {
+          "path": "C:\\Users\\PC\\CHECKPOINT3_TOTAL_ERDOS128_20261123_121852\\01_SNAPSHOT_ORIGINAL_INMUTABLE\\A\\.aporithm\\research\\ASTRA_COTA_UNIVERSAL_023_20261117\\BIPARTIZACION_TRES_OCHENTA.md",
+          "sha256": "494faab906272b8feed529863221a1bbea6891a9217deca8c884e8e9b737a557",
+          "locator": "§§1–4"
+        },
+        {
+          "path": "C:\\Users\\PC\\CHECKPOINT3_TOTAL_ERDOS128_20261123_121852\\01_SNAPSHOT_ORIGINAL_INMUTABLE\\A\\.aporithm\\research\\ASTRA_COTA_UNIVERSAL_023_20261117\\AUDITORIA_MASA_VARIABLE.md",
+          "sha256": "b577e4458eb54ee9b3a5ffbed40ab16cf86995ab82cae5aaf356d861543e07b9",
+          "locator": "Dictamen de la cota y condiciones"
+        }
+      ],
+      "lean_endpoints": {
+        "SparseHalfSuite.CheapHistorical.cut_three_eightieths": "theorem cut_three_eightieths (E : I→I→Prop) [DecidableRel E] (sy : Symmetric E) (ir : Irreflexive E) (tf : TriangleFree E) {w : V I} (hw : capacities w) (S : Finset I) (budget : insideCost (matrixOf E) w S≤3/80) : beta (matrixOf E) w<23/1000"
+      },
+      "external_mathematical_hypotheses": [],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "independent_dependency_replays": {
+    "Main_HistoricalAtomAttach": {
+      "source": "e50646dea7d489f1d8e8520830413fc7610db2d267a469666d4196d36481bbf8",
+      "object": "d15295c0e4b95fb16652e116d5c02b8001c9824add1baf09a8a6fb487ef876f4",
+      "imports": {
+        "Main_DensityPurchasesPhysical": "30e89070f4b934c7073c9d76b86491cbeb16ee1161b182e4c34479ebf5f2e44d"
+      },
+      "receipt_sha256": "faeaa39b0ef705aa84bfb23e15fc9dfb3c03642db69d94cf9038f5417d87853c",
+      "log": "c93550baa8ab5e43d74d853472ec43f172ab74bd974a9a77d632cc5ae189e56a"
+    },
+    "Main_HistoricalAtomNeighbour": {
+      "source": "48cf2e68bab183cc951f977055cf32963fe500a1ac8640e05f5d970151082fcd",
+      "object": "622ae3c412541850679f9b3012059b46a6ad2742a8b76429a92f50a726cd4d39",
+      "imports": {
+        "Main_DiscreteCompletion": "2ea14dffc8cf257671080b2792d857b961562074e476e73d563e6a3756f462f6",
+        "Main_RegionalSections": "605041464dbeb5db1b7a6bdc6e786413fa1da6b6313072cb45458f0e02b7ddb2"
+      },
+      "receipt_sha256": "9a57526cfcc0633824a1e51034388e096a23a0d180650cfedde33cc251b83b3d",
+      "log": "5c1d43b33d37da0b10a048f73dd8a542d97ba009b96704f0b2ba1f03ec7d02ca"
+    },
+    "Main_HistoricalAtomScalar": {
+      "source": "cac2497c2191b5aeefd1010cc12526f7854d43c3ba0edcb1206e6b0af8a2fd12",
+      "object": "70847fd52c842f2e5df811b1f7aa5eb1abe7431b217ae79375d4953ca6483e40",
+      "imports": {
+        "Main_DensityBernstein": "4c1f44f3b254185f7d8729ecfd90fa4dfeb3784c9a6b5175b5d8d89b95efc715"
+      },
+      "receipt_sha256": "eee96006f6ff37653385bbebfc3e26f740c7239c605887647286cda36a5dc108",
+      "log": "794e37c2d0bce6763211448b56c05f3ff6504be05670d0539361adb05d29e7c3"
+    },
+    "Main_HistoricalCheapRange": {
+      "source": "641e45e472a9e7ced729a60cdaeec94b070b17c61757b9c05f67dd39587358ce",
+      "object": "7200a296490b94372a1b70ec653e40b59bf66458f3f7e292e64aaaed4e56b8ca",
+      "imports": {
+        "Main_CheapCuts": "dd824c49c702fe6d05ee2983402b11926e95330f8e8b3a9eb0f99e353da77d8d"
+      },
+      "receipt_sha256": "dc3cf889003fcb1733f2910e201beb5993383f1ebae0eb0ffc27864017d160fd",
+      "log": "246f4f65e87070791256703409d536191c7e1eb25575288747242ba4415c0b97"
+    },
+    "Main_HistoricalCheapDouble": {
+      "source": "a7f2376651853a46ad5950afb1b588ffc4423cfc9271a74e21a122eec4763029",
+      "object": "bcb636dc60f68392440dcdf9e9bc5c27f76da5ee69149ed3a24037f3a8ecb4b8",
+      "imports": {
+        "Main_ForestCutTransport": "14c2f0111ec8e61a8c3a1081c92c49522f1035a0904223f70cc289a1a4498df6",
+        "Main_MarkedLottery": "548a2653d30fac5e0658c44e02d0996bfa8ddf52b8da79f7c8a1270cba09bd06"
+      },
+      "receipt_sha256": "6507bce94cc427c3e0df1ad370f70535de3654b423ea0f3935aaf138c87dd924",
+      "log": "9a84ce747643a76a601a7ed929a2c252733115592043d091e5e0e18327254ba4"
+    },
+    "Main_HistoricalCheapJensen": {
+      "source": "4590c991be4aed4edaecbd0800d75a3c1d466826ffc9a39b67b8011ba0c03729",
+      "object": "569ac05ff40534b97c614e1e1a645e8d748fa729ca609d3c5b0b19fa3a3f74f8",
+      "imports": {
+        "Main_ConvexAverages": "9613f33be862c712d10fc4d27fed8ffcd3c7e4814e0a22bd694ba28c44723dcb",
+        "Main_ForestMarkBias": "b099c1010a131479f05577439a3ecbab14f006ea986b482cdd780954ee3508e2"
+      },
+      "receipt_sha256": "9b00984432e5f7c5c86ad2388d28d443c9dd3cf905dac0f6406f43ace612d2e4",
+      "log": "47d879a2a6319b9bab40c10633885aa5139431002dd3b4726a85a4290754fe06"
+    },
+    "Main_HistoricalCheapPrices": {
+      "source": "8c9a8087c7ba3508dd5e4fe806b61175c5c1b0f6d074b74e0e5293cbad521283",
+      "object": "79e6d9638e35c570264538bcc95596e2e710270ccc92a9af45d1cb304c79ff5f",
+      "imports": {
+        "Main_DensityBernstein": "4c1f44f3b254185f7d8729ecfd90fa4dfeb3784c9a6b5175b5d8d89b95efc715"
+      },
+      "receipt_sha256": "19f36d0063be9d910f62ae2bbf9f4e32ec8b7de3b1cfa4bf0469e698440dc6c9",
+      "log": "80da134baa0ab587852dfa2d08df2598c2a09dfabecd7702453b5a12bce3e6d5"
+    },
+    "Main_HistoricalCheapConcentration": {
+      "source": "49456972009129fd24f858c0cfa6d21c2d49e7506a13300e82c389bea0f4991e",
+      "object": "8c75f0a55f76bfd38d4e8d68bbf69fdfdabca6b8a930fde9f2254985fa71bbeb",
+      "imports": {
+        "Main_HistoricalCheapRange": "7200a296490b94372a1b70ec653e40b59bf66458f3f7e292e64aaaed4e56b8ca"
+      },
+      "receipt_sha256": "88a08088b44081f4378c664d335a0554b0632732ecbc4c9447852d902e13fd01",
+      "log": "9861cdb5f2da28ca72d13e2357e248cd1e648ed87f872768324a256c4e9cc98d"
+    },
+    "Main_HistoricalCheapMarks": {
+      "source": "22e5916c2c00ef0d83485f12f2be54452051ec982563e17c26246d5eade21313",
+      "object": "77e215301fa741e8a846883bb8c22f0a2218a356789a2514e373178e75c941a7",
+      "imports": {
+        "Main_HistoricalCheapJensen": "569ac05ff40534b97c614e1e1a645e8d748fa729ca609d3c5b0b19fa3a3f74f8",
+        "Main_ForestUniformPurity": "2bc7dd6220e8df9c4ffcbfb25116eb4746c5831a313737a6dc3ddb034fc98acf",
+        "Main_ReferenceSkew": "07385b13021ce8fe1acb2daec6b9dc56826f1a89a1e00d91c3b5706e88c2cb82",
+        "Main_SignLaw": "227ad5758863c9c216f4e8cd739229ee2b18298a1565901fdd98b9337878f950"
+      },
+      "receipt_sha256": "0e8a92dff2f6ec3f3a9c04ab9ca52a33160a56b48ba0c5f3148d80e569cd3914",
+      "log": "ed491c8e9eee8389d79dd3272a704763963931c306aa21f048a37761235d4f6d"
+    },
+    "Main_HistoricalCheapMeans": {
+      "source": "2b17cbb9ff88de8531653ead5589dfa85b26921c87555b150a1f3f0dceebf1ff",
+      "object": "830c4b9def57c92dcad2e37e92276dea488f9dd3a0dffc54daffb6fae117a780",
+      "imports": {
+        "Main_HistoricalCheapJensen": "569ac05ff40534b97c614e1e1a645e8d748fa729ca609d3c5b0b19fa3a3f74f8",
+        "Main_HistoricalCheapPrices": "79e6d9638e35c570264538bcc95596e2e710270ccc92a9af45d1cb304c79ff5f"
+      },
+      "receipt_sha256": "3b886174439701a94d16b45c38415fa956592122b027c56c3aa68739a39c8b6a",
+      "log": "b3b5f7e2d3372b33910f16b2561d5f25b228b6c6eb4de6a36e1718e142279edc"
+    },
+    "Main_HistoricalCheapReduction": {
+      "source": "7162a19c1deaa6a0c48b1cd83564389337f67cfeb69f7ec48f33fd3275eec56e",
+      "object": "601dbc2ac2dd214bd6dc0f39fe94cd1cf204f31dd1023b59aace595842d8c282",
+      "imports": {
+        "Main_HistoricalCheapConcentration": "8c75f0a55f76bfd38d4e8d68bbf69fdfdabca6b8a930fde9f2254985fa71bbeb",
+        "Main_DiscreteCompletion": "2ea14dffc8cf257671080b2792d857b961562074e476e73d563e6a3756f462f6"
+      },
+      "receipt_sha256": "785ebfd8e56ec99676040580126c8474f8c69203072d8aa4ab7663d71f4394d0",
+      "log": "6baab608609189099a92be8405b828ded39f0c1d63b3e4d332a6751577fd0f1a"
+    },
+    "Main_HistoricalCheapLottery": {
+      "source": "3378997f617e12ff89e4b533606de4528bce9499b7050e2a217880eca49026d2",
+      "object": "e2ebff60d0461e495a99af89fe3de3f985afb409fc96f989a46cd3c260ca2f23",
+      "imports": {
+        "Main_HistoricalCheapMarks": "77e215301fa741e8a846883bb8c22f0a2218a356789a2514e373178e75c941a7",
+        "Main_MarkedLottery": "548a2653d30fac5e0658c44e02d0996bfa8ddf52b8da79f7c8a1270cba09bd06"
+      },
+      "receipt_sha256": "40dbd12a18b275e92d8207e16cd921d0639a77d2fc63e4c82be09c9576da89de",
+      "log": "5466b3d728cbfdf0fc3a32f0009773055cf5eeb4ca1f86422acc6d1acaf826cf"
+    }
+  }
+}

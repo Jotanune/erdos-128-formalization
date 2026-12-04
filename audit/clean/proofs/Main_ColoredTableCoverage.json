@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "2ebb50aba6424192a323e7e542b9050a0347f55be5b7eabb535a33c7c1295e5f",
+  "olean": "8cbf789ef5d1ae6f7fb37ac879e2b98da174e1554bf5b177fe172b531719ba63",
+  "threads": 1,
+  "seconds": 1.1831902640005865,
+  "output": "'SparseHalfSuite.ColoredCuts.MaskCode.block_at' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.MaskCode.block_parsed' depends on axioms: [propext, Quot.sound]\n"
+}

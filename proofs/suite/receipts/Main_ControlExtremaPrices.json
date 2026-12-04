@@ -1,0 +1,13 @@
+{
+  "module": "Main_ControlExtremaPrices",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.098702099989168,
+  "source": "3f5c3236e5a03d78dd6c34f79feac30d3e5596f1d21eca7bda3fdc574d01d8ff",
+  "olean": "b405ac13b741414278ba2c74d79198df00f2fa3f86022e4307102c6739e7f400",
+  "local_import_sha256": {
+    "HalfExtremes": "493a9d8c935a36d9bddb59c202fb7875c225250bbbd047f9ab11d1930783fb8a"
+  },
+  "output": "'SparseHalfSuite.ControlExtrema.symmetric_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlExtrema.purchase' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlExtrema.linear_add' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlExtrema.linear_cons' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlExtrema.linear_nil' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlExtrema.linear_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlExtrema.linear_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlExtrema.pairs_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlExtrema.total_cons' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlExtrema.total_nil' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlExtrema.within_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

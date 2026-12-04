@@ -1,0 +1,15 @@
+{
+  "module": "Main_ColoredSecondaryQuotas",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 16.50537450000411,
+  "source": "d89375e0373991cd9f4330ddf9eaa7443cf64b1b1bffdeab6cd53bb0d34db602",
+  "olean": "aaa1a10b2e9c5212757a13e34ceff5cdf249352bd345fd68c6e86f0655fabe31",
+  "local_import_sha256": {
+    "Main_ColoredCoreOnProjection": "ce5b7acea4e90bb89d31b6629437cc0c69181ee11a8fdf60e56d03fb35ad8f18",
+    "Main_ColoredSecondaryPurchase": "fc25595a29598f2c08655d4a5835942bc49abc49650510e534c8f65d8d302e34",
+    "Main_ColoredAuxiliaryCubic": "4e45cc8b28af8be33ce560d3db6d3feda329c5df65ee5a86201ce6b3f2989ffd"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.shade_partition' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.pair_as_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.quota_on_shore' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.projected_quotas' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredSaturatedPlan",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.649452599987853,
+  "source": "ab3d82cdcd8896e875a975ad2d65024485d11259685b2cc19a99bd869e106640",
+  "olean": "c68edca5d209e1af7f5dac55e32ea6804811e17430244f03d400b808e05cb2bc",
+  "output": "'SparseHalfSuite.ColoredCuts.exhausted_halves' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.exhausted_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

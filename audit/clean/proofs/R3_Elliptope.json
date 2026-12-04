@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "4aba405a6f26a3d4ba7aed2e18387dea4e46ccff1d46a98698e3c4b8409a1a6a",
+  "olean": "4b7f1bdac4502eb107a615faa67765bc5fd50fbe25cbd752f56af70fd1f43827",
+  "threads": 1,
+  "seconds": 3.239684951997333,
+  "output": "R3_Elliptope.lean:47:0: warning: automatically included section variable(s) unused in theorem 'R3Spectral.ones_corr':\n  [DecidableEq \u03b9]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq \u03b9] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\nR3_Elliptope.lean:69:0: warning: automatically included section variable(s) unused in theorem 'R3Spectral.twisted_corr':\n  [DecidableEq \u03b9]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq \u03b9] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\nR3_Elliptope.lean:92:0: warning: automatically included section variable(s) unused in theorem 'R3Spectral.secant':\n  [Fintype \u03b9]\n  [DecidableEq \u03b9]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype \u03b9] [DecidableEq \u03b9] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\n"
+}

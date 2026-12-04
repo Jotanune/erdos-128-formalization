@@ -1,0 +1,35 @@
+{
+  "commit": "308445d7985027f538e281e18df29ca16ede2ba3",
+  "pins": {
+    "mathlib": "308445d7985027f538e281e18df29ca16ede2ba3",
+    "plausible": "c4aa78186d388e50a436e8362b947bae125a2933",
+    "LeanSearchClient": "6c62474116f525d2814f0157bb468bf3a4f9f120",
+    "importGraph": "d07bd64f1910f1cc5e4cc87b6b9c590080e7a457",
+    "proofwidgets": "6980f6ca164de593cb77cd03d8eac549cc444156",
+    "aesop": "8ff27701d003456fd59f13a9212431239d902aef",
+    "Qq": "e9c65db4823976353cd0bb03199a172719efbeb7",
+    "batteries": "8d2067bf518731a70a255d4a61b5c103922c772e",
+    "Cli": "7c6aef5f75a43ebbba763b44d535175a1b04c9e0"
+  },
+  "lake_manifest_sha256": "d4499bd09ec3c1c54f3083dee37838c93e64b82cba1283899c57204f9676e659",
+  "roots": [
+    "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+    "Mathlib.MeasureTheory.Integral.Prod",
+    "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+    "Mathlib.MeasureTheory.Measure.Prod",
+    "Mathlib.MeasureTheory.Measure.Map",
+    "Mathlib.MeasureTheory.Function.LpSpace.Basic",
+    "Mathlib.MeasureTheory.Function.LpSpace.Complete",
+    "Mathlib.MeasureTheory.Function.L2Space",
+    "Mathlib.MeasureTheory.Function.StronglyMeasurable.Basic"
+  ],
+  "modules": 2367,
+  "identical_historical_objects": 1997,
+  "new_objects": 370,
+  "image_sha256": "be5047ab4ffa3f496130c7a83331680d615135d373ad565b538ea3a969479013",
+  "historical_image_sha256": "1ed39c3c659060893bbdee7d0c7a736d01534e37a3a32dfe94b6db5bc16b1fab",
+  "source_manifest_sha256": "11184b0c853fa79187c4944fc9f635bd1c1a3960cbe6378df5a46ca1ce021cc4",
+  "closure_sha256": "2129593cc088ca32aa18abb17b09310e6b27e4fbc2265a21bfea6b2509d3620c",
+  "archive_receipts_sha256": "0cabd1a4613da07e9d26e3a06c689a0c9227a6b73d25709ce4f7ded61cd869ac",
+  "object_receipts_sha256": "a8801925a207cf344ad3e7de5ccf56192e171e436d4b3785372a46f91b62101c"
+}

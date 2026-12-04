@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_ContactOrder",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.408297800051514,
+  "source": "b53708c08f49766dbf8143fdb1a257de5aa34ab91147643d1aa0a98e15c5d867",
+  "olean": "561a3cf1711d59616877bfd1990078cd4399b90d5d62e6ad0e774366569ba79d",
+  "output": "'SparseHalfSuite.Schur.extra_bound' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Schur.base_plus_extra' does not depend on any axioms\n'SparseHalfSuite.Schur.contact_order' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

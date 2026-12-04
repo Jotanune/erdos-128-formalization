@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "07bdd6746fce372260fe143bfa733bcfc57c1c417782c38b8330adf42249eeca",
+  "olean": "2be02444814feda004d768987de5f7fe33623710c8a9658b00b7dd2fb9d16295",
+  "threads": 1,
+  "seconds": 10.76915524099968,
+  "output": "'SparseHalfSuite.Cube.walsh_parseval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cube.normalized_parity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cube.cube_equality' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cube.invert_at_equality' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cube.hamming_purchase' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

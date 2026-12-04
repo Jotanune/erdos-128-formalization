@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_CharacterShore",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.03960979997646,
+  "source": "20a6bed259e967650f7e53532f9bd0496b08b9966ee37175385e58fdaa734340",
+  "olean": "e1ba7c3b2f3d0999d726dd882c89ad285347c4a97dad0e7cbcccb155f27ef360",
+  "output": "'SparseHalfSuite.Induced.sum_neighbors' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Induced.normalized_column' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Induced.character_equation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Induced.fourth_character' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Induced.eighth_character' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

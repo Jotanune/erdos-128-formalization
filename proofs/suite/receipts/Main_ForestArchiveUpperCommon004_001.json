@@ -1,0 +1,21 @@
+{
+  "module": "Main_ForestArchiveUpperCommon004_001",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.61118309997255,
+  "source": "9778b39771f74600b735e4cad1c1a92704989079ba88cbaf590d3509c58fc028",
+  "olean": "ec32f669062e3cdfd604b23e3c7351ff10e72dc4791444745ea98d64fbf21b14",
+  "local_import_sha256": {
+    "Main_ForestArchiveSelected": "6beb95a2053abd99e65d839e13ecd72ac244d00d26daae5179ac0b6ced5da540",
+    "Main_ForestArchiveAddresses": "5fd07d6de940697e3e86d6400b8becd9b8a53c7187bff96503daa2cbb0d00c0c",
+    "Main_ForestArchiveFamilyTail": "d7f06c2c8e9e3cf990ed500df104984090b58a3861f5e1227a32e1aec337440f",
+    "Main_ForestArchiveInstance": "25236c6815e10d51f33c620eb4a6844d71a5cc62ab077311a6e3bf1268746ce3",
+    "Main_ForestArchiveVectorBook": "fb86b82b6c96f366405412f3c607c4d2a4356fa31aced56dfd1beb71c9f4a71a",
+    "Main_ForestVectorJoint0224_120": "fa224c566ebda0719cbaaec1a65b0dc5ef6244badb756af7493fc625d8430858",
+    "Main_ForestVectorJoint0344_120": "8cb9cea436e40dc47459538d8307dd62720cea5cac50f7c088b93d4c996c5b5e",
+    "Main_ForestVectorJoint0464_120": "0a8dc0bf751abb0a037cb74b5372a87dfeb18e27d1bf6d30d84e1a20c4793f93",
+    "Main_ForestVectorJoint0584_120": "6c24d72cb68a51198f77b1bf791a13b51036439d6b9f342f409c8303383c93cd"
+  },
+  "output": "'SparseHalfSuite.Cuts.Archive.Historical.UpperCommon004_001.accepted' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.Cuts.Archive.Historical.UpperCommon004_001.physical' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

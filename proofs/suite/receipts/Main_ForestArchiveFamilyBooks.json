@@ -1,0 +1,18 @@
+{
+  "module": "Main_ForestArchiveFamilyBooks",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.864860100031365,
+  "source": "ed32c450ad5d4690ad28f07d428ea7c47098d31760943cef5a69bc2ca47b2ee5",
+  "olean": "233f709dacfabb5664390338e3bacc49b53ea0b9a16bacb90773d4f90afc80ab",
+  "local_import_sha256": {
+    "Main_ForestArchiveBooks": "c61bc8478abb681c70499e239b0e6386469289efb9d5537117cdb75559df1a9a",
+    "Main_ForestDirectCorLinkedRows": "bdc4a3b1ec82de0305d05eb363e1e4089fb130ca11aa38513107e9cd57588303",
+    "Main_ForestSplitDecode": "2fa2fd4fc9bf73c6b4c237886333e891c03af1e2e9d1be2ac918ec897f96ef34",
+    "Main_ForestOuterBandAccepted": "f71d6ce576be42eec509613a5f9a1797b319d4aa20162e8cbf0d91e52720cb4c",
+    "Main_ForestPureBandAccepted": "5f2f56c0ca73095a32514c96782a4aaa1873a8716c2b998449a95448a3849cf9",
+    "Main_ForestNeighbourBandAccepted": "a453c28f925d67c65403890c007c637799be4854daef2393398d8a5fab8f9b2d"
+  },
+  "output": "'SparseHalfSuite.Cuts.Archive.direct_rows_size' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

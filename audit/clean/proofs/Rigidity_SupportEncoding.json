@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "b0f63f09b034125d598b3d95cc3acb2ec8d14c68a56a1ae36a85c3ee997ab1b3",
+  "olean": "ffc863b881e3b267a31881a773e711c856c6b9152b8ae8989f96318c136a7ec8",
+  "threads": 1,
+  "seconds": 1.9782251329997962,
+  "output": "'SparseHalfSuite.ChvatalModel.Supports.encode_small' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.encode_bit' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.represents_support' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

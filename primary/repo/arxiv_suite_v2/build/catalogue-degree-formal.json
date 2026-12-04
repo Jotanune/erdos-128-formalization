@@ -1,0 +1,245 @@
+{
+  "analytic": {
+    "Main_VegaDegree": {
+      "source": "1cc8db0fa6a2cda4c00fd63bb1a97355600f1ba0237ae509ec2ca4f1d792d464",
+      "object": "19441daf969cc192f2c4b860c6e18b4a087f9ca295c397e3e24cb39b2bb358c0",
+      "declarations": [
+        "physical_polar_mixture",
+        "larger_template_excluded"
+      ]
+    },
+    "Main_VegaDegreeInteger": {
+      "source": "726aeb779482f62c240f5764e2af7ae4f59e675b8d4ea0bbcd847026eea80147",
+      "object": "264cf9c24132facfabea6fb1ab08dca9db238d676072691fc3215411c318c670",
+      "declarations": [
+        "integral_polar",
+        "table_physical"
+      ]
+    },
+    "Main_VegaDegreeClip": {
+      "source": "eb86838fb782063b45e48c65808702aa067ccae88f6d25c50ba8552f36f034f5",
+      "object": "0121e980c5079722f4802bfae3fed8e4d98c6cf996e99d565a2f3d19532448e5",
+      "declarations": [
+        "one_negative_clip"
+      ]
+    },
+    "Main_VegaDegreeSimplex": {
+      "source": "76df090ca4222cab8c2d5687b07dc3af908551b0e9fc1fdcca7c13e95006374a",
+      "object": "8df736b144dff4e680133cc397e1dcfe085f1317d476cc3b5365ca1809df9402",
+      "declarations": [
+        "degree_simplex"
+      ]
+    },
+    "Main_VegaDegreeBarycentric": {
+      "source": "0c5eef2a8406d9c08bc1f1ecb27186cfcf948edec3b1680c8b81bd120180fdab",
+      "object": "393a253bd85e36e5dfd9cdcafca118540d72a3d011f647d0b5971578ba401822",
+      "declarations": [
+        "simplex_from_integers"
+      ]
+    },
+    "Main_VegaDegreeConvex": {
+      "source": "ec7f777df38263377b0e67f234e5bb7944452268d29c7e7ea727c161c4eaca7e",
+      "object": "593c277d376cc390eccd056dc1e8182acd7c7bb08ff87ac7f3dc7e111c9b9394",
+      "declarations": [
+        "coalesce",
+        "clip_representations"
+      ]
+    },
+    "Main_VegaDegreeCutsInteger": {
+      "source": "cbecf63b05cbdf3a6cf5bdab474c184b4b6a50c0ac42546fd9cf32b63bc6e9f5",
+      "object": "c8d1a30f8a440c13b5e807a4a94dac41199478b9fb81ee0ca550848db905ee04",
+      "declarations": [
+        "finite_cut",
+        "finite_segments"
+      ]
+    },
+    "Main_VegaDegreeRounding": {
+      "source": "3ba17f85636ea9ff33c05f855272432eed852516733e9400790bc564776fcb95",
+      "object": "d9d532a2e13de14b21d40d05b017d4f1ed167ec058f9db99b67ea3fac38312f9",
+      "declarations": [
+        "round_uniform"
+      ]
+    },
+    "Main_VegaDegreeTemplates": {
+      "source": "42c6eb2f63186859ccc70b628a43aea218e0e82d1aac04c63fdf6e6f785c38ad",
+      "object": "cfeafd6409287a3b3704836b21a4c322543bf4bc86d04da1a9e67e51fe528f66",
+      "declarations": [
+        "template_symmetric",
+        "parameter_two"
+      ]
+    },
+    "Main_VegaDegreeTransfer": {
+      "source": "4bf88fff793bf446f435f0bac7c744a421c6b42583f15753b581a02ff8c694c9",
+      "object": "4b5311552897997c933874cae46f9f579ce054bf3a36dff8a63a78ecd2675fd3",
+      "declarations": [
+        "projected_floor",
+        "sparse_subgraph"
+      ]
+    },
+    "Main_VegaDegreeCriterion": {
+      "source": "823b6a16cfa4a007b0d402048d95f8a6d2afe531091052189498aa748eb1d5a4",
+      "object": "a8def4086e36d9e0369028d3d04249d926fefd7cf390a4722e912bc0f477895d",
+      "declarations": [
+        "minimum_degree_sparse"
+      ]
+    },
+    "Main_VegaDegreeDomainBoth": {
+      "source": "c81a71237ede0026603bf462e0120b2653a5b1ae8eb4d77b528c1f32429401f8",
+      "object": "df843ff4f8ba4a5f2a32913f78f19aba9bc275da994d4b313ca590c1664b95c4",
+      "declarations": [
+        "real_simplex",
+        "all_degree_weights"
+      ]
+    },
+    "Main_VegaDegreeDomainFull": {
+      "source": "954fee2000f9745c19f55a0cb9851bbac313040e61f96c6f732644d1d1305d3f",
+      "object": "4950c9ee64be91696d02635ceccd5687c27cb6dd10417260c0d2085912f340b5",
+      "declarations": [
+        "real_simplex",
+        "all_degree_weights"
+      ]
+    },
+    "Main_VegaDegreeDomainWithoutY": {
+      "source": "8138fccdb691f32449f0f96da709dced544bf6196652b33a36bf1721321db0d2",
+      "object": "77cb681257395de8c3ad28b6c8cc3374f0506e27696746dab73006304b486882",
+      "declarations": [
+        "real_simplex"
+      ]
+    },
+    "Main_VegaDegreeCoverWithoutY": {
+      "source": "e09be53933a840eec7bdbf48b0b7919169b6cecb4379e2fc18a1675a16565107",
+      "object": "615c6f13442ca7baf646b0f4875af0ef12af6fa2451c20be9a855f7790123e8c",
+      "declarations": [
+        "all_degree_weights"
+      ]
+    },
+    "Main_VegaDegreeDomainWithoutCore": {
+      "source": "58ef4b2c493bc03c34488b82293b646436551c91c4205cca4fba07932b1649bf",
+      "object": "bb755c0768bee1ce1cd8117b108194c7f269ca934513dc578a7b48bdd812dc74",
+      "declarations": [
+        "real_simplex"
+      ]
+    },
+    "Main_VegaDegreeCoverWithoutCore": {
+      "source": "d70770d74f85515908a3e1afc09abe069f1feea911cb2a7e528237a6cf94727e",
+      "object": "4c021a82c6f8706dd0f53f1c47836c9e94522b2feeeafc8754c9d3070594e23d",
+      "declarations": [
+        "all_degree_weights"
+      ]
+    }
+  },
+  "tables": [
+    {
+      "name": "Main_VegaDegreeBoth",
+      "source": "4c736183b3a3f5723b971fcf0764c0d43e1c6f0ea27b65d2cd87407a22598f6d",
+      "object": "cecdae60bdfcfdc6594e6cc62978221edc5fe8d72581f9d765819730c164de95",
+      "seconds": 6.486258699966129,
+      "native": false,
+      "order": 11,
+      "labels": [
+        "v0",
+        "v1",
+        "v2",
+        "v4",
+        "a",
+        "b",
+        "c",
+        "u",
+        "v",
+        "w",
+        "x"
+      ],
+      "polar_pairs": 121,
+      "normalized_bound": "3/152",
+      "declaration": "SparseHalfSuite.VegaDegree.Both.physical_halves"
+    },
+    {
+      "name": "Main_VegaDegreeFull",
+      "source": "a6d08cb7299380969af62749ce9a07dd9846e1ebc2bf90cd5dfb0617debddbcc",
+      "object": "df15834b2704507ddb83a7fff04e37b30d947b658e5ea247b02ab042776aa4b7",
+      "seconds": 10.270531199988909,
+      "native": false,
+      "order": 13,
+      "labels": [
+        "v0",
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "a",
+        "b",
+        "c",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y"
+      ],
+      "polar_pairs": 169,
+      "normalized_bound": "27/1444",
+      "declaration": "SparseHalfSuite.VegaDegree.Full.physical_halves"
+    },
+    {
+      "name": "Main_VegaDegreeWithoutY",
+      "source": "91fde6358883c44d905bc47199ee53a5b4f7e2cb5cd7be5b1a040ec01a279107",
+      "object": "41eecd6a97d4810758dac4466e848c239fb249bb785d5990a9ceaf5b828ed21f",
+      "seconds": 45.05098800000269,
+      "native": false,
+      "order": 12,
+      "labels": [
+        "v0",
+        "v1",
+        "v2",
+        "v4",
+        "a",
+        "b",
+        "c",
+        "u",
+        "v",
+        "w",
+        "x",
+        "v3"
+      ],
+      "polar_pairs": 1024,
+      "normalized_bound": "27/1444",
+      "declaration": "SparseHalfSuite.VegaDegree.WithoutY.physical_halves"
+    },
+    {
+      "name": "Main_VegaDegreeWithoutCore",
+      "source": "f5b21cf23ea7d30e9a40e9f300613d8f5b854a757aa7004d72ea64d15bba64ab",
+      "object": "9baa741cd29758719562ebd864156a61eff24f7795dff87b772393e3404e708d",
+      "seconds": 44.05078609997872,
+      "native": false,
+      "order": 12,
+      "labels": [
+        "v0",
+        "v1",
+        "v2",
+        "v4",
+        "a",
+        "b",
+        "c",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y"
+      ],
+      "polar_pairs": 1024,
+      "normalized_bound": "27/1444",
+      "declaration": "SparseHalfSuite.VegaDegree.WithoutCore.physical_halves"
+    }
+  ],
+  "verified_ordered_polars": 2338,
+  "total_ordered_polars": 2338,
+  "all_inputs_sha256": "e5591f05a7c5f8048dffbc93c4c1fa419506d935c56194e2ca8923a76cee72a6",
+  "complete_ordinary_criterion": true,
+  "winning_declaration": "SparseHalfSuite.VegaDegree.minimum_degree_sparse",
+  "external_inputs": [
+    "MaximalClassification",
+    "VegaRegularizers",
+    "AndrasfaiSparse"
+  ],
+  "statement": "Uniform finite simple triangle-free graphs of every order n with 13n ≤ 38 deg(v) for every vertex admit a set of floor(n/2) vertices spanning at most n²/50 edges.",
+  "degree_interpreted_as": "The degree counts the true entries of each row. Twice the spanned edge count is the sum of the oriented adjacency entries among selected vertices."
+}

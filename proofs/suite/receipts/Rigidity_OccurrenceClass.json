@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_OccurrenceClass",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.396990399982315,
+  "source": "aae08fb3f2298cbb42c834944d484706dcaeb850fccd1974179682aac79d5d2e",
+  "olean": "dd75010ed26cf31dcd4c8fe20acb0e33c01637678b883b813842a87801109253",
+  "output": "'SparseHalfSuite.Graphon.exact_degree_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.incompatible_regulator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.finite_occurrence_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

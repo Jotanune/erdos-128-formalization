@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelCubeLabels",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.747475699987262,
+  "source": "4fe04a378526a85b93a9b34156def193b60fcbbde0afe383c74a2612d2a3866a",
+  "olean": "203809c6690c1c2b3705c3aa9a5d6c7075615ff8fba834bc98b0d7552f38c7d1",
+  "output": "'SparseHalfSuite.Graphon.lookup_bits' depends on axioms: [propext]\n'SparseHalfSuite.Graphon.lookup_sides' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.narrow_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.narrow_core' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.word_bits' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.measurable_word' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredPrimaryQuota",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.705162499973085,
+  "source": "81f9d7c1118fa528a231ac3b74a9825b99d68764f71917de5a185912704d20e5",
+  "olean": "a0abf5a675ef0a2b3639bd4598be38821b4f8ae7274592bf145f67e23eb9731d",
+  "output": "'SparseHalfSuite.ColoredCuts.primary_quota' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.flagged_primary_quota' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

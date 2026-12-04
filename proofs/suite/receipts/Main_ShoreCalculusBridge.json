@@ -1,0 +1,10 @@
+{
+  "module": "Main_ShoreCalculusBridge",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.28707530000247,
+  "source": "1a279ae4ed7b1536c7b975408fd138cdff8ff72bc355b48cce221f743e04b9d1",
+  "olean": "63ac0435c2388607d02699dee823e78142c5d65f2ddaf6f96b91d591dedf9398",
+  "output": "'SparseHalfSuite.Cuts.graph_energy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.cheap_half_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.finite_graph_from_joint_cover' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

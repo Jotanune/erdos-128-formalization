@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelSaturation",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.583333200018387,
+  "source": "056957e79d74f5a661df7c9abefa2bdbbc12894a915fcc49f34dd63e645fbff8",
+  "olean": "001012ba46608fb8417ecb89fd98a1881ea5288d81812ee6877ff2a876668174",
+  "output": "'SparseHalfSuite.Graphon.saturated_test' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.restore_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

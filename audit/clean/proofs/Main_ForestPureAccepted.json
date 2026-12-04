@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "426842b15e1da4d95355e199cc69a0315b5266ec7962d8ce59eb607dafaafc99",
+  "olean": "497dc388d4d436fbdf55c7d5ef87cf18e682ca22f2c02927757003e2e547b3a5",
+  "threads": 1,
+  "seconds": 1.513129458999174,
+  "output": "'SparseHalfSuite.ForestPureAccepted.all_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestPureAccepted.physical_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "27fab119afe75a6c68d6cf4546b53b7b29c4dfbfd07f9dd694ad888f6b091da0",
+  "olean": "2a5a55a059b55616c8331b4c9fb72445d630939e76b72f5a45a578ca2a0157d8",
+  "threads": 1,
+  "seconds": 2.156525670001429,
+  "output": "'SparseHalfSuite.ReplayBounds.modal_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.modal_bound_of_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.archived_modal_barrier' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

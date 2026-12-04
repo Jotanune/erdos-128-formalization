@@ -1,0 +1,15 @@
+{
+  "module": "Main_VegaDegreeTransfer",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.243314699968323,
+  "source": "4bf88fff793bf446f435f0bac7c744a421c6b42583f15753b581a02ff8c694c9",
+  "olean": "4b5311552897997c933874cae46f9f579ce054bf3a36dff8a63a78ecd2675fd3",
+  "local_import_sha256": {
+    "Main_VegaDegreeRounding": "d9d532a2e13de14b21d40d05b017d4f1ed167ec058f9db99b67ea3fac38312f9",
+    "Main_VegaDegreeTemplates": "cfeafd6409287a3b3704836b21a4c322543bf4bc86d04da1a9e67e51fe528f66",
+    "Inertia_Fibres": "e6f888381775d73e0ebd89d80129ab9144bd3c8478e67595f8d30c49a6f9edeb"
+  },
+  "output": "'SparseHalfSuite.VegaDegree.projected_floor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.VegaDegree.sparse_subgraph' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.VegaDegree.bit_order' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.VegaDegree.degree_mono' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.VegaDegree.flag_le' does not depend on any axioms\n'SparseHalfSuite.VegaDegree.ordinary_row' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

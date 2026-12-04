@@ -1,0 +1,71 @@
+{
+  "event_ref": "journal:proof:certify:23c9bb5fb9818c91d7a2fc6377eaba2986fca9f103b16f1c2baa0d2404201256",
+  "schema_version": 1,
+  "type": "obligation_certification",
+  "obligation_key": "dd31202cc95a9c0a94f6e4055418b17022dd36b9eb1264426cf23969572a8b70",
+  "verifier": "b03-rational-low-cut",
+  "certificate": {
+    "kind": "b03-audited-rational-full-low-cut",
+    "scope": "minimum interior cut energy i(G,w) <= 411/10000",
+    "conclusion": "beta(G,w) < 489/20000",
+    "audit_handoff": "journal:handoff:14fcea3cae62d99d0b9c84cd5651f32bb05f6747f22fdbf7f8e01a8c493f1ee6",
+    "audit_discovery": "journal:discovery:restricted-family:b03-uniform-low-cut-extension",
+    "lab_artifacts": {
+      "cycles/b03/audit.md": "032db525ed2c7bfb83615dca3d8a522377fa2c847824cc85572411bd19de29cb",
+      "cycles/b03/audit_certificate.py": "5bcedd47218ca2b0a4fd832682b8616a203f72d1fd41e6bcbd8fd373f162b9d5",
+      "cycles/b03/checks_auditor.json": "a3f43700ef7f132fbde42984b375c2ab03768a1f424bf390ec01335e3e8a5283",
+      "cycles/b03/handoff_auditor.json": "99e2bf164bb45f1771131caf6f5a98b9316b1dfead19d83403f3e59c32e01833",
+      "cycles/b03/discovery_receipt_auditor.json": "40c44fa7139c49661c47987304f105f1aacf6ae9f1bee41b78018b770eae3ddd"
+    },
+    "external_lemma_L04": {
+      "project_file": ".aporithm/research/PAPER_FORMALIZACION_ERDOS128/proof_audit/MAPA_COMPLETO_DE_LA_PRUEBA.md",
+      "sha256": "d9a02174d415d1a7caf7873550c634852a15929d38d139d7c925ecdd7a70d391"
+    }
+  },
+  "verified": true,
+  "verification": {
+    "verified": true,
+    "code": "b03_audited_rational_full_low_cut",
+    "scope": "minimum interior cut energy i(G,w) <= 411/10000",
+    "conclusion": "beta(G,w) < 489/20000",
+    "audit_handoff": "journal:handoff:14fcea3cae62d99d0b9c84cd5651f32bb05f6747f22fdbf7f8e01a8c493f1ee6",
+    "lab_artifacts": {
+      "cycles/b03/audit.md": "032db525ed2c7bfb83615dca3d8a522377fa2c847824cc85572411bd19de29cb",
+      "cycles/b03/audit_certificate.py": "5bcedd47218ca2b0a4fd832682b8616a203f72d1fd41e6bcbd8fd373f162b9d5",
+      "cycles/b03/checks_auditor.json": "a3f43700ef7f132fbde42984b375c2ab03768a1f424bf390ec01335e3e8a5283",
+      "cycles/b03/handoff_auditor.json": "99e2bf164bb45f1771131caf6f5a98b9316b1dfead19d83403f3e59c32e01833",
+      "cycles/b03/discovery_receipt_auditor.json": "40c44fa7139c49661c47987304f105f1aacf6ae9f1bee41b78018b770eae3ddd"
+    },
+    "external_lemma_L04": {
+      "project_file": ".aporithm/research/PAPER_FORMALIZACION_ERDOS128/proof_audit/MAPA_COMPLETO_DE_LA_PRUEBA.md",
+      "sha256": "d9a02174d415d1a7caf7873550c634852a15929d38d139d7c925ecdd7a70d391"
+    },
+    "arithmetic": {
+      "cut_cap": "411/10000",
+      "target": "489/20000",
+      "density_ceiling": "83/800",
+      "density_margins": [
+        "627/8000000",
+        "3427/8000000",
+        "2258273/5242880000"
+      ],
+      "moment_derivative_numerator_lower": "294863/500000",
+      "moment_upper": "-90271/878240000",
+      "contradiction_gaps": [
+        "213/160000",
+        "39/10000",
+        "159/640000",
+        "611091/67108864000"
+      ],
+      "minimum_contradiction_gap": "611091/67108864000"
+    }
+  },
+  "closure": {
+    "closed": 1,
+    "percent": "20",
+    "open_frontier": [
+      "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118",
+      "af02f958d53722adc46b0366bbf12ab6ad4238d54116aa71087601036558dd76"
+    ]
+  }
+}

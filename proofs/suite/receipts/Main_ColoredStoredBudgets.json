@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredStoredBudgets",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 6.797888200031593,
+  "source": "a3a15d1b8595d171a9603dde9feb5b58993e4a6c9125c1db92b03dcdd04b7c03",
+  "olean": "53c937a0f9991ce2e9bb7dc0a329f1a2bcd40149770d403d5aff8f7eef4a6629",
+  "local_import_sha256": {
+    "Main_ColoredWedgeParameters": "0670cd2684ef39b469e44440c13a6e58296149ac7d89af1b0aa3b5c68f2b89ac",
+    "Main_ColoredArchivedPrices": "7f1701ab59815d16d5e0d6f8d9890abea3b897ffa136f247e7abab378e4cab89"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.budgets_check' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

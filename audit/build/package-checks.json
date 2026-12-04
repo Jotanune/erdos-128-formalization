@@ -1,0 +1,73 @@
+{
+  "main": {
+    "reproduces_distributed_bytes": true,
+    "archive": "main_paper/en/arxiv_main_en_source.tar.gz",
+    "sha256": "b99154b321b74c4f6c4cd3006b73bd06cc5595671ca1e832140769bfa4237cd2",
+    "members": {
+      "main_en.tex": "bc4c1f7071c8145b6560fa25a0b5242deda2d1a4fec519358fb432f44957d95a",
+      "main_en.bbl": "bf4a1108b8e91a6e2cec044424e948f32384ca3d6ed403b1e84ba8d657fff52d",
+      "figures/fig1_bounds.pdf": "18131b289e8f9ed389eb21eae1608e6c392e2fff563ea40548a00f47eec610bd",
+      "figures/fig2_frontier_489.pdf": "9720c1291b8f265b2ae3bbcce034bf999ee14b0c44c892513f3dbee6ccd2812c",
+      "figures/fig3_spectral_window.pdf": "67912801ff1b3c9da9b47bc0f208a9179d1120927f8a636b27fa747f6263512e",
+      "figures/fig4_sdp_policies.pdf": "dcc652bfccfd40c88dcc1ab0ca1abb13bafd1c05f81b4ea75306daa4c937ba50",
+      "anc/check-degree-profiles.py": "ffaab1e4c95df4d733dfa6f1036fcdbfe63a81f6af52c28c89f9e2ea87fd025c",
+      "anc/connected-walks.json": "ad4a625053a20acad2a8ec6c9a829d3653bbd5a2be766e6b33ae54f261267c6a",
+      "anc/controls.csv": "65dec414d50a8944b1976b73ed36abe5c3705aea128e623b9a3b1c0109de2a41",
+      "anc/double-saturation.json": "cf27bf104dac5fc64cc0a3bd1ad9601623b20d3dc89f6cbd6d0f10ad3a6bf3e2",
+      "anc/forest.zip": "e3cd1018dcec7c236a03626c1dec7c5daf39a1a7700405af6b67647e495c2629",
+      "anc/height-ledger.json": "76322b1fe17ff2f2e9c5dde5953ffd8078416689457c3c092be07c463bf6363a",
+      "anc/incidence-box.json": "42c37281d2b9a65ec1975f1c63731fe6a505a606db0185cf16f6c994aaf6f252",
+      "anc/mass-coefficients.json": "74ae77cc1226083c51b65ba27dd0030576f6d1bd3e2ded887286d864df820849",
+      "anc/perturbed-shores.json": "d23b6f64a9fe6fc7293fc493a04f468f1a50f4dc410192481a377a375a4e8b4b",
+      "anc/physical-halves.json": "701c23b568019b969438ab939711092b2c899df6f5dc231ac24ccde6d490f56a",
+      "anc/site-laws.json": "efb57eb69bff1b79f0776c157b709b1b49f7ed2d92e9683d3e7e2ceab8e7009f",
+      "anc/vega-degree.json": "e5591f05a7c5f8048dffbc93c4c1fa419506d935c56194e2ca8923a76cee72a6",
+      "anc/window.json": "ab56e3e2962dbd1fa4bec3468dded70cad0118a5c31c75350649e987ca632961"
+    },
+    "extracted": "build/main_en-2kpif5th",
+    "binary": "313c5303954ceb11bf975fe8c89175297a2388f7b3aaaf410f28792a79c39a8e"
+  },
+  "cayley": {
+    "reproduces_distributed_bytes": true,
+    "archive": "companions/companion_01_cayley/en/arxiv_cayley_en_source.tar.gz",
+    "sha256": "8a05ba23dfefd1da12e8ed7d42adfeb75834ded135820626013218a19a3f89e0",
+    "members": {
+      "cayley_en.tex": "9f50ea2de123c7dfb5d6b6987a163d895ba1e97ac1bafd11dcabfa228e27d150",
+      "cayley_en.bbl": "e887d08b1ad4190bf6a178da3f78a66e2766ef1e17d939108982e93bb28cda29",
+      "figures/construction.pdf": "31aa5833af342b56ca709209243d63e406b1f849095e5c65792f6127d34fc296"
+    },
+    "extracted": "build/cayley_en-3un15h_t",
+    "binary": "9d441b1943e9432d1181c28749a998fee8734166bb148e98dfae360967e64795"
+  },
+  "rigidity": {
+    "reproduces_distributed_bytes": true,
+    "archive": "companions/companion_02_rigidity/en/arxiv_rigidity_en_source.tar.gz",
+    "sha256": "3c091be384eac6cd4fc9ccf381a4319b2c6749d777d020ab418a1fc3f13478ef",
+    "members": {
+      "rigidity_en.tex": "c2bf5ca436b08cbc7960561b38abb3c109aca75975ba1aeb2c9b4df5abb3d86e",
+      "rigidity_en.bbl": "1569ef8ec8917fa3bb40ef9c959c638f44a9274f5a228f35b4d99b3a52d571d5",
+      "figures/construction.pdf": "71d50b0c4fa09fbe315b3830f0adf4605a389a486d89ff661486b34c1d09396f",
+      "anc/half-tetrahedra.json": "1db1525514fc618afe48151ec8ac97a7285799a4949739f4449285af7eaf14c9",
+      "anc/occurrence-tables.json": "59cdf006777f61e449fc4815903a396c2f89ac2c3b962d7baa5e5476ec3edbb0",
+      "anc/second-patterns.json": "29a3c83b994314478752a80ebb540a388aaa672e277b8fa6cac0d442ad309be0"
+    },
+    "extracted": "build/rigidity_en-drd_40wz",
+    "binary": "84f880dfc01aafca57533ebd1d80f59b4def307024186114536a54ca147450fe"
+  },
+  "inertia": {
+    "reproduces_distributed_bytes": true,
+    "archive": "companions/companion_03_inertia_structure/en/arxiv_inertia_en_source.tar.gz",
+    "sha256": "f33bb7c44f2a3cf13c376038d348b4ceebb6802782aecbaf8b03143611a620df",
+    "members": {
+      "inertia_en.tex": "53a043a9a029fa099f2dbc67db006985f23c091b95e8da40fb144861d5cf3771",
+      "inertia_en.bbl": "f7eb66b0afb0c6975a29a6003b74768c22536d727128405f28718226ed30072a",
+      "figures/construction.pdf": "8b4e5964b222a2e0a31e97d6e9feee943cc02cb2221edc3214d268813574d4f3",
+      "anc/contact-tables.json": "6a7e0905282e16e45b21f8f26f5cb140ec6222088340c911774ac6e2cfc1a856",
+      "anc/paired-shores.json": "f3db79a17921c0d96dff81cca26c6a2b038e22c832a500659524acfe737443bc",
+      "anc/petersen-panels.json": "c519cf21d2de47800c9b94d8080a5c0b3810c10002018a3b1bf6348148d5c0eb",
+      "anc/twelve-site-tree.jsonl": "47c424e3dbbbbfa8539de7f6e177d70e1de2ac9bb744fb87de5bec39666fca8b"
+    },
+    "extracted": "build/inertia_en-d9nncmuv",
+    "binary": "b41b0902c99e511c67da656d86f901eb0b5ca0f2e2fe883bb8d6e2bca7fc7cca"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredFlagAdmission",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.0904393999953754,
+  "source": "749f98860e60c3012d22e4f13a209741630d06ad7d3e42bfa54f7edaead5ea44",
+  "olean": "61eeeb7a3567cdd53525326349f3330ecdfa0878b954228e7a105597fb5a818e",
+  "local_import_sha256": {
+    "Main_ColoredGramLocations": "063f6aebfebe284230449c5dd098b9c8d4b5d6f6b633189fdfb9a8c408881312"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.flag_valid' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.draw_admitted' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.own_slot' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.ordered_location' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.forward_location' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_PivotDiagonal",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 9.936604599992279,
+  "source": "28be166dd617fdc348d32500147d0174c57b5dbaa2f94f3d316ea70f7b2942d2",
+  "olean": "fdf6354bfd32b047ae33081e7eb99d2c033630aae093de5f7c96fe80a4983bcb",
+  "output": "'SparseHalfSuite.ReplayBounds.diagonal_list' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.symmetric_update' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.diagonalize' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

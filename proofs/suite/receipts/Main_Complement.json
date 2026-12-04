@@ -1,0 +1,10 @@
+{
+  "module": "Main_Complement",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.805303300032392,
+  "source": "fead1d46680bcf8e00546470ea061ddaa6edff6d46036c0dae73e07d03306cf5",
+  "olean": "d59abac0274d18ec309302b75715dcff4a525bad9040df049de14cf91cb936dc",
+  "output": "'SparseHalfSuite.FormalMedian.complementary_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FormalMedian.cheaper_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FormalMedian.variation' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

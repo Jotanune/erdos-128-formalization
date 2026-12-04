@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_FiniteCoverBound",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.142499799956568,
+  "source": "1d8e23cd61a15bf9367a8282fa204408e51e703ea43c39637d0b8f6a31c437af",
+  "olean": "940efcf2f507fb47ebe57fa971e4fa5a9713b7688a02080903e2dfcdbd963459",
+  "output": "'SparseHalfSuite.Graphon.finite_marked_cost' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.Graphon.finite_marked_window' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

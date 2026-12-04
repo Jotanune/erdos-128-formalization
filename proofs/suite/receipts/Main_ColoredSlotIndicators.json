@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredSlotIndicators",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 7.917033099976834,
+  "source": "5b1b579d6233046c40a217b35cf11cf3656b8101d1ea8574211254e30b4aa106",
+  "olean": "b8a33a4d86d4a64ca4a3ddc34f856cf899e0afcbcfdcac6d661488695cd4988c",
+  "local_import_sha256": {
+    "Main_ColoredFlagAdmission": "61eeeb7a3567cdd53525326349f3330ecdfa0878b954228e7a105597fb5a818e"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.reverse_flags' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.slot_points' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.oriented_slot' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.position_range' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n"
+}

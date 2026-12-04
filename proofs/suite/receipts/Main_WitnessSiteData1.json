@@ -1,0 +1,13 @@
+{
+  "module": "Main_WitnessSiteData1",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.49577420001151,
+  "source": "8abc17ebefb478dad206b97b8e8103214a1520a23f4eb62f8d33d16202544055",
+  "olean": "cdd6bd88c0a7e71b96ddf2d5fdf23df4f48b96d6082902174b778a5a53e95a15",
+  "local_import_sha256": {
+    "Main_WitnessSiteReader": "d380647b16156272703990b74f4669363040ddf6c89ceebcc1a81fec817d90d6"
+  },
+  "output": "'SparseHalfSuite.OneSite.Leaf1.data' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ThreeExteriorColours",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.23594330000924,
+  "source": "a789759c93faba493cf324800ff1b277e662f8a8a53d24a941401c2dfb82553f",
+  "olean": "badd2ae2a65ba04be5aa22a3d52f558ce5880feaeae3d6ffd54ae8a1e049b4cd",
+  "output": "'SparseHalfSuite.Graphon.three_disjoint_colours' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.PatternTriangle.three_exterior_colours' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

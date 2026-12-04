@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyCorrectedProgram",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.290818699984811,
+  "source": "b9e7f9b31bc15ce7f59a6b87e2ba57ec8fe45b7956abf694eff79993a658e674",
+  "olean": "633834037a3358500bdffaf497546b65d41e2bb473e03afc783f90078f97ee9c",
+  "output": "'SparseHalfSuite.ReplayBounds.corrected_program' depends on axioms: [propext]\n'SparseHalfSuite.ReplayBounds.corrected_pass' depends on axioms: [propext]\n'SparseHalfSuite.ReplayBounds.corrected_residual_equals' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

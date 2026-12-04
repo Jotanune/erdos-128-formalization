@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_BaseSchur",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.582915299979504,
+  "source": "732cbeeea9f7898f6c729f86040b94eed6bdc2d4a55e83a73a7362ab30b94cf2",
+  "olean": "c103c6e55abdcc6d97e9f782e7bc918aca953244d78b165fdc881afb9673ef1e",
+  "output": "'SparseHalfSuite.Schur.inverse_table' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Schur.symmetric_table' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Schur.inverse_real' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Schur.associate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Schur.negative_base' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Schur.actual_schur' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

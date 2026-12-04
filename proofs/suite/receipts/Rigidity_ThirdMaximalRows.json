@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ThirdMaximalRows",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.140624099993147,
+  "source": "be0e5fb6565ec85cdc18f2970bd3d62fd6e1efccbeeec555a8abeb7654794d87",
+  "olean": "3476e208db5c8bf7e36dce30f9597fb3db145ffae76674fa1418adf709a0197a",
+  "output": "'SparseHalfSuite.Graphon.maximum_set_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.maximal_row_neighbours' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

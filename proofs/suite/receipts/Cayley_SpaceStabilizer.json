@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_SpaceStabilizer",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.41597410000395,
+  "source": "d2a79c974cdc60c6c5dabe48e0ca8f780246acab283fd9ba2fb49b52ccd407c2",
+  "olean": "0f3c60d9b468669bb9924e3612802c2f66fab36f89f1af10e2251f55c5527f83",
+  "output": "'SparseHalfSuite.Regular.action_inj' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.split_character_space' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ThreeBlocks",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.988137599953916,
+  "source": "a8a5b0e0b917a2cc84e29cfcf0e69cb54440793c3d9a90348f8a454aee8bdd3e",
+  "olean": "f8e895b59893d598539251897d21d09c234cf2c7123d2f111da3d049ba31667b",
+  "output": "'SparseHalfSuite.Deletion.block_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.nonnegative_form' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.zero_block' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.defect_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

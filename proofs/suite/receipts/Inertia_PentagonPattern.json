@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_PentagonPattern",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.422629899985623,
+  "source": "c35f5b283472dcf2347df3e90144c7bf66fad9bd1afd30ea25c1313056f87a03",
+  "olean": "8345ecdb84d6b44a7f4664f71d859015708b1c54d8f03f88528836cc026af720",
+  "output": "'SparseHalfSuite.PentagonFrame.bit_entry' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonFrame.trace_cases' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonFrame.read_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonFrame.block_bit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonFrame.embed_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

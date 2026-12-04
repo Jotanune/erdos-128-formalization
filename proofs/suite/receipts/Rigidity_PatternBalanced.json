@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_PatternBalanced",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.795137000037357,
+  "source": "58606ba649bad2f3ccd6c711032abee9e1449ce967bad37559c54d6176929949",
+  "olean": "9ba0917efd1ae7e978a8181a62e464c1b9ec58ecdda49da518beef26651ab3cc",
+  "output": "'SparseHalfSuite.Graphon.PatternTriangle.part_stable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.PatternTriangle.local_part_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.PatternTriangle.balanced_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

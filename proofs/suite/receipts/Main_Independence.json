@@ -1,0 +1,10 @@
+{
+  "module": "Main_Independence",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.573170899995603,
+  "source": "ca1ec5c57b7702d3c8062f29b85b8caaae453ced533a994c76603de80b638e02",
+  "olean": "21763fe6b21032e7ac0fda06434dccb5b549227ff360c750828ca1a4b82ade51",
+  "output": "'SparseHalfSuite.DegreeReduction.large_independent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DegreeReduction.independence_lt' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

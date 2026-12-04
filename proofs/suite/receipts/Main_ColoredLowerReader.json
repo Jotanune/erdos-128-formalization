@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredLowerReader",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 5.265677499992307,
+  "source": "9f473c00366468524cd6e12ebb7342cdc22b2cc1bc53892d0968e1333c21fcf5",
+  "olean": "6164797fbb72bb52b561c4ac50ee9fd1c98686dad949a662517e8e1e2b5d3449",
+  "local_import_sha256": {
+    "Main_ColoredPacketAmounts": "140d716e62b393a9087febc88d378fe47959cc363f7d934facb4d18a04e48b46"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.lower_fold' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.lower_account' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

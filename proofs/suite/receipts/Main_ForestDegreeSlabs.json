@@ -1,0 +1,14 @@
+{
+  "module": "Main_ForestDegreeSlabs",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.20755160000408,
+  "source": "427fd4c63fb8e1a23f2bebbf4ed70befade246ebf15d87294be2ca0d1e661ca6",
+  "olean": "071dd7b1c8e7afb59fd6488990483b0d8158218ab5254ab8b79f0c768aeec4a4",
+  "local_import_sha256": {
+    "Main_ForestPhysicalDegreeBox": "237261457db579f7e81141907fe3f6e5d7684886888d3a60e1f7ab3f3669f19a",
+    "Main_ForestMixedDegreePanel": "36f58897d79a0289c620ccdf2470484378f9fd8ec1e9a4519e29a12710eab4f9"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.physical_rule' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

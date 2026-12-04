@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "041d33c70b9519374d614630a94291fcd3a3e276fd15c439e2eb4cd5c5e48a7c",
+  "olean": "d5c5d1161590250c49eda9568db373d7646e750b2dd067e5fef35d2c0d74c298",
+  "threads": 1,
+  "seconds": 4.213793708000594,
+  "output": "'SparseHalfSuite.Correlated056030.left01_ok' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

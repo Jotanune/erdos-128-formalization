@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelCountableBlocks",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.523608199961018,
+  "source": "caf3bcf79622b52bfc75200b4b1f237386515bed0b32b5b6b9bae3e8543b943e",
+  "olean": "aebad1b1b7e0709a4c78c478b7561897266b6c19303a2e9d96ae0060210f7e2c",
+  "output": "'SparseHalfSuite.Graphon.block_series' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.countable_model_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.countable_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

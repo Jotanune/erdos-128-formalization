@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestDualGrid",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.138668500003405,
+  "source": "18dd0d5b4c9f78969310883a02fd5c23e864e00b4e04608e35400b4ee90fa1f5",
+  "olean": "ca430e1e5bedb39c439dc5ae71ba3e3fddedf776c0c405f585f5a3b0396ec29d",
+  "output": "'SparseHalfSuite.Cuts.scalar_grid_mono' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.joint_grid_for_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

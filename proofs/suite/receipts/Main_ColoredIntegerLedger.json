@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredIntegerLedger",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.086402699991595,
+  "source": "d7afdc5e55807dc7b62f28268e46284c92b9396c2003b06f4f764ae78597d435",
+  "olean": "399a57c618d87a245b7f06d7bfd3696295c6d985e4a9f7089304f590838cd81b",
+  "local_import_sha256": {
+    "Main_ColoredCollectedWeights": "908b4160d268c739095d73c8ce5d1d4d41796e7e98d81b683402f7b108557de1"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.decoded' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.component_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.dot_semantics' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

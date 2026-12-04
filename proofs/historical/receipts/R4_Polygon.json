@@ -1,0 +1,8 @@
+{
+ "module": "R4_Polygon",
+ "source": "094f5cb0813fdab8a85a0ac32fefc2057e3c33e7ab24d44c693b41acc2a52470",
+ "olean": "436d3b288572118a187b1fd9178aee528be98d678b29a0e451bcd15d3bfe1c98",
+ "seconds": 10.84399999998277,
+ "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+ "output": "R4_Polygon.lean:28:19: warning: this tactic is never executed\nnote: this linter can be disabled with `set_option linter.unreachableTactic false`\nR4_Polygon.lean:28:19: warning: 'ring' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\nR4_Polygon.lean:29:15: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'R4Polygon.polygon' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

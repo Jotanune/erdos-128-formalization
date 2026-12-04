@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "6d66bf026f3f25653b3ddcb658079754cd3941c39a93b0ece0e9d2cb335b9f8d",
+  "olean": "c2df0a5726d6eea3c20705995c8ba83811b9133d973551ac3e5337bc2f1de695",
+  "threads": 1,
+  "seconds": 15.847960508999677,
+  "output": "'SparseHalfSuite.Graphon.ColourWalk.level_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.ColourWalk.colour_shift' depends on axioms: [propext]\n'SparseHalfSuite.Graphon.ColourWalk.populations' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.ColourWalk.four_levels' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

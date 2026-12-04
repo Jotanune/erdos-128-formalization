@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "e82d49579609c15ef84acac53c76a3bde922615112d2e2dca8483f00364f11d7",
+  "olean": "f10b0795d136f29b555eb54448e5b80831418169e58806f878229da1a65441b3",
+  "threads": 1,
+  "seconds": 2.2039479090017267,
+  "output": "'SparseHalfSuite.Balance.reduce_active' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.sparse_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_HexagonSingleMass",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.195819000015035,
+  "source": "80fe64c9d5a366e83051a2b90878d9a7855a505cacaa5b1994fb2dfe59f80f07",
+  "olean": "c5509ac44df0444a2c7413107a1f8794398c2f76c72db3e0eb62d82e63ea4934",
+  "output": "'SparseHalfSuite.Graphon.Hexagon.inactive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.core_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.single_mass_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.second_block' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

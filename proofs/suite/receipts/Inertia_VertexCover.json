@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_VertexCover",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.122331699996721,
+  "source": "f8d794db25566c12087a18da4d16af93afe96098b2a0c52343febb89bece97a8",
+  "olean": "a8eb01ac2bfd09dd7e99ced24bc9a8f31b553ec0ebbebe072f3a972adf29ff2c",
+  "output": "'SparseHalfSuite.Independent.extend_stable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Independent.cover_order' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

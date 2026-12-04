@@ -1,0 +1,5 @@
+import Main_ColoredMarkedOrbitData
+namespace SparseHalfSuite.ColoredCuts.FlagEncoder
+theorem marked_0064 : markedAtlas.block 64 47=true := by native_decide
+end SparseHalfSuite.ColoredCuts.FlagEncoder
+#print axioms SparseHalfSuite.ColoredCuts.FlagEncoder.marked_0064

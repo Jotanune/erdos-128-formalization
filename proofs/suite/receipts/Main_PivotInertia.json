@@ -1,0 +1,10 @@
+{
+  "module": "Main_PivotInertia",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.254599899984896,
+  "source": "deedb8e62d7ba8c94509fca3b8c511172a576e2cdc334212e045ee982f728bf9",
+  "olean": "aec5a5f1faa66fa5bc03b96f84c80aa37445660e3de922fcd23ce9332e4a11e1",
+  "output": "'SparseHalfSuite.ReplayBounds.single_negative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.one_negative_inertia' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

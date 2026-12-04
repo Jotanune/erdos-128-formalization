@@ -1,0 +1,14 @@
+{
+  "module": "Main_ForestJointCorRow",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.700596800015774,
+  "source": "d06a97960f91aa61cb3bbb6c061862de39fb28989ee6c2b7d1e0c299717388fb",
+  "olean": "b9af7e2a9676ec11a3b394f8095c11092515f405671538f9c53f9d2a1de46b10",
+  "local_import_sha256": {
+    "Main_ForestJointCorEnergy": "987af0ef8b9c92fe4b75a336d7189dbd0b55002c5b1289305c3adcd6b1c4a222",
+    "Main_ForestPricedTable": "e972c7ca2a90f9305b80953fe3b5308b549758142856d4b4a8a900324069c7be"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.Correlated.strong_row_terminal' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

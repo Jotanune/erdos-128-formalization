@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelHighRegion",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.334078699990641,
+  "source": "bae8ccad80c9753655bef615fe9bca762129c36d22607be45c65dc3f0cfa1c14",
+  "olean": "b78be67cd3b9e953d00fe1dff44ec4d463dc1dd92f510f70921cecfd435f4bf6",
+  "output": "'SparseHalfSuite.Graphon.restricted_edge_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.upper_degree_stable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.middle_reserve' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

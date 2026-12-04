@@ -1,0 +1,30 @@
+{
+  "event_ref": "journal:handoff:3cae54431e07553703cb43dfe05f5afc9ed625686434ad34565ae3152f389813",
+  "type": "handoff",
+  "schema_version": 1,
+  "role": "auditor",
+  "agent_id": "auditor_b9",
+  "brief_sha256": "373a0efdc344e9a5cf3a4c5e5455240ab745b84a336aff9639e27839e3b05b78",
+  "input_ref": "journal:campaign:b09-dense-core-joint-cut-density-budget:1:open:preflight",
+  "output_ref": "journal:discovery:externally-conditioned:b09-tighter-dense-core-joint-budget",
+  "commands_run": [
+    [
+      "nexus",
+      "obligation",
+      "tree",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound"
+    ],
+    [
+      "nexus",
+      "record-discovery",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b09\\discovery_auditor.json"
+    ]
+  ],
+  "wall_ms": 396497,
+  "evaluations": 0,
+  "obligation_key": "b64c91d35bd2a93ce4cf31a9bd2cec440d6f322e455ea044dac4e5ed5cdabb2e",
+  "outcome": "approved",
+  "previous_handoff": "journal:handoff:d9a22d2ba239023659f961cc80882989b0a0683e06f3686def199bbc20ca99a4",
+  "reported_wall_ms": 1128
+}

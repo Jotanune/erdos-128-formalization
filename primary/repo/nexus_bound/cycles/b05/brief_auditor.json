@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "domain": "erdos128-bound",
+  "role": "auditor",
+  "family": null,
+  "obligation_key": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118",
+  "archival": false,
+  "journal_anchor": "02c64c830a9a79c7dba759b1fdfab97caca8c72fd14c5beba636ddb51e3b7001",
+  "objective": "Independently test the exact candidate and record a verified discovery or an evidenced rejection.",
+  "allowed_commands": [
+    "brief",
+    "status",
+    "obligation tree",
+    "coverage",
+    "nogo",
+    "focus show",
+    "record-discovery",
+    "handoff"
+  ],
+  "commands": [
+    "nexus brief . --role auditor --format json",
+    "nexus status .",
+    "nexus obligation tree .",
+    "nexus coverage .",
+    "nexus nogo .",
+    "nexus focus show .",
+    "nexus record-discovery . discovery.json",
+    "nexus handoff . handoff.json"
+  ],
+  "context": {
+    "active_candidate": {
+      "receipt_ref": "journal:campaign:b05-high-cut-exterior-mass:1:open:preflight",
+      "branch": "b05-high-cut-exterior-mass",
+      "version": 1,
+      "family": "bcl-minimum-cut-upper-root-joint-moments",
+      "paradigm": "bcl-exterior-mass-with-shifted-pure-moment",
+      "purpose": "reduction",
+      "scope": "universal",
+      "claim": "For every finite simple triangle-free graph with normalized nonnegative real capacities and minimum interior cut energy i > 411/10000, if some minimum cut has smaller side of mass x <= 3/8 or x >= 23/50, then beta < 489/20000.",
+      "analytic_channel": "independent",
+      "promotable": true,
+      "obligation_key": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118",
+      "hypotheses": [
+        "finite-simple-triangle-free-graph",
+        "normalized-nonnegative-capacities",
+        "same-optimal-cut"
+      ],
+      "decision": {
+        "allowed": true,
+        "reason": "Constructive triage does not apply.",
+        "tier": 3,
+        "autopsy": [],
+        "code": "deduction_verified"
+      },
+      "preflight": {
+        "allowed": true,
+        "reason": "Constructive triage does not apply.",
+        "tier": 3,
+        "autopsy": [],
+        "code": "deduction_verified"
+      }
+    },
+    "last_preflight_pass": {
+      "receipt_ref": "journal:campaign:b05-high-cut-exterior-mass:1:open:preflight",
+      "branch": "b05-high-cut-exterior-mass",
+      "version": 1,
+      "family": "bcl-minimum-cut-upper-root-joint-moments",
+      "paradigm": "bcl-exterior-mass-with-shifted-pure-moment",
+      "purpose": "reduction",
+      "scope": "universal",
+      "claim": "For every finite simple triangle-free graph with normalized nonnegative real capacities and minimum interior cut energy i > 411/10000, if some minimum cut has smaller side of mass x <= 3/8 or x >= 23/50, then beta < 489/20000.",
+      "analytic_channel": "independent",
+      "promotable": true,
+      "obligation_key": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118",
+      "hypotheses": [
+        "finite-simple-triangle-free-graph",
+        "normalized-nonnegative-capacities",
+        "same-optimal-cut"
+      ],
+      "decision": {
+        "allowed": true,
+        "reason": "Constructive triage does not apply.",
+        "tier": 3,
+        "autopsy": [],
+        "code": "deduction_verified"
+      },
+      "preflight": {
+        "allowed": true,
+        "reason": "Constructive triage does not apply.",
+        "tier": 3,
+        "autopsy": [],
+        "code": "deduction_verified"
+      }
+    },
+    "candidates_passed_fixed_and_continuous": [],
+    "mandatory_checks": [
+      "Recompute exact rational arithmetic, endpoint inequalities and dimensions.",
+      "Check normalization units, quantifiers, hypotheses and applicable domain invariants.",
+      "Compare with predecessors and verify strict dominance only in declared regimes.",
+      "Check fixed and declared stress evidence, or the verified domain deduction.",
+      "Look for invalid scope changes, circular dependencies and shortcuts."
+    ]
+  },
+  "brief_sha256": "a3f310ee051e24742103b7fcf47956ea2f7921e8a050d33e91f53b5332d9f1a4"
+}

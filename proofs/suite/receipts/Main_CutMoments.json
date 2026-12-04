@@ -1,0 +1,10 @@
+{
+  "module": "Main_CutMoments",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.994955100002699,
+  "source": "25d230ae555a58be2148011c6e0977274d3a14ab64bc707d09cad65be0ef23a2",
+  "olean": "2cf59cdf9ebb48ff8fe91bf433ae7a2e49e456080ea78f92c36cb4560c623c4d",
+  "output": "'SparseHalfSuite.Cuts.shore_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.shore_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.priced_moments' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.support_guard' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.proportional_shore' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "5814c59fd1529d084fd07e3c909aa3b340e1ddb42863e7adb5dda8183bd67745",
+  "olean": "7c064e9cefcbc1536b857c9437daaa468be27ec650a09c2d0aa12ec686bb9ec2",
+  "threads": 1,
+  "seconds": 2.2246875720011303,
+  "output": "'SparseHalfSuite.Balance.legal_threshold_exists' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.slack_payment' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

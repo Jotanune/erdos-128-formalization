@@ -1,0 +1,10 @@
+{
+  "module": "Main_RegionalDistance",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.154351700039115,
+  "source": "19e939fe08bc05cee064f8901ca0380a511ea5693aaccb8b9d7d33a80bb0a23c",
+  "olean": "100d82344dc357bef2e2a4b4a61abad8ee3d348617dfca5e8effc093e30e425b",
+  "output": "'SparseHalfSuite.TraceCut.crossing_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.incident_of_common' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.trace_distance' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

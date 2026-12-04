@@ -1,0 +1,10 @@
+{
+  "module": "Main_InsideResidual",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.144660599995404,
+  "source": "3472ae9af30f9cf46e9fe9e85bb9d5325342fcba58642d928d8b76e5cc2dca5f",
+  "olean": "1193b4cfdb068329e2713d6c2224bc748f57aaad166191dadc587d17dd32dbde",
+  "output": "'SparseHalfSuite.Cuts.degree_biased_edge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.inside_residual_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.residual_charge' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

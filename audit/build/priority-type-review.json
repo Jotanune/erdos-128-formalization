@@ -1,0 +1,836 @@
+{
+  "scope": "No fresh numerical runs or external bibliography review. Independent inspection of the printed types, theorem proofs and bilingual source passages.",
+  "result": "Reviewed the four title claims and the principal front-page statements, regional cases and finite populations.",
+  "front_matter": {
+    "t:forest": {
+      "public": {
+        "en": {
+          "path": "main_paper/en/main_en.tex",
+          "line": 47,
+          "text_sha256": "d4973bd947fa469c15e0e267bc277fc77a116baa45602e86475abbbe4e2bcf96",
+          "file_sha256": "bc4c1f7071c8145b6560fa25a0b5242deda2d1a4fec519358fb432f44957d95a"
+        },
+        "es": {
+          "path": "main_paper/es/main_es.tex",
+          "line": 47,
+          "text_sha256": "4e11b6588b5b41f05e2b76746c3c4f3dd7a33e80cb3d2f6d57ba24b8a30ea211",
+          "file_sha256": "e62d823722325bc8dbe7ed53e1e04fa3ddb95fb4dd900295dbec95e9b8d3eb3d"
+        }
+      },
+      "scope": "All finite triangle-free simple graphs, nonnegative normalized real weights. BCL general maximum cut and both low/high unweighted density clauses are explicit inputs. Both endpoints are inside the closed physical cover.",
+      "formal": [
+        {
+          "name": "SparseHalfSuite.Cuts.Archive.Historical.Entire.universal",
+          "type": "@SparseHalfSuite.Cuts.Archive.Historical.Entire.universal : ∀ {I : Type} [inst : Fintype I] [DecidableEq I]\n  {E : I → I → Prop} [inst_2 : DecidableRel E],\n  Symmetric E →\n    Irreflexive E →\n      SparseHalfSuite.PathStructure.TriangleFree E →\n        ∀ {w : R3Spectral.V I},\n          SparseHalfSuite.capacities w →\n            R4Rounding.LargeCut (2 / 47) →\n              SparseHalfSuite.Cuts.DensityCut (Set.Iio (2486 / 10000)) (1 / 25) →\n                SparseHalfSuite.Cuts.DensityCut (Set.Ioi (3197 / 10000)) (1 / 25) →\n                  SparseHalfSuite.beta (SparseHalfSuite.Minimum.matrixOf E) w < 49 / 2000 - 1 / 2 ^ 7000000",
+          "path": "build/printed-theorem-types/mainTypes_20.log.json",
+          "sha256": "67576ad41e981832a1cfc744408b7e2f049893d94ef2288c6accc2b394541ef6",
+          "inputs_sha256": "0633f31c6fa1c75caadd719d6adf203163f3581ac644ab48abd8d46c13a2f1a8",
+          "source_sha256": "d43e69e8d76e3328c335c83266c3c09192510f2f86b06a05c9dd2d578301e519"
+        },
+        {
+          "name": "SparseHalfSuite.Cuts.Archive.Historical.Entire.nominal",
+          "type": "@SparseHalfSuite.Cuts.Archive.Historical.Entire.nominal : ∀ {I : Type} [inst : Fintype I] [DecidableEq I]\n  {E : I → I → Prop} [inst_2 : DecidableRel E],\n  Symmetric E →\n    Irreflexive E →\n      SparseHalfSuite.PathStructure.TriangleFree E →\n        ∀ {w : R3Spectral.V I},\n          SparseHalfSuite.capacities w →\n            R4Rounding.LargeCut (2 / 47) →\n              SparseHalfSuite.Cuts.DensityCut (Set.Iio (2486 / 10000)) (1 / 25) →\n                SparseHalfSuite.Cuts.DensityCut (Set.Ioi (3197 / 10000)) (1 / 25) →\n                  SparseHalfSuite.beta (SparseHalfSuite.Minimum.matrixOf E) w < 49 / 2000",
+          "path": "build/printed-theorem-types/mainTypes_20.log.json",
+          "sha256": "67576ad41e981832a1cfc744408b7e2f049893d94ef2288c6accc2b394541ef6",
+          "inputs_sha256": "0633f31c6fa1c75caadd719d6adf203163f3581ac644ab48abd8d46c13a2f1a8",
+          "source_sha256": "d43e69e8d76e3328c335c83266c3c09192510f2f86b06a05c9dd2d578301e519"
+        }
+      ]
+    },
+    "t:floor": {
+      "public": {
+        "en": {
+          "path": "main_paper/en/main_en.tex",
+          "line": 50,
+          "text_sha256": "fe09c023f832c513b53c0d9df903109e17221387e6a4e9fc69413c5e3b638147",
+          "file_sha256": "bc4c1f7071c8145b6560fa25a0b5242deda2d1a4fec519358fb432f44957d95a"
+        },
+        "es": {
+          "path": "main_paper/es/main_es.tex",
+          "line": 50,
+          "text_sha256": "4b09be0ad879070141e6d278ee2499310577eef1c213c49c117fa919879606de",
+          "file_sha256": "e62d823722325bc8dbe7ed53e1e04fa3ddb95fb4dd900295dbec95e9b8d3eb3d"
+        }
+      },
+      "scope": "Only positive sites of a maximizer on one fixed graph; its degree floor is not asserted throughout arbitrary capacities.",
+      "formal": [
+        {
+          "name": "SparseHalfSuite.maximizer_degree_floor",
+          "type": "@SparseHalfSuite.maximizer_degree_floor : ∀ {ι : Type} [inst : Fintype ι] [DecidableEq ι] {A : R3Spectral.M ι},\n  R3Spectral.symm A →\n    (∀ (i j : ι), 0 ≤ A i j) →\n      ∀ {w : R3Spectral.V ι},\n        SparseHalfSuite.capacities w →\n          (∀ (p : R3Spectral.V ι), SparseHalfSuite.capacities p → SparseHalfSuite.beta A p ≤ SparseHalfSuite.beta A w) →\n            ∀ (v : ι), A v v = 0 → 0 < w v → 4 * SparseHalfSuite.beta A w ≤ R3Spectral.row A w v",
+          "path": "build/printed-theorem-types/mainTypes_c0.log.json",
+          "sha256": "8257692655098c9a97aa3a12b73c6f6af286aad221637a9bf9a7fe7aa7279200",
+          "inputs_sha256": "9ad946062dc5175d3837670cad14aa1e0ee641f8f02fb06d638df7fff6f8f34c",
+          "source_sha256": "59d21971a410382073d4315862913690261f742bda69e306bb68a598718c36b9"
+        }
+      ]
+    },
+    "t:clip": {
+      "public": {
+        "en": {
+          "path": "main_paper/en/main_en.tex",
+          "line": 53,
+          "text_sha256": "2a93c073450aaf561bdf733db22882296c61c66245e50f72ef319298f63a742c",
+          "file_sha256": "bc4c1f7071c8145b6560fa25a0b5242deda2d1a4fec519358fb432f44957d95a"
+        },
+        "es": {
+          "path": "main_paper/es/main_es.tex",
+          "line": 53,
+          "text_sha256": "23242d448145f54e1e03d384e46408a5d19451117d5c52a69289215649d2f053",
+          "file_sha256": "e62d823722325bc8dbe7ed53e1e04fa3ddb95fb4dd900295dbec95e9b8d3eb3d"
+        }
+      },
+      "scope": "Weighted unit least signless mode; density, clipped mean and degree-weighted defect bounded. Published signless input and stronger preprint are alternative hypotheses.",
+      "formal": [
+        {
+          "name": "SparseHalfSuite.OddRepair.regional",
+          "type": "@SparseHalfSuite.OddRepair.regional : ∀ {I : Type} [inst : Fintype I] [DecidableEq I] (A : R3Spectral.M I),\n  R4Sphere.TF A →\n    ∀ {w z : R3Spectral.V I},\n      SparseHalfSuite.capacities w →\n        R3Spectral.form A w w ≤ 3197 / 10000 →\n          (∀ (u : R3Spectral.V I), R4Sphere.mass w u = 1 → R4Sphere.en A w z ≤ R4Sphere.en A w u) →\n            R4Sphere.mass w z = 1 →\n              |SparseHalfSuite.OddRepair.moment w fun i => SparseHalfSuite.OddRepair.clip (z i)| ≤ 1 / 20 →\n                (SparseHalfSuite.OddRepair.defect A w fun i => SparseHalfSuite.OddRepair.clip (z i)) ≤ 1 / 50 →\n                  (R4Sphere.UnweightedSignlessBound (15 / 94) →\n                      SparseHalfSuite.beta A w ≤ 20291 / 846000 ∧ SparseHalfSuite.beta A w < 3 / 125) ∧\n                    (R4Sphere.UnweightedSignlessBound (7 / 50) →\n                      SparseHalfSuite.beta A w ≤ 2133 / 98000 ∧ SparseHalfSuite.beta A w < 3 / 125)",
+          "path": "build/printed-theorem-types/mainTypes_e0.log.json",
+          "sha256": "cef0ba84d523dd702f98674c1e45298d1a103e05d7c3efe9583b0b10cbb60c78",
+          "inputs_sha256": "5102dfc49aae3aa4091500f5a9655f21ad1b2e20085249816388198d635f308c",
+          "source_sha256": "8be8764e3f391ea89a71fbe7afd35cd3f247770c827c4fb0ab1420cd01fa38c4"
+        }
+      ]
+    },
+    "t:shore": {
+      "public": {
+        "en": {
+          "path": "main_paper/en/main_en.tex",
+          "line": 56,
+          "text_sha256": "be95f20e0e205f5669822aac2850bd9478780d61c02fb8396b56df0deb66bd68",
+          "file_sha256": "bc4c1f7071c8145b6560fa25a0b5242deda2d1a4fec519358fb432f44957d95a"
+        },
+        "es": {
+          "path": "main_paper/es/main_es.tex",
+          "line": 56,
+          "text_sha256": "76a1f78652ace1a160b73737f9e53bdd7939459e6db3c031e3c20c4d27201209",
+          "file_sha256": "e62d823722325bc8dbe7ed53e1e04fa3ddb95fb4dd900295dbec95e9b8d3eb3d"
+        }
+      },
+      "scope": "The residual optimum is normalized only for nonzero residual mass. Crossing and internal terms are measured in original weights.",
+      "formal": [
+        {
+          "name": "SparseHalfSuite.Recombination.shore_bound",
+          "type": "@SparseHalfSuite.Recombination.shore_bound : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I]\n  {A : R3Spectral.M I},\n  R3Spectral.symm A →\n    (∀ (i j : I), 0 ≤ A i j) →\n      ∀ {w : R3Spectral.V I},\n        SparseHalfSuite.capacities w →\n          ∀ (B S : Finset I),\n            B ⊆ S →\n              ∀ (s b T : ℝ),\n                0 < s →\n                  s / 2 ≤ b →\n                    ∑ i ∈ S, w i = s →\n                      ∑ i ∈ B, w i = b →\n                        (s < 1 → (SparseHalfSuite.beta A fun i => SparseHalfSuite.Cuts.shore w Sᶜ i / (1 - s)) ≤ T) →\n                          let k := s / (2 * b);\n                          SparseHalfSuite.beta A w ≤\n                            (1 - s) ^ 2 * T + k ^ 2 * SparseHalfSuite.energy A (SparseHalfSuite.Cuts.shore w B) +\n                              k * R3Spectral.form A (SparseHalfSuite.Cuts.shore w B) (SparseHalfSuite.Cuts.shore w Sᶜ)",
+          "path": "build/printed-theorem-types/mainTypes_10.log.json",
+          "sha256": "41d90def519aef056ef7ad8644e69a334514f8f31ba1f8b3ebda77f84cf1e368",
+          "inputs_sha256": "7ccfcf01636c7721a609aa94e189a970c8e72a23808b184e46645e9fa665b4fd",
+          "source_sha256": "c2a893828b26a5abaac32ef3be1b016cac94fd884d27f88ffdd446f491c2d8d5"
+        }
+      ]
+    },
+    "t:policy": {
+      "public": {
+        "en": {
+          "path": "main_paper/en/main_en.tex",
+          "line": 59,
+          "text_sha256": "3a1dce64509559dc9761f18d7a296dc2d491a310688d8b0579dad189db8c7678",
+          "file_sha256": "bc4c1f7071c8145b6560fa25a0b5242deda2d1a4fec519358fb432f44957d95a"
+        },
+        "es": {
+          "path": "main_paper/es/main_es.tex",
+          "line": 59,
+          "text_sha256": "4903b6029dc5c74e6884ee4168829f4759b259002f89e3d30cf6080c5d857c15",
+          "file_sha256": "e62d823722325bc8dbe7ed53e1e04fa3ddb95fb4dd900295dbec95e9b8d3eb3d"
+        }
+      },
+      "scope": "Existential failures on weighted examples. Concrete real-policy and complete-tree endpoints are separately indexed below; these do not give lower bounds on beta.",
+      "formal": [
+        {
+          "name": "R2Data.greedy_fails",
+          "type": "R2Data.greedy_fails : R2Replay.greedy R2Data.gdata R2Data.gs 25381 1240020 = Bool.true",
+          "path": "build/printed-theorem-types/mainTypes_d0.log.json",
+          "sha256": "fa832020132323e7e49e988a76fd00751acdd60171184c9b5255f58f0f166378",
+          "inputs_sha256": "bbce265ce17aada9ddc82e0c53a37b43f93f33a9f458ecb3568dbefc212b62b3",
+          "source_sha256": "34f3862bf36f24b5c624cabde143a9cee3921d7c498d36ad81c5e099ab8844fe"
+        },
+        {
+          "name": "R2Data.martingale_fails",
+          "type": "R2Data.martingale_fails : R2Data.expectationFails = Bool.true",
+          "path": "build/printed-theorem-types/mainTypes_30.log.json",
+          "sha256": "04e9b782edaaca2700352131ae8311b088bf78d4742cd45f4d569a4333398cae",
+          "inputs_sha256": "272bbd719b61d83a24e0a912bbfda868f9d005b57cdc9282eca633f466f06c6f",
+          "source_sha256": "1b24b3c8729aab2a623615046394cab89c9e04bde76ece56d1898e0dd2741a11"
+        },
+        {
+          "name": "SparseHalfSuite.ReplayBounds.all_tree_means",
+          "type": "SparseHalfSuite.ReplayBounds.all_tree_means : ∀ (g : SpectralReplay.Graph) (dirs : Array SpectralReplay.Vec)\n  (bits : Array ℕ),\n  g.valid = Bool.true →\n    ∀ {rule : (s : SpectralReplay.State) → R3Spectral.V (Fin s.active.size) → Prop} {idx fuel : ℕ}\n      {s : SpectralReplay.State} {x : ℕ → ℝ} {M : ℝ},\n      SparseHalfSuite.ReplayBounds.TreeWith g dirs bits rule idx fuel s x M →\n        ∀ (bill : ℤ), R2Replay.tree g dirs bits s idx fuel = Option.some bill → ↑bill / ↑R2Replay.scale ≤ M",
+          "path": "build/printed-theorem-types/mainTypes_60.log.json",
+          "sha256": "06e0771947d136615d58a29da3449576590bca0e078cee5d0ef95779047d36b6",
+          "inputs_sha256": "59455df860696524e55994c591080ab36a19d7302decfda73452c7503fe01cb9",
+          "source_sha256": "d59e92887d469cc2bb3d482f62eed95a7efc53ee85c7cfb33ab44a0839d83f03"
+        }
+      ]
+    },
+    "t:sphere": {
+      "public": {
+        "en": {
+          "path": "main_paper/en/main_en.tex",
+          "line": 62,
+          "text_sha256": "bdde38e2cac72338a2ab6a070bd178370f1f481c21f5918c5a81b96de98ed823",
+          "file_sha256": "bc4c1f7071c8145b6560fa25a0b5242deda2d1a4fec519358fb432f44957d95a"
+        },
+        "es": {
+          "path": "main_paper/es/main_es.tex",
+          "line": 62,
+          "text_sha256": "8b87271fe813c8699115895b82d655e01c4be7564c521fbfc081f9be9fe3a00d",
+          "file_sha256": "e62d823722325bc8dbe7ed53e1e04fa3ddb95fb4dd900295dbec95e9b8d3eb3d"
+        }
+      },
+      "scope": "Unbounded positive-denominator ratios on odd cycles. The additive statement uses the external angular distribution and the Goemans–Williamson ratio in addition to the stated budget bounds.",
+      "formal": [
+        {
+          "name": "SparseHalfSuite.Cycle.unbounded",
+          "type": "SparseHalfSuite.Cycle.unbounded : ∀ (K : ℝ),\n  ∃ k,\n    2 ≤ k ∧\n      let I := Fin (2 * k + 1);\n      let A := SparseHalfSuite.Cycle.adjacency (finRotate (2 * k + 1));\n      let w := SparseHalfSuite.Regular.uniform I;\n      R4Sphere.TF A ∧\n        0 < R4Sphere.sphereValue A w ∧\n          K < SparseHalfSuite.beta A w / R4Sphere.sphereValue A w ∧\n            ∀ (s : Finset (Fin (2 * k + 1))), K < SparseHalfSuite.Cuts.insideCost A w s / R4Sphere.sphereValue A w",
+          "path": "build/printed-theorem-types/mainTypes_50.log.json",
+          "sha256": "514214ce84754e3f332b11681b2c71ef65033ccf40a3535914664382c8cb4159",
+          "inputs_sha256": "a86d42c1f18ffb483d4a73b445fddbcdce235ac9b50ffa572f63b60d8d546f90",
+          "source_sha256": "43fd6a37b98608098f26c7046a618acd8984a47e917de458aa25958af8fa3824"
+        },
+        {
+          "name": "SparseHalfSuite.SignLaw.additive_window",
+          "type": "@SparseHalfSuite.SignLaw.additive_window : ∀ {I Ω : Type} [inst : Fintype I] [DecidableEq I] [inst_2 : Fintype Ω]\n  (A : R3Spectral.M I),\n  R3Spectral.symm A →\n    (∀ (i j : I), 0 ≤ A i j) →\n      ∀ {w : R3Spectral.V I},\n        SparseHalfSuite.capacities w →\n          ∀ {X : R3Spectral.M I},\n            X ∈ R3Spectral.corr →\n              ∀ {p : Ω → ℝ},\n                SparseHalfSuite.capacities p →\n                  ∀ (s : Ω → R3Spectral.V I),\n                    (∀ (a : Ω) (i : I), s a i = 1 ∨ s a i = -1) →\n                      SparseHalfSuite.SignLaw.Angular p s X →\n                        SparseHalfSuite.SignLaw.GWRatio →\n                          R3Spectral.form A w w ≤ 3197 / 10000 →\n                            R3Spectral.gramCost A w X ≤ 3 / 50 →\n                              √(SparseHalfSuite.SignLaw.avg p fun a => |SparseHalfSuite.OddRepair.moment w (s a)| ^ 2) ≤\n                                  1 / 100 →\n                                SparseHalfSuite.beta A w ≤ 237201 / 10000000 ∧ SparseHalfSuite.beta A w < 3 / 125",
+          "path": "build/printed-theorem-types/mainTypes_80.log.json",
+          "sha256": "a12867ad2fcae7be6998b0c9273d734bd487f53b964380e0b6c1b05d5a73469d",
+          "inputs_sha256": "42e404b4b95999e611ffa4eb2fcf0f6fa7d72efd9c5a307a5493087793f436e0",
+          "source_sha256": "1da19577bdc7938fbec10dd82ae7c90764542acd4b2269b7294dc5fb511e52eb"
+        }
+      ]
+    },
+    "p:progress": {
+      "public": {
+        "en": {
+          "path": "main_paper/en/main_en.tex",
+          "line": 66,
+          "text_sha256": "0a72385d7fe824d52e5de32451ae8127d6d055825a17d4c4c65b01a73158a9d8",
+          "file_sha256": "bc4c1f7071c8145b6560fa25a0b5242deda2d1a4fec519358fb432f44957d95a"
+        },
+        "es": {
+          "path": "main_paper/es/main_es.tex",
+          "line": 66,
+          "text_sha256": "67058ce476302925a1f6d9f8299e6c2d02b64f87c9ae775c4e2ac62037faaecb",
+          "file_sha256": "e62d823722325bc8dbe7ed53e1e04fa3ddb95fb4dd900295dbec95e9b8d3eb3d"
+        }
+      },
+      "scope": "15 allocation groups implement 17 dual branches; the two branches with opposite marks retain equality. The physical same-box contradiction uses original x,z,i,L, positive support, maximizing weights, a minimum cut, BCL cuts and two balanced partitions, and five typed earlier regional inputs.",
+      "formal": [
+        {
+          "name": "SparseHalfSuite.ColoredCuts.FlagEncoder.beta_below_original_leaf",
+          "type": "@SparseHalfSuite.ColoredCuts.FlagEncoder.beta_below_original_leaf : ∀ {I : Type} [inst : Fintype I]\n  [inst_1 : DecidableEq I] {E : I → I → Prop} [inst_2 : DecidableRel E] {S : Finset I} {w : R3Spectral.V I} {x z L : ℝ}\n  (g : Fin 15),\n  ∀ leaf ∈ SparseHalfSuite.ColoredCuts.FlagEncoder.allocatedCells g,\n    SparseHalfSuite.ColoredCuts.inWindow\n        (SparseHalfSuite.Cuts.coord4 x z (SparseHalfSuite.Cuts.insideCost (SparseHalfSuite.Minimum.matrixOf E) w S) L)\n        leaf →\n      Symmetric E →\n        Irreflexive E →\n          SparseHalfSuite.PathStructure.TriangleFree E →\n            SparseHalfSuite.capacities w →\n              (∀ (v : I), 0 < w v) →\n                (∀ (v : R3Spectral.V I),\n                    SparseHalfSuite.capacities v →\n                      SparseHalfSuite.beta (SparseHalfSuite.Minimum.matrixOf E) v ≤\n                        SparseHalfSuite.beta (SparseHalfSuite.Minimum.matrixOf E) w) →\n                  SparseHalfSuite.TraceCut.orientedMinimum E w S →\n                    R4Rounding.LargeCut (2 / 47) →\n                      SparseHalfSuite.Cuts.DensityCut (Set.Iio (2486 / 10000)) (1 / 25) →\n                        SparseHalfSuite.Cuts.DensityCut (Set.Ioi (3197 / 10000)) (1 / 25) →\n                          SparseHalfSuite.CubicLaw.DiscreteParts 2 (1 / 16) →\n                            SparseHalfSuite.CubicLaw.DiscreteParts 3 (1 / 36) →\n                              SparseHalfSuite.ColoredCuts.FlagEncoder.EarlierCutBounds E w →\n                                SparseHalfSuite.DegreeReduction.value w S = x →\n                                  SparseHalfSuite.energy (SparseHalfSuite.Minimum.matrixOf E)\n                                        (SparseHalfSuite.Cuts.shore w Sᶜ) =\n                                      SparseHalfSuite.Cuts.shoreJ (↑SparseHalfSuite.ColoredCuts.coloredThreshold) x z →\n                                    R3Spectral.form (SparseHalfSuite.Minimum.matrixOf E)\n                                          (SparseHalfSuite.Cuts.shore w S) (SparseHalfSuite.Cuts.shore w Sᶜ) =\n                                        x * (1 - x) * L →\n                                      SparseHalfSuite.beta (SparseHalfSuite.Minimum.matrixOf E) w < 489 / 20000",
+          "path": "build/printed-theorem-types/mainTypes_e0.log.json",
+          "sha256": "cef0ba84d523dd702f98674c1e45298d1a103e05d7c3efe9583b0b10cbb60c78",
+          "inputs_sha256": "5102dfc49aae3aa4091500f5a9655f21ad1b2e20085249816388198d635f308c",
+          "source_sha256": "8be8764e3f391ea89a71fbe7afd35cd3f247770c827c4fb0ab1420cd01fa38c4"
+        }
+      ]
+    },
+    "t:transfer": {
+      "public": {
+        "en": {
+          "path": "main_paper/en/main_en.tex",
+          "line": 69,
+          "text_sha256": "0771f188e690b11f41b15b03cd30f76860d978805bd74677f6a7526746c415d9",
+          "file_sha256": "bc4c1f7071c8145b6560fa25a0b5242deda2d1a4fec519358fb432f44957d95a"
+        },
+        "es": {
+          "path": "main_paper/es/main_es.tex",
+          "line": 69,
+          "text_sha256": "549225907082ecfaf2a032c04f707ecf49290c0f75fcf67c879aa6e2e0538d4c",
+          "file_sha256": "e62d823722325bc8dbe7ed53e1e04fa3ddb95fb4dd900295dbec95e9b8d3eb3d"
+        }
+      },
+      "scope": "Uncentered optimum on the closed simplex, conditional on its respective unweighted published or preprint theorem. Attainment is a single uniform graph.",
+      "formal": [
+        {
+          "name": "R4Sphere.sphereFromUnweighted",
+          "type": "@R4Sphere.sphereFromUnweighted : ∀ {ι : Type} [inst : Fintype ι] [DecidableEq ι] (A : R3Spectral.M ι),\n  R4Sphere.TF A →\n    ∀ (c : ℝ),\n      R4Sphere.UnweightedSignlessBound c →\n        ∀ w ∈ stdSimplex ℝ ι,\n          ∃ X ∈ R3Spectral.corr, IsMinOn (R3Spectral.gramCost A w) R3Spectral.corr X ∧ R3Spectral.gramCost A w X ≤ c / 2",
+          "path": "build/printed-theorem-types/mainTypes_b0.log.json",
+          "sha256": "62ba3fe247354b870711435c4180559702b10b6f3aa5130b6a8954fe144f4ae8",
+          "inputs_sha256": "034c80fd66b56e30ad26dd3746f21f825023b40235a993c71076af2e6004ec7d",
+          "source_sha256": "38e759a968c560983f61d1fe9c127536c17ebdf338d958cfa4ceac8e25e2c131"
+        },
+        {
+          "name": "R4Sphere.bclnv_spherical_bound",
+          "type": "@R4Sphere.bclnv_spherical_bound : ∀ {ι : Type} [inst : Fintype ι] [DecidableEq ι],\n  R4Sphere.UnweightedSignlessBound (15 / 94) →\n    ∀ (A : R3Spectral.M ι),\n      R4Sphere.TF A →\n        ∀ w ∈ stdSimplex ℝ ι,\n          ∃ X ∈ R3Spectral.corr,\n            IsMinOn (R3Spectral.gramCost A w) R3Spectral.corr X ∧ R3Spectral.gramCost A w X ≤ 15 / 188",
+          "path": "build/printed-theorem-types/mainTypes_b0.log.json",
+          "sha256": "62ba3fe247354b870711435c4180559702b10b6f3aa5130b6a8954fe144f4ae8",
+          "inputs_sha256": "034c80fd66b56e30ad26dd3746f21f825023b40235a993c71076af2e6004ec7d",
+          "source_sha256": "38e759a968c560983f61d1fe9c127536c17ebdf338d958cfa4ceac8e25e2c131"
+        },
+        {
+          "name": "R4Sphere.ccz_spherical_bound",
+          "type": "@R4Sphere.ccz_spherical_bound : ∀ {ι : Type} [inst : Fintype ι] [DecidableEq ι],\n  R4Sphere.UnweightedSignlessBound (7 / 50) →\n    ∀ (A : R3Spectral.M ι),\n      R4Sphere.TF A →\n        ∀ w ∈ stdSimplex ℝ ι,\n          ∃ X ∈ R3Spectral.corr,\n            IsMinOn (R3Spectral.gramCost A w) R3Spectral.corr X ∧ R3Spectral.gramCost A w X ≤ 7 / 100",
+          "path": "build/printed-theorem-types/mainTypes_b0.log.json",
+          "sha256": "62ba3fe247354b870711435c4180559702b10b6f3aa5130b6a8954fe144f4ae8",
+          "inputs_sha256": "034c80fd66b56e30ad26dd3746f21f825023b40235a993c71076af2e6004ec7d",
+          "source_sha256": "38e759a968c560983f61d1fe9c127536c17ebdf338d958cfa4ceac8e25e2c131"
+        },
+        {
+          "name": "SparseHalfSuite.SphericalExact.higman_sims_exact",
+          "type": "SparseHalfSuite.SphericalExact.higman_sims_exact : let A :=\n  SparseHalfSuite.FiniteCheck.realMatrix (SparseHalfSuite.SphericalExact.adj R2Controls.g1);\nSparseHalfSuite.beta A (SparseHalfSuite.Regular.uniform (Fin 100)) = 7 / 400 ∧\n  R4Sphere.sphereValue A (SparseHalfSuite.Regular.uniform (Fin 100)) = 7 / 100",
+          "path": "build/printed-theorem-types/mainTypes_50.log.json",
+          "sha256": "514214ce84754e3f332b11681b2c71ef65033ccf40a3535914664382c8cb4159",
+          "inputs_sha256": "a86d42c1f18ffb483d4a73b445fddbcdce235ac9b50ffa572f63b60d8d546f90",
+          "source_sha256": "43fd6a37b98608098f26c7046a618acd8984a47e917de458aa25958af8fa3824"
+        }
+      ]
+    },
+    "t:cutwindow": {
+      "public": {
+        "en": {
+          "path": "main_paper/en/main_en.tex",
+          "line": 72,
+          "text_sha256": "7b8e6024290a5d13a43a2ab85c524e4bdc7a74712c82fc42dfc3d3c062d1737a",
+          "file_sha256": "bc4c1f7071c8145b6560fa25a0b5242deda2d1a4fec519358fb432f44957d95a"
+        },
+        "es": {
+          "path": "main_paper/es/main_es.tex",
+          "line": 72,
+          "text_sha256": "87d8885dd098d6e1610d4ab535d944dc03b998e21cee2bbd78704f19a11e0fca",
+          "file_sha256": "e62d823722325bc8dbe7ed53e1e04fa3ddb95fb4dd900295dbec95e9b8d3eb3d"
+        }
+      },
+      "scope": "One feasible physical half satisfies both conditional implications including both density endpoints; LargeCut is the published unweighted input.",
+      "formal": [
+        {
+          "name": "R4Rounding.windowFromBCL",
+          "type": "@R4Rounding.windowFromBCL : ∀ {ι : Type} [inst : Fintype ι] [DecidableEq ι] (A : R3Spectral.M ι),\n  R4Sphere.TF A →\n    R4Rounding.LargeCut (2 / 47) →\n      ∀ w ∈ stdSimplex ℝ ι,\n        ∃ f,\n          ∑ i, f i = 1 / 2 ∧\n            (∀ (i : ι), 0 ≤ f i ∧ f i ≤ w i) ∧\n              (2 * R4Rounding.cost A w ≤ 256 / 1000 → R4Rounding.cost A f < 3 / 125) ∧\n                (2 * R4Rounding.cost A w ≤ 266 / 1000 → R4Rounding.cost A f < 489 / 20000)",
+          "path": "build/printed-theorem-types/mainTypes_f1.log.json",
+          "sha256": "9785144d6e37781c14ef351ce06c7dd6ce83ad0085226ae87449ee924df074d8",
+          "inputs_sha256": "dc7a9479db9f52ebc3f8ac3c8a04b0390832c92bbb0661ca2ca028450b24a12d",
+          "source_sha256": "0deb4ee2d7d8188af48ed7b8c17b61b8922390c9b71d05bea7f1948bfe5f3fcd"
+        }
+      ]
+    },
+    "t:newresults": {
+      "public": {
+        "en": {
+          "path": "main_paper/en/main_en.tex",
+          "line": 75,
+          "text_sha256": "49a3d2417d1146a81ac8c3759988123b9c2fb1762d44825ef7d9471638749227",
+          "file_sha256": "bc4c1f7071c8145b6560fa25a0b5242deda2d1a4fec519358fb432f44957d95a"
+        },
+        "es": {
+          "path": "main_paper/es/main_es.tex",
+          "line": 75,
+          "text_sha256": "8e8aa3f2b08c434080c754b6be3d98dd1333f1ce20847f9ffeaa2a59698e617d",
+          "file_sha256": "e62d823722325bc8dbe7ed53e1e04fa3ddb95fb4dd900295dbec95e9b8d3eb3d"
+        }
+      },
+      "scope": "Cubic moment uses absolute entrywise third moments, centering and angular input. Degree-band bipartite graph has no isolated positive atom. The first- and second-saturation counterexamples use finite connected maximal witnesses and quantify over both/all four sign schedules.",
+      "formal": [
+        {
+          "name": "SparseHalfSuite.SignLaw.cubic_window",
+          "type": "@SparseHalfSuite.SignLaw.cubic_window : ∀ {I Ω : Type} [inst : Fintype I] [DecidableEq I] [inst_2 : Fintype Ω]\n  (A : R3Spectral.M I),\n  R3Spectral.symm A →\n    (∀ (i j : I), 0 ≤ A i j) →\n      ∀ {w : R3Spectral.V I},\n        SparseHalfSuite.capacities w →\n          ∀ {X : R3Spectral.M I},\n            X ∈ R3Spectral.corr →\n              ∀ {p : Ω → ℝ},\n                SparseHalfSuite.capacities p →\n                  ∀ (s : Ω → R3Spectral.V I),\n                    (∀ (a : Ω) (i : I), s a i = 1 ∨ s a i = -1) →\n                      SparseHalfSuite.SignLaw.Angular p s X →\n                        SparseHalfSuite.SignLaw.GWRatio →\n                          (∀ (i : I), R3Spectral.row X w i = 0) →\n                            R3Spectral.form A w w ≤ 3197 / 10000 →\n                              R3Spectral.gramCost A w X ≤ 1 / 40 →\n                                ∑ i, ∑ j, w i * w j * |X i j| ^ 3 ≤ 1 / 50 →\n                                  SparseHalfSuite.beta A w ≤ 464617 / 20000000 ∧ SparseHalfSuite.beta A w < 3 / 125",
+          "path": "build/printed-theorem-types/mainTypes_b0.log.json",
+          "sha256": "62ba3fe247354b870711435c4180559702b10b6f3aa5130b6a8954fe144f4ae8",
+          "inputs_sha256": "034c80fd66b56e30ad26dd3746f21f825023b40235a993c71076af2e6004ec7d",
+          "source_sha256": "38e759a968c560983f61d1fe9c127536c17ebdf338d958cfa4ceac8e25e2c131"
+        },
+        {
+          "name": "R4Bip.bipartiteGram",
+          "type": "@R4Bip.bipartiteGram : ∀ {L R : Type} [inst : Fintype L] [inst_1 : Fintype R] [DecidableEq R] (u : L → ℝ) (w : R → ℝ)\n  (J : L → Finset R),\n  (∀ (i : L), 0 ≤ u i) →\n    (∀ (i : R), 0 ≤ w i) →\n      (∀ (i : R), w i ≤ R4Bip.cap) →\n        ∀ (a b : ℝ),\n          ∑ i, u i = a →\n            ∑ i, w i = b →\n              0 < a →\n                a ≤ b →\n                  a + b = 1 →\n                    (∀ (i : L), ∑ j ∈ J i, w j ≤ R4Bip.cap) →\n                      ∃ G ∈ R3Spectral.corr,\n                        (∀ (i : L ⊕ R), R3Spectral.row G (Sum.elim u w) i = 0) ∧\n                          ∑ i, u i * ∑ j ∈ J i, w j * (1 + G (Sum.inl i) (Sum.inr j)) ≤ R4Bip.cap ^ 2 / 2",
+          "path": "build/printed-theorem-types/mainTypes_00.log.json",
+          "sha256": "19ed69ad3f7aca9d9ac588ccc3eb3969ec14796264d22f19b0db8dab08b4c0b6",
+          "inputs_sha256": "e7a70411c5ecce6ad0dc340d5f4bd943ff920bec3422606c2c754f2974e7e57e",
+          "source_sha256": "ace211ffdb2d51262a974245c840d7d080a9baf91446677f294c3a431b2b6b74"
+        },
+        {
+          "name": "R4Bip.reassemble",
+          "type": "R4Bip.reassemble : ∀ (cross inside mono q : ℝ),\n  cross ≤ R4Bip.cap ^ 2 / 2 → inside ≤ 2 * mono → q ≤ cross + inside → q ≤ 844561 / 12500000 + 2 * mono",
+          "path": "build/printed-theorem-types/mainTypes_00.log.json",
+          "sha256": "19ed69ad3f7aca9d9ac588ccc3eb3969ec14796264d22f19b0db8dab08b4c0b6",
+          "inputs_sha256": "e7a70411c5ecce6ad0dc340d5f4bd943ff920bec3422606c2c754f2974e7e57e",
+          "source_sha256": "ace211ffdb2d51262a974245c840d7d080a9baf91446677f294c3a431b2b6b74"
+        },
+        {
+          "name": "SparseHalfSuite.ReplayBounds.single_corrected_minimum",
+          "type": "SparseHalfSuite.ReplayBounds.single_corrected_minimum : SparseHalfSuite.ReplayBounds.MaximalWitness R4Hub.hub.graph ∧\n  1 / 50 < 8983691891 / 436590375000 ∧\n    (∀ (s : Bool),\n        ∃ c, SparseHalfSuite.ReplayBounds.SignedCost R4Hub.hub Bool.true [s] c ∧ 8983691891 / 436590375000 ≤ c) ∧\n      ∃ s, SparseHalfSuite.ReplayBounds.SignedCost R4Hub.hub Bool.true [s] (8983691891 / 436590375000)",
+          "path": "build/printed-theorem-types/mainTypes_e0.log.json",
+          "sha256": "cef0ba84d523dd702f98674c1e45298d1a103e05d7c3efe9583b0b10cbb60c78",
+          "inputs_sha256": "5102dfc49aae3aa4091500f5a9655f21ad1b2e20085249816388198d635f308c",
+          "source_sha256": "8be8764e3f391ea89a71fbe7afd35cd3f247770c827c4fb0ab1420cd01fa38c4"
+        },
+        {
+          "name": "SparseHalfSuite.ReplayBounds.single_raw_minimum",
+          "type": "SparseHalfSuite.ReplayBounds.single_raw_minimum : SparseHalfSuite.ReplayBounds.MaximalWitness R4Hub.hub.graph ∧\n  1 / 50 < 1799061348869 / 87318075000000 ∧\n    (∀ (s : Bool),\n        ∃ c, SparseHalfSuite.ReplayBounds.SignedCost R4Hub.hub Bool.false [s] c ∧ 1799061348869 / 87318075000000 ≤ c) ∧\n      ∃ s, SparseHalfSuite.ReplayBounds.SignedCost R4Hub.hub Bool.false [s] (1799061348869 / 87318075000000)",
+          "path": "build/printed-theorem-types/mainTypes_e0.log.json",
+          "sha256": "cef0ba84d523dd702f98674c1e45298d1a103e05d7c3efe9583b0b10cbb60c78",
+          "inputs_sha256": "5102dfc49aae3aa4091500f5a9655f21ad1b2e20085249816388198d635f308c",
+          "source_sha256": "8be8764e3f391ea89a71fbe7afd35cd3f247770c827c4fb0ab1420cd01fa38c4"
+        },
+        {
+          "name": "SparseHalfSuite.ReplayBounds.double_corrected_minimum",
+          "type": "SparseHalfSuite.ReplayBounds.double_corrected_minimum : SparseHalfSuite.ReplayBounds.MaximalWitness R4Iter.g.graph ∧\n  1 / 50 < 34467748631 / 1660489960000 ∧\n    (∀ (s t : Bool),\n        ∃ c, SparseHalfSuite.ReplayBounds.SignedCost R4Iter.g Bool.true [s, t] c ∧ 34467748631 / 1660489960000 ≤ c) ∧\n      ∃ s t, SparseHalfSuite.ReplayBounds.SignedCost R4Iter.g Bool.true [s, t] (34467748631 / 1660489960000)",
+          "path": "build/printed-theorem-types/mainTypes_e0.log.json",
+          "sha256": "cef0ba84d523dd702f98674c1e45298d1a103e05d7c3efe9583b0b10cbb60c78",
+          "inputs_sha256": "5102dfc49aae3aa4091500f5a9655f21ad1b2e20085249816388198d635f308c",
+          "source_sha256": "8be8764e3f391ea89a71fbe7afd35cd3f247770c827c4fb0ab1420cd01fa38c4"
+        },
+        {
+          "name": "SparseHalfSuite.ReplayBounds.double_raw_minimum",
+          "type": "SparseHalfSuite.ReplayBounds.double_raw_minimum : SparseHalfSuite.ReplayBounds.MaximalWitness R4Iter.g.graph ∧\n  1 / 50 < 34232677671 / 1660489960000 ∧\n    (∀ (s t : Bool),\n        ∃ c, SparseHalfSuite.ReplayBounds.SignedCost R4Iter.g Bool.false [s, t] c ∧ 34232677671 / 1660489960000 ≤ c) ∧\n      ∃ s t, SparseHalfSuite.ReplayBounds.SignedCost R4Iter.g Bool.false [s, t] (34232677671 / 1660489960000)",
+          "path": "build/printed-theorem-types/mainTypes_e0.log.json",
+          "sha256": "cef0ba84d523dd702f98674c1e45298d1a103e05d7c3efe9583b0b10cbb60c78",
+          "inputs_sha256": "5102dfc49aae3aa4091500f5a9655f21ad1b2e20085249816388198d635f308c",
+          "source_sha256": "8be8764e3f391ea89a71fbe7afd35cd3f247770c827c4fb0ab1420cd01fa38c4"
+        }
+      ]
+    },
+    "c:four": {
+      "public": {
+        "en": {
+          "path": "companions/companion_01_cayley/en/cayley_en.tex",
+          "line": 39,
+          "text_sha256": "978ad5005e16aef49fd84f3fbfe412452495d29eeb3740b62f9980a84c70e2be",
+          "file_sha256": "9f50ea2de123c7dfb5d6b6987a163d895ba1e97ac1bafd11dcabfa228e27d150"
+        },
+        "es": {
+          "path": "companions/companion_01_cayley/es/cayley_es.tex",
+          "line": 40,
+          "text_sha256": "ea49150ab9500f2fed65f562c104718d49320e410c6a0c346810a25a2c19d50c",
+          "file_sha256": "c4139373a4a6b05845e0a2354f1f72d5f12774c7c73a43da4cf1ac29352c07d3"
+        }
+      },
+      "scope": "Central inverse-closed connection set avoids the identity. Uniform weights. The spectral equality covers d=0; a balanced sign bisection requires positive degree as stated in the theorem and corrected abstracts.",
+      "formal": [
+        {
+          "name": "SparseHalfSuite.Regular.cayley_four",
+          "type": "@SparseHalfSuite.Regular.cayley_four : ∀ {G : Type} [inst : Group G] [inst_1 : Fintype G] [inst_2 : DecidableEq G]\n  (S : Finset G),\n  1 ∉ S →\n    (∀ (s : G), s ∈ S ↔ s⁻¹ ∈ S) →\n      SparseHalfSuite.Regular.CentralSet S →\n        (∀ (g : G), g ^ 4 = 1) →\n          ∀ {ev : ℝ},\n            R3Spectral.PSD (R3Spectral.diagShift (SparseHalfSuite.Regular.cayley S) fun x => ev) →\n              (∃ f, f ≠ 0 ∧ ∀ (g : G), R3Spectral.row (SparseHalfSuite.Regular.cayley S) f g = ev * f g) →\n                SparseHalfSuite.beta (SparseHalfSuite.Regular.cayley S) (SparseHalfSuite.Regular.uniform G) =\n                  (↑S.card + ev) / (8 * SparseHalfSuite.Regular.orderR G)",
+          "path": "build/printed-theorem-types/cayleyTypes.log.json",
+          "sha256": "e341bc9d64177c48b11909c066fa7b2fdaa9f5daa7eeee7946b537d066ae2a58",
+          "inputs_sha256": "8d6960d12b66a6a037641de4dcd080e39c01a959bc5f1de01537f122e5699d96",
+          "source_sha256": "51398fb2b728a3da4802c8b19d0573451263d5c7274df198de7b2a00a0848e65"
+        },
+        {
+          "name": "SparseHalfSuite.Regular.cayley_published",
+          "type": "@SparseHalfSuite.Regular.cayley_published : ∀ {G : Type} [inst : Group G] [inst_1 : Fintype G] [inst_2 : DecidableEq G]\n  (S : Finset G),\n  1 ∉ S →\n    (∀ (s : G), s ∈ S ↔ s⁻¹ ∈ S) →\n      SparseHalfSuite.Regular.CentralSet S →\n        (∀ (g : G), g ^ 4 = 1) →\n          R4Sphere.TF (SparseHalfSuite.Regular.cayley S) →\n            R4Sphere.UnweightedSignlessBound (15 / 94) →\n              ∀ {ev : ℝ},\n                R3Spectral.PSD (R3Spectral.diagShift (SparseHalfSuite.Regular.cayley S) fun x => ev) →\n                  (∃ f, f ≠ 0 ∧ ∀ (g : G), R3Spectral.row (SparseHalfSuite.Regular.cayley S) f g = ev * f g) →\n                    SparseHalfSuite.beta (SparseHalfSuite.Regular.cayley S) (SparseHalfSuite.Regular.uniform G) ≤\n                      15 / 752",
+          "path": "build/printed-theorem-types/cayleyTypes.log.json",
+          "sha256": "e341bc9d64177c48b11909c066fa7b2fdaa9f5daa7eeee7946b537d066ae2a58",
+          "inputs_sha256": "8d6960d12b66a6a037641de4dcd080e39c01a959bc5f1de01537f122e5699d96",
+          "source_sha256": "51398fb2b728a3da4802c8b19d0573451263d5c7274df198de7b2a00a0848e65"
+        }
+      ]
+    },
+    "r:equality": {
+      "public": {
+        "en": {
+          "path": "companions/companion_02_rigidity/en/rigidity_en.tex",
+          "line": 45,
+          "text_sha256": "151e8ce474b4d96085d190154c15eac42a0ef9fa4cbb72a0f6c8b16e3893c43d",
+          "file_sha256": "c2bf5ca436b08cbc7960561b38abb3c109aca75975ba1aeb2c9b4df5abb3d86e"
+        },
+        "es": {
+          "path": "companions/companion_02_rigidity/es/rigidity_es.tex",
+          "line": 46,
+          "text_sha256": "43d52c91518104a0e14803a23fd8da8a5e403c11d382fef0570fc990731558f7",
+          "file_sha256": "bb88a76b87f3b6062213450f441488da697fc46f078899611bef9f032e268f79"
+        }
+      },
+      "scope": "Formal equivalence includes both directions on the Lebesgue unit interval modulo product-null sets. The written statement on a standard atomless probability space uses its measure-algebra representation.",
+      "formal": [
+        {
+          "name": "SparseHalfSuite.Graphon.unit_interval_equality_ae",
+          "type": "@SparseHalfSuite.Graphon.unit_interval_equality_ae : ∀ {W : ℝ × ℝ → ℝ},\n  AEMeasurable W (SparseHalfSuite.Graphon.levelMeasure.prod SparseHalfSuite.Graphon.levelMeasure) →\n    (∀ᵐ (p : ℝ × ℝ) ∂SparseHalfSuite.Graphon.levelMeasure.prod SparseHalfSuite.Graphon.levelMeasure,\n        W p ∈ Set.Icc 0 1) →\n      (∀ᵐ (p : ℝ × ℝ) ∂SparseHalfSuite.Graphon.levelMeasure.prod SparseHalfSuite.Graphon.levelMeasure, W p = W p.swap) →\n        ∫ (p : (ℝ × ℝ) × ℝ),\n              SparseHalfSuite.Graphon.triangleTerm W\n                p ∂(SparseHalfSuite.Graphon.levelMeasure.prod SparseHalfSuite.Graphon.levelMeasure).prod\n                SparseHalfSuite.Graphon.levelMeasure =\n            0 →\n          (SparseHalfSuite.Graphon.kernelAlpha SparseHalfSuite.Graphon.levelMeasure W = 2 / 5 ∧\n              SparseHalfSuite.Graphon.kernelBeta SparseHalfSuite.Graphon.levelMeasure W = 1 / 50 ↔\n            SparseHalfSuite.Graphon.balancedModel SparseHalfSuite.Graphon.levelMeasure W\n                SparseHalfSuite.FiniteCheck.Pentagon.adjacent ∨\n              SparseHalfSuite.Graphon.balancedModel SparseHalfSuite.Graphon.levelMeasure W\n                SparseHalfSuite.FiniteCheck.Petersen.adjacent)",
+          "path": "build/printed-theorem-types/rigidityTypes.log.json",
+          "sha256": "dee8d4e626272cc17f1e3849ba2bb854215e9b9b640cfbba91a1e8634cd5e69c",
+          "inputs_sha256": "51662549327deea75cf019a0ec9840b972f9d83285451207206a4d2fc67fb4e7",
+          "source_sha256": "ceab3816ee1e40cf830176ca118ca454b284ee84fd7d81e6a501f43e60affc18"
+        },
+        {
+          "name": "SparseHalfSuite.Graphon.balanced_pentagon",
+          "type": "@SparseHalfSuite.Graphon.balanced_pentagon : ∀ {X : Type} [inst : MeasurableSpace X] (μ : MeasureTheory.Measure X)\n  [MeasureTheory.IsFiniteMeasure μ] (c : X → Fin 5),\n  Measurable c →\n    SparseHalfSuite.Graphon.partMass μ c = SparseHalfSuite.Regular.uniform (Fin 5) →\n      ∀ {W : X × X → ℝ},\n        (W =ᵐ[μ.prod μ] fun p =>\n            SparseHalfSuite.FiniteCheck.realMatrix SparseHalfSuite.FiniteCheck.Pentagon.adjacent (c p.1) (c p.2)) →\n          SparseHalfSuite.Graphon.kernelBeta μ W = 1 / 50",
+          "path": "build/printed-theorem-types/rigidityTypes.log.json",
+          "sha256": "dee8d4e626272cc17f1e3849ba2bb854215e9b9b640cfbba91a1e8634cd5e69c",
+          "inputs_sha256": "51662549327deea75cf019a0ec9840b972f9d83285451207206a4d2fc67fb4e7",
+          "source_sha256": "ceab3816ee1e40cf830176ca118ca454b284ee84fd7d81e6a501f43e60affc18"
+        },
+        {
+          "name": "SparseHalfSuite.Graphon.balanced_petersen",
+          "type": "@SparseHalfSuite.Graphon.balanced_petersen : ∀ {X : Type} [inst : MeasurableSpace X] (μ : MeasureTheory.Measure X)\n  [MeasureTheory.IsFiniteMeasure μ] (c : X → Fin 10),\n  Measurable c →\n    SparseHalfSuite.Graphon.partMass μ c = SparseHalfSuite.Regular.uniform (Fin 10) →\n      ∀ {W : X × X → ℝ},\n        (W =ᵐ[μ.prod μ] fun p =>\n            SparseHalfSuite.FiniteCheck.realMatrix SparseHalfSuite.FiniteCheck.Petersen.adjacent (c p.1) (c p.2)) →\n          SparseHalfSuite.Graphon.kernelBeta μ W = 1 / 50",
+          "path": "build/printed-theorem-types/rigidityTypes.log.json",
+          "sha256": "dee8d4e626272cc17f1e3849ba2bb854215e9b9b640cfbba91a1e8634cd5e69c",
+          "inputs_sha256": "51662549327deea75cf019a0ec9840b972f9d83285451207206a4d2fc67fb4e7",
+          "source_sha256": "ceab3816ee1e40cf830176ca118ca454b284ee84fd7d81e6a501f43e60affc18"
+        }
+      ]
+    },
+    "i:inertia": {
+      "public": {
+        "en": {
+          "path": "companions/companion_03_inertia_structure/en/inertia_en.tex",
+          "line": 39,
+          "text_sha256": "ae6e3417ebedbe79c86ba1259f384b0ea01e251db7587923930c624f8023e9b0",
+          "file_sha256": "53a043a9a029fa099f2dbc67db006985f23c091b95e8da40fb144861d5cf3771"
+        },
+        "es": {
+          "path": "companions/companion_03_inertia_structure/es/inertia_es.tex",
+          "line": 40,
+          "text_sha256": "2a58ffa929cfc90849d1db16fd675658bf3765c88ea21c5105074c1dc3553a32",
+          "file_sha256": "ec7b0ffd476f21cdb66a2d350fd8ffe6b10d8f4c310f5c570866d19c54c0773f"
+        }
+      },
+      "scope": "Physical bound takes the validated small-host estimate explicitly. Ten-site quotient conclusion is for a connected nonbipartite component.",
+      "formal": [
+        {
+          "name": "SparseHalfSuite.InertiaTheorem.connected_model",
+          "type": "@SparseHalfSuite.InertiaTheorem.connected_model : ∀ {J : Type} [inst : Fintype J] [DecidableEq J] (A : R3Spectral.M J),\n  R4Sphere.TF A →\n    (SparseHalfSuite.Schur.IndexAtMost 3 fun x => R3Spectral.form A x x) →\n      (∀ (u v : J), Relation.ReflTransGen (fun i j => A i j = 1) u v) →\n        (∃ n, SparseHalfSuite.CycleIndex.OddLoop (fun i j => A i j = 1) n) →\n          SparseHalfSuite.InertiaTheorem.TenSiteModel A",
+          "path": "build/printed-theorem-types/inertiaTypes.log.json",
+          "sha256": "b8e1f06f96dc77aa77986470a54f6e1018a2068dd97c1b32859abc4a5daa511d",
+          "inputs_sha256": "0d2dd2a168bedcc0b2eff16a869e2a5823cf2482b4b5b9cd1f08cced7c9c734f",
+          "source_sha256": "f0ef408577cd6a50077bfc59a122b91752a0767bfcf7d328146417d5fb656bdc"
+        },
+        {
+          "name": "SparseHalfSuite.InertiaTheorem.physical_bound",
+          "type": "@SparseHalfSuite.InertiaTheorem.physical_bound : ∀ {J : Type} [inst : Fintype J] [DecidableEq J] (A : R3Spectral.M J),\n  R4Sphere.TF A →\n    (SparseHalfSuite.Schur.IndexAtMost 3 fun x => R3Spectral.form A x x) →\n      SparseHalfSuite.TreeBags.SmallHostBound →\n        ∀ {w : R3Spectral.V J}, SparseHalfSuite.capacities w → SparseHalfSuite.beta A w ≤ 1 / 50",
+          "path": "build/printed-theorem-types/inertiaTypes.log.json",
+          "sha256": "b8e1f06f96dc77aa77986470a54f6e1018a2068dd97c1b32859abc4a5daa511d",
+          "inputs_sha256": "0d2dd2a168bedcc0b2eff16a869e2a5823cf2482b4b5b9cd1f08cced7c9c734f",
+          "source_sha256": "f0ef408577cd6a50077bfc59a122b91752a0767bfcf7d328146417d5fb656bdc"
+        }
+      ]
+    }
+  },
+  "additional_printed_types": {
+    "B23/24": [
+      {
+        "name": "SparseHalfSuite.exclusion_from_regional_tests",
+        "type": "@SparseHalfSuite.exclusion_from_regional_tests : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I]\n  {E : I → I → Prop} [inst_2 : DecidableRel E] {w : R3Spectral.V I},\n  Symmetric E →\n    Irreflexive E →\n      SparseHalfSuite.PathStructure.TriangleFree E →\n        SparseHalfSuite.capacities w →\n          (∀ (i : I), 0 < w i) →\n            SparseHalfSuite.TraceCut.strictWedge E w →\n              ((∃ X,\n                    SparseHalfSuite.TraceCut.orientedMinimum E w X ∧\n                      SparseHalfSuite.TraceCut.connectedTest E w X (27 / 1000)) ∨\n                  (∀ (X : Finset I),\n                      SparseHalfSuite.TraceCut.orientedMinimum E w X →\n                        ¬SparseHalfSuite.TraceCut.connectedTest E w X (27 / 1000)) ∧\n                    ∃ X, SparseHalfSuite.TraceCut.orientedMinimum E w X ∧ SparseHalfSuite.TraceCut.twoTest E w X) →\n                SparseHalfSuite.beta (SparseHalfSuite.Minimum.matrixOf E) w ≤ 152779 / 6250000 ∧\n                  SparseHalfSuite.beta (SparseHalfSuite.Minimum.matrixOf E) w < 489 / 20000",
+        "path": "build/printed-theorem-types/mainTypes_10.log.json",
+        "sha256": "41d90def519aef056ef7ad8644e69a334514f8f31ba1f8b3ebda77f84cf1e368",
+        "inputs_sha256": "7ccfcf01636c7721a609aa94e189a970c8e72a23808b184e46645e9fa665b4fd",
+        "source_sha256": "c2a893828b26a5abaac32ef3be1b016cac94fd884d27f88ffdd446f491c2d8d5"
+      },
+      {
+        "name": "SparseHalfSuite.TraceCut.sufficient_budgets",
+        "type": "@SparseHalfSuite.TraceCut.sufficient_budgets : ∀ {x z h δ : ℝ},\n  3 / 8 ≤ x →\n    x ≤ 4339 / 10000 →\n      0 ≤ z →\n        0 ≤ h →\n          δ ≤ x / 17 →\n            z ≤ 1 - x →\n              let F := (1 - x - z) * (x + 5 * δ) / 16 + 919 / 2500 * (z + h + δ) / 4;\n              (δ ≤ 11 / 500 ∧ z + h ≤ 17 / 500 → F ≤ 39024419 / 1600000000) ∧\n                (z + 5 * h / 3 ≤ 19 / 500 → F ≤ 331451097 / 13600000000)",
+        "path": "build/printed-theorem-types/mainTypes_30.log.json",
+        "sha256": "04e9b782edaaca2700352131ae8311b088bf78d4742cd45f4d569a4333398cae",
+        "inputs_sha256": "272bbd719b61d83a24e0a912bbfda868f9d005b57cdc9282eca633f466f06c6f",
+        "source_sha256": "1b24b3c8729aab2a623615046394cab89c9e04bde76ece56d1898e0dd2741a11"
+      }
+    ],
+    "boundaries": [
+      {
+        "name": "SparseHalfSuite.ColoredCuts.FlagEncoder.EarlierCutBounds.lowCut",
+        "type": "@SparseHalfSuite.ColoredCuts.FlagEncoder.EarlierCutBounds.lowCut : ∀ {I : Type} [inst : Fintype I]\n  [inst_1 : DecidableEq I] {E : I → I → Prop} [inst_2 : DecidableRel E] {w : R3Spectral.V I},\n  SparseHalfSuite.ColoredCuts.FlagEncoder.EarlierCutBounds E w →\n    ∀ (S : Finset I),\n      SparseHalfSuite.TraceCut.orientedMinimum E w S →\n        SparseHalfSuite.Cuts.insideCost (SparseHalfSuite.Minimum.matrixOf E) w S ≤ 411 / 10000 →\n          SparseHalfSuite.beta (SparseHalfSuite.Minimum.matrixOf E) w < 489 / 20000",
+        "path": "build/printed-theorem-types/mainTypes_70.log.json",
+        "sha256": "39b0c9b149e6be7f7133013c50b615e0f65019aa0a29e27255dc84a6e2001004",
+        "inputs_sha256": "fea4bf2d70d3d463feb89cc1d047d9295cec9039f959c9d1d84c28b5a477a696",
+        "source_sha256": "22985ebadba50ef2398f3d26131912ee844f18330da1644c059c7123756198ec"
+      },
+      {
+        "name": "SparseHalfSuite.ColoredCuts.FlagEncoder.EarlierCutBounds.outsideMass",
+        "type": "@SparseHalfSuite.ColoredCuts.FlagEncoder.EarlierCutBounds.outsideMass : ∀ {I : Type} [inst : Fintype I]\n  [inst_1 : DecidableEq I] {E : I → I → Prop} [inst_2 : DecidableRel E] {w : R3Spectral.V I},\n  SparseHalfSuite.ColoredCuts.FlagEncoder.EarlierCutBounds E w →\n    ∀ (S : Finset I),\n      SparseHalfSuite.TraceCut.orientedMinimum E w S →\n        411 / 10000 < SparseHalfSuite.Cuts.insideCost (SparseHalfSuite.Minimum.matrixOf E) w S →\n          SparseHalfSuite.DegreeReduction.value w S ≤ 3 / 8 ∨ 23 / 50 ≤ SparseHalfSuite.DegreeReduction.value w S →\n            SparseHalfSuite.beta (SparseHalfSuite.Minimum.matrixOf E) w < 489 / 20000",
+        "path": "build/printed-theorem-types/mainTypes_70.log.json",
+        "sha256": "39b0c9b149e6be7f7133013c50b615e0f65019aa0a29e27255dc84a6e2001004",
+        "inputs_sha256": "fea4bf2d70d3d463feb89cc1d047d9295cec9039f959c9d1d84c28b5a477a696",
+        "source_sha256": "22985ebadba50ef2398f3d26131912ee844f18330da1644c059c7123756198ec"
+      },
+      {
+        "name": "SparseHalfSuite.ColoredCuts.FlagEncoder.EarlierCutBounds.upperMass",
+        "type": "@SparseHalfSuite.ColoredCuts.FlagEncoder.EarlierCutBounds.upperMass : ∀ {I : Type} [inst : Fintype I]\n  [inst_1 : DecidableEq I] {E : I → I → Prop} [inst_2 : DecidableRel E] {w : R3Spectral.V I},\n  SparseHalfSuite.ColoredCuts.FlagEncoder.EarlierCutBounds E w →\n    ∀ (S : Finset I),\n      SparseHalfSuite.TraceCut.orientedMinimum E w S →\n        411 / 10000 < SparseHalfSuite.Cuts.insideCost (SparseHalfSuite.Minimum.matrixOf E) w S →\n          SparseHalfSuite.ColoredCuts.FlagEncoder.exteriorMasses E w →\n            4339 / 10000 ≤ SparseHalfSuite.DegreeReduction.value w S →\n              SparseHalfSuite.beta (SparseHalfSuite.Minimum.matrixOf E) w < 488999 / 20000000",
+        "path": "build/printed-theorem-types/mainTypes_70.log.json",
+        "sha256": "39b0c9b149e6be7f7133013c50b615e0f65019aa0a29e27255dc84a6e2001004",
+        "inputs_sha256": "fea4bf2d70d3d463feb89cc1d047d9295cec9039f959c9d1d84c28b5a477a696",
+        "source_sha256": "22985ebadba50ef2398f3d26131912ee844f18330da1644c059c7123756198ec"
+      },
+      {
+        "name": "SparseHalfSuite.ColoredCuts.FlagEncoder.EarlierCutBounds.lowDensity",
+        "type": "@SparseHalfSuite.ColoredCuts.FlagEncoder.EarlierCutBounds.lowDensity : ∀ {I : Type} [inst : Fintype I]\n  [inst_1 : DecidableEq I] {E : I → I → Prop} [inst_2 : DecidableRel E] {w : R3Spectral.V I},\n  SparseHalfSuite.ColoredCuts.FlagEncoder.EarlierCutBounds E w →\n    ∀ (S : Finset I),\n      SparseHalfSuite.TraceCut.orientedMinimum E w S →\n        411 / 10000 < SparseHalfSuite.Cuts.insideCost (SparseHalfSuite.Minimum.matrixOf E) w S →\n          SparseHalfSuite.ColoredCuts.FlagEncoder.allMinimumMasses E w →\n            SparseHalfSuite.energy (SparseHalfSuite.Minimum.matrixOf E) w ≤ 151 / 1000 →\n              SparseHalfSuite.beta (SparseHalfSuite.Minimum.matrixOf E) w < 48899 / 2000000",
+        "path": "build/printed-theorem-types/mainTypes_70.log.json",
+        "sha256": "39b0c9b149e6be7f7133013c50b615e0f65019aa0a29e27255dc84a6e2001004",
+        "inputs_sha256": "fea4bf2d70d3d463feb89cc1d047d9295cec9039f959c9d1d84c28b5a477a696",
+        "source_sha256": "22985ebadba50ef2398f3d26131912ee844f18330da1644c059c7123756198ec"
+      },
+      {
+        "name": "SparseHalfSuite.ColoredCuts.FlagEncoder.EarlierCutBounds.affine",
+        "type": "@SparseHalfSuite.ColoredCuts.FlagEncoder.EarlierCutBounds.affine : ∀ {I : Type} [inst : Fintype I]\n  [inst_1 : DecidableEq I] {E : I → I → Prop} [inst_2 : DecidableRel E] {w : R3Spectral.V I},\n  SparseHalfSuite.ColoredCuts.FlagEncoder.EarlierCutBounds E w →\n    ∀ (S : Finset I),\n      SparseHalfSuite.TraceCut.orientedMinimum E w S →\n        411 / 10000 < SparseHalfSuite.Cuts.insideCost (SparseHalfSuite.Minimum.matrixOf E) w S →\n          SparseHalfSuite.ColoredCuts.FlagEncoder.allMinimumMasses E w →\n            151 / 1000 < SparseHalfSuite.energy (SparseHalfSuite.Minimum.matrixOf E) w →\n              SparseHalfSuite.Cuts.insideCost (SparseHalfSuite.Minimum.matrixOf E) w S +\n                    3 / 20 * (SparseHalfSuite.energy (SparseHalfSuite.Minimum.matrixOf E) w - 151 / 1000) ≤\n                  2 / 47 →\n                SparseHalfSuite.beta (SparseHalfSuite.Minimum.matrixOf E) w < 488899 / 20000000",
+        "path": "build/printed-theorem-types/mainTypes_70.log.json",
+        "sha256": "39b0c9b149e6be7f7133013c50b615e0f65019aa0a29e27255dc84a6e2001004",
+        "inputs_sha256": "fea4bf2d70d3d463feb89cc1d047d9295cec9039f959c9d1d84c28b5a477a696",
+        "source_sha256": "22985ebadba50ef2398f3d26131912ee844f18330da1644c059c7123756198ec"
+      }
+    ],
+    "control scope": [
+      {
+        "name": "SparseHalfSuite.CriticalControls.fixed_control_census",
+        "type": "SparseHalfSuite.CriticalControls.fixed_control_census : List.map SparseHalfSuite.CriticalControls.Record.entry\n      SparseHalfSuite.CriticalControls.records =\n    R3WindowData.rows ∧\n  SparseHalfSuite.CriticalControls.records.length = 42 ∧\n    (List.filter SparseHalfSuite.CriticalControls.scale SparseHalfSuite.CriticalControls.records).length = 16 ∧\n      (List.filter (fun r => !SparseHalfSuite.CriticalControls.scale r && !SparseHalfSuite.CriticalControls.halfCross r)\n              SparseHalfSuite.CriticalControls.records).length =\n          25 ∧\n        List.filter SparseHalfSuite.CriticalControls.halfCross SparseHalfSuite.CriticalControls.records =\n            [SparseHalfSuite.CriticalControls.control13] ∧\n          (List.filter (fun r => Decidable.decide (r.budget ≤ 1 / 50))\n                  SparseHalfSuite.CriticalControls.records).length =\n              31 ∧\n            ∀ r ∈ SparseHalfSuite.CriticalControls.records,\n              ∃ f ∈ SparseHalfSuite.halves (SparseHalfSuite.CriticalControls.caps r.entry.1),\n                SparseHalfSuite.energy (SparseHalfSuite.CriticalControls.adjacency r.entry.1) f ≤ ↑r.budget ∧\n                  SparseHalfSuite.beta (SparseHalfSuite.CriticalControls.adjacency r.entry.1)\n                        (SparseHalfSuite.CriticalControls.caps r.entry.1) ≤\n                      ↑r.budget ∧\n                    r.budget < 3 / 125",
+        "path": "build/printed-theorem-types/mainTypes_f0.log.json",
+        "sha256": "52918ce043498a861a9add86a2c7187612c19198288df68ea55521b76271f67b",
+        "inputs_sha256": "c50bb942f38cb093fdebaa27fa6d7f9aa88eae1b412880d7153bd5d193923fd4",
+        "source_sha256": "391795f9579f5ebc8f5f2ff068296a0b58e8a7ea127c28b97bc93116f4f30fa1"
+      },
+      {
+        "name": "SparseHalfSuite.CriticalControls.fixed_exact",
+        "type": "SparseHalfSuite.CriticalControls.fixed_exact : SparseHalfSuite.beta\n    (SparseHalfSuite.CriticalControls.adjacency SparseHalfSuite.CriticalControls.fixedGraph)\n    (SparseHalfSuite.CriticalControls.caps SparseHalfSuite.CriticalControls.fixedGraph) =\n  5 / 324",
+        "path": "build/printed-theorem-types/mainTypes_e0.log.json",
+        "sha256": "cef0ba84d523dd702f98674c1e45298d1a103e05d7c3efe9583b0b10cbb60c78",
+        "inputs_sha256": "5102dfc49aae3aa4091500f5a9655f21ad1b2e20085249816388198d635f308c",
+        "source_sha256": "8be8764e3f391ea89a71fbe7afd35cd3f247770c827c4fb0ab1420cd01fa38c4"
+      },
+      {
+        "name": "SparseHalfSuite.Census.census_maximum",
+        "type": "SparseHalfSuite.Census.census_maximum : IsGreatest\n  (Set.range fun x => SparseHalfSuite.Census.value (SparseHalfSuite.Census.graphAt x)) (7 / 100)",
+        "path": "build/printed-theorem-types/mainTypes_20.log.json",
+        "sha256": "67576ad41e981832a1cfc744408b7e2f049893d94ef2288c6accc2b394541ef6",
+        "inputs_sha256": "0633f31c6fa1c75caadd719d6adf203163f3581ac644ab48abd8d46c13a2f1a8",
+        "source_sha256": "d43e69e8d76e3328c335c83266c3c09192510f2f86b06a05c9dd2d578301e519"
+      },
+      {
+        "name": "SparseHalfSuite.Census.bank_population",
+        "type": "SparseHalfSuite.Census.bank_population : ∑ b, (SparseHalfSuite.Census.bank b).size = 1945",
+        "path": "build/printed-theorem-types/mainTypes_20.log.json",
+        "sha256": "67576ad41e981832a1cfc744408b7e2f049893d94ef2288c6accc2b394541ef6",
+        "inputs_sha256": "0633f31c6fa1c75caadd719d6adf203163f3581ac644ab48abd8d46c13a2f1a8",
+        "source_sha256": "d43e69e8d76e3328c335c83266c3c09192510f2f86b06a05c9dd2d578301e519"
+      },
+      {
+        "name": "SparseHalfSuite.CenteredCensus.enlarged_maximum",
+        "type": "SparseHalfSuite.CenteredCensus.enlarged_maximum : IsGreatest\n  (Insert.insert\n    (SparseHalfSuite.CenteredCensus.centeredValue\n      (SparseHalfSuite.FiniteCheck.realMatrix (SparseHalfSuite.SphericalExact.adj R2Controls.g1))\n      (SparseHalfSuite.Regular.uniform (Fin 100)))\n    (Set.range fun x => SparseHalfSuite.CenteredCensus.physicalValue (SparseHalfSuite.CenteredCensus.recordAt x)))\n  (7 / 100)",
+        "path": "build/printed-theorem-types/mainTypes_20.log.json",
+        "sha256": "67576ad41e981832a1cfc744408b7e2f049893d94ef2288c6accc2b394541ef6",
+        "inputs_sha256": "0633f31c6fa1c75caadd719d6adf203163f3581ac644ab48abd8d46c13a2f1a8",
+        "source_sha256": "d43e69e8d76e3328c335c83266c3c09192510f2f86b06a05c9dd2d578301e519"
+      },
+      {
+        "name": "SparseHalfSuite.CenteredCensus.bank_degree_band",
+        "type": "SparseHalfSuite.CenteredCensus.bank_degree_band : ∀ (x : SparseHalfSuite.CenteredCensus.Case)\n  (i : SparseHalfSuite.CenteredCensus.Sites (SparseHalfSuite.CenteredCensus.recordAt x)),\n  2 / 25 ≤\n      R3Spectral.row (SparseHalfSuite.ReplayBounds.fullAdj (SparseHalfSuite.CenteredCensus.recordAt x).graph)\n        (SparseHalfSuite.Census.weight (SparseHalfSuite.CenteredCensus.recordAt x).graph) i ∧\n    R3Spectral.row (SparseHalfSuite.ReplayBounds.fullAdj (SparseHalfSuite.CenteredCensus.recordAt x).graph)\n        (SparseHalfSuite.Census.weight (SparseHalfSuite.CenteredCensus.recordAt x).graph) i ≤\n      919 / 2500",
+        "path": "build/printed-theorem-types/mainTypes_20.log.json",
+        "sha256": "67576ad41e981832a1cfc744408b7e2f049893d94ef2288c6accc2b394541ef6",
+        "inputs_sha256": "0633f31c6fa1c75caadd719d6adf203163f3581ac644ab48abd8d46c13a2f1a8",
+        "source_sha256": "d43e69e8d76e3328c335c83266c3c09192510f2f86b06a05c9dd2d578301e519"
+      },
+      {
+        "name": "SparseHalfSuite.CenteredCensus.bank_strict",
+        "type": "SparseHalfSuite.CenteredCensus.bank_strict : ∀ (x : SparseHalfSuite.CenteredCensus.Case),\n  SparseHalfSuite.CenteredCensus.physicalValue (SparseHalfSuite.CenteredCensus.recordAt x) < 7 / 100",
+        "path": "build/printed-theorem-types/mainTypes_20.log.json",
+        "sha256": "67576ad41e981832a1cfc744408b7e2f049893d94ef2288c6accc2b394541ef6",
+        "inputs_sha256": "0633f31c6fa1c75caadd719d6adf203163f3581ac644ab48abd8d46c13a2f1a8",
+        "source_sha256": "d43e69e8d76e3328c335c83266c3c09192510f2f86b06a05c9dd2d578301e519"
+      }
+    ],
+    "density 23/1000": [
+      {
+        "name": "SparseHalfSuite.DensityWindow.density_seven_twenty_fifths",
+        "type": "@SparseHalfSuite.DensityWindow.density_seven_twenty_fifths : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I]\n  (A : R3Spectral.M I),\n  R4Sphere.TF A →\n    ∀ {w : R3Spectral.V I},\n      SparseHalfSuite.capacities w →\n        2 * SparseHalfSuite.energy A w ≤ 7 / 25 →\n          (∃ S, SparseHalfSuite.Cuts.insideCost A w S ≤ 1 / 25) → SparseHalfSuite.beta A w < 23 / 1000",
+        "path": "build/printed-theorem-types/mainTypes_50.log.json",
+        "sha256": "514214ce84754e3f332b11681b2c71ef65033ccf40a3535914664382c8cb4159",
+        "inputs_sha256": "a86d42c1f18ffb483d4a73b445fddbcdce235ac9b50ffa572f63b60d8d546f90",
+        "source_sha256": "43fd6a37b98608098f26c7046a618acd8984a47e917de458aa25958af8fa3824"
+      },
+      {
+        "name": "SparseHalfSuite.DensityWindow.density_thirteen_fiftieths",
+        "type": "@SparseHalfSuite.DensityWindow.density_thirteen_fiftieths : ∀ {I : Type} [inst : Fintype I] [DecidableEq I]\n  (A : R3Spectral.M I),\n  R4Sphere.TF A →\n    ∀ {w : R3Spectral.V I},\n      SparseHalfSuite.capacities w →\n        SparseHalfSuite.Cuts.DensityCut (Set.Iio (2486 / 10000)) (1 / 25) →\n          2 * SparseHalfSuite.energy A w ≤ 13 / 50 → SparseHalfSuite.beta A w < 23 / 1000",
+        "path": "build/printed-theorem-types/mainTypes_50.log.json",
+        "sha256": "514214ce84754e3f332b11681b2c71ef65033ccf40a3535914664382c8cb4159",
+        "inputs_sha256": "a86d42c1f18ffb483d4a73b445fddbcdce235ac9b50ffa572f63b60d8d546f90",
+        "source_sha256": "43fd6a37b98608098f26c7046a618acd8984a47e917de458aa25958af8fa3824"
+      }
+    ]
+  },
+  "formal_sources": {
+    "Main_PolicyMartingaleCertificate": {
+      "path": "lean_suite/Main_PolicyMartingaleCertificate.lean",
+      "line": 49,
+      "text_sha256": "b5a5d432088afea72e38a672dda80c5ce9f1c0bda4a1e1361d4e100d49305965",
+      "file_sha256": "7fe223ad026dfdc057c3b350ad3a1056908b33cd763d196c932a9e8b86596d8e",
+      "object": "f956e85a2e249738cf5eb1aa7d73624c9dd3f8c347bfd9c9eba9f762a72d98d6",
+      "printed_axioms": "'SparseHalfSuite.ReplayBounds.threshold_of_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.certificate_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.archived_tree_mean' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+    },
+    "Main_PolicyCorrectedGroetzsch": {
+      "path": "lean_suite/Main_PolicyCorrectedGroetzsch.lean",
+      "line": 9,
+      "text_sha256": "ba08947020eb494ea561f1398ff7a1c02daaae930a0a661d985cb23db2d6c0f4",
+      "file_sha256": "67ce663ce0e33aedff278d877f0a318d877692fe6922921f49667e2a97bd57b0",
+      "object": "1e992e24b5fc2668c2869addabde02f4eb321374658394963a314450d1747193",
+      "printed_axioms": "'SparseHalfSuite.ReplayBounds.groetzsch_price_check' depends on axioms: [propext]\n'SparseHalfSuite.ReplayBounds.groetzsch_corrected_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Main_RegionalGuards": {
+      "path": "lean_suite/Main_RegionalGuards.lean",
+      "line": 13,
+      "text_sha256": "697bab527c1ac158751ebaf1ed333414f2c5b2ba093f04ed786a8561b97bc46b",
+      "file_sha256": "2828d743ea957f9a6fceba7a8558da0edbf48f0bbc8c3ed4903c69ddfc002d2b",
+      "object": "f472424bb91c85114199b2e8ca9fde5ec47d22a2144fdaf6c8adf1d3a13a580b",
+      "printed_axioms": "'SparseHalfSuite.TraceCut.at_connected_test' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.at_two_test' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.regional_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Main_RegionalConnected": {
+      "path": "lean_suite/Main_RegionalConnected.lean",
+      "line": 90,
+      "text_sha256": "49a7ed418e1984d6fdf7b947c18fa7bc041440be998b72aee6c1530bbf54cdec",
+      "file_sha256": "2dfd50835e77af33162c738d50b0098752dd4f34f8cef768e36f9333b33429d9",
+      "object": "c7045f7807eadf4a77f5a33b8e8a892868e8f6aa7ff54762e13742e72b3836ee",
+      "printed_axioms": "'SparseHalfSuite.TraceCut.connected_shore' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.connected_core' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.connected_budgets' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Main_RegionalTwoCore": {
+      "path": "lean_suite/Main_RegionalTwoCore.lean",
+      "line": 11,
+      "text_sha256": "6c160de906a5f3e0f2c653f07f3e3875c388e2da06e570b43836d0be43283624",
+      "file_sha256": "7be196ecd083273d57e63ebf0bdae27c2be9256995d58c98b587eaec6d9987be",
+      "object": "694f9d9cdc682d3efbd90a290a45576c88b67ced8431e770af2687e443b2fa28",
+      "printed_axioms": "'SparseHalfSuite.TraceCut.two_core' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.joint_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Main_DensityBoundary": {
+      "path": "lean_suite/Main_DensityBoundary.lean",
+      "line": 27,
+      "text_sha256": "4fc6334b84bf479c5debb177f057be5170d96c3d640e6a539c0ccc0a93a8c4e4",
+      "file_sha256": "7bfddd92a4ac063ce1747c61c9bf86627005424fd25927f0c8e23905b6cd403a",
+      "object": "828032438d423f98a542999db6cd3377fa244461cfa702cc6d1da7b99309c440",
+      "printed_axioms": "'SparseHalfSuite.Cuts.endpoint_high' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.density_cut_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.edge_distribution' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Main_ForestArchiveEntire": {
+      "path": "lean_suite/Main_ForestArchiveEntire.lean",
+      "line": 25,
+      "text_sha256": "5033b268e39d31f45c61c2bccabb3f2623269017c5d6298495b1695c70e0b1c4",
+      "file_sha256": "edba6c6b315c2f46074d2ce443d579bae9bd29c13e69351be967fa1c5f90bf61",
+      "object": "6c080a56cade67370b13e165021c961e9c2769f7e27611cdecd1d1b2d8003db6",
+      "printed_axioms": "'SparseHalfSuite.Cuts.Archive.Historical.Entire.full' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.Cuts.Archive.Historical.Entire.universal' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.Cuts.Archive.Historical.Entire.nominal' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+    },
+    "Main_ControlIntervalsComplete": {
+      "path": "lean_suite/Main_ControlIntervalsComplete.lean",
+      "line": 15,
+      "text_sha256": "44c7a3a4eea2dd9c1e98720b774eaeea86bbb7dac10bd120b09835aac61b2184",
+      "file_sha256": "2be59aea06eb636927d6305e2613e158ff48c13e671c67f5a292ccc5e7c293e4",
+      "object": "f974efe9820bb11a9ad3fd1e94b5ab0587588bad929cb4f5f744c442b6cb884f",
+      "printed_axioms": "'SparseHalfSuite.ControlIntervals.eight_physical_intervals' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+    },
+    "Main_BipartiteGramRank": {
+      "path": "lean_suite/Main_BipartiteGramRank.lean",
+      "line": 8,
+      "text_sha256": "1b6048448fec5db1e62e79ef8b22c70d66bab8b4376db81b14f18b8d36b08ba3",
+      "file_sha256": "839c64803cc6643e00a1d4eac8824ed59d64e5ec1e4095b2568b87abd532bc9e",
+      "object": "d6e33e85001f76d1d1252f2f30b5490e32400e21934a575fad1da1b1502d883f",
+      "printed_axioms": "'SparseHalfSuite.BipartiteRank.three_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "historical_triple": {
+      "path": "../agent_spectral_martingale/lean/R4_BipartiteGram.lean",
+      "line": 46,
+      "text_sha256": "c760326df9029bf24f6c8751c8eac4ba5cd2b88c571d8ec7e83364e16435c8f4",
+      "file_sha256": "594e7b7dbf291e1f760c4898e609733d4d87bc5669886f7a1b746de73f2df051"
+    }
+  },
+  "fixed_discrepancies": {
+    "en": {
+      "upper_mass": {
+        "path": "main_paper/en/main_en.tex",
+        "line": 284,
+        "text_sha256": "77ad827a37ab92c9fc93c577683be0b2ee73f99c223e14dba8ea392843db7e81",
+        "file_sha256": "bc4c1f7071c8145b6560fa25a0b5242deda2d1a4fec519358fb432f44957d95a"
+      },
+      "positive_degree": {
+        "path": "companions/companion_01_cayley/en/cayley_en.tex",
+        "line": 35,
+        "text_sha256": "bf8349c09464842ff7197ea19a30ffbec6e6d8e1ca9ac5c87a9809989c7ba9a8",
+        "file_sha256": "9f50ea2de123c7dfb5d6b6987a163d895ba1e97ac1bafd11dcabfa228e27d150"
+      }
+    },
+    "es": {
+      "upper_mass": {
+        "path": "main_paper/es/main_es.tex",
+        "line": 284,
+        "text_sha256": "cb0ebd53862b585b76948dab117e82ae51e244071699f0331e36a7f8063fc7f7",
+        "file_sha256": "e62d823722325bc8dbe7ed53e1e04fa3ddb95fb4dd900295dbec95e9b8d3eb3d"
+      },
+      "positive_degree": {
+        "path": "companions/companion_01_cayley/es/cayley_es.tex",
+        "line": 36,
+        "text_sha256": "33c787b42df0b04a6d8aacb29b2170adecd9d8aa48270e9f3ffcccb8c0d949f4",
+        "file_sha256": "c4139373a4a6b05845e0a2354f1f72d5f12774c7c73a43da4cf1ac29352c07d3"
+      }
+    }
+  },
+  "additional_editorial_locations": {
+    "en": {
+      "ordinary_budget": {
+        "path": "main_paper/en/main_en.tex",
+        "line": 269,
+        "text_sha256": "ed54df1e8f23c9f06fa8a7650f7f4cfada2cc8616411feda85bed2a8c8e019ee",
+        "file_sha256": "bc4c1f7071c8145b6560fa25a0b5242deda2d1a4fec519358fb432f44957d95a"
+      },
+      "second_budget": {
+        "path": "main_paper/en/main_en.tex",
+        "line": 279,
+        "text_sha256": "45b095dd8b926cbc05d2bde03f71d9c8b7c4760e55c7bb7cc701614a79b87c64",
+        "file_sha256": "bc4c1f7071c8145b6560fa25a0b5242deda2d1a4fec519358fb432f44957d95a"
+      },
+      "without_degree_cap": {
+        "path": "main_paper/en/main_en.tex",
+        "line": 282,
+        "text_sha256": "5b4de178c180520bf7814abe8db66d1058f7000b663f0d6193ed420ebfe018b4",
+        "file_sha256": "bc4c1f7071c8145b6560fa25a0b5242deda2d1a4fec519358fb432f44957d95a"
+      },
+      "angular_input": {
+        "path": "main_paper/en/main_en.tex",
+        "line": 581,
+        "text_sha256": "55893af047d4a70d1c443a30d49bcd9979fb71b66e5ffad86b865419f2478d22",
+        "file_sha256": "bc4c1f7071c8145b6560fa25a0b5242deda2d1a4fec519358fb432f44957d95a"
+      },
+      "colored_quotient": {
+        "path": "main_paper/en/main_en.tex",
+        "line": 833,
+        "text_sha256": "911e2ffca4ef570ee33201a52dd8af5bb07c4fb19f16ee01f1dbc2661a982fa3",
+        "file_sha256": "bc4c1f7071c8145b6560fa25a0b5242deda2d1a4fec519358fb432f44957d95a"
+      },
+      "degree_band_controls": {
+        "path": "main_paper/en/main_en.tex",
+        "line": 626,
+        "text_sha256": "6fa2fe408de70090f2fd040a128b98fc1d928c0e8a3afb0a10d98103dcd3e9c3",
+        "file_sha256": "bc4c1f7071c8145b6560fa25a0b5242deda2d1a4fec519358fb432f44957d95a"
+      }
+    },
+    "es": {
+      "ordinary_budget": {
+        "path": "main_paper/es/main_es.tex",
+        "line": 269,
+        "text_sha256": "a5c847458b88891666ce6aaddbb8589bc605e36109cad4e7a6909922175c8428",
+        "file_sha256": "e62d823722325bc8dbe7ed53e1e04fa3ddb95fb4dd900295dbec95e9b8d3eb3d"
+      },
+      "second_budget": {
+        "path": "main_paper/es/main_es.tex",
+        "line": 279,
+        "text_sha256": "45b095dd8b926cbc05d2bde03f71d9c8b7c4760e55c7bb7cc701614a79b87c64",
+        "file_sha256": "e62d823722325bc8dbe7ed53e1e04fa3ddb95fb4dd900295dbec95e9b8d3eb3d"
+      },
+      "without_degree_cap": {
+        "path": "main_paper/es/main_es.tex",
+        "line": 282,
+        "text_sha256": "bf14cd83857075f1efa203cb4c8804e5be13d6496d0b5a8a6e0b8e4224dbcb04",
+        "file_sha256": "e62d823722325bc8dbe7ed53e1e04fa3ddb95fb4dd900295dbec95e9b8d3eb3d"
+      },
+      "angular_input": {
+        "path": "main_paper/es/main_es.tex",
+        "line": 581,
+        "text_sha256": "39aa1a61b8d411eccc6941c95649a8de9c72dc6abcadfbefa435862698ff53b1",
+        "file_sha256": "e62d823722325bc8dbe7ed53e1e04fa3ddb95fb4dd900295dbec95e9b8d3eb3d"
+      },
+      "colored_quotient": {
+        "path": "main_paper/es/main_es.tex",
+        "line": 833,
+        "text_sha256": "1b49b9b582ab3e477987ee3473ad741f989d8494eff65a669b490606fdc0cfe3",
+        "file_sha256": "e62d823722325bc8dbe7ed53e1e04fa3ddb95fb4dd900295dbec95e9b8d3eb3d"
+      },
+      "degree_band_controls": {
+        "path": "main_paper/es/main_es.tex",
+        "line": 626,
+        "text_sha256": "40bcd2a78384da56f262a3c8c6f5546e3cbab5a6d8082e6a91417ffcad2b6f99",
+        "file_sha256": "e62d823722325bc8dbe7ed53e1e04fa3ddb95fb4dd900295dbec95e9b8d3eb3d"
+      }
+    }
+  },
+  "receipt_sha256": {
+    "build/forest-complete-cover.json": "90231befb78f2c31e39f46fc9a57f6d078b7ce2792066dc92d52b3b9339a4128",
+    "build/colored-physical-closure.json": "a4ce777c20278c5411ccbc844c4466855ce22a7ec7fe077cec551e6d182e60b5",
+    "build/window-controls-physical.json": "7299709309a1aef28494b8b287a8dfa1a0679dcbd52ac84f2235e0bcd1d00f83",
+    "build/control-intervals-physical.json": "060202ee8ef4406394527d5fb001d20f4bfc3e3d19d6fe77a3c6a5e8b93f5c7d",
+    "lean_suite/receipts/Main_PolicyMartingaleCertificate.json": "e9afc2b3fdda989a683a70a5d69f9e5bdaaba1681629e3b2034f57437a66ba8f",
+    "lean_suite/receipts/Main_PolicyCorrectedGroetzsch.json": "86ec2c77f763196a817f20f3054b21eb4e2560fb13ba04b05d7b402f882465dc",
+    "lean_suite/receipts/Main_RegionalGuards.json": "92a570048ac03cf6485efa5c680855c5fea9826e10fe928817989d0ac5941639",
+    "lean_suite/receipts/Main_RegionalConnected.json": "0b5c0982777d471436a0b2914700c13439f5340f02922abf955450a82900ae22",
+    "lean_suite/receipts/Main_RegionalTwoCore.json": "411fa966beaaa3e06c7fd303d4aeba289eab77a52497f8e907ab094306e5c88f",
+    "lean_suite/receipts/Main_DensityBoundary.json": "fa814770ced1bfbc2641ede2af2ba16e181c7a675d66e34149a0d0475a8ce66e",
+    "lean_suite/receipts/Main_ForestArchiveEntire.json": "65637dd805e1a521b5f725da0d1a26514571293124b2361beb23694488cbfef0",
+    "lean_suite/receipts/Main_ControlIntervalsComplete.json": "3dcc8c327218820c3880e744825c69a6f588e70adca4651286148930dfe2ee71",
+    "lean_suite/receipts/Main_BipartiteGramRank.json": "6e73680a0515453fc495841c2e676382e5cc702a291658d9bbd8d4f0f3ed4579"
+  },
+  "regional_domain": "All positive weights. Every oriented minimum obeys the strict mass/density/affine wedge. The connected-core branch uses one cut with the same core, two shores, strict within-degree and trace hypotheses, and z<=27/1000 (or 3/1000). The two-core branch requires absence of the first test at every minimum, one qualifying cut with exactly two ordered components and its own residual, imbalance and trace budget. The sharper numerical prices assume maximum degree<=919/2500. Removing the degree bound gives the separate unconditional-in-degree conclusion by independent-set completion.",
+  "bank_scope": "The 42 fixed instances and 31 recorded small budgets are not assertions about arbitrary weights. The 1,945 uncentered instances have maximum 7/100; 1,703 centered degree-band records are strictly below 7/100 and adjoining uniform Higman–Sims attains 7/100. Eight intervals are not exact determinations of beta. Perturbation-specific mode enumeration is audited separately by the integrator."
+}

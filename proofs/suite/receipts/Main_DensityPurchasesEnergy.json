@@ -1,0 +1,13 @@
+{
+  "module": "Main_DensityPurchasesEnergy",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 2.254201199975796,
+  "source": "15512a95a5feb7e7b7a02f09d8c9c000d29f911dc68996b461621ed255bb022e",
+  "olean": "c334f63df7e03af903f5dfe1dfc882dad761889e111ee95abaf49c62bbb2fdb6",
+  "local_import_sha256": {
+    "Main_DensityMatching": "14f6a0104ed328336309f709066177ea8440449bda2db7c27c60c8ea9706c419"
+  },
+  "output": "'SparseHalfSuite.DensityWindow.form_blend' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.energy_blend' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.energy_of_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

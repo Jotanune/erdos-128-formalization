@@ -1,0 +1,13 @@
+{
+  "module": "Main_WindowControlsGroup10",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.49224549997598,
+  "source": "9e65a54222f0ebb4a8bd3f56921d55e05e8df5285f65595611814e87a82a63e2",
+  "olean": "8a9ce506ca49fc2e43e6c2be76b9ec287183a21b06a2eaec237cf67cfd6e43c1",
+  "local_import_sha256": {
+    "Main_WindowControlsBridge": "1916735670544bd16dfc5bf6cd58a27c3c648c3226c545c0f3e61470098f94d9"
+  },
+  "output": "'SparseHalfSuite.CriticalControls.verifies10' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

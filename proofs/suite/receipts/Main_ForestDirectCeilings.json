@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestDirectCeilings",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.545522399945185,
+  "source": "6248b9699b311a77c3ec6e4943981efaebed702c83982774a4694df52acd68c8",
+  "olean": "73865130e57c2715bf1079b8b5c336613ea9305cf4f32e363c7bf9452692667a",
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.certified_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.charges_pass' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

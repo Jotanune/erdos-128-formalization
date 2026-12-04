@@ -1,0 +1,19 @@
+{
+  "cache_sha256": [
+    "8900622daa2bfb76c22f6158a87ee6093aec8e1e76d9640579941cb627b761d4",
+    "0897e1b66d7ec75dfeb981660fec60190eddb734043d4c3997c4f5e9cd4df8de",
+    "be5047ab4ffa3f496130c7a83331680d615135d373ad565b538ea3a969479013",
+    "1ed39c3c659060893bbdee7d0c7a736d01534e37a3a32dfe94b6db5bc16b1fab"
+  ],
+  "closure_sha256": "9ca8f5b830813cc14a34c5702f721e2b7f86f2fcff117fcd7d0ac6502917df17",
+  "compiler_sha256": "cbf5fd536e142ef1beaccf33f788fd8a7f3f29fb214e75c11319a8d8677b4b2b",
+  "compiler_switches": [],
+  "kind": "independent_reelaboration_with_identical_direct_inputs",
+  "olean": "46ff645a6cd1d42f1c68391bed2fad9d90b536b7655de1de71f04c926ecc5afd",
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.eq_sharedChoice' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.eq_sharedMixed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.eq_SlabRule_sharedAccept' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.eq_Slab_sharedCheck' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.eq_sharedGrid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.eq_sharedTerminal' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.eq_sharedRawRule' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.eq_sharedRawSlab' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.eq_sharedRawGrid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.eq_sharedRawTerminal' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+  "receipt": "build/lean-legacy-replay/Main_ForestSharedGrid.independent.json",
+  "receipt_sha256": "a8935876d3ac570ef712a691c0376c5047e7d6b5d7fb8c99403e9a034f4c6771",
+  "runner_sha256": "4e436d7e230823af87c43dc6681fff2e9b9dcd3a3d2d9bc65a60726af38f8ab6",
+  "seconds": 13.184258000052068,
+  "threads": 1
+}

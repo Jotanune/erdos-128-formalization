@@ -1,0 +1,50 @@
+{
+  "sha256": "42c37281d2b9a65ec1975f1c63731fe6a505a606db0185cf16f6c994aaf6f252",
+  "endpoint_count": 8,
+  "endpoints": [
+    {
+      "m": "0",
+      "visited": 428,
+      "negative_debt_upper": "-361/200000000"
+    },
+    {
+      "m": "1437/800000",
+      "visited": 424,
+      "negative_debt_upper": "-3367/500000000"
+    },
+    {
+      "m": "1437/800000",
+      "visited": 256,
+      "negative_debt_upper": "-1567/1000000000"
+    },
+    {
+      "m": "1437/400000",
+      "visited": 256,
+      "negative_debt_upper": "-1513/200000000"
+    },
+    {
+      "m": "1437/400000",
+      "visited": 256,
+      "negative_debt_upper": "-3189/1000000000"
+    },
+    {
+      "m": "4311/800000",
+      "visited": 250,
+      "negative_debt_upper": "-339/200000000"
+    },
+    {
+      "m": "4311/800000",
+      "visited": 254,
+      "negative_debt_upper": "-1671/1000000000"
+    },
+    {
+      "m": "1437/200000",
+      "visited": 246,
+      "negative_debt_upper": "-1293/200000000"
+    }
+  ],
+  "alpha": "1839/5000",
+  "Jtop_upper": "7184539/1000000000",
+  "historic_box_contains_B2": true,
+  "solver_calls": 0
+}

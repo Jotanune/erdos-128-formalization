@@ -1,0 +1,472 @@
+{
+  "result": "verified",
+  "lean": "4.21.0",
+  "endpoints": [
+    "SparseHalfSuite.DensityWindow.density_thirteen_fiftieths",
+    "SparseHalfSuite.DensityWindow.density_seven_twenty_fifths"
+  ],
+  "endpoint_types": [
+    "theorem density_thirteen_fiftieths (A : M I) (tf : R4Sphere.TF A) {w : V I} (hw : capacities w) (low : DensityCut (Set.Iio (2486/10000)) (1/25)) (density : 2*energy A w≤13/50) : beta A w<23/1000",
+    "theorem density_seven_twenty_fifths (A : M I) (tf : R4Sphere.TF A) {w : V I} (hw : capacities w) (density : 2*energy A w≤7/25) (cut : ∃ S : Finset I,insideCost A w S≤1/25) : beta A w<23/1000"
+  ],
+  "type_register_sha256": "de2f3cd48fbedcf1d185d24a6f099c6ad61899567cadd3f5f077de69b2b3cfff",
+  "modules": {
+    "Main_DensityBernstein": {
+      "source": "5b4799f98315ad111cc92fe08f2f82157bbb0d8b4941436b02869216a3d55afc",
+      "olean": "4c1f44f3b254185f7d8729ecfd90fa4dfeb3784c9a6b5175b5d8d89b95efc715",
+      "receipt": "b1e7f1b7d5399d5d4946988dd9ea795dceefa25d2f9413741e41e580e028f6e5",
+      "declarations": [
+        "SparseHalfSuite.DensityWindow.affine_coordinate"
+      ]
+    },
+    "Main_DensityBernsteinBox0": {
+      "source": "972cba3ce90b7c68d6ba4c7dfb3e2f9380b3a50d31c24ae85925efdfba61d03c",
+      "olean": "842f7d410a3a19fd08d369f96fda07160343035e214c748775f529b8cd1e8d2d",
+      "receipt": "650a63cd95fcedc5bc956960edc851a4f4b4934fdf1390a5d1878e841557f227",
+      "declarations": [
+        "SparseHalfSuite.DensityWindow.Box0.identity",
+        "SparseHalfSuite.DensityWindow.Box0.positive"
+      ]
+    },
+    "Main_DensityBernsteinBox1": {
+      "source": "f01d6b85cc6d3e8534a52ac0019f38cc98201b09bc5edea62a990efaeb9cd991",
+      "olean": "2997749f9292a78fd422c8b51348122b3e44e2a1316b0492b79d936ef5034564",
+      "receipt": "ac3794287b1e0b55d0e137efcfe457b820f34f7de2ef3dbe7244914015f1fbcd",
+      "declarations": [
+        "SparseHalfSuite.DensityWindow.Box1.identity",
+        "SparseHalfSuite.DensityWindow.Box1.positive"
+      ]
+    },
+    "Main_DensityBernsteinBox2": {
+      "source": "5f1332307754cc4d30d7c6eacce9c83903cdeb90dfc764486bede10981a01680",
+      "olean": "4792063bc19174c40ab7678f89a1156392eb7116d0d5b2d04c6b5fb81f03defd",
+      "receipt": "dceb673838abbba1eca4894b212e8ce55f22017927943dd89a3701df46506afc",
+      "declarations": [
+        "SparseHalfSuite.DensityWindow.Box2.identity",
+        "SparseHalfSuite.DensityWindow.Box2.positive"
+      ]
+    },
+    "Main_DensityBernsteinBox3": {
+      "source": "83173f0b2cb2e35972ee04406adc775c96090a369ce9c8d405607b4d8a01d2c8",
+      "olean": "4b31d4c74b9160b7e28e22293af1f7c048faf1ba07a98211f3a5deb397a840a2",
+      "receipt": "061509415c9645f5465469ee26d907a9cbc4eb52092bc01ac6383bb4f7f433d8",
+      "declarations": [
+        "SparseHalfSuite.DensityWindow.Box3.identity",
+        "SparseHalfSuite.DensityWindow.Box3.positive"
+      ]
+    },
+    "Main_DensityBernsteinBox4": {
+      "source": "72b550e90f00d9b7fc57413f28a450d4fba428a0833c9a442489f3d2de942a73",
+      "olean": "9c93e27ac0e26ad1a53bb0692617a22b14928f6bd0eb93bc7fb89bc101d4c621",
+      "receipt": "1f419596ba13260372898054f302794854cee4bc59656251290585ed6e9492d2",
+      "declarations": [
+        "SparseHalfSuite.DensityWindow.Box4.identity",
+        "SparseHalfSuite.DensityWindow.Box4.positive"
+      ]
+    },
+    "Main_DensityBernsteinBox5": {
+      "source": "5c3a46605948f013fd849fd2adff8c202b55c41953f59505a9f72a8ad0774746",
+      "olean": "4b1f6e6d99c067d02a679a95cb141d71c72d64e19de661c410f1d88066beae48",
+      "receipt": "dfa453047ebab31c528188cb3db8c35edc450de3bfb6ebb7a0ab0e295b8312a1",
+      "declarations": [
+        "SparseHalfSuite.DensityWindow.Box5.identity",
+        "SparseHalfSuite.DensityWindow.Box5.positive"
+      ]
+    },
+    "Main_DensityBernsteinBox6": {
+      "source": "e5926879cfbaee66d319d5e5a404f2d41b67dcb4bb3f3a8c96cd88a1220e7389",
+      "olean": "69d723a693373de29b86b2c55d4e7753c37ea3fe1ecfb4614d27b35cda346eff",
+      "receipt": "86e098454a90b0f36cd64ad0b7ac11f3bb60c915ce7864d5d17ffc33b8fcd3ef",
+      "declarations": [
+        "SparseHalfSuite.DensityWindow.Box6.identity",
+        "SparseHalfSuite.DensityWindow.Box6.positive"
+      ]
+    },
+    "Main_DensityBernsteinBox7": {
+      "source": "965214cc95e31698e5d94fda8caf1d721ea1aa50152f06643b0a5532f4dac2df",
+      "olean": "410ab30e7d54d006996f148e37aebf2c872d858ec4e674d387199bf682696c93",
+      "receipt": "33c38ad2dab5825828f5a3ce06fbebd1149c076bfe7aa416ff39dd13da65d359",
+      "declarations": [
+        "SparseHalfSuite.DensityWindow.Box7.identity",
+        "SparseHalfSuite.DensityWindow.Box7.positive"
+      ]
+    },
+    "Main_DensityBernsteinNumerators": {
+      "source": "be6ddb54b887c55ce1a4df38cb09439e8b001182cadc91adaa6b3f8db76ca834",
+      "olean": "454c5f61700e9d81b74dc0367ad3702ee8dde9069c59b428edb9944fa6312d15",
+      "receipt": "a4f62d45c71de6f658927ff814e5e3c7ed2851089067f26a7d8be867f7245c34",
+      "declarations": [
+        "SparseHalfSuite.DensityWindow.signs_at_trace",
+        "SparseHalfSuite.DensityWindow.low_trace_interval",
+        "SparseHalfSuite.DensityWindow.central_guard",
+        "SparseHalfSuite.DensityWindow.corrected_obstruction"
+      ]
+    },
+    "Main_DensityBernsteinWindows": {
+      "source": "8685041e677c22a0fd308825671bf1d2c46d815da19e31fe033fcc1b627b954b",
+      "olean": "6c32d5b9c4123c2aff8f75b4cb9054ce154440c069eb730b8f672495b8875f5a",
+      "receipt": "71c17c94ef148fadab0aa5330b3765348994d2891511c34ba93279c8a5d54dc7",
+      "declarations": [
+        "SparseHalfSuite.DensityWindow.diluted_rectangles",
+        "SparseHalfSuite.DensityWindow.explicit_rectangles"
+      ]
+    },
+    "Main_DensityFusionAverage": {
+      "source": "fe582331c7494c8e3bd76e16f4fa4ccc14fc4f9a55865f30fa739094748d9d83",
+      "olean": "7858cf390abd53119716caec325570d7caabdd921d8943ab9f555235739af860",
+      "receipt": "8ce738a1fe004e87dbdd563a7d0fe208c20fe07b93302932182c7fe28ff1f2a9",
+      "declarations": [
+        "SparseHalfSuite.CubicLaw.sum_partner_price",
+        "SparseHalfSuite.CubicLaw.exists_partner_price"
+      ]
+    },
+    "Main_DensityFusionCut": {
+      "source": "deb716001c7f1aff0c3e17c3bebd9d429c4a1b7c90450a1c0af90901b53fa1ca",
+      "olean": "c3011aab913966c361f33c094d88a8a975b5d0473dccdf20959e9b63627e32e1",
+      "receipt": "803ab849507b25e7b787830040ae169c3363bd9251a08e397693ad3facae2e75",
+      "declarations": [
+        "SparseHalfSuite.DensityWindow.low_density_from_shore",
+        "SparseHalfSuite.DensityWindow.low_density_shore",
+        "SparseHalfSuite.DensityWindow.low_density_half"
+      ]
+    },
+    "Main_DensityFusionCutDilution": {
+      "source": "d9d4bd31e4785b93598ba1bb9c6a62085e6253a2f2f0e5b6cdc655db288a066c",
+      "olean": "fd36d89493a6c3710ade644497041eb476f07bcefd403bc727da3ed3b1b93ac2",
+      "receipt": "d4cb0b225e47dbb266516552e23825529a6e984982b3afd88ecdfb3b853684c1",
+      "declarations": [
+        "SparseHalfSuite.DensityWindow.isolated_tf",
+        "SparseHalfSuite.DensityWindow.isolated_energy",
+        "SparseHalfSuite.DensityWindow.diluted_cut"
+      ]
+    },
+    "Main_DensityFusionLimit": {
+      "source": "7ee912f40905857e11e72196766daa580ae1e570e61165f58e679827bce61eef",
+      "olean": "892dfb531cbf81184e246e16ef5072d3ca0cc6252b3882d385be672654972c17",
+      "receipt": "43fa1547f6870b6d9c48ee0a6ae950c868926b227ffdcd66e3c1fbef4137bc6a",
+      "declarations": [
+        "SparseHalfSuite.CubicLaw.packing_refinements",
+        "SparseHalfSuite.CubicLaw.two_fifths_partition",
+        "SparseHalfSuite.CubicLaw.twelfth_parts"
+      ]
+    },
+    "Main_DensityFusionMerge": {
+      "source": "4abb0c9a5f07d3f54008c1164cb149207f1b46a1851f5768b5be2b8b8f080246",
+      "olean": "38009fb22002206d8cff05b54eda8059f9e5bc0f8b7da5037b5da3903ff240a5",
+      "receipt": "22f121a581b2cd2f93e0dc88aeeb85dabd9a4942a03e1280958d43648e9f6afe",
+      "declarations": [
+        "SparseHalfSuite.CubicLaw.merge_packing"
+      ]
+    },
+    "Main_DensityFusionPack": {
+      "source": "bd37f30c319b3f11159646f0360653e4cd9ed1a293dc0bb14c4dfb5e2594352b",
+      "olean": "ad384df5741c24fe8b75efe50db8c4038b8468bffd157a11280df67a1f6dfb8e",
+      "receipt": "0acd4508853533be02af6dc7e8323f946ff8ca256df9cd3936c5ade45c77bed0",
+      "declarations": [
+        "SparseHalfSuite.CubicLaw.flipPair_free",
+        "SparseHalfSuite.CubicLaw.energy_pairs",
+        "SparseHalfSuite.CubicLaw.merge_prices"
+      ]
+    },
+    "Main_DensityFusionPeel": {
+      "source": "500e64b1e3d32e3939811cc97d67da4a5a225de004bfb88dad2de58dbfd3847c",
+      "olean": "02a856ede0492be792880ac6038c99d2d8c9dd497e2953563e0ef099ce4f6d51",
+      "receipt": "10b12082a7f1bdcc3f03bcee95d9745710d1af82bf4e7d55f73101568a395c5f",
+      "declarations": [
+        "SparseHalfSuite.CubicLaw.insert_empty_piece",
+        "SparseHalfSuite.CubicLaw.peel_to_degree",
+        "SparseHalfSuite.CubicLaw.initial_packing"
+      ]
+    },
+    "Main_DensityMatching": {
+      "source": "fa2ea5044b8ca78652f56110d8223fa2458c836204927184ca68b9c9a30959a6",
+      "olean": "14f6a0104ed328336309f709066177ea8440449bda2db7c27c60c8ea9706c419",
+      "receipt": "5a742926a4250907dd3bb4523a79449b1448773427511e4ba43855b0b369293f",
+      "declarations": [
+        "SparseHalfSuite.CubicLaw.relabelPartner_ne",
+        "SparseHalfSuite.CubicLaw.equal_partner_fibres",
+        "SparseHalfSuite.CubicLaw.swap_partner"
+      ],
+      "private_declaration_types": {
+        "SparseHalfSuite.CubicLaw.swap_partner": "private theorem swap_partner (τ σ : Equiv.Perm S) {i j k : S} (ij : i ≠ j) (ik : i ≠ k) : relabelPartner τ (σ.trans (Equiv.swap j k)) i = Equiv.swap j k (relabelPartner τ σ i)"
+      }
+    },
+    "Main_DensityPartitionLimit": {
+      "source": "445a9ef954c242177e49c3a613b1bbd0c7114b0785798da24a97d6ca1ff68670",
+      "olean": "fde7453ea2f2affea5dd351b5d54f30d27a9acd9c3d932f12bad8f3d6ebd53ef",
+      "receipt": "9aa5abc82bba5f80168475433d2d1d4ce7aef9e81ea914589ae16c1723f4525c",
+      "declarations": [
+        "SparseHalfSuite.CubicLaw.parts_limit_with_budgets"
+      ]
+    },
+    "Main_DensityUniformPartner": {
+      "source": "213ece4872f4188177c1cc99342ad710c3905fad3069e2b7443b61d7f609b667",
+      "olean": "69a99ec8933281c90a22379eed106f3b72b4268fe85a9a23254e386a1e00635f",
+      "receipt": "61c473c10395db893301d14ef597fd2bb8ee291d6c5325bbaf7a6d2bf6e1b631",
+      "declarations": [
+        "SparseHalfSuite.CubicLaw.uniform_partner_count",
+        "SparseHalfSuite.CubicLaw.merge_cost_bound"
+      ]
+    },
+    "Main_DensityPurchasesCovariance": {
+      "source": "cc380d837e2431bc87a8276bcc103f265626602e7bdc0291307831c9073acade",
+      "olean": "9c42c279e49dcc8691a275e0580c568e6e0264982376d6516b2522d9fe30674e",
+      "receipt": "9dbd6cf0c1188646852d6c24fccf2b2d32c61a7cbf02c7dc0f301aca99585097",
+      "declarations": [
+        "SparseHalfSuite.DensityWindow.centered_pair",
+        "SparseHalfSuite.DensityWindow.mean_cost"
+      ]
+    },
+    "Main_DensityPurchasesEliminate": {
+      "source": "f7d48e9c906ffa708ec6502ad80b9deb76b6a65032f4eaec2365ec2081d86c5c",
+      "olean": "cc270ae88648e6d11158ec8a2093f6fbbb62e122c1acfdedf082df47326c1d62",
+      "receipt": "9dfe277dff1cd11cb18d1ef007dd2ada4b05b03deadb9b0e19d21157a07741b0",
+      "declarations": [
+        "SparseHalfSuite.DensityWindow.eliminate",
+        "SparseHalfSuite.DensityWindow.residual_lower"
+      ]
+    },
+    "Main_DensityPurchasesEnergy": {
+      "source": "15512a95a5feb7e7b7a02f09d8c9c000d29f911dc68996b461621ed255bb022e",
+      "olean": "c334f63df7e03af903f5dfe1dfc882dad761889e111ee95abaf49c62bbb2fdb6",
+      "receipt": "e2d59e5087b15a79b9d8b8dca9f1a9d568fd0c202c78ab07c89b8386a8942704",
+      "declarations": [
+        "SparseHalfSuite.DensityWindow.form_blend",
+        "SparseHalfSuite.DensityWindow.energy_blend",
+        "SparseHalfSuite.DensityWindow.energy_of_sum"
+      ]
+    },
+    "Main_DensityPurchasesJoin": {
+      "source": "e50bc168923a423dad8c6fac815389b039138b1cba3bfab25de1125681a3d330",
+      "olean": "d7923dd440272f2cb83eeba061a0f1e8f6b2ee7ad644223f742efedcc71fcadd",
+      "receipt": "bcf33689882d3c59e6d2580b042c0420f221aa1360219fb1d6df3f6a5dc127ec",
+      "declarations": [
+        "SparseHalfSuite.DensityWindow.fixed_quota"
+      ]
+    },
+    "Main_DensityPurchasesOccupancy": {
+      "source": "d8747469fd65192df116b67d7f787fdbadce2122bf47c53d34708b6fcfb66be6",
+      "olean": "80bd5ec8b244e6929e8af9166311ee98d3babe5b0a354280320dbd5c66ebc5ca",
+      "receipt": "e339825ab4aa0cfa1fb38746cee217e96444b7dcba8b139db604d0948d744369",
+      "declarations": [
+        "SparseHalfSuite.DensityWindow.quota_digits",
+        "SparseHalfSuite.DensityWindow.occupancy",
+        "SparseHalfSuite.DensityWindow.variance_bound"
+      ]
+    },
+    "Main_DensityPurchasesPermutation": {
+      "source": "16b65ba0cb024fbc4bc5085bca94aa4f297f63a09db2d37bcc92f99eaa3c0569",
+      "olean": "66c44fb27a497662758ba827470f42386aa67fffc8c81d486120e50e15e6dc4b",
+      "receipt": "b8072a7c7fbb353af488b007e5db1f45f9871ec1d0adcbc54c95bb51726f32f0",
+      "declarations": [
+        "SparseHalfSuite.DensityWindow.mean_const",
+        "SparseHalfSuite.DensityWindow.mean_sum",
+        "SparseHalfSuite.DensityWindow.mean_mul",
+        "SparseHalfSuite.DensityWindow.mean_sub",
+        "SparseHalfSuite.DensityWindow.perm_mean",
+        "SparseHalfSuite.DensityWindow.inclusion_mean",
+        "SparseHalfSuite.DensityWindow.inclusion_pair"
+      ]
+    },
+    "Main_DensityPurchasesPhysical": {
+      "source": "b38a1e485b7914a8108218d5b578f1c4f9719bca886762cab13e044d7877e4cd",
+      "olean": "30e89070f4b934c7073c9d76b86491cbeb16ee1161b182e4c34479ebf5f2e44d",
+      "receipt": "2b8fb8343c9a048e0ac2587ba3e4d958aa480801d6ecc48de180339015d75d88",
+      "declarations": [
+        "SparseHalfSuite.DensityWindow.scale_form_right",
+        "SparseHalfSuite.DensityWindow.independent_fill",
+        "SparseHalfSuite.DensityWindow.residual_invoices"
+      ]
+    },
+    "Main_DensityPurchasesQuota": {
+      "source": "ac6fe2e2dce3d8d90dd1ba020385cb44106a0cf53d90987f7a4b48df564e0159",
+      "olean": "6de0dd855b94990349a3cfe97533cdcc29c379f639fc077e9984f3a77bc28727",
+      "receipt": "4b98c807e9014a99d207c5d96080f5a9d8be0b3e6c5188826ca1d4b408e0d93a",
+      "declarations": [
+        "SparseHalfSuite.DensityWindow.order_law",
+        "SparseHalfSuite.DensityWindow.order_expect",
+        "SparseHalfSuite.DensityWindow.residual_quota"
+      ]
+    },
+    "Main_DensityPurchasesTrace": {
+      "source": "6f3ac8a53da8cd7469a9ac377e8664665c2a21957763389a68ce41ef73e2e804",
+      "olean": "8928025b6aeaf930c08b7825da5939a48620f00f2b75a62f1587ab56732cef8b",
+      "receipt": "43b028004f228a19a42321f1641a92a60274d28d64ba1d9a39da30888d148727",
+      "declarations": [
+        "SparseHalfSuite.DensityWindow.select_trace",
+        "SparseHalfSuite.DensityWindow.residual_law"
+      ]
+    },
+    "Main_DensityPurchasesWindow": {
+      "source": "b055b75a2181c086ede23e77d11b4c5e565645a4253ab676f9067c6db3e49985",
+      "olean": "76721d79e76fd3b78097c75f99f5187a04917040468fdbc183823354ea2a753a",
+      "receipt": "91221077427fe37a44f216e5c710e7f69ec5bd6c4c18e1998ea2517a264bca0b",
+      "declarations": [
+        "SparseHalfSuite.DensityWindow.smaller_cut",
+        "SparseHalfSuite.DensityWindow.screen_from_cut"
+      ]
+    },
+    "Main_DensityPurchasesWindowScalar": {
+      "source": "9caa8ceb1ec64aa292bad21ddff2ca96611320c0abb133de55331aa62593323f",
+      "olean": "531ae121aa49249e56d25d84a85fd5865d10ef53e59287627ceba867bda3d27e",
+      "receipt": "9ec6afb24456f68ea4b276f62ac72600e2f42546ad0357e71b53c181a919be37",
+      "declarations": [
+        "SparseHalfSuite.DensityWindow.band_bounds",
+        "SparseHalfSuite.DensityWindow.scalar_screen"
+      ]
+    },
+    "Main_DensityWindowComplete": {
+      "source": "872715b2df8e07a7b487b8901314c668dececbb2f37e56ef1e2d23a1443ad7c2",
+      "olean": "2a4cab54e655273759eb1dd40cdccb517932afd4b139951e5bf1bdef161457af",
+      "receipt": "f08f75c25c4ef769d05819d99ab5958795a59abef1fd76eeeed9347c919cd7cd",
+      "declarations": [
+        "SparseHalfSuite.DensityWindow.density_thirteen_fiftieths",
+        "SparseHalfSuite.DensityWindow.density_seven_twenty_fifths"
+      ]
+    }
+  },
+  "types": {
+    "SparseHalfSuite.DensityWindow.affine_coordinate": "theorem affine_coordinate {lo hi x : ℝ} (width : lo<hi) (l : lo≤x) (r : x≤hi) : ∃ t : ℝ, 0≤t ∧ t≤1 ∧ x=lo+(hi-lo)*t",
+    "SparseHalfSuite.DensityWindow.Box0.identity": "theorem identity (u v : ℝ) : A0 ((17/50)+((3/100))*u) ((1243/10000)+((57/10000))*v) (cap true ((1243/10000)+((57/10000))*v)) = (1/100000)+excess u v",
+    "SparseHalfSuite.DensityWindow.Box0.positive": "theorem positive {x p : ℝ} (xl : (17/50)≤x) (xh : x≤(37/100)) (pl : (1243/10000)≤p) (ph : p≤(13/100)) : 0 < A0 x p (cap true p)",
+    "SparseHalfSuite.DensityWindow.Box1.identity": "theorem identity (u v : ℝ) : A1 ((37/100)+((11/500))*u) ((1243/10000)+((57/10000))*v) (cap true ((1243/10000)+((57/10000))*v)) = (3/10000000)+excess u v",
+    "SparseHalfSuite.DensityWindow.Box1.positive": "theorem positive {x p : ℝ} (xl : (37/100)≤x) (xh : x≤(49/125)) (pl : (1243/10000)≤p) (ph : p≤(13/100)) : 0 < A1 x p (cap true p)",
+    "SparseHalfSuite.DensityWindow.Box2.identity": "theorem identity (u v : ℝ) : A1 ((49/125)+((9/1000))*u) ((1243/10000)+((57/10000))*v) (cap true ((1243/10000)+((57/10000))*v)) = (1/10000000)+excess u v",
+    "SparseHalfSuite.DensityWindow.Box2.positive": "theorem positive {x p : ℝ} (xl : (49/125)≤x) (xh : x≤(401/1000)) (pl : (1243/10000)≤p) (ph : p≤(13/100)) : 0 < A1 x p (cap true p)",
+    "SparseHalfSuite.DensityWindow.Box3.identity": "theorem identity (u v : ℝ) : A1 ((401/1000)+((19/1000))*u) ((1243/10000)+((57/10000))*v) (cap true ((1243/10000)+((57/10000))*v)) = (1/10000000)+excess u v",
+    "SparseHalfSuite.DensityWindow.Box3.positive": "theorem positive {x p : ℝ} (xl : (401/1000)≤x) (xh : x≤(21/50)) (pl : (1243/10000)≤p) (ph : p≤(13/100)) : 0 < A1 x p (cap true p)",
+    "SparseHalfSuite.DensityWindow.Box4.identity": "theorem identity (u v : ℝ) : A0 ((21/50)+((2/25))*u) ((1243/10000)+((57/10000))*v) (cap true ((1243/10000)+((57/10000))*v)) = (3/500000)+excess u v",
+    "SparseHalfSuite.DensityWindow.Box4.positive": "theorem positive {x p : ℝ} (xl : (21/50)≤x) (xh : x≤(1/2)) (pl : (1243/10000)≤p) (ph : p≤(13/100)) : 0 < A0 x p (cap true p)",
+    "SparseHalfSuite.DensityWindow.Box5.identity": "theorem identity (u v : ℝ) : A0 ((17/50)+((1/25))*u) ((13/100)+((1/100))*v) (cap false ((13/100)+((1/100))*v)) = (207/62500000)+excess u v",
+    "SparseHalfSuite.DensityWindow.Box5.positive": "theorem positive {x p : ℝ} (xl : (17/50)≤x) (xh : x≤(19/50)) (pl : (13/100)≤p) (ph : p≤(7/50)) : 0 < A0 x p (cap false p)",
+    "SparseHalfSuite.DensityWindow.Box6.identity": "theorem identity (u v : ℝ) : A0 ((19/50)+((1/100))*u) ((13/100)+((1/100))*v) (cap false ((13/100)+((1/100))*v)) = (281/750000000)+excess u v",
+    "SparseHalfSuite.DensityWindow.Box6.positive": "theorem positive {x p : ℝ} (xl : (19/50)≤x) (xh : x≤(39/100)) (pl : (13/100)≤p) (ph : p≤(7/50)) : 0 < A0 x p (cap false p)",
+    "SparseHalfSuite.DensityWindow.Box7.identity": "theorem identity (u v : ℝ) : A0 ((39/100)+((11/100))*u) ((13/100)+((1/100))*v) (cap false ((13/100)+((1/100))*v)) = (237/500000000)+excess u v",
+    "SparseHalfSuite.DensityWindow.Box7.positive": "theorem positive {x p : ℝ} (xl : (39/100)≤x) (xh : x≤(1/2)) (pl : (13/100)≤p) (ph : p≤(7/50)) : 0 < A0 x p (cap false p)",
+    "SparseHalfSuite.DensityWindow.signs_at_trace": "theorem signs_at_trace {x p i a h y s n : ℝ} (_xp : 0<x) (hp : 0<h) (sp : 0<s) (trace : x*a=p-i) (hm : h=1/2-x) (ym : y=1-x) (sm : s=1/2-a) (nm : n=y-a) : let G:=y+h+h^2/s let B0:=i/2+h*p let F:=2*T*G-B0 let J0:=2*(1-a/h)*(B0-T*G)+a*T/h A0 x p i=x*s*F ∧ A1 x p i=264*x^3*h*(x*s)^2*(F+(2/11)*(h-n^2/(48*s))*(J0-n^2/30))",
+    "SparseHalfSuite.DensityWindow.low_trace_interval": "theorem low_trace_interval {x a h s : ℝ} (_xp : 0<x) (ap : 0<a) (sp : 0<s) (xl : x≤17/50) (ma : 843/10000≤x*a) (hm : h=1/2-x) (sm : s=1/2-a) : 52/1243<2*T*((1-x)+h+h^2/s)",
+    "SparseHalfSuite.DensityWindow.central_guard": "theorem central_guard {x p a h s n : ℝ} (_xp : 0<x) (ap : 0<a) (np : 0<n) (xl : 37/100≤x) (xh : x≤21/50) (ph : p≤13/100) (trace : x*a=p-cap true p) (hm : h=1/2-x) (sm : s=1/2-a) (nm : n=1-x-a) : 0<h-n^2/(48*s)",
+    "SparseHalfSuite.DensityWindow.corrected_obstruction": "theorem corrected_obstruction {n h s J J0 d v F : ℝ} (np : 0<n) (sp : 0<s) (res : n=s+h) (g : 0<h-n^2/(48*s)) (vmin : h/n*(1-h/n)-1/48≤v) (lowJ : J0≤J) (saving : (v/11)*(J-n^2/30)≤d) (d0 : 0≤d) (base : F+2*n^2*d/s≤0) : F+(2/11)*(h-n^2/(48*s))*(J0-n^2/30)≤0",
+    "SparseHalfSuite.DensityWindow.diluted_rectangles": "theorem diluted_rectangles {x p : ℝ} (xl : 17/50≤x) (xh : x≤1/2) (pl : 1243/10000≤p) (ph : p≤13/100) : 0<A0 x p (cap true p) ∨ (37/100≤x ∧ x≤21/50 ∧ 0<A1 x p (cap true p))",
+    "SparseHalfSuite.DensityWindow.explicit_rectangles": "theorem explicit_rectangles {x p : ℝ} (xl : 17/50≤x) (xh : x≤1/2) (pl : 13/100≤p) (ph : p≤7/50) : 0<A0 x p (cap false p)",
+    "SparseHalfSuite.CubicLaw.sum_partner_price": "theorem sum_partner_price {S : Type} [Fintype S] [DecidableEq S] (τ : Equiv.Perm S) (free : ∀ a,τ a ≠ a) (i : S) (F : S→ℝ) : ((Fintype.card S-1 : ℕ):ℝ)*(∑ σ : Equiv.Perm S,F (relabelPartner τ σ i)) = (Fintype.card (Equiv.Perm S):ℝ)*((∑ u,F u)-F i)",
+    "SparseHalfSuite.CubicLaw.exists_partner_price": "theorem exists_partner_price {S : Type} [Fintype S] [DecidableEq S] (τ : Equiv.Perm S) (free : ∀ a,τ a≠a) (F : S→S→ℝ) (size : 1<Fintype.card S) : ∃ σ : Equiv.Perm S, (∑ i,F i (relabelPartner τ σ i)) ≤ ((∑ i,∑ j,F i j)-(∑ i,F i i))/(Fintype.card S-1:ℕ)",
+    "SparseHalfSuite.DensityWindow.low_density_from_shore": "theorem low_density_from_shore (A : M I) (tf : R4Sphere.TF A) {w : V I} (hw : capacities w) (S : Finset I) (cheap : insideCost A w S≤1/25) (density : energy A w≤1243/10000) : beta A w<T",
+    "SparseHalfSuite.DensityWindow.low_density_shore": "theorem low_density_shore (A : M I) (tf : R4Sphere.TF A) {w : V I} (hw : capacities w) (low : DensityCut (Set.Iio (2486/10000)) (1/25)) (density : energy A w≤1243/10000) : ∃ S : Finset I,insideCost A w S≤1/25",
+    "SparseHalfSuite.DensityWindow.low_density_half": "theorem low_density_half (A : M I) (tf : R4Sphere.TF A) {w : V I} (hw : capacities w) (low : DensityCut (Set.Iio (2486/10000)) (1/25)) (density : energy A w≤1243/10000) : beta A w<T",
+    "SparseHalfSuite.DensityWindow.isolated_tf": "theorem isolated_tf (A : M I) (tf : R4Sphere.TF A) : R4Sphere.TF (isolatedExtension A)",
+    "SparseHalfSuite.DensityWindow.isolated_energy": "theorem isolated_energy (A : M I) (f : V (Unit⊕I)) : energy (isolatedExtension A) f=energy A (fun i=>f (.inr i))",
+    "SparseHalfSuite.DensityWindow.diluted_cut": "theorem diluted_cut (A : M I) (tf : R4Sphere.TF A) {w : V I} (hw : capacities w) (low : DensityCut (Set.Iio (2486/10000)) (1/25)) (density : 1243/10000≤energy A w) : ∃ S : Finset I,insideCost A w S≤cap true (energy A w)",
+    "SparseHalfSuite.CubicLaw.packing_refinements": "theorem packing_refinements (A : M I) (tf : R4Sphere.TF A) (n k : ℕ) (kp : 0<k) (a : V I) {t : ℝ} (tp : 0<t) (nn : ∀ i,0≤a i) (mass : (∑ i,a i)=k*t) : Packing A a k t (fusionCoefficient n*t^2)",
+    "SparseHalfSuite.CubicLaw.two_fifths_partition": "theorem two_fifths_partition (A : M I) (tf : R4Sphere.TF A) (a : V I) (law : capacities a) (k : ℕ) (kp : 0<k) : Parts A a k ((2/5)/(k:ℝ)^2)",
+    "SparseHalfSuite.CubicLaw.twelfth_parts": "theorem twelfth_parts (A : M I) (tf : R4Sphere.TF A) (a : V I) (law : capacities a) : Parts A a 12 (1/360)",
+    "SparseHalfSuite.CubicLaw.merge_packing": "theorem merge_packing {I : Type} [Fintype I] (A : M I) (sym : symm A) (a : V I) {k : ℕ} (size : 2≤k) {t c : ℝ} (hc : c≤1/2) (budget : energy A a≤k*t^2/2) (small : Packing A a (2*k) (t/2) (c*(t/2)^2)) : Packing A a k t ((1/3+c/6)*t^2)",
+    "SparseHalfSuite.CubicLaw.flipPair_free": "theorem flipPair_free (k : ℕ) (s : Fin k×Bool) : flipPair k s≠s",
+    "SparseHalfSuite.CubicLaw.energy_pairs": "theorem energy_pairs (A : M I) (sym : symm A) {S : Type} [Fintype S] (g : S→V I) (a : V I) (total : ∀ i,(∑ s,g s i)=a i) : (∑ s,∑ u,form A (g s) (g u))=2*energy A a",
+    "SparseHalfSuite.CubicLaw.merge_prices": "theorem merge_prices (A : M I) (sym : symm A) {k : ℕ} (g : Fin k×Bool→V I) (σ : Equiv.Perm (Fin k×Bool)) : 2*(∑ s : Fin k,energy A (fun i=>g (σ (s,false)) i+g (σ (s,true)) i)) = 2*(∑ s,energy A (g s))+ ∑ u,form A (g u) (g (relabelPartner (flipPair k) σ u))",
+    "SparseHalfSuite.CubicLaw.insert_empty_piece": "theorem insert_empty_piece (A : M I) (a b : V I) {k : ℕ} {t C : ℝ} (b0 : ∀ i,0≤b i) (bm : (∑ i,b i)=t) (zero : energy A b=0) (part : Packing A (fun i=>a i-b i) k t C) : Packing A a (k+1) t C",
+    "SparseHalfSuite.CubicLaw.peel_to_degree": "theorem peel_to_degree (A : M I) (tf : R4Sphere.TF A) {t c : ℝ} (tp : 0<t) (base : 1/4≤c) (stop : ∀ (k : ℕ),2≤k → ∀ a : V I,(∀ i,0≤a i) → (∑ i,a i)=k*t → energy A a≤k*t^2/2 → Packing A a k t (c*t^2)) (k : ℕ) (kp : 0<k) (a : V I) (nn : ∀ i,0≤a i) (mass : (∑ i,a i)=k*t) : Packing A a k t (c*t^2)",
+    "SparseHalfSuite.CubicLaw.initial_packing": "theorem initial_packing (A : M I) (tf : R4Sphere.TF A) (k : ℕ) (kp : 0<k) (a : V I) {t : ℝ} (tp : 0<t) (nn : ∀ i,0≤a i) (mass : (∑ i,a i)=k*t) : Packing A a k t ((1/2)*t^2)",
+    "SparseHalfSuite.CubicLaw.relabelPartner_ne": "theorem relabelPartner_ne (τ σ : Equiv.Perm S) (free : ∀ a, τ a ≠ a) (i : S) : relabelPartner τ σ i ≠ i",
+    "SparseHalfSuite.CubicLaw.equal_partner_fibres": "theorem equal_partner_fibres (τ : Equiv.Perm S) (i j k : S) (ij : i ≠ j) (ik : i ≠ k) : Fintype.card {σ : Equiv.Perm S // relabelPartner τ σ i = j} = Fintype.card {σ : Equiv.Perm S // relabelPartner τ σ i = k}",
+    "SparseHalfSuite.CubicLaw.parts_limit_with_budgets": "theorem parts_limit_with_budgets (A : M I) (w : V I) (v : ℕ→V I) (cap : ∀ n,capacities (v n)) (limit : Tendsto v atTop (𝓝 w)) {k : ℕ} {C : ℝ} (d : ℕ → ℝ) (cost_limit : Tendsto d atTop (𝓝 C)) (h : ∀ n,Parts A (v n) k (d n)) : Parts A w k C",
+    "SparseHalfSuite.CubicLaw.uniform_partner_count": "theorem uniform_partner_count {S : Type} [Fintype S] [DecidableEq S] (τ : Equiv.Perm S) (free : ∀ a, τ a ≠ a) (i j : S) (ij : i ≠ j) : (Fintype.card S - 1) * Fintype.card {σ : Equiv.Perm S // relabelPartner τ σ i = j} = Fintype.card (Equiv.Perm S)",
+    "SparseHalfSuite.CubicLaw.merge_cost_bound": "theorem merge_cost_bound {m t c w j : ℝ} (hm : 2 ≤ m) (hc : c ≤ 1 / 2) (hw : w ≤ c * (t / 2)^2) (hj : j ≤ m * t^2 / 2) : w + (j-w)/(2*m-1) ≤ (1/3 + c/6)*t^2",
+    "SparseHalfSuite.DensityWindow.centered_pair": "theorem centered_pair (z : Label→ℝ) {p v : ℝ} (mass : (∑ i,z i)=12*p) (diag : (∑ i,z i^2)/12=p^2+v) (i j : Label) : mean (fun σ=>z (σ i)*z (σ j))=(p^2-v/11)+(if i=j then 12*v/11 else 0)",
+    "SparseHalfSuite.DensityWindow.mean_cost": "theorem mean_cost (A : M I) (sy : symm A) (g : Label→V I) (z : Label→ℝ) {p v : ℝ} (mass : (∑ i,z i)=12*p) (diag : (∑ i,z i^2)/12=p^2+v) : mean (fun σ=>SparseHalfSuite.energy A (blend (fun j=>z (σ j)) g))= (p^2-v/11)*SparseHalfSuite.energy A (fun i=>∑ j,g j i)+ (12*v/11)*(∑ j,SparseHalfSuite.energy A (g j))",
+    "SparseHalfSuite.DensityWindow.eliminate": "theorem eliminate {a h n s y b u j J C z d : ℝ} (hp : 0<h) (sp : 0<s) (room : h≤a) (half : a+s=1/2) (res : n=s+h) (shore : y=a+n) (p1 : b≤j-h*(j-J)/a) (p2 : b+d≤j*s/n-h*J*s/n^2) (e1 : b≤u+h*z/a) (e2 : b+d≤u+(h/n)^2*J+h*(C-z)/n) : let G := y+h+h^2/s 2*b*G+2*n^2*d/s≤j ∧ b*G+j/2+n^2*d/s≤y*(u+j)+h*C",
+    "SparseHalfSuite.DensityWindow.residual_lower": "theorem residual_lower {a h b B G j J : ℝ} (hp : 0<h) (room : h≤a) (pay : b≤j-h*(j-J)/a) (upper : j/2≤B-b*G) : 2*(1-a/h)*(B-b*G)+a*b/h≤J",
+    "SparseHalfSuite.DensityWindow.form_blend": "theorem form_blend (A : M I) (f : V I) (b : L→ℝ) (g : L→V I) : form A f (blend b g)=∑ j,b j*form A f (g j)",
+    "SparseHalfSuite.DensityWindow.energy_blend": "theorem energy_blend (A : M I) (sy : symm A) (b : L→ℝ) (g : L→V I) : SparseHalfSuite.energy A (blend b g)=∑ j,∑ k,(b j*b k)*(form A (g j) (g k)/2)",
+    "SparseHalfSuite.DensityWindow.energy_of_sum": "theorem energy_of_sum (A : M I) (sy : symm A) (g : L→V I) : SparseHalfSuite.energy A (fun i=>∑ j,g j i)=∑ j,∑ k,form A (g j) (g k)/2",
+    "SparseHalfSuite.DensityWindow.fixed_quota": "theorem fixed_quota (A : M I) (sy : symm A) {w : V I} (hw : capacities w) (z a : V I) {k t C : ℝ} (k0 : 0≤k) (z0 : ∀ i,0≤z i) (room : ∀ i,z i+k*a i≤w i) (mass : (∑ i,z i)+k*t=1/2) (quote : QuotaBound A a t C) : beta A w≤energy A z+k*t*form A z a+k^2*C",
+    "SparseHalfSuite.DensityWindow.quota_digits": "theorem quota_digits {p : ℝ} (p0 : 0≤p) (p1 : p≤1) : ∃ (m : Fin 12) (q : ℝ), 0≤q ∧ q≤1 ∧ (m.val:ℝ)+q=12*p",
+    "SparseHalfSuite.DensityWindow.occupancy": "theorem occupancy {p : ℝ} (p0 : 0≤p) (p1 : p≤1) : ∃ z : Fin 12→ℝ,(∀ i,0≤z i ∧ z i≤1) ∧ (∑ i,z i)=12*p ∧ (∑ i,z i*(1-z i))≤1/4",
+    "SparseHalfSuite.DensityWindow.variance_bound": "theorem variance_bound {z : Fin 12→ℝ} {p : ℝ} (mass : (∑ i,z i)=12*p) (loss : (∑ i,z i*(1-z i))≤1/4) : let v := (∑ i,z i^2)/12-p^2 0≤v ∧ p*(1-p)-1/48≤v",
+    "SparseHalfSuite.DensityWindow.mean_const": "theorem mean_const (c : ℝ) : mean (fun _=>c)=c",
+    "SparseHalfSuite.DensityWindow.mean_sum": "theorem mean_sum {I : Type} [Fintype I] (f : I→Orders→ℝ) : mean (fun σ=>∑ i,f i σ)=∑ i,mean (f i)",
+    "SparseHalfSuite.DensityWindow.mean_mul": "theorem mean_mul (c : ℝ) (f : Orders→ℝ) : mean (fun σ=>c*f σ)=c*mean f",
+    "SparseHalfSuite.DensityWindow.mean_sub": "theorem mean_sub (f g : Orders→ℝ) : mean (fun σ=>f σ-g σ)=mean f-mean g",
+    "SparseHalfSuite.DensityWindow.perm_mean": "theorem perm_mean (f : Orders→ℝ) (τ : Orders) : mean (fun σ=>f (σ*τ))=mean f",
+    "SparseHalfSuite.DensityWindow.inclusion_mean": "theorem inclusion_mean (f : Label→ℝ) (i : Label) : mean (fun σ=>f (σ i))=(∑ j,f j)/12",
+    "SparseHalfSuite.DensityWindow.inclusion_pair": "theorem inclusion_pair (f : Label→ℝ) (i j : Label) (ij : i≠j) : mean (fun σ=>f (σ i)*f (σ j))= (((∑ q,f q)^2)-(∑ q,(f q)^2))/(12*11)",
+    "SparseHalfSuite.DensityWindow.scale_form_right": "theorem scale_form_right (A : M I) (f g : V I) (t : ℝ) : form A f (fun i=>t*g i)=t*form A f g",
+    "SparseHalfSuite.DensityWindow.independent_fill": "theorem independent_fill (A : M I) (sy : symm A) {w : V I} (hw : capacities w) (z d : V I) (z0 : ∀ i,0≤z i) (d0 : ∀ i,0≤d i) {t : ℝ} (t0 : 0≤t) (dind : energy A d=0) (space : ∀ i,z i+t*d i≤w i) (half : (∑ i,z i)+t*(∑ i,d i)=1/2) : beta A w≤energy A z+t*form A z d",
+    "SparseHalfSuite.DensityWindow.residual_invoices": "theorem residual_invoices (A : M I) (tf : R4Sphere.TF A) {w : V I} (hw : capacities w) (X D r : V I) (x0 : ∀ i,0≤X i) (d0 : ∀ i,0≤D i) (law : capacities r) {x a n h s : ℝ} (xp : (∑ i,X i)=x) (am : (∑ i,D i)=a) (split : ∀ i,w i=X i+D i+n*r i) (ind : energy A D=0) (xh : x+h=1/2) (asum : a+s=1/2) (res : n=s+h) (hp : 0<h) (sp : 0<s) (room : h≤a) : let b:=beta A w let J:=n^2*energy A r let j:=J+n*form A D r let u:=energy A X let z:=form A X D let C:=z+n*form A X r ∃ d v : ℝ, 0≤d ∧ h/n*(1-h/n)-1/48≤v ∧ (v/11)*(J-n^2/30)≤d ∧ b≤j-h*(j-J)/a ∧ b+d≤j*s/n-h*J*s/n^2 ∧ b≤u+h*z/a ∧ b+d≤u+(h/n)^2*J+h*(C-z)/n",
+    "SparseHalfSuite.DensityWindow.order_law": "theorem order_law : capacities orderWeights",
+    "SparseHalfSuite.DensityWindow.order_expect": "theorem order_expect (f : Orders→ℝ) : average orderWeights f=mean f",
+    "SparseHalfSuite.DensityWindow.residual_quota": "theorem residual_quota (A : M I) (tf : R4Sphere.TF A) (a : V I) (law : capacities a) {p : ℝ} (p0 : 0≤p) (p1 : p≤1) : ∃ v : ℝ, 0≤v ∧ p*(1-p)-1/48≤v ∧ QuotaBound A a p (p^2*energy A a-(v/11)*max 0 (energy A a-1/30))",
+    "SparseHalfSuite.DensityWindow.select_trace": "theorem select_trace (A : M I) (tf : R4Sphere.TF A) {w : V I} (hw : capacities w) (X Y : V I) (x0 : ∀ i,0≤X i) (y0 : ∀ i,0≤Y i) (split : ∀ i,w i=X i+Y i) {x c : ℝ} (mass : (∑ i,X i)=x) (gap : 843/10000≤c) (cross : c≤form A X Y) : beta A w<T ∨ ∃ a : ℝ, 0<x ∧ x*a=c ∧ 1/2-x≤a ∧ a<1/2 ∧ ∃ D : V I, (∀ i,0≤D i ∧ D i≤Y i) ∧ (∑ i,D i)=a ∧ energy A D=0",
+    "SparseHalfSuite.DensityWindow.residual_law": "theorem residual_law {Y D : V I} {n a y : ℝ} (np : 0<n) (nonneg : ∀ i,D i≤Y i) (dm : (∑ i,D i)=a) (ym : (∑ i,Y i)=y) (rem : n=y-a) : ∃ r : V I, capacities r ∧ ∀ i,Y i=D i+n*r i",
+    "SparseHalfSuite.DensityWindow.smaller_cut": "theorem smaller_cut (A : M I) (tf : R4Sphere.TF A) {w : V I} (hw : capacities w) (S : Finset I) (mode : Bool) (domain : Band mode (energy A w)) (budget : insideCost A w S≤cap mode (energy A w)) (small : (∑ i,shore w S i)≤1/2) : beta A w<T",
+    "SparseHalfSuite.DensityWindow.screen_from_cut": "theorem screen_from_cut (A : M I) (tf : R4Sphere.TF A) {w : V I} (hw : capacities w) (S : Finset I) (mode : Bool) (density : if mode then 1243/10000≤energy A w ∧ energy A w≤13/100 else 13/100≤energy A w ∧ energy A w≤7/50) (budget : insideCost A w S≤cap mode (energy A w)) : beta A w<T",
+    "SparseHalfSuite.DensityWindow.band_bounds": "theorem band_bounds {mode : Bool} {p : ℝ} (domain : Band mode p) : 843/10000≤p-cap mode p ∧ cap mode p≤52/1243",
+    "SparseHalfSuite.DensityWindow.scalar_screen": "theorem scalar_screen {mode : Bool} {p x a h s n b J j u C z d v : ℝ} (domain : Band mode p) (xp : 0<x) (hp : 0<h) (sp : 0<s) (room : h≤a) (trace : x*a=p-cap mode p) (xh : x+h=1/2) (asum : a+s=1/2) (res : n=s+h) (mass : p=u+j+C) (budget : u+j≤cap mode p) (u0 : 0≤u) (d0 : 0≤d) (vmin : h/n*(1-h/n)-1/48≤v) (saving : (v/11)*(J-n^2/30)≤d) (p1 : b≤j-h*(j-J)/a) (p2 : b+d≤j*s/n-h*J*s/n^2) (e1 : b≤u+h*z/a) (e2 : b+d≤u+(h/n)^2*J+h*(C-z)/n) : b<T",
+    "SparseHalfSuite.DensityWindow.density_thirteen_fiftieths": "theorem density_thirteen_fiftieths (A : M I) (tf : R4Sphere.TF A) {w : V I} (hw : capacities w) (low : DensityCut (Set.Iio (2486/10000)) (1/25)) (density : 2*energy A w≤13/50) : beta A w<23/1000",
+    "SparseHalfSuite.DensityWindow.density_seven_twenty_fifths": "theorem density_seven_twenty_fifths (A : M I) (tf : R4Sphere.TF A) {w : V I} (hw : capacities w) (density : 2*energy A w≤7/25) (cut : ∃ S : Finset I,insideCost A w S≤1/25) : beta A w<23/1000"
+  },
+  "grids": [
+    {
+      "box": 0,
+      "coefficients": 12,
+      "minimum": "8474067981/772524500000000",
+      "vector_sha256": "eecffc426848a73143d9908e2d385c0ba74246a4c484af6ee5df1efce952632a",
+      "lean_source": "972cba3ce90b7c68d6ba4c7dfb3e2f9380b3a50d31c24ae85925efdfba61d03c"
+    },
+    {
+      "box": 1,
+      "coefficients": 66,
+      "minimum": "535082384432175849377522727076624239/1414899959857198238372802734375000000000000",
+      "vector_sha256": "4317559d3bdee798a746d13ef771330381590403c0f6cbf53236d8bb6f07f8ba",
+      "lean_source": "f01d6b85cc6d3e8534a52ac0019f38cc98201b09bc5edea62a990efaeb9cd991"
+    },
+    {
+      "box": 2,
+      "coefficients": 66,
+      "minimum": "29525505575194262095162556587079966374821/185453767538402687500000000000000000000000000000",
+      "vector_sha256": "441c02e53a96fd246e9bf9077fdf798f62a0590a69f2f9c1c8ec1e9d269642e0",
+      "lean_source": "5f1332307754cc4d30d7c6eacce9c83903cdeb90dfc764486bede10981a01680"
+    },
+    {
+      "box": 3,
+      "coefficients": 66,
+      "minimum": "154467203293700013995476355106995174471643/741815070153610750000000000000000000000000000000",
+      "vector_sha256": "6ed40aa98e72166ae895bca52c8b9ddc2e4ff511deda04641f2bc83790a44117",
+      "lean_source": "83173f0b2cb2e35972ee04406adc775c96090a369ce9c8d405607b4d8a01d2c8"
+    },
+    {
+      "box": 4,
+      "coefficients": 12,
+      "minimum": "84929859/12070695312500",
+      "vector_sha256": "248f7da64952c21914af90c1eea78ae72aab69f765a602f9f0a010df6d464775",
+      "lean_source": "72b550e90f00d9b7fc57413f28a450d4fba428a0833c9a442489f3d2de942a73"
+    },
+    {
+      "box": 5,
+      "coefficients": 12,
+      "minimum": "207/62500000",
+      "vector_sha256": "ee14db0525fb62d1bd6fcc205af683aafa7e48842373c5028884c0b843dd20ef",
+      "lean_source": "5c3a46605948f013fd849fd2adff8c202b55c41953f59505a9f72a8ad0774746"
+    },
+    {
+      "box": 6,
+      "coefficients": 12,
+      "minimum": "281/750000000",
+      "vector_sha256": "b94a17ecfba8aa11e411d22293ed853682b6a58baf03dd92b1de4c236e252384",
+      "lean_source": "e5926879cfbaee66d319d5e5a404f2d41b67dcb4bb3f3a8c96cd88a1220e7389"
+    },
+    {
+      "box": 7,
+      "coefficients": 12,
+      "minimum": "237/500000000",
+      "vector_sha256": "32caddddacabcc1594d5b449b6c2587d928c37079f594613557d8b9a638e7617",
+      "lean_source": "965214cc95e31698e5d94fda8caf1d721ea1aa50152f06643b0a5532f4dac2df"
+    }
+  ],
+  "coefficients_checked": 258,
+  "compiled_evaluation": false,
+  "external_inputs": {
+    "SparseHalfSuite.DensityWindow.density_thirteen_fiftieths": "Unweighted low-density cut theorem of Balogh, Clemen and Lidický.",
+    "SparseHalfSuite.DensityWindow.density_seven_twenty_fifths": "None. A cut of the specified cost is assumed on the given weighting."
+  }
+}

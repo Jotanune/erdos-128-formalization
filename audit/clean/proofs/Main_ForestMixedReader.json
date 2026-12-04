@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "a7ebd2fdf5b5879a8464b6d3e04630d010b1501e1f15746eff350fefcc3ffd7f",
+  "olean": "2bd925fd89310d2b5e93b43dd8af83fd4380997a3db09f8dbc200c63353a9db0",
+  "threads": 1,
+  "seconds": 3.25706569400063,
+  "output": "'SparseHalfSuite.Cuts.mixed_forest_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.mixed_forest_closed_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

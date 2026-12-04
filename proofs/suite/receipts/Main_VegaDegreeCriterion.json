@@ -1,0 +1,13 @@
+{
+  "module": "Main_VegaDegreeCriterion",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 2.605104099959135,
+  "source": "823b6a16cfa4a007b0d402048d95f8a6d2afe531091052189498aa748eb1d5a4",
+  "olean": "a8def4086e36d9e0369028d3d04249d926fefd7cf390a4722e912bc0f477895d",
+  "local_import_sha256": {
+    "Main_VegaDegreeTransfer": "4b5311552897997c933874cae46f9f579ce054bf3a36dff8a63a78ecd2675fd3"
+  },
+  "output": "'SparseHalfSuite.VegaDegree.minimum_degree_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

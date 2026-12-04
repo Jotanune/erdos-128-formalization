@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "149ed21c3c50d584ec6ee92e22c94089e03983ae7e34abfeb5b201ccbf890a8f",
+  "olean": "e0fd35839653d54fbed0dcbebe083d1340cff0cea0ad54ef1612bc8e4c2e717f",
+  "threads": 1,
+  "seconds": 1.8526451409998117,
+  "output": "'SparseHalfSuite.PivotCensus.admissible' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.PivotCensus.exact_pivots' depends on axioms: [propext, Lean.ofReduceBool]\n"
+}

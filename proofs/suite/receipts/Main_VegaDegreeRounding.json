@@ -1,0 +1,13 @@
+{
+  "module": "Main_VegaDegreeRounding",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 2.2257614000118338,
+  "source": "3ba17f85636ea9ff33c05f855272432eed852516733e9400790bc564776fcb95",
+  "olean": "d9d532a2e13de14b21d40d05b017d4f1ed167ec058f9db99b67ea3fac38312f9",
+  "local_import_sha256": {
+    "Finite_Half_Check": "2fc94112263828c893d086862f62bd3a2d5a7619778a221ba41193e6f9e44c57"
+  },
+  "output": "'SparseHalfSuite.VegaDegree.round_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

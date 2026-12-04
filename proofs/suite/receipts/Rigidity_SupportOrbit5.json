@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_SupportOrbit5",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.746632600028533,
+  "source": "4da02ed53eec72a85c484b1e894cc88946dbd463391d4037dc38a5afb777202d",
+  "olean": "31f721de5c79f49fa73be68f4fc4085a415a6e1903bffb24c3146f9f47f78100",
+  "output": "'SparseHalfSuite.ChvatalModel.Supports.Orbit5.map210' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.Orbit5.orbit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

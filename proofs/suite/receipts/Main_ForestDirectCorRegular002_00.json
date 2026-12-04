@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestDirectCorRegular002_00",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 38.82591419998789,
+  "source": "e91d9b87d4ee2c2b35897739dade02fffafda49ccb7927590d680881ea4e6579",
+  "olean": "3ef376a5fa612a578d511fa9f3761d2bc21be3a479d4b56cc91099aa971454e7",
+  "output": "'SparseHalfSuite.DirectCorRegular002_00.verified' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

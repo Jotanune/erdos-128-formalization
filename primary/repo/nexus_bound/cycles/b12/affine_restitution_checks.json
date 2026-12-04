@@ -1,0 +1,46 @@
+{
+  "analytic_channel": "independent",
+  "bounds": [
+    "3831/100000",
+    "1/25"
+  ],
+  "affine_cap": [
+    "9/1000",
+    "3/8"
+  ],
+  "exact_gains": {
+    "at_jensen_neighbor": "57/800000",
+    "against_69_1_at_jensen_neighbor": "507/800000"
+  },
+  "endpoints": [
+    {
+      "mu_proportional": "1321277/2000000000",
+      "mu_L04_left_a": "130777/2000000000",
+      "mu_L04_left_b": "61/640000",
+      "mu_L04_right": "61/640000",
+      "mu_L04_right_minimizer": "3/8",
+      "small_side_gap": "2907/1600000",
+      "equal_sides_gap": "3369/800000",
+      "left_pure_gap": "431/2400000",
+      "mu_derivative_numerator": "30787229/50000000"
+    },
+    {
+      "mu_proportional": "315123/2000000000",
+      "mu_L04_left_a": "392123/2000000000",
+      "mu_L04_left_b": "27/128000",
+      "mu_L04_right": "21/100250",
+      "mu_L04_right_minimizer": "151/401",
+      "small_side_gap": "3/2000",
+      "equal_sides_gap": "1/250",
+      "left_pure_gap": "27/128000",
+      "mu_derivative_numerator": "75131/125000"
+    }
+  ],
+  "pure_numerator_bernstein": [
+    "-16025137/200000000000",
+    "-9247721/100000000000",
+    "-21868579/200000000000",
+    "-65407/500000000"
+  ],
+  "global_mu_derivative_lower": "593443/1000000"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_RegionalClip",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.45556159998523,
+  "source": "c038f41c9e24372d2990053b1cb00ccd571e2df0519e51717b7e809139d608ff",
+  "olean": "5f3ace7018cad8705ec958a28b50e4de377013f4831e418eced26fcd9549f64e",
+  "output": "'SparseHalfSuite.OddRepair.upper_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.OddRepair.regional' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

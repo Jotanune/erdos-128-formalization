@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "2acec6b7b20797c24775a352bfb02b0ae7ffb418ccf9b4b9c16a74260dd9843c",
+  "olean": "eb9fb44e07143a632a8af5a3f16f150ada47f51659d3c109ecf1b556f4e42e75",
+  "threads": 1,
+  "seconds": 2.5990681659968686,
+  "output": "'SparseHalfSuite.ReplayBounds.eigen_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.form_combination' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.mass_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.select_mode' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

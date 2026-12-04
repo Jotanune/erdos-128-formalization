@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyTerminalVector",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.909124900004826,
+  "source": "cf437e45bdbe6a59a001b95313ee7a30565fde54b57fff05349a510b5bf20104",
+  "olean": "d0b7708005982f5fc3c750f8a3973a9f314cef607eae6fcd3fad68883bfb5d95",
+  "output": "'SparseHalfSuite.ReplayBounds.single_site_vector' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.last_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.high_read' depends on axioms: [propext]\n'SparseHalfSuite.ReplayBounds.high_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.integer_cell' depends on axioms: [propext]\n'SparseHalfSuite.ReplayBounds.terminal_vector_matches' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

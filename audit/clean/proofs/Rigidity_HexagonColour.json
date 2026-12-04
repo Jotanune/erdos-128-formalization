@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "d4ec4d5e408390633ce742d4d1fc0bc542978c3cfd7352de5cbf4d6e97fbb594",
+  "olean": "bcaaa9d7ef442795fce4474b00856777b8672128cd352abac76b94e4d661846d",
+  "threads": 1,
+  "seconds": 3.8409245270013344,
+  "output": "'SparseHalfSuite.Graphon.Hexagon.cycle_neighbours' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.catalogue' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.off_diagonal' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.zero_opposites' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

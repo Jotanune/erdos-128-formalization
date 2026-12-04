@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_SupportRestriction",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.608003300032578,
+  "source": "184c7643377d4edadbcf9330a41667a1b166b6cca0bcf05709ce47c9d007e7c8",
+  "olean": "a9005d5da4468711cdf6b78ce5e95358f7f8ea08deb2e2186a6b5113d59a8a5f",
+  "output": "'SparseHalfSuite.ChvatalModel.Supports.labelled_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.regulator_forces_degrees' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

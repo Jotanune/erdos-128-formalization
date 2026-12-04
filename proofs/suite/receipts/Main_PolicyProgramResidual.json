@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyProgramResidual",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.871062899997924,
+  "source": "a32d9a89b2bd73314004cd9ea7ddb94c2d26b20fc8633d774055877a3015f9a0",
+  "olean": "b8334cac6fb1dae338d99d8979adba4de2e95ba3af1c4561e9fb27297ba8eb2b",
+  "output": "'SparseHalfSuite.ReplayBounds.full_residual_data' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.tangent_residual_data' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.final_centre_data' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,435 @@
+{
+  "obligations": {
+    "nodes": 7,
+    "closed": 2,
+    "closure_percent": "200/7",
+    "open_frontier": [
+      "af02f958d53722adc46b0366bbf12ab6ad4238d54116aa71087601036558dd76",
+      "caa171c176c265f1d8d0c2cd5da0ba485d12bb717f79fc4bd0ab815fd7b9dc00"
+    ]
+  },
+  "root_progress": {
+    "root_connected_nodes": [
+      "3c1330ace3eb0c90dc7581b671763f3c246e42d152b536896f48d2bb365fe454",
+      "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118",
+      "af02f958d53722adc46b0366bbf12ab6ad4238d54116aa71087601036558dd76",
+      "caa171c176c265f1d8d0c2cd5da0ba485d12bb717f79fc4bd0ab815fd7b9dc00",
+      "dd31202cc95a9c0a94f6e4055418b17022dd36b9eb1264426cf23969572a8b70",
+      "f1708f024cba01047e7a037a2959721c42158e6a794c300c6b5bfc924f36424a"
+    ],
+    "root_connected_closed_count": 2,
+    "root_closure_percent": "200/7",
+    "orphan_closed_count": 0,
+    "orphan_closed_nodes": [],
+    "licensed_root_reductions": 3,
+    "root_stagnation_cycles": 0
+  },
+  "root_impact_policy": "strict-root",
+  "max_orphan_closed": 1,
+  "focus": {
+    "type": "focus",
+    "schema_version": 1,
+    "operation": "set",
+    "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+    "track": "bcl-minimum-cut-upper-root-joint-moments",
+    "depth_budget": 5,
+    "hypothesis": "Acoplar las compras y el coste del mismo corte en torno a x=411/1000, zeta=1/2, i=2/47 y L=237/500 elimina la raíz superior al bajar el umbral por debajo de 49/2000; las otras regiones conservan sus guardas racionales.",
+    "stop_if": "Primera bajada universal racional con cobertura completa auditada y unión Lean; en cinco turnos sin tal cierre pasar a la siguiente palanca sobre la raíz superior.",
+    "active": false,
+    "status": "budget_exhausted",
+    "cycles_consumed": 5,
+    "last_technical_progress": {
+      "event_ref": "journal:discovery:restricted-family:b04-lifted-conversion-at-three-twenty-fifths",
+      "type": "discovery",
+      "obligation_key": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118"
+    },
+    "event_ref": "journal:focus:0ef78e143ef0e54ceffae908e9e78979b070343a6061e7b69033795c34878f32"
+  },
+  "economics": {
+    "closed_obligations": 2,
+    "handoff_turns": 17,
+    "campaign_attempts": 5,
+    "precomputation_vetoes": 0,
+    "measured_evaluations": 0,
+    "unmetered_zoo_runs": 0,
+    "evaluations_per_closed_obligation": "0",
+    "agent_turns_per_closed_obligation": "17/2",
+    "precomputation_veto_rate": "0"
+  },
+  "handoffs": [
+    {
+      "event_ref": "journal:handoff:44f93b0114672a12ad544e3330f701476112ee3bafaf8e333973eed8dcc2ccde",
+      "role": "strategist",
+      "agent_id": "/root/strategist_b1",
+      "outcome": "proposed",
+      "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "output_ref": "journal:campaign:b01-joint-degree-budget:1:open:preflight",
+      "wall_ms": 348817,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:8a4a5effe61a52348fab30d518a7e83118e746c98713defb2584e82136acb716",
+      "role": "adversary",
+      "agent_id": "/root/adversary_b1",
+      "outcome": "survived",
+      "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "output_ref": "journal:campaign:b01-joint-degree-budget:1:open:preflight",
+      "wall_ms": 179805,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:ba2b1fcdd6ca461040e8f37dbc90ce5a487540e3ea3cd43734aa80594c321a54",
+      "role": "auditor",
+      "agent_id": "/root/auditor_b1",
+      "outcome": "approved",
+      "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "output_ref": "journal:discovery:restricted-family:b01-residual-discount-degree-chord",
+      "wall_ms": 282275,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:61944ce58029dfffaa7328aa1784b89c478797e169162fe0a0e32e752aeb96c0",
+      "role": "strategist",
+      "agent_id": "/root/strategist_b2",
+      "outcome": "proposed",
+      "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "output_ref": "journal:campaign:b02-positive-price-box:1:open:preflight",
+      "wall_ms": 443069,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:f36c601893301fdc41846a43715037459e470effff56435f321f52f194c98d68",
+      "role": "adversary",
+      "agent_id": "/root/adversary_b2",
+      "outcome": "survived",
+      "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "output_ref": "journal:campaign:b02-positive-price-box:1:open:preflight",
+      "wall_ms": 519549,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:99f4b60a10b0e464acb48a7f330736775271d1bd4a949c8d184d3f702a244877",
+      "role": "auditor",
+      "agent_id": "/root/auditor_b2",
+      "outcome": "rejected",
+      "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "output_ref": "journal:discovery:restricted-family:b02-positive-price-box",
+      "wall_ms": 432965,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:99f510f74d9c0f5ebd3a5bbada1819c4bb4b5e4ca1649fe66ad596cde77468e0",
+      "role": "strategist",
+      "agent_id": "/root/strategist_b3",
+      "outcome": "proposed",
+      "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "output_ref": "journal:campaign:b03-uniform-low-cut:1:open:preflight",
+      "wall_ms": 352296,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:6d7a8bf26d9cbe9d769c72908a2f05f1be97abf7dd74b9d01c63a0d497485a39",
+      "role": "adversary",
+      "agent_id": "/root/adversary_b3",
+      "outcome": "survived",
+      "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "output_ref": "journal:campaign:b03-uniform-low-cut:1:open:preflight",
+      "wall_ms": 360788,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:14fcea3cae62d99d0b9c84cd5651f32bb05f6747f22fdbf7f8e01a8c493f1ee6",
+      "role": "auditor",
+      "agent_id": "/root/auditor_b3",
+      "outcome": "approved",
+      "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "output_ref": "journal:discovery:restricted-family:b03-uniform-low-cut-extension",
+      "wall_ms": 440859,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:29cacb46a7a82a91bed6a1137e8e4de7be7195117ba7234f4e322ca9689a6578",
+      "role": "formalizer",
+      "agent_id": "/root/formalizer_b3",
+      "outcome": "formalized",
+      "obligation_key": "dd31202cc95a9c0a94f6e4055418b17022dd36b9eb1264426cf23969572a8b70",
+      "output_ref": "journal:proof:certify:23c9bb5fb9818c91d7a2fc6377eaba2986fca9f103b16f1c2baa0d2404201256",
+      "wall_ms": 217617,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:55654e3f08526613a273e5b4fadcbbd1ed00b39e5b37d88def13028e3ebab9b1",
+      "role": "strategist",
+      "agent_id": "/root/strategist_b4",
+      "outcome": "proposed",
+      "obligation_key": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118",
+      "output_ref": "journal:campaign:b04-high-cut-cubic-catalog:1:open:preflight",
+      "wall_ms": 506980,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:d16f6720d77afd68bbcb61bcf52fec52d5571ea8fe40c5e61e7fa0f79e1d02d9",
+      "role": "adversary",
+      "agent_id": "/root/adversary_b4",
+      "outcome": "survived",
+      "obligation_key": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118",
+      "output_ref": "journal:campaign:b04-high-cut-cubic-catalog:1:open:preflight",
+      "wall_ms": 257256,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:d8538913f759fbb1d766bbf9c89d5486903bb1f9354618fb95e328866aac5f91",
+      "role": "auditor",
+      "agent_id": "/root/auditor_b4",
+      "outcome": "approved",
+      "obligation_key": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118",
+      "output_ref": "journal:discovery:restricted-family:b04-lifted-conversion-at-three-twenty-fifths",
+      "wall_ms": 480684,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:f618b09378b8fd708114ec0f16160fa9b01bc03c3be3ed280e6a8fcadbb9162b",
+      "role": "strategist",
+      "agent_id": "/root/strategist_b5",
+      "outcome": "proposed",
+      "obligation_key": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118",
+      "output_ref": "journal:campaign:b05-high-cut-exterior-mass:1:open:preflight",
+      "wall_ms": 390498,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:62e28ae7bad9cdc15ed2dd2ffa52c305362de0a3466c6fe949ee1e3a5055c983",
+      "role": "adversary",
+      "agent_id": "/root/adversary_b5",
+      "outcome": "survived",
+      "obligation_key": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118",
+      "output_ref": "journal:campaign:b05-high-cut-exterior-mass:1:open:preflight",
+      "wall_ms": 386449,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:11b357eb23e5df7091a82a9c2347a0444e02fd018494aa1263853c71d97e5c55",
+      "role": "auditor",
+      "agent_id": "/root/auditor_b5",
+      "outcome": "approved",
+      "obligation_key": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118",
+      "output_ref": "journal:discovery:externally-conditioned:b05-shifted-pure-moment-lower-root",
+      "wall_ms": 546504,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:bb7954db2b89ae47a3f3af7549ceb9cd0125ce51aa9399cf4aa3380e8d943d3c",
+      "role": "formalizer",
+      "agent_id": "/root/formalizer_b5",
+      "outcome": "formalized",
+      "obligation_key": "3c1330ace3eb0c90dc7581b671763f3c246e42d152b536896f48d2bb365fe454",
+      "output_ref": "journal:proof:certify:bbda7dbf5b61f872b49f50056b9e0ae8a05e07294faa596436b33546bc8ce76a",
+      "wall_ms": 271435,
+      "evaluations": 0
+    }
+  ],
+  "domain": "erdos128-bound",
+  "journal_events": 66,
+  "zoo_digest": "189e157f175ed45b995c6cacfd98bc4b8216d302a923c0cf0b15f6dfd16f7726",
+  "archival": false,
+  "nogo_policy": "block-documented",
+  "diagnoses": [],
+  "closed_branches": [],
+  "active_tier_s": [
+    {
+      "branch": "b01-joint-degree-budget",
+      "campaign": {
+        "branch": "b01-joint-degree-budget",
+        "paradigm": "bcl-joint-degree-budget",
+        "scope": "universal",
+        "purpose": "reduction",
+        "version": 1,
+        "claim": "For the same cut and every reference b, G_b >= max(0, r*m_b+2*m), and E_pi G_b equals E_nu[W*(r-d)_+ + (1-W)*(d-r)_+].",
+        "parent": null,
+        "bridge": "A necessary condition for every putative excess on the upper root. Its incorporation in a continuous consumer and whole-root coverage remain open.",
+        "objects": [],
+        "fixed_base": false,
+        "new_leaves": 0,
+        "radius_only": false,
+        "phase": "open",
+        "repair_of": null,
+        "repair_note": "",
+        "pivot_from": null,
+        "domain": "erdos128-bound",
+        "family": "bcl-minimum-cut-upper-root-joint-moments",
+        "hypotheses": [
+          "finite-simple-triangle-free-graph",
+          "normalized-nonnegative-capacities",
+          "same-optimal-cut"
+        ],
+        "reopen_evidence": {},
+        "parameters": {
+          "edge_count": "unordered-once",
+          "proof": "b01-linear-incidence",
+          "source": "cycles/b01/strategy.md"
+        },
+        "addresses": {},
+        "semantic": null,
+        "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413"
+      },
+      "decision": {
+        "allowed": true,
+        "reason": "Constructive triage does not apply.",
+        "tier": 3,
+        "autopsy": [],
+        "code": "deduction_verified"
+      }
+    },
+    {
+      "branch": "b03-uniform-low-cut",
+      "campaign": {
+        "branch": "b03-uniform-low-cut",
+        "paradigm": "bcl-uniform-low-cut",
+        "scope": "universal",
+        "purpose": "reduction",
+        "version": 1,
+        "claim": "For every finite simple triangle-free graph with normalized nonnegative capacities, minimum internal cut energy i <= 411/10000 implies beta < 489/20000.",
+        "parent": null,
+        "bridge": "For BOUND_STEP_0 use witness 489/20000 and complementary low and high cut branches. The high-cut branch requires coverage at the same threshold.",
+        "objects": [],
+        "fixed_base": false,
+        "new_leaves": 0,
+        "radius_only": false,
+        "phase": "open",
+        "repair_of": null,
+        "repair_note": "",
+        "pivot_from": null,
+        "domain": "erdos128-bound",
+        "family": "bcl-minimum-cut-upper-root-joint-moments",
+        "hypotheses": [
+          "finite-simple-triangle-free-graph",
+          "normalized-nonnegative-capacities",
+          "same-optimal-cut"
+        ],
+        "reopen_evidence": {},
+        "parameters": {
+          "edge_count": "unordered-once",
+          "mass_quota": "1/2",
+          "source": "cycles/b03/strategy.md",
+          "certificate_sha256": "739463e2c99e4446819ab2b22ff2ff94aa44938fab56c001eed14b1a95c6a52e",
+          "cut_cap": "411/10000",
+          "target": "489/20000"
+        },
+        "addresses": {},
+        "semantic": null,
+        "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413"
+      },
+      "decision": {
+        "allowed": true,
+        "reason": "Constructive triage does not apply.",
+        "tier": 3,
+        "autopsy": [],
+        "code": "deduction_verified"
+      }
+    },
+    {
+      "branch": "b04-high-cut-cubic-catalog",
+      "campaign": {
+        "branch": "b04-high-cut-cubic-catalog",
+        "paradigm": "bcl-high-cut-cubic-catalog",
+        "scope": "universal",
+        "purpose": "reduction",
+        "version": 1,
+        "claim": "In the same-cut two-reference budget at T = 489/20000 on the high-cut branch, each of the 19 positive-tangency quadratic minorants in the B4 catalog admits the declared positive ordinate lift with the same slope and curvature.",
+        "parent": null,
+        "bridge": "Use the increased exact dual ceiling at 489/20000 on the unresolved high-cut boxes. Full coverage and prefix validation remain obligations.",
+        "objects": [],
+        "fixed_base": false,
+        "new_leaves": 0,
+        "radius_only": false,
+        "phase": "open",
+        "repair_of": null,
+        "repair_note": "",
+        "pivot_from": null,
+        "domain": "erdos128-bound",
+        "family": "bcl-minimum-cut-upper-root-joint-moments",
+        "hypotheses": [
+          "finite-simple-triangle-free-graph",
+          "normalized-nonnegative-capacities",
+          "same-optimal-cut"
+        ],
+        "reopen_evidence": {},
+        "parameters": {
+          "edge_count": "unordered-once",
+          "mass_quota": "1/2",
+          "target": "489/20000",
+          "strict_cut_floor": "411/10000",
+          "source": "cycles/b04/strategy.md",
+          "lifted_minorants": 19,
+          "cubic_constant": "163/500",
+          "certificate": "cycles/b04/catalog_certificate.json",
+          "certificate_sha256": "cda4a12c33cd4fe2104655a29f167bb184b10071608ce45f9b042728ff865feb"
+        },
+        "addresses": {},
+        "semantic": null,
+        "obligation_key": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118"
+      },
+      "decision": {
+        "allowed": true,
+        "reason": "Constructive triage does not apply.",
+        "tier": 3,
+        "autopsy": [],
+        "code": "deduction_verified"
+      }
+    },
+    {
+      "branch": "b05-high-cut-exterior-mass",
+      "campaign": {
+        "branch": "b05-high-cut-exterior-mass",
+        "paradigm": "bcl-exterior-mass-with-shifted-pure-moment",
+        "scope": "universal",
+        "purpose": "reduction",
+        "version": 1,
+        "claim": "For every finite simple triangle-free graph with normalized nonnegative real capacities and minimum interior cut energy i > 411/10000, if some minimum cut has smaller side of mass x <= 3/8 or x >= 23/50, then beta < 489/20000.",
+        "parent": null,
+        "bridge": "At the same target and on the same high-cut obligation, retain only 3/8 < x < 23/50. The remaining interior coverage and a licensed union are still required.",
+        "objects": [],
+        "fixed_base": false,
+        "new_leaves": 0,
+        "radius_only": false,
+        "phase": "open",
+        "repair_of": null,
+        "repair_note": "",
+        "pivot_from": null,
+        "domain": "erdos128-bound",
+        "family": "bcl-minimum-cut-upper-root-joint-moments",
+        "hypotheses": [
+          "finite-simple-triangle-free-graph",
+          "normalized-nonnegative-capacities",
+          "same-optimal-cut"
+        ],
+        "reopen_evidence": {},
+        "parameters": {
+          "edge_count": "unordered-once",
+          "mass_quota": "1/2",
+          "target": "489/20000",
+          "strict_cut_floor": "411/10000",
+          "exterior": [
+            "x <= 3/8",
+            "x >= 23/50"
+          ],
+          "source": "cycles/b05/strategy.md",
+          "certificate": "cycles/b05/exterior_certificate.json",
+          "certificate_sha256": "cf14d6c351395c926e49aa3733e36dcd8e5b6c1c43de4705a42babeb82bc0ea5"
+        },
+        "addresses": {},
+        "semantic": null,
+        "obligation_key": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118"
+      },
+      "decision": {
+        "allowed": true,
+        "reason": "Constructive triage does not apply.",
+        "tier": 3,
+        "autopsy": [],
+        "code": "deduction_verified"
+      }
+    }
+  ],
+  "discriminators": []
+}

@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredProjectionCutLaw",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.5397563999868,
+  "source": "78da0ebc48a163374f819cb518d2c8ff72bc592ceead3d11079930fb9a294e30",
+  "olean": "c02d490f8263d4334ac0585e9ee4519c43ac5f420f72837b4617d8cf57256dde",
+  "local_import_sha256": {
+    "Main_ColoredAuxiliaryGlobal": "15f205233f28100809bac3c0112801a4d0cbf620a78dee238fc94a7eb42382b3",
+    "Main_ColoredSecondaryWindow": "717de395615ca004826153ecf7b072c12127513a60d1ae4163a17ffeece87c4f"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.projection_cut_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

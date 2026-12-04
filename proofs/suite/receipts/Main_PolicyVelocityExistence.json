@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyVelocityExistence",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.904959800012875,
+  "source": "244204a04a328f41095ffdca3c51d83cc94fb4b0189f332934015767951f1764",
+  "olean": "a11f9bb9285be1c0b7acfd1ae1968bf8a00df0587e9d133bd8e3f72957f37335",
+  "output": "'SparseHalfSuite.ReplayBounds.pair_direction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.velocity_exists' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

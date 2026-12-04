@@ -1,0 +1,13 @@
+{
+  "module": "Main_RepairedShoreTable",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 27.58538740000222,
+  "source": "868ba5cfa84d7eb6efddc6cf20b243c08b465c10d02180ffdb3ac4389c192cdc",
+  "olean": "a42e5425e44bef60a2629f706eb52c4c7c1b609f7256628a0ad69829a52e0f69",
+  "local_import_sha256": {
+    "Main_RepairedShorePrices": "b7b4e7884d0c1b2d54241158c0041c289593cdb0495f4646c128317d57e7e405"
+  },
+  "output": "'SparseHalfSuite.RepairedPhysical.all_prices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.exact_shores_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.attained_table' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

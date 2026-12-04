@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_WindowClones",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.148091999988537,
+  "source": "0db583349d7becc7c23c111351fb9b4443d19b4fa218fcc44117aae68b2d180b",
+  "olean": "475910e6a5489392f3e870816cb23c6a3d58e1e296411d3a79f763a34b247d4b",
+  "output": "'SparseHalfSuite.Graphon.finite_sparse_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.push_comp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.edit_clones' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

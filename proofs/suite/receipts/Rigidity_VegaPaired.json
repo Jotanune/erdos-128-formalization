@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_VegaPaired",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.171712100040168,
+  "source": "88e9dd557f8d91dc01b8b9ed11da739ab259003c42bd24317ddb5030615de5aa",
+  "olean": "604e41918d1209037f0835643b68938b35ff4ea5f05ddba60acc35e734fe98e0",
+  "output": "'SparseHalfSuite.Graphon.Vega.sort_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Vega.paired_frame' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

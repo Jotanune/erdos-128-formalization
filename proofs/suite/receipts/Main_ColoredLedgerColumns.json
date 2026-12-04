@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredLedgerColumns",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.271346999972593,
+  "source": "e819f00c8c42272c98657ef8f7a73540654a93ade51fecce01d726cb3a04f132",
+  "olean": "5c6b2965b83cc461dbd80953b6e44aea5f5f69d69f299bc5f8c8c646cb640aa5",
+  "local_import_sha256": {
+    "Main_ColoredIntegerLedger": "399a57c618d87a245b7f06d7bfd3696295c6d985e4a9f7089304f590838cd81b"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.column_dimensions' depends on axioms: [propext, Lean.ofReduceBool]\n"
+}

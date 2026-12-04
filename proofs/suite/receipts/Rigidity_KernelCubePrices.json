@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelCubePrices",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.552697899984196,
+  "source": "543dfac353b366f34483b7b68d50204b0350dba96a822409150c8977b35fd551",
+  "olean": "a446357bee53166b1be81c33f5fe139d1aa264a16d56fea1b811240345d6ee55",
+  "output": "'SparseHalfSuite.Graphon.free_cells' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.free_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.cube_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

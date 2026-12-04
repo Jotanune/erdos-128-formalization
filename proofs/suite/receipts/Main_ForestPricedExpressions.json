@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestPricedExpressions",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.36680969997542,
+  "source": "5239e69da94e5907613d698a2706567ac33d7ef47712cc4bea9bceb728eb0328",
+  "olean": "64491072fa70bdf8149327bcc4260821f8610aa5d853a496821d440a45153773",
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.project_PackedObservations_input' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.project_packedCut' depends on axioms: [propext]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.project_packedRaw' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.project_packedIntercept' depends on axioms: [propext]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.project_packedSlope' depends on axioms: [propext]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.project_packedTail' depends on axioms: [propext]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.project_packedAffine' depends on axioms: [propext]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.project_packedHigher' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.project_packedSign' depends on axioms: [propext]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.project_PackedQuadratic_coeffs' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.project_Choice_packedEndpoint' depends on axioms: [propext]\n"
+}

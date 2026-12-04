@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "241ee3ba6d6dc9849e7b9be2fdc0085acc57c4f93270a9728056ab979df12c47",
+  "olean": "bb755c0768bee1ce1cd8117b108194c7f269ca934513dc578a7b48bdd812dc74",
+  "threads": 1,
+  "seconds": 2.6524145799994585,
+  "output": "'_private.Main_VegaDegreeDomainWithoutCore.0.SparseHalfSuite.VegaDegree.WithoutCore.integer_hull' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.VegaDegree.WithoutCore.real_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

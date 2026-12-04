@@ -1,0 +1,13 @@
+{
+  "module": "Main_CenteredCensusValue",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.229377400013618,
+  "source": "06bc629ac0792416e3d0103fba28e8436ec990f1136881c264bcfd01cb01f176",
+  "olean": "e83906683e99e5a75c82eb95eba5abe5eee5cdb37654d998827a73a91c8c5343",
+  "local_import_sha256": {
+    "Main_CensusGram": "b449884f67e581057769fe0c77fe1518bdeb61433287ac5ccadccf9c2ef98b9d"
+  },
+  "output": "'SparseHalfSuite.CenteredCensus.centered_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CenteredCensus.sphere_le_centered' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

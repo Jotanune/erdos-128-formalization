@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestArithmeticForwardJet",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.19701540004462,
+  "source": "4b1f29e8292176ca85280f83ac4870a3fa58c2d120c37a9f0bfdade0522be8b9",
+  "olean": "1c225bf4d4430a4b866f34519a769f16f5fb5c667cc2bc90faea48f591ab7b81",
+  "output": "'SparseHalfSuite.ForestArithmetic.JetSound.clip' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.Expr.forwardJet_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.Expr.checkForwardUpper_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.ForwardJetControls.cancellation_upper' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.ForwardJetControls.repeated_axis_upper' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.ForwardJetControls.nuisance_not_frozen' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.ForwardJetControls.division_zero_rejected' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.ForwardJetControls.division_negative_rejected' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.ForwardJetControls.nonsmooth_rejected' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.ForwardJetControls.zero_power_cuts_unsupported' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.ForwardJetControls.reciprocal_gradient_sign' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.ForwardJetControls.square_gradient' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

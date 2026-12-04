@@ -1,0 +1,10 @@
+{
+  "module": "Main_IntervalScan",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.774792200012598,
+  "source": "9a2c9919f1ed60f22d1d78b314b05f49faf72c1b51e75a30a4ac8fd336b6c4cf",
+  "olean": "988c99c7c3175d68f136889f873b948cac41406fb01f40f7614dda50bd9c35f9",
+  "output": "'SparseHalfSuite.ReplayBounds.fixed_rectangle' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ReplayBounds.archived_scan' depends on axioms: [propext]\n'SparseHalfSuite.ReplayBounds.scan_cons' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ReplayBounds.scan_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.one_negative_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

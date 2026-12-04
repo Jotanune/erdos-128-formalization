@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_Abelian",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.61081149999518,
+  "source": "1b7c94faf47ce564c51776e19efccdef4d2404eca1643fb83721195a86fe727b",
+  "olean": "4cbea73543da6688bc377a16f2f9976e4b0717d601b43dc6cdbcc52ed5f989bc",
+  "output": "'SparseHalfSuite.Regular.scalar_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.character_on_line' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.character_phase' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.abelian_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

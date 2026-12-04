@@ -1,0 +1,10 @@
+{
+  "module": "Main_RawCut",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 16.885316200030502,
+  "source": "92bd177079754397a6277b20012464ac0bbb404cad8deb2532c4425d627a5a07",
+  "olean": "979c3e8d39b8698e2a682a04cec1df3e3fe51c5b810d000cfa8b049ea022f79b",
+  "output": "'SparseHalfSuite.Cuts.trace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.raw_conversion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.small_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

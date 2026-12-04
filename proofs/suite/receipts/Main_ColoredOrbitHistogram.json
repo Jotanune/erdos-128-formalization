@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredOrbitHistogram",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.040607599948999,
+  "source": "0291052b6fd1271112f166ffb88f8b32f6611c204338d5bd90272a2405604981",
+  "olean": "2fe8074e82c0b59288cb826a4e49b132253936199eff459b25a26574c4b8f9b8",
+  "local_import_sha256": {
+    "Main_ColoredCollectionProgram": "51ee37237b64591604dc878b8bd592bbe48c8520bae354cca5cd1cb021f12b72"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.addColumn_size' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.modify_at' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.addColumn_at' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.histogram_at' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.collected_entries' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

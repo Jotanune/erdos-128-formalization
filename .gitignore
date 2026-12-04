@@ -1,0 +1,13 @@
+# Downloaded single-copy reproduction support and fresh build workspaces.
+*.olean
+/runtime/cache/
+/runtime/toolchain/
+/runtime/tex/
+/audit/clean/snapshots/
+/replay-work*/
+__pycache__/
+*.pyc
+/erdos128-reproduction-support.tar.gz
+/erdos128-reproduction-support.tar.gz.partial
+/verification-result.json
+

@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredSmallOrbitLaw",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.724309700017329,
+  "source": "4a27eed47509ec6da83f3310ae2c9bfddec8152e87ddd0068196ae1c1007ad2c",
+  "olean": "0d0fed4a7d4f07dc0b0463b655b6afd65067c946fbdfaca99c7c5b6232aa7f78",
+  "local_import_sha256": {
+    "Main_ColoredSmallOrbitData": "e4f98fce3f9ca7eb27ab2fe75d18b9942f30f87d4b361fec75a26e9c23a536e8",
+    "Main_ColoredHistogramLaw": "bc3ffcf51dbfbe37233aebe32c430a14efb6bda2a78b1856af790c62fb4d4b9c"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.lower_words_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.scaled_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.lower_scale_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.projection_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.projection_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.projection_field_price' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

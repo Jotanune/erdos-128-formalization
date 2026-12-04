@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_PathCut",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.469378499954473,
+  "source": "770e2dd3d8ba13c8ce665a93750b40133d80bbdbe7539d3fec08d2155199241a",
+  "olean": "f270343e32fe39341e9d0b804f54ba177eeddb2902fc5836e16dd4a3d64bc7b0",
+  "output": "'SparseHalfSuite.PentagonGluing.ten_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonGluing.ten_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonGluing.path_law' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.PentagonGluing.physical_path_cut' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

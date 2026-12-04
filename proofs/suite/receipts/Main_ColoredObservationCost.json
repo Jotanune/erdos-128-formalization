@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredObservationCost",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.720757700037211,
+  "source": "c9d6d8122e9ca012aa6b9f4e6903d5be3d1f3f72a01b6d3c092784e30fe4ab02",
+  "olean": "73b83be3c05c4c75e0acd25c1110dd44043adf3a44b2b993ef9f30ca7bab0e22",
+  "local_import_sha256": {
+    "Main_ColoredJointRegister": "618b4c62bcccd28728a60896418e76f70db316a35d36b82deaed357c183f4023",
+    "Main_ColoredCanonicalAssignment": "bd97f87beca1ee48473bb4e7f9c90353d73ed45666c849d43c2d91f48120234c"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.physical_owner_check' depends on axioms: [propext,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.packet_owner' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.observed_negative' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

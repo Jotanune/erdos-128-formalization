@@ -1,0 +1,13 @@
+{
+  "module": "Main_ForestArchiveSelected",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.67150950001087,
+  "source": "e36c7c493906e44110d63faaca34109e3575fbb2860494074d75d1c266ff2a3f",
+  "olean": "6beb95a2053abd99e65d839e13ecd72ac244d00d26daae5179ac0b6ced5da540",
+  "local_import_sha256": {
+    "Main_ForestArchiveRegistry": "f231b3a900a3f096c3c92f4e320b52bcb0e4ba17bd4938cec8bbe32b9ce71010"
+  },
+  "output": "'SparseHalfSuite.Cuts.Archive.measured_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.Archive.inspected_support' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

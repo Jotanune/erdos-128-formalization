@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ThirdConstants",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.726562199997716,
+  "source": "d21c31af891bc57bdeaa47645459ee501fffd3176f6b434fc162b5c6630553c0",
+  "olean": "7fcb5b06b6d725222ba104fd33dac4a9bd5f29c4a96a836662f49b961b81e120",
+  "output": "'SparseHalfSuite.Graphon.third_stability_constants' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

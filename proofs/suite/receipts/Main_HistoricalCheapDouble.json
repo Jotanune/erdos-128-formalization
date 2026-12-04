@@ -1,0 +1,14 @@
+{
+  "module": "Main_HistoricalCheapDouble",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.220999200013466,
+  "source": "a7f2376651853a46ad5950afb1b588ffc4423cfc9271a74e21a122eec4763029",
+  "olean": "bcb636dc60f68392440dcdf9e9bc5c27f76da5ee69149ed3a24037f3a8ecb4b8",
+  "local_import_sha256": {
+    "Main_ForestCutTransport": "14c2f0111ec8e61a8c3a1081c92c49522f1035a0904223f70cc289a1a4498df6",
+    "Main_MarkedLottery": "548a2653d30fac5e0658c44e02d0996bfa8ddf52b8da79f7c8a1270cba09bd06"
+  },
+  "output": "'SparseHalfSuite.CheapHistorical.edge_bit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CheapHistorical.duplicated' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CheapHistorical.pair_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CheapHistorical.row_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CheapHistorical.mark_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

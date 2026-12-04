@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "30c70699b350e6deb2f41b5b2deb7daf91409aac464a376f574ccc1d67b4b5a4",
+  "olean": "eabf369bf2158a31f9d56cc8a83f28c1376a69d12b86375effc44a3062e110de",
+  "threads": 1,
+  "seconds": 5.7555773359999876,
+  "output": "'SparseHalfSuite.Graphon.regular_third_graphon' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.Graphon.unrestricted_third_window' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

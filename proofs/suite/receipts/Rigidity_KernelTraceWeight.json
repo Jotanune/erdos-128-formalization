@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelTraceWeight",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.013187400007155,
+  "source": "b3cb3f7af3b7acbb32b6fdbd1acd88d4293ee29c1e163544cce27e6f7602f124",
+  "olean": "345a5f7f513c36ed679d863ec35898f7e64a3d9a8c3d95229a92c46dc7a26f6d",
+  "output": "'SparseHalfSuite.Graphon.mass_flip' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.positive_class_floor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.paired_trace_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.fibre_cap_from_trace' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

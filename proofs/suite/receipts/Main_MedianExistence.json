@@ -1,0 +1,10 @@
+{
+  "module": "Main_MedianExistence",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.495400699961465,
+  "source": "3414fc99c7b7e170af3967813c8670585ad4b11c6f215ce7070ba663a5520ec0",
+  "olean": "048a1eca0cadc2d8c801f2cb8a560d4c2ad52468ae6698313a686b3edec5f8e8",
+  "output": "'SparseHalfSuite.FormalMedian.exists_median' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

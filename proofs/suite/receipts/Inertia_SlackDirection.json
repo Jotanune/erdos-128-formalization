@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_SlackDirection",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.500673300004564,
+  "source": "4391e9b8eea170dcf222f4d46a8fbf22894a0916c0fabcc6de40599198683a5d",
+  "olean": "59fd9cfe0c3efbe0db432fd996b6d022639844f2d37931fa540d650c951ad588",
+  "output": "'SparseHalfSuite.Balance.empty_branch_motion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.extreme_slack_direction' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

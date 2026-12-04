@@ -1,0 +1,13 @@
+{
+  "module": "Main_DensityFusionCutDilution",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.8475360000156797,
+  "source": "d9d4bd31e4785b93598ba1bb9c6a62085e6253a2f2f0e5b6cdc655db288a066c",
+  "olean": "fd36d89493a6c3710ade644497041eb476f07bcefd403bc727da3ed3b1b93ac2",
+  "local_import_sha256": {
+    "Main_DensityFusionCut": "c3011aab913966c361f33c094d88a8a975b5d0473dccdf20959e9b63627e32e1"
+  },
+  "output": "'SparseHalfSuite.DensityWindow.isolated_tf' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.isolated_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.diluted_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

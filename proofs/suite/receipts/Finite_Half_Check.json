@@ -1,0 +1,10 @@
+{
+  "module": "Finite_Half_Check",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.467172299977392,
+  "source": "8fe15bbef207f510e6517e3e17f2e817dc08a5d785503604e5899bd9385a0023",
+  "olean": "2fc94112263828c893d086862f62bd3a2d5a7619778a221ba41193e6f9e44c57",
+  "output": "'SparseHalfSuite.FiniteCheck.vectors_complete' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.FiniteCheck.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.quota_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.even_digits' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.certified_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.certified_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

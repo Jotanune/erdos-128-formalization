@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestPhysicalDegreeTape",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.27505380002549,
+  "source": "72a520eff73887cd7b983a464b58790f1469db39cec2acadc3ba1957a2cd2247",
+  "olean": "96bb6b2934df02ffd5127f517054cd54cab31a1049e29bb386320d59fc736416",
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.observation_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.physical_choice' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

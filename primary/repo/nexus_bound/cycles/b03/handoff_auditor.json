@@ -1,0 +1,24 @@
+{
+  "event_ref": "journal:handoff:14fcea3cae62d99d0b9c84cd5651f32bb05f6747f22fdbf7f8e01a8c493f1ee6",
+  "type": "handoff",
+  "schema_version": 1,
+  "role": "auditor",
+  "agent_id": "/root/auditor_b3",
+  "brief_sha256": "b489ac58eac40007cfd50d6e02ac4e6b65027d504e430f5ce48e1be04901be9a",
+  "input_ref": "journal:campaign:b03-uniform-low-cut:1:open:preflight",
+  "output_ref": "journal:discovery:restricted-family:b03-uniform-low-cut-extension",
+  "commands_run": [
+    [
+      "nexus",
+      "record-discovery",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b03\\discovery_auditor.json"
+    ]
+  ],
+  "wall_ms": 440859,
+  "evaluations": 0,
+  "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+  "outcome": "approved",
+  "previous_handoff": "journal:handoff:6d7a8bf26d9cbe9d769c72908a2f05f1be97abf7dd74b9d01c63a0d497485a39",
+  "reported_wall_ms": 458
+}

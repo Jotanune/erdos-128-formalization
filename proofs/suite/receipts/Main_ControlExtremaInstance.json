@@ -1,0 +1,13 @@
+{
+  "module": "Main_ControlExtremaInstance",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.458918899996206,
+  "source": "f038b86bded107e6c33a37207ebd910a6efe779cd90395c5bbeb8a389c5cd201",
+  "olean": "4a25a9347322fd4d9243c910e4f765871399873eae7d6132807cf86f5d9fd57b",
+  "local_import_sha256": {
+    "Main_ControlExtremaEnergy": "34ba86c7d9a493e568e003f3ce3106989566aafaaeac384d0736975ef7090967"
+  },
+  "output": "'SparseHalfSuite.ControlExtrema.upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlExtrema.exact_value' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

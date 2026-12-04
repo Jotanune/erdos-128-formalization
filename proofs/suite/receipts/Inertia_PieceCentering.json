@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_PieceCentering",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.888992699969094,
+  "source": "0994772b3343d63120f54feab0b0e1cb3b1612cb673e33a1a40d62d8c1eb8a92",
+  "olean": "59d0210f85e1f4dbb833523252162f3bb30fb452329a92fb7793352afa6a9e31",
+  "output": "'SparseHalfSuite.PetersenPieces.weighted_piece_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.centered_piece_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

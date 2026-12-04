@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_RecurrentBranch",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.648773699998856,
+  "source": "727f00cbe60f9988dc11d042c228565d09c089259dce7071adae9d693cea5898",
+  "olean": "ac6d4a25befc860baad42209d9e5d795ffd7b6d6928fb9ab62039115637bc9ae",
+  "output": "'SparseHalfSuite.Balance.recurrent_branch' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.branch_limit_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

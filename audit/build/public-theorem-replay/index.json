@@ -1,0 +1,459 @@
+{
+  "Main_DensityWindowComplete": {
+    "paper": "main",
+    "source": "872715b2df8e07a7b487b8901314c668dececbb2f37e56ef1e2d23a1443ad7c2",
+    "object": "2a4cab54e655273759eb1dd40cdccb517932afd4b139951e5bf1bdef161457af",
+    "receipt": "144880475b81551397ae6669bc11931043861b88af359f48eaeaaf02631c0f68",
+    "seconds": 13.07856009999523,
+    "imported_objects": {
+      "Main_DensityFusionCutDilution": "fd36d89493a6c3710ade644497041eb476f07bcefd403bc727da3ed3b1b93ac2",
+      "Main_DensityPurchasesWindow": "76721d79e76fd3b78097c75f99f5187a04917040468fdbc183823354ea2a753a"
+    },
+    "declarations": [
+      "SparseHalfSuite.DensityWindow.density_thirteen_fiftieths",
+      "SparseHalfSuite.DensityWindow.density_seven_twenty_fifths"
+    ]
+  },
+  "Main_VegaDegreeCriterion": {
+    "paper": "main",
+    "source": "823b6a16cfa4a007b0d402048d95f8a6d2afe531091052189498aa748eb1d5a4",
+    "object": "a8def4086e36d9e0369028d3d04249d926fefd7cf390a4722e912bc0f477895d",
+    "receipt": "4940de010cbf836fedb82ed9930ebf5965e66d748e0b4d42a1a852f197590d58",
+    "seconds": 11.739009500015527,
+    "imported_objects": {
+      "Main_VegaDegreeTransfer": "4b5311552897997c933874cae46f9f579ce054bf3a36dff8a63a78ecd2675fd3"
+    },
+    "declarations": [
+      "SparseHalfSuite.VegaDegree.minimum_degree_sparse"
+    ]
+  },
+  "Main_RegionalUnconditional": {
+    "paper": "main",
+    "source": "27bdaba80ca1623ab4ff66d6090c0b5f29e6747941fffd37803b9ed31ba0d597",
+    "object": "01fa179b880d98c77cf613999daef7114d3c42c63a4cfd586efbc4d71af1381c",
+    "receipt": "ddebc203f771f34a0e41335b5b74674479459ca169a0ede03912ea508f4912f4",
+    "seconds": 12.371390499989502,
+    "imported_objects": {
+      "Main_DiscreteCompletion": "2ea14dffc8cf257671080b2792d857b961562074e476e73d563e6a3756f462f6",
+      "Main_RegionalExclusions": "156cfa9e5b8b916e07c16d301a7eb390bd49ef2755e92629dd4c8fe252d6da12",
+      "Rigidity_IndependenceWindow": "16233107c43f64a8dd7c77d865e2c3a452f4a051d44d871ee6016f829f47c6b6"
+    },
+    "declarations": [
+      "SparseHalfSuite.exclusion_from_regional_tests",
+      "SparseHalfSuite.independence_window_from_edit_neighbourhoods"
+    ]
+  },
+  "Main_HistoricalAtomFibre": {
+    "paper": "main",
+    "source": "878a446ecb18a55209b77131c657d96c4d0094ec08b63886413894b0228d1306",
+    "object": "2698bdefd557ea7db0d7aefa63b86ee0c2a4c75a95eb1afab25d1f310d96ca06",
+    "receipt": "fb18429f011868b0812d39bce6cfece4c31042b44549eee4bbb652e5e54a7c71",
+    "seconds": 14.51939680002397,
+    "imported_objects": {
+      "Main_HistoricalAtomNeighbour": "622ae3c412541850679f9b3012059b46a6ad2742a8b76429a92f50a726cd4d39",
+      "Main_HistoricalAtomAttach": "d15295c0e4b95fb16652e116d5c02b8001c9824add1baf09a8a6fb487ef876f4",
+      "Main_HistoricalAtomScalar": "70847fd52c842f2e5df811b1f7aa5eb1abe7431b217ae79375d4953ca6483e40",
+      "Rigidity_ThreeBlocks": "f8e895b59893d598539251897d21d09c234cf2c7123d2f111da3d049ba31667b"
+    },
+    "declarations": [
+      "SparseHalfSuite.HeavyFibre.heavy_fibre",
+      "SparseHalfSuite.HeavyFibre.heavy_atom"
+    ]
+  },
+  "Main_HistoricalCheapComplete": {
+    "paper": "main",
+    "source": "22d9f297d9d1b0b9b208016fa3ef212b927e652a3751d7e71d6da588be9b2558",
+    "object": "e5522c3710fdac4a98a6649ea807e2f30bb08113aa310b7e7954f756debb54ad",
+    "receipt": "07429d9d07956366432bf146f25eb79321ef4cc2043cc77247adec257c136bfd",
+    "seconds": 20.000343499996234,
+    "imported_objects": {
+      "Main_HistoricalCheapDouble": "bcb636dc60f68392440dcdf9e9bc5c27f76da5ee69149ed3a24037f3a8ecb4b8",
+      "Main_DensityPurchasesPhysical": "30e89070f4b934c7073c9d76b86491cbeb16ee1161b182e4c34479ebf5f2e44d",
+      "Main_HistoricalCheapMeans": "830c4b9def57c92dcad2e37e92276dea488f9dd3a0dffc54daffb6fae117a780",
+      "Main_HistoricalCheapLottery": "e2ebff60d0461e495a99af89fe3de3f985afb409fc96f989a46cd3c260ca2f23",
+      "Main_HistoricalCheapReduction": "601dbc2ac2dd214bd6dc0f39fe94cd1cf204f31dd1023b59aace595842d8c282"
+    },
+    "declarations": [
+      "SparseHalfSuite.CheapHistorical.concentrated_exclusion",
+      "SparseHalfSuite.CheapHistorical.cut_three_eightieths"
+    ]
+  },
+  "Main_SphericalExactExamples": {
+    "paper": "main",
+    "source": "4575864e4b6cc5744ec8791ca001bf3fd330323b2a6d22b224f47252ac20a76e",
+    "object": "2f012e611ba226362304ce8a34bd785cb0f71fd5dfab337cc3478eefc5045d53",
+    "receipt": "1a473389319efdd9783d28bb36b2afb6b8d64cdb3cf8fe82970ff63eeb56aa1e",
+    "seconds": 13.69062250002753,
+    "imported_objects": {
+      "Main_SphericalExactRegular": "f02ace67dd33bf844e48805b606abeb70a7dce72efc88c3a9817787a7cf7e1e7",
+      "Main_SphericalExactHundred": "1b57d3217a7863e5bed2ff284e89abd39d8fa7f746f5bcdfaae14a89a43f65e9"
+    },
+    "declarations": [
+      "SparseHalfSuite.SphericalExact.of_table",
+      "SparseHalfSuite.SphericalExact.clebsch_exact",
+      "SparseHalfSuite.SphericalExact.higman_sims_exact"
+    ]
+  },
+  "Main_WitnessSiteComplete": {
+    "paper": "main",
+    "source": "671d189c2ee587a0e80e3ad051df4627e77c14dcceb5569b521b6f7acef86d7a",
+    "object": "0aaa087c6e39fcf9c2bfd20317cdba5b4b9a52b23a53c2953dead8edfbff47cf",
+    "receipt": "e83710146a6cd5c34c97b6ffae027ed14713dc212a3437c9fb57934929c3dc9c",
+    "seconds": 11.282701599993743,
+    "imported_objects": {
+      "Main_WitnessSiteLeaf0": "5e8131ced593b453e3c4b905bd6cd8d3d71334f7673735251c49116ce6b19136",
+      "Main_WitnessSiteLeaf1": "0c61ee7e280b2f31850234c9b2167a21bb78db4592c7a28cfc871fb3a39ebc9c",
+      "Main_WitnessSiteLeaf2": "618c054405c68a0eb7bf7ffbb5bbd07ccddb9dbcedd23c65ec1c560c06af075f"
+    },
+    "declarations": [
+      "SparseHalfSuite.OneSite.boundary_pair",
+      "SparseHalfSuite.OneSite.probabilities",
+      "SparseHalfSuite.OneSite.three_frontier_laws"
+    ]
+  },
+  "Main_ColoredPhysicalClosure": {
+    "paper": "main",
+    "source": "d2abf5faf2bc8f6e22efb4ca863b6c38d10fbe1c1e70e97f24dda07dbd9176c3",
+    "object": "8c35bc2d014b2d414dff8be0d084768879979232559b4502eebfdbb9c32d0682",
+    "receipt": "d3d2993d946b532f7fe952fab8babda88622bf584e2f747bb175943f8baa703e",
+    "seconds": 20.77435180003522,
+    "imported_objects": {
+      "Main_ColoredPhysicalBridge": "64f72f26ae6358790dcabcaf2030a49ee05d6bd64cb4cc4652a50daff28b9def",
+      "Main_ColoredLeafAllocation": "d210686018a98ac1116c13a3c7d9d1cb305f726b27df123a5ee96f60221b0343",
+      "Main_ColoredWedgeSource": "ca9e442a594098f6d8c30108d46cfd2f908845d05c40f06debba7a617ddfaa42",
+      "Main_ColoredAllOrdinaryPrices": "20dc6836d95af09cf275f45b8bdc04951fa31a13a4c4c16efcc8b3f531d58fff",
+      "Main_ColoredAllMarkedPrices": "4624b869ece7d8a5c234db0261187c3580ce19b2466e0cca75578eee13e4e889"
+    },
+    "declarations": [
+      "SparseHalfSuite.ColoredCuts.FlagEncoder.excludes_original",
+      "SparseHalfSuite.ColoredCuts.FlagEncoder.excludes_allocated",
+      "SparseHalfSuite.ColoredCuts.FlagEncoder.excludes_regional_leaf",
+      "SparseHalfSuite.ColoredCuts.FlagEncoder.beta_below_original_leaf",
+      "SparseHalfSuite.ColoredCuts.FlagEncoder.excludes_74_large",
+      "SparseHalfSuite.ColoredCuts.FlagEncoder.excludes_74_small",
+      "SparseHalfSuite.ColoredCuts.FlagEncoder.excludes_75_large",
+      "SparseHalfSuite.ColoredCuts.FlagEncoder.excludes_75_small",
+      "SparseHalfSuite.ColoredCuts.FlagEncoder.excludes_patch_14_any",
+      "SparseHalfSuite.ColoredCuts.FlagEncoder.excludes_patch_71_any",
+      "SparseHalfSuite.ColoredCuts.FlagEncoder.excludes_tile_44_10_any",
+      "SparseHalfSuite.ColoredCuts.FlagEncoder.excludes_tile_44_11_any",
+      "SparseHalfSuite.ColoredCuts.FlagEncoder.excludes_tile_44_13_any",
+      "SparseHalfSuite.ColoredCuts.FlagEncoder.excludes_tile_44_35_any",
+      "SparseHalfSuite.ColoredCuts.FlagEncoder.excludes_tile_65_26_any",
+      "SparseHalfSuite.ColoredCuts.FlagEncoder.excludes_tile_65_7_any",
+      "SparseHalfSuite.ColoredCuts.FlagEncoder.excludes_tile_65_9_any",
+      "SparseHalfSuite.ColoredCuts.FlagEncoder.excludes_tile_70_1_any",
+      "SparseHalfSuite.ColoredCuts.FlagEncoder.excludes_tile_70_2_any",
+      "SparseHalfSuite.ColoredCuts.FlagEncoder.excludes_tile_77_2_any",
+      "SparseHalfSuite.ColoredCuts.FlagEncoder.excludes_tile_78_3_any"
+    ]
+  },
+  "Main_CensusBatches": {
+    "paper": "main",
+    "source": "ff17096e5ac309645299eb092514d8dfcf9db4de9c04ff00dad9e30c17b25633",
+    "object": "7d97e4bee54bee717fed54aaa60f9870287e13b494d858b15ac087826db1cc4a",
+    "receipt": "71e3dadf6a0f44d171fb33447a981e5de0ef545d7aef1bce7a55e98fcad4f197",
+    "seconds": 10.429434599995147,
+    "imported_objects": {
+      "Main_CensusPrice": "b69448ff05472351a2d05fe5f6bf81c17d3b760d02ce866fb99000d79b705446",
+      "Main_SphericalExactExamples": "2f012e611ba226362304ce8a34bd785cb0f71fd5dfab337cc3478eefc5045d53"
+    },
+    "declarations": [
+      "SparseHalfSuite.Census.bank_checks",
+      "SparseHalfSuite.Census.bank_population",
+      "SparseHalfSuite.Census.bank_physical",
+      "SparseHalfSuite.Census.higman_member",
+      "SparseHalfSuite.Census.higman_value",
+      "SparseHalfSuite.Census.census_maximum"
+    ]
+  },
+  "Main_CenteredCensusBook": {
+    "paper": "main",
+    "source": "096e908ecb2ae218b878e7ba7cbb1ecfee543f435db1e35324198b5ca463955e",
+    "object": "dff3707eec2e17d9e49fbb566d67b0398bec6f94c2899613b76bb6db7cb91221",
+    "receipt": "da232230f70e6e6c33da670efb183cb974fadd7f6dfc807ff09857287ea1ddfb",
+    "seconds": 14.93061250000028,
+    "imported_objects": {
+      "Main_CenteredCensusBatch000": "5c07e04ed2e6b4575776ea488f01ec6fee5ef86dc5ef1cb1c4e29106d93decd9",
+      "Main_CenteredCensusBatch001": "cf3fd9a4c0f6af2de8d8769814c35741bb50d44963a312913bb2dba8c0f90606",
+      "Main_CenteredCensusBatch002": "a6619ca7c2090d56e6e566d5130fd945bdb7444bcc838ff6d21ef08beae459df",
+      "Main_CenteredCensusBatch003": "34e1c0e98a4812f1917937e8ce8aad55f66faedd958e137baad0715033497fa9",
+      "Main_CenteredCensusBatch004": "27831ea22e2695ca35b8fc5d09475674cb8bb2befadeed5e336b2bf43303d31e",
+      "Main_CenteredCensusBatch005": "e6987d72497b9621ddeffa7f3c2d0ad7ee651cd3b261065412998296aac70278",
+      "Main_CenteredCensusBatch006": "70fcf7836398742c97eb144cae1b08c71ae54b644d89b1762ae59e622d89e7e3",
+      "Main_CenteredCensusBatch007": "6b9cc0fd2dd02d9f935dd0a91fe70feed4a987a8ba7b2797ed00d8bcec460b1e",
+      "Main_CenteredCensusBatch008": "96b9b52a8b2b5266afccb6821f1bfc3fbc11b8cfc76e85f36d55dcbe8961a2f9",
+      "Main_CenteredCensusBatch009": "1a0400410b9cc7103085adfb137e024646b4fa63422e613361fe950c25494760",
+      "Main_CenteredCensusBatch010": "c98c852b2938718636f565ad3728756981bbb5d847782dc33ae940158661c421",
+      "Main_CenteredCensusBatch011": "cdd5a6c5a4a5ba1bafd713f39b82e867bf9b6ec7325c4800638bfe9f0ab6a992",
+      "Main_CenteredCensusBatch012": "96cc1fdaa11a5bf2c00140a46d720128a3eddccebafb206f8af9e305cb3ed83a",
+      "Main_CenteredCensusBatch013": "7fc9e9ec7dc574d83a8a532dcc89737d7ffc6ab7caabca488fe5bd666917fad3",
+      "Main_CenteredCensusBatch014": "1a2a1aeab9de257e7be437c318c029b6c15240909c5c396f1c2f9c16bd622e31",
+      "Main_CenteredCensusBatch015": "4d26a077560e7be193fd854c9b51df9d1a041fb84d1f7583691b3128a15c6dab",
+      "Main_CenteredCensusBatch016": "5f9d61e8c797c32f67f147ecbf2d82d434a8eb93d79c3dab6b012c1d2f583fe6",
+      "Main_CenteredCensusPrice": "e1829a3e285369ac1a44e0c0d4d140fada6dd1bdbb22d56510cee414bfe2a0f9",
+      "Main_CenteredCensusHundred": "7b68e9a89924fcd2e94d0654bb90dc1902f39a13809efaf1f5913d3061de3fb4"
+    },
+    "declarations": [
+      "SparseHalfSuite.CenteredCensus.bank_checked",
+      "SparseHalfSuite.CenteredCensus.population",
+      "SparseHalfSuite.CenteredCensus.bank_strict",
+      "SparseHalfSuite.CenteredCensus.bank_degree_band",
+      "SparseHalfSuite.CenteredCensus.enlarged_maximum"
+    ]
+  },
+  "Main_WindowControlsComplete": {
+    "paper": "main",
+    "source": "54d89204b6fc44517e2068b69415e846c54dd46133e404a227b3ee26cefed6fd",
+    "object": "8f5165cb8305cbdf27bdfdb8a512db9ee6348c88960334c0c5ac774fdd388caf",
+    "receipt": "9609f5af561afa9ad43603888ac954ae7d5fa3b99a25165971d84e4c36021abc",
+    "seconds": 2.2038317999686114,
+    "imported_objects": {
+      "Main_WindowControlsGroup00": "da740e61fc43aae28eef1dac8c47508e8aa231d1b5ebf59c8e2cd476df858854",
+      "Main_WindowControlsGroup03": "b8103a2aef03c7d9b58bff55a9951653b0856f44ea734302e9fff3edf4661081",
+      "Main_WindowControlsGroup06": "ef81e2d725b6e337164d935b26573366187013c7622c1322a88fc1e3c2304f49",
+      "Main_WindowControlsGroup09": "76040e770079e4416320175e40cd46ce2b9c834b53c4fcb61794ba63c0a7c943",
+      "Main_WindowControlsGroup10": "8a9ce506ca49fc2e43e6c2be76b9ec287183a21b06a2eaec237cf67cfd6e43c1",
+      "Main_WindowControlsGroup11": "c702fbbdcc6bfee08a970b45fd77b743046d63a74f0d8d2f92d045641a728f04",
+      "Main_WindowControlsGroup12": "ac28f2355c6778142ff3d6019877491c1b51f92f4b926d1a7fc679b2678996e7",
+      "Main_WindowControlsGroup13": "3e7028ec57a54ed1ef8b323922c176755e77840956c24bba2db60308ef71b960",
+      "Main_WindowControlsGroup14": "88285a6b03cf951bd5f220dca506881bf09cf1d12115dedfef14a65437c9b448",
+      "Main_WindowControlsGroup18": "57ae0ff497ab3d9217ca5b85a4a6d711d8f659f92b82943dd1cd1cdc425bb899",
+      "Main_WindowControlsGroup22": "18ba53728577c31dadf610cd13a84be8a02f40f4ff6bc5ea58941dfe9ca9b1ad",
+      "Main_WindowControlsGroup26": "f075f33d4c0f82d8cd6468fa11a60a82b3dbe0e94a59799c76f961f18c0e669b",
+      "Main_WindowControlsGroup30": "73535c279299b030a74a818227f64eb2444ca1004cf532a3ee4aa6cb4fcca1e2",
+      "Main_WindowControlsGroup34": "8fd6d5f81f7c65788d237a77fb481878a5ea18d4f31316ed66f0d8924f44e81d",
+      "Main_WindowControlsGroup38": "fc8ff8e556ded952d9a0079e9b8da59c4bef62e820443c65522052f312cca6f6",
+      "Main_WindowControlsPaired": "b2eb1c20f567fcbf540cce90e0c60646645fbcd2082ff6f7102f2e20275d054b"
+    },
+    "declarations": [
+      "SparseHalfSuite.CriticalControls.selected_densities",
+      "SparseHalfSuite.CriticalControls.all_valid",
+      "SparseHalfSuite.CriticalControls.fixed_control_census"
+    ]
+  },
+  "Main_WindowControlsFixedOptimum": {
+    "paper": "main",
+    "source": "5af997315a0dbc38d84524609326a0f19cc3437981beaa48689a7c0df1c7c0e8",
+    "object": "4ffe3e471bbfa8eee89925ce2ae2aa0c40b330b33788c270eeee9770bebb8977",
+    "receipt": "9faad03b6010486a890a1b3a09a786df4e72dde6fd1cb116158036eac57bbda4",
+    "seconds": 10.503557500021998,
+    "imported_objects": {
+      "Main_WindowControlsNine": "743f6330346df9634fb1eecfe33d24db537b23d3e51b8a828b58a3d403f15e3d",
+      "Main_WindowControlsUniform": "09fdcf9eb4e5c43fb48a171728d9df14831dacb24dcc3f22d56f0b446c158040"
+    },
+    "declarations": [
+      "SparseHalfSuite.CriticalControls.fixed_nine",
+      "SparseHalfSuite.CriticalControls.fixed_exact"
+    ]
+  },
+  "Main_ControlExtremaBookOrdinary": {
+    "paper": "main",
+    "source": "76e0e43b07454622e97044dafb1af5da65fadd5bfa664262b73dbaf8a3380e4c",
+    "object": "484ea246915c1ec0a62b44727f22b17a5231ce1e18334f08107107418343aec5",
+    "receipt": "ccc98bbd298615c5e05c5b63ffd247c8a99136d9cd17eb3bcef9a13c27d53ba4",
+    "seconds": 4.4264590999810025,
+    "imported_objects": {
+      "Main_ControlExtremaBatchProof000": "3f4184efabf740e0088c49fa9830b3d91af65cad1e82c87ab07572aadcf6f854",
+      "Main_ControlExtremaBatchProof001": "7a08239c575d8061ea763592aa8a7de5c1dfc6573f2679014f4b175e548f2a71",
+      "Main_ControlExtremaBatchProof002": "ffd6ef00891f724faadc2c06f6a1c8dbdeb65b0cd9373555f428da6cb67aeb68",
+      "Main_ControlExtremaBatchProof003": "7ee256657dd3b66c91d4467d17e7fdefaa3ccac35e68370c953a2956a6eac8de",
+      "Main_ControlExtremaBatchProof004": "3f9f6d158046cb1ec2c40657ff1e4b6db975afc13542ce2f30b5c63c0d5ec60b",
+      "Main_ControlExtremaBatchProof005": "e428a77fbc5b559085cd38e3f1d7680ac1483b41d784726b281d4b60a5d2ceb3",
+      "Main_ControlExtremaBatchProof006": "f1ec0ba94e84fe5e87456d03bc7189611a7c097050ae07226aff8195724e79b0",
+      "Main_ControlExtremaBatchProof007": "692bace43ecde3dd69b71fb3f35f59bb994485d6498c7b90f44589837875f23f",
+      "Main_ControlExtremaBatchProof008": "c1d9b9beb0c75fe03f0d77db4b214c26ac47bbdf1e0393c155b5d068a5611ce8",
+      "Main_ControlExtremaBatchProof009": "800e835488c5b921709b73302923afae5ebe803e7a873e5e82b289d734486f6d",
+      "Main_ControlExtremaBatchProof010": "5f7b4e44d5e378ab81455a18b932351639912e6ac9f3129bddd30c3511ec4542",
+      "Main_ControlExtremaBatchProof011": "bd3f2ed11358ceba62b4a74a455cf05029daf667aff99536743fe0bea12b6ddc",
+      "Main_ControlExtremaBatchProof012": "47bf9c931b6d95980c8f268e367572f7e803a39926b01c804b1ce1aff6680be7",
+      "Main_ControlExtremaBatchProof013": "e0fd6f90f8eb0450642a666fab7601e2fad1a2eab191eb6e63818e992b51ed85",
+      "Main_ControlExtremaBatchProof014": "13d3562cd58245cfbe7d74d60fac87b8d137c2fe84df2074d88bd57c03faf8f9",
+      "Main_ControlExtremaBatchTail000": "10830d7ef1d4e88e62c8f77facd6a6ba1a027235f8c0e26ea83270a48aefcecd",
+      "Main_ControlExtremaBatchTail001": "5a44a5e1373fc47eb5560a05c4eab95339d3f92fa6be45a852da0fb2addafc84",
+      "Main_ControlExtremaBatchTail002": "55c0e4ea9a957db16cb93931097c56e336987e64880fd8ad34223668f29d2851",
+      "Main_ControlExtremaBatchPivot059_00": "c84380d249b6bf22bb3a15ce50e741f68a748e04be37d0bb36981c382e7af0d3",
+      "Main_ControlExtremaBatchCase006": "be536b3af7a3d3bab60e74ed63c017315a8787aaec61c7e285f58490e9ea8ca8"
+    },
+    "declarations": [
+      "SparseHalfSuite.ControlExtrema.last_parameters",
+      "SparseHalfSuite.ControlExtrema.last_pivots",
+      "SparseHalfSuite.ControlExtrema.last_exact",
+      "SparseHalfSuite.ControlExtrema.fixed_costs"
+    ]
+  },
+  "Main_ControlExtremaHundreds": {
+    "paper": "main",
+    "source": "1c8a1c13ed369079fc76dcd075339804f53100274cc55520ba75a750c77ae8e4",
+    "object": "a6a447865b0f3caa644f761d0f45b3e50c6eb73487d3f39805faa991fe7de2c9",
+    "receipt": "d8e57c70813203e1aae6a407943e4500a9009c7f92ec9ba2134a702c29aedc0c",
+    "seconds": 2.6341940999845974,
+    "imported_objects": {
+      "Main_ControlExtremaWagnerData": "c6c46201c9fdcfab6d2b25a49b15c50c739a74f474a445c4d4a5e1d3f377682c",
+      "Main_ControlExtremaBatchCase006": "be536b3af7a3d3bab60e74ed63c017315a8787aaec61c7e285f58490e9ea8ca8",
+      "Main_SphericalExactExamples": "2f012e611ba226362304ce8a34bd785cb0f71fd5dfab337cc3478eefc5045d53"
+    },
+    "declarations": [
+      "SparseHalfSuite.ControlExtrema.wagner_hundred",
+      "SparseHalfSuite.ControlExtrema.higman_sims_hundred"
+    ]
+  },
+  "Main_ControlIntervalsComplete": {
+    "paper": "main",
+    "source": "2be59aea06eb636927d6305e2613e158ff48c13e671c67f5a292ccc5e7c293e4",
+    "object": "f974efe9820bb11a9ad3fd1e94b5ab0587588bad929cb4f5f744c442b6cb884f",
+    "receipt": "c297234183e4c9a53eb773f661410bc00b284e04341a02ea1ec9b1eefea6e0ec",
+    "seconds": 5.708768900018185,
+    "imported_objects": {
+      "Main_ControlIntervalsCase00": "9478e62940dad02055025fc1cebe6978a8605506c2e95c84a8d7fb718cc3c087",
+      "Main_ControlIntervalsCase01": "348c8eff23e7335dc46b815b8e93673acf6d2edc6f9e245b406353fdf8f7b68b",
+      "Main_ControlIntervalsCase02": "690ff8329004a3fa0d78e595877f44862936b1d5b8e55356ac43094d40be4c4e",
+      "Main_ControlIntervalsCase03": "4efa9aa5f201e0e4fc174c3a8ddace22c3cc6a813a29f2c3086888ecfb973562",
+      "Main_ControlIntervalsCase04": "473b0f7dcd793e5209996b855606267c6efaddf42f27aa60ff9d175e57759beb",
+      "Main_ControlIntervalsCase05": "9e00ac61eb316974e9a1dc45bab7d421bc4b8f8f9f5c0b4fa66ab9d5bd30d551",
+      "Main_ControlIntervalsCase06": "faf61832f2fa9853b95d7a33f7e028c73f81efb7b14c9fce5aac3b16ae07e8e6",
+      "Main_ControlIntervalsCase07": "1078678c899361005bef1cb26e608c9cc32ea2b2ba023098f2a6b658df6bb63a"
+    },
+    "declarations": [
+      "SparseHalfSuite.ControlIntervals.eight_physical_intervals"
+    ]
+  },
+  "Main_RepairedPhysicalConclusion": {
+    "paper": "main",
+    "source": "b11c40aef0ca0cd42aba77e6a27afdfb84b4accee934e8c32bd98473855cd90e",
+    "object": "dcb26e4f679f71121dd7ca28572e0a4c48ffc115fdf687acec022e9086c7414f",
+    "receipt": "5efba9555c43d9b29b5fc0d933846dfd266c2e179be3c268e1224196fc4035fd",
+    "seconds": 14.4159789000405,
+    "imported_objects": {
+      "Main_RepairedTwin": "e262bd72caf1e51132246e8d4a7af87d38ffd90055c9727b5e2c98c76d83bd52",
+      "Main_RepairedAllScales": "976da38dd13c34182950fb50be4c2eff229b738ba182cc283e0827b2119b868b",
+      "Main_RepairedOrientation": "7546cbf88878b712e7f30bc8edd524f6ea669e456ef1915a06b774d8e267cfd7",
+      "Main_RepairedShoreOrientation": "c548c5ad6a6fe2359eced037284937a357b9b169a669aaeb953e48fc9e5db237",
+      "Main_WindowControlsPaired": "b2eb1c20f567fcbf540cce90e0c60646645fbcd2082ff6f7102f2e20275d054b"
+    },
+    "declarations": [
+      "SparseHalfSuite.RepairedPhysical.charge_rescale",
+      "SparseHalfSuite.RepairedPhysical.budget_minimum",
+      "SparseHalfSuite.RepairedPhysical.least_mode_obstruction",
+      "SparseHalfSuite.RepairedPhysical.physical_obstruction"
+    ]
+  },
+  "Main_BipartiteGramRank": {
+    "paper": "main",
+    "source": "839c64803cc6643e00a1d4eac8824ed59d64e5ec1e4095b2568b87abd532bc9e",
+    "object": "d6e33e85001f76d1d1252f2f30b5490e32400e21934a575fad1da1b1502d883f",
+    "receipt": "52809a788a36a32b6153852f6a99d2744e36cb88bb6ff059333eaf87e66823cf",
+    "seconds": 9.430060599988792,
+    "imported_objects": {},
+    "declarations": [
+      "SparseHalfSuite.BipartiteRank.three_coordinates"
+    ]
+  },
+  "Cayley_Theorem": {
+    "paper": "cayley",
+    "source": "e8c675b595d38a23a97967f5bbcfdf29193a35f98c49ee766002138902196472",
+    "object": "555d19694d1d077ebccb0005accf0504b1fa3dc0d96900ef8b082280ab19b231",
+    "receipt": "64f9422c5a71eb13e222a38eab804dabe30c0f6c5db24e6aac11cfd98d60f881",
+    "seconds": 4.289264700026251,
+    "imported_objects": {
+      "Cayley_LeastCharacter": "bbfae438427f51744ed1fd4e56c08d12098cdb468f031103c9621153b550963a"
+    },
+    "declarations": [
+      "SparseHalfSuite.Regular.cayley_rows",
+      "SparseHalfSuite.Regular.cayley_symm",
+      "SparseHalfSuite.Regular.edge_test",
+      "SparseHalfSuite.Regular.cayley_four",
+      "SparseHalfSuite.Regular.cayley_published"
+    ]
+  },
+  "Rigidity_GraphonRepresentatives": {
+    "paper": "rigidity",
+    "source": "3bd55eec8368d6af8c42d241df8e57a47dc6d39645286145ae58f582393e0bdd",
+    "object": "0c0b990e34ffa062b608c208d16ba15f4cf65ec606474ca39ebb9d720ac1600e",
+    "receipt": "7a9ecb837dd5995fabdf33fb4034b12e7bbcb49d92e20904467f6d4a4f1251cc",
+    "seconds": 5.696568600018509,
+    "imported_objects": {
+      "Rigidity_GraphonEquality": "7e43d5f65bb6a81b141b7c4afbc8c5d60f5ab391135d6ec38f3059ef20961473"
+    },
+    "declarations": [
+      "SparseHalfSuite.Graphon.completed_independent_masses",
+      "SparseHalfSuite.Graphon.kernel_invariants_congr",
+      "SparseHalfSuite.Graphon.unit_interval_equality_ae"
+    ]
+  },
+  "Rigidity_GraphonSameWindow": {
+    "paper": "rigidity",
+    "source": "9214935c94c8af79e27c59df15c8adba4932d50d67d4449652874054d48f6997",
+    "object": "ddec23bcc8ad320b212ecd7c916c047a159c3b9fd90daa0486b611e453eccab6",
+    "receipt": "dcd4f00703cd4dc12528005199bccd9b265f10194b98f67fecdd7d2b518853db",
+    "seconds": 6.2760861000278965,
+    "imported_objects": {
+      "Main_RegionalUnconditional": "01fa179b880d98c77cf613999daef7114d3c42c63a4cfd586efbc4d71af1381c"
+    },
+    "declarations": [
+      "SparseHalfSuite.Graphon.finite_window_to_kernel",
+      "SparseHalfSuite.Graphon.same_independence_window"
+    ]
+  },
+  "Rigidity_SharpDeletion": {
+    "paper": "rigidity",
+    "source": "87301360c558acacc814d449eb6825c0ba150c394dcb192faa4b2b37b42b1d4c",
+    "object": "64e8bce8fe204329020928e77bffb7a72d6446fc4006dcabe53cc1af1b0da2b8",
+    "receipt": "efe87624cf47fefc51686f2fd1a8270939ba1827bbd892e53e8561a98b9513c9",
+    "seconds": 18.14696929999627,
+    "imported_objects": {
+      "Rigidity_FiberWindow": "a321571e172578a29f3c8cfd5d28fcc18020c3c9c7829d7bd93d05956e059f18",
+      "Rigidity_RotationEquality": "62e6f5d3713c4e163b5e59def29b0fc4e162227089cbc3a24c946036454e0109",
+      "Rigidity_ParityModel": "fa075e7ab1933e64161656c39fa13128dd141922e404c5999680f66840ecc38a"
+    },
+    "declarations": [
+      "SparseHalfSuite.Deletion.tight_deletion",
+      "SparseHalfSuite.Deletion.model_identification",
+      "SparseHalfSuite.Deletion.sharp_radius"
+    ]
+  },
+  "Inertia_Theorem": {
+    "paper": "inertia",
+    "source": "b0fb41ae9f731524647f99996e000b8f714590eee34a210ebe2c88cb0bdae3ba",
+    "object": "f2e26da1258c0a437e538225b0c2c4d41fc151ce5044436ef084be49681274d2",
+    "receipt": "b8c2ff4e1c29dcc9279d92a4ea359d412eeaf8de1ab7aaa883e8fcb1f0789539",
+    "seconds": 11.100456500018481,
+    "imported_objects": {
+      "Inertia_ComponentMap": "3b4c0377e177eaf60c2405c0ec4e59c40df439cf475c6223c5e2a7789d88a8dd"
+    },
+    "declarations": [
+      "SparseHalfSuite.InertiaTheorem.incident",
+      "SparseHalfSuite.InertiaTheorem.model_of_labels",
+      "SparseHalfSuite.InertiaTheorem.connected_model",
+      "SparseHalfSuite.InertiaTheorem.physical_bound"
+    ]
+  },
+  "Inertia_Width": {
+    "paper": "inertia",
+    "source": "2e0ce189cf25d91b058010cca7d3e63ba7394b7726ed230583945d008983a7f8",
+    "object": "c72c938708a2ddb933a32e3b7b12d07c3e0ea6c2f371235794ee83bf38e246c4",
+    "receipt": "1166edd3ff7af450f7fd6fdd9bdf9cefd930ba2975fe3900ae378d3a78ccec78",
+    "seconds": 10.301500400004443,
+    "imported_objects": {
+      "Inertia_TreeBags": "f7ef9d74f858f8fc80ba1ce33ff86e5eabf7b0810dbf61800dd8414b8223e08c"
+    },
+    "declarations": [
+      "SparseHalfSuite.TreeBags.treewidth_five"
+    ]
+  },
+  "Inertia_SparseBalanceLaw": {
+    "paper": "inertia",
+    "source": "b008d9e330136e47ce3d9c680c312c43900c78cb12ceb50930f1b28d7ac7392b",
+    "object": "0689323428628c31d0c1c7ac4bb09ee25e8e090f3763334679ecb96a2a9ef4ff",
+    "receipt": "1f4f07e119075f0ff48491f4f60ca6e81844459ac0917ce3dd49dda3638500c6",
+    "seconds": 11.352326499996707,
+    "imported_objects": {
+      "Inertia_OptimalSlackLaw": "4a6fea8cae0b625fd5b5cdecb641bd7511649971cf7ce2c104f0822ca9aeba74",
+      "Inertia_SparseMixture": "f10b0795d136f29b555eb54448e5b80831418169e58806f878229da1a65441b3"
+    },
+    "declarations": [
+      "SparseHalfSuite.Balance.thin_common_law",
+      "SparseHalfSuite.Balance.sparse_optimal_slack"
+    ]
+  }
+}

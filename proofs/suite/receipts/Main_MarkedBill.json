@@ -1,0 +1,10 @@
+{
+  "module": "Main_MarkedBill",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.922709900012705,
+  "source": "8e01daa97ecedf7845eb5ecd1a223740d8ad212e16400737f84085330a160977",
+  "olean": "4f97e25e1ef36d9747e3c01c01b77d31fa3b8ff51bb87bf80b3fd6d1fa1cca90",
+  "output": "'SparseHalfSuite.Cuts.inside_mark_charge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.marked_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

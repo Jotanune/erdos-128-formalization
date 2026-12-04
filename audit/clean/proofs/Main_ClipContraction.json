@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "b0883e689dae09dfb2ed0de1bb06152a530b04272573e6ba2b2c5df2f907be17",
+  "olean": "e32aa91077d9f4375c53022836cc68ce132ec052257d16479394697071f3b672",
+  "threads": 1,
+  "seconds": 39.22375327500049,
+  "output": "'SparseHalfSuite.OddRepair.clip_box' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.OddRepair.clip_odd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.OddRepair.clip_short' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.OddRepair.twice_en' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.OddRepair.clip_contracts' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

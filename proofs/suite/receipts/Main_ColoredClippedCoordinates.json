@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredClippedCoordinates",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.65988680004375,
+  "source": "00eaa50729cc3c15715cb513c979096db0f54fafcca3a463d7cd9d1aab5f92aa",
+  "olean": "14b4294a2cc979b52789cd24e9f59c77875e0c829d910043bb67cf0f7f2c3080",
+  "local_import_sha256": {
+    "Main_ColoredPhysicalPrices": "eea6ff678ce98d8b7fe0f0e6a7cdd7d61651eae54ee5a8a89f7ce07fccae1122",
+    "Main_ForestArithmeticExpressions": "9afe6bbcb6c1e5db800e04400ba443f0053775dc35566e3ffebe524376f14c24"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.clipped_density' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.wedge_box_contains' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

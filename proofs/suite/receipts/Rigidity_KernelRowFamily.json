@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelRowFamily",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.072488499979954,
+  "source": "449f992d786f781b55d11e99f92192b14fabeb1388cfacb3f7c499660e28956c",
+  "olean": "f59ce009e938e2720dd8cbed9fe4610c3377a4f90f49be6af576ced67116f070",
+  "output": "'SparseHalfSuite.Graphon.charge_as_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.charge_moment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.purchased_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

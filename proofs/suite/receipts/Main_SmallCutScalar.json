@@ -1,0 +1,10 @@
+{
+  "module": "Main_SmallCutScalar",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.824569799995515,
+  "source": "fee1882c43cb459e0f0742605588b7e711ed8109b70f26ba81173de1e146ac37",
+  "olean": "a547dcbd17fed585b67fee181d60d05e0b182d91a6ddb89e02536a32270bf1ee",
+  "output": "'SparseHalfSuite.Cuts.small_cut_density' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.small_cut_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

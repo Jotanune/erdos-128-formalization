@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_InteractionMass",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.391703600005712,
+  "source": "613ae1f8cf2c12f071aa1e3f8eae504e4775d348ed1345a72aff076416157dcd",
+  "olean": "660c00915c63eabcac71b217117d902df5bba13b65405b1b723d8eebb2eca284",
+  "output": "'SparseHalfSuite.Balance.slack_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.bill_total' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.sublaw_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.sublaw_dominated' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.half_mass_equality' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.interaction_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

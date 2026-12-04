@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "7ea294b37df3d6b03cc43ba657f9798f0a31d3f85e9455c9eb10c979e463dfa9",
+  "olean": "243c9aa0764615f6621af9c7b507d6c2739927b1b139ef716c1f312ec3f6b099",
+  "threads": 1,
+  "seconds": 2.675067981999746,
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.sparse_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.absent_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.present_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.scale_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.filtered_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

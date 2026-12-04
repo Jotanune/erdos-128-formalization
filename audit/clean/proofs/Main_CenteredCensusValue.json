@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "acd499463e8891cd58a99b731b1adc3f0e0daf50d2346b735ea720bc0e55a299",
+  "olean": "e83906683e99e5a75c82eb95eba5abe5eee5cdb37654d998827a73a91c8c5343",
+  "threads": 1,
+  "seconds": 1.4587228370000958,
+  "output": "'SparseHalfSuite.CenteredCensus.centered_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CenteredCensus.sphere_le_centered' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

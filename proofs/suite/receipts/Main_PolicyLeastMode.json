@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyLeastMode",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.396725800004788,
+  "source": "a6f0a29e84e6aa680a761a02ce615400195e38b0da567e69ba1a3e847bf5e9b2",
+  "olean": "e874c20b953cfa5b1779d28726a542aad542d3f9b1a885100fcee4e8928d4254",
+  "output": "'SparseHalfSuite.ReplayBounds.same_low_value' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.least_certified_mode' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

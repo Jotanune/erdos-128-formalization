@@ -1,0 +1,10 @@
+{
+  "module": "Main_CubicClones",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.845027000003029,
+  "source": "38b37eca0d2a36eaf0bdfc73f9df2f1ba50f134c1415bd0ab293b874802ce626",
+  "olean": "1708da187d5b05043e380d20f87c54ea8161fcfac674e361c2fb763fb6322d99",
+  "output": "'SparseHalfSuite.CubicLaw.integer_parts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubicLaw.weighted_parts' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

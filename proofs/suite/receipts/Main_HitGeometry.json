@@ -1,0 +1,10 @@
+{
+  "module": "Main_HitGeometry",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.305484000011347,
+  "source": "5405af24b144f0cc92340b62f610fa5d8de951775f4544c29cd537fa7e3531f1",
+  "olean": "76d11bf4aaf425ab316d02cc1517f7a12494bf9997bf6767e40f607b0bdf0325",
+  "output": "'SparseHalfSuite.ReplayBounds.box_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.box_strict_below' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.endpoint_time' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.first_impact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.ray_quota' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

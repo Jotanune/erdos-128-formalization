@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "afe52d4fe82efa5b0ffdc9ecb65a8181f0378e921f5def6847ecde656079187f",
+  "olean": "2f682af738db8d47cfd28e7532203f37428855fe277acb55d3441c2ee0edfcf7",
+  "threads": 1,
+  "seconds": 1.6484838039978058,
+  "output": "'SparseHalfSuite.Contacts.TwoStep.inverse_exact' depends on axioms: [propext]\n'SparseHalfSuite.Contacts.TwoStep.masks_exact' depends on axioms: [propext]\n'SparseHalfSuite.Contacts.TwoStep.pairs_exact' depends on axioms: [propext]\n'SparseHalfSuite.Contacts.TwoStep.clique_order' does not depend on any axioms\n'SparseHalfSuite.Contacts.TwoStep.new_type_bound' depends on axioms: [propext, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "HalfExtremes",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.047597200027667,
+  "source": "814df14250488837b9e63ef137c87a047533dc6cdf81c5758983b38fe5997035",
+  "olean": "493a9d8c935a36d9bddb59c202fb7875c225250bbbd047f9ab11d1930783fb8a",
+  "output": "'SparseHalfSuite.move_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.move_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.first_order_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.extreme_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

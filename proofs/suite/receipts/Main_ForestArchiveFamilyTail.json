@@ -1,0 +1,15 @@
+{
+  "module": "Main_ForestArchiveFamilyTail",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.47148519998882,
+  "source": "f92ce4d8540be7c0f4bbdafcb6b85f8c372413ab3be805f913c35e99f60334ca",
+  "olean": "d7f06c2c8e9e3cf990ed500df104984090b58a3861f5e1227a32e1aec337440f",
+  "local_import_sha256": {
+    "Main_ForestArchiveFamilyBooks": "233f709dacfabb5664390338e3bacc49b53ea0b9a16bacb90773d4f90afc80ab",
+    "Main_ForestSupplementalBand": "729316d6b885e8c734df6c4190489448d4fa9863dbeaae7984ca896a3727e91c",
+    "Main_ForestPricedTable": "e972c7ca2a90f9305b80953fe3b5308b549758142856d4b4a8a900324069c7be"
+  },
+  "output": "'SparseHalfSuite.Cuts.Archive.selected_box' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

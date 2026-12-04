@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestArithmeticCenteredBernstein",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.64485640003113,
+  "source": "f9711f622d4b2b717b1925478c5e14f786d40a8718fd9d0136d3a85a3116bf8e",
+  "olean": "3f3b1a1338b18ebc846b8f500abd80e37e0a87003946eb3ade58f8ed75a16e3c",
+  "output": "'SparseHalfSuite.ForestArithmetic.Expr.checkUpperCentered_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.Expr.checkStrictUpperCentered_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.Expr.checkUpperCentered_substitute_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.checkCenteredParametricCubic_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.checkCenteredParametricQuadratic_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.checkCenteredParametricCubic_reject_reversed' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.checkCenteredParametricQuadratic_reject_reversed' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.centered_bernstein_cancellation_control' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.ordinary_bernstein_dependency_rejection_control' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.centered_bernstein_degenerate_control' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

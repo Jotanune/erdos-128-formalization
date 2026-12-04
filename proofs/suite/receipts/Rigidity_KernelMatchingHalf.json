@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelMatchingHalf",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.566666800004896,
+  "source": "a4386cf46e21c93455a1bf29dc46346d89b7f01f56f65822866fcf4761834954",
+  "olean": "4bdbe01c781f0ad10978bbb9d41ebc0a3cd7aaa76f7d0fe5b114d681177116d5",
+  "output": "'SparseHalfSuite.Graphon.lift_countable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.matching_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "96665674dc88de3572d1ae0b741d51d28ff8f375542dcd6ddcccffdd57d187ed",
+  "olean": "fddb7101e4afd46d97ec5887c8b61ba8fda717e247f7adf402f625e545f091b0",
+  "threads": 1,
+  "seconds": 2.533176122997247,
+  "output": "'SparseHalfSuite.ColoredCuts.diag_price_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.cross_price_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.quota_sample_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.secondary_sample_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

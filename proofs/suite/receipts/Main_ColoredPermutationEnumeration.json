@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredPermutationEnumeration",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.761325699975714,
+  "source": "7e09bb9e11f3527892ed9b3ab2e1da052a44db550d0b2de1627dc86296bf2847",
+  "olean": "d598e7a04723a046e0efaf412beb74cff59ac2d4dce78bba350e8b0b2cd913ce",
+  "local_import_sha256": {
+    "Main_ColoredCoverLaw": "dcff4956c30081c7f443fa551fe6baf93de7ac71ee5bcd8c86498fab138f80cf"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.MaskCode.permutation_ranks' depends on axioms: [propext, Lean.ofReduceBool]\n'SparseHalfSuite.ColoredCuts.MaskCode.enumeration_mean' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

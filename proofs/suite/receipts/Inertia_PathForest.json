@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_PathForest",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.108479799993802,
+  "source": "3e961c8852c6ce6c8b6dbbf6c3d3f4049964d2e935d8134072175921e2e640bf",
+  "olean": "f31584f4fe540992ce8d85c4855e91db3be3d1a5f0b49c59e487337216a591ad",
+  "output": "'SparseHalfSuite.PentagonForest.path_halves' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

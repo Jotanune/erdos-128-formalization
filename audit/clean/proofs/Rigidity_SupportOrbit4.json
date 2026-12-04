@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "6cd0df83162b6fa3c7bf7e3bbd70b7f2efe3ddff131c3a72ccc5ce75af36a9ab",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "3f5b021a767eb192b828055bda6c60e819f8403b6b683b541c1126aa4fc635b6",
+  "olean": "5609dd52f551ec57af5782a0d91abb8769df2c786207d72c7545d558e8b50de4",
+  "threads": 1,
+  "seconds": 5.482870263997029,
+  "output": "'SparseHalfSuite.ChvatalModel.Supports.Orbit4.map228' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.Orbit4.orbit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

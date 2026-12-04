@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "4174319f921fd2e11819ed37587199fe7deea88ea18a17d513f783c6b4d8059d",
+  "olean": "4a7531464d1b21564580e1a75bb52125ee059d8baf595a429ec179817e9d4502",
+  "threads": 1,
+  "seconds": 15.337679146003211,
+  "output": "'SparseHalfSuite.ColoredCuts.product_factors' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.interval_product_prices' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

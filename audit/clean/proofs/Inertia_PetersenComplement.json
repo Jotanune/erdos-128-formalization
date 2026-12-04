@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "3244e5cb361c4b8ad922e3835f441652e7cab754e3763bd9b1600d370975442c",
+  "olean": "996a1f7f1f7b3664d4e63cda9d816c0fcf714496d7f6218e0802768839243202",
+  "threads": 1,
+  "seconds": 2.8641365280018363,
+  "output": "'SparseHalfSuite.PetersenPieces.complementary_hands' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.PetersenPieces.cast_hand_cross' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.fixed_hand_seven' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

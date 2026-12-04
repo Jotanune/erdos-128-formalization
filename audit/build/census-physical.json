@@ -1,0 +1,273 @@
+{
+  "threshold": "7/100",
+  "ordinary": {
+    "archive_instances": 1945,
+    "distinct_labelled_normalized": 1944,
+    "distinct_up_to_graph_isomorphism": "not counted",
+    "constructors": {
+      "gram": 4,
+      "cut": 1941
+    },
+    "duplicate": {
+      "primitive_units": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "adjacency_masks": [
+        200,
+        296,
+        536,
+        7,
+        324,
+        578,
+        49,
+        769,
+        146,
+        164
+      ],
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "occurrences": [
+        {
+          "batch": 1,
+          "index": 0,
+          "id": "978431f61d7b19348fbb5547be1b2c531bf9bd3368ae4107e1e98f8e5b60bc47",
+          "gcd": 1
+        },
+        {
+          "batch": 7,
+          "index": 197,
+          "id": "b382467a8220b34b1f655e4fd089415746deb8aac650f3b0c8ae2fdeafe5f04c",
+          "gcd": 300
+        }
+      ]
+    },
+    "higman_sims": {
+      "id": "c05f3e3012ce0f3e9aed38937a896f178f7d811a596336261d65169c4711e246",
+      "batch": 6,
+      "index": 0
+    },
+    "batches": [
+      {
+        "module": "R2_Batch0",
+        "size": 244,
+        "source": "75b51faa50e09e517a6fb0a2d39f6474d1096426f37e956017ba06800c8ef0d7",
+        "olean": "10e69c886f10cec74bb24c3814babb59889d3210ff535ce093510131e198a9f8",
+        "receipt": "997e83090091566f8feb74ae14708028431a98498be5fed11969b36068d460a0"
+      },
+      {
+        "module": "R2_Batch1",
+        "size": 243,
+        "source": "ce8ff627b92d916fa04aaa0864ef86c3ef401defa422658a11a20550e8e8cda3",
+        "olean": "0a287d644f72f38f2c726a96af42712dffc788dc836b17c76828df8163e14ad5",
+        "receipt": "740a3e6c61669e61af617f5d51f6cb374b9d60ce16c22c3eb29cd33ec6e0eff4"
+      },
+      {
+        "module": "R2_Batch2",
+        "size": 243,
+        "source": "d69454cfd9c514371bc27fbc6b6a37a29e05e2be76a4b91ef9d21325c24b9c7a",
+        "olean": "0d7f15553cdc232034ba0d25626d801c078a45c2f086181ee698e04047d69e20",
+        "receipt": "cc183f45960b20e3ada42a597e56435cb98ae1b6ce84000e3be4438007fd033b"
+      },
+      {
+        "module": "R2_Batch3",
+        "size": 243,
+        "source": "bccfb1d800f6db4d7df81f3601dff6f75f66154ed4f7995e7075b372d60c62b3",
+        "olean": "2c7b1d1f28c40b33cf5cdc183e86dd00f2c3103bc3faad0e7e0b8715818b8560",
+        "receipt": "f372943f55f06fc417fd2dbddd6554d4693ed65e0078b64b3b70a600c967f8af"
+      },
+      {
+        "module": "R2_Batch4",
+        "size": 243,
+        "source": "909632795179c659a34eac6969cf518559cf413c5d3fa538c7c02906e2e31c2f",
+        "olean": "bc0a3a38d0b5417e5d59838f7051a36f43b0c559bf4cae17ea62205c42e580be",
+        "receipt": "cea1c69cf2256c1af0c6c289c91fa3b713bb72d6a0b33f8186cd401d72de832a"
+      },
+      {
+        "module": "R2_Batch5",
+        "size": 243,
+        "source": "4d39258db79abd35c80e858f0b722a3645674045ad79cc021c385debf1f421f0",
+        "olean": "3063064c24a74a6cd65cd35b894fe51c3eac02b936470fa88134527a56a5e5b1",
+        "receipt": "c73c48ad3866874b61b6249a568757db0c53559e00f5467bb1cd0fc21332b656"
+      },
+      {
+        "module": "R2_Batch6",
+        "size": 243,
+        "source": "dfda6682a57f260e1ca7f57e22e4f76e5c2c5aaec3f0d357e1b411d918bbf124",
+        "olean": "19f70c1f2e123dd132e9cde2304e4bc5912a3b67fca2c16ef03f5323c1814fbf",
+        "receipt": "ee418b44c4d36c499b1e77d51b9064e82885fbef791dd4dac4b7a154b1cd4a6e"
+      },
+      {
+        "module": "R2_Batch7",
+        "size": 243,
+        "source": "b6b9ecf9830d18cc6d930a1a2132c72e971dc82353b28732992b950b41e8b5fa",
+        "olean": "9ec79d956461b45426eebf1b3ca0eb0b827b64c363de3bd6c5f4dedad4d1bc00",
+        "receipt": "bed306a14bf7abd01b8a66c62efeea12c6f626408a9961595df2ee382b728d01"
+      }
+    ]
+  },
+  "centered": {
+    "archive_records": 1731,
+    "distinct_keys": 1703,
+    "maximum_upper": "70027890511697/1000400040000000",
+    "maximum_id": "c1d5bcc466edddc9c9a14f72426f28e2bb95de9655243311047e65578ff2f1c5",
+    "ordinary_lean_cases": 0,
+    "certificate": "centered reduced face with a restored eliminated coordinate and a diagonally dominant positive residual",
+    "scope": "The sparse integer cut/private-diagonal Gram theorem concerns the separate ordinary bank. Published centered intervals use the archived rational face checker."
+  },
+  "modules": {
+    "Main_CensusFold": {
+      "source": "c99b901c4d99d7fc32a52f5dd764acd64c0ecfa7b96068307a3b2863e99da2e8",
+      "olean": "21aed0501dca24a3f0244ee028298bbffc0eac77dce6ff5291d587910e35da48",
+      "receipt": "6d097b87d1ccf8e63d8e6699d80602a84b1fa2b0761ba52a2cd46619de46cf6a",
+      "seconds": 10.295326200022828,
+      "declarations": [
+        "SparseHalfSuite.Census.dot_sum",
+        "SparseHalfSuite.Census.inner_charge",
+        "SparseHalfSuite.Census.outer_charge",
+        "SparseHalfSuite.Census.packet"
+      ]
+    },
+    "Main_CensusGram": {
+      "source": "f32b64fe0ad0166a6b871ef7a3b07c9662e36e716cc280f38eb87cda98299544",
+      "olean": "b449884f67e581057769fe0c77fe1518bdeb61433287ac5ccadccf9c2ef98b9d",
+      "receipt": "af4432130fc822ee5a312e7acf8fe72c3a4fc54ab93a764b5dbd826074aa8e4c",
+      "seconds": 10.320946899999399,
+      "declarations": [
+        "SparseHalfSuite.Census.census_value_le",
+        "SparseHalfSuite.Census.private_gram_corr"
+      ]
+    },
+    "Main_CensusTrial": {
+      "source": "65115c2e5f2388ee6f9d085d067ba11136e7a6bf55c32a7542c2dda2c678b25a",
+      "olean": "aaaaf5b6f9829635af1541d62f91fb06290d1e2b5202809f1b154865f1905453",
+      "receipt": "776e3db4df9c04b0d65e30743c8a881b38ff2bb02cdd6a57ef9f147a6654580a",
+      "seconds": 3.4370410999981686,
+      "declarations": [
+        "SparseHalfSuite.Census.row_cast",
+        "SparseHalfSuite.Census.row_parameters",
+        "SparseHalfSuite.Census.scale_positive",
+        "SparseHalfSuite.Census.trial_corr",
+        "SparseHalfSuite.Census.trial_off_diagonal"
+      ]
+    },
+    "Main_CensusPrice": {
+      "source": "b54d58e42f27e7eba78e7a50ce447e30a8531a422a2a08148a2c81cd8e6ffaa0",
+      "olean": "b69448ff05472351a2d05fe5f6bf81c17d3b760d02ce866fb99000d79b705446",
+      "receipt": "e98cb86512cf355803d16d0d67ec6768faf208de7014da9ba0abeca18c4106c9",
+      "seconds": 12.265876799996477,
+      "declarations": [
+        "SparseHalfSuite.Census.bound_real",
+        "SparseHalfSuite.Census.integer_list_sum",
+        "SparseHalfSuite.Census.tally_sum",
+        "SparseHalfSuite.Census.trial_price"
+      ]
+    },
+    "Main_CensusBatches": {
+      "source": "ff17096e5ac309645299eb092514d8dfcf9db4de9c04ff00dad9e30c17b25633",
+      "olean": "7d97e4bee54bee717fed54aaa60f9870287e13b494d858b15ac087826db1cc4a",
+      "receipt": "f2de9b58d99eb8974e469408720caeefa35da5597fcc1a0c6539ff7b5b4fde74",
+      "seconds": 13.128291599976365,
+      "declarations": [
+        "SparseHalfSuite.Census.bank_checks",
+        "SparseHalfSuite.Census.bank_physical",
+        "SparseHalfSuite.Census.bank_population",
+        "SparseHalfSuite.Census.census_maximum",
+        "SparseHalfSuite.Census.higman_member",
+        "SparseHalfSuite.Census.higman_value"
+      ]
+    }
+  },
+  "primary_source_hashes": {
+    "bank.json": "7f5afc72c1836a36701cd49ceacfd73481a75a462cdc062a1eee45f2c1259ec3",
+    "search.json": "404e8f53da0ff699eee514159a54487e424f8c336bb7f66adeb98444a3598804",
+    "r2_search.jsonl": "ab23358edf0d1e45ae05113a0af94d98739fe829d41aaa4db7c9d33bb723a44f",
+    "r2_holdout.json": "0ac45b98385e6ffb5c628a6efc5276ad1c92ea2ef924eeb66f8eddf0fa81b26d",
+    "r2_max_witnesses.json": "7fd4c3ce668dcc3cdc7ea559868bac65d04022dff54f071a42c134135e8773fc",
+    "r2_census_lean.py": "c08b5333c584d3f0ca997d002f8ed9ea55fb2422bce5debdd0a1a784516f592f",
+    "r2_sdp_max.py": "fb4f980d379f4434f9f9c0165c77d114b4bb741216b4028a999cd5adf99d1f5c",
+    "r2_search.py": "55d7ba46e288489472e7f25dede270302a92ed8819c9c5bba6301e9b7010d5da",
+    "r2_delivery.json": "083e1baed98189ae15b12a28f89f67351533c8f4a149352527cee0de340dfe57",
+    "r4_balance.json": "fcaf3dd5a1e29d29a85d7533f91db4a35a65714bfbea5be9c1f58e256650ee63",
+    "r4_balance_stress.json": "90077ed3dd5fc0f05cde15e9acae04486ec4eb9e01d7d352d4b413338b393ae7",
+    "r4_dual_search.json": "4b2f9418cfd4501510174fc0c6bb59c2d6f2b703cc32729fc3925cbb2b3a07ab",
+    "r4_faces.json": "f19dfa2cd17b23c731cbb0271cc3d4e975d6cfe2068044d95eef37dfc370e253",
+    "r4_faces.zip": "787a06c587f5fa5bb9d503968fe5bf28bc264c4ea7011de658444787fd4b7001",
+    "r4_hs_factors.zip": "785c926b2919d3b66698408d29a452f280ebbf12b7c5a3791ed553de67da5e2c",
+    "r4_faces.py": "24f0ddad6e70c35d25dfc535563aed5f2eaef43fc9a71a6dc12732645928cb95",
+    "r4_hs.py": "cc712fc6dec2cadee8cb156a2640eb0bae403ad14b31816b03433a06eddc2ce0",
+    "r4_results.json": "fb5d9b8737735378ec0e387eae77814def614c20e79d24bc3dcf56041400e06f",
+    "r4_preservation.json": "b3e2c45a8c5d8851eee62c0b636b70fbcafd39e190e26b8a2a7da50003323b6d",
+    "r4_delivery.json": "5264cf903196127e9d17a3027318d42be2d9b5f9a5c11da4cb552e12d16c10f9"
+  },
+  "maximum_theorem": "SparseHalfSuite.Census.census_maximum",
+  "physical_theorem": "SparseHalfSuite.Census.bound_real"
+}

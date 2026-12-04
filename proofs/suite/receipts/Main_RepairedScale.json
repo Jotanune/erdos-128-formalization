@@ -1,0 +1,14 @@
+{
+  "module": "Main_RepairedScale",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.449565700022504,
+  "source": "6f1362055e44595f8c6964c237b75ed4eec0e6f7c7c967387f898cecf5fbc592",
+  "olean": "17d8640d36cba9a543cba95d8cbe8dc4a22c9abe379a021ea39bde9ae0a72bbc",
+  "local_import_sha256": {
+    "Main_IntervalEnergy": "784f79e9dc3e25b7dcfb8c3fad59d3f81e70fba78132ef5e07848a647e4ba3be",
+    "Main_PolicyFaceState": "49a20c49b7a4a6f92ce8d4a5e00262958300b637c2f46c2edf1d249123a741b8"
+  },
+  "output": "'SparseHalfSuite.ReplayBounds.cell_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.scale_cover' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

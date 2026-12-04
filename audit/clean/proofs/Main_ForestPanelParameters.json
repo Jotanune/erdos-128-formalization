@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "e0aa80cb23f2f2ee2a7403e6de7a122f7d93edbe7fbfda7fe308db6aa88e208a",
+  "olean": "79a5a835b8fb146db28ec6c3f2c704c08a70623775b32f49f2544750784e7640",
+  "threads": 1,
+  "seconds": 2.710323593000794,
+  "output": "'SparseHalfSuite.Cuts.panel_base_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.panel_tip_cast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.panel_signed_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

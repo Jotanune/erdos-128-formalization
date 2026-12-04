@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_Fibres",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.496786799980327,
+  "source": "19d63cc81226f3ff01339f09c2779ef4b10308e7f88f8b3e39a182e586d4a481",
+  "olean": "e6f888381775d73e0ebd89d80129ab9144bd3c8478e67595f8d30c49a6f9edeb",
+  "output": "'SparseHalfSuite.push_test' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.push_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.push_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.push_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.lift_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.hom_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.cayley_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

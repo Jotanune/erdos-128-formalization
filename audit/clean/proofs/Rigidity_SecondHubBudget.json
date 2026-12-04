@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "5214dbef24836331c5b4d5b289508aa5835fa1080b85fe4accebd74f3a36e7be",
+  "olean": "6e4f1d35e6c867819d5ecb0d88d1f7ba26d73cacb7d93a542556f6db93b709de",
+  "threads": 1,
+  "seconds": 3.3358165780009585,
+  "output": "'SparseHalfSuite.Graphon.SecondOccurrence.unpaid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.hub_exhaustion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.hub_half_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

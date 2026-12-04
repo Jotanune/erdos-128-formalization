@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "45aab77cddef321c256548f3d27239aca17d7fb47719badb793073da7b64e172",
+  "olean": "8928025b6aeaf930c08b7825da5939a48620f00f2b75a62f1587ab56732cef8b",
+  "threads": 1,
+  "seconds": 2.4610047620008118,
+  "output": "'SparseHalfSuite.DensityWindow.select_trace' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.residual_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

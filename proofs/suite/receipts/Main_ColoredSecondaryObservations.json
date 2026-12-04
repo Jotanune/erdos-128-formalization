@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredSecondaryObservations",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 5.698252500034869,
+  "source": "bfd3464711b583ac8e92d36ebfefa37f2cbbd02c9ac58456acaa1df8c226860b",
+  "olean": "f3ca420601afec17a6f9cc076b8d9a0e2fe43d94d3a625d6b95ccae6d252cb96",
+  "local_import_sha256": {
+    "Main_ColoredSecondaryQuotas": "aaa1a10b2e9c5212757a13e34ceff5cdf249352bd345fd68c6e86f0655fabe31",
+    "Main_ColoredSecondaryCuts": "0bdc841d0e8f74a4762c76000ae91bbafa2d5f7f13f9c6fed59795ed18dea98f"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.member_complement' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.edge_decision' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.class_pair_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.cut_on_shore' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.flip_on_shore' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.cubic_on_shore' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.smaller_on_shore' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

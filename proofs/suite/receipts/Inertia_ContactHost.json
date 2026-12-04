@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_ContactHost",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.938896899984684,
+  "source": "3b63c38568e790254ae0ad4ac531e3f44769e196b81e7396c4e28af5a14bf32a",
+  "olean": "7abc79518393d1d823de9a841a483329e5155201eca7680741dc914e9a131b94",
+  "output": "'SparseHalfSuite.Schur.same_mask_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Schur.small_host_from_block' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

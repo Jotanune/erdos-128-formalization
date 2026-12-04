@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestSupplementalBand",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.422130400023889,
+  "source": "1c4217f0d722d3d34515e42c0e8ca840e6bef2157b1f38451d2a3ace76b73261",
+  "olean": "729316d6b885e8c734df6c4190489448d4fa9863dbeaae7984ca896a3727e91c",
+  "output": "'SparseHalfSuite.Cuts.supplemental_checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.supplemental_band_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

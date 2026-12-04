@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredTangentPrices",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.02746350003872,
+  "source": "25d4d6a9de49434639753efa80b246ed924d042813142496fe245dd3f84da2d5",
+  "olean": "44de0e6fede17bb8bed426f54967339047a02ea41c71472c461ba625cbb01c53",
+  "output": "'SparseHalfSuite.ColoredCuts.relaxed_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.wedge_units' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

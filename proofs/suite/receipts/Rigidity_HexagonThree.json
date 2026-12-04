@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_HexagonThree",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.947688500047661,
+  "source": "5db4465282373d815456d4b9576b766a84212d57e617a5d600e0f37f8dc47eb4",
+  "olean": "44f121f9768704eb939e80e42155090b8d8b0363cb9d95165591e337b18a693d",
+  "output": "'SparseHalfSuite.Graphon.Hexagon.excludes_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.some_opposite_absent' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "7feff7fd1eb9859bcfd0f581774510eae5fab6f2b5fa45e6c83b2bcc81f5e9e0",
+  "olean": "af7c641be55b5c707172da8867cb1ddd4251fd99181347092e518c3ca25659b3",
+  "threads": 1,
+  "seconds": 1.9858981170000334,
+  "output": "'SparseHalfSuite.Cuts.incidence_fubini' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.incidence_secant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.physical_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

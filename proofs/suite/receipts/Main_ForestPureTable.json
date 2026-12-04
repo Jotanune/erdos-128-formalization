@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestPureTable",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 16.63434759998927,
+  "source": "799b6f11ce82dc5e53716b3aee6a06d7f089807e3844265240d3b837d234ddfe",
+  "olean": "423712edf881075ad94305fff408b0164e1f6974a9b92b06c2da07a4c3136c42",
+  "output": "'SparseHalfSuite.Cuts.pure_low_cast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.pure_high_cast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.pure_record_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

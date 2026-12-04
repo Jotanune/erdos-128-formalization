@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_EqualPhases",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 19.02628629998071,
+  "source": "bd1fd482b9a51c32bcc7afe587637dd7ce0e4d37e84d78406cdc89784b742daf",
+  "olean": "3a003b6748a28fa9acd333c000a276f51fa04048f41cc71b04156b6c6f9d3b68",
+  "output": "'SparseHalfSuite.Octagon.vertex_successor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Octagon.vertex_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Octagon.equal_fibres' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Octagon.column_fibres' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

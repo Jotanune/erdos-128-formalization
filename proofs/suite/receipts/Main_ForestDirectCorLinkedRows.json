@@ -1,0 +1,14 @@
+{
+  "module": "Main_ForestDirectCorLinkedRows",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.742765299975872,
+  "source": "3bf8b0e3f2c75fb18a85d7f3e61ebe31827044718e33f6813074401b3e4f00cf",
+  "olean": "bdc4a3b1ec82de0305d05eb363e1e4089fb130ca11aa38513107e9cd57588303",
+  "local_import_sha256": {
+    "Main_ForestDirectCorLinked": "968b0cd2d3559e33084a52caa2b623f3a66833e21a296001c6251f7c0020d64a",
+    "Main_ForestSharedRows": "7e513cde23348ae0f9edc6ac8a690bbaf7a5eac1bc3262fa3cb1f452fc0ab022"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.Correlated.joint_book_physical' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.Correlated.linked_row_terminal' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

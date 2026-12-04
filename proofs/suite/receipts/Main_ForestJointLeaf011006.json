@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestJointLeaf011006",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 17.88847199996235,
+  "source": "3d5c12311eec10fdbe37746faf01375ec36963bee001ea2d313fc47aec684fa7",
+  "olean": "7f814c7fdfbebf8e48dcabf7dc37b143348f2952fc2a5fb70835aaca677b803b",
+  "output": "'SparseHalfSuite.JointLeaf011006.checked' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.JointLeaf011006.terminal' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n"
+}

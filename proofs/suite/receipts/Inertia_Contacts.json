@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_Contacts",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 2.7492963999975473,
+  "source": "cec46e2800263e17b3cd8a69d128c075a00fbc301e2dad3c50066a239c3a17ce",
+  "olean": "491db6ae40ce2fffed9eb3da10413f481a362d497ba9d81f8c40521c4e6357c6",
+  "output": "'SparseHalfSuite.Contacts.clique_enumeration' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Contacts.size_bound' depends on axioms: [propext, Quot.sound]\n"
+}

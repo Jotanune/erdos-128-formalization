@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "a963596f6f6ed62dcc5168324d13ee3b52ab28963dca0262c944c8d20e43c342",
+  "olean": "fa075e7ab1933e64161656c39fa13128dd141922e404c5999680f66840ecc38a",
+  "threads": 1,
+  "seconds": 3.072570138996525,
+  "output": "'SparseHalfSuite.ParityModel.petersen_iso' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ParityModel.push_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ParityModel.complete_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ParityModel.petersen_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ParityModel.pentagon_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

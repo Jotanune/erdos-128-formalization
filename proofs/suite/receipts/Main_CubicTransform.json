@@ -1,0 +1,10 @@
+{
+  "module": "Main_CubicTransform",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.772716399980709,
+  "source": "edf497d3be9d818a9e105f94b7636e30849b3e6cb7e709c4941d69d895e5d1f6",
+  "olean": "0f0722f9e715e904ff3fce3a2b0bd8ac9e168cc4fc8881d94c7919d4826e9b69",
+  "output": "'SparseHalfSuite.CubicLaw.quota_mono' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubicLaw.proportional_quota' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubicLaw.scale_quota' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubicLaw.complement_quota' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

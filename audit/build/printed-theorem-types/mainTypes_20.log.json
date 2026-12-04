@@ -1,0 +1,30 @@
+{
+  "name": "mainTypes_20",
+  "command": [
+    "wsl",
+    "-d",
+    "Ubuntu-24.04",
+    "--user",
+    "root",
+    "--cd",
+    "/mnt/d/Proyectos/Mates/Erdos128/arxiv_suite_v2/build/printed-theorem-types",
+    "--exec",
+    "/usr/bin/timeout",
+    "-k",
+    "0.1",
+    "59",
+    "/usr/bin/unshare",
+    "--mount",
+    "--propagation",
+    "private",
+    "/bin/bash",
+    "./lean_native.sh",
+    "mainTypes_20.lean"
+  ],
+  "seconds": 18.86296289996244,
+  "returncode": 0,
+  "threads": 1,
+  "timeout": 59,
+  "output": "TYPE SparseHalfSuite.Census.bank_physical\nSparseHalfSuite.Census.bank_physical : ∀ (x : SparseHalfSuite.Census.index),\n  SparseHalfSuite.Census.value (SparseHalfSuite.Census.graphAt x) ≤ 7 / 100\n'SparseHalfSuite.Census.bank_physical' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\nTYPE SparseHalfSuite.Census.bank_population\nSparseHalfSuite.Census.bank_population : ∑ b, (SparseHalfSuite.Census.bank b).size = 1945\n'SparseHalfSuite.Census.bank_population' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\nTYPE SparseHalfSuite.Census.census_maximum\nSparseHalfSuite.Census.census_maximum : IsGreatest\n  (Set.range fun x => SparseHalfSuite.Census.value (SparseHalfSuite.Census.graphAt x)) (7 / 100)\n'SparseHalfSuite.Census.census_maximum' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\nTYPE SparseHalfSuite.CenteredCensus.bank_degree_band\nSparseHalfSuite.CenteredCensus.bank_degree_band : ∀ (x : SparseHalfSuite.CenteredCensus.Case)\n  (i : SparseHalfSuite.CenteredCensus.Sites (SparseHalfSuite.CenteredCensus.recordAt x)),\n  2 / 25 ≤\n      R3Spectral.row (SparseHalfSuite.ReplayBounds.fullAdj (SparseHalfSuite.CenteredCensus.recordAt x).graph)\n        (SparseHalfSuite.Census.weight (SparseHalfSuite.CenteredCensus.recordAt x).graph) i ∧\n    R3Spectral.row (SparseHalfSuite.ReplayBounds.fullAdj (SparseHalfSuite.CenteredCensus.recordAt x).graph)\n        (SparseHalfSuite.Census.weight (SparseHalfSuite.CenteredCensus.recordAt x).graph) i ≤\n      919 / 2500\n'SparseHalfSuite.CenteredCensus.bank_degree_band' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\nTYPE SparseHalfSuite.CenteredCensus.bank_strict\nSparseHalfSuite.CenteredCensus.bank_strict : ∀ (x : SparseHalfSuite.CenteredCensus.Case),\n  SparseHalfSuite.CenteredCensus.physicalValue (SparseHalfSuite.CenteredCensus.recordAt x) < 7 / 100\n'SparseHalfSuite.CenteredCensus.bank_strict' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\nTYPE SparseHalfSuite.CenteredCensus.enlarged_maximum\nSparseHalfSuite.CenteredCensus.enlarged_maximum : IsGreatest\n  (Insert.insert\n    (SparseHalfSuite.CenteredCensus.centeredValue\n      (SparseHalfSuite.FiniteCheck.realMatrix (SparseHalfSuite.SphericalExact.adj R2Controls.g1))\n      (SparseHalfSuite.Regular.uniform (Fin 100)))\n    (Set.range fun x => SparseHalfSuite.CenteredCensus.physicalValue (SparseHalfSuite.CenteredCensus.recordAt x)))\n  (7 / 100)\n'SparseHalfSuite.CenteredCensus.enlarged_maximum' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\nTYPE SparseHalfSuite.Cuts.Archive.Historical.Entire.nominal\n@SparseHalfSuite.Cuts.Archive.Historical.Entire.nominal : ∀ {I : Type} [inst : Fintype I] [DecidableEq I]\n  {E : I → I → Prop} [inst_2 : DecidableRel E],\n  Symmetric E →\n    Irreflexive E →\n      SparseHalfSuite.PathStructure.TriangleFree E →\n        ∀ {w : R3Spectral.V I},\n          SparseHalfSuite.capacities w →\n            R4Rounding.LargeCut (2 / 47) →\n              SparseHalfSuite.Cuts.DensityCut (Set.Iio (2486 / 10000)) (1 / 25) →\n                SparseHalfSuite.Cuts.DensityCut (Set.Ioi (3197 / 10000)) (1 / 25) →\n                  SparseHalfSuite.beta (SparseHalfSuite.Minimum.matrixOf E) w < 49 / 2000\n'SparseHalfSuite.Cuts.Archive.Historical.Entire.nominal' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\nTYPE SparseHalfSuite.Cuts.Archive.Historical.Entire.universal\n@SparseHalfSuite.Cuts.Archive.Historical.Entire.universal : ∀ {I : Type} [inst : Fintype I] [DecidableEq I]\n  {E : I → I → Prop} [inst_2 : DecidableRel E],\n  Symmetric E →\n    Irreflexive E →\n      SparseHalfSuite.PathStructure.TriangleFree E →\n        ∀ {w : R3Spectral.V I},\n          SparseHalfSuite.capacities w →\n            R4Rounding.LargeCut (2 / 47) →\n              SparseHalfSuite.Cuts.DensityCut (Set.Iio (2486 / 10000)) (1 / 25) →\n                SparseHalfSuite.Cuts.DensityCut (Set.Ioi (3197 / 10000)) (1 / 25) →\n                  SparseHalfSuite.beta (SparseHalfSuite.Minimum.matrixOf E) w < 49 / 2000 - 1 / 2 ^ 7000000\n'SparseHalfSuite.Cuts.Archive.Historical.Entire.universal' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n",
+  "source_sha256": "d43e69e8d76e3328c335c83266c3c09192510f2f86b06a05c9dd2d578301e519"
+}

@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "fee4c7b506bb686b150e54a6f1827ab6b97ef393222da0dfc5ad8f9fc5bcdce5",
+  "olean": "bdc4a3b1ec82de0305d05eb363e1e4089fb130ca11aa38513107e9cd57588303",
+  "threads": 1,
+  "seconds": 2.109994040001766,
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.Correlated.joint_book_physical' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.Correlated.linked_row_terminal' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

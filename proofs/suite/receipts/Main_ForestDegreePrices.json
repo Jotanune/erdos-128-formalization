@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestDegreePrices",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.847482800018042,
+  "source": "e063eb0066f9d8d61d935ba747b5f506553dc6094895b70f8093b4f9b1919aa3",
+  "olean": "63c14981673c01e7e931dc770307a0ea297213d187b9bd0426254f4c0fe3c684",
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.product_corners' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.scalar_degree_tests' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.degree_receipt_of_tests' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

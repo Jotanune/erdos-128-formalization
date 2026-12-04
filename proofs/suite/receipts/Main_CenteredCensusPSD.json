@@ -1,0 +1,13 @@
+{
+  "module": "Main_CenteredCensusPSD",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.814514599973336,
+  "source": "001077242dcf236d028c6b63288d0922f443cea9228a8f523fb2c0730847aa30",
+  "olean": "9362b66ef07c6f28f9768850f1d82b6a1f4646f9fafa055a69b1837852a36194",
+  "local_import_sha256": {
+    "Main_CenteredCensusValue": "e83906683e99e5a75c82eb95eba5abe5eee5cdb37654d998827a73a91c8c5343"
+  },
+  "output": "'SparseHalfSuite.CenteredCensus.diagonal_psd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CenteredCensus.gram_psd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CenteredCensus.restore_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

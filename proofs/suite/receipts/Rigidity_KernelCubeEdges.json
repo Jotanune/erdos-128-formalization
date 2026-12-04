@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelCubeEdges",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.558792099996936,
+  "source": "6398eea5f0b1ba0e60a16b0c1e91d6114b0bf50e81c518aa06ed14ebfecd0ce1",
+  "olean": "828d670867cecf46baab0d73592c1cbc12b366a10c1f4acadae050b31d844648",
+  "output": "'SparseHalfSuite.Graphon.cube_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.match_needed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.core_or_side' does not depend on any axioms\n'SparseHalfSuite.Graphon.cube_dominance' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

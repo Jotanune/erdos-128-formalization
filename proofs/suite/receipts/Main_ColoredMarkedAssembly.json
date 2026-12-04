@@ -1,0 +1,16 @@
+{
+  "module": "Main_ColoredMarkedAssembly",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.050036299973726,
+  "source": "132c703cf557b91bf1093ca984be580be4187376d64e26c8c4081b925bd58205",
+  "olean": "c272e56fe15536b9d04e3624e77c0559ba37f75292342ae7dcc912128874a615",
+  "local_import_sha256": {
+    "Main_ColoredMarkDescriptors": "be86d42c5245c04a2f696e2e66c0fc808c2924f68f9cc135e152d62f48954db6",
+    "Main_ColoredFrozenContext": "ccb3f93c52d8153489bb4e91c8253cb52d97b8ecf8062b6855cdebe71313fc35",
+    "Main_ColoredMarkedFieldLaw": "44376a5158ef11a1ac72b2a8402dd9d69fb5b58d1e1a729fa3932b4614d924c1",
+    "Main_ColoredLinearAssembly": "1810f5e7128e3affef1b3574d60a089b85b49df56d3eb4c64cdb10bf94c70abe"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.mark_primitive_price' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.marked_ledger' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_Independent",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.071569500025362,
+  "source": "5a23d980806bb3bd87c3fb1eec3abc30df57f4f846b2d1f327b3b304bcd7d71d",
+  "olean": "0089a797bbf8b1461a5f2645fd8b00eaf0cf702dda5fd907ff884440ade2a9a8",
+  "output": "'SparseHalfSuite.Independent.member' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Independent.in_hood' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Independent.branch' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Independent.small_recurrence' depends on axioms: [propext]\n'SparseHalfSuite.Independent.up_to_five' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

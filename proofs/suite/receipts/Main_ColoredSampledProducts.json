@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredSampledProducts",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 5.387210399960168,
+  "source": "a827daa22f5241b819023805e94fe2b98d605bf4d017ec4eff933b7f7d780714",
+  "olean": "75d4987ebd0a0dbb7eff79ab6efda9a66c9a1216adcb969fe475d0d20a5e8c23",
+  "local_import_sha256": {
+    "Main_ColoredSeparatedPrices": "e8987a0bfe36d5e1e942dedfb3b846aa8b11480f373342df66af0aa4f78abbaf",
+    "Main_ColoredSampledMoves": "e68a074abe2ec4b68e09450963485ab398b00331d34584c3e86325e1c60d2385"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.pairKind_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.oriented_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.geo_price_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.sample_product' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_LeastCharacter",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.9513905000058,
+  "source": "4d01ff644a74eaf6cac7994ad95aeaafd8555b2766c734f85ca6f5816a1411c2",
+  "olean": "bbfae438427f51744ed1fd4e56c08d12098cdb468f031103c9621153b550963a",
+  "output": "'SparseHalfSuite.Regular.least_character' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.fourth_central' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.eighth_central' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

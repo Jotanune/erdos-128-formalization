@@ -1,0 +1,13 @@
+{
+  "module": "Main_ForestArchivedDegreeGrid",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.147754300036468,
+  "source": "be393207909db6120c3eefd274b7b658d38124091bbf5727d72723898f9c9b55",
+  "olean": "c63e5d67aca376407bf4d490d0a955956df58e88619537d1daae7e175d90a956",
+  "local_import_sha256": {
+    "Main_ForestDegreeSlabs": "071dd7b1c8e7afb59fd6488990483b0d8158218ab5254ab8b79f0c768aeec4a4"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.locate_slab' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.grid_degree_receipt' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

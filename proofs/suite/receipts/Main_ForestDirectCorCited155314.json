@@ -1,0 +1,13 @@
+{
+  "module": "Main_ForestDirectCorCited155314",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 57.42629670002498,
+  "source": "75479c8d39f99975b4aeba7ee6072d9bf0821924373e272b5cbae0f146774b3b",
+  "olean": "671db396b0b5f86ba7742030af7d9e4ad152c25a43d6e4588ca1ce186ed9edc2",
+  "local_import_sha256": {
+    "Main_ForestDirectCorLinkedRows": "bdc4a3b1ec82de0305d05eb363e1e4089fb130ca11aa38513107e9cd57588303"
+  },
+  "output": "'SparseHalfSuite.DirectCorCited155314.plain_ok' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.DirectCorCited155314.smooth_ok' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DirectCorCited155314.layout' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.DirectCorCited155314.verified' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

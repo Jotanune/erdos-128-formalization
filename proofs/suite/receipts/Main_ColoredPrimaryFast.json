@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredPrimaryFast",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.2384841999737546,
+  "source": "b8ee9c409d8a8aff307d502e0dc71b676c38860e5ca6e75fcc5a6c0ef35ca681",
+  "olean": "509b54e473df7ae0b689c1391d228718b2997596b1a4b20880f6647bb9716e55",
+  "local_import_sha256": {
+    "Main_ColoredBooleanReferenceFast": "fc7583922e3e815eeb1ab3bc929749393f018075ea09e319ed613bd154b11708",
+    "Main_ColoredPrimaryOrbit": "ad791054e28eff5268ce1c1d50645c351dedf670a99bcdacfe702714daa04ed8"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.cached_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.fast_num' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.fast_label_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

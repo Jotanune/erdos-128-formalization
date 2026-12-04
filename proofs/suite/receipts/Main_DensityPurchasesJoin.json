@@ -1,0 +1,13 @@
+{
+  "module": "Main_DensityPurchasesJoin",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 2.276291699963622,
+  "source": "e50bc168923a423dad8c6fac815389b039138b1cba3bfab25de1125681a3d330",
+  "olean": "d7923dd440272f2cb83eeba061a0f1e8f6b2ee7ad644223f742efedcc71fcadd",
+  "local_import_sha256": {
+    "Main_DensityMatching": "14f6a0104ed328336309f709066177ea8440449bda2db7c27c60c8ea9706c419"
+  },
+  "output": "'SparseHalfSuite.DensityWindow.fixed_quota' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

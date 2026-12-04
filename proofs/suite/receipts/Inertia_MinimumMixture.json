@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_MinimumMixture",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.17141619999893,
+  "source": "4ae5b6df7e55e2f9c1ea932e63b9ad7f329d03e2a10aded14e83c6040544d7fc",
+  "olean": "56bd6608c55c1c9a3436c120de142e4c1871a170090a40c9b4c71254c5c96593",
+  "output": "'SparseHalfSuite.Balance.law_compact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.finite_mixture_projection' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

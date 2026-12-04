@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "8567eb0bc94f44eb13447fe56655700b60d06d7c1b322b03d18a420e287956c5",
+  "olean": "28459278cadf36ca1b0644640d5ee9735c6e937c43dab525eafa66bfe0a5a678",
+  "threads": 1,
+  "seconds": 3.914572614001372,
+  "output": "'SparseHalfSuite.ForestArithmetic.JetSound.constant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.JetSound.variableJet' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.JetSound.neg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.JetSound.add' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.JetSound.mul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.JetSound.divPositive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.JetSound.powNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,32 @@
+{
+  "module": "Main_ControlExtremaBookOrdinary",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 19.535910200036597,
+  "source": "76e0e43b07454622e97044dafb1af5da65fadd5bfa664262b73dbaf8a3380e4c",
+  "olean": "484ea246915c1ec0a62b44727f22b17a5231ce1e18334f08107107418343aec5",
+  "local_import_sha256": {
+    "Main_ControlExtremaBatchProof000": "3f4184efabf740e0088c49fa9830b3d91af65cad1e82c87ab07572aadcf6f854",
+    "Main_ControlExtremaBatchProof001": "7a08239c575d8061ea763592aa8a7de5c1dfc6573f2679014f4b175e548f2a71",
+    "Main_ControlExtremaBatchProof002": "ffd6ef00891f724faadc2c06f6a1c8dbdeb65b0cd9373555f428da6cb67aeb68",
+    "Main_ControlExtremaBatchProof003": "7ee256657dd3b66c91d4467d17e7fdefaa3ccac35e68370c953a2956a6eac8de",
+    "Main_ControlExtremaBatchProof004": "3f9f6d158046cb1ec2c40657ff1e4b6db975afc13542ce2f30b5c63c0d5ec60b",
+    "Main_ControlExtremaBatchProof005": "e428a77fbc5b559085cd38e3f1d7680ac1483b41d784726b281d4b60a5d2ceb3",
+    "Main_ControlExtremaBatchProof006": "f1ec0ba94e84fe5e87456d03bc7189611a7c097050ae07226aff8195724e79b0",
+    "Main_ControlExtremaBatchProof007": "692bace43ecde3dd69b71fb3f35f59bb994485d6498c7b90f44589837875f23f",
+    "Main_ControlExtremaBatchProof008": "c1d9b9beb0c75fe03f0d77db4b214c26ac47bbdf1e0393c155b5d068a5611ce8",
+    "Main_ControlExtremaBatchProof009": "800e835488c5b921709b73302923afae5ebe803e7a873e5e82b289d734486f6d",
+    "Main_ControlExtremaBatchProof010": "5f7b4e44d5e378ab81455a18b932351639912e6ac9f3129bddd30c3511ec4542",
+    "Main_ControlExtremaBatchProof011": "bd3f2ed11358ceba62b4a74a455cf05029daf667aff99536743fe0bea12b6ddc",
+    "Main_ControlExtremaBatchProof012": "47bf9c931b6d95980c8f268e367572f7e803a39926b01c804b1ce1aff6680be7",
+    "Main_ControlExtremaBatchProof013": "e0fd6f90f8eb0450642a666fab7601e2fad1a2eab191eb6e63818e992b51ed85",
+    "Main_ControlExtremaBatchProof014": "13d3562cd58245cfbe7d74d60fac87b8d137c2fe84df2074d88bd57c03faf8f9",
+    "Main_ControlExtremaBatchTail000": "10830d7ef1d4e88e62c8f77facd6a6ba1a027235f8c0e26ea83270a48aefcecd",
+    "Main_ControlExtremaBatchTail001": "5a44a5e1373fc47eb5560a05c4eab95339d3f92fa6be45a852da0fb2addafc84",
+    "Main_ControlExtremaBatchTail002": "55c0e4ea9a957db16cb93931097c56e336987e64880fd8ad34223668f29d2851",
+    "Main_ControlExtremaBatchPivot059_00": "c84380d249b6bf22bb3a15ce50e741f68a748e04be37d0bb36981c382e7af0d3",
+    "Main_ControlExtremaBatchCase006": "be536b3af7a3d3bab60e74ed63c017315a8787aaec61c7e285f58490e9ea8ca8"
+  },
+  "output": "'SparseHalfSuite.ControlExtrema.last_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlExtrema.last_pivots' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ControlExtrema.last_exact' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ControlExtrema.fixed_costs' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

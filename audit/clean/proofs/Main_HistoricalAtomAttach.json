@@ -1,0 +1,19 @@
+{
+  "cache_sha256": [
+    "8900622daa2bfb76c22f6158a87ee6093aec8e1e76d9640579941cb627b761d4",
+    "0897e1b66d7ec75dfeb981660fec60190eddb734043d4c3997c4f5e9cd4df8de",
+    "be5047ab4ffa3f496130c7a83331680d615135d373ad565b538ea3a969479013",
+    "1ed39c3c659060893bbdee7d0c7a736d01534e37a3a32dfe94b6db5bc16b1fab"
+  ],
+  "closure_sha256": "30f45b1fb5e0fd479004ca7d42fd1aa42aa5f0d8d25515e52d0b6e45bc1fb5fd",
+  "compiler_sha256": "cbf5fd536e142ef1beaccf33f788fd8a7f3f29fb214e75c11319a8d8677b4b2b",
+  "compiler_switches": [],
+  "kind": "independent_reelaboration_with_identical_direct_inputs",
+  "olean": "d15295c0e4b95fb16652e116d5c02b8001c9824add1baf09a8a6fb487ef876f4",
+  "output": "'SparseHalfSuite.HeavyFibre.attach' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.HeavyFibre.uniform_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.HeavyFibre.core_bills' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "receipt": "build/historical-atom-replay/Main_HistoricalAtomAttach.independent.json",
+  "receipt_sha256": "faeaa39b0ef705aa84bfb23e15fc9dfb3c03642db69d94cf9038f5417d87853c",
+  "runner_sha256": "4e436d7e230823af87c43dc6681fff2e9b9dcd3a3d2d9bc65a60726af38f8ab6",
+  "seconds": 14.709067800024059,
+  "threads": 1
+}

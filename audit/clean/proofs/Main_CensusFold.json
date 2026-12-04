@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "12672a65d3895726be9e69a2825d7ad0db45d31d0eac4d687afabd2ce6c41810",
+  "olean": "21aed0501dca24a3f0244ee028298bbffc0eac77dce6ff5291d587910e35da48",
+  "threads": 1,
+  "seconds": 2.076978457000223,
+  "output": "'SparseHalfSuite.Census.inner_charge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Census.outer_charge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Census.packet' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Census.dot_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

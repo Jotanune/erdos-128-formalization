@@ -1,0 +1,159 @@
+{
+  "type": "discovery",
+  "candidate": {
+    "name": "b03-uniform-low-cut-extension",
+    "topic": "weighted-half-energy-in-first-step-low-cut-band",
+    "direction": "upper",
+    "envelope": "min",
+    "formulas": [
+      {
+        "constant": "489/20000",
+        "slopes": [
+          "0"
+        ]
+      }
+    ],
+    "hypotheses": [
+      "finite-simple-triangle-free-graph",
+      "normalized-nonnegative-capacities",
+      "same-optimal-cut"
+    ]
+  },
+  "ledger": "restricted-family",
+  "domain": {
+    "parameters": [
+      "i"
+    ],
+    "box": [
+      [
+        "401/10000",
+        "411/10000"
+      ]
+    ],
+    "constraints": [],
+    "strict": [
+      {
+        "constant": "-401/10000",
+        "slopes": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "semantics": {
+    "scope": "restricted",
+    "ledger": "restricted-family",
+    "impact": 39,
+    "hypotheses": [
+      "finite-simple-triangle-free-graph",
+      "normalized-nonnegative-capacities",
+      "same-optimal-cut"
+    ],
+    "external": [],
+    "masses": [],
+    "requires_mass": false,
+    "closes_front": null
+  },
+  "certificate": {
+    "kind": "b03-audited-low-cut-extension",
+    "audit": "cycles/b03/audit.md",
+    "audit_sha256": "032db525ed2c7bfb83615dca3d8a522377fa2c847824cc85572411bd19de29cb",
+    "arithmetic": "cycles/b03/audit_certificate.py",
+    "scope": "401/10000 < i <= 411/10000",
+    "conclusion": "beta < 489/20000",
+    "full_guard": "0 <= i <= 411/10000 implies beta < 489/20000"
+  },
+  "verification": {
+    "verified": true,
+    "code": "b03-independent-exact-low-cut-guard",
+    "strict_extension": "401/10000 < i <= 411/10000",
+    "full_guard": "0 <= i <= 411/10000 implies beta < 489/20000",
+    "minimum_contradiction_gap": "611091/67108864000",
+    "added_volume_fraction": "8428728832/21532919685"
+  },
+  "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+  "campaign_ref": "journal:campaign:b03-uniform-low-cut:1:open:preflight",
+  "semantic": {
+    "allowed": true,
+    "reason": "Semantic conventions verified.",
+    "tier": null,
+    "autopsy": [],
+    "code": ""
+  },
+  "dominance": {
+    "domain": {
+      "parameters": [
+        "i"
+      ],
+      "box": [
+        [
+          "401/10000",
+          "411/10000"
+        ]
+      ],
+      "constraints": [],
+      "strict": [
+        {
+          "constant": "-401/10000",
+          "slopes": [
+            "1"
+          ]
+        }
+      ]
+    },
+    "predecessors": [
+      "certified-incumbent-on-b3-comparison-band",
+      "archived-b02-compact-cut-guard-on-b3-band",
+      "archived-two-reference-02480-on-b3-band"
+    ],
+    "regimes": [
+      {
+        "relation": "stronger",
+        "where_nonnegative": [
+          {
+            "constant": "1/100000",
+            "slopes": [
+              "0"
+            ]
+          },
+          {
+            "constant": "0",
+            "slopes": [
+              "0"
+            ]
+          },
+          {
+            "constant": "31/100000",
+            "slopes": [
+              "0"
+            ]
+          }
+        ],
+        "where_positive": [
+          {
+            "constant": "1/25000",
+            "slopes": [
+              "0"
+            ]
+          }
+        ],
+        "witness": [
+          "203/5000"
+        ],
+        "incumbent": "archived-b02-compact-cut-guard-on-b3-band"
+      }
+    ],
+    "grid_counts": {
+      "stronger": 4,
+      "redundant": 0,
+      "weaker": 0
+    },
+    "incompatible": []
+  },
+  "verified": true,
+  "promoted": true,
+  "opens_campaign": true,
+  "impact": 39,
+  "event_ref": "journal:discovery:restricted-family:b03-uniform-low-cut-extension",
+  "event_sha256": "541050e3f579f25929bdc6110479995f8659d69a61806dfdcabffc0aa641b593"
+}

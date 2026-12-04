@@ -1,0 +1,14 @@
+{
+  "module": "Main_ForestArchiveBitCohort",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.061280300025828,
+  "source": "c9462c6fcc10de20c41fc91712bfa9cff7efcc7cf7c450b506d0c5e88db2786b",
+  "olean": "306bf3c5dd49912375d48ed04240bc81ee49378fe8c2d54576b7d849a37b1f02",
+  "local_import_sha256": {
+    "Main_ForestArchiveBitmap": "9b7a3d0aebe93bad6b5d915be77598b6d2214ab6c2c8156ca7040c4f2a796cb0",
+    "Main_ForestArchiveCohort": "e86240769b12c8c5a49c165c9cf8a18ad02dcc0d372333e4d0184a61e99cbb83"
+  },
+  "output": "'SparseHalfSuite.Cuts.Archive.indexedBits_active' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

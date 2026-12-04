@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredMarkDescriptors",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.08126170001924,
+  "source": "d52208f10e6dbdbc5ee260ea4157004421aae9f473ec31627235d7e6bec2481d",
+  "olean": "be86d42c5245c04a2f696e2e66c0fc808c2924f68f9cc135e152d62f48954db6",
+  "local_import_sha256": {
+    "Main_ColoredOriginalRegions": "b6938b412508f798caffbf86f3a5ba4ae7c707eb7b946667131887456fad45a8",
+    "Main_ColoredMarkedOrbitData": "71839d55d924cf8b6897cc0b009d6f4d5db498ccc64c7dfc55df89d71e1b1976"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.mark_sign' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.mark_descriptors' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.mark_description' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

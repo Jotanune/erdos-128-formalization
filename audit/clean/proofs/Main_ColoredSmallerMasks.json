@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "5f189b806bfc27f99aaef8ffe7221d9059a8fc2fe52096252067b243cc37bcc0",
+  "olean": "ba2840d81dba61c38c3c79a87e7f5a88dc85533b5620d64c97ca6a110135e2c6",
+  "threads": 1,
+  "seconds": 1.95388460599861,
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.bitList_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.bitList_at' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.small_indices' does not depend on any axioms\n'SparseHalfSuite.ColoredCuts.FlagEncoder.small_graph_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.small_graph_at' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.small_model' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

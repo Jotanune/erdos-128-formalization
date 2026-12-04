@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyEntryBounds",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.559100700018462,
+  "source": "fde36831eb0f40dbde0e552d7d32333d65ffc4bc6ccf1a3b2bc6709c36c38237",
+  "olean": "7ee343c51d6528a48467e5b2799f91fb6c3a47eb4188690f63be44ecb8fffa63",
+  "output": "'SparseHalfSuite.ReplayBounds.positive_box' depends on axioms: [propext]\n'SparseHalfSuite.ReplayBounds.mobility_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.max_box' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.tangent_entry' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.full_entry' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

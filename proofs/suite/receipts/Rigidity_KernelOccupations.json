@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelOccupations",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.867288800014649,
+  "source": "6a00d1f7c34fc6714355a8de0798dc2b0099c5b3fb693a40bd0413344be9f7b2",
+  "olean": "a75837436b607859b37e037272372220cc4d534e87cf43b45b54a434d71d6f22",
+  "output": "'SparseHalfSuite.Graphon.occupation_total' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.aggregate_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.lift_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

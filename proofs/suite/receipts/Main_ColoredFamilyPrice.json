@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredFamilyPrice",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.319568699982483,
+  "source": "37e9f6df5ebe19634e57ee67cdbe79f7665715d6fa897d801c607289cd131714",
+  "olean": "3b2a0a65653a72541b54e204487b5f40821ef6182ada84caac6cd6612ac7ca9c",
+  "local_import_sha256": {
+    "Main_ColoredFamilyForm": "8c46bc2ac1ad8b7707f359c7369fa392dbb6e8b1eba4cb11af47c3655228e8a7"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.signature_evaluation' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.signed_row_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.signed_flag_charge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.signed_flag_nonnegative' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

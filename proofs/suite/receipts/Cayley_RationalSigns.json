@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_RationalSigns",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.41737209999701,
+  "source": "016dada691b7c59c34ae476d2ac72e048f742d21d60d88542d11a03305e29a12",
+  "olean": "026aa3d74f9a520fcb8a223b1967976cb9d3a4054b23027db44881d0bfdfd06c",
+  "output": "'SparseHalfSuite.OddTransform.antipodal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.OddTransform.real_signed_from_modes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.OddTransform.real_signed_mode' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.OddTransform.rational_bisection' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.OddTransform.signed_integer' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

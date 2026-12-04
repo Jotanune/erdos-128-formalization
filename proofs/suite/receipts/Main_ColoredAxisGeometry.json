@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredAxisGeometry",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.9165775000001304,
+  "source": "b5a6651c3c860f868fde12807dd572e6e98d5052d7e25084f7d17abf1130efbb",
+  "olean": "0aec3fc8058d1834faac2de189ee99d7ca0850c40c11562b29101764d9172081",
+  "local_import_sha256": {
+    "Main_ColoredAxisLayout": "db333ed3960addc52b67ab645727b923344c4a1812fb333decd1f4075a4ffe84",
+    "Main_ColoredFastAxis": "9ff569fc088b545c18a5d277afa75c184f35f56c214926f6679bccad7e654bf3"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.physical_axes' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.marked_axis' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.plain_axis' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.axis_checked' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.axis_factors' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

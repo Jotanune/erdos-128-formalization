@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "b32007912569f06ecf86be1388ddd60e5464186d7cc03bbda26c7c735b832a01",
+  "olean": "5f9d61e8c797c32f67f147ecbf2d82d434a8eb93d79c3dab6b012c1d2f583fe6",
+  "threads": 1,
+  "seconds": 5.811842598999647,
+  "output": "'SparseHalfSuite.CenteredCensus.Batch16.accepted' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

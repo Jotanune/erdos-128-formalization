@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "9da4520cb8f4634fc4d1465cc1caad4725e70ea91084b3f74fa13b26fb42a538",
+  "olean": "2d3d0dd8a414ee3265267ff2f186555b4f6658bcaacf2ad488a50ab85cbb50a9",
+  "threads": 1,
+  "seconds": 2.719113233000826,
+  "output": "'SparseHalfSuite.ChvatalModel.neighbours_exact' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ChvatalModel.row_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.total_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.fixed_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

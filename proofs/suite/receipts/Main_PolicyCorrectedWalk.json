@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyCorrectedWalk",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.314288099994883,
+  "source": "b6dd6ac4100ba70d4888c11f49e630dbb4b71cf3c4d9763a34c05595adde00c7",
+  "olean": "8620a0194fcb67ce3f28abb35698e6f2fd69390e3d78ab2b5ca668d2df86e6a7",
+  "output": "'SparseHalfSuite.ReplayBounds.corrected_walk_real' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.certificate_oriented_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredExtensionsOnPacket",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 7.347262200026307,
+  "source": "be1585afb23c08ec768191c93443ef4a3d3b9635a530d6822d4651578f0b2d50",
+  "olean": "9699e4f6edf17e4e1e3b6c18c848ff40d4bd9503c4dc264aa5437e4734c7bb88",
+  "local_import_sha256": {
+    "Main_ColoredProjectionTransfer": "d9941c0944860ff220a3a8e3f6eb36baa09d0311d0dcd4d913e1f1d9800de11f",
+    "Main_ColoredJointTapes": "3e007d4179e554b41cdae76aa14edaf2e6d46f72b1e299e8992fa9971c89e3da"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.pay_core' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.pay_subcut' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.parsed_geometry' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.original_extensions' depends on axioms: [propext, Lean.ofReduceBool]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.extension_line' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.lower_payment' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

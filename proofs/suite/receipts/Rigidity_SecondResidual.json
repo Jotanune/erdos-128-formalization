@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_SecondResidual",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 17.68202879995806,
+  "source": "536325c843967db365854a88803991e4115c0187a3aa14abdfcc709a6dc62288",
+  "olean": "62ec642fec227a4f72378e608bb53cdd53827a3c7f128d7f38f9704a8b0ca67c",
+  "output": "'SparseHalfSuite.Graphon.SecondOccurrence.reduced_stars' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.independent_triples' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.residual_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.residual_weights' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

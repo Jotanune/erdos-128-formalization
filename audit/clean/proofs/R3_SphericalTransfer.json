@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "f316da19914c2d7d7eb6d3f2823bfee0d19c580d698fbec97942e922c3d19a61",
+  "olean": "8a70f9cb57d7740486e76c11fa374d1501357633761f6292d1a58d920a0c9c41",
+  "threads": 1,
+  "seconds": 2.9765586939975037,
+  "output": "R3_SphericalTransfer.lean:112:14: warning: this tactic is never executed\nnote: this linter can be disabled with `set_option linter.unreachableTactic false`\nR3_SphericalTransfer.lean:112:4: warning: 'all_goals ring' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\n'R3Spectral.sharpSphere' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

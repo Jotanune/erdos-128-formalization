@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_FoldedCube",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.104501199966762,
+  "source": "c149976acb4d8e284f4d3ad6ac1015b7e44e8e253b1620cd8528ef69b5cd3d0f",
+  "olean": "d529db64c670e1421ecde4047517b76e256ff5ccbbbe9ba7c999734efca62692",
+  "output": "'SparseHalfSuite.FiveNeighbours.code_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiveNeighbours.code_adjacency' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiveNeighbours.bits_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiveNeighbours.bits_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiveNeighbours.bits_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

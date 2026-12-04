@@ -1,0 +1,18 @@
+{
+  "module": "Main_ColoredFamilyForm",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.801811799989082,
+  "source": "d89418c680f2d764727ed6f6efcc3e77290eb80b71b8d265c2b13fd8139a198a",
+  "olean": "8c46bc2ac1ad8b7707f359c7369fa392dbb6e8b1eba4cb11af47c3655228e8a7",
+  "local_import_sha256": {
+    "Main_ColoredOrdinaryFields": "47f5b40e15982de2788d143cf2a0ec5fd6820e48514795cbf6917d623f82aa63",
+    "Main_ColoredWedgeSigns": "cc0c0be90725768e5f19a7e1ed5070fa522189db2a0bd1bdc26947bad0bbe6bd",
+    "Main_ColoredSecondaryWindow": "717de395615ca004826153ecf7b072c12127513a60d1ae4163a17ffeece87c4f",
+    "Main_ColoredProductFactors": "4a7531464d1b21564580e1a75bb52125ee059d8baf595a429ec179817e9d4502",
+    "Main_ColoredLinearCharge": "4306ff54edef24e62cc08f54631d9944cece0049b0e017b35b11ef3359040edd",
+    "Main_ColoredCollectionReader": "e20f5f940863724192d3c19239884c0d7c80675bc3cea874f4da970009e7875a"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.checked_coefficients' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.formula_flags' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

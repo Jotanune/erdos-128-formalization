@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyMartingaleModes",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.295518800034188,
+  "source": "61ccf811182125ad38f5d3ab9e0a254b1262550ee7dd77bbbffd8af01547d0da",
+  "olean": "2a5a55a059b55616c8331b4c9fb72445d630939e76b72f5a45a578ca2a0157d8",
+  "output": "'SparseHalfSuite.ReplayBounds.modal_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.modal_bound_of_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.archived_modal_barrier' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

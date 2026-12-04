@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredAuxiliaryPrices",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.507482899993192,
+  "source": "080ef5edac82e278a4b7fc9a76ff88fe7efbf9ff5720b73041e41609e83ec390",
+  "olean": "3f7cbd8947aaa758848b7e3b026eca6325249c5de77bcb240c9e6038fc54e123",
+  "local_import_sha256": {
+    "Main_ColoredAuxiliaryOrbits": "3f7201c9d25406341a5eb5e793de17d3fd465e2c1f25395db89d88e4b84609c8"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.auxiliary_prices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.folded_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

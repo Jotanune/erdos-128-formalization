@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestRoots",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.401808800001163,
+  "source": "9711ef9a129e68fcdf6c7db6e0f84a3f9fb75ffbc94669152cdfb650bcf94fae",
+  "olean": "906ac4fa9e383092c7d6279cf89c34e9933c8b4625174e2120590905cbc49345",
+  "output": "'SparseHalfSuite.Cuts.interpolate_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.forest_root_of_violator' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "Main_ForestJointCorEnergy",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.495734199997969,
+  "source": "581002388293c01e4666ef133061741fafe43b0a4c2b6f1f8bddfb86a425193e",
+  "olean": "987af0ef8b9c92fe4b75a336d7189dbd0b55002c5b1289305c3adcd6b1c4a222",
+  "local_import_sha256": {
+    "Main_ForestDirectCorFast": "9ef9630fa42eba9192970192d6c91f063380b5eaace185b5d36146096edc2d6e",
+    "Main_ForestCenteredTerminal": "1565edaf8f31e2554c51670ab1073177b25433b5af07dba1bc1abfff7b7b1083"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.Correlated.joint_correlated_energy' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

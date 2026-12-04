@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "1368d720ed11e3bc3feede34796742faf9e09251136ffeff1881472298009572",
+  "olean": "6874479fd1fe0c110797c7e926d8f9686d93ea84617c576c9c4a9da44b951968",
+  "threads": 1,
+  "seconds": 2.7263398869981756,
+  "output": "'SparseHalfSuite.ForestArithmetic.parent_coordinate_difference_contains' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.taylor_difference_contains' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.taylor_contains' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.Expr.taylor_contains' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

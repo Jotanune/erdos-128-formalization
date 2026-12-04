@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_RationalCriterion",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.98921299999347,
+  "source": "d74f8e451bf880e08b9336ec75d3daa7a46a2b14d7c0008f6633af432164e618",
+  "olean": "4c5bae70eb40a82877cf77539bf1eb7574a140fb1aae9d26d5269d4107ffe734",
+  "output": "'SparseHalfSuite.Regular.powered_mode' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.rational_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

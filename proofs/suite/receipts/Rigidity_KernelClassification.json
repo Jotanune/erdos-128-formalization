@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelClassification",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.426671600027476,
+  "source": "5bd447df32ebe40aff7385e85dc1d49a7ed2ea67c66750e469f513f6dbb386f9",
+  "olean": "d0b0115a0fd7c36036a41eef9e8e983b3aa4d592c2eaeeff9dadf0a35678a21c",
+  "output": "'SparseHalfSuite.Graphon.independent_le_alpha' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.classification_at_floor' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

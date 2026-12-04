@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_RowPairs",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.957870999991428,
+  "source": "f1f4efb3fda165a59716333b0574e4256a781ee1f2c185e1c001757c60fc84f8",
+  "olean": "f327a406e15433245dfd4d6e9f1f5b79e0687b0c79876f96b65532bea9efe9e1",
+  "output": "'SparseHalfSuite.FiniteRows.mass_strict' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteRows.complementary_edge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteRows.row_fibre_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

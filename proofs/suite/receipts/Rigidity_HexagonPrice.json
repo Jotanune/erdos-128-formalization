@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_HexagonPrice",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.495384700014256,
+  "source": "2a2890db8ac191f0b5e6f649e20619da9fb5e772e3c5c854b0650990119244e6",
+  "olean": "67a810c05a84ddb86a64b19c151057403514bb130b5bf875732e39a0f14a0a47",
+  "output": "'SparseHalfSuite.Graphon.Hexagon.clean_discount' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.local_prices' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

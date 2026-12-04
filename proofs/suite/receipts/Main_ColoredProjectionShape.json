@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredProjectionShape",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 16.22323389997473,
+  "source": "1c13161b54fc1c8697ae108b48acf548e754e5313ea3bce0283578ed51f825ed",
+  "olean": "e612b8c10d0f531071b4a1171716274cf692e4dc48be42cb6aae7e3ccc254870",
+  "local_import_sha256": {
+    "Main_ColoredLowerReader": "6164797fbb72bb52b561c4ac50ee9fd1c98686dad949a662517e8e1e2b5d3449",
+    "Main_ColoredJointRegister": "618b4c62bcccd28728a60896418e76f70db316a35d36b82deaed357c183f4023"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.projection_programs' depends on axioms: [propext, Lean.ofReduceBool]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.priced_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

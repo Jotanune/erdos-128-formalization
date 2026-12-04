@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_PatternStep",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.4683248999645,
+  "source": "6b58ec7754f64a0c949bb8d5f3bf94833e8a247d782017e1da70d2c6a8bf1c49",
+  "olean": "aa92d2975d15da1333a9086650a8f05b0bc4bae42738e31bc0a569f9a4be6644",
+  "output": "'SparseHalfSuite.Graphon.finite_pattern_step' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.finite_marked_neighbours' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

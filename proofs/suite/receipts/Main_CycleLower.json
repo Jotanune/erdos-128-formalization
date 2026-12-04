@@ -1,0 +1,10 @@
+{
+  "module": "Main_CycleLower",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.173095499980263,
+  "source": "1620c3d6ab29dab33cc4eae95b856c52a1d8a822aa41c1eb538d79fe870a681c",
+  "olean": "1c85dba8cfb9a45bdec1af7e602c434b93d800b9fefda11bfc2981ee66f7b5fe",
+  "output": "'SparseHalfSuite.Cycle.symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.costs' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.odd_uniform_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

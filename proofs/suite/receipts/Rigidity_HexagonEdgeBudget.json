@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_HexagonEdgeBudget",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.947761100018397,
+  "source": "a045e126e2825ded5d84b60094de8a39d6735938323fad2a03b53f385ad17115",
+  "olean": "1a936419bcc2677565b3a412d2b2369bfa17d8836509dc9d33d8fd3a6e6e9e9b",
+  "output": "'SparseHalfSuite.Graphon.Hexagon.field_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.adjacent_fields' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.rotation' depends on axioms: [propext]\n'SparseHalfSuite.Graphon.Hexagon.edge_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.balanced_triple' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

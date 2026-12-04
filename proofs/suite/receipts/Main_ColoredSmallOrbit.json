@@ -1,0 +1,15 @@
+{
+  "module": "Main_ColoredSmallOrbit",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.01356749999104,
+  "source": "f020ab83ffbe711bb400606d56be57b772c69185ae6ab6c7b61a91f65e09242b",
+  "olean": "143ea5cd9c2053412def536b20a7b368890ba922b380b97cb976d062d510abf0",
+  "local_import_sha256": {
+    "Main_ColoredSmallFields": "4e931eaa846b6ef1523cf89cafc47d839de7c4c01d50f15811cec731a001375c",
+    "Main_ColoredSmallerCover": "801d616a7649ae3c09cdd2aad294266fb29095764348d4f1f8ed0ab955159f21",
+    "Main_ColoredCollectionData": "6a16445d772418015000531e7b1ef0066d8caea5741817de436d53f720705d2e"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.sparse_before' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.sparse_value' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.lower_enumeration_mean' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.small_table_entries' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_RegionalTraces",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.924730699975044,
+  "source": "b63eb8bef9aa1860960b8056127e3c0b788fae9cb40f6577c658d4e1c6a7bb42",
+  "olean": "10ce15f8987d7ff8b979c77ab7d45c72902582095afb089e00af6ac11a95e481",
+  "output": "'SparseHalfSuite.TraceCut.mass_mono' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.mass_union' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.difference_chain' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.traces_disjoint' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.TraceCut.trace_step' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.triple_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.two_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

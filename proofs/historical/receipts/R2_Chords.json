@@ -1,0 +1,8 @@
+{
+  "module": "R2_Chords",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "seconds": 3.7660000000032596,
+  "source": "9b3fe485a6006d79908b0fd0482ae9887c7de1dd0ae1e6ccd59ad350425d2941",
+  "olean": "45069b999310c4023f4867a2c12f4999b27e274e80401124b789292a588bedd2",
+  "output": "R2_Chords.lean:10:20: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\nR2_Chords.lean:13:20: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\nR2_Chords.lean:28:20: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\n'R2Odd.nextGap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'R2Odd.lowerDen' depends on axioms: [propext, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_CompletionEnvelope",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.224247000005562,
+  "source": "f0c108d38cf3323647957ae366823b5f1f31594587ab499f94f1e22ce0afc4eb",
+  "olean": "c79aad5beb49f4660b20d4174e49e0e92c54e2be2f74ee5d6c73a80e581cbfc0",
+  "output": "'SparseHalfSuite.Completion.lower_completion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Completion.high_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Completion.stopped_completion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Completion.upper_completion_greedy' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

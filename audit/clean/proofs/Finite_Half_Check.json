@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "3105ff64fe28fde8e7aec98aa0acfeec52e20dd7af52c147da2c47deb3ee7853",
+  "olean": "2fc94112263828c893d086862f62bd3a2d5a7619778a221ba41193e6f9e44c57",
+  "threads": 1,
+  "seconds": 4.194404024998221,
+  "output": "'SparseHalfSuite.FiniteCheck.vectors_complete' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.FiniteCheck.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.quota_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.even_digits' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.certified_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.certified_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

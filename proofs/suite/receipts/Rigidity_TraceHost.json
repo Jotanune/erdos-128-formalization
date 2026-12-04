@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_TraceHost",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.442009799997322,
+  "source": "e7e33def3381bc163271f45305a0db8bb63351bf60c52e01c331ce7b8f69898a",
+  "olean": "31fb0115bc40ae5df7790188c5fd0e77e09f5c8911cd7d4ac215e55338f706ce",
+  "output": "'SparseHalfSuite.FiniteRows.price_sym' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteRows.label_hom' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteRows.label_masses' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

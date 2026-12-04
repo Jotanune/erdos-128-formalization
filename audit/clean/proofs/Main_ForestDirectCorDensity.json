@@ -1,0 +1,19 @@
+{
+  "cache_sha256": [
+    "8900622daa2bfb76c22f6158a87ee6093aec8e1e76d9640579941cb627b761d4",
+    "0897e1b66d7ec75dfeb981660fec60190eddb734043d4c3997c4f5e9cd4df8de",
+    "be5047ab4ffa3f496130c7a83331680d615135d373ad565b538ea3a969479013",
+    "1ed39c3c659060893bbdee7d0c7a736d01534e37a3a32dfe94b6db5bc16b1fab"
+  ],
+  "closure_sha256": "95babf6db09008d458e26e84e8e1670e567cdc13e27167ba5f5e0c88d6e935fd",
+  "compiler_sha256": "cbf5fd536e142ef1beaccf33f788fd8a7f3f29fb214e75c11319a8d8677b4b2b",
+  "compiler_switches": [],
+  "kind": "independent_reelaboration_with_identical_direct_inputs",
+  "olean": "6e463ce92227e0be8b3ec32940b857c9a85110a11e7f2c7f75f0c938604f7ad7",
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.Correlated.density_clip_fits' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+  "receipt": "build/lean-legacy-replay/Main_ForestDirectCorDensity.independent.json",
+  "receipt_sha256": "7144eedd4bd84dd2c560ff10514b5b00de588e7b1e48d9dd6bd5c0ac1d5f03d9",
+  "runner_sha256": "4e436d7e230823af87c43dc6681fff2e9b9dcd3a3d2d9bc65a60726af38f8ab6",
+  "seconds": 16.091240099980496,
+  "threads": 1
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Model_Gram",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.956434199993964,
+  "source": "56f7ede37ef5a39a27e899e3555b5229f3890bae7672d557f3611487e24f0c05",
+  "olean": "601af9e674b4e18952b79a5a2aa607ce076727f5c10917f95c543f988faad5d7",
+  "output": "'SparseHalfSuite.FiniteCheck.cast_entry' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.gram_shift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.real_row_of_int' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

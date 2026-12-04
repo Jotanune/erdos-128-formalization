@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "02f672ec6a5b27a886a21668ce3bb842f56eca9bccd4d1ee78903ee24056a109",
+  "olean": "b3d31bde4e443336b4cdf1691646c8607b606cb80f7ec5b7a23f136c6ac95ff5",
+  "threads": 1,
+  "seconds": 29.10158841000157,
+  "output": "'SparseHalfSuite.JointFiber016_00.verified' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

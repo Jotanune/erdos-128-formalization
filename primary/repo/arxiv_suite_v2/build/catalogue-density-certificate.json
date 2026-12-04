@@ -1,0 +1,173 @@
+{
+  "result": "verified",
+  "bounded_scope": "Si \\(\\rho\\le13/50\\), o si \\(i\\le1/25\\) y \\(\\rho\\le7/25\\), entonces \\(\\beta<23/1000\\).",
+  "hypotheses": "TF finito ponderado, \\(\\rho=2E(w)\\) e \\(i\\) del mismo corte original.",
+  "raw_source": {
+    "path": "C:\\Users\\PC\\CHECKPOINT3_TOTAL_ERDOS128_20261123_121852\\01_SNAPSHOT_ORIGINAL_INMUTABLE\\A\\.aporithm\\research\\ASTRA_COTA_UNIVERSAL_023_20261117\\DENSIDAD_BAJA_Y_RESTO_DE_LA_TRAZA.md",
+    "sha256": "166769d2f1ad6253f686f716d17b7d63c3b166d40eed775916151eb6206651b2",
+    "locator": "(1), prueba y casos límite"
+  },
+  "primary_review": {
+    "path": "C:\\Users\\PC\\CHECKPOINT3_TOTAL_ERDOS128_20261123_121852\\01_SNAPSHOT_ORIGINAL_INMUTABLE\\A\\.aporithm\\research\\ASTRA_COTA_UNIVERSAL_023_20261117\\DICTAMEN_FINAL.md",
+    "sha256": "f72d25f9fec4c3787760cdd1bacfedfef7ab7c1dd98f34e9118c7904c6748837",
+    "locator": "Recepción vigente de los dos extremos de densidad"
+  },
+  "archived_interpolation_checker": {
+    "path": "C:\\Users\\PC\\CHECKPOINT3_TOTAL_ERDOS128_20261123_121852\\01_SNAPSHOT_ORIGINAL_INMUTABLE\\A\\.aporithm\\research\\ASTRA_COTA_UNIVERSAL_023_20261117\\verificar_reparto_y_densidad.py",
+    "sha256": "3e73b5741dc9b469bba8877bf7225a00141f4b8a36cb39458f8979f7406fb4c8"
+  },
+  "independent_check": "power basis and monomial-to-Bernstein transform on each rectangle",
+  "low_x_contradiction_lower_bound": "908247/21425000",
+  "largest_cap_for_low_x": "52/1243",
+  "low_x_inputs": {
+    "trace_mass": "843/3400",
+    "quota_lower": "4/25",
+    "linear_term": "41/50",
+    "cross_lower": "843/10000",
+    "xh_upper": "1/16",
+    "cap_rate": "400/1243"
+  },
+  "external_inputs": [
+    "Balogh–Clemen–Lidický, Theorem 2(a,c), with weighted blow-up and continuity"
+  ],
+  "formal_receipt": "build/density-purchases-receipt.json",
+  "formal_endpoints": [
+    "SparseHalfSuite.DensityWindow.density_thirteen_fiftieths",
+    "SparseHalfSuite.DensityWindow.density_seven_twenty_fifths"
+  ],
+  "formal_hypotheses": {
+    "SparseHalfSuite.DensityWindow.density_thirteen_fiftieths": "Unweighted low-density cut theorem of Balogh, Clemen and Lidický.",
+    "SparseHalfSuite.DensityWindow.density_seven_twenty_fifths": "None. A cut of the specified cost is assumed on the given weighting."
+  },
+  "rational_receipts": [
+    {
+      "x_per_mille": [
+        340,
+        370
+      ],
+      "P": [
+        "1243/10000",
+        "13/100"
+      ],
+      "cap": "diluted",
+      "polynomial": 0,
+      "coefficients": 12,
+      "minimum": "8474067981/772524500000000",
+      "printed_lower_bound": "1/100000",
+      "vector_sha256": "eecffc426848a73143d9908e2d385c0ba74246a4c484af6ee5df1efce952632a"
+    },
+    {
+      "x_per_mille": [
+        370,
+        392
+      ],
+      "P": [
+        "1243/10000",
+        "13/100"
+      ],
+      "cap": "diluted",
+      "polynomial": 1,
+      "coefficients": 66,
+      "minimum": "535082384432175849377522727076624239/1414899959857198238372802734375000000000000",
+      "printed_lower_bound": "3/10000000",
+      "vector_sha256": "4317559d3bdee798a746d13ef771330381590403c0f6cbf53236d8bb6f07f8ba"
+    },
+    {
+      "x_per_mille": [
+        392,
+        401
+      ],
+      "P": [
+        "1243/10000",
+        "13/100"
+      ],
+      "cap": "diluted",
+      "polynomial": 1,
+      "coefficients": 66,
+      "minimum": "29525505575194262095162556587079966374821/185453767538402687500000000000000000000000000000",
+      "printed_lower_bound": "1/10000000",
+      "vector_sha256": "441c02e53a96fd246e9bf9077fdf798f62a0590a69f2f9c1c8ec1e9d269642e0"
+    },
+    {
+      "x_per_mille": [
+        401,
+        420
+      ],
+      "P": [
+        "1243/10000",
+        "13/100"
+      ],
+      "cap": "diluted",
+      "polynomial": 1,
+      "coefficients": 66,
+      "minimum": "154467203293700013995476355106995174471643/741815070153610750000000000000000000000000000000",
+      "printed_lower_bound": "1/10000000",
+      "vector_sha256": "6ed40aa98e72166ae895bca52c8b9ddc2e4ff511deda04641f2bc83790a44117"
+    },
+    {
+      "x_per_mille": [
+        420,
+        500
+      ],
+      "P": [
+        "1243/10000",
+        "13/100"
+      ],
+      "cap": "diluted",
+      "polynomial": 0,
+      "coefficients": 12,
+      "minimum": "84929859/12070695312500",
+      "printed_lower_bound": "3/500000",
+      "vector_sha256": "248f7da64952c21914af90c1eea78ae72aab69f765a602f9f0a010df6d464775"
+    },
+    {
+      "x_per_mille": [
+        340,
+        380
+      ],
+      "P": [
+        "13/100",
+        "7/50"
+      ],
+      "cap": "explicit",
+      "polynomial": 0,
+      "coefficients": 12,
+      "minimum": "207/62500000",
+      "printed_lower_bound": "207/62500000",
+      "vector_sha256": "ee14db0525fb62d1bd6fcc205af683aafa7e48842373c5028884c0b843dd20ef"
+    },
+    {
+      "x_per_mille": [
+        380,
+        390
+      ],
+      "P": [
+        "13/100",
+        "7/50"
+      ],
+      "cap": "explicit",
+      "polynomial": 0,
+      "coefficients": 12,
+      "minimum": "281/750000000",
+      "printed_lower_bound": "281/750000000",
+      "vector_sha256": "b94a17ecfba8aa11e411d22293ed853682b6a58baf03dd92b1de4c236e252384"
+    },
+    {
+      "x_per_mille": [
+        390,
+        500
+      ],
+      "P": [
+        "13/100",
+        "7/50"
+      ],
+      "cap": "explicit",
+      "polynomial": 0,
+      "coefficients": 12,
+      "minimum": "237/500000000",
+      "printed_lower_bound": "237/500000000",
+      "vector_sha256": "32caddddacabcc1594d5b449b6c2587d928c37079f594613557d8b9a638e7617"
+    }
+  ],
+  "lean_status": "Complete physical proof of both density windows, including exact kernel identities on all eight Bernstein boxes."
+}

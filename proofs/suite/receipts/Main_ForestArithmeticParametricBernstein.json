@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestArithmeticParametricBernstein",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.541183200024534,
+  "source": "75e3093b0060728466a210ce4943445f5cbe8c44202d35cdc55503ff2dc83db7",
+  "olean": "52e77e1c3ecf29ef67f2504c8c654b5cb8d9d0594e7d68c23aa30fbc2c5d307b",
+  "output": "'SparseHalfSuite.ForestArithmetic.Expr.eval_substitute' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.Expr.checkUpper_substitute_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.checkParametricCubic_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.checkParametricQuadratic_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.checkParametricCubic_reject_reversed' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.checkParametricQuadratic_reject_reversed' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.parametric_negative_control' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.parametric_degenerate_control' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.parametric_shared_parameter_control' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

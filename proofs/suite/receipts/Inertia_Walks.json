@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_Walks",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.34418120002374,
+  "source": "6ae1a907ea14ed8c81843add820131a44ee9f5bbc8bbc94cd1225ac017f6e3b6",
+  "olean": "768b7b4d2e9717633dfd2bacd89d0e5df3492cb8be69413a43b3a5e4253c6674",
+  "output": "'SparseHalfSuite.CycleIndex.stay' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CycleIndex.single' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.CycleIndex.concatenate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CycleIndex.reverse_walk' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.CycleIndex.segment' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.CycleIndex.from_reach' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CycleIndex.parity_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

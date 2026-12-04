@@ -1,0 +1,10 @@
+{
+  "module": "Main_RestorationScale",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.240172299963888,
+  "source": "8247f25b184a4cfe37c98905721eb778309f53df4d5241a6c71192dbb3e72636",
+  "olean": "68818a1a66e4be8dd18e6c3f7f1abddc9c2ad123e8ae15822f544c7bc21fef0a",
+  "output": "'SparseHalfSuite.Cuts.restoration_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.homothetic_residual' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

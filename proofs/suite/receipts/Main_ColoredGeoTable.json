@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredGeoTable",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.311430200003088,
+  "source": "5972e7405abcddcbd5630c421ee1fda5d200446585ff8b4669b558dc86e34e87",
+  "olean": "87632b86a129d961dfb6e84b68d073a5f9cd5cce84ecf6060e18895e8dfbfc17",
+  "output": "'SparseHalfSuite.ColoredCuts.admissible_observation' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.physical_geometric_table' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

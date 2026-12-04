@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_OrbitLines",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.291005100007169,
+  "source": "33d4538f61a73acc91780426e65fe71213c9b0172c7921321e33bf531075cb1a",
+  "olean": "e3d76283723c6208ae2c2c2610e2463756de1657cbfc9aecd2d08123abe44376",
+  "output": "'SparseHalfSuite.Regular.line_character' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.origin_line' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.orbit_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.orbit_permute' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.pairing_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.pairing_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

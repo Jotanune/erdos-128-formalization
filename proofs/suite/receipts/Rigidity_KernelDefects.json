@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelDefects",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.987868900003377,
+  "source": "a51c2d47324cb0d2066ae21fc22fbea57f3da9757d7e47592ea570e835b0d2ec",
+  "olean": "3c8dd1e051e437e4fff347660e319cb7c2928611a9dc82086fe28dfedd9d8ec8",
+  "output": "'SparseHalfSuite.Graphon.common_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.common_range' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.defects_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

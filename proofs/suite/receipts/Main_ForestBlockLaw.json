@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestBlockLaw",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.090368499979377,
+  "source": "f04b0bc8aef769250902c36a906d1c069c5505ef9e163cddc3d3431d580c8f19",
+  "olean": "d7d24554d646c781fc25d2ee22bccace614f1070276a19d21b5f6d528e1db6b5",
+  "output": "'SparseHalfSuite.Cuts.right_law_probability' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.right_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.right_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.normalized_small_shore' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.row_at_mark' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.mark_residual_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

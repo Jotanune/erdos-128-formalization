@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredBranchLaw",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 17.441556100035086,
+  "source": "7695f91c3f0d72e6cbc7d01648a1a02654d89aa5cdfde3c091cca0df5efb5741",
+  "olean": "f708bf72886218a75b1863c283a5339314aa4752fdda5f13cd1ed78f49d6db6e",
+  "local_import_sha256": {
+    "Main_ColoredFamilyForm": "8c46bc2ac1ad8b7707f359c7369fa392dbb6e8b1eba4cb11af47c3655228e8a7"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.branch_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.clipped_membership' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

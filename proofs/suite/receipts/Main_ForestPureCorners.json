@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestPureCorners",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 18.166243999963626,
+  "source": "fac11561d282c52ffd04f03fe219ede8750473e3fa9fa7355637f811f4552b0d",
+  "olean": "ddfe8cf37ca0af514dfeebc2ba71be0521ff39a687249b01cf4274f7f5ca2989",
+  "output": "'SparseHalfSuite.Cuts.lerp_above' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.shore_energy_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.pure_corner_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

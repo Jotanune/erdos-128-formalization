@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_CharacterSpaces",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.925923399976455,
+  "source": "7678b4f4e495abf9492ba66b08c63e511203e1dd96b133535c52332af6ac6cda",
+  "olean": "4267cf158d1b0eb74f560f81bcc565c75405902dae2a0f6f0d137f2a3e2ebc02",
+  "output": "'SparseHalfSuite.Regular.half_power' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.power_eigenvector' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.simultaneous_characters' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

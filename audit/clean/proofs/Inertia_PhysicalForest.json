@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "7aed804677ab049ab8a8d0f5a543a320cb927124365854a26ac89833c7540ec3",
+  "olean": "915e2fda79d0a19df0c2e0e8d79fdf2109aa58449af93b00047215132aeed503",
+  "threads": 1,
+  "seconds": 3.181655319996935,
+  "output": "'SparseHalfSuite.PentagonForest.pack_at' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonForest.physical_interface' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonForest.physical_wires' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonForest.physical_forest' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "2e9bfcfc245e69d711999d53b3bc5bbf0656ceafe602e80f87cfb004bcf4011f",
+  "olean": "c3d554f0605b5498d2729ee30ea5c216f6fd05abdcaad807a6cddba08158c723",
+  "threads": 1,
+  "seconds": 2.3798302579998563,
+  "output": "'SparseHalfSuite.Cuts.Archive.Historical.lower_pass' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.Cuts.Archive.Historical.lower_root' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

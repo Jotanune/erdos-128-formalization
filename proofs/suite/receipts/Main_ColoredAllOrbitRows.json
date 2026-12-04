@@ -1,0 +1,15 @@
+{
+  "module": "Main_ColoredAllOrbitRows",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.513632099959068,
+  "source": "0ff85c15947ce5f51370964570c0ee43727d8765d9ed3bf09918664dc2dc030b",
+  "olean": "5adce9829e56dcb22cd22fc8c4c331de9b2e0c31045a847b030023f27991d46c",
+  "local_import_sha256": {
+    "Main_ColoredTableCoverage": "8cbf789ef5d1ae6f7fb37ac879e2b98da174e1554bf5b177fe172b531719ba63",
+    "Main_ColoredMarkedOrbitData": "71839d55d924cf8b6897cc0b009d6f4d5db498ccc64c7dfc55df89d71e1b1976",
+    "Main_ColoredPrimaryOrbit": "ad791054e28eff5268ce1c1d50645c351dedf670a99bcdacfe702714daa04ed8"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.flag_read' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.full_table' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.primary_table_read' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.marked_table_read' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.gram_table_read' depends on axioms: [propext, Quot.sound]\n"
+}

@@ -1,0 +1,18 @@
+{
+  "module": "Main_ForestDenseHull014",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.561458099982701,
+  "source": "5fd8ab2296d68528afc60106be2c042b96e65b3eb4908d54d4f77d787e14d8e0",
+  "olean": "9510536cfd771d272bfe209de4696fd0ce138b46136c681c01f5d15e20cad7dc",
+  "output": "'SparseHalfSuite.DenseHull014.verified' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+  "native_build_manifest": "f734608e4877c69c8881cebe81e269cf57b44e07d664fdfbc854be5048be6af7",
+  "local_import_sha256": {
+    "Main_ForestDirectCorTreeDecode": "d644742342cd5b25b1397a24b7b09993e3d5d3ea35e2e1a665e0f65a9e7a6ae5"
+  },
+  "native_runner": "34d5cced875618bcf18d0aba5bc8b1689d48f72a398249b4f690fb1e2a63c687",
+  "original_runner": "f8228bb5aeaff0ee728551fab051e9d614f8cc2dcf2b690652c6657f5622f40f",
+  "native_log": "0e56bfa6ef24b64a72f3de6c100fc8b3c2a09870e0b18c5f906174dc890d02f3",
+  "additional_library_manifest": "2119522a1a7fe1b080c3d60cf78e47bbe488bf3bea534be52310bd56900dfb3f"
+}

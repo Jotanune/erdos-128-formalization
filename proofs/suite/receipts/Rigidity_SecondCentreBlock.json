@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_SecondCentreBlock",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.810258799989242,
+  "source": "54f720348ff3cd6c8587c460818909b2a3e55e71fa885f30417a5751ebbdd3cf",
+  "olean": "29b7355f1a78a7e3ceccd3b7bbf529fe2c58cac49a80e7f0af7d711378e75453",
+  "output": "'SparseHalfSuite.Graphon.SecondOccurrence.indices' depends on axioms: [propext]\n'SparseHalfSuite.Graphon.SecondOccurrence.central_isolation' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.centre_block' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

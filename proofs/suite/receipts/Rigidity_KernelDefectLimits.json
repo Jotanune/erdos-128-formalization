@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelDefectLimits",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.612195299996529,
+  "source": "96223db9db2e118f913767d8f0555387785d9db6185da0a8f6b87459f2740158",
+  "olean": "6b0b0568923e14964b47bdaded0426af6aca0eb5672a0237c699f7663d5acb1d",
+  "output": "'SparseHalfSuite.Graphon.variances_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.defect_limits' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

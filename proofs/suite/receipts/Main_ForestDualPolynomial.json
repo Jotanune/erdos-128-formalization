@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestDualPolynomial",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.4942766999593,
+  "source": "690082f2372a47067af5cc63c017af3f13bb0e391cb59271f3146b5726a0ff93",
+  "olean": "f5acc3af896d1760c9a0d80eed9cabe88cdeac3ff7797eac5635216f45b6029c",
+  "output": "'SparseHalfSuite.Cuts.affine_forest_row' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.scalar_price_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.endpoint_purchase' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

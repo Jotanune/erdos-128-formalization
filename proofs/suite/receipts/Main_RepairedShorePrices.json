@@ -1,0 +1,14 @@
+{
+  "module": "Main_RepairedShorePrices",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.325895100017078,
+  "source": "94c2507ce491cfe68879e9a3cf6df607ba450f575c9fe44dba321c25bb2a2ef8",
+  "olean": "b7b4e7884d0c1b2d54241158c0041c289593cdb0495f4646c128317d57e7e405",
+  "local_import_sha256": {
+    "Main_RepairedShoreLevels": "901a9d90e25b782654ec5b799a462aa4e646b77f27be9be4143082a4a7971e25",
+    "Main_WindowControlsBridge": "1916735670544bd16dfc5bf6cd58a27c3c648c3226c545c0f3e61470098f94d9"
+  },
+  "output": "'SparseHalfSuite.RepairedPhysical.spread_at_median' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.support_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.median_minimizes' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

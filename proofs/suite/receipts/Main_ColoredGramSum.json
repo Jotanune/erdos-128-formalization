@@ -1,0 +1,15 @@
+{
+  "module": "Main_ColoredGramSum",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.104209000011906,
+  "source": "e57a1c501dfcb9aed62b31afe067c25da8d79e7b9ac8523bb41ce3051f5960fc",
+  "olean": "85c6a120e71a38a62e307f33818ef3c798209885203a3112871e7af8cc3a9db3",
+  "local_import_sha256": {
+    "Main_ColoredGramLocations": "063f6aebfebe284230449c5dd098b9c8d4b5d6f6b633189fdfb9a8c408881312",
+    "Main_ColoredPrimaryFieldLaw": "95068aea0d6b03aada0bbb773fed5bc96c9345de0df23637fd1ea518e5c141a3",
+    "Main_ColoredLinearCharge": "4306ff54edef24e62cc08f54631d9944cece0049b0e017b35b11ef3359040edd"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.finite_list_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.sum_flat_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.filtered_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.upper_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.GramSlot.entry_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

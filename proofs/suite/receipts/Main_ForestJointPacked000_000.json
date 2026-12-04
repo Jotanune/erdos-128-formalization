@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestJointPacked000_000",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 25.074283299967647,
+  "source": "2a9716d0abc9fc0340fe734c12fc51dabb5f6bf013b8214556cfe80d4177cee1",
+  "olean": "2f1ebef2f3f652590a75a23921dd3f2dc1e646e87c95c678992a3081ca0ab618",
+  "output": "'SparseHalfSuite.JointPacked000_000.checked' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

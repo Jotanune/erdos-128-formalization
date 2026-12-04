@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredGeoProducts",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.34584670001641,
+  "source": "eba4e3354116f6dd00b8cfc63f9b165be09412c42dbefb02e8e52aeb6c885e94",
+  "olean": "b7be86eb537f96f6d91b573e373ff95f287b3ae8e17b7e2637b233e71a30a642",
+  "output": "'SparseHalfSuite.ColoredCuts.physical_product_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.product_row_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

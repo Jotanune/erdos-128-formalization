@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_FourCells",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.933395000000019,
+  "source": "13496dabb7fd59083a6cc1ae2d64c04499437e97cc95fee419fb669b0d73243d",
+  "olean": "e3451bd333447b274389d84ef89981b99ec27e87b99efdf4b5f8a159f315d2ae",
+  "output": "'SparseHalfSuite.Pairs.purchase_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Pairs.pair_mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Pairs.equality_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

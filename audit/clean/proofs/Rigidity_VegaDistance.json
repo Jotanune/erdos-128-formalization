@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "25b1b02542c305c09a7e2a33fd01400750ed5029c698bff1706253caf80ffaa9",
+  "olean": "ff25a10df32980cb9a73b3b2ca8f96e93c2de36a47162eb29ea0e60ade5061f2",
+  "threads": 1,
+  "seconds": 3.0119792509976833,
+  "output": "'SparseHalfSuite.Graphon.Vega.matrix_simple' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Vega.profile_dist' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Vega.near_paired_profile' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

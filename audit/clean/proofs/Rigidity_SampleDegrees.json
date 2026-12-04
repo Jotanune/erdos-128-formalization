@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "0bcaaa8e78157ac98c4d3e530e41788e3f2ce4290087984e62970239c6134de9",
+  "olean": "96729bdb878a2e388536c8b7d78cc72d87cfa9f4c9f4b9d1ecc60ae23c2dfb22",
+  "threads": 1,
+  "seconds": 3.2055869280011393,
+  "output": "'SparseHalfSuite.Graphon.row_cut_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.sample_light_sites' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

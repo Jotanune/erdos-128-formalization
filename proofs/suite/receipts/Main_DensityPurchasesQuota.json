@@ -1,0 +1,15 @@
+{
+  "module": "Main_DensityPurchasesQuota",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.464769200014416,
+  "source": "ac6fe2e2dce3d8d90dd1ba020385cb44106a0cf53d90987f7a4b48df564e0159",
+  "olean": "6de0dd855b94990349a3cfe97533cdcc29c379f639fc077e9984f3a77bc28727",
+  "local_import_sha256": {
+    "Main_DensityPurchasesCovariance": "9c42c279e49dcc8691a275e0580c568e6e0264982376d6516b2522d9fe30674e",
+    "Main_DensityPurchasesOccupancy": "80bd5ec8b244e6929e8af9166311ee98d3babe5b0a354280320dbd5c66ebc5ca",
+    "Main_DensityFusionLimit": "892dfb531cbf81184e246e16ef5072d3ca0cc6252b3882d385be672654972c17"
+  },
+  "output": "'SparseHalfSuite.DensityWindow.order_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.order_expect' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.residual_quota' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

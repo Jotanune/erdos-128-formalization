@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredPrimaryBatches",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.712954399990849,
+  "source": "88b46a953e1fb5e46a4b3f7f1e5a8ba7e93c5a980fc25b85ddcd9caec6636ed0",
+  "olean": "ac2c436cf574352d88a565aba4eca0639751978b3b34e3e7ca7ee12335a1d7ce",
+  "local_import_sha256": {
+    "Main_ColoredCachedBase": "a7876f2a49f9e5344b949d4eeafb2c6c7f136230a2c50e2d64c270053af9f52e"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.short_key_real' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.short_perm_real' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.batched_primary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.batched_plain_blocks' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredLowerHeaders",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.400597000028938,
+  "source": "c128adbab711cc4111ad9fef60d3429c9d951c92f848586ab9372893cee71c11",
+  "olean": "a7f874797bbce7b9764b2dc5bb82de5324f02607d0531c35bf29eddf133a4c2e",
+  "local_import_sha256": {
+    "Main_ColoredSmallBlocks": "b45b317ff367e80e5289e0af5ed6a53ae17b02b96bc9817e0260da8811d07c56",
+    "Main_ColoredSmallerCoverData": "2a345efb2c310a012015f9ddfb1290d096dee81113120906bc373e92c1ad85b4"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.lower_headers' depends on axioms: [propext, Lean.ofReduceBool]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.rank5' depends on axioms: [propext, Lean.ofReduceBool]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.rank4' depends on axioms: [propext, Lean.ofReduceBool]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.head0' depends on axioms: [propext, Lean.ofReduceBool]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.head1' depends on axioms: [propext, Lean.ofReduceBool]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.head3' depends on axioms: [propext, Lean.ofReduceBool]\n"
+}

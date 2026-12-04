@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredSparseOrbit",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.38755400001537,
+  "source": "6a9c6741a861ffbd8d8fa7018961ce6af4ee60de71c7c36d390cc12298d7c333",
+  "olean": "243c9aa0764615f6621af9c7b507d6c2739927b1b139ef716c1f312ec3f6b099",
+  "local_import_sha256": {
+    "Main_ColoredOrbitHistogram": "2fe8074e82c0b59288cb826a4e49b132253936199eff459b25a26574c4b8f9b8"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.sparse_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.absent_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.present_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.scale_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.filtered_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

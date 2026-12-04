@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "bb9c0b68b7908ffed78b74efbe112cb531cf2550ce6c2db0ef39da2c2b0b0f81",
+  "olean": "7dcd14c5535e785489748514fae5d1639eab07238cccf7d052e025657eed6faa",
+  "threads": 1,
+  "seconds": 4.629058065998834,
+  "output": "'SparseHalfSuite.PivotCensus.table_bills' depends on axioms: [propext]\n'SparseHalfSuite.PivotCensus.row_data' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PivotCensus.grid_at' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PivotCensus.direction_rules' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PivotCensus.phase_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PivotCensus.corr_physical' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PivotCensus.mass_physical' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyPhysicalPrice",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.023593500023708,
+  "source": "60c9907e217854357f22f4a5754fdeed1a3e2c1931516df7b1e74ce69cc3755f",
+  "olean": "b5b322abb25bc0cbc116cb93cf6f5986a69c111069ae3391cdbfdb84c5341fbd",
+  "output": "'SparseHalfSuite.ReplayBounds.distinct_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.upper_sites_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.counted_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.graph_physical_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

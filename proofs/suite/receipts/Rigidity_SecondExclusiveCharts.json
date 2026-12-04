@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_SecondExclusiveCharts",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 16.585259700019378,
+  "source": "3b43dd77bcbc06ef4d4cc1bf07c2ba955faa89aa525a51cf952707b244399fdb",
+  "olean": "213c300dd6a2c50124cbdd28edad2166f49be3635d2c6399d9bab7984a71346c",
+  "output": "'SparseHalfSuite.Graphon.SecondOccurrence.verify0' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.verify1' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.verify2' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.verify3' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.verify4' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.verify5' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.verify6' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.verify7' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.exclusive_charts' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

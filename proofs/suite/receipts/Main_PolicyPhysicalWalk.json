@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyPhysicalWalk",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.558147299976554,
+  "source": "1fda3ba5c9bd91e9b10ebe92b96c4b73860aa075516832aee2789e7b62d7c204",
+  "olean": "bbfbc8d765a923e8654564ea181a5cfd5f1c7f79c1b05dc631dd04e0f05ec687",
+  "output": "'SparseHalfSuite.ReplayBounds.guard_prop' depends on axioms: [propext]\n'SparseHalfSuite.ReplayBounds.decoded_advance' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ReplayBounds.two_physical_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.advance_face' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.walk_face' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.checked_physical_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

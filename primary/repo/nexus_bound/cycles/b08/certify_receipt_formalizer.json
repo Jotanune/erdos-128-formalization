@@ -1,0 +1,67 @@
+{
+  "event_ref": "journal:proof:certify:05b5117e3e381932e52135315efb1b7e622ba90634fe3fea830e07035e687e8b",
+  "schema_version": 1,
+  "type": "obligation_certification",
+  "obligation_key": "7f7df7a3f7edd48dc95bda52afd756d715fc7511a54a64a1ca29ad40b270c514",
+  "verifier": "b08-rational-central-density-tail",
+  "certificate": {
+    "kind": "b08-audited-rational-central-density-tail",
+    "scope": "i(G,w) > 411/10000 and every minimum cut has smaller-side mass 3/8 < x < 4339/10000 and P=E(w) <= 151/1000",
+    "conclusion": "beta(G,w) < 489/20000",
+    "audit_handoff": "journal:handoff:b92b4546501057e8a0949726f4598fdcf3ca1c1a88f562291b99d4b2d8bf6af8",
+    "audit_discovery_provenance": "journal:discovery:externally-conditioned:b08-tighter-uniform-central-density-tail",
+    "lab_artifacts": {
+      "cycles/b08/audit.md": "7ae4a35f0b39c1c8d431b545616a797409547c57e6b39cdd20ff61396510b990",
+      "cycles/b08/audit_certificate.py": "f46b0440ecaac85808010ea9f93998afab023b9dd2d2e637e2416a18a36facbb",
+      "cycles/b08/checks_auditor.json": "a442c9ad677ef8e98c152df7068b51c1d1f83c3b8d58281c25e6148c91f6cf37",
+      "cycles/b08/handoff_auditor.json": "e2626a88238fcedc9af2bbffd24d5a2f6aad8360956a0b2dab3c53cfabc6aebb",
+      "cycles/b08/discovery_receipt_auditor.json": "c82e37695f589ecb24be89f21c5b31186bddef17bbe6cebd5e9550d323f536c4"
+    },
+    "external": [
+      "Balogh–Clemen–Lidický, Max Cuts in Triangle-free Graphs, arXiv:2103.14179v1, Theorem 1.2(a)"
+    ]
+  },
+  "verified": true,
+  "verification": {
+    "verified": true,
+    "code": "b08-audited-rational-central-density-tail",
+    "statement": "For every finite simple triangle-free graph G with normalized nonnegative real capacities w, if the minimum interior cut energy i(G,w) > 411/10000 and every minimum cut has a smaller side of mass 3/8 < x < 4339/10000 and P=E(w) <= 151/1000, then beta(G,w) < 489/20000.",
+    "scope": "i(G,w) > 411/10000 and every minimum cut has smaller-side mass 3/8 < x < 4339/10000 and P=E(w) <= 151/1000",
+    "conclusion": "beta(G,w) < 489/20000",
+    "audit_handoff": "journal:handoff:b92b4546501057e8a0949726f4598fdcf3ca1c1a88f562291b99d4b2d8bf6af8",
+    "audit_discovery_provenance": "journal:discovery:externally-conditioned:b08-tighter-uniform-central-density-tail",
+    "lab_artifacts": {
+      "cycles/b08/audit.md": "7ae4a35f0b39c1c8d431b545616a797409547c57e6b39cdd20ff61396510b990",
+      "cycles/b08/audit_certificate.py": "f46b0440ecaac85808010ea9f93998afab023b9dd2d2e637e2416a18a36facbb",
+      "cycles/b08/checks_auditor.json": "a442c9ad677ef8e98c152df7068b51c1d1f83c3b8d58281c25e6148c91f6cf37",
+      "cycles/b08/handoff_auditor.json": "e2626a88238fcedc9af2bbffd24d5a2f6aad8360956a0b2dab3c53cfabc6aebb",
+      "cycles/b08/discovery_receipt_auditor.json": "c82e37695f589ecb24be89f21c5b31186bddef17bbe6cebd5e9550d323f536c4"
+    },
+    "external": [
+      "Balogh–Clemen–Lidický, Max Cuts in Triangle-free Graphs, arXiv:2103.14179v1, Theorem 1.2(a)"
+    ],
+    "arithmetic": {
+      "strict_cut_floor": "411/10000",
+      "cut_ceiling": "2/47",
+      "density_cap": "151/1000",
+      "closed_mass_interval": [
+        "3/8",
+        "4339/10000"
+      ],
+      "interval_count": 8,
+      "target": "489/20000",
+      "target_min_gap": "75264758425879599980465446092755875624319084809960466960/43500087676304597518713566816153404955661357600384859441621",
+      "regional_target": "48899/2000000",
+      "regional_min_gap": "221799385600348369077654735445927984000271102436638181880/130540725798120064792983756086524779594535459959834939957663",
+      "regional_gain": "1/2000000"
+    }
+  },
+  "closure": {
+    "closed": 4,
+    "percent": "400/11",
+    "open_frontier": [
+      "af02f958d53722adc46b0366bbf12ab6ad4238d54116aa71087601036558dd76",
+      "b64c91d35bd2a93ce4cf31a9bd2cec440d6f322e455ea044dac4e5ed5cdabb2e"
+    ]
+  }
+}

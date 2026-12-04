@@ -1,0 +1,13 @@
+{
+  "module": "Main_WitnessSiteNetwork",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.692731599963736,
+  "source": "8764504e811b1947b1004103ffcb57d25724476f13388f26dda7c258accee857",
+  "olean": "4384476205ab643b0189d9f43aa61cffbe7d3640d74338d3b1879c495b62eb76",
+  "local_import_sha256": {
+    "Main_WitnessSiteTransport": "1e7ae455130ed71a98877e4eb92f5291a1125f2e4e9f62b463799c9765194ace"
+  },
+  "output": "'SparseHalfSuite.OneSite.hall' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

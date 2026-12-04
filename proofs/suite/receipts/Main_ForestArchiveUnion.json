@@ -1,0 +1,13 @@
+{
+  "module": "Main_ForestArchiveUnion",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.484890900028404,
+  "source": "d21f4335eee1588d39b020df7fe2ee343ff0f82758a4e4cca82ab045f48976d9",
+  "olean": "e8bcb3cdcbc459effec945e5c8b6f6e53670bb057eaa4ac9fbe7bb2c81ebe5c2",
+  "local_import_sha256": {
+    "Main_ForestArchiveSelected": "6beb95a2053abd99e65d839e13ecd72ac244d00d26daae5179ac0b6ced5da540"
+  },
+  "output": "'SparseHalfSuite.Cuts.Archive.union_mask' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.Archive.apply_mask' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.Archive.assembled_margin' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_OccurrenceBound",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.030909099965356,
+  "source": "41ada68de8797b8b0d3a7e7d8689a135aa6926780356a102637da45883a38c6b",
+  "olean": "c40b548235c8ed83f7dd587b9a65ce532cec4ae1fa40848eed3a97fbe9bd6910",
+  "output": "'SparseHalfSuite.Graphon.six_occurrence_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.finite_regular_cost' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

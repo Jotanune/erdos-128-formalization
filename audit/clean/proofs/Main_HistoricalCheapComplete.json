@@ -1,0 +1,19 @@
+{
+  "cache_sha256": [
+    "8900622daa2bfb76c22f6158a87ee6093aec8e1e76d9640579941cb627b761d4",
+    "0897e1b66d7ec75dfeb981660fec60190eddb734043d4c3997c4f5e9cd4df8de",
+    "be5047ab4ffa3f496130c7a83331680d615135d373ad565b538ea3a969479013",
+    "1ed39c3c659060893bbdee7d0c7a736d01534e37a3a32dfe94b6db5bc16b1fab"
+  ],
+  "closure_sha256": "02d03d4ae6f4c5deba587a88f33d8eb4881f61dd18d1d1c44b0167c51c6cf62c",
+  "compiler_sha256": "cbf5fd536e142ef1beaccf33f788fd8a7f3f29fb214e75c11319a8d8677b4b2b",
+  "compiler_switches": [],
+  "kind": "independent_reelaboration_with_identical_direct_inputs",
+  "olean": "e5522c3710fdac4a98a6649ea807e2f30bb08113aa310b7e7954f756debb54ad",
+  "output": "'SparseHalfSuite.CheapHistorical.concentrated_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CheapHistorical.cut_three_eightieths' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "receipt": "build/public-theorem-replay/Main_HistoricalCheapComplete.independent.json",
+  "receipt_sha256": "07429d9d07956366432bf146f25eb79321ef4cc2043cc77247adec257c136bfd",
+  "runner_sha256": "4e436d7e230823af87c43dc6681fff2e9b9dcd3a3d2d9bc65a60726af38f8ab6",
+  "seconds": 20.000343499996234,
+  "threads": 1
+}

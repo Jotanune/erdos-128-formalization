@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_PetersenColourHalf",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.99312599998666,
+  "source": "4ac606e16dd5c970200b624e1bede05746d9b881ccabb678d61abcab5a94c1c4",
+  "olean": "e787d75289c0381d90f673b100b682f5320dbf7206f2a2d28b2ba2470d3e4132",
+  "output": "'SparseHalfSuite.PetersenPieces.total_row' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.colour_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

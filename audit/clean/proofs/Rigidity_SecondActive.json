@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "af9fbe9b1367aa3d26dff8ffe85f5c73620c03f9598ed012960bb58865a2056a",
+  "olean": "316d77bf08efa0c01d3cd4fe9e3209f5e2c98bbba95bb35f101265a81eb77bad",
+  "threads": 1,
+  "seconds": 1.712379377000616,
+  "output": "'SparseHalfSuite.Graphon.SecondOccurrence.empty_unjoined_pair' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

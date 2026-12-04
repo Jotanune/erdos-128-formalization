@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredFastAxis",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.6132765999645926,
+  "source": "e722884069bb9c465b4196e034ce8f57d2b215205bb6cb74fee2059a92d27156",
+  "olean": "9ff569fc088b545c18a5d277afa75c184f35f56c214926f6679bccad7e654bf3",
+  "local_import_sha256": {
+    "Main_ColoredCachedBase": "a7876f2a49f9e5344b949d4eeafb2c6c7f136230a2c50e2d64c270053af9f52e",
+    "Main_ColoredAxisDefinitions": "9684f28598996a5826624bec392bc6bf14e9cd37c6229bea1b854bb454c08c4b"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.fast_axis_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestCellAmounts",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.368796800030395,
+  "source": "359bba531d0f7a846f65e07280d4d8ebe50ad47632fcaf48aa5f356f8fc827bf",
+  "olean": "1365ab58def26fd79de08f64d61f3a389118c005be0a76974c4f1a365e11b39e",
+  "output": "'SparseHalfSuite.Cuts.purity_cell_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.interior_cell_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.signed_cell_discount' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.capped_charge_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

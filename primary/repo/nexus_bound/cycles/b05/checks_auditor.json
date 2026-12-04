@@ -1,0 +1,356 @@
+{
+  "brief_sha256": "a3f310ee051e24742103b7fcf47956ea2f7921e8a050d33e91f53b5332d9f1a4",
+  "external": [
+    "Balogh–Clemen–Lidický, Max Cuts in Triangle-free Graphs, arXiv:2103.14179v1, Theorem 1.2(a,b)"
+  ],
+  "target": "489/20000",
+  "tighter_target": "488999/20000000",
+  "global_coverage": 0,
+  "comparison": {
+    "regional_strip": [
+      [
+        "749/2000",
+        "1499/4000"
+      ],
+      [
+        "9/16",
+        "11/16"
+      ],
+      [
+        "21/500",
+        "17/400"
+      ],
+      [
+        "47/100",
+        "12/25"
+      ],
+      [
+        "73/200",
+        "11/30"
+      ]
+    ],
+    "density_range": [
+      "60838953/200000000",
+      "15496997/50000000"
+    ],
+    "scalar_midpoint_only": {
+      "x_zeta_i_L_alpha": [
+        "2997/8000",
+        "5/8",
+        "169/4000",
+        "19/40",
+        "439/1200"
+      ],
+      "j_at_target": "4853194953041/120320000000000",
+      "rho": "393045829/1280000000"
+    },
+    "historical_root0": {
+      "threshold": "489/20000",
+      "leaves": 5770,
+      "status": "producer emission, prior independent receipt pending"
+    },
+    "gain_over_root0_threshold": "1/20000000",
+    "gain_over_accepted_base": "1001/20000000"
+  },
+  "target_replay": {
+    "counts": {
+      "original:minimo_comun": 60,
+      "one_cost_split": 29,
+      "shifted_pure_degree": 14,
+      "original:mitad_raiz_por_grado": 42,
+      "original:mitad_del_corte": 7,
+      "direct": 4,
+      "original:varianza": 27,
+      "bounded_repair": 4,
+      "original:momento_puro": 1,
+      "original:energia_del_lado": 1
+    },
+    "open": {},
+    "repairs": {
+      "198118": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          1,
+          "one_cost_split"
+        ]
+      ],
+      "198121": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          1,
+          "direct"
+        ]
+      ],
+      "198127": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          1,
+          "direct"
+        ]
+      ],
+      "198139": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          1,
+          "original:varianza"
+        ]
+      ]
+    },
+    "independence_cap": "919/2500"
+  },
+  "tighter_replay": {
+    "counts": {
+      "original:minimo_comun": 60,
+      "one_cost_split": 29,
+      "shifted_pure_degree": 14,
+      "original:mitad_raiz_por_grado": 42,
+      "original:mitad_del_corte": 7,
+      "direct": 4,
+      "original:varianza": 27,
+      "bounded_repair": 4,
+      "original:momento_puro": 1,
+      "original:energia_del_lado": 1
+    },
+    "open": {},
+    "repairs": {
+      "198118": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          1,
+          "one_cost_split"
+        ]
+      ],
+      "198121": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          1,
+          "direct"
+        ]
+      ],
+      "198127": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          1,
+          "direct"
+        ]
+      ],
+      "198139": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          1,
+          "original:varianza"
+        ]
+      ]
+    },
+    "independence_cap": "919/2500"
+  },
+  "target_exterior_margins": [
+    "483/940000",
+    "356991/293750000",
+    "13047/125000",
+    "2989/2500"
+  ],
+  "root_events": 377,
+  "control_without_clipping": {
+    "counts": {
+      "original:minimo_comun": 67,
+      "one_cost_split": 42,
+      "original:varianza": 32,
+      "bounded_repair": 9,
+      "original:mitad_raiz_por_grado": 27,
+      "direct": 7,
+      "original:momento_puro": 1,
+      "original:energia_del_lado": 1
+    },
+    "open": {
+      "197799": [
+        [
+          "575/1536",
+          "3/8"
+        ],
+        [
+          "1/2",
+          "3/4"
+        ],
+        [
+          "1/25",
+          "2/47"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "197820": [
+        [
+          "287/768",
+          "575/1536"
+        ],
+        [
+          "1/2",
+          "3/4"
+        ],
+        [
+          "1/25",
+          "2/47"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "197844": [
+        [
+          "191/512",
+          "287/768"
+        ],
+        [
+          "1/2",
+          "3/4"
+        ],
+        [
+          "1/25",
+          "2/47"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ]
+    },
+    "repairs": {
+      "197865": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          2,
+          "original:varianza"
+        ],
+        [
+          4,
+          "original:varianza"
+        ],
+        [
+          4,
+          "direct"
+        ],
+        [
+          3,
+          "original:mitad_del_corte"
+        ]
+      ],
+      "197890": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          2,
+          "original:varianza"
+        ],
+        [
+          2,
+          "direct"
+        ]
+      ],
+      "197911": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          1,
+          "direct"
+        ]
+      ],
+      "197935": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          1,
+          "direct"
+        ]
+      ],
+      "197956": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          1,
+          "direct"
+        ]
+      ],
+      "198118": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          1,
+          "one_cost_split"
+        ]
+      ],
+      "198121": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          1,
+          "direct"
+        ]
+      ],
+      "198127": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          1,
+          "direct"
+        ]
+      ],
+      "198139": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          1,
+          "original:varianza"
+        ]
+      ]
+    },
+    "independence_cap": "919/2500"
+  },
+  "scope_mutations_rejected": 4
+}

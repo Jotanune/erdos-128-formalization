@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_HexagonColour",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 16.283399300009478,
+  "source": "35a5e014e151ad90509dc65333fcd0b95fc50e5317265dd13661bbad463bf596",
+  "olean": "bcaaa9d7ef442795fce4474b00856777b8672128cd352abac76b94e4d661846d",
+  "output": "'SparseHalfSuite.Graphon.Hexagon.cycle_neighbours' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.catalogue' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.off_diagonal' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.zero_opposites' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

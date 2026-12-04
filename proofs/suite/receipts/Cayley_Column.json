@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_Column",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.19419559999369,
+  "source": "57ed948f5bc260aaef00ebcec8bbcdd406f3272c3889cd432aa9ca8d873d596c",
+  "olean": "6307e47da51d4e13bc75cd369df659c4998ea6809dc2e80332d8b1c9ad20b28a",
+  "output": "'SparseHalfSuite.Regular.single_column' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.convolution_column' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.fourth_sign' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.column_sign_mode' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.column_bisection' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.signless_corollary' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

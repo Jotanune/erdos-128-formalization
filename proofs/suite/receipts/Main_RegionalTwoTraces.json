@@ -1,0 +1,10 @@
+{
+  "module": "Main_RegionalTwoTraces",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.134227900009137,
+  "source": "f0ff0d86ed40fd082f6806d016866a5c61b471a9864fb914b801c7ce0353d369",
+  "olean": "eaabb29cf12c3ae81cde1cd74bc658a3efd8b4e2c7278bc2e641ac49dd3f8064",
+  "output": "'SparseHalfSuite.TraceCut.trace_slack' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.overlap_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.total_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.no_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

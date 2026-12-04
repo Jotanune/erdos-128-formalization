@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelTwoCells",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 17.022210799972527,
+  "source": "8e8faaf9cff7125b6a4f84f0d1afc0df479cbb6099c033032aafe24f7c9a9e46",
+  "olean": "9642eeaa882aa279b5f063c5ff0b627a852b122cae02b8c90848b23ed602f571",
+  "output": "'SparseHalfSuite.Graphon.trace_grid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.diagonal_purchase' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

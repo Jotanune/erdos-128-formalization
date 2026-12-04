@@ -1,0 +1,10 @@
+{
+  "module": "Main_RegionalConnected",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.636466399999335,
+  "source": "2dfd50835e77af33162c738d50b0098752dd4f34f8cef768e36f9333b33429d9",
+  "olean": "c7045f7807eadf4a77f5a33b8e8a892868e8f6aa7ff54762e13742e72b3836ee",
+  "output": "'SparseHalfSuite.TraceCut.connected_shore' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.connected_core' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.connected_budgets' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestPanelParameters",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.733772600011434,
+  "source": "0e8c257f5b317ce4ad913c3d3b066b013e8627c5a5f00c66c4ed4d1431adc4b0",
+  "olean": "79a5a835b8fb146db28ec6c3f2c704c08a70623775b32f49f2544750784e7640",
+  "output": "'SparseHalfSuite.Cuts.panel_base_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.panel_tip_cast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.panel_signed_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

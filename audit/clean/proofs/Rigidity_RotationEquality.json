@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "3805d01b8f42713dd21cd23488b918cce75bf901915cf0db3bacde7acae15f68",
+  "olean": "62e6f5d3713c4e163b5e59def29b0fc4e162227089cbc3a24c946036454e0109",
+  "threads": 1,
+  "seconds": 6.8310991159996775,
+  "output": "'SparseHalfSuite.Deletion.vanishing_rotations' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.equality_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.positive_entry' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

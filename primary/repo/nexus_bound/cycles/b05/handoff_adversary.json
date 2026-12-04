@@ -1,0 +1,23 @@
+{
+  "event_ref": "journal:handoff:62e28ae7bad9cdc15ed2dd2ffa52c305362de0a3466c6fe949ee1e3a5055c983",
+  "type": "handoff",
+  "schema_version": 1,
+  "role": "adversary",
+  "agent_id": "/root/adversary_b5",
+  "brief_sha256": "c6c69ef4ef0df174c7292f7235ff540301fc31c4b4a2387ebb6ebfdbf54fbb23",
+  "input_ref": "journal:campaign:b05-high-cut-exterior-mass:1:open:preflight",
+  "output_ref": "journal:campaign:b05-high-cut-exterior-mass:1:open:preflight",
+  "commands_run": [
+    [
+      "nexus",
+      "status",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound"
+    ]
+  ],
+  "wall_ms": 386449,
+  "evaluations": 0,
+  "obligation_key": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118",
+  "outcome": "survived",
+  "previous_handoff": "journal:handoff:f618b09378b8fd708114ec0f16160fa9b01bc03c3be3ed280e6a8fcadbb9162b",
+  "reported_wall_ms": 420
+}

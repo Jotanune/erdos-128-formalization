@@ -1,0 +1,10 @@
+{
+  "module": "Main_IntervalScalars",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.652031900011934,
+  "source": "0fa6736db259a22e9f81565b8b70a0d7ffea505dd90b6bec20f56635e0b2e786",
+  "olean": "220b1e5959e16d6f6ebb58eaa0eadc8134c7c71dee89765ceb90865dcde8774c",
+  "output": "'SparseHalfSuite.ReplayBounds.scale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.integer_floor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.integer_ceil' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.raw' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.whole' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.negated' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.difference' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredPairs",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.209915500017814,
+  "source": "9a5300bb3ec11b2c459bd0d3f57c0b4e471035ce69cdf89c54d5f06b71e565b6",
+  "olean": "34531285331487957eab0900dba41013d4f8f8f6325ed85b34bd6c70b472d185",
+  "output": "'SparseHalfSuite.ColoredCuts.pair_payment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.pair_observables' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.disjoint_pair_localizer' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestPureAccepted",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.240548299974762,
+  "source": "2673172d7d50995478414ff183ced0c0837629af97acde590f5068ec0e424421",
+  "olean": "497dc388d4d436fbdf55c7d5ef87cf18e682ca22f2c02927757003e2e547b3a5",
+  "output": "'SparseHalfSuite.ForestPureAccepted.all_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestPureAccepted.physical_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyReindex",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.399739100015722,
+  "source": "3228659cdafee632f9389521ae1515533ac25690ca48419f9af3aa1044ffcbd6",
+  "olean": "7b58238e459ee0956a3a741ce2b084cdfe8bd9383d9a7f5923a5bc475ef9d1b6",
+  "output": "'SparseHalfSuite.ReplayBounds.resize_vector' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.resize_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.static_gate' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

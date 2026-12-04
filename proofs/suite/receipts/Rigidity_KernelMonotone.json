@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelMonotone",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.846651099971496,
+  "source": "0211f15704f193858aa9d4fc7c989ea3584e962fc35c91a5db8a23c7c395f55e",
+  "olean": "dc1bc02d66cc4d4cc080b4489eb9f7d79114e259e1dc9bc07e87f6a97548ad71",
+  "output": "'SparseHalfSuite.Graphon.integrable_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.product_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.energy_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.beta_le_test' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.energy_order' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.beta_order' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

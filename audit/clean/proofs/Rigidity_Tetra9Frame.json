@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "c306199f329edcbeecc920d2bc1d258f92d60457276e3eff3bab90fbf8fe3207",
+  "olean": "62f76a26fa5da4e22c7dbdf86d37f3e5f257182190a9bdd3169310780b4a05ab",
+  "threads": 1,
+  "seconds": 4.423107488000824,
+  "output": "'SparseHalfSuite.ChvatalModel.Supports.Tet9.adjacency' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.Tet9.row_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.Tet9.rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

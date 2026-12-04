@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredJointReader",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.854849199997261,
+  "source": "c2494a108cb77ad5491bb2dcc27242a5933f62fb7747b1ecb3b3680b283efa50",
+  "olean": "44666151569a9dc55f93b605c60c95720a5ebaf7dca7f9b0877359fadc2f9f8a",
+  "local_import_sha256": {
+    "Main_ColoredCollectionReader": "e20f5f940863724192d3c19239884c0d7c80675bc3cea874f4da970009e7875a",
+    "Main_ColoredLedgerOwner": "6b64342060c0bb23a86a426d3639b91034070eefb7bd56db28b353962b572d84"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.agree_size' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.dot_collected' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Packet.sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

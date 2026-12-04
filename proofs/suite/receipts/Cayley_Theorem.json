@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_Theorem",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.585179800051264,
+  "source": "e8c675b595d38a23a97967f5bbcfdf29193a35f98c49ee766002138902196472",
+  "olean": "555d19694d1d077ebccb0005accf0504b1fa3dc0d96900ef8b082280ab19b231",
+  "output": "'SparseHalfSuite.Regular.cayley_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.cayley_symm' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.edge_test' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.cayley_four' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.cayley_published' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

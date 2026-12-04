@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_ClosedCycle",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.17097430001013,
+  "source": "799a4c5d7b0552e3649223c7cc83e09b344a71717addfe1d69e11231b369b469",
+  "olean": "035190d237914c7b47ed230bd85e971101f0e7f5aa1dc71f7aadeb53da3b6dde",
+  "output": "'SparseHalfSuite.PentagonGluing.pentagon_cycles' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

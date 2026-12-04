@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "eee7d618da279125f499a9ac96899eff7b25279dcbb9ec07fd19fd92e90299de",
+  "olean": "227ad5758863c9c216f4e8cd739229ee2b18298a1565901fdd98b9337878f950",
+  "threads": 1,
+  "seconds": 4.213073422000889,
+  "output": "'SparseHalfSuite.SignLaw.avg_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.SignLaw.avg_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.SignLaw.rms' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.SignLaw.gram_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.SignLaw.sign_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.SignLaw.sample_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

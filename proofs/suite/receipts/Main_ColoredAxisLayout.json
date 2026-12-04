@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredAxisLayout",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.4094189000315964,
+  "source": "ad4302609f5b2db32ba71fe9e11ec54df5b12374a64187ccc967bb484f3ba9e1",
+  "olean": "db333ed3960addc52b67ab645727b923344c4a1812fb333decd1f4075a4ffe84",
+  "local_import_sha256": {
+    "Main_ColoredAxisDefinitions": "9684f28598996a5826624bec392bc6bf14e9cd37c6229bea1b854bb454c08c4b"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.axis_layout' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n"
+}

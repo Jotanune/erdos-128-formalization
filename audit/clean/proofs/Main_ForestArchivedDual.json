@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "482fc7aa85aed529e13ef656950845dc862f147a67098e2cb99fbda52ae80d51",
+  "olean": "f02dcf2521750272e596b1c28d6f2417f32d336a108d05897a1ece29b757d171",
+  "threads": 1,
+  "seconds": 2.967586876999121,
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.dual_slope_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.archived_duals_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.archived_joint_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_PetersenCensus",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.273445099999662,
+  "source": "21ccb10ec570651399295c89377316c8d5dde04c32075da1f44caf527f56b52d",
+  "olean": "f6a2517985bed8bd372705885a4a89bf21494ecbb81ba102c6af5ed5f5949898",
+  "output": "'SparseHalfSuite.PetersenPieces.cubic_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.panel_response_of_census' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.empty_panel_responses' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.free_five' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.free_internal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.cast_free_cross' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

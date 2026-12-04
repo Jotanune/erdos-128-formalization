@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyCorrectedMatrix",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.966829199984204,
+  "source": "b23ffb7c8efb896ca35df0369a1fe58c4728c2a51bedf0e877e324228f5f6268",
+  "olean": "35a5c4ae6d2bf08ed2dcc6686b3919f6cb69cbd7ebf65c0c9445e6c7b13bebcc",
+  "output": "'SparseHalfSuite.ReplayBounds.corrected_entries' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.corrected_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.corrected_last' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

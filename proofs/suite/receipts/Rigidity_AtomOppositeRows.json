@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_AtomOppositeRows",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.869656599999871,
+  "source": "e492a25ad5a4fa1480dd52503e91fba3053c9a9abd04e57ba6e112170755e8af",
+  "olean": "73dfc326d7925f9644c85de4a8e195ad711d3e32d84fddddf6fe7bb9f7dbf6c4",
+  "output": "'SparseHalfSuite.Graphon.complete_rectangle_row_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.atom_row_choice' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

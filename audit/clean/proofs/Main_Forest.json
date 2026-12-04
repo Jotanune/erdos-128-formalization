@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "d264ffc69e62106a365467abb9200897da273e81f0d4ce5f76f740cba66eb77d",
+  "olean": "38e142e23b4f0ecb90237585bf0f9ec2c864e5f82b221a7523a3c10f488bd745",
+  "threads": 1,
+  "seconds": 2.779694770997594,
+  "output": "'SparseHalfSuite.Forest.cover' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Forest.dyadic_sign' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Forest.ledger' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Forest.farkas' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Forest.uniform_replay' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,1744 @@
+{
+  "sources": {
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_paper_v1\\INTERNAL_TRACEABILITY.md": "49e0e29a34b006e3584d599c8bb2a71647578ff272c327067d21b2c52250fb0e",
+    "D:\\Proyectos\\Mates\\Erdos128\\checkpoint4_audit\\checkpoint4_manifest.json": "547d078a2eb14a59228d7120565645860ef6a5c739127c1bd2cd86ac016715d7",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\AGENT1_ROUND3_REPORT.md": "bae0c80b5f0b7ec323fd054b2dffa69b9067b566d486e62bea2a26e6a11a3e52",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\round3_verified_coverage.json": "219611681ddc455005c5c93dd61c05128fec3931de95778cb52aa5de52e51ba8",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\round3_survivors.json": "e18663d29fd7646772022962e533d77aa513e0a6f3529aff1b4b2e7496862424",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\round3_hardest_profile.json": "34711ac46f99cfbf271460be7a8a7232e84fecff87826f34d8cefe73998d8143",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\AGENT2_ROUND3_REPORT.md": "b8a9aa2a2bc758425414cca3a2f82be1fa1815702e46da3b4f9d15f6262b74df",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\AGENT2_ROUND4_REPORT.md": "c4efdc1d80244c75575cd2fa2b2e707acb7d076598189307d744c1d3673e2461",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\r4_delivery.json": "5264cf903196127e9d17a3027318d42be2d9b5f9a5c11da4cb552e12d16c10f9",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R3_Elliptope.lean": "3a34ec6cb33cd83514a1685d9820f891444df88b27e0f542f9be2dedeaa7c93c",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R3_Extremum.lean": "c838234623960b93accab915f2b3b95b1a47d5294d7689396157d3c5e2755ebf",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R3_SphericalTransfer.lean": "743349a6362ea6ec5fc3630a99cc2b6dc109b34a62cbad93e139a606b628d50b",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_CompactRay.lean": "1248c821d2c586a13dde79dfe4100ba53bcd59b08a8998530b84d898ce7e14e6",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_Clones.lean": "bba41bc4a704f9da0dcc64acac6a7828443e87eef0e1472cbb34341deda141bf",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_SphereContinuity.lean": "8fcec2d92fdf30f32803af19dd8febbc2a78f68b14a40e0dd0f7a85cf1406148",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_Density.lean": "3643b06aa88ee04963bdb0daa59b131bf03593a34789919185798dcba32bb170",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_DensityRounding.lean": "b75917b085fea2b8871cea4183c827f4ff971a8893766c13f2c73e33490a6d37",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_PhysicalCut.lean": "29e88e4a3335736b502291e729e3093ba81dc662b13053cfa4622fd97ff0e86a",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_WeightedCut.lean": "b22e7e96fdebf8bca1388e0ab23b37d1594042f47d2eb6a8c3c793e0eb1f19ee",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\r3_delivery.json": "5a888f56adf1117dccb20159d9b5245d23c8b9b2414ff40f4220a1863fc869ab",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R3_MomentRegime.lean": "695667b35741f24e253351ff5205efc95786b61a5969957e6578e5410f678114",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_BipartiteGram.lean": "594e7b7dbf291e1f760c4898e609733d4d87bc5669886f7a1b746de73f2df051",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_H1Barrier.lean": "43f6348b9d28789adb0c910236f67d3c71368a16c3b10346dfc421776b069c99",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_IterBarrier.lean": "5b688920f7466ff886d26d04d8964ac2c7965bdf6aa4610ce1560e6fe7429e4b",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\r4_repair_cert.json": "a401f84660dd6e5368023b7c1ed833790526a876dadf8b11c7321e2f31f1e0c9",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_RepairedCheck.lean": "d8961c63379aa9755793c0d12183f62718a29870da889f7b973ad3c7ab3d6527",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_RepairedBarrier.lean": "a76fb808664ec4351ec7c18f452a4d1d5d9ccb76b27f722def6b0e24b1ba8982",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\r4_hub_cert.json": "320acfcd3bb9c30ac5d72e5e45a9e09ab7ad5801bdce92e739b891ad1a84e88b",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\r4_iter_cert.json": "08a5f829118ce0494342abd334b839adeae4f2195c9f69266eac823ae55b4950",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_LobeCheck.lean": "398104da9f902ca0166589fc9b37791e0ef94b114659cae62e0b90274119b228",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_IterCheck.lean": "4a2fed30ae1e6b5061ebedc0a0079ac81f39f4241df81fcdfc6262db4712021b",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_Polygon.lean": "094f5cb0813fdab8a85a0ac32fefc2057e3c33e7ab24d44c693b41acc2a52470",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_Bipartite.lean": "de597cf4b848c1d819dc916455be9429a9117aff75d1aefcee643edd622a5f73",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_CenteredDual.lean": "cd7e930a0b628d237ad9ae7053669a47ba8c5535b3b9a9e5d97d5b052ce9861b",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R3_Arcsine.lean": "e3d28341d3ad4ccbaa8203679602d40abf78de3547e465a335b78fde25bbd849",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\REINICIO_GLOBAL_20261114\\P29_BISECCION.md": "803b2fd3ab0e27a9d7bb4eaaa6248d3db056ee74f344e7b991d387e33bd04841",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\REINICIO_GLOBAL_20261114\\P29_AUDITORIA.md": "f2c661aedb4cf2f021243e2329fd81358fbc89d6ffa76ea950bf8806ac69ea32",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\REINICIO_GLOBAL_20261114\\P29_GALOIS.md": "5b9b0d59f26e177995630f037f4c48af6dc3868bd994b2c6fbed694c85127911",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\REINICIO_GLOBAL_20261114\\P29_OCTAVAS.md": "7b88ba55b99fcfc063370f6ae64ac37a5674390e0877ba5afff2214b5e351b3b",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\REINICIO_GLOBAL_20261114\\P26_AUDITORIA.md": "f1d87915f3057175247b038bd9930c9c265b865d4f911db3c3707b3aa92f9521",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\exchange-r150-countable-pair-core-alpha-window.md": "8e277b544b3817977663100049fdb910736f9caf5e49d01583f77150ac75b5e1",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\weighted_r2_countable_pair_core_review_r151.md": "dfe4cb72232a56b503200eaf459f575c11456b4854aff101c2cdc5a9a0f3a095",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\exchange-r138-graphon-two-fifths-rigidity-window.md": "8e14c1e392946a09d52984b71e08b84f4c7c9ccade6cc63891ae249aef6e34a6",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_own\\erdos128\\_experimento_directo_own_certificado_20261106\\REDUCCION_FISICA_POR_DEFECTOS_NULOS.md": "cea8714d8b5a88b275e3933dfe87d1bc4e7a2b933a1aab2ab9d097f35818137c",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_own\\erdos128\\_experimento_directo_own_certificado_20261106\\refutador\\AUDITORIA_DEFECTOS_NULOS_Y_ESTABILIDAD.md": "03a633e5c1c1823da37fef2c436d7ce5e072d2a5b475ed31e91140fbf71faf19",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_own\\erdos128\\_experimento_directo_own_certificado_20261106\\COROLARIO_RECIBIDO_Y_LIMITE_DEL_ATAQUE.md": "e2950624dd68d39de7a3e7130934c1f03cd23c174df35cee3b688ce452668020",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\CONTINUO_GLOBAL_20261113\\C07_PRUEBA_GENERAL.md": "7832e2674d6cfb06fbc28f40c4617e9d36bb694ce9034ec27898089e81be2220",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\CONTINUO_GLOBAL_20261113\\C07_RECEPCION.md": "19852b4b903269ab1c78cc5a5354cd8452746f450ff4bfd08ad2317e1ac9314d",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\CONTINUO_GLOBAL_20261113\\C07_GENERAL_VERIFICADOR_INDEPENDIENTE.json": "456cf217ace884c9ba9e88aa4a3085e5aa8fabcd27581c2a1dfaf85ffe8c6a03",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\audits\\T142_CADENA_INDEPENDIENTE_20261112\\DICTAMEN_INTEGRADO.md": "4ec93aa2424ed33596c27965565a18ccb22b5cb35e15fee51af94bf24cea88bd",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\BALANCE_SOPORTE_Y_C4_20261112\\RESULTADO.md": "f80baebcbb0f1eeb4a61b09918b7f1bf024db6eb3509ef6c987b07ebc54f95c7",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\BALANCE_SOPORTE_Y_C4_20261112\\RECEPCION.md": "e4ffe77eb6f420f3fda3845de1a9dfb4dfeb32bd3cd8464b8e0c7b46caed4a96",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\CONTINUO_GLOBAL_20261113\\C05_PRUEBA_EXACTA.md": "3df272dab2f419ebfdb725ce22c1b1858660616b7813fa1c9877d2f85d6d0fbc",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\CONTINUO_GLOBAL_20261113\\C05_RECEPCION.md": "e006d9ff2e76bf72ad19d4ea0dcd7b4bf9abb4960493c41556db253e3f4fe292",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\CONTINUO_GLOBAL_20261113\\C01_PRUEBA.md": "a0f0b0a765117b86a9a009fb55af9ccb6370b654f395b82372000434f089b295",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\CONTINUO_GLOBAL_20261113\\C04_PRUEBA.md": "10119c967fb98c806d78e5aef71cfde316670aef2a082aadf1b659a2559ea566",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\CONTINUO_GLOBAL_20261113\\C04_RECEPCION.md": "6869dc6846d34a5f496e549fbe26edded4f688044a9634c4ec615e2d25f76cd1",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\catalogue-vega-degree.json": "061718888e5032e1c697d7a6d6fc793fbc52fe1e38e8001cfd35e47b5a972554",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\main_paper\\en\\anc\\vega-degree.json": "e5591f05a7c5f8048dffbc93c4c1fa419506d935c56194e2ca8923a76cee72a6",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\main_paper\\en\\anc\\check-degree-profiles.py": "ffaab1e4c95df4d733dfa6f1036fcdbfe63a81f6af52c28c89f9e2ea87fd025c",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\text\\main_regional.dual": "54450057f3a01288846590245fb8d4e1ea93d8104c4359383b5d7a99b13da009",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\catalogue_vega_degree.py": "d419f0b8c905f5b21d0ce0784dc2a8cb7f0dea3cdba3e7333f6923d7d4d698f3",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\catalogue_degree_lean.py": "00436e2df6fe76c8bd519a4aa67972ebfc275e1a42509cd6043aaf8561fc6baa",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\catalogue_degree_hulls.py": "23acf0589b2dab206e3c7bc1d1ce2b0caea290fb2dc64f56bc4a7d418c33951e",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\catalogue_degree_simplexes.py": "b5f537074b647a24f3a771d5a58d2eb8079ce2787c1c6c4730bc7fb08a8d5d1b",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\catalogue_degree_clip_tables.py": "416c110e7cfe6e5b426328343d4083e464eeede9c0a7612636b124ff9877f080",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\catalogue-degree-formal.json": "689eb4a7c398932d0b65647524cd5d4d1319316120be20c37044be5436ec1876",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegree.lean": "1cc8db0fa6a2cda4c00fd63bb1a97355600f1ba0237ae509ec2ca4f1d792d464",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeBarycentric.lean": "0c5eef2a8406d9c08bc1f1ecb27186cfcf948edec3b1680c8b81bd120180fdab",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeBoth.lean": "4c736183b3a3f5723b971fcf0764c0d43e1c6f0ea27b65d2cd87407a22598f6d",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeClip.lean": "eb86838fb782063b45e48c65808702aa067ccae88f6d25c50ba8552f36f034f5",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeConvex.lean": "ec7f777df38263377b0e67f234e5bb7944452268d29c7e7ea727c161c4eaca7e",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeCoverWithoutCore.lean": "d70770d74f85515908a3e1afc09abe069f1feea911cb2a7e528237a6cf94727e",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeCoverWithoutY.lean": "e09be53933a840eec7bdbf48b0b7919169b6cecb4379e2fc18a1675a16565107",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeCriterion.lean": "823b6a16cfa4a007b0d402048d95f8a6d2afe531091052189498aa748eb1d5a4",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeCutsInteger.lean": "cbecf63b05cbdf3a6cf5bdab474c184b4b6a50c0ac42546fd9cf32b63bc6e9f5",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeDomainBoth.lean": "c81a71237ede0026603bf462e0120b2653a5b1ae8eb4d77b528c1f32429401f8",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeDomainFull.lean": "954fee2000f9745c19f55a0cb9851bbac313040e61f96c6f732644d1d1305d3f",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeDomainWithoutCore.lean": "58ef4b2c493bc03c34488b82293b646436551c91c4205cca4fba07932b1649bf",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeDomainWithoutY.lean": "8138fccdb691f32449f0f96da709dced544bf6196652b33a36bf1721321db0d2",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeFull.lean": "a6d08cb7299380969af62749ce9a07dd9846e1ebc2bf90cd5dfb0617debddbcc",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeInteger.lean": "726aeb779482f62c240f5764e2af7ae4f59e675b8d4ea0bbcd847026eea80147",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeRounding.lean": "3ba17f85636ea9ff33c05f855272432eed852516733e9400790bc564776fcb95",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeSimplex.lean": "76df090ca4222cab8c2d5687b07dc3af908551b0e9fc1fdcca7c13e95006374a",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeTemplates.lean": "42c6eb2f63186859ccc70b628a43aea218e0e82d1aac04c63fdf6e6f785c38ad",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeTransfer.lean": "4bf88fff793bf446f435f0bac7c744a421c6b42583f15753b581a02ff8c694c9",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeWithoutCore.lean": "f5b21cf23ea7d30e9a40e9f300613d8f5b854a757aa7004d72ea64d15bba64ab",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeWithoutY.lean": "91fde6358883c44d905bc47199ee53a5b4f7e2cb5cd7be5b1a040ec01a279107",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\catalogue-degree-third.json": "38e0869c7968263e50ee5ca8466709bf6e8063e545f41a1543a2167b53d5c324",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\catalogue_degree_third.py": "98094899c1930507becbafa9803aa8af9abbf863ef62b38862175616db313612",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\catalogue-density-certificate.json": "566f5f4a632ec1bb7eb93a306bcc51da3ba3ae879596ea8b8e0d6ece57dda325",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\density-purchases-receipt.json": "86f6ae22c7e3bdf0d9dfb4a099b7bbc1f10723cf822140859902eb8b44ea7368",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\catalogue_density_certificate.py": "5ab3a8dc64ef7108ab195586fba65bf9ba658a56ccc63f6815939c3c0a86572e",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\density_purchases_receipt.py": "6c4f3791a434be33ea5caf726f6abd466d5b4d3ea02d8f25e174fc80e1347959",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_DensityFusionLimit.lean": "7ee912f40905857e11e72196766daa580ae1e570e61165f58e679827bce61eef",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_DensityPurchasesWindow.lean": "b055b75a2181c086ede23e77d11b4c5e565645a4253ab676f9067c6db3e49985",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_DensityWindowComplete.lean": "872715b2df8e07a7b487b8901314c668dececbb2f37e56ef1e2d23a1443ad7c2",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_SixDecoys.lean": "ac15cef1ee4e44a4a6e4fb9dc204a96dbba1910a48556ae402946478a4c065f8",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyDecoyGraphs.lean": "5a39efc7b450cfb9f03806291b8c2c266ff82aef0f530880fd06bdb247c030bb",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyDecoyFamily.lean": "6f495565cec8073b9734fdf4930c623375d61ef786d73087bda3a90dd90ccf5f",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyDecoyReflection.lean": "d318479ff617d6d9e09db4c7a15d7f4e07f9b0065dfbe201eff98c95f4e20800",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\decoy_witnesses.py": "a74952ed72294486348f9e223f47b4c217c073f07b0c194cbc2f54c475941fe4",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\SELECTORES_GLOBALES_FIRMAS_150_20261121\\DICTAMEN.md": "3a83d46f2b1617fd64f33f5bc4f873af2743586e8085443e4f8d0201d5a73437",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\SELECTORES_GLOBALES_FIRMAS_150_20261121\\AUDITORIA.md": "0ff25a7414e81d28efbcff326b2aee2faf944dcb4cf3ce28be34eecf1eaa1b69",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\SELECTORES_GLOBALES_FIRMAS_150_20261121\\certificado.py": "871580577482d71c283f18e3b8de045f792d0a50be184451d268bce7bbb43d74",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\signature-selectors.json": "c32c970596c3a5bf9c5495c6d7d75ec47ad105f78066f2a8338b7c4b7f47898b",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_SignatureRealWeights.lean": "b030e9f165ba12f3f244cfa3cb618108ddef496d6d0fd8c61c6c92412a1237d2",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_SignatureSelectors.lean": "b849b09a1b1f7d7c81732e2c6a5e69059687006f0d334489ba88b7e3915dcd0b",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_SignatureClones.lean": "5e9a30ae6b1c00ff1e6f97eac08f7a8848fa62c97326c6ccbd1f6cda8f5b63d8",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\text\\main_signatures.dual": "dcbbf7ee7da1bfc0d312e82373fa104637f4893011e384e3c4a9cf81419ad9db",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestDirectTerminal.lean": "bb908f6ce3b37e3bd75957234ed7a701a1a54e8d38ef0bf2d820eec9c878e920",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestDirectRows.lean": "33f8132b42037b925ba9b3b89c434e5295ba5f54df4bd28760de587f8c659784",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestDirectDecode.lean": "1dbfdac4e1c1c02d975199ccf713743e066d1eb1fd4478761b470a4125318f1e",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\forest_direct_batches.py": "172f7eb38808c20a37b7d6ffcda2a9dc1ace1ade6e4c4ccef9e5c08a8028533d",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\forest_direct_packed.py": "59cf78b0298109a5f3e9f0d3ad2839676f2d4db1562916b9c960a2af62e37ad2",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\main_paper\\en\\anc\\forest.zip": "e3cd1018dcec7c236a03626c1dec7c5daf39a1a7700405af6b67647e495c2629",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\colored_scalar_records.py": "30b77725b6d284784fddbe4fad5597acd3a222c822b1def37287685e2aa91fcd",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\colored-scalar-records.json": "7a0b7213d4502b044243073fa8857d8ec980c54f5a2d31929b9e2a27d31592d8",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredPhysicalPrices.lean": "d0636bd737d943eafcc9a2d03b3320de75de080f1adc5efbdeae72921ee5a328",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredArchivedPrices.lean": "f768f65bb33481e137e183b68d6e1ae2a5dbd4455ad5d2f2255bdbf78858bbc5",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestNumericWitness.lean": "80794b3822828c03c2fee04d84840ce437666c21cb3a265838cdc15b1829cc82",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestNumericBridge.lean": "6af18b542ed1ae6eb54f1327f974b83cbe85dbed588fabf5e0218b633cbcbcbc",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\colored_recipe_audit.py": "093084188bd9f45a4005fb561c170db735f85bd5523549e91da4bdb9b275c32b",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\colored-linear-recipes.json": "bfe4a8f0c911807aa84ae8b25b9e1b75adbd2bf0df77255d681749b60ec5b6f4",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredTriangularBlocks.lean": "54f17cd3b013bad4a0d2731716f62712b70886a61c1272391db176a99ad41518",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredFlagContraction.lean": "8780a92857b9f97cbb9b378d94d85a2775a9e7e1ec2b2b9ba6085799313241bb",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredCollectedWeights.lean": "53f69b524e0a36291c872d0b07a5ad6a154b9c18f4f6bce321bf7071a682bce3",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\forest-joint-coverage.json": "a79ea17b2c3d90085a220459282b29751caf89e40f13a3b6f1ddd67a58e8b75a",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\forest-upper-linked.json": "6ab7bdb96751a82fc450cf7ec4ed8c40a8a9d05d218fdb8b55156afca3a5f9d4",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestArchivedDegreeTerminal.lean": "0784432512b97cdf77033a7d660211f04fab6bc536e69bfc931044fd1cdf1a57",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestJointDecode.lean": "e7527ee6e461895a0ee105b99c2f1a79404b0b9ebc9a31d367c3ddf21a065488",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\forest_joint_tables.py": "937b85d908d6cafa75d39f2c10596c9f3d52c692496c6b599add635cce81eafd",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\forest-joint-scan.json": "7a008d203276d2f643d7fe1a653afe1fb0ed64388193f5b45202802414528740",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestCenteredTerminal.lean": "77aa55bf95c30a7f81ff83230ebc79f9d37c57d151e98878c21a9aeeb625ba32",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\colored_base_orbits.py": "3ca2d7c1f0c0200fcfeb49d02a555281c6a2fc048b5c1c3901be20a59789555d",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\colored-base-orbits.json": "36eb618e614792b1fbcd6d593284f04db34ad2cf5479609e050ac233d935ea69",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredAuxiliaryOrbits.lean": "fa5ce26535924f29e7a91dde38e571a39e942ef16b0b9bb41ca40697c1374770",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredAuxiliaryCubic.lean": "01197d6a7c779fde0b5892099bcfd1583cf800149bbe76dae7c8fb68cf5cda1a",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\round3_integer_base.pkl.gz": "fbec11ff1d31ea725c8e2ca28ea938bf98c052d5f9edff60c17a5e87b9958a97",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\catalogue_balance_sources.py": "0f65f81eb44a7811dabeb0f3349dbcfeb116594f9eb6aa1f1dda6299da474d4e",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\text\\balanced_law.dual": "9e12a273484e543120ddc7e8f06e94080265df4b9c6d571a1466c62f557b53a9",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_UpperBranch.lean": "a540e508c88c631f9b08e17256c41445e3b8db44e63b18b94720398cbf243d9a",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_UpperLaw.lean": "322111a77549f861067a55cbaf153f168e0b60b5e44a42da8225f94bd5e97ac6",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_InteractionTriangle.lean": "c236a7a92b8692705a6b7e3568dc29dbb8db70af397f864ef92a3ea61574e41c",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_SupportPrice.lean": "bd1a2a561cbe4947049157ee7d69782554017e542134df3389cb8dc6d38ec308",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\02_RESULTADOS\\catalogo.json": "66655571dfbd9d0ed55751cf8c18104e67fbed84a423c32e43df1d5c14cd2bf5",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestDegreeCoefficients.lean": "cb0df75cfdb32ec8dd29a00ba9fff65846b86b9cda698251eb4582dece494d89",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestDegreePrices.lean": "e063eb0066f9d8d61d935ba747b5f506553dc6094895b70f8093b4f9b1919aa3",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\forest-archived-duals.json": "7d31dbdbc0d3f7843abeb7d94a616e5c72670ec2836e102c7eb6ab063ee73458",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_HeavyCover.lean": "6abee2da8fc2b9274949df94e205def63a7efc61040d6fb8cf3056956d8a8da5",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\text\\inertia_hall.dual": "175a251bb00c9d8b7b2a2a0c0dc000630d9a27fe53e89697e27adabda713ff59",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredWedgeBoxes.lean": "375c3377341671f907dbe6441314d8a14e93bcd44d2716447e53bc201c84c2cc",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredSimultaneousLaw.lean": "3c89b9cde57dc8344f262fa4c6e49e48113be6a18837dfa6221a27be806cacbf",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredIndependentCover.lean": "d9ae81e138940ebe0db752420137f068ad1cb164c4abdb0c98569d170b0e0243",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredAnchoredMenuRows.lean": "511fe8f3b9950ac34506886ee522fbe55844e3d9d5ad65064cd4fee99d921b7f",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredPrimaryQuota.lean": "81f9d7c1118fa528a231ac3b74a9825b99d68764f71917de5a185912704d20e5",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredFlagGeometry.lean": "98d56e286b4db22c0088d2c7c87f6d922b28799e7aa2a27e7d889e0f34be0eaf",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredPairPrices.lean": "c3794d5abb79b9a2f1ccb935e788e35f7c93794165781254bedc31df7f79f199",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredRootMenu.lean": "30ea5341197aeabd9edf3d7843e605e4612092e54b1bd97737b264453365bff7",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredAnchoredHalf.lean": "e0c53a64774928effd8c35151eb8019be9fa0974c67a4f8ffb57d30e334f78d9",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredMeanCubic.lean": "36f0fc412ade1656b30fb52363668cd536c77931074e8605ef196bc555a35c9a",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\round3_xy_sdp.py": "a1397b915edf0d328a17ab94bd1e9ef2a02f90f5b4c22ffa06229091bdc59aeb",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredReferenceOrbit.lean": "261a10ae16566f1de53b8d4b662b663ebf66d54edbd9d6e9f3166c2f99cc1d6f",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredCubicOrbit.lean": "e9b824ab613dec130312d7060eecc2971823f414e77a0321ccb20f52e1018fba",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredSecondaryPurchase.lean": "039ef3ac2ccbbe14eaba70455a0ad324bc46be0db68a121d0c341a01c108894c",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredProjectionLaw.lean": "9463f829d0bab5a9ad3b27c8b19652c07c3441818eae5d8d572a344aa71e7019",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\colored-projection-orbits.json": "4ec4c5fccec2ab9d80644b1866fffd30f4fb23ca37ce25ea167bff8ab7bfee44",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestArchivedDual.lean": "8cbf3b6bd33516c8a53e3201a8239385a2c1e60208faa0a19718ef195af956a2",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestPolynomialReader.lean": "786b00e735540afad04778c9d1105715e34ecd42cffb7a8307fd6955cbb0ff76",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\forest_archived_duals.py": "0f8eec7691cf80ae02c1cb47e20d367c146e795e3cccf50236020ecafdb3aa71",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\forest-extra-pure.json": "ce9bbc643b9704e889b7a1f2662fcc1cd3b3fd17b9c7aff112d7cfeaec1d78e1",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\forest_extra_pure.py": "95268d74025e93f8a4d6d60513c1029c51b30ad672c06d3b75e86c52f0837a27",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\forest_extra_tables.py": "615ea4542665a4639e09ac6ffeee8f8001ee49b6a5e93dbdeb9dde91f6d39b85",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestPureSubdivision.lean": "2a6b808ae1624f3f9a9e2804810c5246209aad2b28b6a2b2de165e57689e6e08",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestExtendedBand.lean": "10628567aef99c6475b3f882212df5366839cfa311854698d86e47eb9f7b67a7",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestBandCertificates.lean": "2ec45a14aef2bfdf88ddff8ce5123941f6f88b968f18aa159cddcbd48194978b",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestThresholdBand.lean": "9dd9ac463a7c1ada73f39cf4ed7c69221f8e22fc60b85033d07aa6d9561ef113",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestNeighbourBandCheck.lean": "3dbec83efc9cbf6fa16f72d7e8319fdd42bfe13cf733c6e116a2828ef718db5b",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\forest_threshold_tables.py": "3eba51585dbc1bc2ceed9f8eccec46f88b10055af2a3c04e9fb9c256184a3d14",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\forest_neighbour_tables.py": "79400bc86fbc4b79faeab44a9c2182e425539aed1260d9fb530039b9f9135744",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredMarkedRows.lean": "9df5a1700abbbebc2d428fd90ba9461c62feb9e62ba975daa177c35438fb758f",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredMarkedFeatures.lean": "08be43d0168d5c5cf637a1193df391b18ae7387df9bc4d1e2c1c8c66dbf5b960",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\colored_feature_audit.py": "551dab30d61bac5a75b1a81e14154a8f89ad619c4e8cc1bba524348da069c248",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\colored-feature-orbits.json": "19e074018aa193b418cb79ee36d89d1ed7e099ddd1d5e5eba23d3798fbf792a9",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\round3_features.py": "a44d13e47a582e3245d14a9f71e7561bb09f0058c898e4339be59ac767d280ab",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\colored-square-orbits.json": "7ccac3d0f7e6f339b163bc29047558a765f74a8c1d973aca0580f254dc09052c",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\colored_square_audit.py": "2293cc87bd5f744c3c821bcb637852ab7bcbffaca176377dfee0636f5e9209a2",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredSquareFlags.lean": "d8439ba3063ae926814fd7c5d5589082a2760bd2c7493a68f2cd9e29814b697b",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredSquareSamples.lean": "b6e8e951e5d73118d53e34d03410fe1bdda29ddfb71dda6f1f51f7993448553c",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_BalancedOptima.lean": "890e4b93238d4449e2bde9859f0746e5febdca01120ec58ec0e749edb3f04640",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_SparseBalanceLaw.lean": "b008d9e330136e47ce3d9c680c312c43900c78cb12ceb50930f1b28d7ac7392b",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_SlackBalance.lean": "bca5f43b079e7d773fe25cc9fb3a91be5c5cddae146ce65d2ad63b5897d31f5b",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_SlackBranch.lean": "727ff7cec5759fb1b24479de60f1949301011a7725d3e5ab93bf7917a0c61210",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_ThresholdSlack.lean": "72db7879f9e1e3d8d320f48cd44088830b13e6d176ecebed5a8e6fb1836ae36a",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_ExtremeLabels.lean": "afc413e0e6b1a30cb70eec3bbfeaac7a0231e57b7af5b67fce67c4a3a79108d8",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\round3_integer_features.pkl.gz": "69a6bb51d2bf9ffde2095f5192d50ffbdb5b41188c3436455206e782a23a1bda",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\round3_features.pkl.gz": "14ce4a09fe0236e6cd654d53d656c8807afbaa8ede091857183b14c1080114e3",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredCycleRows.lean": "49abe7b1d1b2fd79d82a0ed8c459532e09eb39039e5db1e8377f644a082f0b3f",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredRootRows.lean": "b8d1ab7d4dee343defccfd2c68befad64b4d5ff088b8415d418ef1215f050885",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredFeatureOrbit.lean": "ebf029b9f45af25c1de059b1415b62457034bfff8369ec0901d2a39e6e9d46d8",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestPanelReader.lean": "f103a00ae222fd30d195ab7e90e3a83d30568bec7b9469bd7004e4a16fbdb273",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestPanelParameters.lean": "0e8c257f5b317ce4ad913c3d3b066b013e8627c5a5f00c66c4ed4d1431adc4b0",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestRationalPanel.lean": "bcecc4c930690070f69b2b9960f88fb485145095031841da53109d0049a92c3a",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\round3_local_products.pkl.gz": "4b4b8cdd5f46155600bdd305a4ad387ee1db3f710b8b4ec8ba414d07793d2de8",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\round3_box_products.py": "4d84cd0281a21525ff51f5d885e96bee414b0c36309fdf81e3eb3ae446c4b2a5",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\colored-geometric-orbits.json": "27a5ed385b6633b2c3355398efedf4a88ec7258896ff24862248e20174827713",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredGeoProducts.lean": "eba4e3354116f6dd00b8cfc63f9b165be09412c42dbefb02e8e52aeb6c885e94",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\colored_geometry_audit.py": "83a2820819ba831b65b035804083f3e563de9ba24aa64cd185353c451547d9a4",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\counterexample-r39-c6-two-opposites-h11.md": "3db6e3e20ea8d50f1e87d9d955340e77f780b6fa6059210454c25f8ae31f0627",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_SixLevelTable.lean": "2dfc32ea2e55c1248764bdf6fb2a303f14908deebc38c0940511c6110d10cb59",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_HexagonFourBands.lean": "b234701e8e4b2b246fc98423cab6dad53200e82eae4ab7fb22396112422b486f",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_HexagonTwoChart.lean": "cce1fe8eecf9dcf6dc5a0e8312e14a8e134662ccbd321f28b7322c58177d5627",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_HexagonTwoWitness.lean": "e2a404a51b48408581b452232179aea18783b96c9cd52a9d417c562679c81c26",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_HexagonBound.lean": "04ca28b65baf9eda8c3ad3b3290050b47b35230324153a46d48609b1c4e6370a",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_OccurrenceCensus.lean": "caf0efe15cc285ae48f2915d06bcc81110a00db50ec53f36d6e6433536bad9f2",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_OccurrenceBound.lean": "41ada68de8797b8b0d3a7e7d8689a135aa6926780356a102637da45883a38c6b",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_OccurrenceGraphon.lean": "aea4adefba09f9001bf349b27cda1d22fff0053fe310334d55300c69ff5ef569",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_PatternBalancedStructure.lean": "c6dc7008d0c6d6dcb65ef79920e38427d978038c4884bd9e53cfcb7b00eefcc4",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_ScoreAtom.lean": "b4ebdfddddb842f4b5ca88d1dd19859138b081b3e1107fe14e0a39775d4a9029",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_AtomHexagon.lean": "b20728c5e7411f17de08b203b071e9add99b1b0ac0de32ddc05e52c2dbedba2a",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_PatternAtom.lean": "eabde1074fd08878a4153ce93d659ad95de9b32c2c8093ce9e6a5168075f8620",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_OutsideMass.lean": "b6e73789ee5966b7d8d8221474390670602150973132c7c65544f1ebf4eca4d1",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_ThreeExteriorColours.lean": "a789759c93faba493cf324800ff1b277e662f8a8a53d24a941401c2dfb82553f",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_FiniteCoverBound.lean": "1d8e23cd61a15bf9367a8282fa204408e51e703ea43c39637d0b8f6a31c437af",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\weighted_r2_c6_one_opposite_h11_r37.md": "88c22484bea302baf47ef560247f5f0d32a3df6de29caab887f780845e109f70",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\counterexample-r38-c6-local-konig-extremes.md": "e92bef353d3e6895d800228aa6919682c7f9c4bea3198696612c7eca9db992b8",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_HexagonMass.lean": "68ae30e52c0e37d299282d0795a9aa1935c462428b20a88b28211505d6e2a63d",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_HexagonThree.lean": "5db4465282373d815456d4b9576b766a84212d57e617a5d600e0f37f8dc47eb4",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_HexagonCore.lean": "a06e2fe1ebbe046fe43e7e0cbdbcbc9a721288bb9dd0cf4bab857705dcd55c41",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_HexagonSinglePrice.lean": "cc95a82c8bbcdf95b49799ac0bc4642986f0dfe1d6ce8e633cac3402f7d2fcc0",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_HexagonSingleWitness.lean": "5789feac412bcedc311ef8171d38144ea71f32b5269b764edd469c4d35a369c7",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\weighted_r2_h2_exclusive_review_r34.md": "8d860fbb18f25d47f4fb2237b5cada37828c9468cb84a75c940100a742b1b2c6",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\weighted_r2_h2_exclusive_review_r34_result.json": "94aa1994f094d4ab2b5da900bbf1f25e0ca41f3c1ee6e8699ae1c117955f4c66",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\weighted_r2_h2_none_konig_h11_r35.md": "25daa986673a1e4490635e0e57963c1bf9ad8758726587b1051ae9f398e93a0b",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\weighted_r2_h2_none_konig_h11_r35_result.json": "12b5aacc318fe8bcd68818e755856e50f2b84e9757b44ec63fe781026052837a",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\third_second.py": "1a2292af4da70191113d432da63f4c2c093a184823490319b30ce82a49bb1074",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\third_second_exclusive.py": "5ee89ddcca4e9db65eb81f3bd61b732d5a950ac236f4b07b8aa6b3c3e8d254d5",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\companions\\companion_02_rigidity\\en\\anc\\second-patterns.json": "29a3c83b994314478752a80ebb540a388aaa672e277b8fa6cac0d442ad309be0",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_SecondMap.lean": "60da65a5607c3b24e5c5d5234c959c30a26a71c9a929f00ce54c4d0ba36d82cf",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_SecondIndependent.lean": "2975498aabac766534cda564294a3eb3a8b33ffcfb691ac1cbb4bcd30b746595",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_SecondHand.lean": "ed657e6eb538dc1b38961903bb081039c2a929ac1aa5aa17e804092847079a4d",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_SecondHubBudget.lean": "4519507204ca94be0f71850d8855c269810a303b6bdc59035c886fb21f61981d",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_SecondSignature.lean": "d0ea829b61aea863d51362ab10907a5b992614f1f0e78a770bc604311fc822ce",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_SecondWitness.lean": "8910d1262833ade46fa7aef16866cd8fc6c3a4fd44fb44eba05674ca5c75b0a5",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_SecondExclusive.lean": "1973857e6201749786679bb72c4842335c1b0781792dd3a9c3b2c56df65e171f",
+    "C:\\Users\\PC\\ERDOS128_MONOGRAFIA_TOTAL_20261123\\02_DEFINICIONES_Y_MODELO\\MODELO_Y_REPRESENTANTES.md": "fcdd440c1c70e96707873ec7347bda745bfcbc7c7a53c481030d8daa65b4930b",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_OptimalFace.lean": "51518efeef1b372c0d0e20c9a98569be566f7b7e11162776582e43f73d86849e",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_FractionalCut.lean": "55cfde1ed22495fb2194ddcf1b90fbc0f69a6c2fc853c66082440715571f506e",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_CutBoundary.lean": "d7c0c05f4f2643c6b21fd2ee749caf5284eeff2ec35749627e58e560107d2691",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\weighted_r2_regular_third_alpha_synthesis_r40.md": "4fe1fdad9f9be817c6f96d35e05deca3d4599678fddc45b2e4fbd2b026fd25ac",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\exchange-r40-regular-third-alpha-synthesis-review.md": "1c8d5b5933d362524348a34bd755232905493c1bbbd225fcad5634c1c9108b72",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\boundary-three-colours-r15.md": "f7b3924ac5856079eedcd277e73b4c4209fb10006d9140c18e279b9b84ea8fc9",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\exchange-r12-chvatal.md": "2a75f3813ee1337ad212915932b2b777c7cb5cedc9b0878382d2efe559a4c533",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\h11-boundary-complete-r13.md": "6d35685b3796d00b4f16aa53c51dff8103bad0931cc61560009545736cc49a57",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\boundary-h11-two-lines-r12.md": "963461964f450395be9c8ffb0d5da0799f383370bb71c0032aaae764ecd7d499",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\exchange-r12-h11-mask45.md": "451dad9bcc7f11542e59d1d5a2822c9146a3d6a7057086ca4eccf3ee3582e77f",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\exchange-r13-h11-remaining.md": "359c0d0ffe64e7c8928075f264c67c2d0190ce76277675d3500eb4c53c6f85ac",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\third-tetrahedra.json": "18c12bfb0f6f6ce4df94fd9390c38d412e0e6e95cd75279dea93110cf473b6af",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\third-catalogue.json": "75f19444a38fc63e378a4b695ff92dff74b3f20d9f0e1bdefedd946845503cad",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\third_catalogue.py": "e5e56d74214de13a5eab8969c34fc18640216bcf6e07a50cfd8f5b499bb5608e",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_OccurrenceColour.lean": "0a9644e376be61c88b6c452942924fe64f69142b7b8aeff7204b4940aa1d1f50",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_PatternFiniteWitness.lean": "72ba676ef4f9d3c7270fde4d0b8aa6a4ca26b701e7ff51b1af3864030b8975ed",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_ChvatalBound.lean": "73e3f0eef86243c2a31241bcfbef07c40208130ed8508ab90c0070e53129cae8",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_SupportAlternative.lean": "b65c0499be6bb7e7bdf8b359bcc93e2f8a32cd6963e1556bd21c6f889a5aaaf2",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_ChvatalOccurrence.lean": "e95f5ed7af8c048bf82e5cad2d16bdd905dafa2a4a618df8a4f9ffc58a184178",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_ChvatalSupports.lean": "a5d1f7c7bb9b83b76838be14eb52b0f8d3dc28c3c0b5fc422240c06ad57cb898",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_PairedBound.lean": "e245eb5efd0824a44165c2fea39238923346b9718061eb8288f94b5eb7de1130",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_PairedFace.lean": "0c0c033ecb3d5947d55c7536505d3cd1f8d68ccb1fd6fd525b29342b398f73a1",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_Tetra9Certified.lean": "83586bfd50cdc5749eca7f4bcef58686486f5a48f3acf01894ade251156316b2",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_Tetra13Certified.lean": "2b57adc5477c2d023363c397e66a3e071607ba7495d5bd412dbb0bf4a5e5ae66",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\third_tree_lean.py": "10b3c8a6158bc73c7abbb8f134e338617d25499531f9d8b97af7aabc57bc140b",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\third_pairs.py": "7f43f490ca7339edde6691461389ab5d018a6372c7040d8f3aa4128ed6424c6f",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\boundary-maximal-patterns-r15.md": "b521bd52adb5b09ec71c27404510e494eb1b3c67c4e9a3cc26e65c8e0d20bc44",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_HexagonReduction.lean": "93054366b1426b7e4a5ff9e35649be22ef121dba61ad14665c78bd34a5ca2abd",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_HexagonColour.lean": "35a5e014e151ad90509dc65333fcd0b95fc50e5317265dd13661bbad463bf596",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\third_hexagon.py": "99d8b8b1fa04bc7bb1f567f060e2dec6ceb1489e9cfb79a23c2e6e18f1717e1e",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_KonigDual.lean": "f02d4c08c3d4ac39f17962b1d59f2486c30d92ab0d055e5e41d4adf3e3bcf834",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_KonigCentre.lean": "134517fa4f74c1f56e70e56516a1a74d72722d3d509d53f98d87866628cf71fe",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_KonigOpposite.lean": "027686cdd13486c1a25c0a677225b17f66d14e2bfdf02cf79b2ca4f5b95f34c3",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\IntervalReplay.lean": "7da9cd4adb9b82c8a9e34df2e16286560970b784bfca6e5de0305bc2e6b7a71c",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyProgram.lean": "ed63be1ca78a443a6348f8d5dff89cb6a06b4fb99166a02582559630ab558989",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyProgramData.lean": "04a27211715a44ae70d96975b599ee744b0b3edd7eada8f3eb9e882a129b7c25",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyPhysicalMode.lean": "792dede0b71bb47a3903e8a64a660e1cc61ed2121dbee5cf08ffd4e252a15c5b",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyCertifiedRadius.lean": "35eb5ab2d410b9b0011312cba1990feff1ac297fe814691ace49f8c43ef51c64",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyProgramMode.lean": "5c4cf0477a161d9a1ca5c61d1a16b4fe181e58b40387f714f06fef1a89355dc4",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyProgramTangent.lean": "3d2409a406fd531ecd7b89e4c28e0ed9eea65dfaaed9f4928587139807ec0a50",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyAcceptedFull.lean": "0d7b82a36d5f733d09316b5e0b712849128dbd0025672467e346fea221299c53",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyAcceptedTangent.lean": "b55077c6ffd7416e2e1ad43b78cf1fd4f6cd1646e295f5546e6596456fd4f1bf",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyLeastMode.lean": "a6f0a29e84e6aa680a761a02ce615400195e38b0da567e69ba1a3e847bf5e9b2",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyRealDirection.lean": "ecc71f28c5ce91ebbad11b03ce752f89717a9d3adea51c7ed28bf4441ee16ab5",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyGreedyStep.lean": "6c8f97f36717cf56676493be73b3ba148def6fa1cbbda777fe73bb859075e9ae",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyFlatTie.lean": "79b166b907ceb75887461afb1123bb85e4b6069e8b885fe410ae6d546fac372b",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyFourGreedy.lean": "1e42d3698aa32236f405e58704b5b0af440b0d1e97ded4c0462632cecbe07df4",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyMartingaleModes.lean": "61ccf811182125ad38f5d3ab9e0a254b1262550ee7dd77bbbffd8af01547d0da",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyPhysicalMedian.lean": "fa8a19421476702ca01bb5b404638fc36d5b5dfa36e177f138c5c4b8b5bb4f0b",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyPhysicalCurvature.lean": "26c91a91721ec392a109d3561c2342f8847037890c5798204fc301d456fd98b5",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyCorrectedMode.lean": "2513decee2eb2df32af6be7e521c3e491b5ede868240e55d046d6fd32ee5e061",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyArchivedBill.lean": "31833b1e79a244600449a0c43f3f5c4525dda559f8c01b6e392a4ba6809574a8",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyCorrectedGroetzsch.lean": "67ce663ce0e33aedff278d877f0a318d877692fe6922921f49667e2a97bd57b0",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicySignedMinima.lean": "57d66d4bc386db3292e4c457fb0c98d706c81e399e97220596103caada068676",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyHybridWalk.lean": "fc18629437cff11cf9bfa8a7e7caa8b24e66d27a7a31275d89bb53503ca92226",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyWitnessGraphs.lean": "b9dd67e903b47c1ac6df37018dfc62004489ac4eefa9a64e9a87209f7fb860a5",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyLobeHub.lean": "f191b0f184855cfd35d0a6e310388f92f45a5e48dccaf03ff4d3b7f60c697721",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_Hub.lean": "303e5291f24915163eb107efac0c64cc1ceffd79567b81716faf212cdbfa8bbf",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R2_Barriers.lean": "7ff37c248b1f7b079dad2a3d685127668e6025286ab81364a296082b51efc6de",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R2_Replay.lean": "67adf57cb3b846083b5de7e23d21c9d41be58c0184c4e9f9aaae8aee5c36da66",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R2_MartData.lean": "e8f92100fe5e84b2a67d99cd7222356bdf48655d8b5225e22d068faf4973659c",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\r3_window.json": "83a37b8517643a71ff5fa78584c4a752779b3840ecf8310f525579d919dd78bf",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R3_GluingHalfCross.lean": "62c5975d41575bc1f9352b35897acbb7b70a26524f07a3fcae4fe5d030a04f75",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R3_Window.lean": "d30f4e8b8bd100db772e2a0de5948658de3cbf06d27904a0f0f25fda8a3c1eea",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R3_WindowCheck.lean": "3abd272e6a7a0081635f99e0495460a1112001ac98a95e81e107b0dc3df541d8",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R3_AllScales.lean": "5ba891364cae35b39b38974506881145c47a73c2545bfe5112965dd09e8e2042",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\B83_ORDER8_CEILING_VERDICT.md": "49b49d717ac5a7bbef4c8993e052d22f442abeec296ae789f1dd906ef3969dba",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestMixedReader.lean": "fabd3e3a4e94c4e60d5f2743cb34d835167c30c469de4b61171256a0aa65ce08",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestMixedCertificates.lean": "cabb66e839a645130ab5c6327ea5c0be80204f41dfb471b91d1864285facb9c8",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\forest-inherited-geometry.json": "244994b005a1220e2541cbe66a26b6f6be5aca3bdefb9a5603cf4278dcce6e3c",
+    "D:\\Proyectos\\Mates\\Erdos128\\checkpoint4_audit\\cp4_historical_audit.json": "389c1b14c332055e38b7b480a20f97357f825032dc045e181ff85d73301fa7d1",
+    "D:\\Proyectos\\Mates\\Erdos128\\checkpoint4_audit\\cp4_r2_1_receipt.json": "6e38779bd0c899ce9cd36301b6bd343fccb49c282238980b00081bc8daa9b341",
+    "D:\\Proyectos\\Mates\\Erdos128\\checkpoint4_audit\\CHECKPOINT4_MASTER_REGISTER.md": "beb9315a31a162fe4e510de86b672135e6e76ab48f8092dfbbd930d1a18563a0",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\weighted_r2_regular_third_graphon_extensions_r45.md": "3962335d0219eba41c4536ef6d3fd08f626bb2d51bd623c462c6858664f03aa7",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\finite-independent-covers-root-r86.md": "e9ea7703f122860aa14c657977cd889c63aa92df35488f6563ed2e7d6e051ae2",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_ColourAtomRoots.lean": "0e394de0f0635d985bdb89f87ea635f2069ca1ee057c78f70da6e3f4a8ede5e0",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_ColourPrefix.lean": "667b6c13a2aefa990074437f82639704cb78216b8284044663ef765275c31a45",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_ColourHeavyAtom.lean": "1114f4e053ec857f78a71a913305ceebf487225d274cc146d80cae71a325d736",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\weighted_r2_cover_budget_all_m_r83.md": "19c8fc0cec6237944b0e655335c4f5af6e30fec28a51c268caf56a07a859aece",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\counterexample-r88-all-m-cover-budget-review.md": "9adb184e909b287bac7ae3dba82ec8e19dbb84923b9a5ad5f5f31f8a38acb1e8",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_PatternExhaustion.lean": "5b8dd712c12ef7f1f3927fe838da6f50eea4808ce1b6209e0697dd8399edb8c9",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\exchange-r60-graphon-core-word-two-active.md": "1e7eac132a83825b7fa05aec46328c08a2d6a9182990130d073f9aa2c064e8b1",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_PatternPatchCases.lean": "e0ba7c4860f9a5a14619079508b2a5865735a2a0194191fe2d760697fd8d39fa",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_PatternBalanced.lean": "58606ba649bad2f3ccd6c711032abee9e1449ce967bad37559c54d6176929949",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b01\\audit.md": "5a53850b7a098a173837bcca3d5fe4398214f354899e061357b768f000e563e3",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b02\\audit.md": "45b942df79c42e0430710fc39a1d3100373bbce7268c544af32f7e5eb4af9054",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b02\\box_certificate.json": "42c37281d2b9a65ec1975f1c63731fe6a505a606db0185cf16f6c994aaf6f252",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b02\\adversary_replay.py": "1e10b2b370a8aed454dad66a65533ffeab57a0bc4e2a83d49952b7fb1f721e7b",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\incidence-box.json": "9e7535113e203377ffd503f3a8c32ef51ba6832925ac65b8133f6d447f02f7e4",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_IncidenceCut.lean": "7a854808e756b39e547d3ec009e6c3e3aa9cba6a262585fd33065b688b7aa3d7",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b12\\strategy_strategist.md": "93ca875a58cd530b690f3b4cd3c595ef64b4fb2401bbfe753c53db0df7559c16",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b12\\audit.md": "f00e0381e5c49ccc974f4b6d049b7d757aecc1ea5ad495e4497db750d20d70a5",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b12\\affine_restitution_checks.json": "338a1d079e80d599aa6e3183ed0c8aafbaac0039e4a101452b81b798608a5572",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_AffineCutScalar.lean": "2f19ce87395f1bdf26370a20d1bcb1451018398f680d101732fd192d88a0970d",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_AffineCutPrice.lean": "42638c56526db67b0751081a9405112f0a2bfd341bae7406967737a3a858ae71",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_AffineCutPhysical.lean": "c90a722c193892e5ee639a5ce2b6a69b1c78b3001f38e4374bed93cfd84adcfa",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b70\\terminal_audit.md": "bda2909c73efec9ad38bb50b70c25a67fe6dd919070b1a1ce674117282edaa89",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b70\\terminal_formal.lean": "c054f0f66373816adc8f8b543d244f9ea62b1b0cb206b459f642672a347376a2",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_WithdrawalShore.lean": "b53ed0aad3aff01e79bb2bc02da0c4034d7ab3c62c747323fc5a3ac23ae0f129",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\near-third-general-window-root-r91.md": "a78df6db1b44fb4257b11c14e41fb2a6356dfb70827ed2fc832ee06bd13b96df",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\counterexample-r10-paired-improvement.md": "bc3d72ca09c3d27f48e151827e1c2ebb62fc28cf79dfc76e5ee758868611826b",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\counterexample-r9-tail-audit.md": "a42a5a84d19003d855ba1ce5fc6a3439040cf093c0ed43bcbd87c925ac63dcd3",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_FiniteMarkedLimit.lean": "aa7e7d15baf800a7495657936ffdb9588d107f64272c37d2df3f546963901c78",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_VegaPublished.lean": "2acb51b8d48e50ae2e00b9adae21b620d71ba5aace226e25f6f11a8518b5110e",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_ThirdConstants.lean": "d21c31af891bc57bdeaa47645459ee501fffd3176f6b434fc162b5c6630553c0",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_ThirdSampling.lean": "918101f02277f42c421bf764dadea2737638b3ed6ad80a6028b015ab0322badb",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_FiniteThirdWindow.lean": "c027c1ce77792c7ecf9e8d1cfcd8faa2b48780c72f4394e63081dbef5ded71ce",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_VegaPullback.lean": "8cfc358c22b0cbda94d78d84379cdf89b231fbce2c05263c59c4d9e49cfc6385",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_RepairSites.lean": "f5b55fba6eeea1a70ae622b281ffedff1f381d43f8221d3a84b8216c87aaafeb",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_RepairCost.lean": "1d9f6b2348f070964a4b67ff125303bff5b6a42c026251628fcdb4f425366995",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_SampleDegrees.lean": "20fc3d7e027116e72908401e57b247fdd045275cd2bcc5336042e9ccb2897c3b",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_SampleIndependence.lean": "6e59eb51d46eedae1479721ced8798e4e54fb519bda5f111fcaf07074d6d3116",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_FourMarksWindow.lean": "5b5298a5466e9fac7a3d733e9161f21227f6c7c184aac42e9634913a788cb656",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\all-third-regular-graphons-root-r95.md": "7ef7d0e1560b734790452df1b57d361cfc1e990ffd5dd567a8fc6da88f465ebb",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\ASTRA_COTA_UNIVERSAL_023_20261117\\CINCO_REFERENCIAS_Y_ENERGIA_DEL_CORTE.md": "47c820ccaf380c75f28a221eb6248e46b7b3bf4a5a5d8f0cbc791939ae78a3de",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\ASTRA_COTA_UNIVERSAL_023_20261117\\AUDITORIA_CINCO_REFERENCIAS.md": "33ede952e058aeaa48c631d44c08abcc4ecf7129d54df7087e59def4eb02c501",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\audits\\SUBCUBICA_CONEXION_INDEPENDIENTE_20261113\\DICTAMEN_AUDITORIA_SUBCUBICA.md": "57d18febbb0b3582371cc6960116fb97bcad995e9d654e95a5ec3f5272816cfd",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\NOCTURNO_GLOBAL\\C02_RECEPCION.md": "61beef6c42dad07e67f74f1f042d198c0f6f59c2e382c9a245b3d0e00b5a9e13",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\MAXIMAL_SIN_C4_SIN_P11_20261113\\RESULTADO.md": "e64a0ade9c697b90a1049ea98d899b9c4d0c09c8036c4d5b2a8456e1d639c009",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\CONTINUO_GLOBAL_20261113\\C05_VERIFICADOR_INDEPENDIENTE.json": "30a537e84d355bff1b4b7544c0ed9acbc2d1fdf7d791657ac1d12a0ab8744ed4",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\audits\\T142_CADENA_INDEPENDIENTE_20261112\\T_MODELO\\CONTROL_EXACTO.json": "8380b7a6f5c7fc50140cb392a3d0457fc1e03551cdb59a6cde45ae65de28571d",
+    "D:\\Proyectos\\Mates\\Erdos128\\Investigacion_Posterior\\R3_CIERRE\\RUTA_COMUN\\ACOPLAMIENTO_DE_TRAZAS\\arbol_modelo_142.jsonl": "47c424e3dbbbbfa8539de7f6e177d70e1de2ac9bb744fb87de5bec39666fca8b",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_StrictHall.lean": "9a692913c7091a6a8e820a42c0ab1ca425b9b333e080813dbe6b266cd89b4c85",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_TransportHall.lean": "156de819209f555d90975e41ac38578f1f9147f29fc18b5e3a35ec43f728cda6",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_MinimumTransport.lean": "fc44c13fac19c6d2284d279504aba70d4ff436c085df996a8fc70bb542f7f50f",
+    "D:\\Proyectos\\Mates\\Erdos128\\Investigacion_Posterior\\AUDITORIA_CONSOLIDACION\\PEGAR_MITADES_DE_LOS_MODELOS_DE_IGUALDAD.md": "b980fc62e15c26191228b74ac795fe9fe623918db8d89978196c96effe69191e",
+    "D:\\Proyectos\\Mates\\Erdos128\\Investigacion_Posterior\\AUDITORIA_CONSOLIDACION\\CORTES_ENTRE_PIEZAS_Y_CUOTAS_EXTREMAS.md": "9e536e93e007c2ca41ab3c0182ed93eb805088d9037fb87978a6d2252bf14625",
+    "D:\\Proyectos\\Mates\\Erdos128\\Investigacion_Posterior\\AUDITORIA_CONSOLIDACION\\interfaces_petersen.json": "c519cf21d2de47800c9b94d8080a5c0b3810c10002018a3b1bf6348148d5c0eb",
+    "D:\\Proyectos\\Mates\\Erdos128\\Investigacion_Posterior\\AUDITORIA_CONSOLIDACION\\InterfacesPetersen.cs": "a42a917399ade20a0a83a346afae16a9b79d004f715fb2ae996eae16b2d04d3c",
+    "D:\\Proyectos\\Mates\\Erdos128\\Investigacion_Posterior\\AUDITORIA_CONSOLIDACION\\verificar_pivotes_pentagonales.json": "cb3ae69a81b6bad35347188a87d1c5078441a52bbf8c3ced81b21563d1d036ae",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_PetersenCensus.lean": "21ccb10ec570651399295c89377316c8d5dde04c32075da1f44caf527f56b52d",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_PetersenQuotient.lean": "a089e318705fa5e33e55c353cf4c35a1cc8312e69765b3557d191158c43e4e5b",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_PetersenCompletion.lean": "3955713049f93efe016f5ca03b929e402340d44c510e27c0ef42f07700b985e4",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\BCL_BAND_FLAG_ALGEBRA_REPORT.md": "8925038ec4c3961ceddf6ded9b82fcbfcae0809147a8a1c58d98a193a4055575",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\B72_2COLOR_ORDER6_REPORT.md": "f10760df41c0895b53637553569ecd842b581304592cc6701a8239db67f797c0",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\B73_XY_ORDER6_BETA_REPORT.md": "e632d9c13c38e6894882fa25edd43f8cd4708408cad1b224e10267dd8083e380",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\B74_FINAL_ORDER6_VERDICT.md": "65244f48ed1b91f4897b8ace0aa234ca0b737f91f47d441e8caa80c2c676fb6b",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\B75_OPTIMAL_HALF_ORDER6_REPORT.md": "97b5e82a9ae7456e40e84aeffaaffc902ff5cd08ecc0b0bd6c059acf4bda60eb",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\B76_U2_OPTIMAL_HALF_REPORT.md": "7307cd6cf54dc5247eea51863991c2a5ddf8480cbd73bdcb4ad569dfdf629bbc",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\B77_ASYMM_U2_ORDER7_8_REPORT.md": "d49c3d9c605588c541c29b52f4280c4fafdfac086ce14dacec77cf7556848ee3",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\B78_QASYM7_ORDER8_REPORT.md": "8a95ddc164ecd39f69850d58a674635505eea2f29554ea560cddc599b69732fa",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\B79_ORDER8_FULL_K4_REPORT.md": "31dd43553336402ff7621c5d0f62d97353380ed0ec675500c652201ed333546b",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\B80_ORDER8_LOSSLESS_U4_REPORT.md": "f3d23552a3c2bfbb3676915e0daaf52a9a30749e66aaedd46411d69fd843acb9",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\B81_U4M2_ORDER8_REPORT.md": "b5292d3c48aaece40138b2ca0c63a02e34250ba09dc4dda4dea6cb5fd92754d0",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\B82_BIMODAL_2D_ORDER8_REPORT.md": "1f82782bf9ee7b3977494472de43b18892e20cd6d44e5d19137f480ab35a0b72",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b81_u4m2\\engine_n8_u4m2.py": "2244965598fdb35da449e783d60d3020e748e55a17693759e20737e0baa6547d",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_FlagMassFamilies.lean": "09f487f90393047031602b29fffe4fca3ccf24b74806ef67c3574cae189a3e29",
+    "D:\\Proyectos\\Mates\\Erdos128\\Investigacion_Posterior\\36_atlas_y_certificado.md": "3046d24c93298fbb78e167ed1008c0461b1fb0de1b3b3ed441e63c153a9c6620",
+    "D:\\Proyectos\\Mates\\Erdos128\\Investigacion_Posterior\\control_dual_cortes.json": "a7161809111c01c020f5e47428a5ed51063894c364c51df0ff0818c35aed084b",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b18\\audit.md": "d7dc7846004c54514d00aa98a63d69d40226aaa8fdf36185b62e4bc4785995c5",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b18\\strategy_strategist.md": "0098e91f2897ea5c2237bf18b004e4b7eec192a51811f602deabbd22213ed0e7",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b11\\representative_predicate.md": "a9fbe5be9698b6cc6f787056df71d709908ae74bbd730e0b8f10a2ea806e14bc",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b13\\audit.md": "353b9d1cf7833d15e251c3a3c721cdb2592e5a44cd3e964ac84c63ca674914c8",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b14\\audit.md": "6529d31aa810575402de8f5511392d042e8b98d4dc21434bfb1444f86de5f644",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b14\\checks_auditor.json": "ccc70a83f825c6e3e6c33e108ff6f5bdf6bd958429891c16d6cae2a5ebda2bb0",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b23\\audit_b23.md": "300403314ab1e127c7b71c8e24701d67f2fa398b1f104e41327f55a9e3401220",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b24\\audit_b24.md": "4d90a5e4b0fe34f5befb4ab1bec89e30223171f059a00022f227151b54691cdd",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b23\\two_trace_reduction.md": "f7dd1a50618475d81190bbba620a9284d5a56cfa91056c4dba8cdbe61ccbb8fe",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b24\\joint_two_component_cut.md": "cf45a40261d46eaa79b6a697946acc84cd5a7a8e3351b5f35f36f79757fa8799",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b23\\checks_auditor_b23.json": "1b8694e9d172a0facb55747d5b44227d5b704b07ececfb6a6fbd9d518444f3d4",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b24\\audit_checks.json": "16f806068128100facf3de2a2a425165e0e369c0b4019bc445eb2e49766ce210",
+    "D:\\Proyectos\\Mates\\Erdos128\\Investigacion_Posterior\\COTA_UNIVERSAL_Y_PRECIOS.tex": "bda2253ab64a69e5bc40422158ab7b87ce211d8807ee24b476928f08aef213b1",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_SmallCutPhysical.lean": "c5c843aa12d0c754ee490b3b7a1d8765dacdf8f73ae30401f13c8d0a7ea7f452",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_DensityBoundary.lean": "7bfddd92a4ac063ce1747c61c9bf86627005424fd25927f0c8e23905b6cd403a",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestTilt.lean": "a45a0a84295898f04f6f4744c5814060aa9b0953b8f9c9ab5224304ef25831d2",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\exchange-r56-almost-three-colour-review.md": "2e96d882d2a826acfab2b57874e29f009025798d876f7b12569cfa8dc487bfd9",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_ThirdIndependence.lean": "57e4fc197d7b0ad6b286a8fd75c238c5996ac3311ddfcf11b4e1a86ac55ae0d3",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b03\\audit.md": "032db525ed2c7bfb83615dca3d8a522377fa2c847824cc85572411bd19de29cb",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b05\\audit.md": "d4d3bed3702a3c66e7ed8695bcfe3529320c02928b9eeabef13dfd3ae631874a",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b07\\audit.md": "5ad428e077fa8f7b011b21839777f773ef6b9d69e60cdb5a6d01e64bae5491c7",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b08\\audit.md": "7ae4a35f0b39c1c8d431b545616a797409547c57e6b39cdd20ff61396510b990",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b09\\audit.md": "d2fdba84764ccd3710bbc7d7631e0a840edad48c1516076967fcd8db0a130869",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b29\\audit_b29.md": "54082e03d1734fced525e5e39c144568c3b2a411e5c6cac204d692e5c3a03edd",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b33\\audit_b33.md": "e2a0cd5e7da8c98f3bcde50b76eb5ddcb83f60d240262d898c24c6793bd1f02e",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b34\\audit_b34.md": "804cfa2e6d1149837c1fa07b91ff399ccc507cd6034b0ed36203df5fb7552292",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b35\\audit_b35.md": "34c94a5c8864bc67e165b6de4a5a974b9bfc1f99197dc9b917b40d725d75fef7",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b29\\structural_dichotomy.md": "e3209f49c49c931f3989912a14daf15dfaf410d008cc4ccaeef14f0d0d593214",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b36\\audit_b36.md": "20fb67e0c5b54d12ce2c7fe6c8bf153e8e4b6e3ab8ab8e6a6d1e83ab518cb557",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b37\\audit_b37.md": "26d682c9860427b5dff340e367b0bd0989d8dc929f5c1263211a3e2e9e019267",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b38\\audit_b38.md": "2b616d3b270f97861e1feecabe3ac0709bbd0cc46156560be518c6da8eb473df",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b39\\audit_b39.md": "47f732551b23547cc5dc77b99b2147b50cb13f86d15c26139ac1462c49d3b465",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b40\\audit_b40.md": "2ae914e1e7ce5bdfa426fc0f79cd2d75598f069a1c828be555b7b252d6db5f0d",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b52\\audit_b52.md": "eb40c8bb1e418fc704b15cb1fe7e258c9c0c6a7a06c0dbb0da07a93d2c62f10e",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b56\\audit_b56.md": "80b9657b7fa3562cd3e9ae3e14ed86e766b58815f1c127b298cba127491c45ef",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b36\\recut_r_compensated_orientation.md": "211d5a92862dba87bbd40edeb6b3a34e2004692b72d27f3aad281278183a3852",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b37\\degree_centered_trace_defect.md": "6831fa69bdb8bed4b673b56e4d218b49bf03cb46758f7dc80a40124c858921c7",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b38\\unbalanced_or_expanding_recut.md": "bafd115543cddb997e4c48fee06bcf5862dfd708847f1f7f7d722cbccecf4ef5",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b39\\one_or_two_block_phase_transport.md": "a8991ee840fbd542a8a046551bf09659c3de8e935d216f38e3773ae1c0cccf0e",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b40\\compensated_median_reserve.md": "09d7a791cf428cad403ee23d8fd278f113eff628b858154d3d9a8a7d7b72ce99",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b51\\EXPANDING_RECUT_FULL.md": "a199abd499e6b1fe5838b7a119d7094c642f0e341729064208579b2310ffb3a3",
+    "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b56\\DEDUCTION_STRATEGIST.md": "0083c989e4d59126e4dade2a7a21323a2fd2414c80befa943a64188e85036266",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_HistoricalCheapReduction.lean": "7162a19c1deaa6a0c48b1cd83564389337f67cfeb69f7ec48f33fd3275eec56e",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_HistoricalCheapComplete.lean": "22d9f297d9d1b0b9b208016fa3ef212b927e652a3751d7e71d6da588be9b2558",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_HistoricalCheapConcentration.lean": "49456972009129fd24f858c0cfa6d21c2d49e7506a13300e82c389bea0f4991e",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_HistoricalCheapMarks.lean": "22e5916c2c00ef0d83485f12f2be54452051ec982563e17c26246d5eade21313",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_HistoricalCheapLottery.lean": "3378997f617e12ff89e4b533606de4528bce9499b7050e2a217880eca49026d2",
+    "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\ASTRA_COTA_UNIVERSAL_023_20261117\\BIPARTIZACION_TRES_OCHENTA.md": "494faab906272b8feed529863221a1bbea6891a9217deca8c884e8e9b737a557",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\bank.json": "7f5afc72c1836a36701cd49ceacfd73481a75a462cdc062a1eee45f2c1259ec3",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\potential.json": "e3db8984787c29f818fd9664dc17ab9f527fedf34365697e585a2b8381877329",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R2_Controls.lean": "58cb3b801fd5617a403e7538db04a578aac59d4f5f3fbd45288eedb483ff90e4",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_SphericalExactExamples.lean": "4575864e4b6cc5744ec8791ca001bf3fd330323b2a6d22b224f47252ac20a76e",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_SphericalExactRegular.lean": "85dd366487f7c9da942e4cf560c696e559b6f45025c9c8ba2b3d441a4b0855ae",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\spherical-exact-examples.json": "c36c0e64644c9b1e847d10df87698564192447dd4f5863ca1393e52345b356af",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_HistoricalAtomFibre.lean": "878a446ecb18a55209b77131c657d96c4d0094ec08b63886413894b0228d1306",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_HistoricalAtomScalar.lean": "cac2497c2191b5aeefd1010cc12526f7854d43c3ba0edcb1206e6b0af8a2fd12",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_HistoricalAtomAttach.lean": "e50646dea7d489f1d8e8520830413fc7610db2d267a469666d4196d36481bbf8",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_HistoricalAtomNeighbour.lean": "48cf2e68bab183cc951f977055cf32963fe500a1ac8640e05f5d970151082fcd",
+    "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_DiscreteCompletion.lean": "f77808c6501a2e0f1a8b9604d2213ff79b2407c82daf478dceafefbc5aad86cb",
+    "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\05_LATEX\\CHECKPOINT1_ERDOS128.tex": "ffdc9d22a4f80da5bfd6d417eeb4f61a99777600f863ffd4e1caf6fe7cbe83d7",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\AGENT1_FINAL_REPORT.md": "3eab9d4f8b2bdaf3352516584399662ab1b2ae8595003f6e8f502d4a23d6840b",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\AGENT1_ROUND2_REPORT.md": "8afaa3a4db612320ed3940d4e3b8f47f55dda59e2ad527c65e50d313e1dbe0d2",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\AGENT2_FINAL_REPORT.md": "8cd9f4012d7f99c15299cb585ddee128805852be7244948c52407f1241a4de18",
+    "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\AGENT2_ROUND2_REPORT.md": "03057f4471393177cefcb0488cffd3adf56e28d3aa9179aa7d057a87ffd29b34"
+  },
+  "claims": [
+    {
+      "doc": "main",
+      "id": "t:forest",
+      "number": "1.1",
+      "name": "Universal y mejora uniforme",
+      "scope": "BCL 2(a,b), L01–L26, G01, B16–B17. Replay completo del núcleo histórico; reconstrucción independiente de la geometría y muestra estratificada de 49. Presupuesto exacto de perturbación.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\arxiv_paper_v1\\INTERNAL_TRACEABILITY.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\checkpoint4_audit\\checkpoint4_manifest.json"
+      ],
+      "baseline": [
+        [
+          "monografia/19_PAPER_PROVISIONAL/02_bounds_and_certificates.tex",
+          "beb6dcc8edd32e75351a36c7b44ba953ed3077d5055f6af23389adc17b79ef17"
+        ],
+        [
+          "proyecto/.aporithm/research/COTA_GLOBAL_0249/cobertura_momentos_02450.json",
+          "abec25edf3581f4887f3098cde36fd16aee854d9eb3c649bb99bd7d935f1d15f"
+        ],
+        [
+          "proyecto/.aporithm/research/COTA_GLOBAL_0249/verificar_momentos_conjuntos.py",
+          "947aee7c701afdc39baf915bf5ca74ba76182ab74dd677df2a4d723167896de2"
+        ],
+        [
+          "proyecto/.aporithm/research/COTA_GLOBAL_0249/REPLICA_COMPLETA_02450_GMP.json",
+          "1dda809027a9ea975c52fb47e84f3e8ffacfb2d257d8f0d6de241c14bd892a51"
+        ],
+        [
+          "proyecto/.aporithm/research/VALIDACION_NUCLEO_02450_20261121/AUDITORIA.md",
+          "a06dac438afb42591e88bf169833ca5e1f7d228447f75c6cc1b2b670c795be32"
+        ],
+        [
+          "proyecto/nexus_bound/cycles/b17/audit_b17.md",
+          "f06887cf46247122ce9a1cd4c0c6a5d2bf6659141acb4ec837979f363423c6e1"
+        ],
+        [
+          "proyecto/nexus_bound/cycles/b17/checks_auditor.json",
+          "491d47b9ae4ffdee3be5a421a1e8596415381f232307a7b72da8c7fe66a251b7"
+        ],
+        [
+          "proyecto/nexus_bound/cycles/b17/budget_strategist.json",
+          "16933d64facabae2a6d67fea886b1ecd09f5f9dfe3647f49bd5e03c01419c67e"
+        ]
+      ]
+    },
+    {
+      "doc": "main",
+      "id": "t:floor",
+      "number": "1.2",
+      "name": "Piso del maximizador",
+      "scope": "Maximización en el símplex de un grafo fijo. Cálculo variacional autocontenido, aplicado a la primera celda de grado.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\arxiv_paper_v1\\INTERNAL_TRACEABILITY.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\checkpoint4_audit\\checkpoint4_manifest.json"
+      ],
+      "baseline": [
+        [
+          "local/CHECKPOINT4_MASTER_REGISTER.md",
+          "beb9315a31a162fe4e510de86b672135e6e76ab48f8092dfbbd930d1a18563a0"
+        ],
+        [
+          "local/cp4_historical_audit.json",
+          "389c1b14c332055e38b7b480a20f97357f825032dc045e181ff85d73301fa7d1"
+        ]
+      ]
+    },
+    {
+      "doc": "main",
+      "id": "t:clip",
+      "number": "1.3",
+      "name": "Recorte impar",
+      "scope": "BCLNV publicado y CCZ preprint en aplicaciones alternativas. Se necesitan las hipótesis sobre el modo.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\arxiv_paper_v1\\INTERNAL_TRACEABILITY.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\checkpoint4_audit\\checkpoint4_manifest.json"
+      ],
+      "baseline": [
+        [
+          "proyecto/agent_spectral_martingale/AGENT2_FINAL_REPORT.md",
+          "8cd9f4012d7f99c15299cb585ddee128805852be7244948c52407f1241a4de18"
+        ],
+        [
+          "proyecto/agent_spectral_martingale/lean/Physical.lean",
+          "8d830ee129745d937b115661179fa52961bd57f5b4bb433ce91879ec03e30bdc"
+        ],
+        [
+          "proyecto/agent_spectral_martingale/lean/Window.lean",
+          "4e0f56088ff1013f7a191e1777446786c46041c1847ce48279952473e3d4f051"
+        ],
+        [
+          "proyecto/agent_spectral_martingale/lean/Regional.lean",
+          "50f9ccdc3c891d9a9d5815051769a9831dbf7cbd6be3a3e1fc88fbf8ba111f95"
+        ]
+      ]
+    },
+    {
+      "doc": "main",
+      "id": "t:shore",
+      "number": "1.4",
+      "name": "Recombinación",
+      "scope": "Descomposición de una mitad por masa. El techo residual es una hipótesis.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\arxiv_paper_v1\\INTERNAL_TRACEABILITY.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\checkpoint4_audit\\checkpoint4_manifest.json"
+      ],
+      "baseline": [
+        [
+          "proyecto/agent_spectral_martingale/AGENT2_ROUND2_REPORT.md",
+          "03057f4471393177cefcb0488cffd3adf56e28d3aa9179aa7d057a87ffd29b34"
+        ],
+        [
+          "proyecto/agent_spectral_martingale/lean/R2_Gluing.lean",
+          "34e9f52c793094c97d7507f5b9769aa6ed148a911488e7f843fee9133c7fc8f1"
+        ],
+        [
+          "proyecto/agent_spectral_martingale/lean/R2_ScaledShore.lean",
+          "7cdee614eb44c20c06bb71542275651a6dfbc5da315265f15727894e64cbe43e"
+        ]
+      ]
+    },
+    {
+      "doc": "main",
+      "id": "t:policy",
+      "number": "1.5",
+      "name": "Contraejemplos de política",
+      "scope": "G* por intervalos; M* por reducción compilada y recorrido completo. La interpretación real de los intervalos usa los lemas espectrales escritos.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\arxiv_paper_v1\\INTERNAL_TRACEABILITY.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\checkpoint4_audit\\checkpoint4_manifest.json"
+      ],
+      "baseline": [
+        [
+          "proyecto/agent_spectral_martingale/r2_cert_greedy.json",
+          "0c4e191622fb993995cfb7e8afc58037e4c548686e7342ea1777c481a8d76a0a"
+        ],
+        [
+          "proyecto/agent_spectral_martingale/r2_cert_mart.json",
+          "96e35962a3459f079c60bfffb8c5fd451d595a1a74b154979e22ceb98869c6f1"
+        ],
+        [
+          "proyecto/agent_spectral_martingale/lean/R2_Greedy.lean",
+          "a9b6268de5623948aa74ebd5545b2e169823f6636b0ee8ee8d6313e048edb2b9"
+        ],
+        [
+          "proyecto/agent_spectral_martingale/lean/R2_Barriers.lean",
+          "7ff37c248b1f7b079dad2a3d685127668e6025286ab81364a296082b51efc6de"
+        ],
+        [
+          "proyecto/agent_spectral_martingale/lean/R2_Replay.lean",
+          "67adf57cb3b846083b5de7e23d21c9d41be58c0184c4e9f9aaae8aee5c36da66"
+        ]
+      ]
+    },
+    {
+      "doc": "main",
+      "id": "t:sphere",
+      "number": "1.6",
+      "name": "Ciclos impares y redondeo aditivo",
+      "scope": "Cuerdas y mínimo físico exactos. La ley angular y el cociente de GW son externos.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\arxiv_paper_v1\\INTERNAL_TRACEABILITY.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\checkpoint4_audit\\checkpoint4_manifest.json"
+      ],
+      "baseline": [
+        [
+          "proyecto/agent_spectral_martingale/lean/R2_Chords.lean",
+          "9b3fe485a6006d79908b0fd0482ae9887c7de1dd0ae1e6ccd59ad350425d2941"
+        ],
+        [
+          "proyecto/agent_spectral_martingale/lean/R2_OddHalf.lean",
+          "92b880d685aebc054e556b590d0e065ec2e12d47c280efb2d139ee8e6644951d"
+        ],
+        [
+          "proyecto/agent_spectral_martingale/lean/R2_Rounding.lean",
+          "077a79613e57135cc8c8edb04e579cd26077b28557bcbcf5a6c955688ed1a4ff"
+        ],
+        [
+          "proyecto/agent_spectral_martingale/AGENT2_ROUND2_REPORT.md",
+          "03057f4471393177cefcb0488cffd3adf56e28d3aa9179aa7d057a87ffd29b34"
+        ]
+      ]
+    },
+    {
+      "doc": "main",
+      "id": "p:progress",
+      "number": "1.7",
+      "name": "Frontera bicolor",
+      "scope": "BCL 2(c) sólo en las compras que apelan a ella. Los números 70, 74 y 75 son orígenes completos cerrados. No cubre el umbral universal.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\AGENT1_ROUND3_REPORT.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\round3_verified_coverage.json",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\round3_survivors.json",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\round3_hardest_profile.json"
+      ],
+      "baseline": []
+    },
+    {
+      "doc": "main",
+      "id": "t:transfer",
+      "number": "1.8",
+      "name": "Transferencia esférica",
+      "scope": "sharpSphere; teorema condicional sobre todas las caras. BCLNV publicado o CCZ preprint.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\AGENT2_ROUND3_REPORT.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\AGENT2_ROUND4_REPORT.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\r4_delivery.json",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R3_Elliptope.lean",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R3_Extremum.lean",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R3_SphericalTransfer.lean",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_CompactRay.lean",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_Clones.lean",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_SphereContinuity.lean"
+      ],
+      "baseline": []
+    },
+    {
+      "doc": "main",
+      "id": "t:cutwindow",
+      "number": "1.9",
+      "name": "Ventanas de bipartización",
+      "scope": "windowFromBCL; hipótesis externa LargeCut(2/47), aritmética y transporte formales.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\AGENT2_ROUND4_REPORT.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\r4_delivery.json",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_Density.lean",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_DensityRounding.lean",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_PhysicalCut.lean",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_WeightedCut.lean"
+      ],
+      "baseline": []
+    },
+    {
+      "doc": "main",
+      "id": "t:newresults",
+      "number": "1.10",
+      "name": "Momento, centrado y barreras",
+      "scope": "Ley angular externa; las tres conclusiones tienen hipótesis y certificados distintos.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\AGENT2_ROUND3_REPORT.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\AGENT2_ROUND4_REPORT.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\r3_delivery.json",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\r4_delivery.json",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R3_MomentRegime.lean",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_BipartiteGram.lean",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_H1Barrier.lean",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_IterBarrier.lean"
+      ],
+      "baseline": []
+    },
+    {
+      "doc": "main",
+      "id": "l:continuity",
+      "number": "2.1",
+      "name": "Continuidad y primer orden",
+      "scope": "Prueba escrita; transferencia racional y paso al símplex cerrado.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\arxiv_paper_v1\\INTERNAL_TRACEABILITY.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\checkpoint4_audit\\checkpoint4_manifest.json"
+      ],
+      "baseline": [
+        [
+          "monografia/19_PAPER_PROVISIONAL/01_model_and_scope.tex",
+          "dbeeb59dbb265c86e1ba0f11c5d7edd1b7998a5751cb23f82c4e808de67e35df"
+        ],
+        [
+          "monografia/19_PAPER_PROVISIONAL/02_bounds_and_certificates.tex",
+          "beb6dcc8edd32e75351a36c7b44ba953ed3077d5055f6af23389adc17b79ef17"
+        ]
+      ]
+    },
+    {
+      "doc": "main",
+      "id": "p:laws",
+      "number": "3.1",
+      "name": "Obstrucción de un sitio",
+      "scope": "R2.6. Filas point_box_lp, masas y posiciones efectivas. En la tercera ley dos filas comparten (14704/68625, 1/2) en dos celdas, de modo que sus nueve sitios ocupan ocho posiciones. Los parámetros globales tienen envolventes. Las distribuciones de otros modelos pueden tener déficit positivo.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\arxiv_paper_v1\\INTERNAL_TRACEABILITY.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\checkpoint4_audit\\checkpoint4_manifest.json"
+      ],
+      "baseline": [
+        [
+          "proyecto/agent_489_boxes/round2_atoms_6.json",
+          "896be97260a91d46ca58b7041f291ee248a8649d14130deebf3b5a938996fc43"
+        ],
+        [
+          "proyecto/agent_489_boxes/round2_final_flow.json",
+          "d7f104c458981a344e09bec5c2ca8bfb0ebacbb55fa35e9338abb9c12d3ea733"
+        ],
+        [
+          "proyecto/agent_489_boxes/AGENT1_ROUND2_REPORT.md",
+          "8afaa3a4db612320ed3940d4e3b8f47f55dda59e2ad527c65e50d313e1dbe0d2"
+        ]
+      ]
+    },
+    {
+      "doc": "main",
+      "id": "l:repair",
+      "number": "5.1",
+      "name": "Identidad de reparación",
+      "scope": "Fundamentos estándar o lista vacía. La construcción tiene cuota y capacidades verificadas.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\arxiv_paper_v1\\INTERNAL_TRACEABILITY.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\checkpoint4_audit\\checkpoint4_manifest.json"
+      ],
+      "baseline": [
+        [
+          "proyecto/agent_spectral_martingale/lean/Foundations.lean",
+          "239a4003ecde980cfd2cb1b7a22411e4d9b5ac5e71aab6d0b8a8006d4e30fa10"
+        ],
+        [
+          "proyecto/agent_spectral_martingale/lean/Bridge.lean",
+          "c58c7744553d8370a6783e9a1248dc430d0a9562f1a31f45b7abb87cbf0a0406"
+        ],
+        [
+          "proyecto/agent_spectral_martingale/lean/Physical.lean",
+          "8d830ee129745d937b115661179fa52961bd57f5b4bb433ce91879ec03e30bdc"
+        ]
+      ]
+    },
+    {
+      "doc": "main",
+      "id": "c:two",
+      "number": "5.2",
+      "name": "Dos dominios espectrales",
+      "scope": "Implicación de recombinación; el techo residual usa el bosque y BCL.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\arxiv_paper_v1\\INTERNAL_TRACEABILITY.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\checkpoint4_audit\\checkpoint4_manifest.json"
+      ],
+      "baseline": [
+        [
+          "proyecto/agent_spectral_martingale/lean/R2_Gluing.lean",
+          "34e9f52c793094c97d7507f5b9769aa6ed148a911488e7f843fee9133c7fc8f1"
+        ],
+        [
+          "proyecto/agent_spectral_martingale/lean/R2_ScaledShore.lean",
+          "7cdee614eb44c20c06bb71542275651a6dfbc5da315265f15727894e64cbe43e"
+        ],
+        [
+          "proyecto/agent_spectral_martingale/AGENT2_ROUND2_REPORT.md",
+          "03057f4471393177cefcb0488cffd3adf56e28d3aa9179aa7d057a87ffd29b34"
+        ]
+      ]
+    },
+    {
+      "doc": "main",
+      "id": "p:coarea",
+      "number": "5.3",
+      "name": "Coárea",
+      "scope": "Cálculo arista a arista y Cauchy–Schwarz. Queda abierta la cobertura universal.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\arxiv_paper_v1\\INTERNAL_TRACEABILITY.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\checkpoint4_audit\\checkpoint4_manifest.json"
+      ],
+      "baseline": [
+        [
+          "proyecto/agent_spectral_martingale/lean/R2_Coarea.lean",
+          "9a3c349b05a8ced16ea4ee90471f1da94dc63732573be14239700efb077475ad"
+        ],
+        [
+          "proyecto/agent_spectral_martingale/r2_sweep.jsonl",
+          "55fee7cf0dfe3fb7b6d8e75a85547d1a9633cc564e760ce21ea010fb9511ba56"
+        ]
+      ]
+    },
+    {
+      "doc": "main",
+      "id": "p:perturb",
+      "number": "5.4",
+      "name": "Dicotomía reparada y cuota libre",
+      "scope": "La comparación de escalas y niveles pertenece al mismo modo y al mismo grafo ponderado.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\AGENT2_ROUND4_REPORT.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\r4_delivery.json",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\r4_repair_cert.json",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_RepairedCheck.lean",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_RepairedBarrier.lean"
+      ],
+      "baseline": []
+    },
+    {
+      "doc": "main",
+      "id": "p:median",
+      "number": "6.1",
+      "name": "Mediana y potencial corregido",
+      "scope": "Mediana ponderada y proyección. Los grados de la corrección son globales.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\arxiv_paper_v1\\INTERNAL_TRACEABILITY.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\checkpoint4_audit\\checkpoint4_manifest.json"
+      ],
+      "baseline": [
+        [
+          "proyecto/agent_spectral_martingale/lean/Median.lean",
+          "4fb4c7805799fed67e76b5be1b6140f7fb28cd4bd3209098b901608ab42b24a3"
+        ],
+        [
+          "proyecto/agent_spectral_martingale/lean/Complement.lean",
+          "9e08d232b9a62f9e6ff239bb2bc901282bf69931251bfaeac07c8461d419464b"
+        ],
+        [
+          "proyecto/agent_spectral_martingale/lean/R2_Faces.lean",
+          "998a6be55e35864383c1a30b4f48657f9e778fdad4ae7f7c41f1bc87cb4a3c9e"
+        ]
+      ]
+    },
+    {
+      "doc": "main",
+      "id": "p:unoriented",
+      "number": "6.2",
+      "name": "Bipartitos completos",
+      "scope": "Toda ley terminal con baricentro w/2 antes de la orientación.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\arxiv_paper_v1\\INTERNAL_TRACEABILITY.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\checkpoint4_audit\\checkpoint4_manifest.json"
+      ],
+      "baseline": [
+        [
+          "proyecto/agent_spectral_martingale/lean/Barriers.lean",
+          "b7285e1a83f0f0db2306eae82a03d3083a2c84f2842d3605b01bd2b19f431dc8"
+        ],
+        [
+          "proyecto/agent_spectral_martingale/certificates.json",
+          "4b563feabae56f69d3254f00e730daaff0e0a6c5da1b1bb93d9ed494c8eedc30"
+        ]
+      ]
+    },
+    {
+      "doc": "main",
+      "id": "p:lobe",
+      "number": "6.3",
+      "name": "Lóbulos y dos saturaciones",
+      "scope": "Dos grafos maximales conexos distintos; intérprete de intervalos y lectura espectral real.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\AGENT2_ROUND4_REPORT.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\r4_delivery.json",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\r4_hub_cert.json",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\r4_iter_cert.json",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_LobeCheck.lean",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_IterCheck.lean",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_IterBarrier.lean",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_H1Barrier.lean"
+      ],
+      "baseline": []
+    },
+    {
+      "doc": "main",
+      "id": "p:sdp",
+      "number": "7.1",
+      "name": "Piso físico esférico",
+      "scope": "Rango uno, extensión por coordenadas privadas y controles regulares exactos.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\arxiv_paper_v1\\INTERNAL_TRACEABILITY.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\checkpoint4_audit\\checkpoint4_manifest.json"
+      ],
+      "baseline": [
+        [
+          "proyecto/agent_spectral_martingale/lean/R2_Sphere.lean",
+          "7c1db556c74a29d10ffcc5d7d37357afdb9b8ee3887bbce909ce3f19fda4d2a1"
+        ],
+        [
+          "proyecto/agent_spectral_martingale/lean/R2_SdpHalf.lean",
+          "2a11cd8dde4ab5ed90c9c9fb8f7bced81b24ffe5bad758fe1db5b592233eb8ce"
+        ],
+        [
+          "proyecto/agent_spectral_martingale/lean/R2_Controls.lean",
+          "58cb3b801fd5617a403e7538db04a578aac59d4f5f3fbd45288eedb483ff90e4"
+        ]
+      ]
+    },
+    {
+      "doc": "main",
+      "id": "p:bipcenter",
+      "number": "7.2",
+      "name": "Centrado en bipartitos",
+      "scope": "Ambas guardas de grado; rango tres; no se extiende a todo el eliptopo centrado.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\AGENT2_ROUND4_REPORT.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\r4_delivery.json",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_Polygon.lean",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_Bipartite.lean",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_BipartiteGram.lean",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_CenteredDual.lean"
+      ],
+      "baseline": []
+    },
+    {
+      "doc": "main",
+      "id": "p:cubicarc",
+      "number": "7.3",
+      "name": "Momento cúbico del arcoseno",
+      "scope": "Mismo Gram para coste y momento; ley angular de GW.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\AGENT2_ROUND3_REPORT.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\r3_delivery.json",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R3_Arcsine.lean",
+        "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R3_MomentRegime.lean"
+      ],
+      "baseline": []
+    },
+    {
+      "doc": "cayley",
+      "id": "c:four",
+      "number": "1.1",
+      "name": "Bisección exacta",
+      "scope": "P29; identidad sin hipótesis TF. El corolario numérico usa BCLNV.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\REINICIO_GLOBAL_20261114\\P29_BISECCION.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\REINICIO_GLOBAL_20261114\\P29_AUDITORIA.md"
+      ],
+      "baseline": []
+    },
+    {
+      "doc": "cayley",
+      "id": "c:sign",
+      "number": "2.1",
+      "name": "Bisección exacta",
+      "scope": "P29; identidad sin hipótesis TF. El corolario numérico usa BCLNV.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\REINICIO_GLOBAL_20261114\\P29_BISECCION.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\REINICIO_GLOBAL_20261114\\P29_AUDITORIA.md"
+      ],
+      "baseline": []
+    },
+    {
+      "doc": "cayley",
+      "id": "c:mono",
+      "number": "3.1",
+      "name": "Bisección exacta",
+      "scope": "P29; identidad sin hipótesis TF. El corolario numérico usa BCLNV.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\REINICIO_GLOBAL_20261114\\P29_BISECCION.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\REINICIO_GLOBAL_20261114\\P29_AUDITORIA.md"
+      ],
+      "baseline": []
+    },
+    {
+      "doc": "cayley",
+      "id": "c:galois",
+      "number": "5.1",
+      "name": "Criterio ciclotómico",
+      "scope": "P29; racionalidad del mínimo para 2-grupos centrales.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\REINICIO_GLOBAL_20261114\\P29_GALOIS.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\REINICIO_GLOBAL_20261114\\P29_BISECCION.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\REINICIO_GLOBAL_20261114\\P29_AUDITORIA.md"
+      ],
+      "baseline": []
+    },
+    {
+      "doc": "cayley",
+      "id": "c:octave",
+      "number": "6.1",
+      "name": "Redondeo de ocho fases",
+      "scope": "P29; coste de la bisección, óptimo físico demostrado adicionalmente en Wagner.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\REINICIO_GLOBAL_20261114\\P29_OCTAVAS.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\REINICIO_GLOBAL_20261114\\P29_AUDITORIA.md"
+      ],
+      "baseline": []
+    },
+    {
+      "doc": "cayley",
+      "id": "c:fibres",
+      "number": "7.1",
+      "name": "Levantamiento por fibras",
+      "scope": "P29/P26; cercanía de las masas agregadas, margen 1/18800.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\REINICIO_GLOBAL_20261114\\P29_BISECCION.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\REINICIO_GLOBAL_20261114\\P26_AUDITORIA.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\REINICIO_GLOBAL_20261114\\P29_AUDITORIA.md"
+      ],
+      "baseline": []
+    },
+    {
+      "doc": "rigidity",
+      "id": "r:equality",
+      "number": "1.1",
+      "name": "Rigidez y estabilidad en dos quintos",
+      "scope": "R150/R151; compra medible, igualdad escalar, Walsh, regreso al núcleo y vecindades de Norin–Yepremyan.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\exchange-r150-countable-pair-core-alpha-window.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\weighted_r2_countable_pair_core_review_r151.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\exchange-r138-graphon-two-fifths-rigidity-window.md"
+      ],
+      "baseline": []
+    },
+    {
+      "doc": "rigidity",
+      "id": "r:pairs",
+      "number": "3.1",
+      "name": "Rigidez y estabilidad en dos quintos",
+      "scope": "R150/R151; compra medible, igualdad escalar, Walsh, regreso al núcleo y vecindades de Norin–Yepremyan.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\exchange-r150-countable-pair-core-alpha-window.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\weighted_r2_countable_pair_core_review_r151.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\exchange-r138-graphon-two-fifths-rigidity-window.md"
+      ],
+      "baseline": []
+    },
+    {
+      "doc": "rigidity",
+      "id": "r:scalar",
+      "number": "3.2",
+      "name": "Rigidez y estabilidad en dos quintos",
+      "scope": "R150/R151; compra medible, igualdad escalar, Walsh, regreso al núcleo y vecindades de Norin–Yepremyan.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\exchange-r150-countable-pair-core-alpha-window.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\weighted_r2_countable_pair_core_review_r151.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\exchange-r138-graphon-two-fifths-rigidity-window.md"
+      ],
+      "baseline": []
+    },
+    {
+      "doc": "rigidity",
+      "id": "r:window",
+      "number": "5.1",
+      "name": "Rigidez y estabilidad en dos quintos",
+      "scope": "R150/R151; compra medible, igualdad escalar, Walsh, regreso al núcleo y vecindades de Norin–Yepremyan.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\exchange-r150-countable-pair-core-alpha-window.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\weighted_r2_countable_pair_core_review_r151.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\exchange-r138-graphon-two-fifths-rigidity-window.md"
+      ],
+      "baseline": []
+    },
+    {
+      "doc": "rigidity",
+      "id": "r:defects",
+      "number": "6.1",
+      "name": "Cocientes por defectos nulos",
+      "scope": "O49–O51/X26; parámetros compactos dentro de 0<c<D<1/2. Razborov 3.5 para el corolario general.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_own\\erdos128\\_experimento_directo_own_certificado_20261106\\REDUCCION_FISICA_POR_DEFECTOS_NULOS.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_own\\erdos128\\_experimento_directo_own_certificado_20261106\\refutador\\AUDITORIA_DEFECTOS_NULOS_Y_ESTABILIDAD.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_own\\erdos128\\_experimento_directo_own_certificado_20261106\\COROLARIO_RECIBIDO_Y_LIMITE_DEL_ATAQUE.md"
+      ],
+      "baseline": []
+    },
+    {
+      "doc": "rigidity",
+      "id": "r:kernel",
+      "number": "6.2",
+      "name": "Cocientes por defectos nulos",
+      "scope": "O49–O51/X26; parámetros compactos dentro de 0<c<D<1/2. Razborov 3.5 para el corolario general.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_own\\erdos128\\_experimento_directo_own_certificado_20261106\\REDUCCION_FISICA_POR_DEFECTOS_NULOS.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_own\\erdos128\\_experimento_directo_own_certificado_20261106\\refutador\\AUDITORIA_DEFECTOS_NULOS_Y_ESTABILIDAD.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_own\\erdos128\\_experimento_directo_own_certificado_20261106\\COROLARIO_RECIBIDO_Y_LIMITE_DEL_ATAQUE.md"
+      ],
+      "baseline": []
+    },
+    {
+      "doc": "inertia",
+      "id": "i:inertia",
+      "number": "1.1",
+      "name": "Tres negativos y gemelos",
+      "scope": "C07, P11 sólo para el pago del modelo; el lema estructural es elemental.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\CONTINUO_GLOBAL_20261113\\C07_PRUEBA_GENERAL.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\CONTINUO_GLOBAL_20261113\\C07_RECEPCION.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\CONTINUO_GLOBAL_20261113\\C07_GENERAL_VERIFICADOR_INDEPENDIENTE.json",
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\audits\\T142_CADENA_INDEPENDIENTE_20261112\\DICTAMEN_INTEGRADO.md"
+      ],
+      "baseline": []
+    },
+    {
+      "doc": "inertia",
+      "id": "i:schur",
+      "number": "3.1",
+      "name": "Tres negativos y gemelos",
+      "scope": "C07, P11 sólo para el pago del modelo; el lema estructural es elemental.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\CONTINUO_GLOBAL_20261113\\C07_PRUEBA_GENERAL.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\CONTINUO_GLOBAL_20261113\\C07_RECEPCION.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\CONTINUO_GLOBAL_20261113\\C07_GENERAL_VERIFICADOR_INDEPENDIENTE.json",
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\audits\\T142_CADENA_INDEPENDIENTE_20261112\\DICTAMEN_INTEGRADO.md"
+      ],
+      "baseline": []
+    },
+    {
+      "doc": "inertia",
+      "id": "i:balance",
+      "number": "5.1",
+      "name": "Equilibrio lineal",
+      "scope": "BALANCE en un máximo local interior del mismo soporte, para todo q.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\BALANCE_SOPORTE_Y_C4_20261112\\RESULTADO.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\BALANCE_SOPORTE_Y_C4_20261112\\RECEPCION.md"
+      ],
+      "baseline": []
+    },
+    {
+      "doc": "inertia",
+      "id": "i:path",
+      "number": "6.1",
+      "name": "Orillas y camino inducido",
+      "scope": "C05; sólo existencia de P4, sin masa uniforme.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\CONTINUO_GLOBAL_20261113\\C05_PRUEBA_EXACTA.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\CONTINUO_GLOBAL_20261113\\C05_RECEPCION.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\audits\\T142_CADENA_INDEPENDIENTE_20261112\\DICTAMEN_INTEGRADO.md"
+      ],
+      "baseline": []
+    },
+    {
+      "doc": "inertia",
+      "id": "i:width",
+      "number": "7.1",
+      "name": "Anchura de un soporte mínimo maximal",
+      "scope": "C01/C04, P11; el grafo original debe ser ya maximal.",
+      "sources": [
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\CONTINUO_GLOBAL_20261113\\C01_PRUEBA.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\CONTINUO_GLOBAL_20261113\\C04_PRUEBA.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\CONTINUO_GLOBAL_20261113\\C04_RECEPCION.md",
+        "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\audits\\T142_CADENA_INDEPENDIENTE_20261112\\DICTAMEN_INTEGRADO.md"
+      ],
+      "baseline": []
+    }
+  ],
+  "families": {
+    "Grado mínimo de 13n/38 en grafos ordinarios: clasificación de Brandt–Thomassé, caso Andrásfai y cuatro politopos de Vega con 2.338 productos polares racionales": [
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\catalogue-vega-degree.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\main_paper\\en\\anc\\vega-degree.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\main_paper\\en\\anc\\check-degree-profiles.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\text\\main_regional.dual",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\catalogue_vega_degree.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\catalogue_degree_lean.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\catalogue_degree_hulls.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\catalogue_degree_simplexes.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\catalogue_degree_clip_tables.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\catalogue-degree-formal.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegree.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeBarycentric.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeBoth.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeClip.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeConvex.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeCoverWithoutCore.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeCoverWithoutY.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeCriterion.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeCutsInteger.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeDomainBoth.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeDomainFull.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeDomainWithoutCore.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeDomainWithoutY.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeFull.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeInteger.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeRounding.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeSimplex.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeTemplates.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeTransfer.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeWithoutCore.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_VegaDegreeWithoutY.lean"
+    ],
+    "Hipótesis de grado mínimo estricto mayor que n/3: 29 sectores y 2.356 identidades cuadráticas, con el enlace físico y las familias analíticas pendientes en esta suite": [
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\catalogue-degree-third.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\catalogue_degree_third.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\text\\main_regional.dual"
+    ],
+    "Densidad de hasta 13/50 y guarda de bipartización en 7/25, para el umbral 23/1000": [
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\catalogue-density-certificate.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\density-purchases-receipt.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\catalogue_density_certificate.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\density_purchases_receipt.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_DensityFusionLimit.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_DensityPurchasesWindow.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_DensityWindowComplete.lean"
+    ],
+    "Arista aislada, dos orientaciones y seis leyes de pesos": [
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_SixDecoys.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyDecoyGraphs.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyDecoyFamily.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyDecoyReflection.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\decoy_witnesses.py"
+    ],
+    "Selectores por patrones de adyacencia en Higman–Sims": [
+      "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\SELECTORES_GLOBALES_FIRMAS_150_20261121\\DICTAMEN.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\SELECTORES_GLOBALES_FIRMAS_150_20261121\\AUDITORIA.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\SELECTORES_GLOBALES_FIRMAS_150_20261121\\certificado.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\signature-selectors.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_SignatureRealWeights.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_SignatureSelectors.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_SignatureClones.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\text\\main_signatures.dual"
+    ],
+    "Cajas de momentos directos y presupuesto de grado": [
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestDirectTerminal.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestDirectRows.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestDirectDecode.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\forest_direct_batches.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\forest_direct_packed.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\main_paper\\en\\anc\\forest.zip"
+    ],
+    "Quince familias de precios afines localizados en el mismo corte": [
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\colored_scalar_records.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\colored-scalar-records.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredPhysicalPrices.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredArchivedPrices.lean"
+    ],
+    "Margen universal desde un test booleano de dos árboles racionales": [
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestNumericWitness.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestNumericBridge.lean"
+    ],
+    "Multiplicadores lineales y contracción triangular de los diecisiete duales": [
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\colored_recipe_audit.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\colored-linear-recipes.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredTriangularBlocks.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredFlagContraction.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredCollectedWeights.lean"
+    ],
+    "Replays íntegros de hojas conjuntas y árboles de grados": [
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\forest-joint-coverage.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\forest-upper-linked.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestArchivedDegreeTerminal.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestJointDecode.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\forest_joint_tables.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\forest-joint-scan.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestCenteredTerminal.lean"
+    ],
+    "Muestreo condicionado y coeficientes básicos de orden seis": [
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\colored_base_orbits.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\colored-base-orbits.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredAuxiliaryOrbits.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredAuxiliaryCubic.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\round3_integer_base.pkl.gz"
+    ],
+    "Precios superiores, cobertura óptima y grado del soporte": [
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\catalogue_balance_sources.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\text\\balanced_law.dual",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_UpperBranch.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_UpperLaw.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_InteractionTriangle.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_SupportPrice.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\02_RESULTADOS\\catalogo.json"
+    ],
+    "Precios polinómicos de los momentos conjuntos": [
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestDegreeCoefficients.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestDegreePrices.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\forest-archived-duals.json"
+    ],
+    "Independientes pesados y cubiertas de vértices ligeros": [
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_HeavyCover.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\text\\inertia_hall.dual",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\02_RESULTADOS\\catalogo.json"
+    ],
+    "Condicionamiento sobre banderas y tangentes sobre el mismo corte": [
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredWedgeBoxes.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredSimultaneousLaw.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredIndependentCover.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredAnchoredMenuRows.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredPrimaryQuota.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredFlagGeometry.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredPairPrices.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredRootMenu.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredAnchoredHalf.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredMeanCubic.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\round3_xy_sdp.py"
+    ],
+    "Compras ancladas de una y dos referencias, cuotas secundarias y marginales": [
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredReferenceOrbit.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredCubicOrbit.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredSecondaryPurchase.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredProjectionLaw.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\colored-projection-orbits.json"
+    ],
+    "Duales de momentos del bosque y paneles de energía": [
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestArchivedDual.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestPolynomialReader.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\forest_archived_duals.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\forest-archived-duals.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\main_paper\\en\\anc\\forest.zip"
+    ],
+    "Subdivisión adicional de masa y energía": [
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\forest-extra-pure.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\forest_extra_pure.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\forest_extra_tables.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestPureSubdivision.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestExtendedBand.lean"
+    ],
+    "Exclusión uniforme de las cajas en el intervalo del umbral": [
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestBandCertificates.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestThresholdBand.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestNeighbourBandCheck.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\forest_threshold_tables.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\forest_neighbour_tables.py"
+    ],
+    "Muestreo de seis sitios y las 24 filas de la marca independiente": [
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredMarkedRows.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredMarkedFeatures.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\colored_feature_audit.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\colored-feature-orbits.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\round3_features.py"
+    ],
+    "Cuadrados de banderas con cero, dos y cuatro raíces": [
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\colored-square-orbits.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\colored_square_audit.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\round3_integer_base.pkl.gz",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredSquareFlags.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredSquareSamples.lean"
+    ],
+    "Selección de óptimos extremos con holgura media constante": [
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\text\\balanced_law.dual",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_BalancedOptima.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_SparseBalanceLaw.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_SlackBalance.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_SlackBranch.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_ThresholdSlack.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_ExtremeLabels.lean"
+    ],
+    "Tablas de tipos marcados, precios por raíces y paridad del pentágono": [
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\round3_integer_features.pkl.gz",
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\round3_features.pkl.gz",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\colored-feature-orbits.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\colored_feature_audit.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredCycleRows.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredRootRows.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredFeatureOrbit.lean"
+    ],
+    "Paneles racionales de la energía residual": [
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestPanelReader.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestPanelParameters.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestRationalPanel.lean"
+    ],
+    "Productos geométricos de seis sitios sobre el mismo corte": [
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\round3_local_products.pkl.gz",
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\round3_box_products.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\colored-geometric-orbits.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ColoredGeoProducts.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\colored_geometry_audit.py"
+    ],
+    "Clasificación completa del hexágono saturado y censo de doce ocurrencias": [
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\counterexample-r39-c6-two-opposites-h11.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_SixLevelTable.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_HexagonFourBands.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_HexagonTwoChart.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_HexagonTwoWitness.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_HexagonBound.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_OccurrenceCensus.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_OccurrenceBound.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_OccurrenceGraphon.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_PatternBalancedStructure.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_ScoreAtom.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_AtomHexagon.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_PatternAtom.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_OutsideMass.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_ThreeExteriorColours.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_FiniteCoverBound.lean"
+    ],
+    "Hexágono de grado un tercio con uno o tres pares opuestos activos": [
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\weighted_r2_c6_one_opposite_h11_r37.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\counterexample-r38-c6-local-konig-extremes.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_HexagonMass.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_HexagonThree.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_HexagonCore.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_HexagonSinglePrice.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_HexagonSingleWitness.lean"
+    ],
+    "Segundo grafo de Meringer en grado e independencia un tercio": [
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\weighted_r2_h2_exclusive_review_r34.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\weighted_r2_h2_exclusive_review_r34_result.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\weighted_r2_h2_none_konig_h11_r35.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\weighted_r2_h2_none_konig_h11_r35_result.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\third_second.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\third_second_exclusive.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\companions\\companion_02_rigidity\\en\\anc\\second-patterns.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_SecondMap.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_SecondIndependent.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_SecondHand.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_SecondHubBudget.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_SecondSignature.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_SecondWitness.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_SecondExclusive.lean"
+    ],
+    "Cortes fraccionarios y caras óptimas": [
+      "C:\\Users\\PC\\ERDOS128_MONOGRAFIA_TOTAL_20261123\\02_DEFINICIONES_Y_MODELO\\MODELO_Y_REPRESENTANTES.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_OptimalFace.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_FractionalCut.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_CutBoundary.lean"
+    ],
+    "Cocientes finitos de grado un tercio, colores, soportes y rama de Chvátal": [
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\weighted_r2_regular_third_alpha_synthesis_r40.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\exchange-r40-regular-third-alpha-synthesis-review.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\boundary-three-colours-r15.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\exchange-r12-chvatal.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\h11-boundary-complete-r13.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\boundary-h11-two-lines-r12.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\exchange-r12-h11-mask45.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\exchange-r13-h11-remaining.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\third-tetrahedra.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\third-catalogue.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\third_catalogue.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_OccurrenceColour.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_PatternFiniteWitness.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_ChvatalBound.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_SupportAlternative.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_ChvatalOccurrence.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_ChvatalSupports.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_PairedBound.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_PairedFace.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_Tetra9Certified.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_Tetra13Certified.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\third_tree_lean.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\third_pairs.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\boundary-maximal-patterns-r15.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\counterexample-r38-c6-local-konig-extremes.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_HexagonReduction.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_HexagonColour.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\tools\\third_hexagon.py"
+    ],
+    "Tres colores y bloques opuestos en grado un tercio": [
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\counterexample-r38-c6-local-konig-extremes.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_KonigDual.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_KonigCentre.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_KonigOpposite.lean"
+    ],
+    "Control de las direcciones espectrales": [
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\IntervalReplay.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyProgram.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyProgramData.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyPhysicalMode.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyCertifiedRadius.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyProgramMode.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyProgramTangent.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyAcceptedFull.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyAcceptedTangent.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyLeastMode.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyRealDirection.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyGreedyStep.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyFlatTie.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyFourGreedy.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyMartingaleModes.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyPhysicalMedian.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyPhysicalCurvature.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyCorrectedMode.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyArchivedBill.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyCorrectedGroetzsch.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicySignedMinima.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyHybridWalk.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyWitnessGraphs.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_PolicyLobeHub.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_Hub.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R4_IterBarrier.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R2_Barriers.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R2_Replay.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R2_MartData.lean"
+    ],
+    "Control de los 42 grafos": [
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\AGENT2_ROUND3_REPORT.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\r3_delivery.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\r3_window.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R3_GluingHalfCross.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R3_Window.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R3_WindowCheck.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R3_AllScales.lean"
+    ],
+    "Origen 43, comparaciones y duales": [
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\round3_hardest_profile.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\round3_verified_coverage.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\AGENT1_ROUND3_REPORT.md"
+    ],
+    "Diagnóstico SDP de orden ocho": [
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\B83_ORDER8_CEILING_VERDICT.md"
+    ],
+    "Auditoría del lector de reglas mixtas": [
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestMixedReader.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestMixedCertificates.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\forest-inherited-geometry.json"
+    ],
+    "Auditoría CP4. Bosque y replay": [
+      "D:\\Proyectos\\Mates\\Erdos128\\checkpoint4_audit\\cp4_historical_audit.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\checkpoint4_audit\\cp4_r2_1_receipt.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\checkpoint4_audit\\CHECKPOINT4_MASTER_REGISTER.md"
+    ],
+    "Tres colores a grado e independencia un tercio": [
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\weighted_r2_regular_third_graphon_extensions_r45.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\finite-independent-covers-root-r86.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_ColourAtomRoots.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_ColourPrefix.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_ColourHeavyAtom.lean"
+    ],
+    "Ventanas con cubiertas de multiplicidad mayor": [
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\weighted_r2_cover_budget_all_m_r83.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\counterexample-r88-all-m-cover-budget-review.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\finite-independent-covers-root-r86.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_PatternExhaustion.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\exchange-r60-graphon-core-word-two-active.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_PatternPatchCases.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_PatternBalanced.lean"
+    ],
+    "Incidencia del grado y caja con precio positivo": [
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b01\\audit.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b02\\audit.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b02\\box_certificate.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b02\\adversary_replay.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\incidence-box.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_IncidenceCut.lean"
+    ],
+    "Cortes regionales con presupuesto afín de restitución": [
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b12\\strategy_strategist.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b12\\audit.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b12\\affine_restitution_checks.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_AffineCutScalar.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_AffineCutPrice.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_AffineCutPhysical.lean"
+    ],
+    "Cortes regionales y retirada cúbica centrada": [
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b70\\terminal_audit.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b70\\terminal_formal.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_WithdrawalShore.lean"
+    ],
+    "Ventanas tricoloreables y regularización de Vega": [
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\near-third-general-window-root-r91.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\counterexample-r10-paired-improvement.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\counterexample-r9-tail-audit.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_FiniteMarkedLimit.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_VegaPublished.lean"
+    ],
+    "Ventanas en el tercio · TE08 y TE09": [
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_ThirdConstants.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_ThirdSampling.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_FiniteThirdWindow.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_VegaPullback.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_RepairSites.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_RepairCost.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_SampleDegrees.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_SampleIndependence.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_FourMarksWindow.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_ThreeExteriorColours.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\all-third-regular-graphons-root-r95.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\near-third-general-window-root-r91.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\finite-independent-covers-root-r86.md"
+    ],
+    "Radios de borrado · ASTRA": [
+      "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\ASTRA_COTA_UNIVERSAL_023_20261117\\CINCO_REFERENCIAS_Y_ENERGIA_DEL_CORTE.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\ASTRA_COTA_UNIVERSAL_023_20261117\\AUDITORIA_CINCO_REFERENCIAS.md"
+    ],
+    "Subcúbicos, cuadrados y separadores": [
+      "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\audits\\T142_CADENA_INDEPENDIENTE_20261112\\DICTAMEN_INTEGRADO.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\audits\\SUBCUBICA_CONEXION_INDEPENDIENTE_20261113\\DICTAMEN_AUDITORIA_SUBCUBICA.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\NOCTURNO_GLOBAL\\C02_RECEPCION.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\MAXIMAL_SIN_C4_SIN_P11_20261113\\RESULTADO.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\CONTINUO_GLOBAL_20261113\\C01_PRUEBA.md"
+    ],
+    "Anexos físicos del tercer compañero": [
+      "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\CONTINUO_GLOBAL_20261113\\C05_VERIFICADOR_INDEPENDIENTE.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\CONTINUO_GLOBAL_20261113\\C07_GENERAL_VERIFICADOR_INDEPENDIENTE.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\audits\\T142_CADENA_INDEPENDIENTE_20261112\\T_MODELO\\CONTROL_EXACTO.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\Investigacion_Posterior\\R3_CIERRE\\RUTA_COMUN\\ACOPLAMIENTO_DE_TRAZAS\\arbol_modelo_142.jsonl"
+    ],
+    "Composición de Hall en soporte mínimo": [
+      "C:\\Users\\PC\\ERDOS128_MONOGRAFIA_TOTAL_20261123\\02_DEFINICIONES_Y_MODELO\\MODELO_Y_REPRESENTANTES.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_StrictHall.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_TransportHall.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_MinimumTransport.lean"
+    ],
+    "Composición y matrices de interfaces": [
+      "D:\\Proyectos\\Mates\\Erdos128\\Investigacion_Posterior\\AUDITORIA_CONSOLIDACION\\PEGAR_MITADES_DE_LOS_MODELOS_DE_IGUALDAD.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\Investigacion_Posterior\\AUDITORIA_CONSOLIDACION\\CORTES_ENTRE_PIEZAS_Y_CUOTAS_EXTREMAS.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\Investigacion_Posterior\\AUDITORIA_CONSOLIDACION\\interfaces_petersen.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\Investigacion_Posterior\\AUDITORIA_CONSOLIDACION\\InterfacesPetersen.cs",
+      "D:\\Proyectos\\Mates\\Erdos128\\Investigacion_Posterior\\AUDITORIA_CONSOLIDACION\\verificar_pivotes_pentagonales.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_PetersenCensus.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_PetersenQuotient.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Inertia_PetersenCompletion.lean"
+    ],
+    "Diagnósticos de banderas con cortes marcados y mitades óptimas, órdenes 5–8": [
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\BCL_BAND_FLAG_ALGEBRA_REPORT.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\B72_2COLOR_ORDER6_REPORT.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\B73_XY_ORDER6_BETA_REPORT.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\B74_FINAL_ORDER6_VERDICT.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\B75_OPTIMAL_HALF_ORDER6_REPORT.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\B76_U2_OPTIMAL_HALF_REPORT.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\B77_ASYMM_U2_ORDER7_8_REPORT.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\B78_QASYM7_ORDER8_REPORT.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\B79_ORDER8_FULL_K4_REPORT.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\B80_ORDER8_LOSSLESS_U4_REPORT.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\B81_U4M2_ORDER8_REPORT.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\B82_BIMODAL_2D_ORDER8_REPORT.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\B83_ORDER8_CEILING_VERDICT.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b81_u4m2\\engine_n8_u4m2.py",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_FlagMassFamilies.lean"
+    ],
+    "Fuentes opcionales evaluadas": [
+      "D:\\Proyectos\\Mates\\Erdos128\\Investigacion_Posterior\\36_atlas_y_certificado.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\Investigacion_Posterior\\control_dual_cortes.json"
+    ],
+    "Intercambio colectivo en un óptimo penalizado": [
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b18\\audit.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b18\\strategy_strategist.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b11\\representative_predicate.md"
+    ],
+    "Cortes regionales con restitución complementaria": [
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b13\\audit.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b14\\audit.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b14\\checks_auditor.json"
+    ],
+    "Cortes regionales de uno y dos componentes · B23 y B24": [
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b23\\audit_b23.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b24\\audit_b24.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b23\\two_trace_reduction.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b24\\joint_two_component_cut.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b23\\checks_auditor_b23.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b24\\audit_checks.json"
+    ],
+    "Corte barato, estabilidad cuantitativa y transferencia por densidad": [
+      "D:\\Proyectos\\Mates\\Erdos128\\Investigacion_Posterior\\COTA_UNIVERSAL_Y_PRECIOS.tex",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_SmallCutPhysical.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_DensityBoundary.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_ForestTilt.lean"
+    ],
+    "Ventana de un tercio, poda y alcance de la clasificación": [
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\all-third-regular-graphons-root-r95.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\near-third-general-window-root-r91.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\finite-independent-covers-root-r86.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\04_AUDITORIA\\repeticion_grotzsch\\erdos128\\digests\\exchange-r56-almost-three-colour-review.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Rigidity_ThirdIndependence.lean"
+    ],
+    "Cortes regionales exteriores y residuo sin pentágonos · B03–B09, B29 y B33–B35": [
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b03\\audit.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b05\\audit.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b07\\audit.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b08\\audit.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b09\\audit.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b29\\audit_b29.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b33\\audit_b33.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b34\\audit_b34.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b35\\audit_b35.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b29\\structural_dichotomy.md"
+    ],
+    "Cortes regionales sucesivos del residuo de traza alta · B36–B40, B52, B56": [
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b36\\audit_b36.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b37\\audit_b37.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b38\\audit_b38.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b39\\audit_b39.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b40\\audit_b40.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b52\\audit_b52.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b56\\audit_b56.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b36\\recut_r_compensated_orientation.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b37\\degree_centered_trace_defect.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b38\\unbalanced_or_expanding_recut.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b39\\one_or_two_block_phase_transport.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b40\\compensated_median_reserve.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b51\\EXPANDING_RECUT_FULL.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b56\\DEDUCTION_STRATEGIST.md"
+    ],
+    "Orilla física con coste interior a lo sumo 3/80": [
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\text\\main_regional.dual",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_HistoricalCheapReduction.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_HistoricalCheapComplete.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_HistoricalCheapConcentration.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_HistoricalCheapMarks.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_HistoricalCheapLottery.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\.aporithm\\research\\ASTRA_COTA_UNIVERSAL_023_20261117\\BIPARTIZACION_TRES_OCHENTA.md"
+    ],
+    "Valores físicos y esféricos exactos de Clebsch e Higman–Sims": [
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\bank.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\potential.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\lean\\R2_Controls.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_SphericalExactExamples.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_SphericalExactRegular.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\build\\spherical-exact-examples.json"
+    ],
+    "Átomo o clase de gemelos de masa al menos α/2": [
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\text\\main_regional.dual",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_HistoricalAtomFibre.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_HistoricalAtomScalar.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_HistoricalAtomAttach.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_HistoricalAtomNeighbour.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\arxiv_suite_v2\\lean_suite\\Main_DiscreteCompletion.lean",
+      "D:\\Proyectos\\Mates\\Erdos128\\Checkpoint1\\05_LATEX\\CHECKPOINT1_ERDOS128.tex"
+    ],
+    "Entradas y entregas de los agentes": [
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\AGENT1_FINAL_REPORT.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_489_boxes\\AGENT1_ROUND2_REPORT.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\AGENT2_FINAL_REPORT.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\AGENT2_ROUND2_REPORT.md",
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\r3_delivery.json",
+      "D:\\Proyectos\\Mates\\Erdos128\\agent_spectral_martingale\\r4_delivery.json"
+    ]
+  }
+}

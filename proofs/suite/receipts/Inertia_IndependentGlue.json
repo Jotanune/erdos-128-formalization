@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_IndependentGlue",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.354841399996076,
+  "source": "be4551e296aa250206ca845111df01b24597ecf015adc2df0600e2ed89b62716",
+  "olean": "6c99c6a8340fdbe13ff5cc52d324e89f2b29ca7e560a7b480b0e88527b6cf791",
+  "output": "'SparseHalfSuite.PentagonGluing.product_probability' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonGluing.product_average' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonGluing.avg_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonGluing.right_average' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonGluing.independent_cross' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonGluing.centered_join' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

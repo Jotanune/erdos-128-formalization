@@ -1,0 +1,13 @@
+{
+  "module": "Main_ForestArchiveBitmap",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.3879082000348717,
+  "source": "bf3689cd9ad98c63080847710eea5efd89531c4aee9a4a21418c8f38755eaff0",
+  "olean": "9b7a3d0aebe93bad6b5d915be77598b6d2214ab6c2c8156ca7040c4f2a796cb0",
+  "local_import_sha256": {
+    "Main_ForestArchiveUnion": "e8bcb3cdcbc459effec945e5c8b6f6e53670bb057eaa4ac9fbe7bb2c81ebe5c2"
+  },
+  "output": "'SparseHalfSuite.Cuts.Archive.agreesOn_sound' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Cuts.Archive.remask' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

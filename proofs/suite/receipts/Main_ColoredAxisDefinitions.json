@@ -1,0 +1,16 @@
+{
+  "module": "Main_ColoredAxisDefinitions",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.8814881999860518,
+  "source": "5a6ebd37fed4c0e76cc390b99b4d96df0044a2456846f151c90aefcf03d2dd64",
+  "olean": "9684f28598996a5826624bec392bc6bf14e9cd37c6229bea1b854bb454c08c4b",
+  "local_import_sha256": {
+    "Main_ColoredFamilyData": "5b953776433bab1927b5301c446ef3f56fd22b0010641ad43f12c8a49a6f8b6d",
+    "Main_ColoredBaseKindsData": "59e1e124fa2cf4771933dbfcfb1735881fbea1637f8da98be4d0ba2755fca2a2",
+    "Main_ColoredOrdinaryData": "5641026a289f6a2b7a31c905bd04d5a5d12edad47c0c11e74e58669db0ca3ecd",
+    "Main_ColoredMarkedOrbitData": "71839d55d924cf8b6897cc0b009d6f4d5db498ccc64c7dfc55df89d71e1b1976"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.match_divisor_at' depends on axioms: [propext, Quot.sound]\n"
+}

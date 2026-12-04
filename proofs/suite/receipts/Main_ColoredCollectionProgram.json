@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredCollectionProgram",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.416977699962445,
+  "source": "a776cbc97a40be0721784d9dc885744f48434ad60b81e2b3089b90e8830b8f81",
+  "olean": "51ee37237b64591604dc878b8bd592bbe48c8520bae354cca5cd1cb021f12b72",
+  "local_import_sha256": {
+    "Main_ColoredIntegerLedger": "399a57c618d87a245b7f06d7bfd3696295c6d985e4a9f7089304f590838cd81b"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.scaled_value' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.projection_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.weights_agree' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

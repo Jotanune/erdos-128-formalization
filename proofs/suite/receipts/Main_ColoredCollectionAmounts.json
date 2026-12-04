@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredCollectionAmounts",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.057245799980592,
+  "source": "e46264b0b10fbe2d338f5d83e903fee640720be80bcaac3610f72c2389d4e8c9",
+  "olean": "8ea8ec9386bc256b724c4fbef502818351b4d7b90ac07e6f5fac2033ad77c26a",
+  "local_import_sha256": {
+    "Main_ColoredExpectedCollection": "daf86e78cd853d6132a9b8866161e51812e64eaed458d42adcdfe6c7c489df28"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.fold_amount' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.fold_size' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.fold_entries' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

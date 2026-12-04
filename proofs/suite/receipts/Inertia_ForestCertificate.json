@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_ForestCertificate",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.787180600047577,
+  "source": "f3e90a45e0d4b66600c177cb65c1b67e47c54ba9999043785d5d341840317fbe",
+  "olean": "1e417907a0a7f2b117280fb091d2d3488cc1c46747ded4063130d508abf54761",
+  "output": "'SparseHalfSuite.PentagonForest.mask_conditions' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.PentagonForest.admissible_bits' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.PentagonForest.forest_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonForest.centered_pentagon_forest' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

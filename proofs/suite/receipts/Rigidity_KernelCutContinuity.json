@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelCutContinuity",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 17.222178100026213,
+  "source": "0aebd5340003e7345d0f08a42f7d9e3421c1fa7f0e99f358992513acf9b33ea4",
+  "olean": "6a46247fe48139d8312f9c8c53cac52a93e57c9833965bf2dc04538ff71dbb38",
+  "output": "'SparseHalfSuite.Graphon.bounded_version' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.test_congr' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.layer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.test_cut_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.beta_cut_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

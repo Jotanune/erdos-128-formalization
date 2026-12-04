@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelFibreMass",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.443027600005735,
+  "source": "9d25ac12fd501cf7ac466ce90b650ae6a0a8e560c0096962e32d23fe5fe67616",
+  "olean": "64f23555cd7bd8a92df9dcace681ce8b7b6ad44ddfa26f50ec52fb3fe445dda1",
+  "output": "'SparseHalfSuite.Graphon.fibre_sections' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.fibre_with_complement' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.fibre_mass_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

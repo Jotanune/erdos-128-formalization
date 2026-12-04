@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredAuxiliaryGlobal",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.9621162000112236,
+  "source": "cad551c7d6873ee8f8b75c07a34c16e91b9da001498fc55e06b23a168c936960",
+  "olean": "15f205233f28100809bac3c0112801a4d0cbf620a78dee238fc94a7eb42382b3",
+  "local_import_sha256": {
+    "Main_ColoredSecondaryObservations": "f3ca420601afec17a6f9cc076b8d9a0e2fe43d94d3a625d6b95ccae6d252cb96"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.member_exactly' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.class_integer' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.union_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.inside_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.global_on_shore' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "Main_CenteredCensusHundred",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.834715700009838,
+  "source": "901b46d562f939e2358d96bda419cf19d7f85b1add8d02d619c0c1d24556ad48",
+  "olean": "7b68e9a89924fcd2e94d0654bb90dc1902f39a13809efaf1f5913d3061de3fb4",
+  "local_import_sha256": {
+    "Main_CenteredCensusSigned": "f3280e39df5fe8251d7a2f9f93913fe529ea400ed5d85bc2cf14b87534d84a23",
+    "Main_CenteredCensusValue": "e83906683e99e5a75c82eb95eba5abe5eee5cdb37654d998827a73a91c8c5343"
+  },
+  "output": "'SparseHalfSuite.CenteredCensus.higman_sims_centered' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

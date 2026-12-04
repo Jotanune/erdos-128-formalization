@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyTreeRead",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.519099000026472,
+  "source": "bca476433784fa76462cf312b81c52cfa445fbe937b8dfeffac536c54e46c388",
+  "olean": "379c946cb94db69e5b14ca75e2360228ede20a97aae263fe09c1d0df104b9f0c",
+  "output": "'SparseHalfSuite.ReplayBounds.leaf_decoder' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ReplayBounds.fork_decoder' depends on axioms: [propext, Quot.sound]\n"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "Main_ColoredFlagEncoder",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.56797460000962,
+  "source": "e80b850390277201fb29cd6d5250e057499396b2f44e2e4b761edf6f1c092ae6",
+  "olean": "829f754d597579c4dcb9ec6b46fa32ba957603105152e6bb57d9cbfaf6e3154e",
+  "local_import_sha256": {
+    "Main_ColoredPermutationEnumeration": "d598e7a04723a046e0efaf412beb74cff59ac2d4dce78bba350e8b0b2cd913ce",
+    "Main_ColoredOrbitHistogram": "2fe8074e82c0b59288cb826a4e49b132253936199eff459b25a26574c4b8f9b8",
+    "Main_ColoredSquareFlags": "e123dd26c64a64c63b784e70355cc332dd875ef60676d166ae4e5bd1aae73b23"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.arbitrary_flag_square' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

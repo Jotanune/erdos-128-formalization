@@ -1,0 +1,14 @@
+{
+  "module": "Main_ControlIntervalsPhysical",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.884484999987762,
+  "source": "0a45d3f95b4a35e469823c8756026ea40ae5711e637a5880575d5b2dbb1cc647",
+  "olean": "97cf646507e0adf28b41aa5c14381b3bb1fdf83567bf74c0a24bdd081e8d0441",
+  "local_import_sha256": {
+    "Main_ControlIntervalsGram": "576c71fd7b00e1d771a84beb025ede45dd8423e259b40baac473d1d938e53511",
+    "Main_ControlIntervalsData": "aa4d0d82d3054163267bd038034667b8403b6e8b6aa141227ae04edf53f7a01f"
+  },
+  "output": "'SparseHalfSuite.ControlIntervals.ratioSum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlIntervals.row_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlIntervals.form_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlIntervals.error_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlIntervals.interval' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

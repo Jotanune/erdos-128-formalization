@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "9234ce644870b1b472c16151516303996ae0cb66cf95cb21673d5b3a8d3c8f51",
+  "olean": "552a91f89e202be559962a4fa57e17e10befb78e762a896a5d7c9b30225090b9",
+  "threads": 1,
+  "seconds": 3.9328932349999377,
+  "output": "'SparseHalfSuite.FlagMass.cubic_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FlagMass.quartic_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FlagMass.mass_cell' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

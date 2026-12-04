@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_IndependenceWindow",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.794675399956759,
+  "source": "266755b16a8a81225fe2f254a1af2dde27a1f606d4ceb9479b24a25ea6117710",
+  "olean": "16233107c43f64a8dd7c77d865e2c3a452f4a051d44d871ee6016f829f47c6b6",
+  "output": "'SparseHalfSuite.Graphon.WindowGraph.alpha_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.independence_window_at_two_fifths' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

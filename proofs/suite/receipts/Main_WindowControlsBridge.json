@@ -1,0 +1,13 @@
+{
+  "module": "Main_WindowControlsBridge",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.912544999970123,
+  "source": "be880d6ee894db0adf04f81240c93afc82c2f04f3829c345d9d9d936f3b5514e",
+  "olean": "1916735670544bd16dfc5bf6cd58a27c3c648c3226c545c0f3e61470098f94d9",
+  "local_import_sha256": {
+    "HalfEnergy": "66681a8aefbcd727680bf15219f448f96738e3f14b753cb8f803bd2a51d19e3e"
+  },
+  "output": "'SparseHalfSuite.CriticalControls.real_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CriticalControls.physical' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CriticalControls.actual_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

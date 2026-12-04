@@ -1,0 +1,19 @@
+{
+  "module": "Main_ForestArchiveUpperCorThird003_000",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.255050399980973,
+  "source": "490d8ddfbbd635ed858577b3cff4e14fdaebb34996f74ef3504cae8c7660e98b",
+  "olean": "9313c39753f8aaa7808ae82bff59e3abdab148366c1f40b846083f7c9ccc6dae",
+  "local_import_sha256": {
+    "Main_ForestArchiveSelected": "6beb95a2053abd99e65d839e13ecd72ac244d00d26daae5179ac0b6ced5da540",
+    "Main_ForestArchiveAddresses": "5fd07d6de940697e3e86d6400b8becd9b8a53c7187bff96503daa2cbb0d00c0c",
+    "Main_ForestArchiveFamilyTail": "d7f06c2c8e9e3cf990ed500df104984090b58a3861f5e1227a32e1aec337440f",
+    "Main_ForestArchiveInstance": "25236c6815e10d51f33c620eb4a6844d71a5cc62ab077311a6e3bf1268746ce3",
+    "Main_ForestDirectCorLayout001": "567f1c54d671bf99e2cfab0b1dcfa9098174ac69f36add7bf7080f8c7f09d005",
+    "Main_ForestDirectCorLayout002": "6ee64868affc11ffe4b4d6edaf09075d7d1d8787cf79db7bea586e75f4ecf568",
+    "Main_ForestDirectCorLayout003": "dc5484b79af1f75aa7169e43a9a1e811759401418d7bd802c70d8922ac03a422"
+  },
+  "output": "'SparseHalfSuite.Cuts.Archive.Historical.UpperCorThird003_000.accepted' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.Cuts.Archive.Historical.UpperCorThird003_000.physical' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

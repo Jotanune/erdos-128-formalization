@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_PivotCoordinates",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.698538900003769,
+  "source": "ccf0bb586ff954ece230976c37ad679b3571058c851fd8c912c91aeb31ee0005",
+  "olean": "7dcd14c5535e785489748514fae5d1639eab07238cccf7d052e025657eed6faa",
+  "output": "'SparseHalfSuite.PivotCensus.table_bills' depends on axioms: [propext]\n'SparseHalfSuite.PivotCensus.row_data' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PivotCensus.grid_at' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PivotCensus.direction_rules' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PivotCensus.phase_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PivotCensus.corr_physical' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PivotCensus.mass_physical' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

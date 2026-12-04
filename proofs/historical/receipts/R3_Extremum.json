@@ -1,0 +1,8 @@
+{
+ "module": "R3_Extremum",
+ "source": "c838234623960b93accab915f2b3b95b1a47d5294d7689396157d3c5e2755ebf",
+ "olean": "6007018ee834f1e088375d3b07a0e63998bc9d59684b3425adf0879bffb8abc4",
+ "seconds": 13.437000000005355,
+ "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+ "output": "R3_Extremum.lean:18:0: warning: automatically included section variable(s) unused in theorem 'R3Spectral.form_add_right':\n  [DecidableEq \u03b9]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq \u03b9] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\nR3_Extremum.lean:28:0: warning: automatically included section variable(s) unused in theorem 'R3Spectral.form_add_left':\n  [DecidableEq \u03b9]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq \u03b9] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\nR3_Extremum.lean:36:0: warning: automatically included section variable(s) unused in theorem 'R3Spectral.form_symm':\n  [DecidableEq \u03b9]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq \u03b9] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\n'R3Spectral.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

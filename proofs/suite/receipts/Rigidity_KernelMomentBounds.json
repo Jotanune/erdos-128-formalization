@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelMomentBounds",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.064841500017792,
+  "source": "e2175361b0cef044522e26ee3729197e47615a6e85b2272df746812dc3ef6f74",
+  "olean": "248d1bbfe2200e5b5d85c618c45941db0fb8e336869dfe12420f6e94e279b24e",
+  "output": "'SparseHalfSuite.Graphon.square_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.tangent_moment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.chord_moment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.average_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

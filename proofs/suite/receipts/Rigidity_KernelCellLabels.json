@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelCellLabels",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 18.419022599991877,
+  "source": "e95464374a3de04201fa930cc4b377f172f24725f92e1fbdd2d6db7a55ecf394",
+  "olean": "ec4a7257bcf5f9054c683e5098378226a964b32d7d2cf3e23a196a03f547bbb5",
+  "output": "'SparseHalfSuite.Graphon.code_rule' depends on axioms: [propext]\n'SparseHalfSuite.Graphon.cell_preimages' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.measurable_cellMap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.cell_domination' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

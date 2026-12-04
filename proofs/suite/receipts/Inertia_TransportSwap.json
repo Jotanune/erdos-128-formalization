@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_TransportSwap",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.963147799950093,
+  "source": "0fa7061f0a976d6d2ae3d4763899492a0b19ce9db6573f4d31aff6de105be723",
+  "olean": "cc4e21ffd0384ca01c5f7ffa18c4fe3a8a2b6736f63fe7c5a7a2def6dc25bb02",
+  "output": "'SparseHalfSuite.Transport.move_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Transport.move_incoming' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Transport.loss_change' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Transport.maximal_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

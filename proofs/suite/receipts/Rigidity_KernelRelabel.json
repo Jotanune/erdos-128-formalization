@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelRelabel",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.735707700019702,
+  "source": "755392f59e04d6fc199c8adbfce4c4ebfb343c0e7edd1fa94549b52e07615a65",
+  "olean": "f9b5837040073ca8bc997a4c8b151269038fc3ca1c58810e7c99bc8b9a729613",
+  "output": "'SparseHalfSuite.Graphon.relabel_physical' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.relabel_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.relabel_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.relabel_moments' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

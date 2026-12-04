@@ -1,0 +1,10 @@
+{
+  "module": "Main_MinCut",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.280985199962743,
+  "source": "33375b9be1e20fdbb8919edb68a6c4dc7b5f62605fba6f40f51020b1c2f491d7",
+  "olean": "5558cffa64476f67b0731b4dddf30d4c1d41549e42e37a14ead99c4939047aeb",
+  "output": "'SparseHalfSuite.Cuts.one_site_shift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.flip_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.mincut_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.physical_floor' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

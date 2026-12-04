@@ -1,0 +1,16 @@
+{
+  "module": "Main_ControlIntervalsCase05",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.820489200006705,
+  "source": "d299a3933bf42196f4fc1d84fd88a7e24007e4d5727a54054e80daa4e594add0",
+  "olean": "9e00ac61eb316974e9a1dc45bab7d421bc4b8f8f9f5c0b4fa66ab9d5bd30d551",
+  "local_import_sha256": {
+    "Main_ControlIntervalsPhysical": "97cf646507e0adf28b41aa5c14381b3bb1fdf83567bf74c0a24bdd081e8d0441",
+    "Main_ControlIntervalsRows05x000": "9f3208a1440f685b023d0be239d06e3a4475bb33b60e42a1f549e4062391caa0",
+    "Main_ControlIntervalsRows05x026": "af25e909588c260fdfa95f49716c66c801f40923c3d43d5887757cf71fe9b018",
+    "Main_ControlIntervalsRows05x052": "cf3210eda57e989994fe215eccb8da4f3e24248daa6332437eff6a49d0cf03b0"
+  },
+  "output": "'SparseHalfSuite.ControlIntervals.Case05.header' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlIntervals.Case05.rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlIntervals.Case05.physical_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredOrdinaryFields",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.761379200033844,
+  "source": "b03d24352b88f0c225f6196d03fbdd7778234c9e00835a8a36cc3607dc1344b0",
+  "olean": "47f5b40e15982de2788d143cf2a0ec5fd6820e48514795cbf6917d623f82aa63",
+  "local_import_sha256": {
+    "Main_ColoredReferenceNumerators": "f2c5f8e1eb307e4fc79194ae37d42d56805353d5701d06fff5cd34d45e0a6e52",
+    "Main_ColoredGeoKinds": "db3f04197408755a40d3a8e52f1a48efd8841a25e96d3f5e41372463dff8ec57"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.OrdinaryPrimitive.cast_num' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

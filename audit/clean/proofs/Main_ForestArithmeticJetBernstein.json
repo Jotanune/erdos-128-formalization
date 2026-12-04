@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "5e3d1add4ba601042edf34d9d624d44a1daaf9b69bbd0355f2deea3be1e3d112",
+  "olean": "fef568b57ccfa97b6bb6e3cb3240df80bff1aeb8518238bdcd3e3bff447bf080",
+  "threads": 1,
+  "seconds": 7.028070429001673,
+  "output": "'SparseHalfSuite.ForestArithmetic.coefficientForwardJets_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.rawWeightedFour_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.checkWeightedFour_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.checkJetParametricCubic_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.checkJetParametricQuadratic_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.checkJetParametricCubic_reject_reversed' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.checkJetParametricQuadratic_reject_reversed' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.JetBernsteinControls.cancellation_checked' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.JetBernsteinControls.cancellation_cubic_checked' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.JetBernsteinControls.degenerate_checked' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.JetBernsteinControls.repeated_axis_checked' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ForestArithmetic.JetBernsteinControls.signed_and_unused_fourth_checked' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_PairedBound",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.312317899952177,
+  "source": "e245eb5efd0824a44165c2fea39238923346b9718061eb8288f94b5eb7de1130",
+  "olean": "4a65c5e3350a72d13be8c68f226e065f2fa2421ee3095cbd08d988fa63ee32f6",
+  "output": "'SparseHalfSuite.ChvatalModel.Supports.Tet45.paired_tetrahedron' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.Tet45.paired_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

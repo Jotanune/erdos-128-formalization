@@ -1,0 +1,10 @@
+{
+  "module": "Main_OddRepair",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.594128000026103,
+  "source": "9cba1eaa26935097c1b33220de634e65510267551805d47e2e5706565d7fd3e2",
+  "olean": "ddad79a8c2abc9791adfa4c9b6f93f99bda62e241dd9da3b4b24a58cab7edf33",
+  "output": "'SparseHalfSuite.OddRepair.repair_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.OddRepair.physical_repair' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

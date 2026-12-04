@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredReferenceNumerators",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 17.17635289998725,
+  "source": "aa6d0570e44aa5d059b29207f63b5714f95aa0b96581b09584e1cce8b001d0ed",
+  "olean": "f2c5f8e1eb307e4fc79194ae37d42d56805353d5701d06fff5cd34d45e0a6e52",
+  "local_import_sha256": {
+    "Main_ColoredOrdinaryNumerators": "5f0eb734cf20d5115cbadd984516e624f9efb39ba80b0bfc01f313fd95513bbd"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.member_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.pair_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.residual_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.reference_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_Tetra13Blockr01100",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 22.2278198999702,
+  "source": "5f378a50e1188f43e7ef07da391d6c79ea207f867e9d8ac531e892e47742515d",
+  "olean": "fe0e27e5911267e36f2bff99cb7992398559d055bd39a7ad837b115339299849",
+  "output": "'SparseHalfSuite.ChvatalModel.Supports.Tet13.check_r01100' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.Tet13.valid_r01100' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

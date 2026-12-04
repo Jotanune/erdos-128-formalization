@@ -1,0 +1,49 @@
+{
+  "archive_sha256": "e3cd1018dcec7c236a03626c1dec7c5daf39a1a7700405af6b67647e495c2629",
+  "member_sha256": "abec25edf3581f4887f3098cde36fd16aee854d9eb3c649bb99bd7d935f1d15f",
+  "alphabet": {
+    "corte_dos_referencias": "a",
+    "coste_del_corte": "b",
+    "covarianza": "c",
+    "densidad_del_cruce": "d",
+    "energia_del_lado": "e",
+    "minimo_comun": "f",
+    "mitad_del_corte": "g",
+    "mitad_raiz_por_grado": "h",
+    "momento_puro": "i",
+    "momentos_conjuntos": "j",
+    "momentos_directos": "k",
+    "raiz_por_grado": "l",
+    "refinamiento_previo": "m",
+    "varianza": "n",
+    "vecindad": "o"
+  },
+  "topology_sha256": "e283efee94cd7cfba053863f853ac307c8d32ca4585d0f1fad86fe223a32737b",
+  "events": 198148,
+  "root_leaves": [
+    189,
+    98886
+  ],
+  "split_and_tag_counts": {
+    "0": 3751,
+    "1": 24188,
+    "2": 4954,
+    "3": 66180,
+    "a": 20,
+    "b": 1049,
+    "c": 2,
+    "d": 7989,
+    "e": 6,
+    "f": 7739,
+    "g": 1318,
+    "h": 865,
+    "i": 925,
+    "j": 20433,
+    "k": 35315,
+    "l": 67,
+    "m": 4150,
+    "n": 132,
+    "o": 19065
+  },
+  "lean_sha256": "2572143e1cc9522a483006a679336383c294773bbe14fa85808478f3f72b31f1"
+}

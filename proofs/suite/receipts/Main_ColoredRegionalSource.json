@@ -1,0 +1,15 @@
+{
+  "module": "Main_ColoredRegionalSource",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 5.706478900043294,
+  "source": "06f1e0e672856ab7b09f469922686adc7a2867f5efb67954977e6de5705941e8",
+  "olean": "8a92752eabb8b51d03d2c4dd330bbd73780384e07d8208d31b70714736b3dda5",
+  "local_import_sha256": {
+    "Main_ColoredFrozenFrontier": "3b1bb70a60f616a3917b1329f15020b8c36f078eb3688213e812eb0e6c8b9aa3",
+    "Main_ColoredMeanDegrees": "b995ca6cc6496d07fc28e73d00daada583ca9a5c4818707da858b6ffe0236de6",
+    "Main_RegionalGuards": "f472424bb91c85114199b2e8ca9fde5ec47d22a2144fdaf6c8adf1d3a13a580b"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.RegionalPoint.prices' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

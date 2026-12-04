@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "5104893c432c3ec5f876abf21835d6e013344a4e7efad3df272b54cadf57f609",
+  "olean": "f1541ccc70e898cf038b59334ebfd04e43c05ace2d49684b31eafc0f086f5e04",
+  "threads": 1,
+  "seconds": 2.6521284459995513,
+  "output": "'SparseHalfSuite.ReplayBounds.fold_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.sum_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.sum_avoids_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.raw_trial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.full_trial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.get_pushed_last' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.get_pushed_old' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ReplayBounds.tangent_trial' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

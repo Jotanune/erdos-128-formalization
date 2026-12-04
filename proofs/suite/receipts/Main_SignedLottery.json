@@ -1,0 +1,10 @@
+{
+  "module": "Main_SignedLottery",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.16888959996868,
+  "source": "67f0aa79d8387e04fd698614dd2f29e5e5368b15501a3590ab59ecf604182c86",
+  "olean": "4338166988f7848026e464c72916bcbabaff6cf097ea5a5f4f930f184f4741cf",
+  "output": "'SparseHalfSuite.Cuts.signed_random_lottery' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.signed_cost_formula' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "a35821f21e34d715f4624efc8e0fc88a77f783f802954a68cc36b1acee26cb76",
+  "olean": "45f59c11b25d94d884f554c5970f0ae13da84b330aebf95ea45cae424da6190a",
+  "threads": 1,
+  "seconds": 1.6401113360007002,
+  "output": "'SparseHalfSuite.FiveNeighbours.mem_neighbors' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.FiveNeighbours.mem_trace' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.FiveNeighbours.coords_subset' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.FiveNeighbours.coords_size' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.FiveNeighbours.trace_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiveNeighbours.coords_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiveNeighbours.disjoint_pair_edge' depends on axioms: [propext, Quot.sound]\n"
+}

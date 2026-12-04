@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "f4ca32ba69ccf0f61f145c4cab1bda1f18e2979a0ce44468d0287e482cb3753c",
+  "olean": "421ac86435364fe1f986d24aa633d4db228bbe4ca8ece13db22c71c2554c3abc",
+  "threads": 1,
+  "seconds": 2.845608990999608,
+  "output": "'SparseHalfSuite.Transport.block_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Transport.two_active_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

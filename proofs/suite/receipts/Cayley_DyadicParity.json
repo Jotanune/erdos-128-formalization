@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_DyadicParity",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.247195700008888,
+  "source": "7c97a3a6f638d328bc7320050cb580e6f647a8491f10096c52998af772039613",
+  "olean": "ca9dfbd658aaa9b1d0ead16bab68b7a73eeace650599360ea815cdca1775bc88",
+  "output": "'SparseHalfSuite.Dyadic.poly_parity_parts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Dyadic.even_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

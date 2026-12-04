@@ -1,0 +1,10 @@
+{
+  "module": "Main_Median",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.264890299993567,
+  "source": "94ea63c889aeab879e5997b702122a692e4e9e2a8d854df676616e9d6074fd21",
+  "olean": "623c92f6b5a607c855dee0c31f878fc2c19af356a5deeea22b65fe741c5d5921",
+  "output": "'SparseHalfSuite.FormalMedian.shift_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FormalMedian.price_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FormalMedian.median_attained' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

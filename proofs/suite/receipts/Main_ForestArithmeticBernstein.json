@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestArithmeticBernstein",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.827305499988142,
+  "source": "43a472601f772fa1f162503a7a6ce72902a971f8cc056d507d991c55c1261fb2",
+  "olean": "e623bc7c9a1e8f5303356249039887a2e82f88d07bc8193501fa882b22253143",
+  "output": "'SparseHalfSuite.ForestArithmetic.exists_unit_affine' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.quadratic_bernstein_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.cubic_bernstein_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.checkCubic_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.checkQuadratic_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

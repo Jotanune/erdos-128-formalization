@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "efe89ea3ec09caf5f4b879b2fcc9eee19b0fcd8fbe0c2383dd4605bc16c694e6",
+  "olean": "916fdda8b13e7d331a0af4327e7e2c95aa32d237b2e76423bb938c549689ede4",
+  "threads": 1,
+  "seconds": 2.8685025699996913,
+  "output": "'SparseHalfSuite.Graphon.SecondOccurrence.exclusive_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.saturated_second_cost' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

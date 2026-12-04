@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_Tetra9Frame",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 20.11480710003525,
+  "source": "85ace51563c98df435045a529ff287785e71c38d522b185f16e060ff452f1fe2",
+  "olean": "62f76a26fa5da4e22c7dbdf86d37f3e5f257182190a9bdd3169310780b4a05ab",
+  "output": "'SparseHalfSuite.ChvatalModel.Supports.Tet9.adjacency' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.Tet9.row_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.Tet9.rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

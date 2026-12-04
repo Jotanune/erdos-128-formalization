@@ -1,0 +1,16 @@
+{
+  "module": "Main_ColoredProjectionTransfer",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 5.75918479997199,
+  "source": "ca966637663e78f9bfcfb6c2f8ca833fb6ae8cf0a78d53dc168a47cbed30fb21",
+  "olean": "d9941c0944860ff220a3a8e3f6eb36baa09d0311d0dcd4d913e1f1d9800de11f",
+  "local_import_sha256": {
+    "Main_ColoredProjectionPorts": "68dc90fb1cd0fbe7d3a49e1c09d2c4bf757eefc1444b8b20eab37ab289f14058",
+    "Main_ColoredProjectionPayment": "a13f03e8ed97af69a11c40eda70048853e4df08f24c1e20076b25602130211a3",
+    "Main_ColoredProjectionShape": "e612b8c10d0f531071b4a1171716274cf692e4dc48be42cb6aae7e3ccc254870",
+    "Main_ColoredGramsOnPacket": "98f3c6a75482740781278461f7dc7a123089b1fee47bd5e10b6a5d2bba62ce09"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.projection_list' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.projection_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.parsed_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

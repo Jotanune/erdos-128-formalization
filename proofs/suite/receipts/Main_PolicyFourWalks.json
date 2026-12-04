@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyFourWalks",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.44462810002733,
+  "source": "60d0ecbf21685e4a0db68ca6afb093e55c2a6be9daca86d52374c4f60cc67fcc",
+  "olean": "88ff672b44894b4b7e2ca68d218fadafc2ce6ae6143d50a47f37a66b29632461",
+  "output": "'SparseHalfSuite.ReplayBounds.first_actual_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.second_actual_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.third_actual_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.fourth_actual_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

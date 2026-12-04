@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_Fibers",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.503514599986374,
+  "source": "ce9292f1624af47685486a7b095755245599e5e89b5827937a7f793566c58967",
+  "olean": "b907557cc8f1bc6f74af473cc72d6a33ee5cb8f940765cbad4b4b4c2212ba53a",
+  "output": "'SparseHalfSuite.Deletion.stable_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.fiber_total' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.fiber_nonedges' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.two_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.pair_mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

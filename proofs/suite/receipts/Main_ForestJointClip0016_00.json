@@ -1,0 +1,13 @@
+{
+  "module": "Main_ForestJointClip0016_00",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.928612000017893,
+  "source": "766f3d9fd07144c767e5ff4cbebd5700f043990052128e92ce8c7c9dcde902f4",
+  "olean": "8be397a31d52b2f6af4110e1f9ba401071a6540dbc6ab6e98b407c9cc6faefda",
+  "local_import_sha256": {
+    "Main_ForestDirectCorTreeDecode": "d644742342cd5b25b1397a24b7b09993e3d5d3ea35e2e1a665e0f65a9e7a6ae5"
+  },
+  "output": "'SparseHalfSuite.JointClip0016_00.verified' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

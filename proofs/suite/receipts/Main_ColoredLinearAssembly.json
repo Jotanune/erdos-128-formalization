@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredLinearAssembly",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 5.878720599983353,
+  "source": "952d18ed0cb56b5d1383d88a4fe657a2a3c16c486e33528dff47c51e2173942f",
+  "olean": "1810f5e7128e3affef1b3574d60a089b85b49df56d3eb4c64cdb10bf94c70abe",
+  "local_import_sha256": {
+    "Main_ColoredLinearReaderLaw": "19be2e12ba06420cc15420b66b55614065447b3930d7a86ba2ff399f49a2fc33"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.raw_term_step' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.signed_line' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.linear_tape_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

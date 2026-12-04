@@ -1,0 +1,24 @@
+{
+  "event_ref": "journal:handoff:11b357eb23e5df7091a82a9c2347a0444e02fd018494aa1263853c71d97e5c55",
+  "type": "handoff",
+  "schema_version": 1,
+  "role": "auditor",
+  "agent_id": "/root/auditor_b5",
+  "brief_sha256": "a3f310ee051e24742103b7fcf47956ea2f7921e8a050d33e91f53b5332d9f1a4",
+  "input_ref": "journal:campaign:b05-high-cut-exterior-mass:1:open:preflight",
+  "output_ref": "journal:discovery:externally-conditioned:b05-shifted-pure-moment-lower-root",
+  "commands_run": [
+    [
+      "nexus",
+      "record-discovery",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b05\\discovery_auditor.json"
+    ]
+  ],
+  "wall_ms": 546504,
+  "evaluations": 0,
+  "obligation_key": "792e99f43069a4fd79a2cd5d31cfad1540a0680ea08773a3632216c1adf87118",
+  "outcome": "approved",
+  "previous_handoff": "journal:handoff:62e28ae7bad9cdc15ed2dd2ffa52c305362de0a3466c6fe949ee1e3a5055c983",
+  "reported_wall_ms": 2477
+}

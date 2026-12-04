@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "2aa33e6648fa45f675fc2265016b4f8fdca19cd17a9f139d16a41a0e290e7885",
+  "olean": "bd97f87beca1ee48473bb4e7f9c90353d73ed45666c849d43c2d91f48120234c",
+  "threads": 1,
+  "seconds": 1.517771343998902,
+  "output": "'SparseHalfSuite.ColoredCuts.MaskCode.choose_spec' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.MaskCode.chosen_models' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.MaskCode.chosen_prices' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

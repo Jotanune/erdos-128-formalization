@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_SixTable",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.25877259997651,
+  "source": "1fd3554861067630c67504be8d42513e838650e545409401d32d1ed74e05b9b2",
+  "olean": "73387b7c3f2c313eb560e89bb11f34fcc9cc0e82128c299f7dcf300a72d5af53",
+  "output": "'SparseHalfSuite.Graphon.SixCycle.six_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.SixCycle.read_tail' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,8 @@
+{
+ "module": "R3_SphericalTransfer",
+ "source": "743349a6362ea6ec5fc3630a99cc2b6dc109b34a62cbad93e139a606b628d50b",
+ "olean": "8a70f9cb57d7740486e76c11fa374d1501357633761f6292d1a58d920a0c9c41",
+ "seconds": 13.812000000005355,
+ "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+ "output": "R3_SphericalTransfer.lean:112:14: warning: this tactic is never executed\nnote: this linter can be disabled with `set_option linter.unreachableTactic false`\nR3_SphericalTransfer.lean:112:4: warning: 'all_goals ring' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\n'R3Spectral.sharpSphere' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_CubeBills",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.841779900016263,
+  "source": "b04be49d387d972c42507be366b2837f721f882f8cb18fa48622f75086cea6fd",
+  "olean": "3aeef7933cc1b9cc72861b41fbdfe37e60909fbe0b8d7f830dd85a215e32b4a8",
+  "output": "'SparseHalfSuite.CubePurchase.cube_tariffs' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubePurchase.cube_quota' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubePurchase.cube_row' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubePurchase.cube_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubePurchase.host_bills' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

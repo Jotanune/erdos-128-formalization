@@ -1,0 +1,13 @@
+{
+  "module": "Main_RepairedShoreOrientation",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.389981599990278,
+  "source": "b0d806cb787fa68b86c86ddcf1e4af7af67befa53ee0dbdbf15f26b90e3e2b64",
+  "olean": "c548c5ad6a6fe2359eced037284937a357b9b169a669aaeb953e48fc9e5db237",
+  "local_import_sha256": {
+    "Main_RepairedShoreComplete": "7998e5c17da325f588ad8e0139fc1bc2cecd326c19307df35efd3663d3b7a63d"
+  },
+  "output": "'SparseHalfSuite.RepairedPhysical.positive_threshold_minima' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.shore_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.signed_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.oriented_involution' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.rescale_sets' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.modal_shore_minima' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredOrdinaryNumerators",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 16.987344399967697,
+  "source": "4d61eaca6a27368390e1ce5347aed0cc8b5667db8a0592e6a543508f5c1c19d2",
+  "olean": "5f0eb734cf20d5115cbadd984516e624f9efb39ba80b0bfc01f313fd95513bbd",
+  "local_import_sha256": {
+    "Main_ColoredMarkedNumerators": "8adb7c51813177d9d73fa3621304ac027aa71ddf49d56fc74906e0fe794be94d",
+    "Main_ColoredWedgeMoment": "41fe6ea6fc544ba5d49cc9a62662e50cff14097d198ced92a6ef5bbb3a072afc"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.rooted_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.cubic_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.parity_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.wedge_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

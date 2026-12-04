@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "43a916edbbcd756fbe4255e91c2574ac71627934f8855f05f6906f41b551372d",
+  "olean": "0383bfc2bb651eb926dd9b79fe428d4e9daa8c62bc7a2b10fdc145d8955e0011",
+  "threads": 1,
+  "seconds": 2.2319267019993276,
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.Archive00.exact_charges' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

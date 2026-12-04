@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ErrorBudget",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 5.850534200028051,
+  "source": "f3f87c9e179f1a77c327adacd9f9f2df4b65d9b4b22fcf2b2d88d8b074e06842",
+  "olean": "da87a4704b7f39c6b24540c204e5906b5d976cb46df2089a9b8e2a240f1ac298",
+  "output": "'SparseHalfSuite.Deletion.error_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.rotation_fractions' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

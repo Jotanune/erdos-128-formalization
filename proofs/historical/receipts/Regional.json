@@ -1,0 +1,8 @@
+{
+  "module": "Regional",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "seconds": 6.077999999979511,
+  "source": "50f9ccdc3c891d9a9d5815051769a9831dbf7cbd6be3a3e1fc88fbf8ba111f95",
+  "olean": "d76f05ef889f8006c5d4efd74d64022867b810d9ba4a6a8e7ff776cdf7670367",
+  "output": "Regional.lean:21:25: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\nRegional.lean:23:16: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\nRegional.lean:28:18: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\nRegional.lean:30:16: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\nRegional.lean:70:18: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\n'SparseHalf.Regional.ccz_half' depends on axioms: [propext, Classical.choice, Quot.sound]\nRegional.lean:97:18: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\n'SparseHalf.Regional.bclnv_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

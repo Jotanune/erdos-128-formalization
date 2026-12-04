@@ -1,0 +1,8 @@
+{
+ "module": "R4_WeightedCut",
+ "source": "b22e7e96fdebf8bca1388e0ab23b37d1594042f47d2eb6a8c3c793e0eb1f19ee",
+ "olean": "0c2db388fc5811aca652fb6cf07c1b1c667c2898ce3df41e2e18b13f9214269a",
+ "seconds": 16.25,
+ "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+ "output": "R4_WeightedCut.lean:15:0: warning: automatically included section variable(s) unused in theorem 'R4Rounding.costScale':\n  [DecidableEq \u03b9]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq \u03b9] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\nR4_WeightedCut.lean:54:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'R4Rounding.windowFromBCL' depends on axioms: [propext, Classical.choice, Quot.sound]\n'R4Rounding.realSplit' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

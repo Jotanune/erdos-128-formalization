@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "e209fb9b2f99488539af62a33748390c9b7d5d2347f542396e0a306c1f0f2119",
+  "olean": "44666151569a9dc55f93b605c60c95720a5ebaf7dca7f9b0877359fadc2f9f8a",
+  "threads": 1,
+  "seconds": 1.7188365620022523,
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.agree_size' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.dot_collected' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.Packet.sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

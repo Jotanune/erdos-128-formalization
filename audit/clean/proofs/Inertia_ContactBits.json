@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "5271434b1d0aa53e5446a1b2fcb942a2bb3e2f4824f09faa79a652bbb7147392",
+  "olean": "ea6265a9d48b5a87f30d39555fa0f5b6873005b241eec2df69fcde9300aff651",
+  "threads": 1,
+  "seconds": 1.877668684002856,
+  "output": "'SparseHalfSuite.Schur.encode_bit' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Schur.encode_range' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Schur.disjoint_mask' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Schur.row_sum_fin' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Schur.inverse_shape' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Schur.mask_bilinear' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

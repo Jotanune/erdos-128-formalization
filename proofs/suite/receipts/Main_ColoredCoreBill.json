@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredCoreBill",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.498481800023,
+  "source": "eb2f19891f246fe2d3b4d7c491da87f2b7803a9d3ee29d2bd1b65a4768644861",
+  "olean": "cad47672f613d20a5cd647faff9e0fdc8e1c6b92675039c8b2ca74419b34e2e5",
+  "output": "'SparseHalfSuite.ColoredCuts.pair_conditional_draw' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.core_reference_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

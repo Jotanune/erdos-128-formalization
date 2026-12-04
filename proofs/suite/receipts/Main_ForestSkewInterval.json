@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestSkewInterval",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.153358499985188,
+  "source": "a98a4706c25359d85eba18c90a0a4c5acf8f1c5e719ed8a52c15451c61699ccc",
+  "olean": "ce2995b2323bfd8074c94afe641e3bc6369498a82ac2414ad73111bf9999bf0a",
+  "output": "'SparseHalfSuite.Cuts.removal_room' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.same_root_skew' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

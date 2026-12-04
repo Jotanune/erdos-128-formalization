@@ -1,0 +1,10 @@
+{
+  "module": "Main_StructuralCut",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 16.503103700000793,
+  "source": "3433539c5d546007d568eee63f938f91aad0cbcea163a1288b0ccfdd824f2529",
+  "olean": "ea2c04ac27869fbefee0623466258aa5aff44bade38c1fccd5ab77fde7b637b9",
+  "output": "'SparseHalfSuite.Cuts.cross_guard' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.structural_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

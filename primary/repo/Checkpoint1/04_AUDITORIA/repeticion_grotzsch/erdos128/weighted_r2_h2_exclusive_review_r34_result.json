@@ -1,0 +1,80 @@
+{
+  "status": "accepted_independent_mathematical_review_H2_r33",
+  "forced_pairs": 74,
+  "rank": 15,
+  "quotients": [
+    {
+      "pair": [
+        1,
+        11
+      ],
+      "incidences": 144,
+      "all_affine_degree_coefficients": true
+    },
+    {
+      "pair": [
+        2,
+        10
+      ],
+      "incidences": 144,
+      "all_affine_degree_coefficients": true
+    },
+    {
+      "pair": [
+        3,
+        13
+      ],
+      "incidences": 144,
+      "all_affine_degree_coefficients": true
+    },
+    {
+      "pair": [
+        4,
+        12
+      ],
+      "incidences": 144,
+      "all_affine_degree_coefficients": true
+    },
+    {
+      "pair": [
+        7,
+        24
+      ],
+      "incidences": 144,
+      "all_affine_degree_coefficients": true
+    },
+    {
+      "pair": [
+        8,
+        23
+      ],
+      "incidences": 144,
+      "all_affine_degree_coefficients": true
+    },
+    {
+      "pair": [
+        16,
+        19
+      ],
+      "incidences": 144,
+      "all_affine_degree_coefficients": true
+    },
+    {
+      "pair": [
+        17,
+        18
+      ],
+      "incidences": 144,
+      "all_affine_degree_coefficients": true
+    }
+  ],
+  "supplement_l_interval": [
+    "1/9",
+    "1/6"
+  ],
+  "supplement_bound": "1/54",
+  "sources_unchanged": true,
+  "checkpoint_promoted": false,
+  "mathematical_review": "weighted_r2_h2_exclusive_review_r34.md",
+  "manifest": "weighted_r2_h2_exclusive_review_r34_manifest.json"
+}

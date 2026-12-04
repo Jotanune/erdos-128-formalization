@@ -1,0 +1,14 @@
+{
+  "module": "Main_ForestArchiveBooks",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.582231900014449,
+  "source": "f613bd025f8523d9c67f349b1980fd6687e2b1f537cbec4cd5afe7572a4c3144",
+  "olean": "c61bc8478abb681c70499e239b0e6386469289efb9d5537117cdb75559df1a9a",
+  "local_import_sha256": {
+    "Main_ForestArchiveRegistry": "f231b3a900a3f096c3c92f4e320b52bcb0e4ba17bd4938cec8bbe32b9ce71010",
+    "Main_ForestDirectCorTreeDecode": "d644742342cd5b25b1397a24b7b09993e3d5d3ea35e2e1a665e0f65a9e7a6ae5"
+  },
+  "output": "'SparseHalfSuite.Cuts.Archive.lower_checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

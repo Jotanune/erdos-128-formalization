@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "8f5eab0b6b1f23aed10d1a9364466c40144f5b0cc05228f803e19960ae1aad0d",
+  "olean": "425c51750125fc3612fe0e77698a9a4ec928ae504f21ef18b516c68b8e1ac34e",
+  "threads": 1,
+  "seconds": 2.4208745089999866,
+  "output": "'SparseHalfSuite.Cuts.shifted_in_band' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.interval_shore_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

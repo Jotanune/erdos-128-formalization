@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KonigSaturation",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.060831900045741,
+  "source": "cfc4b6e4ee12ba570da37032876aea0a3a1f75b2c4812e354c150f5aff37b93f",
+  "olean": "4ea7774e7bd1c2a381763fc7ea4af1cf4b9568703b942fdb43f9b16b53d5160a",
+  "output": "'SparseHalfSuite.Transport.tight_cover_saturated' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Transport.centre_adjacent_of_slack' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

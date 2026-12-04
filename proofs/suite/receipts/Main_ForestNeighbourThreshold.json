@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestNeighbourThreshold",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.385173799993936,
+  "source": "cdda3e19c82fd1418407dc37d921c667ef99b157f5da482b589a575641ca3d7e",
+  "olean": "2c68d0b74760a62de2541b75c2d42b689ad9d359bef9f5233f24d0c9ab55f52c",
+  "output": "'SparseHalfSuite.Cuts.NeighbourExpressions.point_in_band' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.NeighbourExpressions.payment_mono' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

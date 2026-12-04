@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "e7b5b987160a944a02a8dca0d87530e4151c53378f027a5571c5025bf779c2a3",
+  "olean": "51745b999452e132bf77f6df82671664ab506d6a8c0e48a07aaadbee2895620e",
+  "threads": 1,
+  "seconds": 3.1756442680016335,
+  "output": "'SparseHalfSuite.Cycle.edge_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.cycle_gram' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.cycle_cap_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.cycle_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

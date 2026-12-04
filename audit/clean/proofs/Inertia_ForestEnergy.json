@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "7a846484224090843ea49423cd5df3993df7647108a03f986d742995c655d2dd",
+  "olean": "9cadb73cd52ac546b548daadc0ba7355d52e28f41314041249f42097f8b65787",
+  "threads": 1,
+  "seconds": 3.5594592350025778,
+  "output": "'SparseHalfSuite.PentagonForest.block_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonForest.internal_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonForest.wire_form' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonForest.forest_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonForest.forest_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

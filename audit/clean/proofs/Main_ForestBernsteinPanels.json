@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "76f370319561c40aceae622ac3476a4d83e2fae8c737c363535c08eb989de751",
+  "olean": "cb0e3f42c32d2931fc41823a7647acc6088d0a7d2f1358de6fbb908763478698",
+  "threads": 1,
+  "seconds": 2.7443467840021185,
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.quad_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.affine_eval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.higher_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.positive_sign' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.negative_sign' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

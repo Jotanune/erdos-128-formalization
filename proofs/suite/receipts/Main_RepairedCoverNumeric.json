@@ -1,0 +1,18 @@
+{
+  "module": "Main_RepairedCoverNumeric",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.309511600004043,
+  "source": "b6b2dea017409b47da53177ac26ae5d2a64423997d7273af9e770a810f465287",
+  "olean": "c4bec3e728bdd78e516793c109c4ced49c638b18ff321486db407fed11503d08",
+  "local_import_sha256": {
+    "Main_RepairedCoverA": "cf6475df2c837c7af5eb62c1ba60f10f6153144a5a87b62a43a284eb08903bf8",
+    "Main_RepairedCoverB": "a2d0d473b432ff8a0527e2867aa5ceee9428924f9345511f8ab59b0177fe732d",
+    "Main_RepairedCoverC": "4834d5a001c7d7b275f3336b75a3cde2c95986397f3f195e308c5ce4e24b3b89",
+    "Main_RepairedCoverD": "771176ced845f4700ddd1baffdb3cd31f27299ecbf29acf12830b696740ef4c4",
+    "Main_RepairedCoverE": "030504e6d1f025c8f2d168861decd3ac887cbe3ed0e8b0b2b40b04ef0fdd19dc",
+    "Main_RepairedCoverF": "2b26746c64a690b01f8cd005c4e9b729abc230a799b1dc703fcab98ee105dcc4"
+  },
+  "output": "'SparseHalfSuite.RepairedPhysical.cover_join' depends on axioms: [propext]\n'SparseHalfSuite.RepairedPhysical.scale_data' depends on axioms: [propext]\n"
+}

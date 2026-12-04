@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelPairedModel",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.029583099996671,
+  "source": "ae3220d8d2b1f9e92d630a87747d2515d61dd87592d3462a4810eee60b2acc4d",
+  "olean": "e367b8bf31fce93cda492681fa85a2a2af794ac3a5aefcb8e37bcb36c79f81aa",
+  "output": "'SparseHalfSuite.Graphon.partition_weights' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.paired_model' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

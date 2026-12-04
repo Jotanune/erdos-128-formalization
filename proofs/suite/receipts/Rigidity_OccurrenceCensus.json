@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_OccurrenceCensus",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.849599800014403,
+  "source": "caf0efe15cc285ae48f2915d06bcc81110a00db50ec53f36d6e6433536bad9f2",
+  "olean": "3b1cf3fa6c19fef798226bf75615f9cc422d60eff550274c7f606baac1623bc1",
+  "output": "'SparseHalfSuite.Graphon.twelve_listed_cost' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.Graphon.rename_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.twelve_occurrence_cost' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

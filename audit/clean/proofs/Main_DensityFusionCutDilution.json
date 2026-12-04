@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "82b4dd38feb44b96bab8da0980328f4e1c47b8ed41552aea9f8aca5d21704568",
+  "olean": "fd36d89493a6c3710ade644497041eb476f07bcefd403bc727da3ed3b1b93ac2",
+  "threads": 1,
+  "seconds": 2.906884414001979,
+  "output": "'SparseHalfSuite.DensityWindow.isolated_tf' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.isolated_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.diluted_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

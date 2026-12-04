@@ -1,0 +1,15 @@
+{
+  "module": "Main_WitnessSiteComplete",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 9.650435100018512,
+  "source": "671d189c2ee587a0e80e3ad051df4627e77c14dcceb5569b521b6f7acef86d7a",
+  "olean": "0aaa087c6e39fcf9c2bfd20317cdba5b4b9a52b23a53c2953dead8edfbff47cf",
+  "local_import_sha256": {
+    "Main_WitnessSiteLeaf0": "5e8131ced593b453e3c4b905bd6cd8d3d71334f7673735251c49116ce6b19136",
+    "Main_WitnessSiteLeaf1": "0c61ee7e280b2f31850234c9b2167a21bb78db4592c7a28cfc871fb3a39ebc9c",
+    "Main_WitnessSiteLeaf2": "618c054405c68a0eb7bf7ffbb5bbd07ccddb9dbcedd23c65ec1c560c06af075f"
+  },
+  "output": "'SparseHalfSuite.OneSite.boundary_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.OneSite.probabilities' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.OneSite.three_frontier_laws' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

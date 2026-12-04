@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_ForestEnergy",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.044327899988275,
+  "source": "f0af9705ba5440021d3262d7da4d631c41d9c53557b10e5983bf58046c549535",
+  "olean": "9cadb73cd52ac546b548daadc0ba7355d52e28f41314041249f42097f8b65787",
+  "output": "'SparseHalfSuite.PentagonForest.block_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonForest.internal_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonForest.wire_form' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonForest.forest_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonForest.forest_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

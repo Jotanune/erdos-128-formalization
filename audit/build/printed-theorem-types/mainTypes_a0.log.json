@@ -1,0 +1,30 @@
+{
+  "name": "mainTypes_a0",
+  "command": [
+    "wsl",
+    "-d",
+    "Ubuntu-24.04",
+    "--user",
+    "root",
+    "--cd",
+    "/mnt/d/Proyectos/Mates/Erdos128/arxiv_suite_v2/build/printed-theorem-types",
+    "--exec",
+    "/usr/bin/timeout",
+    "-k",
+    "0.1",
+    "59",
+    "/usr/bin/unshare",
+    "--mount",
+    "--propagation",
+    "private",
+    "/bin/bash",
+    "./lean_native.sh",
+    "mainTypes_a0.lean"
+  ],
+  "seconds": 1.7326410000096075,
+  "returncode": 0,
+  "threads": 1,
+  "timeout": 59,
+  "output": "TYPE SparseHalfSuite.FormalMedian.exists_median\n@SparseHalfSuite.FormalMedian.exists_median : ∀ {I : Type} [inst : Fintype I] (D : R3Spectral.V I) {w : R3Spectral.V I},\n  SparseHalfSuite.capacities w → ∃ m, SparseHalfSuite.FormalMedian.MedianAt D w m\n'SparseHalfSuite.FormalMedian.exists_median' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "source_sha256": "60cb8c494ccfa6fd8f6ff8484c58654c645980076e1215d8dab448e10c2b026d"
+}

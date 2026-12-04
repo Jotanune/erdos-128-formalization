@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "84d7931583d4d100268d7644ba14513447c3a776049e683cec2da91c1d620f01",
+  "olean": "8a4ae335cf9ee6c9f6a09ac1757b5c833f60e7b83f7792bfe029e7cbe4d5f07c",
+  "threads": 1,
+  "seconds": 0.48894890999872587,
+  "output": "R3_FirstSaturation.lean:8:45: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\nR3_FirstSaturation.lean:13:4: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\nR3_FirstSaturation.lean:18:55: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\nR3_FirstSaturation.lean:23:4: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\nR3_FirstSaturation.lean:31:2: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\nR3_FirstSaturation.lean:33:0: warning: automatically included section variable(s) unused in theorem 'SparseHalf.R3.greedyChain':\n  [Field R]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Field R] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\n'SparseHalf.R3.firstCorrected' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "Main_ColoredProjectionInstances",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.691691100015305,
+  "source": "a0e3f74b8024610a743660b16881ccd40524c6d855bddb2a3ca05afab74ad180",
+  "olean": "de994f1e94383fedeb0f952a83f8ff12e09bd04145d1dfafea7f3a600b656afe",
+  "local_import_sha256": {
+    "Main_ColoredProjectionAssembly": "103ef8cf46ec39dec16ce82f909b9709f9407b246037111855954a118fed4fa1",
+    "Main_ColoredFrozenContext": "ccb3f93c52d8153489bb4e91c8253cb52d97b8ecf8062b6855cdebe71313fc35",
+    "Main_ColoredProjectionCutLaw": "c02d490f8263d4334ac0585e9ee4519c43ac5f420f72837b4617d8cf57256dde"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.core_projection' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.cut_projection' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

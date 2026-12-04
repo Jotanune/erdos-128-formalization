@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredExtensions",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 9.923664500005543,
+  "source": "713390eef884776828e162a707333472ff1a95a6d556019f7f97aace16d892bb",
+  "olean": "d92d30cf11d13bf12c56cad8c6ae96009445030290f1082b2a400f631f31d368",
+  "output": "'SparseHalfSuite.ColoredCuts.integrate_last' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.marked_last_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

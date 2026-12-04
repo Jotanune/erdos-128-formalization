@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "0c5a0695ca8eba35f19d48b3a5ea6c9ecf78c6981a615997f0bae5c792d876b1",
+  "olean": "c2cbb83c36d24b40195e2252a95d407c4d45d557eb1e85b03d07741cbf35ee66",
+  "threads": 1,
+  "seconds": 2.7918771379991085,
+  "output": "'SparseHalfSuite.Graphon.band_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.band_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.band_parts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.band_degree_split' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.band_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

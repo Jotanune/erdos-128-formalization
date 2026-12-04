@@ -1,0 +1,10 @@
+{
+  "module": "Main_HitPass",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.42581240000436,
+  "source": "a11fbb3284368ce6b00b86becd09767bef12b2b8cefdcba81bba9a898229faa4",
+  "olean": "6599455c8f132c56a02de19f01f36d73720b48bd896647227dde86ad0a9fcd11",
+  "output": "'SparseHalfSuite.ReplayBounds.hit_cons' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.hit_pass_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

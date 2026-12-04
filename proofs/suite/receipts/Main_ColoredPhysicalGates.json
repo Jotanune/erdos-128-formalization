@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredPhysicalGates",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 7.899481199972797,
+  "source": "1375bfd5058b4a9963826539643b830149aad286e92285312d27ce49135be21a",
+  "olean": "9d10bd11117cbb8d0deedee8b42ee5c9af2bd5f1d0bb8270cd394e63c2798cd5",
+  "local_import_sha256": {
+    "Main_ColoredPrimarySelectors": "d3086d08fb82f2e1f60903e3a10336a902f98a126ed2f6c8e9398bdbec8522a1"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.digits4' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.digits5' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.digits2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.gate_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

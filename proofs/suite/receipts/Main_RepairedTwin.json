@@ -1,0 +1,13 @@
+{
+  "module": "Main_RepairedTwin",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.30438280000817,
+  "source": "7da173cac2144b0c86e061a66b2ab1caffa7d358d5ea98e7ccaca72e54429c7d",
+  "olean": "e262bd72caf1e51132246e8d4a7af87d38ffd90055c9727b5e2c98c76d83bd52",
+  "local_import_sha256": {
+    "Main_RepairedModePhysical": "c5959fcc44f163bed3586f637cfa4fd1077cf1f6fbc72fdf04271ee9334025e1"
+  },
+  "output": "'SparseHalfSuite.RepairedPhysical.degree_read' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.RepairedPhysical.twin_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

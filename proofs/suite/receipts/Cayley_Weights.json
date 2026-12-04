@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_Weights",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.954124399984721,
+  "source": "d8e7fe4b62506008f43f4a0dbb3b9209969a3226621c43db5083b87ce327def5",
+  "olean": "d9694f345e911fada344bd21c0c48bc40cf2477fc0c4dd15d155c84d93502d49",
+  "output": "'SparseHalfSuite.Octagon.pair_weight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Octagon.low_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Octagon.high_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

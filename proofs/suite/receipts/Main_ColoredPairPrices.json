@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredPairPrices",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.977842000022065,
+  "source": "c3794d5abb79b9a2f1ccb935e788e35f7c93794165781254bedc31df7f79f199",
+  "olean": "76252e1dfe666c7dbdd2509f13eb0a2ab86d17377e9934c57c53825b9c21d83c",
+  "output": "'SparseHalfSuite.ColoredCuts.edge_price_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.fraction_price_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.flagged_cut_row' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

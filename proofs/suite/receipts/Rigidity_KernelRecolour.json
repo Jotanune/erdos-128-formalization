@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelRecolour",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.001766500005033,
+  "source": "0283916d8b4035d8b39e7242af8ddee641fedc38232ba14961d1ef1eee44d49d",
+  "olean": "661dd7efb7191f7826b6138c0de427f1715992c459586943ef4b29d9c97d9501",
+  "output": "'SparseHalfSuite.Graphon.positive_block_ae' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.recolour_masses' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

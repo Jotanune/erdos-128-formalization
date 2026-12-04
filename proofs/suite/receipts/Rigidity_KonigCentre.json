@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KonigCentre",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.303871000010986,
+  "source": "134517fa4f74c1f56e70e56516a1a74d72722d3d509d53f98d87866628cf71fe",
+  "olean": "642496aea7d8ac8c17ef2e18b2b51b5044df4745c0187943d75095367da2bf14",
+  "output": "'SparseHalfSuite.Transport.maximum_neighbour_transport' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Transport.replace_neighbourhood' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

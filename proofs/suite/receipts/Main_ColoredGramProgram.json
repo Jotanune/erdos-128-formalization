@@ -1,0 +1,15 @@
+{
+  "module": "Main_ColoredGramProgram",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.0852511000121012,
+  "source": "b1938db703e5d514cc6a7645aeb1867ec32fa8223ce893cee351b98c69f68023",
+  "olean": "8bb4197fbc0aee77213b43beb5833e398bb64bef7a6fa9568d3ef6b549e6aaa9",
+  "local_import_sha256": {
+    "Main_ColoredPacketAmounts": "140d716e62b393a9087febc88d378fe47959cc363f7d934facb4d18a04e48b46",
+    "Main_ColoredGramOrbitData": "dabcf68f65f9ff394d4c4c3c45a5ce7e073b2b05c730ffc7c636bf938c984f7e",
+    "Main_ColoredFlagPositions": "1a57a914a53ecdbf82836739c9081c0814820da458c17acfc90a1a2231432ef4"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.entryKey_injective' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.GramSlot.original_entries' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

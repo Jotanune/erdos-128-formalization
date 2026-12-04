@@ -1,0 +1,15 @@
+{
+  "module": "Main_ColoredPhysicalBridge",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.840300199983176,
+  "source": "3de4dc22ee8f8e3a4271f154bbde68f0e31c415bb5793f69784ca9ce03d99ab5",
+  "olean": "64f72f26ae6358790dcabcaf2030a49ee05d6bd64cb4cc4652a50daff28b9def",
+  "local_import_sha256": {
+    "Main_ColoredPrimaryCollection": "125df14fb618e6ea30dd6a28fa97270a57110ac7c9440b3f52cb77a9f5d4c366",
+    "Main_ColoredMarkedLedger": "30940720be05cdbf984358fa6da9c6ba919156a8266b47ef9c8a48965e918986",
+    "Main_ColoredObservationCost": "73b83be3c05c4c75e0acd25c1110dd44043adf3a44b2b993ef9f30ca7bab0e22"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.excludes_checked' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

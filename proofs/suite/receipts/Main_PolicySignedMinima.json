@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicySignedMinima",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.493575100030284,
+  "source": "57d66d4bc386db3292e4c457fb0c98d706c81e399e97220596103caada068676",
+  "olean": "71ad610fbb0cad629fdd7dfa70f6adc34d49a1251987627700d7cae31c294a0a",
+  "output": "'SparseHalfSuite.ReplayBounds.single_corrected_minimum' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ReplayBounds.single_raw_minimum' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ReplayBounds.double_corrected_minimum' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ReplayBounds.double_raw_minimum' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

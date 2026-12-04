@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "fa00ce9cd424ee3656d8e4ad4aae475ecce860f2527cb70072e9089ddc26690a",
+  "olean": "4cf304577f034bc3ca1aa5aee29a55ab018ae37a834241bf1ddd0211689b8e6b",
+  "threads": 1,
+  "seconds": 2.152549544000067,
+  "output": "'SparseHalfSuite.FormalMedian.independent_form' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FormalMedian.variance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FormalMedian.exact_direction' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

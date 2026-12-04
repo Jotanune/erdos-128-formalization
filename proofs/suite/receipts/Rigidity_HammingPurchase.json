@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_HammingPurchase",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.781681700027548,
+  "source": "05183ca74cb7440601bb942292ccc4e226500061e7b9d68e35dc4f9e23dde03d",
+  "olean": "978cf6677018cf855b33f5323380fb1f55c82f27ddacbf5f6411eff1c79e1c25",
+  "output": "'SparseHalfSuite.CubePurchase.cube_metric' depends on axioms: [propext]\n'SparseHalfSuite.CubePurchase.layer_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubePurchase.buy_layer' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

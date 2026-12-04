@@ -1,0 +1,30 @@
+{
+  "event_ref": "journal:handoff:6fd0cfff36f969234b75c6dccc9af60be3cd7edb6c31b4be49f3af8f74c527fc",
+  "type": "handoff",
+  "schema_version": 1,
+  "role": "auditor",
+  "agent_id": "/root/auditor_b7",
+  "brief_sha256": "20b4f72fc9dc4e02d423e0019d042a263589d19e03853634d4e1c384501a9b70",
+  "input_ref": "journal:campaign:b07-interior-same-cut-right-mass:1:open:preflight",
+  "output_ref": "journal:discovery:externally-conditioned:b07-tighter-uniform-interior-right-mass",
+  "commands_run": [
+    [
+      "nexus",
+      "obligation",
+      "tree",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound"
+    ],
+    [
+      "nexus",
+      "record-discovery",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound",
+      "D:\\Proyectos\\Mates\\Erdos128\\nexus_bound\\cycles\\b07\\discovery_auditor.json"
+    ]
+  ],
+  "wall_ms": 614020,
+  "evaluations": 0,
+  "obligation_key": "caa171c176c265f1d8d0c2cd5da0ba485d12bb717f79fc4bd0ab815fd7b9dc00",
+  "outcome": "approved",
+  "previous_handoff": "journal:handoff:e0c9791b67ca1d7f2f8f6435aa99d025177cd047b87a08cfe32db3a6592ba75e",
+  "reported_wall_ms": 1070
+}

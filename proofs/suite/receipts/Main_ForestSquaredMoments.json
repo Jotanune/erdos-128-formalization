@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestSquaredMoments",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.756874599959701,
+  "source": "7b82e51963ee0206c32a6e3ef97121f0916d8cd2d6bba4755fc39433d0a93860",
+  "olean": "149103d01d88c145d51cdcd35da76c9ebfb6900687f515e88c14da5985650fa7",
+  "output": "'SparseHalfSuite.Cuts.square_of_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.squared_purchase_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

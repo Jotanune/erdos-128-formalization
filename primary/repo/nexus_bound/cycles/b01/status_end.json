@@ -1,0 +1,142 @@
+{
+  "obligations": {
+    "nodes": 3,
+    "closed": 0,
+    "closure_percent": "0",
+    "open_frontier": [
+      "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "af02f958d53722adc46b0366bbf12ab6ad4238d54116aa71087601036558dd76"
+    ]
+  },
+  "root_progress": {
+    "root_connected_nodes": [
+      "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "af02f958d53722adc46b0366bbf12ab6ad4238d54116aa71087601036558dd76",
+      "f1708f024cba01047e7a037a2959721c42158e6a794c300c6b5bfc924f36424a"
+    ],
+    "root_connected_closed_count": 0,
+    "root_closure_percent": "0",
+    "orphan_closed_count": 0,
+    "orphan_closed_nodes": [],
+    "licensed_root_reductions": 1,
+    "root_stagnation_cycles": 1
+  },
+  "root_impact_policy": "strict-root",
+  "max_orphan_closed": 1,
+  "focus": {
+    "type": "focus",
+    "schema_version": 1,
+    "operation": "set",
+    "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+    "track": "bcl-minimum-cut-upper-root-joint-moments",
+    "depth_budget": 5,
+    "hypothesis": "Acoplar las compras y el coste del mismo corte en torno a x=411/1000, zeta=1/2, i=2/47 y L=237/500 elimina la raíz superior al bajar el umbral por debajo de 49/2000; las otras regiones conservan sus guardas racionales.",
+    "stop_if": "Primera bajada universal racional con cobertura completa auditada y unión Lean; en cinco turnos sin tal cierre pasar a la siguiente palanca sobre la raíz superior.",
+    "active": true,
+    "status": "active",
+    "cycles_consumed": 1,
+    "last_technical_progress": {
+      "event_ref": "journal:discovery:restricted-family:b01-residual-discount-degree-chord",
+      "type": "discovery",
+      "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413"
+    },
+    "event_ref": "journal:focus:0ef78e143ef0e54ceffae908e9e78979b070343a6061e7b69033795c34878f32"
+  },
+  "economics": {
+    "closed_obligations": 0,
+    "handoff_turns": 3,
+    "campaign_attempts": 1,
+    "precomputation_vetoes": 0,
+    "measured_evaluations": 0,
+    "unmetered_zoo_runs": 0,
+    "evaluations_per_closed_obligation": null,
+    "agent_turns_per_closed_obligation": null,
+    "precomputation_veto_rate": "0"
+  },
+  "handoffs": [
+    {
+      "event_ref": "journal:handoff:44f93b0114672a12ad544e3330f701476112ee3bafaf8e333973eed8dcc2ccde",
+      "role": "strategist",
+      "agent_id": "/root/strategist_b1",
+      "outcome": "proposed",
+      "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "output_ref": "journal:campaign:b01-joint-degree-budget:1:open:preflight",
+      "wall_ms": 348817,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:8a4a5effe61a52348fab30d518a7e83118e746c98713defb2584e82136acb716",
+      "role": "adversary",
+      "agent_id": "/root/adversary_b1",
+      "outcome": "survived",
+      "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "output_ref": "journal:campaign:b01-joint-degree-budget:1:open:preflight",
+      "wall_ms": 179805,
+      "evaluations": 0
+    },
+    {
+      "event_ref": "journal:handoff:ba2b1fcdd6ca461040e8f37dbc90ce5a487540e3ea3cd43734aa80594c321a54",
+      "role": "auditor",
+      "agent_id": "/root/auditor_b1",
+      "outcome": "approved",
+      "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413",
+      "output_ref": "journal:discovery:restricted-family:b01-residual-discount-degree-chord",
+      "wall_ms": 282275,
+      "evaluations": 0
+    }
+  ],
+  "domain": "erdos128-bound",
+  "journal_events": 16,
+  "zoo_digest": "189e157f175ed45b995c6cacfd98bc4b8216d302a923c0cf0b15f6dfd16f7726",
+  "archival": false,
+  "nogo_policy": "block-documented",
+  "diagnoses": [],
+  "closed_branches": [],
+  "active_tier_s": [
+    {
+      "branch": "b01-joint-degree-budget",
+      "campaign": {
+        "branch": "b01-joint-degree-budget",
+        "paradigm": "bcl-joint-degree-budget",
+        "scope": "universal",
+        "purpose": "reduction",
+        "version": 1,
+        "claim": "For the same cut and every reference b, G_b >= max(0, r*m_b+2*m), and E_pi G_b equals E_nu[W*(r-d)_+ + (1-W)*(d-r)_+].",
+        "parent": null,
+        "bridge": "A necessary condition for every putative excess on the upper root. Its incorporation in a continuous consumer and whole-root coverage remain open.",
+        "objects": [],
+        "fixed_base": false,
+        "new_leaves": 0,
+        "radius_only": false,
+        "phase": "open",
+        "repair_of": null,
+        "repair_note": "",
+        "pivot_from": null,
+        "domain": "erdos128-bound",
+        "family": "bcl-minimum-cut-upper-root-joint-moments",
+        "hypotheses": [
+          "finite-simple-triangle-free-graph",
+          "normalized-nonnegative-capacities",
+          "same-optimal-cut"
+        ],
+        "reopen_evidence": {},
+        "parameters": {
+          "edge_count": "unordered-once",
+          "proof": "b01-linear-incidence",
+          "source": "cycles/b01/strategy.md"
+        },
+        "addresses": {},
+        "semantic": null,
+        "obligation_key": "57bbac5ecdd95e6ff4cfb426480f30ab457d75ca9b0fb00b931a7047dc1e6413"
+      },
+      "decision": {
+        "allowed": true,
+        "reason": "Constructive triage does not apply.",
+        "tier": 3,
+        "autopsy": [],
+        "code": "deduction_verified"
+      }
+    }
+  ],
+  "discriminators": []
+}

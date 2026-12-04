@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_CyclotomicField",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.613849699962884,
+  "source": "eba0dacc046c89ea54d9b7b5871255e8b45bfdeea25ebef821a7b5595ade66e1",
+  "olean": "3533843db5f17d081e4b3cd5fc120a4d5d10015b5dacb9977fb501ca1846428a",
+  "output": "'SparseHalfSuite.Dyadic.generator_mem' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Dyadic.contains_generator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Dyadic.transport_den' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Dyadic.transport_equal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Dyadic.transport_value' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Dyadic.maps_generator' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

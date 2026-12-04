@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_VegaUniform",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.262659400003031,
+  "source": "6d3c0b166f28a5cfbb0d934a4e8c0c8a98c01232afac5ba1debe887898bf0894",
+  "olean": "ee1756056c4cfd875b6c920ea8694e3bea44b62abbc9ecf3e0f9ad7148738fcb",
+  "output": "'SparseHalfSuite.Graphon.Vega.outer_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Vega.regularized_vega_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

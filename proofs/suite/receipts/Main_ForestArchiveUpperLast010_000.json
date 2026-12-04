@@ -1,0 +1,27 @@
+{
+  "module": "Main_ForestArchiveUpperLast010_000",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 7.023609400028363,
+  "source": "7b51d228052e231d979a071b351fbb42ea8dad66729a151420a4fa78274a052a",
+  "olean": "ae9dab2405c334df5f7e199eb83229044201fad6aca264c50580dc6d06d08440",
+  "local_import_sha256": {
+    "Main_ForestArchiveSelected": "6beb95a2053abd99e65d839e13ecd72ac244d00d26daae5179ac0b6ced5da540",
+    "Main_ForestArchiveAddresses": "5fd07d6de940697e3e86d6400b8becd9b8a53c7187bff96503daa2cbb0d00c0c",
+    "Main_ForestArchiveFamilyTail": "d7f06c2c8e9e3cf990ed500df104984090b58a3861f5e1227a32e1aec337440f",
+    "Main_ForestArchiveInstance": "25236c6815e10d51f33c620eb4a6844d71a5cc62ab077311a6e3bf1268746ce3",
+    "Main_ForestArchiveVectorBook": "fb86b82b6c96f366405412f3c607c4d2a4356fa31aced56dfd1beb71c9f4a71a",
+    "Main_ForestVectorLast0_000_024": "1608f3d8b03d3f81f610110d3b39a84168c612737f8034975e2ce756011bf2d8",
+    "Main_ForestVectorLast0_024_024": "fa153fa764a72aca1cc04b17bd365f2311540f4b59e84f5ae9e2006dec83e145",
+    "Main_ForestVectorLast0_048_024": "c16b3b68e38d9d5fa3ce7bd08d1ca65b2fe0fa3731c4468643affe45a3c9ccdc",
+    "Main_ForestVectorLast0_072_024": "07a3ea77d868607c3a22e674eb6f56982bdf54e95224ac283a8c20d37013d2e2",
+    "Main_ForestVectorLast0_096_024": "e18cf87afa7fe7d92e0381985c42ab302f00475ae1531b088420d53e7835f61b",
+    "Main_ForestVectorLast0_120_024": "b76c8a761084f264a0c947d7d010831b5ac85d5dbbd6c09170733ce1413bbb35",
+    "Main_ForestVectorLast0_144_024": "85adfbe8b17858e00e822d672bfcd3190fc2c20db6087f7edacef06b2b2776b4",
+    "Main_ForestVectorLast0_168_024": "c0a0c89a26a7ae0a9ae43e467dad99879eca5246015ec21d5f4793a59e15f69f",
+    "Main_ForestVectorLast0_192_024": "9b30af069270d8f2676a628b3e97b4b44a51b67689f48b4c385ddf447e6cfeb5",
+    "Main_ForestVectorLast0_216_024": "83fa3537579cdb9510766a854ea07797611fa249b30b3a701ac741f1ff18a333"
+  },
+  "output": "'SparseHalfSuite.Cuts.Archive.Historical.UpperLast010_000.accepted' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.Cuts.Archive.Historical.UpperLast010_000.physical' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

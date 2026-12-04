@@ -1,0 +1,13 @@
+{
+  "module": "Main_RepairedOrientation",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.924717199988663,
+  "source": "67bb3b5230b383ac4e14fc667a465864294193ebc74bdd3b37d458b7869d466b",
+  "olean": "7546cbf88878b712e7f30bc8edd524f6ea669e456ef1915a06b774d8e267cfd7",
+  "local_import_sha256": {
+    "Main_RepairedScale": "17d8640d36cba9a543cba95d8cbe8dc4a22c9abe379a021ea39bde9ae0a72bbc"
+  },
+  "output": "'SparseHalfSuite.ReplayBounds.clip_switch' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.charge_switch' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

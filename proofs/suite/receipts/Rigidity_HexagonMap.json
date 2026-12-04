@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_HexagonMap",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.40657510003075,
+  "source": "86cd77ed3eeee6c2ac45b07fb9614e1688ad2e67ad6ddf33b565be9933ebcb16",
+  "olean": "c39008880e4b1dde89dd51aed7daf3378d901007ea77558d290b77a9fda3e00a",
+  "output": "'SparseHalfSuite.Graphon.Hexagon.classes_of_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.hubs_real' depends on axioms: [propext, Quot.sound]\n"
+}

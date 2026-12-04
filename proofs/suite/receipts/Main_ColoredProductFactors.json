@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredProductFactors",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 28.869402199983597,
+  "source": "26ed9dc266917b18bb318dcc39119ae8fdc08658695c3edbf6187ab7ada7f735",
+  "olean": "4a7531464d1b21564580e1a75bb52125ee059d8baf595a429ec179817e9d4502",
+  "local_import_sha256": {
+    "Main_ColoredProductBounds": "8057911b53f8fceea577f0b96faeca2931029f49b423d041450ecee67667cfd9",
+    "Main_ColoredGeoProducts": "b7be86eb537f96f6d91b573e373ff95f287b3ae8e17b7e2637b233e71a30a642"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.product_factors' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.interval_product_prices' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,119 @@
+{
+  "event_ref": "journal:proof:certify:bbda7dbf5b61f872b49f50056b9e0ae8a05e07294faa596436b33546bc8ce76a",
+  "schema_version": 1,
+  "type": "obligation_certification",
+  "obligation_key": "3c1330ace3eb0c90dc7581b671763f3c246e42d152b536896f48d2bb365fe454",
+  "verifier": "b05-rational-high-cut-exterior",
+  "certificate": {
+    "kind": "b05-audited-rational-full-high-cut-exterior",
+    "scope": "i(G,w) > 411/10000 and some minimum cut has smaller-side mass x <= 3/8 or x >= 23/50",
+    "conclusion": "beta(G,w) < 489/20000",
+    "audit_handoff": "journal:handoff:11b357eb23e5df7091a82a9c2347a0444e02fd018494aa1263853c71d97e5c55",
+    "audit_discovery_provenance": "journal:discovery:externally-conditioned:b05-shifted-pure-moment-lower-root",
+    "lab_artifacts": {
+      "cycles/b05/audit.md": "d4d3bed3702a3c66e7ed8695bcfe3529320c02928b9eeabef13dfd3ae631874a",
+      "cycles/b05/audit_certificate.py": "aac8dccc53f6cb2a687c04f2d59dbe690f1526be6aec4d77efcd5a2120d29758",
+      "cycles/b05/checks_auditor.json": "fa9a64a5fc4db240a75cc25289c04106f6c8fbf3772e33ff916ef8e54c1beddb",
+      "cycles/b05/handoff_auditor.json": "bb2b82b1f0e44d066050d783fd020af0f99a8b3effa60b7005b0f6800a38286f",
+      "cycles/b05/discovery_receipt_auditor.json": "d3a5859969afa29b9be76bb9a2cf3938fef770a074e4fe071f3c74fd417044e5"
+    },
+    "external": [
+      "Balogh–Clemen–Lidický, Max Cuts in Triangle-free Graphs, arXiv:2103.14179v1, Theorem 1.2(a,b)"
+    ]
+  },
+  "verified": true,
+  "verification": {
+    "verified": true,
+    "code": "b05-audited-rational-full-high-cut-exterior",
+    "scope": "i(G,w) > 411/10000 and some minimum cut has smaller-side mass x <= 3/8 or x >= 23/50",
+    "conclusion": "beta(G,w) < 489/20000",
+    "audit_handoff": "journal:handoff:11b357eb23e5df7091a82a9c2347a0444e02fd018494aa1263853c71d97e5c55",
+    "lab_artifacts": {
+      "cycles/b05/audit.md": "d4d3bed3702a3c66e7ed8695bcfe3529320c02928b9eeabef13dfd3ae631874a",
+      "cycles/b05/audit_certificate.py": "aac8dccc53f6cb2a687c04f2d59dbe690f1526be6aec4d77efcd5a2120d29758",
+      "cycles/b05/checks_auditor.json": "fa9a64a5fc4db240a75cc25289c04106f6c8fbf3772e33ff916ef8e54c1beddb",
+      "cycles/b05/handoff_auditor.json": "bb2b82b1f0e44d066050d783fd020af0f99a8b3effa60b7005b0f6800a38286f",
+      "cycles/b05/discovery_receipt_auditor.json": "d3a5859969afa29b9be76bb9a2cf3938fef770a074e4fe071f3c74fd417044e5"
+    },
+    "external": [
+      "Balogh–Clemen–Lidický, Max Cuts in Triangle-free Graphs, arXiv:2103.14179v1, Theorem 1.2(a,b)"
+    ],
+    "arithmetic": {
+      "target": "489/20000",
+      "root_events": 377,
+      "closed_lower_root_leaves": 189,
+      "replayed_lower_root": {
+        "counts": {
+          "original:minimo_comun": 60,
+          "one_cost_split": 29,
+          "shifted_pure_degree": 14,
+          "original:mitad_raiz_por_grado": 42,
+          "original:mitad_del_corte": 7,
+          "direct": 4,
+          "original:varianza": 27,
+          "bounded_repair": 4,
+          "original:momento_puro": 1,
+          "original:energia_del_lado": 1
+        },
+        "open": {},
+        "repairs": {
+          "198118": [
+            [
+              1,
+              "original:varianza"
+            ],
+            [
+              1,
+              "one_cost_split"
+            ]
+          ],
+          "198121": [
+            [
+              1,
+              "original:varianza"
+            ],
+            [
+              1,
+              "direct"
+            ]
+          ],
+          "198127": [
+            [
+              1,
+              "original:varianza"
+            ],
+            [
+              1,
+              "direct"
+            ]
+          ],
+          "198139": [
+            [
+              1,
+              "original:varianza"
+            ],
+            [
+              1,
+              "original:varianza"
+            ]
+          ]
+        },
+        "independence_cap": "919/2500"
+      },
+      "exterior_margins": [
+        "483/940000",
+        "356991/293750000",
+        "13047/125000",
+        "2989/2500"
+      ]
+    }
+  },
+  "closure": {
+    "closed": 2,
+    "percent": "200/7",
+    "open_frontier": [
+      "af02f958d53722adc46b0366bbf12ab6ad4238d54116aa71087601036558dd76",
+      "caa171c176c265f1d8d0c2cd5da0ba485d12bb717f79fc4bd0ab815fd7b9dc00"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredCoverWitness",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 2.5637334000202827,
+  "source": "bcf8836a5e715ae3571bbe434013e6850c4d0267d120f7ccf6f563026e6e2e87",
+  "olean": "f610822ea37a57036dc7ffe5435f9763c82f28e148548b6cedfbc29a1ded1625",
+  "local_import_sha256": {
+    "Main_ColoredMaskCode": "63a0ff621f47f1b9158b5415bf778408e2989b9b1a00c50788c31deb0ebafda0"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.MaskCode.bounded_iff' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.MaskCode.Atlas.first' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.MaskCode.Atlas.second' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.MaskCode.Atlas.third' depends on axioms: [propext, Quot.sound]\n"
+}

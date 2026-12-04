@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredSecondaryCuts",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.996667300001718,
+  "source": "5c9c2e782f29c8b1e5fa76b4edd35c0832336b5d4dcd053985c4750967350c16",
+  "olean": "0bdc841d0e8f74a4762c76000ae91bbafa2d5f7f13f9c6fed59795ed18dea98f",
+  "output": "'SparseHalfSuite.ColoredCuts.lifted_cut_payoff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.auxiliary_cut_changes' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

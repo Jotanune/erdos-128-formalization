@@ -1,0 +1,14 @@
+{
+  "module": "Main_ForestDirectCorShelves",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.492813399992883,
+  "source": "d87d5dd436a83ad66f5087614cc344dc6b9fc705f45c95e8cf5e0b13b22bf850",
+  "olean": "eed5311751251746ce0904374392f951cd42e465855c8ffe8ec3a6bd27aeb507",
+  "local_import_sha256": {
+    "Main_ForestDirectCorPricedBook": "c8b10cbb369dd64b84ff90c01e3eea55f629c71436bab1926cf35243cfc66089",
+    "Main_ForestArchiveRegistry": "f231b3a900a3f096c3c92f4e320b52bcb0e4ba17bd4938cec8bbe32b9ce71010"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.Correlated.shelf_layout_law' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

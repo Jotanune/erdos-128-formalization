@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyProgramBranch",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.098153099999763,
+  "source": "e0308ba593ba42a289e1aca4ec6e703bf14810e8506bd1e2438160da53a90d72",
+  "olean": "4a06ef4344b897e60cd849402d708b9233b72f24cc19fbd7b1d6ed97181ff0f7",
+  "output": "'SparseHalfSuite.ReplayBounds.direction_branches' depends on axioms: [propext]\n'SparseHalfSuite.ReplayBounds.checked_guard' depends on axioms: [propext]\n'SparseHalfSuite.ReplayBounds.pass_and_output' depends on axioms: [propext, Quot.sound]\n"
+}

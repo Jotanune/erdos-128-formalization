@@ -1,0 +1,13 @@
+{
+  "module": "Main_DensityUniformPartner",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.758732499962207,
+  "source": "213ece4872f4188177c1cc99342ad710c3905fad3069e2b7443b61d7f609b667",
+  "olean": "69a99ec8933281c90a22379eed106f3b72b4268fe85a9a23254e386a1e00635f",
+  "local_import_sha256": {
+    "Main_DensityMatching": "14f6a0104ed328336309f709066177ea8440449bda2db7c27c60c8ea9706c419"
+  },
+  "output": "'SparseHalfSuite.CubicLaw.uniform_partner_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubicLaw.merge_cost_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,13 @@
+{
+  "module": "Main_ControlExtremaBatchProof008",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.915028999967035,
+  "source": "e06acc29e2c76a4a9956a3bee628d01d86a9e2007272cf8f0b881d3c54e0ce96",
+  "olean": "c1d9b9beb0c75fe03f0d77db4b214c26ac47bbdf1e0393c155b5d068a5611ce8",
+  "local_import_sha256": {
+    "Main_ControlExtremaBatchSelect": "5f394dfa633507c509b670b1f4f6840104a8283ae3e41cbbe21d3e7869d44acf"
+  },
+  "output": "'SparseHalfSuite.ControlExtrema.Controls8.checked' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

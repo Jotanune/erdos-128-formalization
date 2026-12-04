@@ -1,0 +1,633 @@
+{
+  "catalogue_keys": [
+    "F07",
+    "F08",
+    "F09"
+  ],
+  "primary": {
+    "path": "digests/minimum-degree-one-third-r11.md",
+    "pack": "lote-0036.zip",
+    "sha256": "1240d538e7e5afafd8c3f2bdbb1d80f69dca8d62dbc30ea4dd5f79f4ea657ad2",
+    "bytes": "5215"
+  },
+  "graph_theorem": "Every finite triangle-free graph with minimum degree strictly greater than n/3 has a floor(n/2)-vertex set with at most n^2/50 edges.",
+  "weighted_hypothesis": "Every row of the FIXED Vega variant, including zero-capacity sites, has degree at least 1/3. Rows deleted by the definition of the variant are absent.",
+  "sources": [
+    {
+      "case": "d=2, eleven sites",
+      "proof": {
+        "path": "weighted_r2_grotzsch_all_degree_third_r5.md",
+        "pack": "lote-0081.zip",
+        "sha256": "fe79528f21e6f122a14ef6f9dbce4f454166c7022f8dead9c88b582859b1a4ce",
+        "bytes": "8470"
+      },
+      "receipt": {
+        "path": "weighted_r2_branch_cone_checker_r5_result.json",
+        "pack": "lote-0081.zip",
+        "sha256": "e0888e528ad044c4882d9ee1b2db74861f17aa42314b1ea77cbb9f24ed787f92",
+        "bytes": "4648"
+      },
+      "historical_scope": "Each accepted identity proves its closed branch cell. The elementary degree-slack identities reduce coverage to11100,11110,11111. With those accepted, all weighted Grotzsch graphs with every type degree>=1/3 are covered. No universal sparse-half claim.",
+      "quadratic_identities": [
+        {
+          "sector": "11100",
+          "active": 65,
+          "coefficients": 66,
+          "input": {
+            "path": "grotzsch_branch_cone_r5_11100_input.json",
+            "pack": "lote-0038.zip",
+            "sha256": "d83b8c65e13cafabd83cc1f6e2d7c72aa154cafbc4f42e1e0e1ed5b333a679f6",
+            "bytes": "54829"
+          },
+          "witness": {
+            "path": "grotzsch_branch_cone_r5_11100_result.json",
+            "pack": "lote-0038.zip",
+            "sha256": "86aa9734b33e92015387cbf7dbbececbec46eb554f15b3897771a301b406c410",
+            "bytes": "3084"
+          }
+        },
+        {
+          "sector": "11110",
+          "active": 66,
+          "coefficients": 66,
+          "input": {
+            "path": "grotzsch_branch_cone_r5_11110_input.json",
+            "pack": "lote-0038.zip",
+            "sha256": "a029707a3681ad00f047f30fa70437563bb370b11adba2ecce61ecba0423ec9d",
+            "bytes": "55441"
+          },
+          "witness": {
+            "path": "grotzsch_branch_cone_r5_11110_result.json",
+            "pack": "lote-0038.zip",
+            "sha256": "bc839254e4337be44f6712acfbba4fafaf78477824b58b817c90ab2ad28fec7c",
+            "bytes": "3131"
+          }
+        },
+        {
+          "sector": "11111",
+          "active": 64,
+          "coefficients": 66,
+          "input": {
+            "path": "grotzsch_branch_cone_r5_11111_input.json",
+            "pack": "lote-0038.zip",
+            "sha256": "9664361080918f2506be036511fb06629e3c619354ef38803cbd4236ad794343",
+            "bytes": "56047"
+          },
+          "witness": {
+            "path": "grotzsch_branch_cone_r5_11111_result.json",
+            "pack": "lote-0038.zip",
+            "sha256": "254cf79545ec5528e954d36ae5da6190e338aa12b4e5709cbc232b0bceabc82a",
+            "bytes": "3120"
+          }
+        }
+      ],
+      "scalar_coefficients": 198
+    },
+    {
+      "case": "d=2, twelve sites",
+      "proof": {
+        "path": "weighted_r2_vega12_all_degree_third_r7.md",
+        "pack": "lote-0091.zip",
+        "sha256": "f6f9d70a4591871ed19541d16440252396a841807c8f399b7544638688442d3d",
+        "bytes": "9966"
+      },
+      "receipt": {
+        "path": "weighted_r2_vega12_all_degree_third_checker_r7_result.json",
+        "pack": "lote-0091.zip",
+        "sha256": "3911f0fde999937f377869a87e34afd67e9435222bb353b123e03bf182ac5bd2",
+        "bytes": "14663"
+      },
+      "historical_scope": "All weights of the two Vega12 variants with all twelve type degrees >=1/3 and weighted independence number <=2/5. A published large-independent-set theorem is needed to remove the latter condition.",
+      "quadratic_identities": [
+        {
+          "sector": "1_3_00110",
+          "active": 79,
+          "coefficients": 78,
+          "input": {
+            "path": "weighted_r2_vega12_clamp_cone_r7_1_3_00110_input.json",
+            "pack": "lote-0091.zip",
+            "sha256": "0d97acc5d6d146bf7c08520221a882c7144debdae7dff37696baf5657f782eaa",
+            "bytes": "352655"
+          },
+          "witness": {
+            "path": "weighted_r2_vega12_clamp_cone_r7_1_3_00110_recovered_result.json",
+            "pack": "lote-0091.zip",
+            "sha256": "5898e96a29aba39a201ad29636b6fb2c59384d51d24e49f170003936225dd1d1",
+            "bytes": "15265"
+          }
+        },
+        {
+          "sector": "1_3_00111",
+          "active": 64,
+          "coefficients": 78,
+          "input": {
+            "path": "weighted_r2_vega12_degree_third_r7_1_3_00111_input.json",
+            "pack": "lote-0091.zip",
+            "sha256": "07060494cadb7485dd33c61f0fd6115103fb3995e7069f925d6440e3828ddb1b",
+            "bytes": "126053"
+          },
+          "witness": {
+            "path": "weighted_r2_vega12_degree_third_r7_1_3_00111_result.json",
+            "pack": "lote-0091.zip",
+            "sha256": "e164b478e55bb83b3ca26140913b201ff986101f2de7ebc6b6cd52685454bd77",
+            "bytes": "5262"
+          }
+        },
+        {
+          "sector": "1_3_01100_other",
+          "active": 76,
+          "coefficients": 78,
+          "input": {
+            "path": "weighted_r2_vega12_degree_third_r7_1_3_01100_other_input.json",
+            "pack": "lote-0091.zip",
+            "sha256": "a1ed7c46965fb43f8c900546806c2b84e2c97e88c8d936776568c8050e5d75e9",
+            "bytes": "125735"
+          },
+          "witness": {
+            "path": "weighted_r2_vega12_degree_third_r7_1_3_01100_other_result.json",
+            "pack": "lote-0091.zip",
+            "sha256": "8da585e673134123039b3a1fd8ad0f800e21cf1e9c7756191d0202a0cae4e188",
+            "bytes": "5517"
+          }
+        },
+        {
+          "sector": "1_3_01101",
+          "active": 78,
+          "coefficients": 78,
+          "input": {
+            "path": "weighted_r2_vega12_degree_third_r7_1_3_01101_input.json",
+            "pack": "lote-0091.zip",
+            "sha256": "04b8211fe611cc8b8fb1b7815504d2a69f841bcd98066ab1d2761c0039b57d63",
+            "bytes": "125806"
+          },
+          "witness": {
+            "path": "weighted_r2_vega12_degree_third_r7_1_3_01101_result.json",
+            "pack": "lote-0091.zip",
+            "sha256": "9b7fc5b7bc9b5d3950138fa26ad50108cf9831bfdf9ae5c1dd66bbeb16d403d4",
+            "bytes": "5406"
+          }
+        },
+        {
+          "sector": "1_3_01110",
+          "active": 78,
+          "coefficients": 78,
+          "input": {
+            "path": "weighted_r2_vega12_degree_third_r7_1_3_01110_input.json",
+            "pack": "lote-0091.zip",
+            "sha256": "e3cacf321e0dbfa8d620fbb23c6b397b89cd4cbc469e0cb000f5d9cbf3960749",
+            "bytes": "125641"
+          },
+          "witness": {
+            "path": "weighted_r2_vega12_degree_third_r7_1_3_01110_result.json",
+            "pack": "lote-0091.zip",
+            "sha256": "dd854be238c7ca775ae977f805c8afa85be630efaa95c624ca4cf2a533a903c2",
+            "bytes": "5467"
+          }
+        },
+        {
+          "sector": "1_3_01111",
+          "active": 74,
+          "coefficients": 78,
+          "input": {
+            "path": "weighted_r2_vega12_degree_third_r7_1_3_01111_input.json",
+            "pack": "lote-0091.zip",
+            "sha256": "cd3d86f0e852b09bcbc06b506d95bf051954103fc525b7263afde72ffce2f5eb",
+            "bytes": "126554"
+          },
+          "witness": {
+            "path": "weighted_r2_vega12_degree_third_r7_1_3_01111_result.json",
+            "pack": "lote-0091.zip",
+            "sha256": "0f6b49370e244819bdecd2627283cbac485e71a4aa878ace16f91402e4e855fa",
+            "bytes": "5381"
+          }
+        },
+        {
+          "sector": "1_3_10110",
+          "active": 79,
+          "coefficients": 78,
+          "input": {
+            "path": "weighted_r2_vega12_degree_third_r7_1_3_10110_input.json",
+            "pack": "lote-0091.zip",
+            "sha256": "1db1a1a53e5f1fe6bd31ff550ef4475557e4cd4be8d637bd0f56f0a93b76d90b",
+            "bytes": "125920"
+          },
+          "witness": {
+            "path": "weighted_r2_vega12_degree_third_r7_1_3_10110_result.json",
+            "pack": "lote-0091.zip",
+            "sha256": "7ea752b20dd1b6574836e9d6c8d11c525c43eaaa84f2f2bf72fb930239fc8942",
+            "bytes": "5548"
+          }
+        },
+        {
+          "sector": "1_3_10111",
+          "active": 77,
+          "coefficients": 78,
+          "input": {
+            "path": "weighted_r2_vega12_degree_third_r7_1_3_10111_input.json",
+            "pack": "lote-0091.zip",
+            "sha256": "093865a088d2b03f65c90ccd0c05207e11bdd2ba27208ce3cced9fd0f47a38fe",
+            "bytes": "126807"
+          },
+          "witness": {
+            "path": "weighted_r2_vega12_degree_third_r7_1_3_10111_result.json",
+            "pack": "lote-0091.zip",
+            "sha256": "5050d218e81ae51e23204898092225592c0413fb81a1d2909ca79588f15198a9",
+            "bytes": "5424"
+          }
+        },
+        {
+          "sector": "1_3_11000",
+          "active": 78,
+          "coefficients": 78,
+          "input": {
+            "path": "weighted_r2_vega12_clamp_cone_r7_1_3_11000_input.json",
+            "pack": "lote-0091.zip",
+            "sha256": "d64d1980bc88bca457ab8564e7bdb3b2ace6104745393f422da19d9fd8127982",
+            "bytes": "352643"
+          },
+          "witness": {
+            "path": "weighted_r2_vega12_clamp_cone_r7_1_3_11000_recovered_result.json",
+            "pack": "lote-0091.zip",
+            "sha256": "355f2e8ffa087aaa1346e98f41e8d21b8e805d3afd75dec7541721a1e4418ad5",
+            "bytes": "15127"
+          }
+        },
+        {
+          "sector": "1_3_11001",
+          "active": 72,
+          "coefficients": 78,
+          "input": {
+            "path": "weighted_r2_vega12_degree_third_r7_1_3_11001_input.json",
+            "pack": "lote-0091.zip",
+            "sha256": "9cc5552490de550e32334502926e7ce6c0c4eb71fb2237da27a073b31fa37fa4",
+            "bytes": "126053"
+          },
+          "witness": {
+            "path": "weighted_r2_vega12_degree_third_r7_1_3_11001_result.json",
+            "pack": "lote-0091.zip",
+            "sha256": "ec8067d4c886e297d64769c50412fd74116241a96656043431b28503dff3a191",
+            "bytes": "5352"
+          }
+        },
+        {
+          "sector": "1_3_11010",
+          "active": 77,
+          "coefficients": 78,
+          "input": {
+            "path": "weighted_r2_vega12_degree_third_r7_1_3_11010_input.json",
+            "pack": "lote-0091.zip",
+            "sha256": "942154e7124f4f50c2b9fb11beaa3ee0af561f5010b7a6842d5b0862ae92516e",
+            "bytes": "125920"
+          },
+          "witness": {
+            "path": "weighted_r2_vega12_degree_third_r7_1_3_11010_result.json",
+            "pack": "lote-0091.zip",
+            "sha256": "0a423cbfade0c446663535261a6bb35f75f33e91cdf71721ad8ba187a516eaaf",
+            "bytes": "5427"
+          }
+        },
+        {
+          "sector": "1_3_11011",
+          "active": 76,
+          "coefficients": 78,
+          "input": {
+            "path": "weighted_r2_vega12_degree_third_r7_1_3_11011_input.json",
+            "pack": "lote-0091.zip",
+            "sha256": "1fc4b7c7cdf64a9592b260411424f53fd9c9a7cedeaeb5a09378acc16c47003c",
+            "bytes": "126807"
+          },
+          "witness": {
+            "path": "weighted_r2_vega12_degree_third_r7_1_3_11011_result.json",
+            "pack": "lote-0091.zip",
+            "sha256": "54b2279d5c49b70062aeaf55c423f56bd5355da4652e3c6428b5e666b762f4c1",
+            "bytes": "5402"
+          }
+        },
+        {
+          "sector": "1_3_11100",
+          "active": 75,
+          "coefficients": 78,
+          "input": {
+            "path": "weighted_r2_vega12_degree_third_r7_1_3_11100_input.json",
+            "pack": "lote-0091.zip",
+            "sha256": "d69bdeebeb4fb5aba5c7aead22a786793a2c64f028ffbf6bc3ee0f297bf0916a",
+            "bytes": "125641"
+          },
+          "witness": {
+            "path": "weighted_r2_vega12_degree_third_r7_1_3_11100_result.json",
+            "pack": "lote-0091.zip",
+            "sha256": "96ee04f217c59554fdfc215850ec57a7a5b836430396f0d2ddb1228af5839fb6",
+            "bytes": "5446"
+          }
+        },
+        {
+          "sector": "1_3_11101",
+          "active": 79,
+          "coefficients": 78,
+          "input": {
+            "path": "weighted_r2_vega12_degree_third_r7_1_3_11101_input.json",
+            "pack": "lote-0091.zip",
+            "sha256": "b7b79af81cab72f0cc609c8a6926977c85bcd78fd58c3a2b3ea135beef89b895",
+            "bytes": "126554"
+          },
+          "witness": {
+            "path": "weighted_r2_vega12_degree_third_r7_1_3_11101_result.json",
+            "pack": "lote-0091.zip",
+            "sha256": "d31c960bfc0a369b783ac14dbeb75fbf0f472f60e3e7f650a96551f4e65ab848",
+            "bytes": "5474"
+          }
+        },
+        {
+          "sector": "1_3_11110",
+          "active": 79,
+          "coefficients": 78,
+          "input": {
+            "path": "weighted_r2_vega12_clamp_cone_r7_1_3_11110_input.json",
+            "pack": "lote-0091.zip",
+            "sha256": "bf7cb879108f4ddaa545ccf51052c011b40bb7b6e1f02b0a9715fff4faf04937",
+            "bytes": "344172"
+          },
+          "witness": {
+            "path": "weighted_r2_vega12_clamp_cone_r7_1_3_11110_recovered_result.json",
+            "pack": "lote-0091.zip",
+            "sha256": "448e87efbff18ef95f23800e7f86f1fb8710e16595d3e00ead40f81ff65aa45e",
+            "bytes": "15142"
+          }
+        },
+        {
+          "sector": "1_3_11111",
+          "active": 77,
+          "coefficients": 78,
+          "input": {
+            "path": "weighted_r2_vega12_degree_third_r7_1_3_11111_input.json",
+            "pack": "lote-0091.zip",
+            "sha256": "f500ba70dbca17038010f2828a9d83289a254e59c6e92526bef566fb252195a5",
+            "bytes": "127308"
+          },
+          "witness": {
+            "path": "weighted_r2_vega12_degree_third_r7_1_3_11111_result.json",
+            "pack": "lote-0091.zip",
+            "sha256": "23b3ca4e593594b626654b22537e16e463e2902d956a4752b1c2c85bd30e4348",
+            "bytes": "5431"
+          }
+        }
+      ],
+      "scalar_coefficients": 1248
+    },
+    {
+      "case": "d=2, thirteen sites",
+      "proof": {
+        "path": "vega13_degree_third_r7.md",
+        "pack": "lote-0081.zip",
+        "sha256": "048081a249a4cde426bcc77d213c0e40f55fbcce4878b82b76bf46236b23c5b3",
+        "bytes": "5833"
+      },
+      "receipt": {
+        "path": "vega13_threshold_checker_r7_result.json",
+        "pack": "lote-0081.zip",
+        "sha256": "de3759d5127b15b2c4b188addccb0ceb887b702ed10413b23a0097836dd7c256",
+        "bytes": "8404"
+      },
+      "historical_scope": "Complete Vega13 Aw>=1/3 only if missing is empty, under Razborov for independence>=2/5. No universal graph claim.",
+      "quadratic_identities": [
+        {
+          "sector": "11100",
+          "active": 92,
+          "coefficients": 91,
+          "input": {
+            "path": "vega13_order_threshold_r7_1_3_11100_alpha2_5_input.json",
+            "pack": "lote-0081.zip",
+            "sha256": "7f4f5f8692ba76181b699da3f48ad277e33cf0822859d9b2a7f978cf5f5576de",
+            "bytes": "544373"
+          },
+          "witness": {
+            "path": "vega13_order_threshold_r7_1_3_11100_alpha2_5_recovered_result.json",
+            "pack": "lote-0081.zip",
+            "sha256": "f7c67c57f1fc5f01803b38c1faaa0a3108470bbc8f6624e0608d016c7920d559",
+            "bytes": "18562"
+          }
+        },
+        {
+          "sector": "11101",
+          "active": 87,
+          "coefficients": 91,
+          "input": {
+            "path": "vega13_order_threshold_r7_1_3_11101_input.json",
+            "pack": "lote-0081.zip",
+            "sha256": "4f05c3157c806733a207e4ff0808003f5c78963c204c51fad213434500ff9244",
+            "bytes": "197867"
+          },
+          "witness": {
+            "path": "vega13_order_threshold_r7_1_3_11101_cone_result.json",
+            "pack": "lote-0081.zip",
+            "sha256": "0c383452b522f8c205c385fc898bfffe1fe45afcf1387448d169e03b92792c6d",
+            "bytes": "7126"
+          }
+        },
+        {
+          "sector": "11111",
+          "active": 91,
+          "coefficients": 91,
+          "input": {
+            "path": "vega13_order_threshold_r7_1_3_11111_input.json",
+            "pack": "lote-0081.zip",
+            "sha256": "2ad1a4792bd3b9adb5112859ba5bae3af4367ec383f79184b57fb42be712eecc",
+            "bytes": "199045"
+          },
+          "witness": {
+            "path": "vega13_order_threshold_r7_1_3_11111_cone_result.json",
+            "pack": "lote-0081.zip",
+            "sha256": "86d475a7a6e3ce8f1efce546017a4c10e80898ce01bc90bbc72b8c0c5f0c4d9a",
+            "bytes": "7195"
+          }
+        },
+        {
+          "sector": "11000",
+          "active": 92,
+          "coefficients": 91,
+          "input": {
+            "path": "vega13_transport_r7_1_3_11000_alpha2_5_core_extended_input.json",
+            "pack": "lote-0081.zip",
+            "sha256": "801099a4dc6863c68a694741e15e79ce272c397c64e975e8c40dc34dc23ed92d",
+            "bytes": "781451"
+          },
+          "witness": {
+            "path": "vega13_transport_r7_1_3_11000_alpha2_5_core_extended_recovered_result.json",
+            "pack": "lote-0081.zip",
+            "sha256": "c81fe6f3d4507c79100fae25aff8c46d53537d46891f2eb4df55bc93c832ba99",
+            "bytes": "26471"
+          }
+        },
+        {
+          "sector": "11001",
+          "active": 91,
+          "coefficients": 91,
+          "input": {
+            "path": "vega13_order_threshold_r7_1_3_11001_input.json",
+            "pack": "lote-0081.zip",
+            "sha256": "4242b0cd570053282c11c1ca454de674ac122a7685db502b7b2ab28fc7157cba",
+            "bytes": "197219"
+          },
+          "witness": {
+            "path": "vega13_order_threshold_r7_1_3_11001_cone_result.json",
+            "pack": "lote-0081.zip",
+            "sha256": "2331bcd9cdcc2fc92d01f2b6f2b3722e88b635af7c596c60d8bc6e3fb46ea5ca",
+            "bytes": "7153"
+          }
+        },
+        {
+          "sector": "11010",
+          "active": 90,
+          "coefficients": 91,
+          "input": {
+            "path": "vega13_order_threshold_r7_1_3_11010_input.json",
+            "pack": "lote-0081.zip",
+            "sha256": "bf2920d78c6d38407b81c920661f60c999f32eaeb9d85a2e92f6c6363cc4de87",
+            "bytes": "197217"
+          },
+          "witness": {
+            "path": "vega13_order_threshold_r7_1_3_11010_cone_result.json",
+            "pack": "lote-0081.zip",
+            "sha256": "e9b6ffa33002aee9c93029baeddd003667dc09def02f6e8fee762c848707f1bf",
+            "bytes": "7121"
+          }
+        },
+        {
+          "sector": "11011",
+          "active": 92,
+          "coefficients": 91,
+          "input": {
+            "path": "vega13_order_threshold_r7_1_3_11011_input.json",
+            "pack": "lote-0081.zip",
+            "sha256": "92f7080085002bbfb7c4757e851e467ab9ab2038fbdee8bd1e68a88e841ca3b9",
+            "bytes": "198373"
+          },
+          "witness": {
+            "path": "vega13_order_threshold_r7_1_3_11011_cone_result.json",
+            "pack": "lote-0081.zip",
+            "sha256": "fb7ab6b577ad90a8eaaae31f16abe8dc0ac162b4c01a4dee9bfe87744760724f",
+            "bytes": "7232"
+          }
+        },
+        {
+          "sector": "10100",
+          "active": 92,
+          "coefficients": 91,
+          "input": {
+            "path": "vega13_order_threshold_r7_1_3_10100_input.json",
+            "pack": "lote-0081.zip",
+            "sha256": "4ae10c7c554801b51515752d76ee0ff4baf0df35a5c90f431432395433c3af1d",
+            "bytes": "196442"
+          },
+          "witness": {
+            "path": "vega13_order_threshold_r7_1_3_10100_cone_result.json",
+            "pack": "lote-0081.zip",
+            "sha256": "0d686b1278961b1cf7031388035542f86e9a7e9d2b08cd9269f88ed1f8bde79b",
+            "bytes": "7177"
+          }
+        },
+        {
+          "sector": "10101",
+          "active": 90,
+          "coefficients": 91,
+          "input": {
+            "path": "vega13_order_threshold_r7_1_3_10101_input.json",
+            "pack": "lote-0081.zip",
+            "sha256": "2be41dea91e6036b4235b8fb3bba993fe529bafa395b7217c98a4ee169df384a",
+            "bytes": "197588"
+          },
+          "witness": {
+            "path": "vega13_order_threshold_r7_1_3_10101_cone_result.json",
+            "pack": "lote-0081.zip",
+            "sha256": "31c7ef9659ec200cfce15105acd13ef8675f3c7325045bab6739d8d6cade1c0c",
+            "bytes": "7158"
+          }
+        },
+        {
+          "sector": "10111",
+          "active": 91,
+          "coefficients": 91,
+          "input": {
+            "path": "vega13_order_threshold_r7_1_3_10111_input.json",
+            "pack": "lote-0081.zip",
+            "sha256": "9482c66971157fb94260f4a8eacb5a3dd74792f642fb83aa39b60b052b5023ab",
+            "bytes": "198694"
+          },
+          "witness": {
+            "path": "vega13_order_threshold_r7_1_3_10111_cone_result.json",
+            "pack": "lote-0081.zip",
+            "sha256": "207a94a3c1bb0f00fb5ebd4bbf308279a1c9a96c4428cd5a705700ec5b453c6d",
+            "bytes": "7263"
+          }
+        }
+      ],
+      "scalar_coefficients": 910
+    },
+    {
+      "case": "d>=4",
+      "proof": {
+        "path": "weighted_r2_vega_aggregate_r10_uniform_d4.md",
+        "pack": "lote-0092.zip",
+        "sha256": "193a6f07d6b688e5ccb1224d7a235a08e406a364819bd915a594cbbcd6b80df3",
+        "bytes": "6559"
+      },
+      "receipt": {
+        "path": "weighted_r2_vega_aggregate_r10_uniform_d4_result.json",
+        "pack": "lote-0092.zip",
+        "sha256": "e7107dcfc6eae83d6b4bc6d602c3d244d9a0d91981def8856962ab0b0a7cd0aa",
+        "bytes": "2300"
+      },
+      "historical_scope": "Every weighted Vega variant with d>=4 and degree of every present type >=1/3 has beta<1/50. This does not cover d=3 or arbitrary triangle-free graphs.",
+      "historical_verdict": "accepted"
+    },
+    {
+      "case": "d=3, mu=0",
+      "proof": {
+        "path": "digests/counterexample-r10-mu0-complement.md",
+        "pack": "lote-0036.zip",
+        "sha256": "5b37b35ed8fd353f43c36eac871fe0ec6f64c963eb9b6b33be3ff4f8b8a2d94f",
+        "bytes": "5834"
+      },
+      "receipt": {
+        "path": "counterexample-r10-mu0-checker.json",
+        "pack": "lote-0034.zip",
+        "sha256": "b5c7abe5f97c4a4319b6d932a798d55036ca9016263664353ce84d50d6ff4eee",
+        "bytes": "2545"
+      },
+      "historical_scope": "Checks identities, incidences and constants. The digest proves domains and inequality signs; no sampling, optimization, or universal Erdos claim.",
+      "historical_verdict": "all_rational_identities_and_constants_valid"
+    },
+    {
+      "case": "d=3, mu=1",
+      "proof": {
+        "path": "digests/vega-mu1-d3-r11.md",
+        "pack": "lote-0036.zip",
+        "sha256": "900ecd10679eed30b7d4ed9802674a54aef25860d21f2e1f1585436a79d09f63",
+        "bytes": "7727"
+      },
+      "receipt": {
+        "path": "weighted_r2_vega_d3_full_r11_audit_result.json",
+        "pack": "lote-0092.zip",
+        "sha256": "8f46df7031b099e28c5965cc01c40d47eb8811eeebb6d3077a34e8a12c48cbf8",
+        "bytes": "12347"
+      },
+      "historical_scope": "Both Vega d=3,mu=1,nu=0 or1 with every present type degree >=1/3. beta<=1/50. No independence upper bound is required.",
+      "historical_verdict": "accepted"
+    }
+  ],
+  "additional_independent_review": {
+    "path": "counterexample-r11-shared-residual-audit.json",
+    "pack": "lote-0034.zip",
+    "sha256": "be84d06f60cb254095cba0db8fa718e6b80a38bcf3b6cb7cca84b2ef913bf0cf",
+    "bytes": "5382"
+  },
+  "checked_scalar_coefficients": 2356,
+  "checked_sector_count": 29,
+  "external": [
+    "Brandt–Thomassé classification",
+    "Bedenknecht–Mota–Reiher–Schacht, Theorem 1.2",
+    "Razborov Corollary 3.7 on the large-independence branch for d=2"
+  ],
+  "status": "Historical complete case decomposition, with an independent numerical check of the signed polynomial coefficient equations of the 29 finite sectors here. Full physical correspondence has not been reaudited in the present suite.",
+  "first_unverified_step": "At d=2 match each nonzero energy column on its exact closed sign cell to a single feasible half of the same original Vega graph, including transported and clamped profiles for the two twelve-site variants; then verify the active sign cells exhaust all admissible weights up to the stated automorphisms. For d>=3 attach the analytic purchase domains to the signed identities of their separate receipts."
+}

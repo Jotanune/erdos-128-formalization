@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestOuterCorners",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 17.627932899980806,
+  "source": "c214ce54fa59061337484a949b7b813da5c80af9ebfc100b7868f122af76b007",
+  "olean": "c8468c77c047cca0a1ac1c5f97b4aee1030ff05ce1f0c6b13169c7e2c9c9278c",
+  "output": "'SparseHalfSuite.Cuts.lerp_between' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.outer_corners' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

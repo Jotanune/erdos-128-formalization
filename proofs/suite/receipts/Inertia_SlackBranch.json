@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_SlackBranch",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.546737500000745,
+  "source": "727ff7cec5759fb1b24479de60f1949301011a7725d3e5ab93bf7917a0c61210",
+  "olean": "8608e33ee5ce085ef22f4f7d4289e6a856d57db906c382d7178be765ec4bd75a",
+  "output": "'SparseHalfSuite.Balance.affine_branch' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.branch_linear_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.branch_energy_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

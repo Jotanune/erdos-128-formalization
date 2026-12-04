@@ -1,0 +1,14 @@
+{
+  "module": "Main_HistoricalCheapMeans",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 8.326202800031751,
+  "source": "2b17cbb9ff88de8531653ead5589dfa85b26921c87555b150a1f3f0dceebf1ff",
+  "olean": "830c4b9def57c92dcad2e37e92276dea488f9dd3a0dffc54daffb6fae117a780",
+  "local_import_sha256": {
+    "Main_HistoricalCheapJensen": "569ac05ff40534b97c614e1e1a645e8d748fa729ca609d3c5b0b19fa3a3f74f8",
+    "Main_HistoricalCheapPrices": "79e6d9638e35c570264538bcc95596e2e710270ccc92a9af45d1cb304c79ff5f"
+  },
+  "output": "'SparseHalfSuite.CheapHistorical.physical_means' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

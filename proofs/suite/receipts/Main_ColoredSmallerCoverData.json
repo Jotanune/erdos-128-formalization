@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredSmallerCoverData",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.632026200008113,
+  "source": "ed62bf657329e2d7c9e4214e9eddb55c95a24901a20304353f82b7653c28f7ef",
+  "olean": "2a345efb2c310a012015f9ddfb1290d096dee81113120906bc373e92c1ad85b4",
+  "local_import_sha256": {
+    "Main_ColoredSmallerCover": "801d616a7649ae3c09cdd2aad294266fb29095764348d4f1f8ed0ab955159f21"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.smaller_orbits' depends on axioms: [propext, Lean.ofReduceBool]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.lower5_cover' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.lower4_cover' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredCoreOnProjection",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.388680200034287,
+  "source": "d6634a2e3d5c3ca12f84896b21b84b3495cb5d8d885c0636a0f84216a15750dd",
+  "olean": "ce5b7acea4e90bb89d31b6629437cc0c69181ee11a8fdf60e56d03fb35ad8f18",
+  "local_import_sha256": {
+    "Main_ColoredSmallFields": "4e931eaa846b6ef1523cf89cafc47d839de7c4c01d50f15811cec731a001375c",
+    "Main_ColoredCoreBill": "cad47672f613d20a5cd647faff9e0fdc8e1c6b92675039c8b2ca74419b34e2e5"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.observable_class' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.observable_edge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.core_threshold_price' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.projected_core_prices' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

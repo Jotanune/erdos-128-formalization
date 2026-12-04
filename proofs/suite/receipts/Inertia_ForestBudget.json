@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_ForestBudget",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.274542399973143,
+  "source": "323c8396772cea8cfdc63f35e39c1a07470b4aabb4e23e0b88c3fb1feb42d96d",
+  "olean": "0f9a481e7a82b7a8294addc06e77cba22e378011358468474cad76f6c2cef813",
+  "output": "'SparseHalfSuite.PentagonForest.debit_exclusive' does not depend on any axioms\n'SparseHalfSuite.PentagonForest.child_allowance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonForest.forest_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

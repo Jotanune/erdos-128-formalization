@@ -1,0 +1,15 @@
+{
+  "module": "Main_ForestVectorJoint0000_008",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.9100784999900497,
+  "source": "0557fc9571ad152ff813b372efcf66290850c1b4bd06171573877967da1c43e5",
+  "olean": "07a544f71109647135cf99263c78fd31e19ecc5651306b2098dbea99e4870b26",
+  "output": "'SparseHalfSuite.VectorJoint0000_008.checked' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n",
+  "local_import_sha256": {
+    "Main_ForestVectorTables": "7f48747f1f8f7b95915e8659f0eac0858165519938badac854e1145cb0cc3ac7"
+  },
+  "native_build_manifest": "b0b60b5c6c9fb479a7f875ca6406ff36904b5d36e27b389e07b78b138e565e54",
+  "native_log": "7b835c5be4a0231f9ad07734f349adba16c7d24dff5711adb313ae799c1e5a86"
+}

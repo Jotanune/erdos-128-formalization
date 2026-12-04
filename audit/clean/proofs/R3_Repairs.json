@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "94fac9052a15c434d085d11782dc4e7ff4fb41386f14310c34d70a2d6a45ba3d",
+  "olean": "56d98a27566a6999720402fa8efc4fe65a08bc79c801400859483b2a7ad2fe3e",
+  "threads": 1,
+  "seconds": 0.5962040289996366,
+  "output": "'R3Repair.twoModeBudget' depends on axioms: [propext, Lean.ofReduceBool]\n'R3Repair.flexibleWitness' depends on axioms: [propext, Lean.ofReduceBool]\n"
+}

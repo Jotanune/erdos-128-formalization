@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredReferenceOrbit",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.012656699982472,
+  "source": "261a10ae16566f1de53b8d4b662b663ebf66d54edbd9d6e9f3166c2f99cc1d6f",
+  "olean": "c83045e9ce2e72b3cb40417572630a75c99ad39bc31437d54988a11f21e81d6b",
+  "output": "'SparseHalfSuite.ColoredCuts.observed_reference_feature' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.anchored_orbit_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

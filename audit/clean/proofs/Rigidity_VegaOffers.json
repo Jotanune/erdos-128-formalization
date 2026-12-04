@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "948b325ee15d02d15f728421a96ee1aebf9371296566e62fdb48c9101fa2915c",
+  "olean": "359a6db50b381d3beb5a03072766aca99f27b92417d18a0c6f533ae03145dfcb",
+  "threads": 1,
+  "seconds": 3.722634633999405,
+  "output": "'SparseHalfSuite.Graphon.Vega.normalized_core_hand' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Vega.core_offer' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Vega.matching_allocation' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

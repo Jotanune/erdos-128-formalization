@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "7a0b2799b41f98317985a16d19220eaa0544338693d2b1c3cfd3a349adf35590",
+  "olean": "1a25acd4e251256a7cdb3fbb0c16b762db4a02e6c06c2f876fd1c8ed290bc338",
+  "threads": 1,
+  "seconds": 3.080874864997895,
+  "output": "'SparseHalfSuite.PentagonGluing.long_cycle_law' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.PentagonGluing.pentagon_cycle_law' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_DensityDirections",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.35107530001551,
+  "source": "407cdbd2b11fc3c6f1634d0f63061c0b246b35aecffe3945920a1c2d8eb9211b",
+  "olean": "764d08658adbdabea787af82a74acf1be30124f47f34bcb1c3ac9f6523ad9269",
+  "output": "'SparseHalfSuite.Cuts.supported_average' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.density_directions' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

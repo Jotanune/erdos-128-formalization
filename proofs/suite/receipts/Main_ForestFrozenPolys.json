@@ -1,0 +1,13 @@
+{
+  "module": "Main_ForestFrozenPolys",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.339356699958444,
+  "source": "ac9020f0f607f8c4abf8aeea62e9c02edc8d56da5af2e0d816c5b626ca6563b5",
+  "olean": "c27ac30e5b97e073445ccbdd9a313c29ad824564ed1871d3442aea2429570800",
+  "local_import_sha256": {
+    "Main_ForestPricedBernstein": "8e4961657eae4617dbf048fe099d711c4c44a1d19db4136c2068b58c8387e62e"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.frozen_quad_agrees' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.frozen_cube_agrees' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

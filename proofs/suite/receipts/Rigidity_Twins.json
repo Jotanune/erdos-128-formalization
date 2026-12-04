@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_Twins",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.75645839999197,
+  "source": "ee46f57fa93f6419ae379e4f6c767066a76823e5ca969baac2314b151e6edf6e",
+  "olean": "72b7091baea259ff0a03593a3341f51dbe4c8966552992e18fa22c0fb0b4eb8d",
+  "output": "'SparseHalfSuite.Twins.degree_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Twins.pair_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Twins.squared_row_distance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Twins.same_row_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Twins.edge_codegree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Twins.total_codegree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Twins.common_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Twins.clebsch_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

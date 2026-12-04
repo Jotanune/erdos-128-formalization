@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestNeighbourBudget",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 20.87461259996053,
+  "source": "1f1069757f55b23cd8dc0a4d45ec04bc5911f23e9c09e990d95d2c59e30a5619",
+  "olean": "b5dd8b34edc86e0e6aa17c2b44d704cee3e87196c4384b5c01fc5727afa3f0de",
+  "output": "'SparseHalfSuite.Cuts.neighbour_budget_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.neighbour_quadratic_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

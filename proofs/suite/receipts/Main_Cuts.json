@@ -1,0 +1,10 @@
+{
+  "module": "Main_Cuts",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.842147599963937,
+  "source": "cddd961b79d5b48b8036bb1d9e893c1613801f4e658cd68d61166e775f4e7c20",
+  "olean": "fdaad2a8a4cc2a2cb61dd544781122df655f3b33cdc9125f67040aabd8af69de",
+  "output": "'SparseHalfSuite.Cuts.lottery' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.cut_factor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.domain' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.structural_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.complement_quota' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.second_cut_minus' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.pentagon_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.pentagon_average' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

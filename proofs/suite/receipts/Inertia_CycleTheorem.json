@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_CycleTheorem",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.82631760003278,
+  "source": "45bc01983676b9bad62721e2b1d9a9f71f17a7d10dd4c3ef472f19fd0c84e84f",
+  "olean": "1a25acd4e251256a7cdb3fbb0c16b762db4a02e6c06c2f876fd1c8ed290bc338",
+  "output": "'SparseHalfSuite.PentagonGluing.long_cycle_law' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.PentagonGluing.pentagon_cycle_law' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

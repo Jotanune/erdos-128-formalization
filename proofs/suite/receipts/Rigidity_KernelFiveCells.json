@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelFiveCells",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.838586600031704,
+  "source": "f0a4470bc128ad1b3235c40cc3b5bd9905d64be652c1732201f377ba693fa8d0",
+  "olean": "299543e800babe914467152b7bde60ae0d0835d046c1680b009a8c826b8b483c",
+  "output": "'SparseHalfSuite.Graphon.pent_rule' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.pent_preimages' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.balanced_pentMap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.pent_domination' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

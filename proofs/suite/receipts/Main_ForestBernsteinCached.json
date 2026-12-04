@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestBernsteinCached",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.011935400019865,
+  "source": "909673520aa781e2268b10522a032024476fc553696548062279896d8edea8d7",
+  "olean": "07d2ce0d88cf4b1c1611e08698b07447558f21f3d75c7d6d2931bf0ffff18871",
+  "output": "'SparseHalfSuite.ForestArithmetic.four_enclosures_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.cached_quadratic_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.cached_cubic_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

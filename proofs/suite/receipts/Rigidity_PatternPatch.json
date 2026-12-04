@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_PatternPatch",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.961739799997304,
+  "source": "bd6505939cb95cbb434cfbc35ec29a6912a0512c38afb7bee93611520d44fb74",
+  "olean": "d5244bac2b826913c299cbd687482f32d90783a2fba0433d5d6a6e8915f9a210",
+  "output": "'SparseHalfSuite.Graphon.InterfacePatch.on_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.finite_height_patch' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.PatternTriangle.finite_pair_patch' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

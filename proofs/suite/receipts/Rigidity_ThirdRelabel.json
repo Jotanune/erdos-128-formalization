@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ThirdRelabel",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.823725699970964,
+  "source": "83047b6af998c653b3aa370b559dd74f1c043316da00d2c8de32381287fb7cef",
+  "olean": "ebbd5a34c2f7bbf2a3945fcb932c6ee25aabaa35c4951cefca19891e69e23039",
+  "output": "'SparseHalfSuite.Graphon.degree_below_independence' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.relabel_stable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.relabel_alpha' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.relabel_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

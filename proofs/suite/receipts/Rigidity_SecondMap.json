@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_SecondMap",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.518259400036186,
+  "source": "60da65a5607c3b24e5c5d5234c959c30a26a71c9a929f00ce54c4d0ba36d82cf",
+  "olean": "11b5f66e38603ba82a90a7906351b38a2a24029753cea124cdac2c47f810ae31",
+  "output": "'SparseHalfSuite.Graphon.SecondOccurrence.make_map' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.hub_occurs' depends on axioms: [propext, Quot.sound]\n"
+}

@@ -1,0 +1,47 @@
+{
+  "event_ref": "journal:proof:link:b8e63251e5017ef22e932bc30e7141b48fe96bd2fa58ae895a3cd2f45d3a4b70",
+  "schema_version": 1,
+  "type": "obligation_link",
+  "goal": "caa171c176c265f1d8d0c2cd5da0ba485d12bb717f79fc4bd0ab815fd7b9dc00",
+  "premises": [
+    "2521986a07263ccd79a80e07fa86943652c649013f63b6874bc111fa14f29dc2",
+    "e5ff8a769f1b33f23b7cc4fcfdd5f0aadb7c24a3819628bf37aa05297148ea81"
+  ],
+  "kind": "decomposition",
+  "verifier": "lean",
+  "certificate": {
+    "kind": "lean4",
+    "file": "cycles/b07/B07InteriorCutMass.lean",
+    "theorem": "b07InteriorCutMass",
+    "project_root": "."
+  },
+  "licensed": true,
+  "verification": {
+    "verified": true,
+    "code": "lean_verified",
+    "kind": "lean4",
+    "source": "cycles/b07/B07InteriorCutMass.lean",
+    "theorem": "b07InteriorCutMass",
+    "source_sha256": "b8f05b4b2f7e1e66515e91e4b8ffff66e7e57b701d392627cd47542f4e081338",
+    "statement_sha256": "6e6a9af8dc7af304d28181ea594330ff8ca9e4077c2faaf8272f96d887496bbe",
+    "audited_source_sha256": "d3a1b870f3a1d7b9724f182a3c3abaaa2a882336e480dcafd49113df4347c2b7",
+    "environment_sha256": "d87de0820155a9e544839412c4e536d98e86b13402eaf23040e6e2bdc17f31c9",
+    "lean_version": "Lean (version 4.21.0, x86_64-w64-windows-gnu, commit 6741444a63ee, Release)",
+    "exit_code": 0,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "receipt_sha256": "ba87f661e8849186126935a1da8d9224679a09e7b8cf2c23e2d4f226c756a158"
+  },
+  "closure": {
+    "closed": 2,
+    "percent": "200/9",
+    "open_frontier": [
+      "2521986a07263ccd79a80e07fa86943652c649013f63b6874bc111fa14f29dc2",
+      "af02f958d53722adc46b0366bbf12ab6ad4238d54116aa71087601036558dd76",
+      "e5ff8a769f1b33f23b7cc4fcfdd5f0aadb7c24a3819628bf37aa05297148ea81"
+    ]
+  }
+}

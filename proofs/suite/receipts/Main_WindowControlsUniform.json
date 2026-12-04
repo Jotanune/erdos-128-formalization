@@ -1,0 +1,13 @@
+{
+  "module": "Main_WindowControlsUniform",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 2.487887800030876,
+  "source": "4a2d72b8c6539558b7edec5b0f6fe156fed52ad1ac5c26cea364dc081a36df1d",
+  "olean": "09fdcf9eb4e5c43fb48a171728d9df14831dacb24dcc3f22d56f0b446c158040",
+  "local_import_sha256": {
+    "Main_WindowControlsSubsets": "f37f80bc1eb5d023287597536148f829c68dba809a10596f6353d41c1cd9cc58"
+  },
+  "output": "'SparseHalfSuite.CriticalControls.Subsets.even_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CriticalControls.Subsets.even_uniform_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_HexagonTwoSites",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.709332300000824,
+  "source": "a19939c1739c4c853b2a72a33f69a15cbd32fd9874d134428c25192cba5e36f1",
+  "olean": "619fc660ef0914ebb4dd8b05e9132647fdd88c82f92cf97126b0b51d833af77f",
+  "output": "'SparseHalfSuite.Graphon.Hexagon.Two.active_sites' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.Two.chart_sites' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

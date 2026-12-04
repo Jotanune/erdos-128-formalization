@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestCellReplay",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.304767699970398,
+  "source": "e14f1145db13607f2169124ea61849f03ba1e692fca0e813d8bcd50da65feb91",
+  "olean": "84bae99cdbc46b95aea0f2652e217ba3d6db393c07bb9d9831c1eaf436b59683",
+  "output": "'SparseHalfSuite.Cuts.degree_cell_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.degree_cell_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

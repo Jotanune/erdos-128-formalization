@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ColourPurchase",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.63111860002391,
+  "source": "26d9fd06214f1c617d4ff7d2245709e0c8c0c1671bd6f1c5310f746674fab43c",
+  "olean": "75287029125f1c4fd0425ea1d248468b0842beab9a040ada188dc3fb1a687cd6",
+  "output": "'SparseHalfSuite.Graphon.rectangle_bill_from_value' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.prefix_half_purchase' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

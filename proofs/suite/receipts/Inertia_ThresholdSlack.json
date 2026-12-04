@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_ThresholdSlack",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.262988100002985,
+  "source": "72db7879f9e1e3d8d320f48cd44088830b13e6d176ecebed5a8e6fb1836ae36a",
+  "olean": "7c064e9cefcbc1536b857c9437daaa468be27ec650a09c2d0aa12ec686bb9ec2",
+  "output": "'SparseHalfSuite.Balance.legal_threshold_exists' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.slack_payment' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

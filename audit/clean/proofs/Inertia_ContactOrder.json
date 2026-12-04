@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "71e0a99dbb190cfaeeb25cebc3281fd5c4ab1f84fff492669271e2ab40db8aff",
+  "olean": "561a3cf1711d59616877bfd1990078cd4399b90d5d62e6ad0e774366569ba79d",
+  "threads": 1,
+  "seconds": 1.79742802599867,
+  "output": "'SparseHalfSuite.Schur.extra_bound' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Schur.base_plus_extra' does not depend on any axioms\n'SparseHalfSuite.Schur.contact_order' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

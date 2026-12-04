@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyProgramMode",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.547057199990377,
+  "source": "5c4cf0477a161d9a1ca5c61d1a16b4fe181e58b40387f714f06fef1a89355dc4",
+  "olean": "2ad5656f3f8ffa640cb135c6a38370535536abd89dba2ec4c3c3da1fb94a23b5",
+  "output": "'SparseHalfSuite.ReplayBounds.full_projection' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.tangent_projection' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.full_program_mode' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

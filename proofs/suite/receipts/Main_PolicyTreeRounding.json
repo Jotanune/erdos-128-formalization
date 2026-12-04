@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyTreeRounding",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 9.948570699954871,
+  "source": "4714fb6d087bb4a3dd7308b4249aec0a03ca28d72cf8565e535945f6ca03dc3b",
+  "olean": "f5578584334bab9541a9769876502e123f71aedb7a6c10a43dc5fb206122ce53",
+  "output": "'SparseHalfSuite.ReplayBounds.cheaper_probability' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.expectation_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.centred_chances' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

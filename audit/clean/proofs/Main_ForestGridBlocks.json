@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "95c2e45df78d8d74dbd64b11ac173ea92b9fdf43b49d55ef4539abc7e3dc6d7c",
+  "olean": "4a2501ba73fee882fb10750be8669ce096f6a0caed9fe471e57837bbc3a4f5c0",
+  "threads": 1,
+  "seconds": 1.2081470060002175,
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.portions_join' depends on axioms: [propext]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.portions_count' depends on axioms: [propext]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.walk_from_marked' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.pass_all_portions' depends on axioms: [propext, Quot.sound]\n"
+}

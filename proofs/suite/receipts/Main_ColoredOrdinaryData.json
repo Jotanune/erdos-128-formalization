@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredOrdinaryData",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.669748299987987,
+  "source": "20304e4565d94c9dd18dd8f8e0d2233c9be87aaa97f7902c6cf9b101056652ca",
+  "olean": "5641026a289f6a2b7a31c905bd04d5a5d12edad47c0c11e74e58669db0ca3ecd",
+  "local_import_sha256": {
+    "Main_ColoredOrdinaryFields": "47f5b40e15982de2788d143cf2a0ec5fd6820e48514795cbf6917d623f82aa63"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.ordinary_dimensions' depends on axioms: [propext, Lean.ofReduceBool]\n"
+}

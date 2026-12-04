@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_CycleEnds",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.748634900024626,
+  "source": "b3f0f292550c391c0fb7464ff8b201da1284b9f3dad061f23175b863177e29ae",
+  "olean": "a029d555e9636a8e4003e0210dfdc53cb646ff6eb51ef6f4c3a2a24ae305acb0",
+  "output": "'SparseHalfSuite.PentagonGluing.ends' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.PentagonGluing.total_arcs' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonGluing.single_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "Main_CenteredCensusPhysical",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.14180139999371,
+  "source": "d2975570f0aeb18cb4a32b09acad73abedb59514fa3238e0b6e95557e4c1cc31",
+  "olean": "721282e89b67d58c63ddc35b6e5e5e53d70fc5bdf46361abcdc21b82bbc834a7",
+  "local_import_sha256": {
+    "Main_CenteredCensusData": "bdf50b13676b310bdfb5208d91664d2d013001762e8c01c5033f56a4041e501a",
+    "Main_CenteredCensusPSD": "9362b66ef07c6f28f9768850f1d82b6a1f4646f9fafa055a69b1837852a36194"
+  },
+  "output": "'SparseHalfSuite.CenteredCensus.physical_face' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

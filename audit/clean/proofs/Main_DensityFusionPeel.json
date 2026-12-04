@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "36428f808b67f96d53945b3a6fad0a0b5a3eb384f31e064a07756bd9edf360b7",
+  "olean": "02a856ede0492be792880ac6038c99d2d8c9dd497e2953563e0ef099ce4f6d51",
+  "threads": 1,
+  "seconds": 2.8089439510004013,
+  "output": "'SparseHalfSuite.CubicLaw.insert_empty_piece' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubicLaw.peel_to_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubicLaw.initial_packing' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "a1a6df7f099a0a15ba450d8486e389d857784d0f38086b8c59e646e0eee183cc",
+  "olean": "950e3fd4f2e921c2f68a137de217075d1ee5fa373d1de59d5ef90ba5ed49693f",
+  "threads": 1,
+  "seconds": 1.8133547940014978,
+  "output": "'SparseHalfSuite.Cuts.Archive.Historical.LastPairs1.exactPairs' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

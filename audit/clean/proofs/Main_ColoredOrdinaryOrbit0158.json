@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "46cc2ac0447c359942bb97372217046cd016ebb5eeb86fe4db14e400f8302679",
+  "olean": "bc1327f63364912da645c0400fbb31aab4b1475a13b561f7a8e58e965f5af106",
+  "threads": 1,
+  "seconds": 19.32530837399827,
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.ordinary_computed_0158' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.ordinary_0158' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "mainTypes_60",
+  "command": [
+    "wsl",
+    "-d",
+    "Ubuntu-24.04",
+    "--user",
+    "root",
+    "--cd",
+    "/mnt/d/Proyectos/Mates/Erdos128/arxiv_suite_v2/build/printed-theorem-types",
+    "--exec",
+    "/usr/bin/timeout",
+    "-k",
+    "0.1",
+    "59",
+    "/usr/bin/unshare",
+    "--mount",
+    "--propagation",
+    "private",
+    "/bin/bash",
+    "./lean_native.sh",
+    "mainTypes_60.lean"
+  ],
+  "seconds": 14.224572599981911,
+  "returncode": 0,
+  "threads": 1,
+  "timeout": 59,
+  "output": "TYPE R3Arcsine.momentRegime\nR3Arcsine.momentRegime : ∀ (beta P q σ M : ℝ),\n  0 ≤ P →\n    P ≤ 3197 / 20000 →\n      q ≤ 1 / 40 →\n        0 ≤ M →\n          M ≤ 1 / 50 →\n            σ ^ 2 ≤ (1 - 2 / Real.pi) * M →\n              2 * beta ≤ (1 - 439 / 500) * P + 439 / 500 * q / 2 + P * σ → beta ≤ 464617 / 20000000 ∧ beta < 3 / 125\n'R3Arcsine.momentRegime' depends on axioms: [propext, Classical.choice, Quot.sound]\nTYPE SparseHalfSuite.FormalMedian.exact_direction\n@SparseHalfSuite.FormalMedian.exact_direction : ∀ {I : Type} [inst : DecidableEq I] (U : Finset I)\n  (w D : R3Spectral.V I),\n  (∀ i ∈ U, 0 < w i) →\n    0 < ∑ i ∈ U, w i →\n      let avg := (∑ i ∈ U, w i * D i) / ∑ i ∈ U, w i;\n      let h := fun i => if i ∈ U then w i * (D i - avg) else 0;\n      ∑ i ∈ U, h i = 0 ∧\n        ∑ i ∈ U, h i ^ 2 / w i = SparseHalfSuite.FormalMedian.variance U w D avg ∧\n          ∑ i ∈ U, D i * h i = SparseHalfSuite.FormalMedian.variance U w D avg\n'SparseHalfSuite.FormalMedian.exact_direction' depends on axioms: [propext, Classical.choice, Quot.sound]\nTYPE SparseHalfSuite.OddRepair.physical_repair\n@SparseHalfSuite.OddRepair.physical_repair : ∀ {I : Type} [inst : Fintype I] [DecidableEq I] (A : R3Spectral.M I),\n  R3Spectral.symm A →\n    ∀ {w : R3Spectral.V I},\n      SparseHalfSuite.capacities w →\n        ∀ (u : R3Spectral.V I),\n          (∀ (i : I), -1 ≤ u i ∧ u i ≤ 1) →\n            8 * (1 + |SparseHalfSuite.OddRepair.moment w u|) ^ 2 * SparseHalfSuite.beta A w ≤\n              R4Sphere.en A w u + SparseHalfSuite.OddRepair.defect A w u +\n                2 * R3Spectral.form A w w * |SparseHalfSuite.OddRepair.moment w u|\n'SparseHalfSuite.OddRepair.physical_repair' depends on axioms: [propext, Classical.choice, Quot.sound]\nTYPE SparseHalfSuite.ReplayBounds.all_tree_means\nSparseHalfSuite.ReplayBounds.all_tree_means : ∀ (g : SpectralReplay.Graph) (dirs : Array SpectralReplay.Vec)\n  (bits : Array ℕ),\n  g.valid = Bool.true →\n    ∀ {rule : (s : SpectralReplay.State) → R3Spectral.V (Fin s.active.size) → Prop} {idx fuel : ℕ}\n      {s : SpectralReplay.State} {x : ℕ → ℝ} {M : ℝ},\n      SparseHalfSuite.ReplayBounds.TreeWith g dirs bits rule idx fuel s x M →\n        ∀ (bill : ℤ), R2Replay.tree g dirs bits s idx fuel = Option.some bill → ↑bill / ↑R2Replay.scale ≤ M\n'SparseHalfSuite.ReplayBounds.all_tree_means' depends on axioms: [propext, Classical.choice, Quot.sound]\nTYPE SparseHalfSuite.ReplayBounds.separated_terminal_costs\nSparseHalfSuite.ReplayBounds.separated_terminal_costs : ∀ (i : Fin 6) (p corrected : Bool),\n  SparseHalfSuite.ReplayBounds.DecoyCost (SparseHalfSuite.ReplayBounds.separatedGraph i) p corrected\n    (SparseHalfSuite.ReplayBounds.separatedSchedule i p corrected)\n    ((1 - SparseHalfSuite.ReplayBounds.detachedMass i) ^ 2 * SparseHalfSuite.ReplayBounds.normalCorePrice i corrected)\n'SparseHalfSuite.ReplayBounds.separated_terminal_costs' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "source_sha256": "d59e92887d469cc2bb3d482f62eed95a7efc53ee85c7cfb33ab44a0839d83f03"
+}

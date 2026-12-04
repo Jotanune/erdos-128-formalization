@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "49e9c5eef8fd2951ec85d6c2aed7fa347cd22b3e25362504bd01b29556c1847c",
+  "olean": "768b7b4d2e9717633dfd2bacd89d0e5df3492cb8be69413a43b3a5e4253c6674",
+  "threads": 1,
+  "seconds": 1.9275670940005512,
+  "output": "'SparseHalfSuite.CycleIndex.stay' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CycleIndex.single' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.CycleIndex.concatenate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CycleIndex.reverse_walk' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.CycleIndex.segment' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.CycleIndex.from_reach' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CycleIndex.parity_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

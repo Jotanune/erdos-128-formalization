@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_Unitary",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.447250200028066,
+  "source": "9ed0e84ec046404d68c8141e3bed47aeea935198f4701a4eb7e613c81047558f",
+  "olean": "fd42fc954ebc6e8bb065c928204fb2b9c9acfb37ec2510c8a588d52d07eeb189",
+  "output": "'SparseHalfSuite.Regular.averaging_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.unit_eigenvalue' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.separate_characters' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

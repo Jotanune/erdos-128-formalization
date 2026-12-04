@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "3bdaa62c1d4b906613d2914dce7f7eee00cdd740f9432d76299d3a9bda7a5f3b",
+  "olean": "b6064279bc2f9ef84bc47cc82125f8c437350c808259a989de530a7a6c8cb219",
+  "threads": 1,
+  "seconds": 3.2899245689986856,
+  "output": "'SparseHalfSuite.Cuts.neighbor_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.neighbors_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.price_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.tail_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.averaged_variance' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,161 @@
+\pdfoutput=1
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage{amsmath,amssymb,graphicx,booktabs,longtable,url}
+\urlstyle{same}
+\setlength{\emergencystretch}{1.2em}
+\allowdisplaybreaks
+\raggedbottom
+\newcommand{\bet}{\beta(G,w)}
+\newcommand{\sdp}{q_{\mathrm{SDP}}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\clip}{\operatorname{clip}}
+\newcommand{\mass}{\mathop{\rm mass}}
+\newtheorem{theorem}{Teorema}[section]
+\newtheorem{lemma}[theorem]{Lema}\newtheorem{prop}[theorem]{Proposición}
+\newtheorem{cor}[theorem]{Corolario}\renewcommand{\proofname}{Demostración}\renewcommand{\abstractname}{Resumen}\renewcommand{\figurename}{Figura}\renewcommand{\tablename}{Cuadro}\renewcommand{\refname}{Referencias}\renewcommand{\appendixname}{Apéndice}
+\numberwithin{equation}{section}
+\title[Bisecciones espectrales]{Bisecciones espectrales exactas y mitades dispersas en grafos de Cayley centrales}
+\author{Javier N\'u\~nez Gallego-Albertos}
+% \address{}
+% \email{}
+\date{}
+\subjclass[2020]{05C35, 05C50, 90C22, 68V20}
+\keywords{Grafo de Cayley, bisección, representación monomial}
+\setlength{\textwidth}{28pc}\setlength{\textheight}{43pc}\linespread{1.08}\calclayout
+\setlength{\emergencystretch}{2.2em}
+\begin{document}
+\begin{abstract}En un grafo de Cayley central sobre un grupo finito de exponente divisor de cuatro, el autovalor mínimo de adyacencia determina el menor coste de una mitad de la masa uniforme. Si el grado es positivo, una representación monomial proporciona un signo que alcanza la cota de Rayleigh y determina dos bisecciones óptimas complementarias. Para grupos finitos de orden potencia de dos, la igualdad equivale a que el autovalor mínimo sea racional. En exponente ocho, el primer caso irracional admite un redondeo explícito de cuatro frecuencias. Calculamos la pérdida exacta, trasladamos las bisecciones por fibras de un homomorfismo y explicamos el papel de la hipótesis de centralidad.\end{abstract}
+\maketitle
+\section{Bisecciones que alcanzan la cota espectral}
+Sea $G=(V,E)$ finito y simple. Para pesos normalizados $w$, una mitad física es un vector $0\le f\le w$ de suma $1/2$. Denotamos por $\beta(G,w)$ el mínimo de $E(f)=\sum_{ij\in E} f_i f_j$ y escribimos $P_0=E(w)=\rho/2$. El problema de Erdős pide una mitad con $E(f)\le1/50$ cuando el grafo carece de triángulos. La fórmula siguiente da la mitad en toda una clase sin necesidad de buscarla.
+\begin{theorem}\label{c:four}
+Sea $\Gamma$ un grupo finito de exponente divisor de cuatro. Sea $S=S^{-1}$ una unión de clases de conjugación que no contiene la identidad. Demos pesos uniformes a $H=\operatorname{Cay}(\Gamma,S)$ y pongamos $n=|\Gamma|$, $d=|S|$. Si $\lambda$ es el menor autovalor de adyacencia, entonces
+\begin{equation}\label{c:identity}\beta(H,\mathbf1/n)=\frac{d+\lambda}{8n}.\end{equation}
+Si $d>0$, las dos orillas de una misma bisección alcanzan el mínimo. En particular, si el grafo carece de triángulos, $\beta\le15/752$.
+\end{theorem}
+Por centralidad entendemos la de $S$, de modo que la convolución derecha por su indicador es un elemento central del álgebra de grupo. No se precisa conexidad. La constante numérica procede de la cota publicada para el laplaciano sin signo \cite{BCLNV}. Tanto la construcción como la identidad valen también en presencia de triángulos. Para obtener una mitad física se necesitan las dos desigualdades de \eqref{c:identity}; la minoración espectral por sí sola no controla lo que cuesta un redondeo.
+En las búsquedas de certificados y en la preparación del código de verificación y del texto se emplearon herramientas computacionales y de asistencia por inteligencia artificial. Las comprobaciones finitas se distinguen de los argumentos analíticos.
+% Declaración personal que corresponde confirmar al autor antes de incorporarla al texto publicado.
+% He revisado y verificado de forma independiente todos los enunciados matemáticos, las demostraciones formales y los certificados racionales de este artículo.
+\section{Un criterio variacional en grafos regulares}
+Fijemos un grafo $d$-regular de grado positivo y denotemos por $A$ su matriz de adyacencia ordinaria. La traza es cero y $d$ es autovalor, de modo que $\lambda<0$. Con capacidades uniformes, una mitad corresponde exactamente a un $y=2nf-\mathbf1$ del cubo $[-1,1]^n$ cuya suma es cero. Su energía vale
+\begin{equation}\label{c:rayleigh}
+ E(f)=\frac{d}{8n}+\frac{y^\top A y}{8n^2}
+ \ \ge\ \frac{d}{8n}+\frac{\lambda\|y\|^2}{8n^2}
+ \ \ge\ \frac{d+\lambda}{8n}.
+\end{equation}
+\begin{lemma}\label{c:sign}
+Hay igualdad si y sólo si el autoespacio mínimo contiene un vector de signos. Este vector es equilibrado, y su opuesto proporciona otra mitad óptima.
+\end{lemma}
+\begin{proof}
+Las dos desigualdades han de saturarse. La primera exige $Ay=\lambda y$ y la segunda, dado que $\lambda<0$, exige $\sum_i y_i^2=n$. Dentro del cubo esto obliga a que $y_i=\pm1$ en todos los sitios. Recíprocamente, de $A\mathbf1=d\mathbf1$ y la simetría se sigue que todo modo mínimo tiene suma cero. El signo y su opuesto dan así dos esquinas admisibles. Como el mínimo se alcanza por compacidad, si falta el signo la desigualdad es estricta.
+\end{proof}
+En cada coordenada el autovalor de un vector propio de signos es entero: $(Az)_i/z_i$ cuenta los vecinos del mismo signo menos los de signo opuesto. En particular cada vértice debe tener $(d+\lambda)/2$ vecinos en su propia orilla. Esta condición local de equidad explica por qué equilibrar un corte de cociente pequeño no garantiza la igualdad.
+\section{Coordenadas monomiales en un grupo de orden potencia de dos}
+Recogemos para grupos de orden potencia de dos el argumento clásico de monomialidad \cite[sección 8.5]{Serre}.
+\begin{lemma}\label{c:mono}
+Toda representación compleja irreducible de un grupo finito de orden potencia de dos es inducida por un carácter lineal de un subgrupo. Si el exponente es $m$, las matrices en la base de clases laterales son monomiales y sus entradas no nulas pertenecen a $\mu_m$.
+\end{lemma}
+\begin{proof}
+Procedamos por inducción en el orden. Si el núcleo es no trivial, se pasa al cociente. Al levantar el subgrupo inductor y su carácter se recupera la inducción en el grupo inicial, pues las clases laterales se identifican. Para un grupo abeliano todas las irreducibles son lineales. Podemos suponer, por tanto, que $\pi$ es fiel y el grupo no es abeliano.
+Sea $Z$ el centro. Por la ecuación de clases, el grupo no trivial $\Gamma/Z$ tiene centro no trivial. Elijamos una clase central $xZ$ distinta de la identidad. El subgrupo $K_0=\langle Z,x\rangle$ es abeliano y normal, aunque $x$ no es central. La restricción a $K_0$ se descompone en espacios de carácter simultáneos, pues la representación se hace unitaria por promedio. El grupo los permuta transitivamente: la suma en cada órbita es invariante. Debe haber más de uno, ya que de otro modo $\pi(x)$ sería escalar y la fidelidad haría central a $x$.
+El estabilizador $L$ de uno de los espacios, $U$, es propio y actúa irreduciblemente en él. En efecto, la suma directa de los trasladados de un subespacio propio, no nulo e invariante de $U$ sería propia en la suma de los trasladados de $U$. Estos últimos realizan $\pi=\operatorname{Ind}_L^\Gamma U$. Apliquemos la inducción en $L$ y la transitividad de la inducción de representaciones. Si $\theta$ es el carácter lineal obtenido en $K$, escribamos $gt=t'k$ para representantes de clases. Entonces $\pi(g)e_t=\theta(k)e_{t'}$, y de $k^m=1$ se deduce $\theta(k)^m=1$.
+\end{proof}
+\section{Un signo que nace equilibrado}
+\begin{proof}[Demostración del teorema~\ref{c:four}]
+Si $d=0$ toda mitad tiene coste cero. En otro caso el teorema de Cauchy asegura que el orden es potencia de dos. Por el lema de Schur, la convolución central actúa por un escalar $\lambda_\pi$ en cada bloque irreducible. Toda irreducible aparece en la representación regular, y la simetría por inversión hace reales los escalares. Escojamos un bloque para el mínimo. En la base del lema~\ref{c:mono} fijemos una columna $e$ y pongamos $F(g)=\mathbf1^\top\pi(g)e$. Importa sumar la columna: una entrada prefijada puede anularse, pero la columna siempre tiene exactamente una entrada no nula.
+\[
+ \sum_{s\in S}F(gs)=\mathbf1^\top\pi(g)
+ \left(\sum_{s\in S}\pi(s)\right)e=\lambda F(g).
+\]
+Todos los valores de $F$ pertenecen a $\{1,i,-1,-i\}$. Así $z=\Re F+\Im F$ es un signo y, como $\lambda$ es real, cumple $Az=\lambda z$. Se aplica el lema~\ref{c:sign}. Por último, el laplaciano sin signo del grafo regular es $dI+A$. Si no hay triángulos, su autovalor mínimo es a lo sumo $15n/94$ por \cite{BCLNV}. Basta dividir por $8n$.
+\end{proof}
+\section{El criterio de racionalidad}
+\begin{theorem}\label{c:galois}
+Para cualquier grupo finito de orden potencia de dos y todo conjunto de conexión central simétrico y no vacío, la igualdad en \eqref{c:identity} equivale a la racionalidad del menor autovalor.
+\end{theorem}
+\begin{proof}
+Un vector propio de signos obliga a la integralidad por el cálculo en una coordenada. Recíprocamente, sea $m$ el exponente y construyamos $F$ como antes, con valores ahora en $\mu_m$. Para cada $j$ impar, la sustitución $\zeta_m\mapsto\zeta_m^j$ es un automorfismo de cuerpos. Aplicado a la ecuación lineal de autovectores muestra que $F^j$ tiene autovalor $\sigma_j(\lambda)$. Si $\lambda$ es racional, todos coinciden. Elijamos en $\mu_m$ un signo $B$ que tome valores opuestos en fases opuestas. Su desarrollo de Fourier sólo contiene frecuencias impares, pues el desplazamiento por $m/2$ cambia su signo. Así $B(F)$ pertenece al autoespacio mínimo y se aplica el lema~\ref{c:sign}.
+\end{proof}
+Sólo interviene un autovalor. El ciclo $C_8$ tiene autovalores irracionales, pero el mínimo es $-2$ y la bisección alternada tiene coste cero. En sentido contrario, cuando el mínimo es irracional ninguna elección de base o de multiplicidad produce igualdad. En este caso sí tiene interés calcular cuánto cuesta la bisección obtenida redondeando las mismas fases.
+\section{Ocho fases y sus pesos de Fourier}
+\begin{theorem}\label{c:octave}
+Supongamos que el exponente divide a ocho y $\lambda$ es irracional. Escribamos $\lambda=a-b\sqrt2$, con $a,b\in\mathbb Z$ y $b>0$. Hay una bisección en la que ambas orillas cuestan $(d+a-b)/(8n)$.
+\end{theorem}
+\begin{proof}
+La ecuación de la columna sitúa el mínimo en el subcuerpo real de $\mathbb Q(\zeta_8)$, y el polinomio característico lo hace entero algebraico. Su conjugado $a+b\sqrt2$ también es autovalor; al elegir el menor resulta $b>0$. Usemos la columna de la clase identidad: para $g=tk$ se tiene $F(g)=\theta(k)$. Un $g$ uniforme da por tanto una fase uniforme en $\operatorname{im}\theta$. Si la imagen estuviese en $\mu_4$, la construcción anterior daría un signo mínimo y obligaría a la integralidad. Aparecen, pues, las ocho fases con igual frecuencia.
+Demos signo positivo a cuatro fases consecutivas y negativo a las otras cuatro. Sumando una progresión geométrica, los coeficientes impares satisfacen $|c_j|=1/(4|\sin(\pi j/8)|)$. La equidistribución de las fases da la ortogonalidad de sus caracteres sobre el grafo. Los modos $1,7$ concentran peso $(2+\sqrt2)/4$ en $\lambda$; los modos $3,5$, peso $(2-\sqrt2)/4$ en el conjugado. El cociente del signo es
+\[
+  \frac{2+\sqrt2}{4}(a-b\sqrt2)+
+  \frac{2-\sqrt2}{4}(a+b\sqrt2)=a-b .
+\]
+La media es nula; al sustituir en \eqref{c:rayleigh} obtenemos el coste anunciado.
+\end{proof}
+\begin{figure}[htbp]\centering\includegraphics[width=.94\linewidth]{figures/construction.pdf}\caption{Cuatro fases positivas consecutivas en el octógono. Los dos pares de frecuencias impares corresponden a autoespacios conjugados.}\label{fig:construction}\end{figure}
+Para el grafo de Wagner tomemos $\Gamma=\mathbb Z/8$ y $S=\{1,-1,4\}$. Sus autovalores son $2\cos(\pi j/4)+(-1)^j$, de mínimo $-1-\sqrt2$. El teorema da coste $1/64$. Para justificar la optimalidad, traslademos masa entre dos sitios parciales hasta saturar uno: el coeficiente cuadrático es $-A_{ij}\le0$, así que algún extremo no encarece la mitad. Puede elegirse una mitad mínima formada por cuatro vértices. Cuatro vértices independientes en el ciclo subyacente formarían una clase de paridad, y ambas clases contienen aristas antipodales en Wagner. Hace falta al menos una arista, justo lo que da la construcción.
+\section{Levantamiento a capacidades no uniformes}
+\begin{prop}\label{c:fibres}
+Sea $\phi:G\to H$ un homomorfismo a un grafo sin triángulos del teorema~\ref{c:galois} con autovalor mínimo racional. Si las masas $m$ de las fibras satisfacen $\|m-\mathbf1/n\|_1\le1/4700$, entonces $\beta(G,w)\le1/50$.
+\end{prop}
+\begin{proof}
+Una mitad admisible para capacidades $p$ se recorta a las nuevas capacidades $p'$ y se rellena de nuevo. La masa retirada no supera $\sum(p_i-p_i')_+=\|p-p'\|_1/2$. El recorte no aumenta el coste; durante la reposición el campo en cualquier sitio es a lo sumo $1/2$, ya que la ocupación total nunca rebasa la cuota. El coste añadido es a lo sumo $\|p-p'\|_1/4$. Aplicándolo a una orilla uniforme óptima de $H$ se obtiene $15/752+1/18800=1/50$.
+Si la ocupación en el destino es $F_i$, tomemos $f_v=w_vF_i/m_i$ en cada fibra positiva y cero en las demás. La suma vale $1/2$ y $f_v\le w_v$. Para cada arista $ij$ del destino, la masa de los pares que sí son aristas en el dominio no supera $F_iF_j$. La suma demuestra la cota aun en presencia de fibras vacías.
+\end{proof}
+El pentágono ilustra un límite de la búsqueda de un modo mínimo plano. Su orden impar impide un signo binario equilibrado, aunque una mitad física sí puede fraccionar un vértice. En Petersen uniforme, la expresión espectral regular da $1/80$ y el mínimo físico vale $1/50$. La transitividad por sí sola no controla las coordenadas del autovector mínimo. Esta condición sobre las coordenadas es lo que aporta el argumento con representaciones centrales.
+
+\section{Modos extremales y no extremales en ejemplos concretos}
+La prueba de existencia admite una lectura como certificado de bisección. Para un signo propuesto bastan dos listas: los vértices de la orilla positiva y las sumas con signo de las vecindades. La segunda se verifica fila a fila. Para afirmar la optimalidad queda comprobar que el autovalor común es el mínimo. En una convolución central se obtiene la lista completa de escalares a partir de caracteres, sin desarrollar la matriz de adyacencia. Al tomar la traza en un bloque de dimensión $d_\pi$ resulta
+\[
+  \lambda_\pi=\frac1{d_\pi}\sum_{s\in S}\chi_\pi(s).
+\]
+El denominador es la dimensión de la representación, distinta del grado del grafo. En la representación regular el escalar aparece con multiplicidad al menos $d_\pi^2$; si bloques no equivalentes dan el mismo valor, sus multiplicidades se suman. Para la bisección basta un bloque mínimo. En la base monomial la construcción se hace explícita eligiendo un representante $t$ por clase lateral izquierda de $K$. Se escribe de manera única $g=tk$ y se etiqueta $g$ con $\theta(k)$. Cada vértice recibe una sola etiqueta. Las fibras de cada valor del carácter son uniones de clases de $\ker\theta$ en cada copia de $K$. El equilibrio concierne al signo global y no exige igualdad entre los números de aristas incidentes en dos fibras concretas.
+\subsection{Una presentación cuaterniónica}
+Tomemos $Q_8$ y $S=\{-1\}$. El grafo consta de los cuatro pares $\{g,-g\}$. Todo carácter lineal envía $-1$ a $1$, pues $-1$ es un conmutador. Buscar únicamente entre los caracteres lineales de esta presentación sólo mostraría el autovalor positivo. La representación fiel de dimensión dos viene dada por
+\[
+ \pi(i)=\begin{pmatrix}i&0\\0&-i\end{pmatrix},
+ \qquad
+ \pi(j)=\begin{pmatrix}0&1\\-1&0\end{pmatrix}.
+\]
+Ambas matrices tienen cuadrado $-I$ y la conjugación por $\pi(j)$ invierte $\pi(i)$, de modo que se satisfacen las relaciones definitorias. Tomando por $e$ el primer vector coordenado resulta $F(-g)=-F(g)$ y por ello $z(-g)=-z(g)$. Toda arista cambia de signo. Ambas orillas cuestan cero, como predice $d+\lambda=0$. La necesidad de una representación no lineal concierne a esta presentación del grupo; olvidadas las etiquetas, el grafo es un emparejamiento.
+\subsection{Caracteres del cubo plegado}
+Una presentación uniforme de Clebsch es el grafo de Cayley en $\mathbb F_2^4$ generado por los cuatro vectores coordenados y su suma. A un vector binario $u$ le corresponde el carácter $(-1)^{u\cdot x}$. Para peso de Hamming $j$ el escalar es $4-2j+(-1)^j$. El mínimo vale $-3$ y se alcanza con $j=3,4$. Un carácter mínimo reparte el grafo en ocho sitios positivos y ocho negativos. Cada sitio tiene exactamente un vecino de su signo, pues $(5-3)/2=1$. Así la orilla positiva contiene cuatro aristas y su energía es $4/16^2=1/64$. La desigualdad de Rayleigh impide mejorar el valor con ocupaciones parciales.
+\subsection{El coste de una ventana de fases}
+Para una fase octogonal sea $\zeta=\exp(2\pi i/8)$. Si $B_k=1$ para $0\le k<4$ y $B_k=-1$ en los demás casos, el coeficiente impar es
+\[
+ \widehat B(j)=\frac14\sum_{k=0}^3\zeta^{-jk}
+ =\frac{1-\zeta^{-4j}}{4(1-\zeta^{-j})}.
+\]
+Los coeficientes pares se anulan. Trasladar la ventana multiplica cada coeficiente por un escalar de módulo uno; ninguna de las ocho fases iniciales cambia el cociente. Esta invariancia permite elegir la fase de partida sin normalización adicional. Las dos componentes espectrales contribuyen como sigue:
+\[
+ \begin{array}{c|c|c}
+ j & |\widehat B(j)|^2+|\widehat B(8-j)|^2 & \sigma_j(\lambda)\\ \hline
+ 1 &(2+\sqrt 2)/4 & a-b\sqrt2\\
+ 3 &(2-\sqrt 2)/4 & a+b\sqrt2
+ \end{array}
+\]
+La pérdida respecto de la cota inferior espectral es $b(\sqrt2-1)/(8n)$. Se trata del coste de este redondeo concreto. Su optimalidad exige un argumento discreto adicional, como el dado para Wagner. Para llegar a una cincuentava parte basta $d+a-b\le4n/25$. La estimación espectral sin signo controla $d+a-b\sqrt2$; si $b$ varía con el orden, la estimación no basta por sí sola para pagar el redondeo. La diferencia se aprecia ya al comparar los dos conjuntos de conexión del mismo grupo cíclico de orden ocho.
+El campo local aclara la diferencia con Petersen. Con pesos uniformes es cúbico, de orden diez y $\lambda=-2$. La igualdad exigiría $(d+\lambda)/2=1/2$ vecinos del mismo signo por sitio, imposible aun antes de examinar el autoespacio completo. La orilla óptima induce dos aristas en cinco sitios y cuesta $2/100$. Su autovalor mínimo es racional; por tanto la suficiencia del teorema~\ref{c:galois} se perdería al prescindir de la hipótesis de Cayley central sobre un grupo de orden potencia de dos.
+
+\appendix\section{Verificación de una orilla explícita}
+Cuando el grupo se da por su tabla de multiplicación y una lista $S$, la verificación de una bisección óptima propuesta sólo requiere aritmética entera una vez disponible un certificado espectral inferior. Dados los signos $z_g$, formemos los números de vecinos de la misma orilla
+\[
+  h_g=\#\{s\in S:z_{gs}=z_g\}.
+\]
+Si todos los $h_g$ son iguales a $h$, entonces $Az=(2h-d)z$. Cuando $2h-d<d$, al sumar la ecuación se obtiene el equilibrio; también se comprueba por conteo directo. Para identificar el modo mínimo basta comprobar que $A-(2h-d)I$ es semidefinida positiva. Para un candidato entero sirve la eliminación simétrica: un pivote diagonal positivo aporta un producto exterior y un complemento de Schur, una diagonal nula requiere fila nula en una matriz semidefinida positiva, y un pivote negativo rechaza el certificado. Superada la prueba, la orilla positiva tiene $nh/4$ aristas. Al dividir por $n^2$ se obtiene $h/(4n)$, como en \eqref{c:identity}. Los controles desempeñan funciones distintas: un signo equitativo de un autovalor superior también supera el conteo local.
+En el redondeo de ocho fases el control es distinto. Los $h_g$ pueden depender de $g$. Verifíquese primero que hay cuatro fases positivas y que todas las fases tienen igual multiplicidad. Se suman los productos de signos sobre los pares ordenados $(g,gs)$, se divide por $n$ y se compara con $a-b$. Esto acredita el coste de ambas orillas sin utilizar la condición de igualdad en Rayleigh. A orden par, una mejora sobre estas orillas puede buscarse entre subconjuntos enteros, por el argumento de intercambio entre coordenadas parciales. La prueba adicional de optimalidad en Wagner utiliza precisamente esta alternativa finita.
+
+\subsection*{Verificación formal}
+Lean demuestra el criterio de bisección para grafos regulares. En la representación regular, la convolución central deja invariante un subespacio irreducible del espacio propio mínimo. Una inducción sobre el orden del grupo da una base monomial indexada por las clases del estabilizador de un carácter. De una columna se obtiene un signo propio mínimo si el exponente divide a cuatro. Para un $2$-grupo cualquiera se construyen los automorfismos impares del cuerpo generado por una raíz primitiva de la unidad, transportando las relaciones polinómicas enteras. La inversión de Fourier impar proporciona entonces el signo propio cuando el autovalor mínimo es racional. En exponente ocho, los modos conjugados determinan los coeficientes cuadráticos y la acción del estabilizador equipara las frecuencias de las fases. Se obtiene así el coste de cada orilla. Los óptimos físicos del emparejamiento cuaterniónico, Wagner, Clebsch y Petersen se verifican por separado. El corolario numérico utiliza la cota publicada del laplaciano sin signo.
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

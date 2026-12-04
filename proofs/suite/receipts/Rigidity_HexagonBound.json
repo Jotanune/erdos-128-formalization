@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_HexagonBound",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.962018200021703,
+  "source": "04ca28b65baf9eda8c3ad3b3290050b47b35230324153a46d48609b1c4e6370a",
+  "olean": "b37992885562af44601fccaf04a6e328c319d06756e667ac5976bbb835c7ad83",
+  "output": "'SparseHalfSuite.Graphon.Hexagon.opposing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.saturated_cycle_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.first_catalogue_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

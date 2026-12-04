@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_FibrePair",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.287582000019029,
+  "source": "6aec36a531e238e07f2e4377065bc28635b409cf1d64410f71d6f9a4b1f0b68f",
+  "olean": "72902e8dcf32508f55514e73b1f7eb5e2b0f62b7104d24ac17f2956186236197",
+  "output": "'SparseHalfSuite.Graphon.lift_spec' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.pair_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.slice_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

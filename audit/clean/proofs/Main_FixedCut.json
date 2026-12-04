@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "f271fc3ecd50502cef1922e8f6b13dc3fa4457b8bc3228a07a121c2633a0cc37",
+  "olean": "abd201ac5553001aac70a34fe69092d4babd8109e25825f99e24a5deb073b563",
+  "threads": 1,
+  "seconds": 2.04242862600222,
+  "output": "'SparseHalfSuite.Cuts.fixed_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.observed_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.no_fixed_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.mixed_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

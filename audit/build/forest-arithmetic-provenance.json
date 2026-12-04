@@ -1,0 +1,216 @@
+{
+  "Intervals": {
+    "original": "..\\.aporithm\\research\\PAPER_FORMALIZACION_ERDOS128\\lean4\\Erdos128\\CertificateIntervals.lean",
+    "source_sha256": "ae56d9ea621aff7e016d9e71ef2de808945cbcafc577ebd1d1e53d45b1d13e60",
+    "upstream_toolchain": "4.19.0",
+    "new_module": "Main_ForestArithmeticIntervals",
+    "declarations": [
+      "SparseHalfSuite.ForestArithmetic.QInterval.point_contains",
+      "SparseHalfSuite.ForestArithmetic.QInterval.contains_order",
+      "SparseHalfSuite.ForestArithmetic.QInterval.add_contains",
+      "SparseHalfSuite.ForestArithmetic.QInterval.neg_contains",
+      "SparseHalfSuite.ForestArithmetic.QInterval.sub_contains",
+      "SparseHalfSuite.ForestArithmetic.QInterval.product_le_corners",
+      "SparseHalfSuite.ForestArithmetic.QInterval.corners_le_product",
+      "SparseHalfSuite.ForestArithmetic.QInterval.mul_contains",
+      "SparseHalfSuite.ForestArithmetic.QInterval.invPositive_contains",
+      "SparseHalfSuite.ForestArithmetic.QInterval.powNonnegative_contains",
+      "SparseHalfSuite.ForestArithmetic.QInterval.minimum_contains",
+      "SparseHalfSuite.ForestArithmetic.QInterval.maximum_contains",
+      "SparseHalfSuite.ForestArithmetic.QInterval.intersection_contains",
+      "SparseHalfSuite.ForestArithmetic.QInterval.absBound_contains",
+      "SparseHalfSuite.ForestArithmetic.QInterval.exclude_by_upper",
+      "SparseHalfSuite.ForestArithmetic.QInterval.exclude_by_lower"
+    ]
+  },
+  "Expressions": {
+    "original": "..\\.aporithm\\research\\PAPER_FORMALIZACION_ERDOS128\\lean4\\Erdos128\\CertificateExpressions.lean",
+    "source_sha256": "6eb8d4254449084056b3135f1901d28e1f2c095b76c3284a3654ce1ad0a7c64c",
+    "upstream_toolchain": "4.19.0",
+    "new_module": "Main_ForestArithmeticExpressions",
+    "declarations": [
+      "SparseHalfSuite.ForestArithmetic.UnaryOp.enclose_sound",
+      "SparseHalfSuite.ForestArithmetic.BinaryOp.enclose_sound",
+      "SparseHalfSuite.ForestArithmetic.Expr.enclose_sound",
+      "SparseHalfSuite.ForestArithmetic.Expr.checkUpper_sound",
+      "SparseHalfSuite.ForestArithmetic.Expr.checkStrictUpper_sound"
+    ]
+  },
+  "Bernstein": {
+    "original": "..\\.aporithm\\research\\PAPER_FORMALIZACION_ERDOS128\\lean4\\Erdos128\\CertificateBernstein.lean",
+    "source_sha256": "d94886fb729c3ab5bbcf373e622fae63d47dc4e3f15cdea316f7a40f23327e9b",
+    "upstream_toolchain": "4.19.0",
+    "new_module": "Main_ForestArithmeticBernstein",
+    "declarations": [
+      "SparseHalfSuite.ForestArithmetic.exists_unit_affine",
+      "SparseHalfSuite.ForestArithmetic.quadratic_bernstein_upper",
+      "SparseHalfSuite.ForestArithmetic.cubic_bernstein_upper",
+      "SparseHalfSuite.ForestArithmetic.checkCubic_sound",
+      "SparseHalfSuite.ForestArithmetic.checkQuadratic_sound"
+    ]
+  },
+  "ParametricBernstein": {
+    "original": "..\\.aporithm\\research\\PAPER_FORMALIZACION_ERDOS128\\lean4\\Erdos128\\CertificateParametricBernstein.lean",
+    "source_sha256": "8620d3c5e04cf8d4517be15821845aa378bb82be7a8ab72af4f868b34d5273b0",
+    "upstream_toolchain": "4.19.0",
+    "new_module": "Main_ForestArithmeticParametricBernstein",
+    "declarations": [
+      "SparseHalfSuite.ForestArithmetic.Expr.eval_substitute",
+      "SparseHalfSuite.ForestArithmetic.Expr.checkUpper_substitute_sound",
+      "SparseHalfSuite.ForestArithmetic.checkParametricCubic_sound",
+      "SparseHalfSuite.ForestArithmetic.checkParametricQuadratic_sound",
+      "SparseHalfSuite.ForestArithmetic.checkParametricCubic_reject_reversed",
+      "SparseHalfSuite.ForestArithmetic.checkParametricQuadratic_reject_reversed",
+      "SparseHalfSuite.ForestArithmetic.parametric_negative_control",
+      "SparseHalfSuite.ForestArithmetic.parametric_degenerate_control",
+      "SparseHalfSuite.ForestArithmetic.parametric_shared_parameter_control"
+    ]
+  },
+  "Derivatives": {
+    "original": "..\\.aporithm\\research\\PAPER_FORMALIZACION_ERDOS128\\lean4\\Erdos128\\CertificateDerivatives.lean",
+    "source_sha256": "e379daa6b40ed663610580c2c3d4bfd41a10493db35d74c233d6ec3d7366eddc",
+    "upstream_toolchain": "4.19.0",
+    "new_module": "Main_ForestArithmeticDerivatives",
+    "declarations": [
+      "SparseHalfSuite.ForestArithmetic.Expr.eval_coordinateLine_at",
+      "SparseHalfSuite.ForestArithmetic.coordinateLine_contains",
+      "SparseHalfSuite.ForestArithmetic.Expr.derivative_hasDerivAt",
+      "SparseHalfSuite.ForestArithmetic.Expr.derivative_enclosure"
+    ]
+  },
+  "TaylorDefinitions": {
+    "original": "..\\.aporithm\\research\\PAPER_FORMALIZACION_ERDOS128\\lean4\\Erdos128\\CertificateTaylorDefinitions.lean",
+    "source_sha256": "7cbcd80dec2f8655428fd6c3e7a0248349d08c829f197ca09807c707fea75e5a",
+    "upstream_toolchain": "4.19.0",
+    "new_module": "Main_ForestArithmeticTaylorDefinitions",
+    "declarations": [
+      "SparseHalfSuite.ForestArithmetic.trackedCenter_contains",
+      "SparseHalfSuite.ForestArithmetic.centerValueBox_contains",
+      "SparseHalfSuite.ForestArithmetic.trackedCenter_nil",
+      "SparseHalfSuite.ForestArithmetic.coordinateLine_self",
+      "SparseHalfSuite.ForestArithmetic.trackedCenter_cons",
+      "SparseHalfSuite.ForestArithmetic.coordinateDeviation_contains",
+      "SparseHalfSuite.ForestArithmetic.taylorDeviation_nil",
+      "SparseHalfSuite.ForestArithmetic.taylorDeviation_cons"
+    ]
+  },
+  "Taylor": {
+    "original": "..\\.aporithm\\research\\PAPER_FORMALIZACION_ERDOS128\\lean4\\Erdos128\\CertificateTaylor.lean",
+    "source_sha256": "2686f145e4ed551a318aa1f132c2aa242fa4d29c393771dfb1cc2b3a7a93e6b7",
+    "upstream_toolchain": "4.19.0",
+    "new_module": "Main_ForestArithmeticTaylor",
+    "declarations": [
+      "SparseHalfSuite.ForestArithmetic.parent_coordinate_difference_contains",
+      "SparseHalfSuite.ForestArithmetic.taylor_difference_contains",
+      "SparseHalfSuite.ForestArithmetic.taylor_contains",
+      "SparseHalfSuite.ForestArithmetic.Expr.taylor_contains"
+    ]
+  },
+  "Centered": {
+    "original": "..\\.aporithm\\research\\PAPER_FORMALIZACION_ERDOS128\\lean4\\Erdos128\\CertificateCentered.lean",
+    "source_sha256": "230b0172495ceebb9e9432a61db0de65f1f83358dafba152c5a49426753de8b7",
+    "upstream_toolchain": "4.19.0",
+    "new_module": "Main_ForestArithmeticCentered",
+    "declarations": [
+      "SparseHalfSuite.ForestArithmetic.exists_interval_slope",
+      "SparseHalfSuite.ForestArithmetic.difference_interval_contains",
+      "SparseHalfSuite.ForestArithmetic.QInterval.midpoint_contains",
+      "SparseHalfSuite.ForestArithmetic.centerAxis_contains",
+      "SparseHalfSuite.ForestArithmetic.coordinateLine_idempotent",
+      "SparseHalfSuite.ForestArithmetic.Expr.centered_difference_contains",
+      "SparseHalfSuite.ForestArithmetic.Expr.encloseCentered_sound"
+    ]
+  },
+  "Jet": {
+    "original": "..\\.aporithm\\research\\PAPER_FORMALIZACION_ERDOS128\\lean4\\Erdos128\\CertificateJet.lean",
+    "source_sha256": "3448d63f1cd61800380f4042df9780183917a25ee1a37cd14bb105b3cc9da78f",
+    "upstream_toolchain": "4.19.0",
+    "new_module": "Main_ForestArithmeticJet",
+    "declarations": [
+      "SparseHalfSuite.ForestArithmetic.JetSound.constant",
+      "SparseHalfSuite.ForestArithmetic.JetSound.variableJet",
+      "SparseHalfSuite.ForestArithmetic.JetSound.neg",
+      "SparseHalfSuite.ForestArithmetic.JetSound.add",
+      "SparseHalfSuite.ForestArithmetic.JetSound.mul",
+      "SparseHalfSuite.ForestArithmetic.JetSound.divPositive",
+      "SparseHalfSuite.ForestArithmetic.JetSound.powNonnegative"
+    ]
+  },
+  "ForwardJet": {
+    "original": "..\\.aporithm\\research\\PAPER_FORMALIZACION_ERDOS128\\lean4\\Erdos128\\CertificateForwardJet.lean",
+    "source_sha256": "d1538a7a9e3685d274e511dce9c530ab49208b344d0a11a2d9eff7a18570128e",
+    "upstream_toolchain": "4.19.0",
+    "new_module": "Main_ForestArithmeticForwardJet",
+    "declarations": [
+      "SparseHalfSuite.ForestArithmetic.JetSound.clip",
+      "SparseHalfSuite.ForestArithmetic.Expr.forwardJet_sound",
+      "SparseHalfSuite.ForestArithmetic.Expr.checkForwardUpper_sound",
+      "SparseHalfSuite.ForestArithmetic.ForwardJetControls.cancellation_upper",
+      "SparseHalfSuite.ForestArithmetic.ForwardJetControls.repeated_axis_upper",
+      "SparseHalfSuite.ForestArithmetic.ForwardJetControls.nuisance_not_frozen",
+      "SparseHalfSuite.ForestArithmetic.ForwardJetControls.division_zero_rejected",
+      "SparseHalfSuite.ForestArithmetic.ForwardJetControls.division_negative_rejected",
+      "SparseHalfSuite.ForestArithmetic.ForwardJetControls.nonsmooth_rejected",
+      "SparseHalfSuite.ForestArithmetic.ForwardJetControls.zero_power_cuts_unsupported",
+      "SparseHalfSuite.ForestArithmetic.ForwardJetControls.reciprocal_gradient_sign",
+      "SparseHalfSuite.ForestArithmetic.ForwardJetControls.square_gradient"
+    ]
+  },
+  "CenteredBernstein": {
+    "original": "..\\.aporithm\\research\\PAPER_FORMALIZACION_ERDOS128\\lean4\\Erdos128\\CertificateCenteredBernstein.lean",
+    "source_sha256": "2e04b5b359af6be250c33fce0c5adbaa879cf53f47736563ca77cd2789572b01",
+    "upstream_toolchain": "4.19.0",
+    "new_module": "Main_ForestArithmeticCenteredBernstein",
+    "declarations": [
+      "SparseHalfSuite.ForestArithmetic.Expr.checkUpperCentered_sound",
+      "SparseHalfSuite.ForestArithmetic.Expr.checkStrictUpperCentered_sound",
+      "SparseHalfSuite.ForestArithmetic.Expr.checkUpperCentered_substitute_sound",
+      "SparseHalfSuite.ForestArithmetic.checkCenteredParametricCubic_sound",
+      "SparseHalfSuite.ForestArithmetic.checkCenteredParametricQuadratic_sound",
+      "SparseHalfSuite.ForestArithmetic.checkCenteredParametricCubic_reject_reversed",
+      "SparseHalfSuite.ForestArithmetic.checkCenteredParametricQuadratic_reject_reversed",
+      "SparseHalfSuite.ForestArithmetic.centered_bernstein_cancellation_control",
+      "SparseHalfSuite.ForestArithmetic.ordinary_bernstein_dependency_rejection_control",
+      "SparseHalfSuite.ForestArithmetic.centered_bernstein_degenerate_control"
+    ]
+  },
+  "JetBernstein": {
+    "original": "..\\.aporithm\\research\\PAPER_FORMALIZACION_ERDOS128\\lean4\\Erdos128\\CertificateJetBernstein.lean",
+    "source_sha256": "b26f5c79904baa708ac238f162b9db119982ca107dec4e68799df0d1e8e05565",
+    "upstream_toolchain": "4.19.0",
+    "new_module": "Main_ForestArithmeticJetBernstein",
+    "declarations": [
+      "SparseHalfSuite.ForestArithmetic.coefficientForwardJets_sound",
+      "SparseHalfSuite.ForestArithmetic.rawWeightedFour_sound",
+      "SparseHalfSuite.ForestArithmetic.checkWeightedFour_sound",
+      "SparseHalfSuite.ForestArithmetic.checkJetParametricCubic_sound",
+      "SparseHalfSuite.ForestArithmetic.checkJetParametricQuadratic_sound",
+      "SparseHalfSuite.ForestArithmetic.checkJetParametricCubic_reject_reversed",
+      "SparseHalfSuite.ForestArithmetic.checkJetParametricQuadratic_reject_reversed",
+      "SparseHalfSuite.ForestArithmetic.JetBernsteinControls.cancellation_checked",
+      "SparseHalfSuite.ForestArithmetic.JetBernsteinControls.cancellation_cubic_checked",
+      "SparseHalfSuite.ForestArithmetic.JetBernsteinControls.degenerate_checked",
+      "SparseHalfSuite.ForestArithmetic.JetBernsteinControls.repeated_axis_checked",
+      "SparseHalfSuite.ForestArithmetic.JetBernsteinControls.signed_and_unused_fourth_checked"
+    ]
+  },
+  "SimpleGraphDefinitions": {
+    "original": "..\\.aporithm\\research\\PAPER_FORMALIZACION_ERDOS128\\lean4\\Erdos128\\Definitions.lean",
+    "source_sha256": "43f3750bd8390431d178d9c014b40d1da347ae529c0a91899d821017dec554dc",
+    "upstream_toolchain": "4.19.0",
+    "new_module": "Main_ShoreCalculusDefinitions",
+    "declarations": [
+      "SparseHalfSuite.ShoreCalculus.hasCheapHalf_hasHalfAtMost",
+      "SparseHalfSuite.ShoreCalculus.energy_eq_upperEnergy",
+      "SparseHalfSuite.ShoreCalculus.positiveNormalized_normalized",
+      "SparseHalfSuite.ShoreCalculus.proportionalHalf_feasible",
+      "SparseHalfSuite.ShoreCalculus.physicalHalf_nonempty",
+      "SparseHalfSuite.ShoreCalculus.energy_scale",
+      "SparseHalfSuite.ShoreCalculus.energy_proportionalHalf",
+      "SparseHalfSuite.ShoreCalculus.energy_nonneg",
+      "SparseHalfSuite.ShoreCalculus.energy_mono",
+      "SparseHalfSuite.ShoreCalculus.energy_le_half_mass_sq",
+      "SparseHalfSuite.ShoreCalculus.physicalHalf_energy_le_one_eighth"
+    ]
+  }
+}

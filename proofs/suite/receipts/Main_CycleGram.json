@@ -1,0 +1,10 @@
+{
+  "module": "Main_CycleGram",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.971340099989902,
+  "source": "55afa76bd22abc5cb6f661406a25a2c9b8193d76b89ae3e939c9e6c63cfbe7a3",
+  "olean": "51745b999452e132bf77f6df82671664ab506d6a8c0e48a07aaadbee2895620e",
+  "output": "'SparseHalfSuite.Cycle.edge_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.cycle_gram' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.cycle_cap_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.cycle_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

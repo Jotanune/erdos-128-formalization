@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyBankVector",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.091433099994902,
+  "source": "21dcbc977aceb3f9b5f7acd4c0d5ce21368607d4d3670b0ce2fdedfb0eb7e96c",
+  "olean": "59241aa78af275b3770aa4aa53b15180f0d5c192f2eb36866f9f64b89c3ead4a",
+  "output": "'SparseHalfSuite.ReplayBounds.packed_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.empty_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.padded_trial_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.output_has_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

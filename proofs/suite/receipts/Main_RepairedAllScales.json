@@ -1,0 +1,14 @@
+{
+  "module": "Main_RepairedAllScales",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.449431299988646,
+  "source": "db417b12c32628b027855b66e8b16c32681f25f94a50ae71ab7f3cc89a7c4a6d",
+  "olean": "976da38dd13c34182950fb50be4c2eff229b738ba182cc283e0827b2119b868b",
+  "local_import_sha256": {
+    "Main_RepairedScale": "17d8640d36cba9a543cba95d8cbe8dc4a22c9abe379a021ea39bde9ae0a72bbc",
+    "Main_RepairedCoverNumeric": "c4bec3e728bdd78e516793c109c4ced49c638b18ff321486db407fed11503d08"
+  },
+  "output": "'SparseHalfSuite.RepairedPhysical.all_scales' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

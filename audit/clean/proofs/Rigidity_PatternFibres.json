@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "4d2c581b1ec14035e08b5eb23aa29990d148e59d762633518d953de7fc60e7d1",
+  "olean": "271bd1bddc5e262cc7ad3cbec201ba553618f545cf26beb97acc0652bd75e934",
+  "threads": 1,
+  "seconds": 2.761915888000658,
+  "output": "'SparseHalfSuite.Graphon.fibre_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.fibre_total' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.fibre_ledger' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.fibre_miss' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.fibre_full' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

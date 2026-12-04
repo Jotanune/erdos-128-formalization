@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_AtomicPrices",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.126655599975493,
+  "source": "54b3bd19988f3805f956d902999ed21d3a296c2963c660cf862384ec882187eb",
+  "olean": "9350e5e6272117af701907092dec99c6d6ba09c31bcf0fb56e7b07cfde03d9d7",
+  "output": "'SparseHalfSuite.Pairs.law_on_set' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Pairs.finite_prices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Pairs.real_price_part' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Pairs.countable_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "5ce494e34e7f8379d3430951dfc5b61c5e159eab7515d30b8be9019ab64143cd",
+  "olean": "eea1d82b9d7b38c697f852398d8b7b17e7fc6c446e4e80ff196da1bd87342c97",
+  "threads": 1,
+  "seconds": 4.783209852001164,
+  "output": "'SparseHalfSuite.Cycle.graph_TF' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.cut_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredPrimaryFieldLaw",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.580296200001612,
+  "source": "be138cafee79fde0a68cc98774e1d93daf0bfb8a60299c6f2e135a36a6ae9f72",
+  "olean": "95068aea0d6b03aada0bbb773fed5bc96c9345de0df23637fd1ea518e5c141a3",
+  "local_import_sha256": {
+    "Main_ColoredPrimaryOrbit": "ad791054e28eff5268ce1c1d50645c351dedf670a99bcdacfe702714daa04ed8",
+    "Main_ColoredSparseOrbit": "243c9aa0764615f6621af9c7b507d6c2739927b1b139ef716c1f312ec3f6b099"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.keep_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.primary_raw_factor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.primary_field_price' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

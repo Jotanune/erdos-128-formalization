@@ -1,0 +1,10 @@
+{
+  "module": "Main_SpectralProjection",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.007174800033681,
+  "source": "befa73be3980b662b3b4de14f2dcd9bf75ce2dfb0d1422573b6942f958624152",
+  "olean": "f92d53b98b1e25dd7a7bd066a65b1804153f564212773fe5ff4a5a41f8876d5d",
+  "output": "'SparseHalfSuite.ReplayBounds.projection_error' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.padded_box' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.surviving_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

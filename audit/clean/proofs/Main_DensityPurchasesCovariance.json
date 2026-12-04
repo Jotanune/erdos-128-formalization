@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "cd1f14f3dbb56132d2535ee87b6cbaeb9a823d5c9f2a29aeb0da4d0b4f1a2818",
+  "olean": "9c42c279e49dcc8691a275e0580c568e6e0264982376d6516b2522d9fe30674e",
+  "threads": 1,
+  "seconds": 2.296004982999875,
+  "output": "'SparseHalfSuite.DensityWindow.centered_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.mean_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

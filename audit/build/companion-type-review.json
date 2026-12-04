@@ -1,0 +1,543 @@
+{
+  "scope": "Focused human review of hypotheses, scope and typed inputs for the three bilingual companions. The script rechecks source identities, statement order and archived proof-object receipts. It does not mechanically translate LaTeX into Lean.",
+  "articles": {
+    "companion_01_cayley": {
+      "sources": {
+        "en": {
+          "file": "companions/companion_01_cayley/en/cayley_en.tex",
+          "sha256": "9f50ea2de123c7dfb5d6b6987a163d895ba1e97ac1bafd11dcabfa228e27d150",
+          "statements": {
+            "c:four": "78afa9b862ba91a81192ed7b1e3f91170c8f22853c176de9f0392c7eb7fefb07",
+            "c:sign": "6da19a5cca632d1313e1eab95fee5396bf046cb6796abc0126d6e2a0f747986d",
+            "c:mono": "f4ac0a3079fdd12e8222f8dc66d47185e67114ddc8a5aafdc00dd9259a07eb7f",
+            "c:galois": "68f1acddd614f525959ed0717b125f3f98bb81aa8735a7d3f39636be07e86c52",
+            "c:octave": "0de7ff0534d16fea35d3ded5569d16a84249614a0bb263a4b364566187cf1829",
+            "c:fibres": "2db3ea0b8c3d55a79b620e9bc2c7e359c882b70b4091a8bf1ad82fe0dda94f05"
+          }
+        },
+        "es": {
+          "file": "companions/companion_01_cayley/es/cayley_es.tex",
+          "sha256": "c4139373a4a6b05845e0a2354f1f72d5f12774c7c73a43da4cf1ac29352c07d3",
+          "statements": {
+            "c:four": "65b93321e08a3286d1819e1de366b88baaad857c536417de7329973d322a4a49",
+            "c:sign": "cb0bc176c76feb03903f07aa783ef79f02955797e68cc6906a4f87e5c4db1b09",
+            "c:mono": "e12016645297d139c7091a30f81d27a81530a889d9bd1f36efc34d5510bf19e7",
+            "c:galois": "d7e79b6697351590323906844459a0506182e81e43d7aacc47494204f9d5a6d2",
+            "c:octave": "41cf1f9b2d49140c972d6a72fdfe9e211f6074069111d32c8ffed326954ff39d",
+            "c:fibres": "50b789a2fff53c0897e2bd58d89b6aaeb8478e20eef0bacd83f2e58e7434ac15"
+          }
+        }
+      },
+      "evidence": {
+        "c:four": [
+          {
+            "declaration": "SparseHalfSuite.Regular.cayley_four",
+            "module": "Cayley_Theorem",
+            "print_axioms": "'SparseHalfSuite.Regular.cayley_four' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          },
+          {
+            "declaration": "SparseHalfSuite.Regular.cayley_published",
+            "module": "Cayley_Theorem",
+            "print_axioms": "'SparseHalfSuite.Regular.cayley_published' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          }
+        ],
+        "c:sign": [
+          {
+            "declaration": "SparseHalfSuite.Regular.spectral_equality",
+            "module": "Cayley_Regular",
+            "print_axioms": "'SparseHalfSuite.Regular.spectral_equality' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          },
+          {
+            "declaration": "SparseHalfSuite.Regular.bisection",
+            "module": "Cayley_Bisection",
+            "print_axioms": "'SparseHalfSuite.Regular.bisection' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          },
+          {
+            "declaration": "SparseHalfSuite.Regular.equitable",
+            "module": "Cayley_Bisection",
+            "print_axioms": "'SparseHalfSuite.Regular.equitable' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          }
+        ],
+        "c:mono": [
+          {
+            "declaration": "SparseHalfSuite.Regular.monomial_basis",
+            "module": "Cayley_InducedBasis",
+            "print_axioms": "'SparseHalfSuite.Regular.monomial_basis' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          },
+          {
+            "declaration": "SparseHalfSuite.Regular.induced_intertwines",
+            "module": "Cayley_InducedBasis",
+            "print_axioms": "'SparseHalfSuite.Regular.induced_intertwines' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          }
+        ],
+        "c:galois": [
+          {
+            "declaration": "SparseHalfSuite.Regular.rational_criterion",
+            "module": "Cayley_RationalCriterion",
+            "print_axioms": "'SparseHalfSuite.Regular.rational_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          }
+        ],
+        "c:octave": [
+          {
+            "declaration": "SparseHalfSuite.Octagon.shore_cost",
+            "module": "Cayley_OctagonShore",
+            "print_axioms": "'SparseHalfSuite.Octagon.shore_cost' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          },
+          {
+            "declaration": "SparseHalfSuite.Octagon.fourier_modulus",
+            "module": "Cayley_Eight",
+            "print_axioms": "'SparseHalfSuite.Octagon.fourier_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          },
+          {
+            "declaration": "SparseHalfSuite.Octagon.low_frequency",
+            "module": "Cayley_Weights",
+            "print_axioms": "'SparseHalfSuite.Octagon.low_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          }
+        ],
+        "c:fibres": [
+          {
+            "declaration": "SparseHalfSuite.cayley_pullback",
+            "module": "Inertia_Fibres",
+            "print_axioms": "'SparseHalfSuite.cayley_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          }
+        ]
+      }
+    },
+    "companion_02_rigidity": {
+      "sources": {
+        "en": {
+          "file": "companions/companion_02_rigidity/en/rigidity_en.tex",
+          "sha256": "c2bf5ca436b08cbc7960561b38abb3c109aca75975ba1aeb2c9b4df5abb3d86e",
+          "statements": {
+            "r:equality": "15e7456b42503dc79f2f6a07a6cc199b3c0a8b6d6251578195749f525e064b1a",
+            "r:pairs": "8155ad004d9dc74c321daecddd05da19dd8b703a1bc1220bd74fb7055a6cc055",
+            "r:scalar": "a79ad700b4ea01fc23f5e33195a645c2c37af888545931fa3bd2f639d34d7734",
+            "r:window": "79875c80c4c46d19f37d07ae44c4f013034b7fb26103daac6945d0ca63098517",
+            "r:defects": "422d5e320a4bf7436cc985cbc438a1666d7b7525656111c0c9be4af0bd4befa0",
+            "r:kernel": "5c5af1ee302b31f52686d26306d77d1e28cd4d50c98b555e9f1d6f6ef4d15671"
+          }
+        },
+        "es": {
+          "file": "companions/companion_02_rigidity/es/rigidity_es.tex",
+          "sha256": "bb88a76b87f3b6062213450f441488da697fc46f078899611bef9f032e268f79",
+          "statements": {
+            "r:equality": "d1254645b13a39af32a5f1f37e0b74933a05efee2caac3771877a7c6cdc2e002",
+            "r:pairs": "9dfcbd67783e06be7b29bfd62fdc65e884001f0ee82bf962bb9d70e3c900f6d0",
+            "r:scalar": "13a2a77398d611f546a6ba214a50586159447ba425961468de563e7cf78acba2",
+            "r:window": "a2419fa2494706c3db236e7cc6aecf88031608b7505abfa761366d2e15217890",
+            "r:defects": "9ac8261a6d094f997cfc65da64906519ee466481966f47a8ca89c30a0c6da6d0",
+            "r:kernel": "3da00a94d4c63de4db929f94784a098e771e694340609916c7bb527ca47c604d"
+          }
+        }
+      },
+      "evidence": {
+        "r:equality": [
+          {
+            "declaration": "SparseHalfSuite.Graphon.unit_interval_equality_ae",
+            "module": "Rigidity_GraphonRepresentatives",
+            "print_axioms": "'SparseHalfSuite.Graphon.unit_interval_equality_ae' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          },
+          {
+            "declaration": "SparseHalfSuite.Graphon.isolated_remainder",
+            "module": "Rigidity_MeasurablePairs",
+            "print_axioms": "'SparseHalfSuite.Graphon.isolated_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          }
+        ],
+        "r:pairs": [
+          {
+            "declaration": "SparseHalfSuite.Graphon.exterior_pair_bound",
+            "module": "Rigidity_KernelPairBounds",
+            "print_axioms": "'SparseHalfSuite.Graphon.exterior_pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          }
+        ],
+        "r:scalar": [
+          {
+            "declaration": "SparseHalfSuite.Pairs.scalar",
+            "module": "Rigidity_Scalar",
+            "print_axioms": "'SparseHalfSuite.Pairs.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          },
+          {
+            "declaration": "SparseHalfSuite.Pairs.balance_pair",
+            "module": "Rigidity_Scalar",
+            "print_axioms": "'SparseHalfSuite.Pairs.balance_pair' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          }
+        ],
+        "r:window": [
+          {
+            "declaration": "SparseHalfSuite.Graphon.same_independence_window",
+            "module": "Rigidity_GraphonSameWindow",
+            "print_axioms": "'SparseHalfSuite.Graphon.same_independence_window' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          }
+        ],
+        "r:defects": [
+          {
+            "declaration": "SparseHalfSuite.Twins.quotient_parameters",
+            "module": "Rigidity_Quotient",
+            "print_axioms": "'SparseHalfSuite.Twins.quotient_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          },
+          {
+            "declaration": "SparseHalfSuite.Twins.finite_clebsch",
+            "module": "Rigidity_ClebschDefects",
+            "print_axioms": "'SparseHalfSuite.Twins.finite_clebsch' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          }
+        ],
+        "r:kernel": [
+          {
+            "declaration": "SparseHalfSuite.Graphon.zero_defect_quotient",
+            "module": "Rigidity_KernelQuotient",
+            "print_axioms": "'SparseHalfSuite.Graphon.zero_defect_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          },
+          {
+            "declaration": "SparseHalfSuite.Graphon.small_defect_window",
+            "module": "Rigidity_KernelDefectWindow",
+            "print_axioms": "'SparseHalfSuite.Graphon.small_defect_window' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          },
+          {
+            "declaration": "SparseHalfSuite.Graphon.small_clebsch_defect",
+            "module": "Rigidity_KernelDefectWindow",
+            "print_axioms": "'SparseHalfSuite.Graphon.small_clebsch_defect' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          }
+        ]
+      }
+    },
+    "companion_03_inertia_structure": {
+      "sources": {
+        "en": {
+          "file": "companions/companion_03_inertia_structure/en/inertia_en.tex",
+          "sha256": "53a043a9a029fa099f2dbc67db006985f23c091b95e8da40fb144861d5cf3771",
+          "statements": {
+            "i:inertia": "6d0520f8467076112bc5337b15f475ccdaac64c76d015229446c231ebbb7cc84",
+            "i:schur": "efa6a8808617b45bfc65f6b790882155d06624a969bc8ecd33866ab9bde44dc3",
+            "i:balance": "d1ef1c0cffe2e86df90d10dc5537a6bd8e6f988108d48b01bba54e1a25a197bf",
+            "i:path": "3e8b7a2215ac848cac95a3f048d19a0b437b213fb9b6d0a569114d19f759fd11",
+            "i:width": "6fe717ffbed8dbb32ec3b2aecbb1275630fe44749091566fc2c352de016e25a8"
+          }
+        },
+        "es": {
+          "file": "companions/companion_03_inertia_structure/es/inertia_es.tex",
+          "sha256": "ec7b0ffd476f21cdb66a2d350fd8ffe6b10d8f4c310f5c570866d19c54c0773f",
+          "statements": {
+            "i:inertia": "93015a4b8a9088d949a97cbebdad5987ed2ce5950996df862b695807b10b9796",
+            "i:schur": "824dc82fc87c1523d77e6c7962069af9ecd2a5ecd79083963625dc11b17a4d48",
+            "i:balance": "2732ff6184ad85e0c8ba8c7b1e86dc40e884276a259ced2499c9a4a8dd143441",
+            "i:path": "b2a07bec01e9b0fc055afaf9e7ba744bb3a152c9d4e6c0c9deb5bca824489f09",
+            "i:width": "3ca3cfe1f6f02cf21af87cb5a42a229edf3275530c2c9ac1136f6bb0fdb54163"
+          }
+        }
+      },
+      "evidence": {
+        "i:inertia": [
+          {
+            "declaration": "SparseHalfSuite.InertiaTheorem.connected_model",
+            "module": "Inertia_Theorem",
+            "print_axioms": "'SparseHalfSuite.InertiaTheorem.connected_model' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          },
+          {
+            "declaration": "SparseHalfSuite.InertiaTheorem.physical_bound",
+            "module": "Inertia_Theorem",
+            "print_axioms": "'SparseHalfSuite.InertiaTheorem.physical_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          }
+        ],
+        "i:schur": [
+          {
+            "declaration": "SparseHalfSuite.Schur.induced_schur",
+            "module": "Inertia_InducedSchur",
+            "print_axioms": "'SparseHalfSuite.Schur.induced_schur' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          },
+          {
+            "declaration": "SparseHalfSuite.Schur.equal_contacts",
+            "module": "Inertia_Schur",
+            "print_axioms": "'SparseHalfSuite.Schur.equal_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          },
+          {
+            "declaration": "SparseHalfSuite.Schur.same_mask_rows",
+            "module": "Inertia_ContactHost",
+            "print_axioms": "'SparseHalfSuite.Schur.same_mask_rows' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          }
+        ],
+        "i:balance": [
+          {
+            "declaration": "SparseHalfSuite.Balance.balance",
+            "module": "Inertia_Balance",
+            "print_axioms": "'SparseHalfSuite.Balance.balance' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          }
+        ],
+        "i:path": [
+          {
+            "declaration": "SparseHalfSuite.PathStructure.remaining_contains_path",
+            "module": "Inertia_PairedShore",
+            "print_axioms": "'SparseHalfSuite.PathStructure.remaining_contains_path' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          },
+          {
+            "declaration": "SparseHalfSuite.PathStructure.antineighborhood_four",
+            "module": "Inertia_Antineighborhood",
+            "print_axioms": "'SparseHalfSuite.PathStructure.antineighborhood_four' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          }
+        ],
+        "i:width": [
+          {
+            "declaration": "SparseHalfSuite.TreeBags.treewidth_five",
+            "module": "Inertia_Width",
+            "print_axioms": "'SparseHalfSuite.TreeBags.treewidth_five' depends on axioms: [propext, Classical.choice, Quot.sound]"
+          }
+        ]
+      }
+    }
+  },
+  "examples": {
+    "cayley_examples": [
+      {
+        "declaration": "SparseHalfSuite.FiniteCheck.Quaternion.exact_half",
+        "module": "Model_Quaternion",
+        "print_axioms": "'SparseHalfSuite.FiniteCheck.Quaternion.exact_half' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      {
+        "declaration": "SparseHalfSuite.FiniteCheck.Wagner.exact_half",
+        "module": "Model_Wagner",
+        "print_axioms": "'SparseHalfSuite.FiniteCheck.Wagner.exact_half' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      {
+        "declaration": "SparseHalfSuite.FiniteCheck.Clebsch.exact_half",
+        "module": "Model_Clebsch",
+        "print_axioms": "'SparseHalfSuite.FiniteCheck.Clebsch.exact_half' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      {
+        "declaration": "SparseHalfSuite.FiniteCheck.Petersen.exact_half",
+        "module": "Model_Petersen",
+        "print_axioms": "'SparseHalfSuite.FiniteCheck.Petersen.exact_half' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      {
+        "declaration": "SparseHalfSuite.FiniteCheck.Petersen.strict_spectral_gap",
+        "module": "Model_PetersenSpectrum",
+        "print_axioms": "'SparseHalfSuite.FiniteCheck.Petersen.strict_spectral_gap' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    ],
+    "rigidity_examples": [
+      {
+        "declaration": "SparseHalfSuite.FiniteCheck.Pentagon.exact_half",
+        "module": "Model_Pentagon",
+        "print_axioms": "'SparseHalfSuite.FiniteCheck.Pentagon.exact_half' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      {
+        "declaration": "SparseHalfSuite.FiniteCheck.Petersen.exact_half",
+        "module": "Model_Petersen",
+        "print_axioms": "'SparseHalfSuite.FiniteCheck.Petersen.exact_half' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      {
+        "declaration": "SparseHalfSuite.Deletion.sharp_radius",
+        "module": "Rigidity_SharpDeletion",
+        "print_axioms": "'SparseHalfSuite.Deletion.sharp_radius' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      {
+        "declaration": "SparseHalfSuite.Deletion.deletion_radius",
+        "module": "Rigidity_RotationCore",
+        "print_axioms": "'SparseHalfSuite.Deletion.deletion_radius' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    ],
+    "inertia_contact_and_petersen_checks": [
+      {
+        "declaration": "SparseHalfSuite.Schur.small_host_from_block",
+        "module": "Inertia_ContactHost",
+        "print_axioms": "'SparseHalfSuite.Schur.small_host_from_block' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      {
+        "declaration": "SparseHalfSuite.PetersenPieces.receipt_response",
+        "module": "Inertia_PetersenInterface",
+        "print_axioms": "'SparseHalfSuite.PetersenPieces.receipt_response' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      {
+        "declaration": "SparseHalfSuite.PieceCover.exact_cover",
+        "module": "Inertia_CoverExact",
+        "print_axioms": "'SparseHalfSuite.PieceCover.exact_cover' does not depend on any axioms"
+      }
+    ]
+  },
+  "module_sha256": {
+    "Cayley_Bisection": {
+      "source": "9ef187f6042e77b739e1d57dc1e0e78b852f06a85b8f1bf2485b0eab131aad87",
+      "olean": "e5d082beaef72d8649e750863c019f1dde8fae1e2eb74e2674d7a86637278125",
+      "receipt": "0e978f94c80670d4a20da8bd1829c6dc3eaae8bb9e4e5a1eb2a7ef8631330837"
+    },
+    "Cayley_Eight": {
+      "source": "40749881c8b47dde810b3dd5508e26909bdc1597c55497915e86dbe9b5b37421",
+      "olean": "2397eeaaa0a6e8073c5414e65e6e2eaa3bf96522625a6456fa05ee83aad41c28",
+      "receipt": "619a5d0898fe73ca08ccad52b095020a88d261e59ce353b09cd5ad18b2fb5ba6"
+    },
+    "Cayley_InducedBasis": {
+      "source": "de94b95235df4b48b9490ae72d77263fa4ceb550e80072e909c3accb00ddc134",
+      "olean": "b8806fb0da6aafbfbddf87ab20d234e359ad44b43ec4a4f3ded99d299e177b7f",
+      "receipt": "da841670db575a9f74d5bdb6640876de0fb70f4632349570e3aa8126d2cc1614"
+    },
+    "Cayley_OctagonShore": {
+      "source": "762defa1fc0655772b413460ab006811b3573721c02d352cec5d3a8472d9703c",
+      "olean": "0d14e9bddebbdf100cdf192a84c7b0215c9cf3f12af2c2a680c6f75527791a2f",
+      "receipt": "eff44dbc5223d2d96d62d22594cb7373bc1409acc91cd70c021ac47045bbd96e"
+    },
+    "Cayley_RationalCriterion": {
+      "source": "d74f8e451bf880e08b9336ec75d3daa7a46a2b14d7c0008f6633af432164e618",
+      "olean": "4c5bae70eb40a82877cf77539bf1eb7574a140fb1aae9d26d5269d4107ffe734",
+      "receipt": "79d92228b69cfb8e9fbdb20598d6242d5e5badeb7099ce4fb62ab5661a054a3d"
+    },
+    "Cayley_Regular": {
+      "source": "974d2be38778bac28f266b7a9040437573c74130828b8315db9ab7919135bd19",
+      "olean": "67a76d9d629f21918f40540ace182c51b7facdd8df8f848f463352ec49f77361",
+      "receipt": "32b281f3ac2cd7557bd475a8703e1077bc9b06b5a1f0a37af34c060e80285a09"
+    },
+    "Cayley_Theorem": {
+      "source": "e8c675b595d38a23a97967f5bbcfdf29193a35f98c49ee766002138902196472",
+      "olean": "555d19694d1d077ebccb0005accf0504b1fa3dc0d96900ef8b082280ab19b231",
+      "receipt": "830b2cc5b56d877526d0ec8f187c9e883eebf4392f2cb53f1282a909e6e24d66"
+    },
+    "Cayley_Weights": {
+      "source": "d8e7fe4b62506008f43f4a0dbb3b9209969a3226621c43db5083b87ce327def5",
+      "olean": "d9694f345e911fada344bd21c0c48bc40cf2477fc0c4dd15d155c84d93502d49",
+      "receipt": "e386ecf0a5ba2c7c7a69d5e33402b33d137ff5ef95e411c0f9811e9eee7c4c78"
+    },
+    "Inertia_Antineighborhood": {
+      "source": "06ae8afc9977215a9d93e1d9099dee34d7b05548c9a16758d358da93d2b9e1ed",
+      "olean": "979c37c4cfce45190065b074fa99b20a14eb1440d85b1bfd48fe7472dcd692b3",
+      "receipt": "e5069b52dfdcdbc376da7b7ad4ff18d213d1e1221d5a67b2a8a83d027cf622d7"
+    },
+    "Inertia_Balance": {
+      "source": "1d7ef85f6944d9ad9e11e72ebde0b1277b94f008a4c64f0bb6dfe051dd5016bb",
+      "olean": "b228289e4df6f3e53fe750a738237b66f85975a5882d200bfc1a542531325c86",
+      "receipt": "db5f37108a2fe5c18819f671bb0c05f8d4ff480490d33adedb8f03c2fc61da48"
+    },
+    "Inertia_ContactHost": {
+      "source": "3b63c38568e790254ae0ad4ac531e3f44769e196b81e7396c4e28af5a14bf32a",
+      "olean": "7abc79518393d1d823de9a841a483329e5155201eca7680741dc914e9a131b94",
+      "receipt": "f8b25bcaae63e77592fe50238ae4ee6893cead0b8b7d2ed44bad9c7abb5d1c96"
+    },
+    "Inertia_CoverExact": {
+      "source": "dba2012fb44adbce924182a642960e9bcf5e62da5fc4d02922ad6534b5f1e6f9",
+      "olean": "864386411a4e31ae449379a6ea8417095c682cd7488ea976c9c796960582e720",
+      "receipt": "ccb864b278dcdfa3069053d907a7bffb5a8416ad5deafa61694f07025de5e010"
+    },
+    "Inertia_Fibres": {
+      "source": "19d63cc81226f3ff01339f09c2779ef4b10308e7f88f8b3e39a182e586d4a481",
+      "olean": "e6f888381775d73e0ebd89d80129ab9144bd3c8478e67595f8d30c49a6f9edeb",
+      "receipt": "45efc62ca33259ae9e97f892f214c7f2bfc433f1870a5d50af0b915f382da943"
+    },
+    "Inertia_InducedSchur": {
+      "source": "a038a122063bec55cb0e6acbf41d8db27f9931bd42c722fd14242a11bb705a5b",
+      "olean": "9a5b7dfa9b3f4ffa8f613968e6d2aeacc87f863d8f14d1cef2546b59f01af373",
+      "receipt": "9f8dc0c9390d1efc4dd55afa80c51c374da72909b7ab3818d309703d2a677693"
+    },
+    "Inertia_PairedShore": {
+      "source": "bc49417f92e44d3fc0b94c5fd62cb601369035150a7c1536e77211e6cf7522bb",
+      "olean": "a44dbe0b5ef27cb4c111ed4bb96d943ccfe197ec592ec77aad5f1120a208180e",
+      "receipt": "46736b76f2a06d4223c9a51d13841e7eed55f2145f4e1c6914befcfc9fad99dc"
+    },
+    "Inertia_PetersenInterface": {
+      "source": "c2016b3d0453b26de52cfaaed071a48b7eca103d8e8f2de9d6843a9f0f21aa48",
+      "olean": "6ebd8af281b411b16338c83dd93a41948fdde29e5ec26597eeada8799f4087a7",
+      "receipt": "a6d3ef70cc130652d90b0f02f14e8b66cdd512ce8ef11b37751f170f62d2b073"
+    },
+    "Inertia_Schur": {
+      "source": "cf3eb1f8a486d56f999208fe64de8631a9ac29c309292d664a38f84b7fc7587f",
+      "olean": "37b4425b5a805aea1bdac4a109a74fe57071057ff192d2af490950e8d7e844f2",
+      "receipt": "e40643e0addd606a8427c5e7b08d3d0da252696962c57c35571ce0fb198ff160"
+    },
+    "Inertia_Theorem": {
+      "source": "b0fb41ae9f731524647f99996e000b8f714590eee34a210ebe2c88cb0bdae3ba",
+      "olean": "f2e26da1258c0a437e538225b0c2c4d41fc151ce5044436ef084be49681274d2",
+      "receipt": "fabe42bb59f9b7c7517770325f737333d8bcb9ed99d7385f96af256790d67fa2"
+    },
+    "Inertia_Width": {
+      "source": "2e0ce189cf25d91b058010cca7d3e63ba7394b7726ed230583945d008983a7f8",
+      "olean": "c72c938708a2ddb933a32e3b7b12d07c3e0ea6c2f371235794ee83bf38e246c4",
+      "receipt": "457fd1d3af2a2e9cfee0eaabb5157d2ae49a26f7cec200e9a09b2eae3304fd56"
+    },
+    "Model_Clebsch": {
+      "source": "1ee4c6fdabbac56409bf76fed303baec8cd1b9954a9972a9bcd5cc9f0b9ee2c9",
+      "olean": "0a4a1da1ad7fce76c24643b5840d407b41424a0ac5971af268c2e465d287515f",
+      "receipt": "5512d0edd6a9e727f6fca8ad5609978fa9f1b09228aa5a74b0ec4446d096752d"
+    },
+    "Model_Pentagon": {
+      "source": "3841786e872b0645f8ad8907a0c46a2409d4e9e7be52945c968c267539dfc9b4",
+      "olean": "bd821cf776dea9c80d7f7f3ead3d2f289b10d1bb80fd5070d03484d73083a891",
+      "receipt": "58d7a6f33d9be69ec402de0f67a4e00cbf787c2abb03cf7bc69c60fb5a08256e"
+    },
+    "Model_Petersen": {
+      "source": "6baabdec5eda8d85c8218fd3506bdf527ef31c54a138a87dfea749b4f8e5c87c",
+      "olean": "f13df23021910e0abcd9319ecfc9498ee3b54875d6b66660c3a3c800e7da1a93",
+      "receipt": "367c96155114d57589f6bb502024aaa88f32c706d52edf561142edebcc800bb6"
+    },
+    "Model_PetersenSpectrum": {
+      "source": "ae9d22b916a5744d25ee7d134e0227a668d76c8f651a0985db3f965a0ffd513c",
+      "olean": "f55ed59773fd083b91cf51316d2faef9090f806d4a2c4e3bf8e97fd286faadaf",
+      "receipt": "2ca3c9118050e02fb21e51a3fe532d51c8467f96d756a5c26ad72e10f2b81378"
+    },
+    "Model_Quaternion": {
+      "source": "c181f67227a52ada32aab3bbc6bdbc9e9fb83866c1beb89cd6dc6d6575a1dd8d",
+      "olean": "e5614e957506d585a05f6f3c567dde947868b692b60c5797885cb02d5e369107",
+      "receipt": "b65e7ae1f442769675671612a85026374b9ea353a74ec4bfed7ddf5db905d549"
+    },
+    "Model_Wagner": {
+      "source": "5281943a4a10b50893b5b8438751abe486742d17df2719f7bd753f1824a62c58",
+      "olean": "411d13c6b177c99d17416bfd235025a9cc644c3c51e18895277618158133adfd",
+      "receipt": "742bafc2f28f4fdf0d89a6af497a4ee511f101748efbffa519c63e9de8b8d393"
+    },
+    "Rigidity_ClebschDefects": {
+      "source": "b23d15fbf8eae1429fd905233b37edc73a92d1fe65888d0877b551be5118f042",
+      "olean": "bcdbb258360f565ccbee3a152110b417c01cc264837d9ef864e7cc3e6b4f4b6d",
+      "receipt": "e591e0d04bf1eed4f50a48b5d60ff3b3b5c003d66371b012d2cb9dcbbfbaaa62"
+    },
+    "Rigidity_GraphonRepresentatives": {
+      "source": "3bd55eec8368d6af8c42d241df8e57a47dc6d39645286145ae58f582393e0bdd",
+      "olean": "0c0b990e34ffa062b608c208d16ba15f4cf65ec606474ca39ebb9d720ac1600e",
+      "receipt": "5d51d5dc44b71dbd06fd5174a6f4e077ade675a486cac3c7973a62f67a4a7458"
+    },
+    "Rigidity_GraphonSameWindow": {
+      "source": "9214935c94c8af79e27c59df15c8adba4932d50d67d4449652874054d48f6997",
+      "olean": "ddec23bcc8ad320b212ecd7c916c047a159c3b9fd90daa0486b611e453eccab6",
+      "receipt": "7fb6c5f2955c7500aec9c402de87cac2b8f21d992b614ceb5a0ecc606d3e8956"
+    },
+    "Rigidity_KernelDefectWindow": {
+      "source": "8bd0220514c4f7da19e25a2d07037231f57d4eb96d7032ff95d5245cb84bbeb9",
+      "olean": "c0dfa381c313a727cabcf8b3c13bfad245ffe9a1dd08a224c6fac710c36b38cc",
+      "receipt": "58bc13a4dd42e9a896a4696c8257700264a779ca37eef7c226c0ed8fa031f07a"
+    },
+    "Rigidity_KernelPairBounds": {
+      "source": "9826be934d64debb568ad59c3eb0103f5c13912ea3f323ccb35577d3ce548b47",
+      "olean": "5f85fc861244b3d16b5444e0b4a4ba92449d223456c87b4539e14a5ea7dc7549",
+      "receipt": "d09928c0e1e83a52951a5536d0b32f6a228cefe8daa59a6073577a4532534570"
+    },
+    "Rigidity_KernelQuotient": {
+      "source": "120116bcb4586323fcd0161697ea889ffe4cab455b7ba99d248802a01a10d655",
+      "olean": "78a06dd578adad8675491cd9da5646fca212d40a3ba119febc4e56d07f43aa7a",
+      "receipt": "f07ab673e1a556ccddcbda6b0e3ab4ab48e99cb752ede2cfa71f960254b72bbe"
+    },
+    "Rigidity_MeasurablePairs": {
+      "source": "5c7c7f00776da60f1bbd13d6c4ada6df2067e50fe5c73690e165e347efc885ac",
+      "olean": "21a4aa02d6476cb4a97f705b683ecb71111d456ac5543fb177c166ec679dbd4a",
+      "receipt": "7e46a13ff7faacf18a78461b3fc789a701040c55bb5794122fbb93e9a7128999"
+    },
+    "Rigidity_Quotient": {
+      "source": "38b237b7238ecafdb19163c5b1c2dbead556441f6294aa70ac350a0c01ad99ef",
+      "olean": "87b1b38da62f7db0bb9edf683a365055eb073765fe6b6f2b24f4cb2ec79050cb",
+      "receipt": "3736df3267f6923eab8c0db36730b607bdd1b5bb6974f6b7953dba7ff3b5a116"
+    },
+    "Rigidity_RotationCore": {
+      "source": "c73f8c28bd86ad1ad16d3d589590ab12b322923f607a8f8bb7e364d5e975d280",
+      "olean": "2617fc72db7520ddfb794c69107a86e3f565ad441bcc39b7d42da9722b560760",
+      "receipt": "c132d45b26806f98deb096f6829a7c21d46f62052f21f1cf819f18374699e117"
+    },
+    "Rigidity_Scalar": {
+      "source": "017ab9898fc0b004d871e0d8a24a207a9565f7f18d87e6b8a60fff7f323fffd5",
+      "olean": "8c96ea49bb6790a883d0da3208d34440c3be0e7cf181cc9e870a13e2ac6dfdd9",
+      "receipt": "116831ab99e6261b86658493368034dd90eda34e1018382939472b104212137d"
+    },
+    "Rigidity_SharpDeletion": {
+      "source": "87301360c558acacc814d449eb6825c0ba150c394dcb192faa4b2b37b42b1d4c",
+      "olean": "64e8bce8fe204329020928e77bffb7a72d6446fc4006dcabe53cc1af1b0da2b8",
+      "receipt": "c03e075ce8c8afb6dca99273f71b99e7d434d73381ea70a2e4c9857c5263ee66"
+    }
+  },
+  "numbered_statements": 17,
+  "interpretation": [
+    "The Cayley identity applies also in degree zero; the balanced sign bisection requires positive degree. The numerical 15/752 bound additionally needs triangle-freeness and the published unweighted signless bound.",
+    "The rigidity classification requires triangle-freeness. The elementary graph edge sum describes the binary step graphon lifted from a finite simple graph. The equality proof is on the Lebesgue unit interval modulo null sets. The independence window uses compactness, finite approximation and published stability of both models. The general small-defect bound uses counting, compactness and the strongly regular sparse-half bound.",
+    "The inertia quotient theorem treats the connected nonbipartite component. The physical result permits the closed simplex and uses the finite small-host input. The first-variation bound requires an interior local maximum. The induced-path application uses the paired-shore result. Treewidth requires global support minimality and maximality of the support itself, plus the small-host and separator input."
+  ]
+}

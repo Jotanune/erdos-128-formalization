@@ -1,0 +1,15 @@
+{
+  "module": "Main_DensityPurchasesWindow",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.982111699995585,
+  "source": "b055b75a2181c086ede23e77d11b4c5e565645a4253ab676f9067c6db3e49985",
+  "olean": "76721d79e76fd3b78097c75f99f5187a04917040468fdbc183823354ea2a753a",
+  "local_import_sha256": {
+    "Main_DensityPurchasesTrace": "8928025b6aeaf930c08b7825da5939a48620f00f2b75a62f1587ab56732cef8b",
+    "Main_DensityPurchasesWindowScalar": "531ae121aa49249e56d25d84a85fd5865d10ef53e59287627ceba867bda3d27e",
+    "Rigidity_ThreeBlocks": "f8e895b59893d598539251897d21d09c234cf2c7123d2f111da3d049ba31667b"
+  },
+  "output": "'SparseHalfSuite.DensityWindow.smaller_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.screen_from_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_HexagonBandMass",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.97092110000085,
+  "source": "8eb8bf394fc3d5db7e76cf003766d215477df05aec8215957e01f657dba85e3c",
+  "olean": "e1ff83cd50cc088dfae85a33caa92e5a850fc65edd698f64120790dcf6d84ac2",
+  "output": "'SparseHalfSuite.Graphon.Hexagon.selected_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.band_live' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.band_population' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.band_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.band_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_Theorem",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.928445999976248,
+  "source": "b0fb41ae9f731524647f99996e000b8f714590eee34a210ebe2c88cb0bdae3ba",
+  "olean": "f2e26da1258c0a437e538225b0c2c4d41fc151ce5044436ef084be49681274d2",
+  "output": "'SparseHalfSuite.InertiaTheorem.incident' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.InertiaTheorem.model_of_labels' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.InertiaTheorem.connected_model' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.InertiaTheorem.physical_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

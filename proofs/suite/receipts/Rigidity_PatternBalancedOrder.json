@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_PatternBalancedOrder",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.358548999996856,
+  "source": "f819d3dacfd431dbf3231fc1d50624c5bfcc6fc6fd89272b7202391f3c40c8b3",
+  "olean": "1dd1324da48ed24aad4c4cc5b0f8cf1f3de42209e48be3052de12a6cd049bb20",
+  "output": "'SparseHalfSuite.Graphon.PatternTriangle.balanced_descends' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.PatternTriangle.distinct_levels' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

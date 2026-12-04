@@ -1,0 +1,143 @@
+{
+  "brief_sha256": "b489ac58eac40007cfd50d6e02ac4e6b65027d504e430f5ce48e1be04901be9a",
+  "arithmetic": {
+    "cut_cap": "411/10000",
+    "target": "489/20000",
+    "density_ceiling": "83/800",
+    "density_margins": [
+      "627/8000000",
+      "3427/8000000",
+      "2258273/5242880000"
+    ],
+    "moment_derivative_numerator_lower": "294863/500000",
+    "moment_upper": "-90271/878240000",
+    "contradiction_gaps": [
+      "213/160000",
+      "39/10000",
+      "159/640000",
+      "611091/67108864000"
+    ],
+    "minimum_contradiction_gap": "611091/67108864000"
+  },
+  "proof_profiles": {
+    "q": "1/5",
+    "controls": [
+      [
+        0,
+        "1/5",
+        "complement",
+        "5/256"
+      ],
+      [
+        0,
+        "1/5",
+        "removal",
+        "5/256"
+      ],
+      [
+        1,
+        "2/5",
+        "removal",
+        "7/256"
+      ],
+      [
+        2,
+        "1/5",
+        "complement",
+        "3/256"
+      ],
+      [
+        2,
+        "1/5",
+        "removal",
+        "3/256"
+      ],
+      [
+        3,
+        "2/5",
+        "removal",
+        "7/256"
+      ],
+      [
+        4,
+        "1/5",
+        "complement",
+        "5/256"
+      ],
+      [
+        4,
+        "1/5",
+        "removal",
+        "5/256"
+      ],
+      [
+        5,
+        "1/5",
+        "complement",
+        "9/256"
+      ],
+      [
+        5,
+        "1/5",
+        "removal",
+        "9/256"
+      ],
+      [
+        6,
+        "1/10",
+        "complement",
+        "1/36"
+      ],
+      [
+        7,
+        "1/10",
+        "complement",
+        "1/36"
+      ],
+      [
+        8,
+        0,
+        "complement",
+        "11/400"
+      ]
+    ]
+  },
+  "prior_guards": {
+    "historical_cut_cap": "401/10000",
+    "historical_bound_at_cut_cap": "24043/1000000",
+    "historical_density_and_moment": {
+      "density_ceiling": "203/2000",
+      "density_margins": [
+        "115123/2000000000",
+        "192123/2000000000",
+        "573247/5242880000"
+      ],
+      "moment_derivative_numerator_lower": "75131/125000",
+      "moment_upper": "-65407/548000000"
+    },
+    "b2_cut_cap": "103/2500",
+    "b2_threshold": "2449/100000",
+    "b2_threshold_gap": "1/25000",
+    "two_reference_cut_cap": "1764/42025",
+    "two_reference_threshold": "31/1250",
+    "v6_minimum_cut": "39953/940000"
+  },
+  "checkpoint": {
+    "checkpoint_sha256": "210eaa81ee571963bc8bade1d250f07cdff8a2923f94600101838964260687d3",
+    "pending_boxes": 123,
+    "boxes_clipped_in_extension": 78,
+    "full_boxes_closed": 0,
+    "added_volume_fraction": "8428728832/21532919685",
+    "full_guard_volume_fraction": "46358008576/107664598425",
+    "pinch_i_minus_cut_cap": "683/470000",
+    "guard_comparison_witness_in_checkpoint_relaxation": {
+      "x": "10671/25600",
+      "zeta": "115/256",
+      "i": "203/5000",
+      "L": "217/512",
+      "rho": "9638559259/33554432000",
+      "alpha_parameter": "11/30"
+    }
+  },
+  "scope_mutations_rejected": 4
+}

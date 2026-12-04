@@ -1,0 +1,10 @@
+{
+  "module": "Main_SmallFace",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.072000499989372,
+  "source": "d98b1dbddd8e19d9a94603ec2b9e7c2bd08244456e6422ba8867f31ef2e89728",
+  "olean": "067cf4df92370045ecd09573851275678155e43969400eacda6d7ba657dd21e5",
+  "output": "'SparseHalfSuite.DegreeReduction.small_face' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DegreeReduction.light_site' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DegreeReduction.restore' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

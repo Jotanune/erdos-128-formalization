@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyTreeClock",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.667456800001673,
+  "source": "13497101ff517525a79f969c81918dbe84af2de63bc5348dc208792f65642070",
+  "olean": "4a5bed8f3e9aebcfe41881099b5564a1475a06d3f71c91fdaa0eda2fbc6cb47e",
+  "output": "'SparseHalfSuite.ReplayBounds.measured_clock' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.physical_fork_odds' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

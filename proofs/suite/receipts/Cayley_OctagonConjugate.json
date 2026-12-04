@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_OctagonConjugate",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 18.16804860002594,
+  "source": "e8fae4894e2e5348d0e5b73b54e0a14cc44438d1d9c484f2f46dd3a08688ca8a",
+  "olean": "c67fb10e4154f46a447b65649c64ee1844a2c41f43090ec8ed507f1e58eb7624",
+  "output": "'SparseHalfSuite.Octagon.conjugate_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Octagon.eigen_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Octagon.octagonal_shores' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

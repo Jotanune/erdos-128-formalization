@@ -1,0 +1,30 @@
+{
+  "name": "mainTypes_40",
+  "command": [
+    "wsl",
+    "-d",
+    "Ubuntu-24.04",
+    "--user",
+    "root",
+    "--cd",
+    "/mnt/d/Proyectos/Mates/Erdos128/arxiv_suite_v2/build/printed-theorem-types",
+    "--exec",
+    "/usr/bin/timeout",
+    "-k",
+    "0.1",
+    "59",
+    "/usr/bin/unshare",
+    "--mount",
+    "--propagation",
+    "private",
+    "/bin/bash",
+    "./lean_native.sh",
+    "mainTypes_40.lean"
+  ],
+  "seconds": 14.370323700015433,
+  "returncode": 0,
+  "threads": 1,
+  "timeout": 59,
+  "output": "TYPE SparseHalfSuite.BipartiteLaw.centered_floor\n@SparseHalfSuite.BipartiteLaw.centered_floor : ∀ {I Ω : Type} [inst : Fintype I] [inst_1 : DecidableEq I] (s : Finset I)\n  (w : R3Spectral.V I) (F : Submodule ℝ (Ω → ℝ)) (expect : ↥F →ₗ[ℝ] ℝ),\n  (∀ (u : ↥F), (∀ (ω : Ω), 0 ≤ ↑u ω) → 0 ≤ expect u) →\n    ∀ (coord : I → ↥F),\n      (∀ (ω : Ω), (fun i => ↑(coord i) ω) ∈ SparseHalfSuite.halves w) →\n        (∀ (i : I), expect (coord i) = w i / 2) →\n          ∀ (cost : ↥F),\n            (∀ (ω : Ω),\n                ↑cost ω = SparseHalfSuite.energy (SparseHalfSuite.BipartiteLaw.crossGraph s) fun i => ↑(coord i) ω) →\n              let b := ∑ i ∈ s, w i;\n              b * (1 / 2 - b) / 2 ≤ expect cost\n'SparseHalfSuite.BipartiteLaw.centered_floor' depends on axioms: [propext, Classical.choice, Quot.sound]\nTYPE SparseHalfSuite.ReplayBounds.certificate_oriented_cost\nSparseHalfSuite.ReplayBounds.certificate_oriented_cost : ∀ (d : R2Replay.Data) (ps : List SpectralReplay.Proposal)\n  {a b : ℕ},\n  0 < b →\n    d.graph.valid = Bool.true →\n      SparseHalfSuite.ReplayBounds.CheckSpread d →\n        SparseHalfSuite.ReplayBounds.certificatePrice d ps a b = Bool.true →\n          SparseHalfSuite.ReplayBounds.OrientedPolicyCost d ps (↑a / ↑b)\n'SparseHalfSuite.ReplayBounds.certificate_oriented_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "source_sha256": "2c5e17b1a7033ffde0bf7894a26a35d5f4a8d8d8324bb0943e89c8b55daae952"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestOuterLedger",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.166859700053465,
+  "source": "59aeb4db1d543121ce83f06d9256965a275819e33138f091edfd9e1bdeef6a25",
+  "olean": "f5922b531c3128d617f9743e4ec4e651d15766c50ef2c165c71d9e9c392071fd",
+  "output": "'SparseHalfSuite.Cuts.root_shore_span' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.outer_ledger' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

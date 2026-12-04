@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_PairedSymmetry",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.212887900008354,
+  "source": "8beaff8444a4cd09b158ccb9bc64bfbde36101a3474fc3558ef184fed449f3d3",
+  "olean": "2f21f89568583b22a123347425447ccb2ea5cee938c1f2913dfa1374c47fd66a",
+  "output": "'SparseHalfSuite.ChvatalModel.Supports.Tet45.inverse_tables' depends on axioms: [propext]\n'SparseHalfSuite.ChvatalModel.Supports.Tet45.invariants' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.Tet45.sorted' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

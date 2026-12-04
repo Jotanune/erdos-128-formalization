@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "94a3abe6f1fd56cd1251d3868d4fdf6cd87335fdc012c3419725790458afbb05",
+  "olean": "561812a3c56b91ab95e121bac44bea4ef689fa81419f2a037367eba494653745",
+  "threads": 1,
+  "seconds": 7.532912534999923,
+  "output": "'SparseHalfSuite.Graphon.FirstOccurrence.catalogue' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.FirstOccurrence.cycle_edges' depends on axioms: [propext, Quot.sound]\n"
+}

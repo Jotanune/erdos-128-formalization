@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredBoxes06",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.070984500052873,
+  "source": "226d755443cb4b8221ced2589c153ceceb1170884f4d2d348ebce8a33ec3f3fc",
+  "olean": "cc36a5a730fbd91bfc6422ec6dd2aecf1e78d9d8510841fb2204a753cc54c20f",
+  "output": "'SparseHalfSuite.ColoredCuts.Group06.cells00_included' does not depend on any axioms\n'SparseHalfSuite.ColoredCuts.Group06.strict_receipts' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "Main_WindowControlsFixedOptimum",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.298511099943426,
+  "source": "5af997315a0dbc38d84524609326a0f19cc3437981beaa48689a7c0df1c7c0e8",
+  "olean": "4ffe3e471bbfa8eee89925ce2ae2aa0c40b330b33788c270eeee9770bebb8977",
+  "local_import_sha256": {
+    "Main_WindowControlsNine": "743f6330346df9634fb1eecfe33d24db537b23d3e51b8a828b58a3d403f15e3d",
+    "Main_WindowControlsUniform": "09fdcf9eb4e5c43fb48a171728d9df14831dacb24dcc3f22d56f0b446c158040"
+  },
+  "output": "'SparseHalfSuite.CriticalControls.fixed_nine' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CriticalControls.fixed_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

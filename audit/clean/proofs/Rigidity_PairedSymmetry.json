@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "7c5192b692ca473512ad3cd358d59b7db155a533113285362689f16f265e4198",
+  "olean": "2f21f89568583b22a123347425447ccb2ea5cee938c1f2913dfa1374c47fd66a",
+  "threads": 1,
+  "seconds": 6.40012546899743,
+  "output": "'SparseHalfSuite.ChvatalModel.Supports.Tet45.inverse_tables' depends on axioms: [propext]\n'SparseHalfSuite.ChvatalModel.Supports.Tet45.invariants' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.Tet45.sorted' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

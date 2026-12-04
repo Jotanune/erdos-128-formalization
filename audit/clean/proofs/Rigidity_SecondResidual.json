@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "8281f89797cf1057fecb5c635f4b6c09c212ff89fa04ed7afdcbd1b170d0b67d",
+  "olean": "62ec642fec227a4f72378e608bb53cdd53827a3c7f128d7f38f9704a8b0ca67c",
+  "threads": 1,
+  "seconds": 8.649184015001083,
+  "output": "'SparseHalfSuite.Graphon.SecondOccurrence.reduced_stars' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.independent_triples' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.residual_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.SecondOccurrence.residual_weights' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

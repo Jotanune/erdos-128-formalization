@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "dee6f9c789203665b7ade91be1cf4ed14591254c7209ec4407f4cdff4fb9a0cd",
+  "olean": "72902e8dcf32508f55514e73b1f7eb5e2b0f62b7104d24ac17f2956186236197",
+  "threads": 1,
+  "seconds": 3.6885955990001094,
+  "output": "'SparseHalfSuite.Graphon.lift_spec' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.pair_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.slice_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

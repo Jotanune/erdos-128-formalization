@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyLobeEnergy",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.93025709997164,
+  "source": "63929a422028a1da91e231a86eeac04ed5ffe75f66666ced8d0eeb720f5bf503",
+  "olean": "710dd2bf00f19baeb2352ba20acbc98a70c0f7c82e42ccc3669883cc479d1042",
+  "output": "'SparseHalfSuite.ReplayBounds.mass_interval_read' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.concentrated_mode' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

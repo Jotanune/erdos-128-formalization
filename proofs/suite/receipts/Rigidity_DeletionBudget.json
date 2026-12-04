@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_DeletionBudget",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.219527599983849,
+  "source": "cb5f86960e50440a1a414f2a5f55c44d7a21be9b1593db22ff53a944b381dc44",
+  "olean": "92362c5d74145eccffd9c6ac0658a0a59c2b2ee86854740d136be38a38dadfc6",
+  "output": "'SparseHalfSuite.Deletion.exterior_payment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.repair_with_holes' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

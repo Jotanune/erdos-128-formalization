@@ -1,0 +1,10 @@
+{
+  "module": "Main_Forest",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.445692499983124,
+  "source": "e6ffdd926773efe801b764c9856412cab899c541439280d2d797ddd5c1c2aaab",
+  "olean": "38e142e23b4f0ecb90237585bf0f9ec2c864e5f82b221a7523a3c10f488bd745",
+  "output": "'SparseHalfSuite.Forest.cover' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Forest.dyadic_sign' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Forest.ledger' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Forest.farkas' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Forest.uniform_replay' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

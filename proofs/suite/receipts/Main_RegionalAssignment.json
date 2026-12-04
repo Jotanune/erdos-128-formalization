@@ -1,0 +1,10 @@
+{
+  "module": "Main_RegionalAssignment",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.038807399978396,
+  "source": "f85c1583d52c47889639527e42e42c4ea912ab4044ddb6f8e48cedb0c0f0277d",
+  "olean": "8ee6bde21c353b75bb49633d28436a1973dfba63bcd694abe39f7fd7b2d814f4",
+  "output": "'SparseHalfSuite.TraceCut.triple_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.cheaper_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

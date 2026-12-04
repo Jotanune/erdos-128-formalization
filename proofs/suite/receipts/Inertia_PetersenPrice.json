@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_PetersenPrice",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.403769400028978,
+  "source": "19e15309dbf03281bd7d8cb40951324eb65a96a4ff6c7f8213ac5d41d4942a0b",
+  "olean": "c3fec7ec74bca648b01ffa20ec77d70c34e4ec78df5427cc3fd790ad157f826f",
+  "output": "'SparseHalfSuite.PieceCover.cover_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PieceCover.scale_moment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PieceCover.petersen_interface' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

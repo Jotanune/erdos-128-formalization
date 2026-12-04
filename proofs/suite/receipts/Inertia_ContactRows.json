@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_ContactRows",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.961799199983943,
+  "source": "15c715bc10912538460dd1d5cd3a24a802aa9579a4337ec40a941380785a6c4f",
+  "olean": "e20012d1b2fd5ec85b4f925e1dcd1027077f4d8e2893cc11513113447180cd98",
+  "output": "'SparseHalfSuite.Schur.correction_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Schur.zero_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Schur.rows_of_residual' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Schur.contact_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

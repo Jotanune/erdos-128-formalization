@@ -1,0 +1,14 @@
+{
+  "module": "Main_ControlIntervalsCase01",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 2.1784102999954484,
+  "source": "ae9c74ef32d7728ba76c371d61b74815c6455089e1423b6dbae71dbca183b8ac",
+  "olean": "348c8eff23e7335dc46b815b8e93673acf6d2edc6f9e245b406353fdf8f7b68b",
+  "local_import_sha256": {
+    "Main_ControlIntervalsPhysical": "97cf646507e0adf28b41aa5c14381b3bb1fdf83567bf74c0a24bdd081e8d0441",
+    "Main_ControlIntervalsRows01x000": "874483a18a746ae0fb89ef793a989ada1cfbde8d3eadfe476729175f94ede035"
+  },
+  "output": "'SparseHalfSuite.ControlIntervals.Case01.header' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlIntervals.Case01.rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlIntervals.Case01.physical_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

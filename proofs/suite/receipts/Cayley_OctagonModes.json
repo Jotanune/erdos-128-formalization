@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_OctagonModes",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 17.4763272999553,
+  "source": "ef50f119f2478d4aa778443e23645331b1ef44e007da2892bd0f365bdfd1b994",
+  "olean": "ad6b3759f778fa3571ccd47bf4bc3534896bd5b832fc44f3d5790d624a730fbf",
+  "output": "'SparseHalfSuite.Octagon.signs_split' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Octagon.sum_eight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Octagon.sum_halves' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Octagon.linear_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,103 @@
+{
+  "brief_sha256": "20b4f72fc9dc4e02d423e0019d042a263589d19e03853634d4e1c384501a9b70",
+  "prior_sources_sha256": {
+    "nexus_bound/cycles/b07/brief_auditor.json": "8d2caa6685e3e14d706e76d91afc979ebfdcd365cd7db56de6eeb44f1417031f",
+    "nexus_bound/cycles/b07/adversary.md": "87d2141c29696bb745ce20994b067c8e0b48278407fb29afaf7e95733bcd9c90",
+    "nexus_bound/cycles/b07/handoff_adversary.json": "85afe9086b7739ef460e7b47aaeaca176f9253f6c645f4ca550d8ba6a098197b",
+    "nexus_bound/cycles/b04/screen_certificate.json": "69b468fbbbddf9c1f7835a0dd72cd975272c4cbfeccded79f9ab87ce69de7f37",
+    "nexus_bound/cycles/b06/complement_budget_consumer_probe.json": "eb7bf9f9345265c6bae9b28ef45b06f909c356017816f7ad79607a406118d90f",
+    "nexus_bound/cycles/b03/certify_receipt_formalizer.json": "57f0e7adefef656da380ce1628b05e5e9947953e1582bdd756544e6d193c9737",
+    "nexus_bound/cycles/b05/audit.md": "d4d3bed3702a3c66e7ed8695bcfe3529320c02928b9eeabef13dfd3ae631874a",
+    "nexus_bound/PINCH_POINT_AUDIT.md": "476b23398dbc188dc2014c21bc6bfa466b4ee8a4387d33ee64ec40feeea5e039",
+    "Investigacion_Posterior/26_cota_cubica.md": "893733fb2b26e667d83359bef092ad5f5041b6783bdfee389bb4f548c24d4bcf",
+    ".aporithm/research/PAPER_FORMALIZACION_ERDOS128/proof_audit/MAPA_COMPLETO_DE_LA_PRUEBA.md": "d9a02174d415d1a7caf7873550c634852a15929d38d139d7c925ecdd7a70d391"
+  },
+  "exact_reconstructions": [
+    {
+      "T": "489/20000",
+      "alpha_margin": "67/12500000",
+      "closed_compact_cells": 256,
+      "compact_minima": {
+        "q_guard_slack": "488466526/7954521575",
+        "D_lower": "11140777815474285226/38644919286580704825",
+        "negative_price_slope_slack": "287039721584635653481737397252434940586647838517536193060035346502374656/44972246940700688328581442062855438857892986362220887305209291603628451",
+        "K_lower": "22816774833/2380737963058",
+        "linear_gap_in_normalized_J": "21250042211907050209902356023004571224/31788477736547891655995040323170190560923",
+        "convex_gap_in_normalized_J": "990444744313494691270730109844049739590588514203327/1093718148861602755876235939644381799076084537989282304",
+        "derived_i_floor_surplus_over_411_10000": "27493314457/30332928000000"
+      },
+      "cubic_join_gap_in_beta": "1002367/396210000000",
+      "cubic_derivative_upper": "-2533947/14687500",
+      "exterior_gap_in_j": "356991/293750000",
+      "exterior_slope": "13047/125000"
+    },
+    {
+      "T": "488999/20000000",
+      "alpha_margin": "531/100000000",
+      "closed_compact_cells": 256,
+      "compact_minima": {
+        "q_guard_slack": "488463796866/7954520125825",
+        "D_lower": "668435875768532632153/2318695157194842289500",
+        "negative_price_slope_slack": "349090629445091975841220519708099557412552872902313850785558373437123506944/54695092853364298739361624655641244697509623961625135862562398682877311125",
+        "K_lower": "22789530343/2380737963058",
+        "linear_gap_in_normalized_J": "16918087996790669328268989800113787213873/25544632005803321767733066587920783113569125",
+        "convex_gap_in_normalized_J": "790094145037857858994054961509921736371453225725026129/878941441198082524313444571976513353350513781824520768000",
+        "derived_i_floor_surplus_over_411_10000": "82469457611/90998784000000"
+      },
+      "cubic_join_gap_in_beta": "1965113/792420000000",
+      "cubic_derivative_upper": "-40543293/235000000",
+      "exterior_gap_in_j": "356959181/293750000000",
+      "exterior_slope": "13047027/125000000"
+    }
+  ],
+  "comparison": {
+    "registered_scope": "uniform ceiling, every minimum cut in the B05 interior and selected x in [4339/10000,23/50)",
+    "minimum_uniform_gain_over_conservative_target": "1/20000000",
+    "minimum_uniform_gain_over_universal_base": "1001/20000000",
+    "B04_C26_same_endpoint_ceiling_minus_target_in_beta": "2820503833776883/23453806050000000000",
+    "C26_prior_guard_right_of_join": "9686332133/396210000000",
+    "prior_pending_boxes_intersected": [
+      [
+        69,
+        "3L2R"
+      ],
+      [
+        78,
+        "3L2L"
+      ],
+      [
+        78,
+        "3L2R"
+      ],
+      [
+        79,
+        "3L2L"
+      ],
+      [
+        79,
+        "3L2R"
+      ],
+      [
+        82,
+        "3L2R"
+      ],
+      [
+        83,
+        "3L2R"
+      ],
+      [
+        114,
+        "3L2R"
+      ],
+      [
+        115,
+        "3L2R"
+      ]
+    ],
+    "prior_pending_boxes_wholly_paid": 0,
+    "B06_fast_exclusions": 20,
+    "global_coverage": 0
+  },
+  "remaining_interior": "3/8 < x < 4339/10000 for every minimum cut",
+  "scope_mutations_rejected": 4
+}

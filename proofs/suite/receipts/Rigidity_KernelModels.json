@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelModels",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.537321800016798,
+  "source": "c1f6fa1607f2bf50abc8e62715a5bd4f365f218e65b9da67ecdc11c0705377d4",
+  "olean": "a70f6067f606701cf8a4e5b8c500b4e5d14678971a312c677c0fdf7fbd54f58f",
+  "output": "'SparseHalfSuite.Graphon.ae_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.complete_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.balanced_pentagon' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.balanced_petersen' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

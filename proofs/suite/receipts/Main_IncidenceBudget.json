@@ -1,0 +1,10 @@
+{
+  "module": "Main_IncidenceBudget",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.370184800005518,
+  "source": "65ef0f4527e4e77914347e213560d036bd3ddda7ef092b78d1bd987bfe96e948",
+  "olean": "0310c9a2382b70db05a4f9cfb8b0a31a4f524bf212dada5ae62a86abb4816182",
+  "output": "'SparseHalfSuite.Cuts.deviation_difference' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.common_deviation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.incidence_account' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,13 @@
+{
+  "module": "Main_DensityPurchasesPermutation",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.653970699990168,
+  "source": "16b65ba0cb024fbc4bc5085bca94aa4f297f63a09db2d37bcc92f99eaa3c0569",
+  "olean": "66c44fb27a497662758ba827470f42386aa67fffc8c81d486120e50e15e6dc4b",
+  "local_import_sha256": {
+    "Main_DensityMatching": "14f6a0104ed328336309f709066177ea8440449bda2db7c27c60c8ea9706c419"
+  },
+  "output": "'SparseHalfSuite.DensityWindow.mean_const' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.mean_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.mean_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.mean_sub' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.perm_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.inclusion_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.inclusion_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

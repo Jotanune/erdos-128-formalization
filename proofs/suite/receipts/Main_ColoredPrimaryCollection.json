@@ -1,0 +1,19 @@
+{
+  "module": "Main_ColoredPrimaryCollection",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 16.488370899984147,
+  "source": "d8ebfa4f9a0c566f881ef850172dc68ebcde6e8a8dfc478557b6dba8d98f6ed4",
+  "olean": "125df14fb618e6ea30dd6a28fa97270a57110ac7c9440b3f52cb77a9f5d4c366",
+  "local_import_sha256": {
+    "Main_ColoredSampledScalars": "d6169e8685156b5865c7a151a73e6714ec202a93426d2e90b4d8b4cde5297de5",
+    "Main_ColoredSampledPrimary": "3738c4ea298f1a728a5128039a2eb0904db833f553f6764e69e8b1b0afbda392",
+    "Main_ColoredSampledExtras": "c4389f6d6677baf7a7df3e2f61d1c843e8d368395829fe1d360f1b90ee6bb153",
+    "Main_ColoredSampledAnchors": "7d380fbfe3d1525913d56e2e0da8b2ab845f2d8746b70c077e87f97d0bfbf1b6",
+    "Main_ColoredExtensionsOnPacket": "9699e4f6edf17e4e1e3b6c18c848ff40d4bd9503c4dc264aa5437e4734c7bb88",
+    "Main_ColoredLinearAssembly": "1810f5e7128e3affef1b3574d60a089b85b49df56d3eb4c64cdb10bf94c70abe",
+    "Main_ColoredMeanLedger": "1c160acc49df3a2625705cd4744789a3a3e05379f7c835701dacbe3e5b076800"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.plain_ledger' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.base_payment' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

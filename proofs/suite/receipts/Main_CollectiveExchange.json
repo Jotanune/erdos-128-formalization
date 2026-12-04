@@ -1,0 +1,10 @@
+{
+  "module": "Main_CollectiveExchange",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.853870799997821,
+  "source": "43d9724f39654408bd52b554a71143b5169e9c8a126d746695d8e2bfdc06f0ee",
+  "olean": "db35f87093c70ab96124b81e1060df4c9410efe9e46c214b985610fc2acddb4f",
+  "output": "'SparseHalfSuite.Cuts.Collective.tilted_loss' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.Collective.collective_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

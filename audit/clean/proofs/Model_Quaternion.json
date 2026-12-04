@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "de2ca5a6786972b9ce9b82edf65cf8a8629e603e0bd71e9dee8fea30d3ec257e",
+  "olean": "e5614e957506d585a05f6f3c567dde947868b692b60c5797885cb02d5e369107",
+  "threads": 1,
+  "seconds": 1.9623902660023305,
+  "output": "'SparseHalfSuite.FiniteCheck.Quaternion.relations' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.Quaternion.matching' depends on axioms: [propext]\n'SparseHalfSuite.FiniteCheck.Quaternion.occupied' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.Quaternion.exact_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

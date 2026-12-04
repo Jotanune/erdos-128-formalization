@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_Missing",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 2.947006300033536,
+  "source": "7821a03f5656dc8e1b2da46b475324f16340e0252ac49066d06c1051aef05ce9",
+  "olean": "a3690563f78f7532d7bfde05185e060059dc168e3ddf8577812a9f7619068714",
+  "output": "'SparseHalfSuite.Contacts.Missing.inverse_exact' depends on axioms: [propext]\n'SparseHalfSuite.Contacts.Missing.masks_exact' depends on axioms: [propext]\n'SparseHalfSuite.Contacts.Missing.pairs_exact' depends on axioms: [propext]\n'SparseHalfSuite.Contacts.Missing.clique_order' does not depend on any axioms\n'SparseHalfSuite.Contacts.Missing.new_type_bound' depends on axioms: [propext, Quot.sound]\n"
+}

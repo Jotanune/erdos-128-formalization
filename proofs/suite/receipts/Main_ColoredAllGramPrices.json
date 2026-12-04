@@ -1,0 +1,24 @@
+{
+  "module": "Main_ColoredAllGramPrices",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.536285400041379,
+  "source": "ec3fece3f4ddbbc3ab598c2ef24b5beccce1475a65bd72f125830f44a5f27708",
+  "olean": "fea4b32d466ba3b74158c4dd815d418a90bf0de92c3a83ebed364e2f21dab09c",
+  "local_import_sha256": {
+    "Main_ColoredGramOrbit0000": "92b0a878092b212c4e713ae0e6222671169c5350a08c073698198272730c0a7c",
+    "Main_ColoredGramOrbit0016": "10e29693ffdcc872bdc53bf3917892acd6fbbf1cb882a7213d264700bc052a87",
+    "Main_ColoredGramOrbit0048": "67e1502fa1b4806304a0beb62939520a1822daa8ba9f066c136d2f0e6b74d5d3",
+    "Main_ColoredGramOrbit0112": "5ace697b45525ae691863d6a69a0250129cb72618cf69c0b9a16dd7e3de3e0d9",
+    "Main_ColoredGramOrbit0198": "a3b890f0d3e788aaaa68d34dc2e04c3fdcc5839ec27e9b3d3a225a11ad7073aa",
+    "Main_ColoredGramOrbit0289": "3ac6123cd3fb30776841e7eb700ad10c53cd2cacaf57a4adb5d3ca31fcf777f9",
+    "Main_ColoredGramOrbit0379": "c1d75f725f4d07d9e4120a9993315880b8bdcc96007e8ffb8552c06f831b28fd",
+    "Main_ColoredGramOrbit0529": "057ff136826e058f133f4fd00a2a54dcb584f99e9aec37d898093900d8a61b62",
+    "Main_ColoredGramOrbit0652": "8e18939c32ee39003d96a5f88e7a972b0976efd8aded2271e1ffdb2304451ccf",
+    "Main_ColoredGramOrbit0780": "7924e13d63a7d8395520c4f24598b02e700b24fcb7b5fad2c37c081eb6377b08",
+    "Main_ColoredGramOrbit0909": "4df4ca897dbb61844efa7c54df00d022f3a216ad09f4a17aba407c833a46ec34",
+    "Main_ColoredAllOrbitRows": "5adce9829e56dcb22cd22fc8c4c331de9b2e0c31045a847b030023f27991d46c"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.all_gram_prices' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

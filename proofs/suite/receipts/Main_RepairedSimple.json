@@ -1,0 +1,13 @@
+{
+  "module": "Main_RepairedSimple",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.367306700034533,
+  "source": "ef5ac97c42813cd4c8e5a1c4947138a1e657c5feaa6a676ef5c2b7a39f69e99f",
+  "olean": "d274b2b0a197c3fbf2a09c04f25be5132d105e5215209eb5ffeef800885443b4",
+  "local_import_sha256": {
+    "Main_PolicyLeastMode": "e874c20b953cfa5b1779d28726a542aad542d3f9b1a885100fcee4e8928d4254"
+  },
+  "output": "'SparseHalfSuite.ReplayBounds.single_low_line' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.simple_least' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

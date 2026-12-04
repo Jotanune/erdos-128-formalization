@@ -1,0 +1,13 @@
+{
+  "module": "Main_ControlIntervalsPacked",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 9.469477400009055,
+  "source": "773b940a330adbe0d01aec2cfc5b97fb5cea3fdd9ed763f9a82347dabe830dac",
+  "olean": "ff5ddeab69a2e5c95aa8a0e263bbbf774b321723b1bb63beb8bae8b04d82996f",
+  "local_import_sha256": {
+    "Main_WindowControlsUniform": "09fdcf9eb4e5c43fb48a171728d9df14831dacb24dcc3f22d56f0b446c158040"
+  },
+  "output": "'SparseHalfSuite.ControlIntervals.cut_succ' depends on axioms: [propext]\n'SparseHalfSuite.ControlIntervals.digit_linear' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ControlIntervals.packed_entry' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

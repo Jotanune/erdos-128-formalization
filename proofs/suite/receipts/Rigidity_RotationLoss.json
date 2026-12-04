@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_RotationLoss",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.674951300024986,
+  "source": "4eab75479d038a4bcdff126c9b9a2ac076fdd841ff6200859fcab2ba5ce95683",
+  "olean": "20f7b1c9e84e37a238aec14f1ef6bb7e10bc83db5fe4d5795f581c38b6a4a662",
+  "output": "'SparseHalfSuite.Deletion.total_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.energy_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.rotation_loss' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

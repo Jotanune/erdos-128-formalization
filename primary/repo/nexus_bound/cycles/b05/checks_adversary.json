@@ -1,0 +1,259 @@
+{
+  "brief_sha256": "c6c69ef4ef0df174c7292f7235ff540301fc31c4b4a2387ebb6ebfdbf54fbb23",
+  "verified_source_sha256": {
+    "strategy.md": "4da87414fada1bf236d2372106c69562ae6604e6c2c5457fc91d5f97bc5cd2dd",
+    "exterior_certificate.py": "b233a2cb8b19a8251de32b8580954dc3bb3237d6451a1c4688376ea3b3900865",
+    "replay_lower_root.py": "21451838eeb69d6c5844f6d14db81fb9e3ec3dfedfed591f0d047401c127a35e",
+    "gate_strategist.json": "987cd01704f3c8defa15810ef515db997d829953b557d4fb666bd65fe93a70d0"
+  },
+  "target": "489/20000",
+  "active_root_box": [
+    [
+      "1/3",
+      "3/8"
+    ],
+    [
+      "0",
+      "1"
+    ],
+    [
+      "411/10000",
+      "2/47"
+    ],
+    [
+      "0",
+      "1"
+    ]
+  ],
+  "right_gap_constant_linear_quadratic": [
+    "356991/293750000",
+    "13047/125000",
+    "2989/5000"
+  ],
+  "lower_events": 377,
+  "geometry_only_prefix_events": 197771,
+  "zeta_endpoint_control": {
+    "event_x_axis": 197782,
+    "threshold": "269015450624/354964315155",
+    "positive_shift": "1/100"
+  },
+  "with_clipping": {
+    "original_leaf_counts": {
+      "original:minimo_comun": 60,
+      "one_cost_split": 29,
+      "shifted_pure_degree": 14,
+      "original:mitad_raiz_por_grado": 42,
+      "original:mitad_del_corte": 7,
+      "direct": 4,
+      "original:varianza": 27,
+      "bounded_repair": 4,
+      "original:momento_puro": 1,
+      "original:energia_del_lado": 1
+    },
+    "inherited_reasons": {
+      "mitad_raiz_por_grado": 63,
+      "minimo_comun": 19,
+      "momentos_directos": 11,
+      "varianza": 64,
+      "mitad_del_corte": 9,
+      "corte_dos_referencias": 20,
+      "momento_puro": 2,
+      "energia_del_lado": 1
+    },
+    "clipping_calls": {
+      "same": 67,
+      "raised": 46,
+      "above_zeta_upper": 14,
+      "inactive": 70
+    },
+    "shift_counts": {
+      "1/100": 5,
+      "1/50": 52,
+      "3/100": 42,
+      "1/25": 28,
+      "None": 70
+    },
+    "open_events": [],
+    "repair_terminal_reasons_by_event": {
+      "198118": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          1,
+          "one_cost_split"
+        ]
+      ],
+      "198121": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          1,
+          "direct"
+        ]
+      ],
+      "198127": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          1,
+          "direct"
+        ]
+      ],
+      "198139": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          1,
+          "original:varianza"
+        ]
+      ]
+    },
+    "used_dual_events": []
+  },
+  "without_clipping": {
+    "original_leaf_counts": {
+      "original:minimo_comun": 67,
+      "one_cost_split": 42,
+      "original:varianza": 32,
+      "bounded_repair": 9,
+      "original:mitad_raiz_por_grado": 27,
+      "direct": 7,
+      "original:momento_puro": 1,
+      "original:energia_del_lado": 1
+    },
+    "inherited_reasons": {
+      "mitad_raiz_por_grado": 63,
+      "minimo_comun": 19,
+      "momentos_directos": 11,
+      "varianza": 64,
+      "mitad_del_corte": 9,
+      "corte_dos_referencias": 20,
+      "momento_puro": 2,
+      "energia_del_lado": 1
+    },
+    "clipping_calls": {},
+    "shift_counts": {},
+    "open_events": [
+      197799,
+      197820,
+      197844
+    ],
+    "repair_terminal_reasons_by_event": {
+      "197865": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          2,
+          "original:varianza"
+        ],
+        [
+          4,
+          "original:varianza"
+        ],
+        [
+          4,
+          "direct"
+        ],
+        [
+          3,
+          "original:mitad_del_corte"
+        ]
+      ],
+      "197890": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          2,
+          "original:varianza"
+        ],
+        [
+          2,
+          "direct"
+        ]
+      ],
+      "197911": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          1,
+          "direct"
+        ]
+      ],
+      "197935": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          1,
+          "direct"
+        ]
+      ],
+      "197956": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          1,
+          "direct"
+        ]
+      ],
+      "198118": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          1,
+          "one_cost_split"
+        ]
+      ],
+      "198121": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          1,
+          "direct"
+        ]
+      ],
+      "198127": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          1,
+          "direct"
+        ]
+      ],
+      "198139": [
+        [
+          1,
+          "original:varianza"
+        ],
+        [
+          1,
+          "original:varianza"
+        ]
+      ]
+    },
+    "used_dual_events": []
+  }
+}

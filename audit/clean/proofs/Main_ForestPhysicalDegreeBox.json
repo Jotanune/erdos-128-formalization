@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "95694b1a3e33b47ebdf44cb4746e3beac5dc4115622af8cd1ee915b7d54b18ec",
+  "olean": "237261457db579f7e81141907fe3f6e5d7684886888d3a60e1f7ab3f3669f19a",
+  "threads": 1,
+  "seconds": 2.17080122599873,
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.slab_contains' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.hinge_matches' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.observed_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

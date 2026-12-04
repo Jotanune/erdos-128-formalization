@@ -1,0 +1,15 @@
+{
+  "module": "Main_DensityFusionLimit",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.501159400038887,
+  "source": "7ee912f40905857e11e72196766daa580ae1e570e61165f58e679827bce61eef",
+  "olean": "892dfb531cbf81184e246e16ef5072d3ca0cc6252b3882d385be672654972c17",
+  "local_import_sha256": {
+    "Main_DensityFusionMerge": "38009fb22002206d8cff05b54eda8059f9e5bc0f8b7da5037b5da3903ff240a5",
+    "Main_DensityFusionPeel": "02a856ede0492be792880ac6038c99d2d8c9dd497e2953563e0ef099ce4f6d51",
+    "Main_DensityPartitionLimit": "fde7453ea2f2affea5dd351b5d54f30d27a9acd9c3d932f12bad8f3d6ebd53ef"
+  },
+  "output": "'SparseHalfSuite.CubicLaw.packing_refinements' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubicLaw.two_fifths_partition' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubicLaw.twelfth_parts' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

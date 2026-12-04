@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredSampledMoves",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.988826000015251,
+  "source": "cd10522303caacdd20157fe45c57cfd829c7feefee794ab631e9490c79895e46",
+  "olean": "e68a074abe2ec4b68e09450963485ab398b00331d34584c3e86325e1c60d2385",
+  "local_import_sha256": {
+    "Main_ColoredPhysicalOperands": "8c8fb1350be2992ca6a21ad3bda7bdb73e3157ef755da01903e46a364b9ca9f7"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.sample_move' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.sample_split' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.sample_fixed' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

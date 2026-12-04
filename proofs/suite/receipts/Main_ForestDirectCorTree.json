@@ -1,0 +1,17 @@
+{
+  "module": "Main_ForestDirectCorTree",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.849939500039909,
+  "source": "ab489d77742163519aaf8a3056bcd73b8c07db6caf5ae1d8d6a00a501b747104",
+  "olean": "f4ba8dc3f2171c7a4013256dffc8b90368a99b7ac27b48556bca9591aaa4ae2c",
+  "local_import_sha256": {
+    "Main_ForestDirectCorDensity": "6e463ce92227e0be8b3ec32940b857c9a85110a11e7f2c7f75f0c938604f7ad7",
+    "Main_ForestDirectCorComplete": "cda83f3620c0b271a2432898bbb81d32eea1beec4827496301859ded6bfd624a",
+    "Main_ForestDirectSplit": "34b48c59767dbe91eddc9d4dcb902781f252c580308951d53173fdaf50cad68f",
+    "Main_ForestNeighbourBandCheck": "942dc0805b6ab4b64d7f54c24627967dfd418fab342109e0c0f961e3438f2dc4",
+    "Main_ForestOuterThreshold": "77d7661fd6f13d0ea37794f1f1aebe4aa310ed647904a4d43711363616ca3319"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.Correlated.clip_tree_terminal' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'_private.Main_ForestDirectCorTree.0.SparseHalfSuite.Cuts.DirectPanels.Correlated.clipped_point' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

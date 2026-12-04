@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelCutRestriction",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.924445600016043,
+  "source": "27172b727166cbf405e7a04827e176804c24220e6435413f8320d042a8a0bd82",
+  "olean": "187c1b2cead1f0d054403e6381f405993adc2bd4933fc72e612bfbd4f9eb26b9",
+  "output": "'SparseHalfSuite.Graphon.cut_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.trimmed_floor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.trimmed_independent' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

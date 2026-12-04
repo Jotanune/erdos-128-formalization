@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestBernsteinPanels",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.804925500007812,
+  "source": "a5a6b5e81cca66799b6d505427722c290e2487c6ec56e0a15fbb0752884de94c",
+  "olean": "cb0e3f42c32d2931fc41823a7647acc6088d0a7d2f1358de6fbb908763478698",
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.quad_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.affine_eval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.higher_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.positive_sign' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.negative_sign' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

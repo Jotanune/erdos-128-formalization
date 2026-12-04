@@ -1,0 +1,10 @@
+{
+  "module": "Main_HitGuards",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.183315399975982,
+  "source": "9faabd9cb2e6c6ab950e28cac03908af35c44d235a96604011334d9f162aae9d",
+  "olean": "4cd0f63b9489fb33888422074386000fb9afb0545623d79e1489b2e914b09445",
+  "output": "'SparseHalfSuite.ReplayBounds.endpoint_code' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ReplayBounds.passed_endpoint' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ReplayBounds.index_sound' depends on axioms: [propext]\n"
+}

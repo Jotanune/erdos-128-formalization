@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "0fcad6517c0b6d2a47ae8ffc11b8e4a33635a1b07fc3a67b4973b624846fb517",
+  "olean": "e24b3c296a92250103ded4a8feab45f06735516954b0621e866269c2c1bb43d0",
+  "threads": 1,
+  "seconds": 3.0616408030000457,
+  "output": "'SparseHalfSuite.Cuts.panel_purity_cast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.panel_bx_cast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.panel_saving_cast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.panel_cost_cast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.panel_skew_cast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.rational_panel_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

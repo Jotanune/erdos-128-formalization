@@ -1,0 +1,13 @@
+{
+  "module": "Main_ForestDirectCorCache",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 2.9628402999951504,
+  "source": "23f6df78983f2d4483a5170d3a62b4b069179a34318475c182691cc9adec17b3",
+  "olean": "69b3034736d8e3803b06f14d800fcd3a260dee18a28e9ad8d8f2a1a544173705",
+  "local_import_sha256": {
+    "Main_ForestDirectCorEnclosure": "5fc1d39eb7364f66b37f5c952f8ff13bff67471d1bd43cca94d3dfd41a2e354b"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.Correlated.unary_fusion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.Correlated.binary_fusion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.Correlated.cached_fusion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.Correlated.cached_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

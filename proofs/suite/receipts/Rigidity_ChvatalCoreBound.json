@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ChvatalCoreBound",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.533149199967738,
+  "source": "86e3a67316969f1296e3287006e06c2c2a3d483af0ccf3bd1ca796e67b8f9e31",
+  "olean": "d572f3826cf2111873c8145e2196a1ed08c9af51e793cb01f6fd22ac981c5499",
+  "output": "'SparseHalfSuite.ChvatalModel.Supports.base_labelled' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Supports.base_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

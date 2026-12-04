@@ -1,0 +1,14 @@
+{
+  "module": "Main_VegaDegreeDomainBoth",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.530515199992806,
+  "source": "c81a71237ede0026603bf462e0120b2653a5b1ae8eb4d77b528c1f32429401f8",
+  "olean": "df843ff4f8ba4a5f2a32913f78f19aba9bc275da994d4b313ca590c1664b95c4",
+  "local_import_sha256": {
+    "Main_VegaDegreeBarycentric": "393a253bd85e36e5dfd9cdcafca118540d72a3d011f647d0b5971578ba401822",
+    "Main_VegaDegreeBoth": "cecdae60bdfcfdc6594e6cc62978221edc5fe8d72581f9d765819730c164de95"
+  },
+  "output": "'_private.Main_VegaDegreeDomainBoth.0.SparseHalfSuite.VegaDegree.Both.integer_hull' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.VegaDegree.Both.real_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.VegaDegree.Both.all_degree_weights' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

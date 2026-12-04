@@ -1,0 +1,10 @@
+{
+  "module": "Main_ReferenceLaw",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.579446799994912,
+  "source": "13b1755a6330ef1d70d2cd1f19e24f940c7c408e7ef00f6510b80c36980b0d82",
+  "olean": "7a0e840d24ac069f8c410c9d046085b7b969deb85d3ad1cb23060ec31c849d62",
+  "output": "'SparseHalfSuite.Cuts.avg_constant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.avg_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.avg_swap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.crossing_at' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.bias_average' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "adf998c6cc2f39865ad25dbc6566b330754006b2e5695f5ce4d75bed5e83458f",
+  "olean": "b4bfb297e75e571a983a3beb6318f84a29a622e5358f99809ab2a93996ddf955",
+  "threads": 1,
+  "seconds": 5.17373730199688,
+  "output": "'SparseHalfSuite.Graphon.cycle_tests' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.star_tests' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.restore_pentagon' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.restore_petersen' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

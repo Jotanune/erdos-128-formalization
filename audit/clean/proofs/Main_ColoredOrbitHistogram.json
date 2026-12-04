@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "301bf4d93bfed761e154280670f35d003c2813a05b3619933f15a99f8b5947f0",
+  "olean": "2fe8074e82c0b59288cb826a4e49b132253936199eff459b25a26574c4b8f9b8",
+  "threads": 1,
+  "seconds": 3.202511281997431,
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.addColumn_size' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.modify_at' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.addColumn_at' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.histogram_at' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.collected_entries' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

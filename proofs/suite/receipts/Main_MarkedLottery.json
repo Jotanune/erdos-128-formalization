@@ -1,0 +1,10 @@
+{
+  "module": "Main_MarkedLottery",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.067195600015111,
+  "source": "86d6be1032337616fdfc4852c0c304b03bf077e5b0207bd689a8a411345b6f69",
+  "olean": "548a2653d30fac5e0658c44e02d0996bfa8ddf52b8da79f7c8a1270cba09bd06",
+  "output": "'SparseHalfSuite.Cuts.mixed_probability' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.true_cut_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.marked_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

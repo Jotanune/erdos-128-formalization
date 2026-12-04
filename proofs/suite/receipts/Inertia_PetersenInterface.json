@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_PetersenInterface",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.972594400052913,
+  "source": "c2016b3d0453b26de52cfaaed071a48b7eca103d8e8f2de9d6843a9f0f21aa48",
+  "olean": "6ebd8af281b411b16338c83dd93a41948fdde29e5ec26597eeada8799f4087a7",
+  "output": "'SparseHalfSuite.PetersenPieces.uniform_hand_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.uniform_hand_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.uniform_interface' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.receipt_response' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

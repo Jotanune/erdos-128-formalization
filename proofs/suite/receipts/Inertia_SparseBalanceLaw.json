@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_SparseBalanceLaw",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 9.598934900015593,
+  "source": "b008d9e330136e47ce3d9c680c312c43900c78cb12ceb50930f1b28d7ac7392b",
+  "olean": "0689323428628c31d0c1c7ac4bb09ee25e8e090f3763334679ecb96a2a9ef4ff",
+  "output": "'SparseHalfSuite.Balance.thin_common_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.sparse_optimal_slack' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

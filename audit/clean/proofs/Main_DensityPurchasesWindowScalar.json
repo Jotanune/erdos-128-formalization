@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "a15481b67688c36a91bc4ebca5970f5fb9dcc920d3b6f135ca348b5347b7ad1f",
+  "olean": "531ae121aa49249e56d25d84a85fd5865d10ef53e59287627ceba867bda3d27e",
+  "threads": 1,
+  "seconds": 5.5119962400021905,
+  "output": "'SparseHalfSuite.DensityWindow.band_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.scalar_screen' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

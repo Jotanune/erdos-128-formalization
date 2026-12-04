@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyProgramGuards",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.299833600001875,
+  "source": "bbf84ec277a7ee7298ed46d46f796a7abe8be3e3fb8f7e3cff8bb8f1c22586e3",
+  "olean": "dd48ada46c6f384803d7d642db00d837ca60b76c13b0847c47c29987371b7959",
+  "output": "'SparseHalfSuite.ReplayBounds.point_trials' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.read_member' does not depend on any axioms\n'SparseHalfSuite.ReplayBounds.guard_mobility' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ReplayBounds.guard_survival' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ReplayBounds.fourth_mobility' depends on axioms: [propext]\n"
+}

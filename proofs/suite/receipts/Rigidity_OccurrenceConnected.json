@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_OccurrenceConnected",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.091782000032254,
+  "source": "68d040bd96fb4645bd4ca64b76c354a98939bce3871b6d87638bdb70de65d61a",
+  "olean": "9cdf9696b376fa78131a8d5c95df00d9aed67c0a52bcfbca73e3afb2320c0e1a",
+  "output": "'SparseHalfSuite.Graphon.closed_region_card' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.occurrence_connected' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

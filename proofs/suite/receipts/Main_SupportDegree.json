@@ -1,0 +1,10 @@
+{
+  "module": "Main_SupportDegree",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.459288500016555,
+  "source": "cfd9dc89bd860c0a3602412d08df5a38fddc872f0a53294e26edeb012336e860",
+  "olean": "ea9c6c30c8b2b41a20a93852d7d0b6bed1b913b11a675487da679e115859484b",
+  "output": "'SparseHalfSuite.DegreeReduction.residual_profile' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DegreeReduction.minimum_support_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

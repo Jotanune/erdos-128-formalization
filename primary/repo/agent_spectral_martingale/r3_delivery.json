@@ -1,0 +1,66 @@
+{
+  "preserved_files": 273,
+  "old_lean_sources": 53,
+  "window": {
+    "count": 42,
+    "maximum": "1099531904713/46218285993618",
+    "repaired": "8639/364500",
+    "original_minimum_interval": [
+      "902038281384007619826802694052459622661247709973512119744996112660526190685927962929/31082702275611665134711390509176302506278509424834232340028998555822468563283335970816",
+      "451019140692003809913401347026229811330623854986756059872506200747529465803573203899/15541351137805832567355695254588151253139254712417116170014499277911234281641667985408"
+    ]
+  },
+  "lean_seconds": {
+    "R3_AllScales": 14.25,
+    "R3_Arcsine": 14.375,
+    "R3_BalancedStar": 22.391,
+    "R3_CenteredGram": 12.391,
+    "R3_CloneReduction": 9.875,
+    "R3_Elliptope": 13.969,
+    "R3_Extremum": 13.437,
+    "R3_FirstSaturation": 40.109,
+    "R3_GluingHalfCross": 18.562,
+    "R3_IntervalSound": 14.234,
+    "R3_MomentRegime": 13.125,
+    "R3_MTFData": 4.36,
+    "R3_MTFProfile": 12.641,
+    "R3_RepairData": 5.609,
+    "R3_Repairs": 5.547,
+    "R3_SphericalTransfer": 13.812,
+    "R3_VariationalBarrier": 9.641,
+    "R3_Window": 5.328,
+    "R3_WindowCheck": 5.125
+  },
+  "attack": [
+    2304,
+    1600
+  ],
+  "balanced": {
+    "methods": {
+      "face": 550,
+      "completion": 15,
+      "strong": 2,
+      "infeasible": 3
+    },
+    "maximum": "7/100",
+    "worst_completion_gap": "1072444548877/78125000000000000"
+  },
+  "verified_hashes": {
+    "r3_preservation.json": "ade6522c83f2e2fb50704cb69b5c3005d34973e4834122bb1b4e3781cb0ae9a1",
+    "r3_window.json": "83a37b8517643a71ff5fa78584c4a752779b3840ecf8310f525579d919dd78bf",
+    "r3_scale_exact.json": "f3939d440ddeb5cfcd0b97167aa6f233447acd51fab4ef1b71a0539b305db513",
+    "r3_variational.json": "b2bdf69c2ae898b7b42ae38755a28da754548dee7420b1fb50395259cedae194",
+    "r3_two_modes.json": "b297828e865c0b6bee57cb67a159b17a6e2fc435dd4f662390b3b3a9320df630",
+    "r3_weights.jsonl": "6803841aae07598b781a49f0d206643ad8ea9da872b645438f67d9fe228d5136",
+    "r3_topology.jsonl": "aa5b722c5a4239cb45db3c04764238d88c50cf48fab42f2ff2cef310ef04ad16",
+    "r3_attack_audit.json": "f1b656243e6bab8390065995f315dd2641c2361bfdb9281ae033558694068e69",
+    "r3_balanced.jsonl": "a183abefd1300ae3ed8d855ae00cf823ae7065b52baf314d74f3fd5e2a377d54",
+    "r3_bal_audit.json": "e5233984b78c4e1959cbda5880066cc99230ab37f6bccc7cd231e4b0fd38192d",
+    "r3_gram.zip": "841583ccfa0d4233787776a2a1aeb7902ee729b17c0261cf2c714d4ebcd5b6f8",
+    "r3_projectors.json": "bfe689ba00a050683d92d538dfc8fef9b3be3b645e7ce9c963ab8b9edab7fcf3",
+    "r3_projector_witnesses.zip": "63c1c1d42c993c6173f779e4ff017a5dc2bc1932143cec4d70b77ed7f3d37867",
+    "AGENT2_ROUND3_REPORT.md": "b8a9aa2a2bc758425414cca3a2f82be1fa1815702e46da3b4f9d15f6262b74df",
+    "r3_RESEARCH_LOG.md": "bebb333c626a09e91b2ca93d2ebe485df641f465c39e05957e5cee41893efbde",
+    "r3_NEXT.md": "cfe8f593438c1a99f3c1410ed447dc10890778c8c39661d92bfc33a7419e632e"
+  }
+}

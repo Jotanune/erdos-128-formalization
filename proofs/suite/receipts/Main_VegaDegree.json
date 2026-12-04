@@ -1,0 +1,13 @@
+{
+  "module": "Main_VegaDegree",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 2.8362319000298157,
+  "source": "1cc8db0fa6a2cda4c00fd63bb1a97355600f1ba0237ae509ec2ca4f1d792d464",
+  "olean": "19441daf969cc192f2c4b860c6e18b4a087f9ca295c397e3e24cb39b2bb358c0",
+  "local_import_sha256": {
+    "Inertia_IndependentGlue": "6c99c6a8340fdbe13ff5cc52d324e89f2b29ca7e560a7b480b0e88527b6cf791"
+  },
+  "output": "'SparseHalfSuite.VegaDegree.physical_polar_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.VegaDegree.larger_template_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,28 @@
+{
+  "module": "Main_ColoredLeafAllocation",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.300913200015202,
+  "source": "4edd340057ea08b16e3a46265ef0945f256029c9577a7a0c898e973c447b0d86",
+  "olean": "d210686018a98ac1116c13a3c7d9d1cb305f726b27df123a5ee96f60221b0343",
+  "local_import_sha256": {
+    "Main_ColoredFrozenFrontier": "3b1bb70a60f616a3917b1329f15020b8c36f078eb3688213e812eb0e6c8b9aa3",
+    "Main_ColoredBoxes01": "b85c454a5942a156412f2f5fcbaa0b33cee8a5d33dc62e952739cc0f92598173",
+    "Main_ColoredBoxes02": "071f01d3b8fcf6cbaff8680399acdf89e54d3f1dc0248a64e1bb9a1b3d8aee96",
+    "Main_ColoredBoxes03": "5ff9fe64f62ddcb6bf7e90085e9ab7b481784665ef108559f013479c5ba7a5c7",
+    "Main_ColoredBoxes04": "5a2a7b97888f132e4a915cacf3255ba51b98dffc93f86eaeb0aecb12f85c811a",
+    "Main_ColoredBoxes05": "26d00fbe781acb64844a0db1b0d40f92c6482ed427babfae53b377d86fff67a6",
+    "Main_ColoredBoxes06": "cc36a5a730fbd91bfc6422ec6dd2aecf1e78d9d8510841fb2204a753cc54c20f",
+    "Main_ColoredBoxes07": "87dc1fd7c351d723011140ea10f8ed5faab75706cd7fc8bdc0312d03577b525e",
+    "Main_ColoredBoxes08": "74b4052fe8a1e919fa67b22cbac89fce6102bbd3a78b39582befe510393f7896",
+    "Main_ColoredBoxes09": "89c8a91d1c826de42bd07d826227bde9b74211a0a3c17ec7bc114844e1ece40d",
+    "Main_ColoredBoxes10": "2aa86d3b6cf0e25f4109d859e74b7f8f23db83809464ac7f0bda36d5c9f0f9a5",
+    "Main_ColoredBoxes11": "33833714d0c80b8e829925bef38d36fbd50e074cc3c2f90f92897409b17e9cab",
+    "Main_ColoredBoxes12": "cc9305e864c83d0b9b5346044a7269ed99cae3599afcd7042617491a543a650d",
+    "Main_ColoredBoxes13": "627a0bd0357bc99963a9d32c0d675695f4d72099401dd11dbdcd2d5c8fb85db1",
+    "Main_ColoredBoxes14": "092c230ce3830a36c59512e8282cec21efc4333826a4362281100a9c1970b175",
+    "Main_ColoredBoxes15": "a2e83fef93418a94021bd73afbf34ee60a03440a62173e917ad1373b51ec87b5"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated01_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated02_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated03_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated04_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated05_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated06_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated07_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated08_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated09_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated10_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated11_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated12_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated13_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated14_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated15_covers' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocated_covers' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.physical_allocations' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.allocate_original' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "b144406dc3f027e6a0046b6907e3c13a191494e7a9d6bdfe4bae2d0405f15d43",
+  "olean": "22401b2170dd2d24ebe81168e1d3392190eaaa228e092f5babe62a23d54a76b2",
+  "threads": 1,
+  "seconds": 0.3264588370002457,
+  "output": "R3_BalancedStar.lean:13:26: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\nR3_BalancedStar.lean:14:42: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\nR3_BalancedStar.lean:15:23: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\n'SparseHalf.R3.starPrice' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

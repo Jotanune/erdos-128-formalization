@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyPhysicalMode",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.8170491000055335,
+  "source": "792dede0b71bb47a3903e8a64a660e1cc61ed2121dbee5cf08ffd4e252a15c5b",
+  "olean": "6174457aa183e889c12c35c7ceec4a4303f89f20f980d12e6461d69751bdd093",
+  "output": "'SparseHalfSuite.ReplayBounds.coordinate_radius' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.full_mode_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.anchored_combine' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.tangent_mode_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_SitePurchases",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.378805699991062,
+  "source": "fb93633000a62d5b6304d01bec91ecdb593de1eab21daf612749d08ea72e9f58",
+  "olean": "e19cd9cb894ad8c469b6f001b22c8e46439c9a8c2fd6ccd7465af13ea47990f6",
+  "output": "'SparseHalfSuite.Cuts.neighbor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.residual_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.physical_quota' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

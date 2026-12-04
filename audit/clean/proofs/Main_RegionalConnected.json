@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "b7a8a731ae2b33f73ecdd0d5de38f18436f6cf3f79e94d24435eb7165e69240c",
+  "olean": "c7045f7807eadf4a77f5a33b8e8a892868e8f6aa7ff54762e13742e72b3836ee",
+  "threads": 1,
+  "seconds": 3.3420886769999925,
+  "output": "'SparseHalfSuite.TraceCut.connected_shore' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.connected_core' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.TraceCut.connected_budgets' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

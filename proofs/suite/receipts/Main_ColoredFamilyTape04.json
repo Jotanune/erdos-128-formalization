@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredFamilyTape04",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 5.460351100016851,
+  "source": "c6895ba9094ecc374cfd17af5242c24d20c32806f898c97540c232b3c9d0257c",
+  "olean": "9e0c02d7ff5c9e5252f56985d5cc0b534ff3196610456355de80acfda6b95a40",
+  "local_import_sha256": {
+    "Main_ColoredFamilyData": "5b953776433bab1927b5301c446ef3f56fd22b0010641ad43f12c8a49a6f8b6d"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.original_formulas_04' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

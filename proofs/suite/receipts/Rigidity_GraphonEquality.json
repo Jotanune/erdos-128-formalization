@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_GraphonEquality",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.831101999967359,
+  "source": "e06627617a22d9a63a5307c84dbd117c1fd751dbfa52d15a2961a640e205a805",
+  "olean": "7e43d5f65bb6a81b141b7c4afbc8c5d60f5ab391135d6ec38f3059ef20961473",
+  "output": "'SparseHalfSuite.Graphon.graphon_equality' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.unit_interval_equality' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

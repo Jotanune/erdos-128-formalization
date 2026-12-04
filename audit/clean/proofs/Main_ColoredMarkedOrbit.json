@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "7d10bd9823b674f81f118d9555733871cd3b6f577b577e561f1992fd4664b578",
+  "olean": "01f26ca65cc393e665be76f1f1dd3f07c029532d1d1c550d0df28e1fa30f200c",
+  "threads": 1,
+  "seconds": 1.8819800679993932,
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.mark_primitive_cast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.marked_enumeration_mean' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.MarkAtlas.normalized_expectation' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

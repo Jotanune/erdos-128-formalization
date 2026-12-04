@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ChvatalBound",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.889086700044572,
+  "source": "73e3f0eef86243c2a31241bcfbef07c40208130ed8508ab90c0070e53129cae8",
+  "olean": "aa7375bde9c2ff390153bc65162ac14e1446cc9e184f4a65d19804d78e8021ae",
+  "output": "'SparseHalfSuite.ChvatalModel.transport' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.weighted_chvatal' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,13 @@
+{
+  "module": "Main_ForestMixedDegreePanel",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.515567999973428,
+  "source": "309a1d6fa24123458f401e3f4c3d0cb04c0ead4fa9bc9af82634910cfead76af",
+  "olean": "36f58897d79a0289c620ccdf2470484378f9fd8ec1e9a4519e29a12710eab4f9",
+  "local_import_sha256": {
+    "Main_ForestPhysicalDegreeTape": "96bb6b2934df02ffd5127f517054cd54cab31a1049e29bb386320d59fc736416"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.price_rectangle' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.mixed_check_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

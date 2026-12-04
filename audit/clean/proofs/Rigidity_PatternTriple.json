@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "2df5dd569204a50e5332d43bf39ffb7f1249cbc646c9606c4105d18fd2e588d7",
+  "olean": "2d2babebbe8a7a807fbe66c57cf5b7f6645ed378d47b81d7614200c1d284d13a",
+  "threads": 1,
+  "seconds": 3.1481144260033034,
+  "output": "'SparseHalfSuite.Graphon.PatternTriangle.different' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.PatternTriangle.parts_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.PatternTriangle.triple_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

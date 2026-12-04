@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_Bisection",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.95116259995848,
+  "source": "9ef187f6042e77b739e1d57dc1e0e78b852f06a85b8f1bf2485b0eab131aad87",
+  "olean": "e5d082beaef72d8649e750863c019f1dde8fae1e2eb74e2674d7a86637278125",
+  "output": "'SparseHalfSuite.Regular.centered_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.balanced_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.bisection' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Regular.equitable' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

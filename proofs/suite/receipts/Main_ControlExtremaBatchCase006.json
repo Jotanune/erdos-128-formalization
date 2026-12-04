@@ -1,0 +1,13 @@
+{
+  "module": "Main_ControlExtremaBatchCase006",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.652573700004723,
+  "source": "5eaf645be485f847dbcd62ca1e211081ae291ad88d7e435baba542f625b51ff3",
+  "olean": "be536b3af7a3d3bab60e74ed63c017315a8787aaec61c7e285f58490e9ea8ca8",
+  "local_import_sha256": {
+    "Main_ControlExtremaBatchData": "30e85829c6c538ae578a9748fb183607be5704ca671af55aa23ff54f41ff4e0b"
+  },
+  "output": "'SparseHalfSuite.ControlExtrema.Fixed006.certified' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ControlExtrema.Fixed006.exact_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

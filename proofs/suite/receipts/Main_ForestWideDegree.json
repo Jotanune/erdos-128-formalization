@@ -1,0 +1,13 @@
+{
+  "module": "Main_ForestWideDegree",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.326469300023746,
+  "source": "bd0720748947850b4abe0ec03cce7fbb375a8b944dcbc15ce102c0295fca0b69",
+  "olean": "4cb068ef0291c77f537ad030df4ea0466b945729629d79036f105ebea9a62090",
+  "local_import_sha256": {
+    "Main_ForestCenteredRule": "56595af19642834b0bc61add00be8514688ad5f29c1842d8c1284544065fc803"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.wide_raw_rule_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

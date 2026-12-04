@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "73c1a58721986cbadd0739c2059c291929475cefb8245a3af47f34dca9c62a95",
+  "olean": "411d13c6b177c99d17416bfd235025a9cc644c3c51e18895277618158133adfd",
+  "threads": 1,
+  "seconds": 4.676075394003419,
+  "output": "'SparseHalfSuite.FiniteCheck.Wagner.enumeration' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.Wagner.properties' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteCheck.Wagner.exact_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

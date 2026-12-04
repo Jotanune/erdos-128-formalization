@@ -1,0 +1,10 @@
+{
+  "module": "Main_CompletionStop",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.954916000016965,
+  "source": "10b0cc759c90456ac453d32c0c87c90c24b086586db23b579735cface43bc83c",
+  "olean": "3576d871e16caec9c4855f60adb2e16476410f86517e8496fe4bb140ec145b03",
+  "output": "'SparseHalfSuite.Completion.buy_site' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Completion.greedy_stop' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

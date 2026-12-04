@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyAcceptedFull",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.202213299984578,
+  "source": "0d7b82a36d5f733d09316b5e0b712849128dbd0025672467e346fea221299c53",
+  "olean": "13df32352438f54d0c3d9ffb724156e8fd6a10465f8c5b420183bb7c0ef58e27",
+  "output": "'SparseHalfSuite.ReplayBounds.accepted_full_mode' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

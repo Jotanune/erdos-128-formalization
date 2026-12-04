@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyPhysicalCurvature",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.56664900004398,
+  "source": "26c91a91721ec392a109d3561c2342f8847037890c5798204fc301d456fd98b5",
+  "olean": "316007976e07c40ff4253d7884eb8b5cb312b4a9eb11427267c19b9e6a6641e6",
+  "output": "'SparseHalfSuite.ReplayBounds.centred_offset_form' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.normalized_discount' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

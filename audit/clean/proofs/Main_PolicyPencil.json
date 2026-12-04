@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "bb679d892e3fdfdb1d32868cd96928dce472ed1da6293a34daf68ce7052d6852",
+  "olean": "e732257b86ab06928ba2be3b65c4fa2fba3cc3d43d43fbbddaceb5a5d21b897e",
+  "threads": 1,
+  "seconds": 2.743300962003559,
+  "output": "'SparseHalfSuite.ReplayBounds.anchored_values' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.anchored_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.anchored_spans' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.anchored_image' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.coordinates_stiffness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.coordinates_metric' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.shifted_pencil' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

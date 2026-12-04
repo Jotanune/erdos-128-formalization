@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestArithmeticJet",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.650364300003275,
+  "source": "c69d0a2f210acda269366dff019e2ca7aae2add4d4d9ce51527076efdf8a3c48",
+  "olean": "28459278cadf36ca1b0644640d5ee9735c6e937c43dab525eafa66bfe0a5a678",
+  "output": "'SparseHalfSuite.ForestArithmetic.JetSound.constant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.JetSound.variableJet' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.JetSound.neg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.JetSound.add' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.JetSound.mul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.JetSound.divPositive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ForestArithmetic.JetSound.powNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

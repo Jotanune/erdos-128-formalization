@@ -1,0 +1,13 @@
+{
+  "module": "Main_HistoricalCheapPrices",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 17.945778399996925,
+  "source": "8c9a8087c7ba3508dd5e4fe806b61175c5c1b0f6d074b74e0e5293cbad521283",
+  "olean": "79e6d9638e35c570264538bcc95596e2e710270ccc92a9af45d1cb304c79ff5f",
+  "local_import_sha256": {
+    "Main_DensityBernstein": "4c1f44f3b254185f7d8729ecfd90fa4dfeb3784c9a6b5175b5d8d89b95efc715"
+  },
+  "output": "'SparseHalfSuite.CheapHistorical.residual_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CheapHistorical.price_variance' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

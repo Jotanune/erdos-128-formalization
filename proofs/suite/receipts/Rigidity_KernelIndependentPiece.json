@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelIndependentPiece",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.271961399994325,
+  "source": "d6f206de324a32aadb9a9d5ecdebeb82b2c8a897e8259caca64ead097088640d",
+  "olean": "b148eacbf1ca2a362fa0e508fcdfbfe82ec21c40cf6f7ed5bfde50267cb43b76",
+  "output": "'SparseHalfSuite.Graphon.stable_subset' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.positive_independent_piece' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.small_independent_piece' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "e776185abc8347ee61af5588e3546be1134036d6781220ef7e3151694a358dad",
+  "olean": "618c054405c68a0eb7bf7ffbb5bbd07ccddb9dbcedd23c65ec1c560c06af075f",
+  "threads": 1,
+  "seconds": 11.283694746998663,
+  "output": "'SparseHalfSuite.OneSite.Leaf2.verified' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.OneSite.Leaf2.feasible' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

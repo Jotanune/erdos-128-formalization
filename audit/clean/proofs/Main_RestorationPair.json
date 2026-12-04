@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "de9f236d9baaf39c9845e05b2d6aeb1e6015d7359dfb67d253cd4a6b639a06e4",
+  "olean": "263fc8efb8a179bdd864579467d6472e165e13173fa56290181801c4e3caae37",
+  "threads": 1,
+  "seconds": 2.1719188159986516,
+  "output": "'SparseHalfSuite.Cuts.residual_complement_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.anchored_complement' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

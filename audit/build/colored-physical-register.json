@@ -1,0 +1,416 @@
+{
+  "cases": {
+    "round3_cert_74_large.json": {
+      "certificate_sha256": "8f60c9fde948322cb092f607c3b5b922b06b4fb3cc65b50eb2e5e11d3750a009",
+      "phase": "cuts",
+      "regime": "large",
+      "sides": [
+        4467,
+        21
+      ],
+      "by_mechanism": {
+        "scalar": 1152,
+        "interval": 53,
+        "fixed": 3215,
+        "feature": 68
+      },
+      "distinct_active": 4488
+    },
+    "round3_cert_74_small.json": {
+      "certificate_sha256": "069d4cc6ef7a79a42bad9615f7ca98f6a7f8755d8630a1febaa55f886d1ace61",
+      "phase": "cuts",
+      "regime": "small",
+      "sides": [
+        4467,
+        17
+      ],
+      "by_mechanism": {
+        "scalar": 1152,
+        "interval": 53,
+        "fixed": 3215,
+        "feature": 64
+      },
+      "distinct_active": 4484
+    },
+    "round3_cert_75_large.json": {
+      "certificate_sha256": "59999069fa8cd9883a3c1ac3988c54fc436e7ec123e1d384c9ae126849efc3ea",
+      "phase": "localized",
+      "regime": "large",
+      "sides": [
+        4466,
+        21
+      ],
+      "by_mechanism": {
+        "scalar": 1152,
+        "interval": 52,
+        "fixed": 3215,
+        "feature": 68
+      },
+      "distinct_active": 4487
+    },
+    "round3_cert_75_small.json": {
+      "certificate_sha256": "8cc10dc00d6c448d0c2cb009f2a8c1a6bf90221c7a70173419092fb00960a542",
+      "phase": "localized",
+      "regime": "small",
+      "sides": [
+        4467,
+        17
+      ],
+      "by_mechanism": {
+        "scalar": 1152,
+        "interval": 53,
+        "fixed": 3215,
+        "feature": 64
+      },
+      "distinct_active": 4484
+    },
+    "round3_cert_patch_14_any.json#660c387e81a1ef58": {
+      "certificate_sha256": "990a4c9d93d122c605e9871f7db6f0ae21dc85c1cd490de767ad1be54afd9bb3",
+      "phase": "cuts",
+      "regime": "any",
+      "sides": [
+        4467,
+        14
+      ],
+      "by_mechanism": {
+        "scalar": 1152,
+        "interval": 53,
+        "fixed": 3215,
+        "feature": 61
+      },
+      "distinct_active": 4481
+    },
+    "round3_cert_patch_71_any.json#797f2494a4f9a93b": {
+      "certificate_sha256": "a8e762910f9135aac0bf2a164f166d0b5e169d7fe8811ccdf027261ce185e224",
+      "phase": "cuts",
+      "regime": "any",
+      "sides": [
+        4467,
+        14
+      ],
+      "by_mechanism": {
+        "scalar": 1152,
+        "interval": 53,
+        "fixed": 3215,
+        "feature": 61
+      },
+      "distinct_active": 4481
+    },
+    "round3_cert_tile_44.10_any.json#b8854df0df3f1c47": {
+      "certificate_sha256": "8c84e1c4b7d37340249d1b85db3b5253843523ed556eabf4b46409a8ed9b186c",
+      "phase": "cuts",
+      "regime": "any",
+      "sides": [
+        4467,
+        14
+      ],
+      "by_mechanism": {
+        "scalar": 1152,
+        "interval": 53,
+        "fixed": 3215,
+        "feature": 61
+      },
+      "distinct_active": 4481
+    },
+    "round3_cert_tile_44.11_any.json#911b6e684b467450": {
+      "certificate_sha256": "bf159b3b63273a7a736b279aa653f45d0d3f63a565663a5ee26a5d62294a632a",
+      "phase": "cuts",
+      "regime": "any",
+      "sides": [
+        4467,
+        14
+      ],
+      "by_mechanism": {
+        "scalar": 1152,
+        "interval": 53,
+        "fixed": 3215,
+        "feature": 61
+      },
+      "distinct_active": 4481
+    },
+    "round3_cert_tile_44.13_any.json#90f456c2dde3d448": {
+      "certificate_sha256": "70e0626bee10e733486d794c64acf8836f0e0055bb2fe62498572cb676b7fa44",
+      "phase": "cuts",
+      "regime": "any",
+      "sides": [
+        4467,
+        14
+      ],
+      "by_mechanism": {
+        "scalar": 1152,
+        "interval": 53,
+        "fixed": 3215,
+        "feature": 61
+      },
+      "distinct_active": 4481
+    },
+    "round3_cert_tile_44.35_any.json#5b4d2f3bbf59a9da": {
+      "certificate_sha256": "44edfd8b37346636868e991d504f14ae727f13f43b52451b22472b818c293019",
+      "phase": "cuts",
+      "regime": "any",
+      "sides": [
+        4467,
+        14
+      ],
+      "by_mechanism": {
+        "scalar": 1152,
+        "interval": 53,
+        "fixed": 3215,
+        "feature": 61
+      },
+      "distinct_active": 4481
+    },
+    "round3_cert_tile_65.26_any.json#4e934bfff0a604ee": {
+      "certificate_sha256": "a666569a81ba32fd9d12132d0e6f55b4e72d75c19d8d6767d84f2745d5b242e9",
+      "phase": "cuts",
+      "regime": "any",
+      "sides": [
+        4467,
+        14
+      ],
+      "by_mechanism": {
+        "scalar": 1152,
+        "interval": 53,
+        "fixed": 3215,
+        "feature": 61
+      },
+      "distinct_active": 4481
+    },
+    "round3_cert_tile_65.7_any.json#c02f9784bd879f92": {
+      "certificate_sha256": "0607800fb517ea5d8bc58e037ed18e696f7d18eaf9fd02141e45764fd724f368",
+      "phase": "cuts",
+      "regime": "any",
+      "sides": [
+        4467,
+        14
+      ],
+      "by_mechanism": {
+        "scalar": 1152,
+        "interval": 53,
+        "fixed": 3215,
+        "feature": 61
+      },
+      "distinct_active": 4481
+    },
+    "round3_cert_tile_65.9_any.json#51cf02c59ba5b318": {
+      "certificate_sha256": "d735ce983b0748ec2f6aa79ecc2276fdbfc71e0a7fa970adc57e62e41a4f6bf7",
+      "phase": "cuts",
+      "regime": "any",
+      "sides": [
+        4467,
+        14
+      ],
+      "by_mechanism": {
+        "scalar": 1152,
+        "interval": 53,
+        "fixed": 3215,
+        "feature": 61
+      },
+      "distinct_active": 4481
+    },
+    "round3_cert_tile_70.1_any.json#ab7f985522d2d3b9": {
+      "certificate_sha256": "5cc113f4e96eb2bda7558738ac250e93630e589d695fb4aec559a2b15fec02b8",
+      "phase": "cuts",
+      "regime": "any",
+      "sides": [
+        4467,
+        14
+      ],
+      "by_mechanism": {
+        "scalar": 1152,
+        "interval": 53,
+        "fixed": 3215,
+        "feature": 61
+      },
+      "distinct_active": 4481
+    },
+    "round3_cert_tile_70.2_any.json#8d70e3af80daf549": {
+      "certificate_sha256": "ef2e6f0cd4dda3287a993dd9c381d925960f80f30869320ca67a7b09642087cd",
+      "phase": "cuts",
+      "regime": "any",
+      "sides": [
+        4467,
+        14
+      ],
+      "by_mechanism": {
+        "scalar": 1152,
+        "interval": 53,
+        "fixed": 3215,
+        "feature": 61
+      },
+      "distinct_active": 4481
+    },
+    "round3_cert_tile_77.2_any.json#e8b3013ca9546027": {
+      "certificate_sha256": "31264df21e99b0b5fb6f906a5e3b0a2a9f9b7ae1f1c6c9901e8412e32dffbd6a",
+      "phase": "cuts",
+      "regime": "any",
+      "sides": [
+        4467,
+        14
+      ],
+      "by_mechanism": {
+        "scalar": 1152,
+        "interval": 53,
+        "fixed": 3215,
+        "feature": 61
+      },
+      "distinct_active": 4481
+    },
+    "round3_cert_tile_78.3_any.json#d647b38a5d6b2a29": {
+      "certificate_sha256": "9e775cd1fa8522865d2761c29bb1e0a1ed9235132f4e76da106c7e1e0344b7ee",
+      "phase": "cuts",
+      "regime": "any",
+      "sides": [
+        4467,
+        14
+      ],
+      "by_mechanism": {
+        "scalar": 1152,
+        "interval": 53,
+        "fixed": 3215,
+        "feature": 61
+      },
+      "distinct_active": 4481
+    }
+  },
+  "families": {
+    "fixed": [
+      "G_cut1",
+      "G_cut2",
+      "G_ecut",
+      "G_enmoveA",
+      "G_enmoveB",
+      "G_nmove_0",
+      "G_nmove_1",
+      "Half_Y",
+      "Half_prop",
+      "L_deg",
+      "L_opt",
+      "anchored"
+    ],
+    "feature": [
+      "C26X",
+      "C26Y",
+      "RX0",
+      "RX0.5",
+      "RX1",
+      "RY0",
+      "RY0.5",
+      "RY1",
+      "UX0",
+      "UX0.5",
+      "UX1",
+      "UY0",
+      "UY0.5",
+      "UY1",
+      "altX1_0",
+      "altX2_0",
+      "altX2_1",
+      "altY1_0",
+      "altY2_0",
+      "altY2_1",
+      "cross000",
+      "cross001",
+      "cross010",
+      "cross011",
+      "cross100",
+      "cross101",
+      "cross110",
+      "cross111",
+      "floor000",
+      "floor001",
+      "floor010",
+      "floor011",
+      "floor100",
+      "floor101",
+      "floor110",
+      "floor111",
+      "parity",
+      "regime",
+      "rootx1_0",
+      "rootx2_0",
+      "rootx2_1",
+      "rooty1_0",
+      "rooty2_0",
+      "rooty2_1",
+      "satX",
+      "satY",
+      "swap000",
+      "swap001",
+      "swap010",
+      "swap011",
+      "swap100",
+      "swap101",
+      "swap110",
+      "swap111",
+      "thresholdRx0",
+      "thresholdRx1",
+      "thresholdRy0",
+      "thresholdRy1",
+      "thresholdUx0",
+      "thresholdUx1",
+      "thresholdUy0",
+      "thresholdUy1",
+      "window000",
+      "window001",
+      "window010",
+      "window011",
+      "window100",
+      "window101",
+      "window110",
+      "window111"
+    ],
+    "interval": [
+      "H0",
+      "H0_0",
+      "H0_1",
+      "H0_2",
+      "H0_3",
+      "H0_4",
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "H_cubic",
+      "interval_product_C",
+      "interval_product_L",
+      "interval_product_P",
+      "interval_product_i",
+      "interval_product_j",
+      "interval_product_x",
+      "interval_product_z"
+    ],
+    "scalar": [
+      "B09",
+      "Chi",
+      "Clo",
+      "Lh",
+      "Ll",
+      "Phi",
+      "Plo",
+      "ihi",
+      "ilo",
+      "jhi",
+      "jlo",
+      "x_hi",
+      "x_lo",
+      "z_hi",
+      "z_lo"
+    ]
+  },
+  "counts": {
+    "scalar": 19584,
+    "interval": 900,
+    "fixed": 54655,
+    "feature": 1057
+  },
+  "active": 76196,
+  "sources": {
+    "colored-linear-recipes.json": "bfe4a8f0c911807aa84ae8b25b9e1b75adbd2bf0df77255d681749b60ec5b6f4",
+    "colored-scalar-records.json": "7a0b7213d4502b044243073fa8857d8ec980c54f5a2d31929b9e2a27d31592d8",
+    "colored-fixed-records.json": "370dd16e9f299727f0ab2713a9d99f69a88ee312b6372f7328ad2ff94791a2d3",
+    "colored-feature-records.json": "5ef3e521b0b588f05fdb1080e8f52fd1711f5455b5ff9ed311bfbb174f87e286",
+    "colored-interval-records.json": "1ad23e3fa972a1b2159e255291550a6166864fbfb1be268873788cb5f777ef3a"
+  },
+  "scope": "Physical row formulas, interval data, signs, branches and active locations. The register does not certify the sum of the closed dual."
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyMinimumLeaf",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.871614300005604,
+  "source": "5491e474bf0552c9b78c4327cdaffa0b160161617c38045ead52116840a4ab3c",
+  "olean": "a2d5956e7f535a9a470b3e588bb180c62bfd3f920bd65fc5b5edf80a99539cd2",
+  "output": "'SparseHalfSuite.ReplayBounds.min_leaf_data' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ReplayBounds.two_leaf_costs' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

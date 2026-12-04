@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_RootCoordinates",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.02901869994821,
+  "source": "f4e8a45edb10753387c0993ebf460f831585227930ae01edf62ec41ca69b554a",
+  "olean": "45f59c11b25d94d884f554c5970f0ae13da84b330aebf95ea45cae424da6190a",
+  "output": "'SparseHalfSuite.FiveNeighbours.mem_neighbors' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.FiveNeighbours.mem_trace' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.FiveNeighbours.coords_subset' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.FiveNeighbours.coords_size' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.FiveNeighbours.trace_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiveNeighbours.coords_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiveNeighbours.disjoint_pair_edge' depends on axioms: [propext, Quot.sound]\n"
+}

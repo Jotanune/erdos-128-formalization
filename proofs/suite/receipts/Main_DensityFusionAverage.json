@@ -1,0 +1,13 @@
+{
+  "module": "Main_DensityFusionAverage",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 2.1723225000314415,
+  "source": "fe582331c7494c8e3bd76e16f4fa4ccc14fc4f9a55865f30fa739094748d9d83",
+  "olean": "7858cf390abd53119716caec325570d7caabdd921d8943ab9f555235739af860",
+  "local_import_sha256": {
+    "Main_DensityUniformPartner": "69a99ec8933281c90a22379eed106f3b72b4268fe85a9a23254e386a1e00635f"
+  },
+  "output": "'SparseHalfSuite.CubicLaw.sum_partner_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubicLaw.exists_partner_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

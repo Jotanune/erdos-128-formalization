@@ -1,0 +1,10 @@
+{
+  "module": "Main_ShoreCalculusDefinitions",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 8.986662600014824,
+  "source": "5187af507e316158f689af431c25f1ef0ffcab8150606aa73e7d00fa6d3eb2aa",
+  "olean": "57f72f6df716014512847817e203a08439490531b1d2c9a52d0b64c5288c27c2",
+  "output": "'SparseHalfSuite.ShoreCalculus.hasCheapHalf_hasHalfAtMost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ShoreCalculus.energy_eq_upperEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ShoreCalculus.positiveNormalized_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ShoreCalculus.proportionalHalf_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ShoreCalculus.physicalHalf_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ShoreCalculus.energy_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ShoreCalculus.energy_proportionalHalf' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ShoreCalculus.energy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ShoreCalculus.energy_mono' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ShoreCalculus.energy_le_half_mass_sq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ShoreCalculus.physicalHalf_energy_le_one_eighth' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

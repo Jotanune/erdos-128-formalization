@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelOrientation",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.125582600012422,
+  "source": "fc273906d02d7ae4bf816e3474b4dbd761553392f68bd47eb8d995c30d7ac03f",
+  "olean": "58d33e091aab4c9fa1252e7cb2421d4661b0d4e78747a86591ac54ec9cbb6c4c",
+  "output": "'SparseHalfSuite.Graphon.flip_no_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.flip_closed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.orient_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

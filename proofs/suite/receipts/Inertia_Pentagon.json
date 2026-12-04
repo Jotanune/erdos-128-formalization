@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_Pentagon",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.955116500030272,
+  "source": "85fc155afb369723993f9b07f22fc645b88ecc4ecc5e8e26eee3476a0bd7f8e3",
+  "olean": "061f522a7d0af07421aae0cd8a23a6a474998e70abe158bab2273d1873772b24",
+  "output": "'SparseHalfSuite.PentagonGluing.rotation_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonGluing.coefficient_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonGluing.five_cycle_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonGluing.gluing_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonGluing.alternate_order' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonGluing.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonGluing.square_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

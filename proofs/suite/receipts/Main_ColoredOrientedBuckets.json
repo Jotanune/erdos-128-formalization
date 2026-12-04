@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredOrientedBuckets",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.2218665999826044,
+  "source": "5eed9ed374ebdac31ac948621fb53de2ad1e4f2b9aea17f95a89f90362bfd6f8",
+  "olean": "7179678341438018e5c30bf73a1cabce333eb15210990874c315d891eb42f8dd",
+  "local_import_sha256": {
+    "Main_ColoredSlotIndicators": "b8a33a4d86d4a64ca4a3ddc34f856cf899e0afcbcfdcac6d661488695cd4988c",
+    "Main_ColoredHistogramLaw": "bc3ffcf51dbfbe37233aebe32c430a14efb6bda2a78b1856af790c62fb4d4b9c"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.oriented_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.Stage.eligible' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.stage_label' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.gram_labels' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.stage_count' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

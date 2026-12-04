@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestPricedBernstein",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.487050299998373,
+  "source": "7960754e3a6e493512fa7ce2626a57c2b83be8fea8a4664d19a403dbd01e80d0",
+  "olean": "8e4961657eae4617dbf048fe099d711c4c44a1d19db4136c2068b58c8387e62e",
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.priced_choice_eq' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.priced_mix_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

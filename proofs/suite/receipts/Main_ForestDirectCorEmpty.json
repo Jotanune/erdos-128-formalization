@@ -1,0 +1,13 @@
+{
+  "module": "Main_ForestDirectCorEmpty",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.610199199989438,
+  "source": "0bd1b829fd28662f8b376503ebc054f4dd841ccac9fe29d98691257bed9627ce",
+  "olean": "2241ec517e1eb351baa3500ee5095ba2fc04797cb2352f8b49778807c9a4f2aa",
+  "local_import_sha256": {
+    "Main_ForestDirectCorRange": "69c96727fd616dab39d32fb7613ff1a39e260f7c53fd7cd4047216dc2b52afe5"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.Correlated.empty_moment' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

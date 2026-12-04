@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "9e5c6dab0f921b012bc3341332bdb67911072baa30451ef86955f542e32cdbb4",
+  "olean": "1c85dba8cfb9a45bdec1af7e602c434b93d800b9fefda11bfc2981ee66f7b5fe",
+  "threads": 1,
+  "seconds": 2.333157688000938,
+  "output": "'SparseHalfSuite.Cycle.symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.costs' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.odd_uniform_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

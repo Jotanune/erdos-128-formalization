@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestDirectAudit002_00",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.797420200018678,
+  "source": "ee0d8ea9c6e3de3294c6a0557bb775f4cd3dcc33c7045aeeb35a62c4ff01ff90",
+  "olean": "d929bbcbc12d06c5566b7d0872015559bb05fd0ea341e52a497a13488e664735",
+  "output": "'SparseHalfSuite.DirectAudit002_00.checked' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

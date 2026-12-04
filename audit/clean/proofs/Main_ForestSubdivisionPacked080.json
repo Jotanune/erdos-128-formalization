@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "813b10ffea853354021962daea170d2af8f947d2b86a0bcd5690baa5a68874a3",
+  "olean": "4e8bc6e965d44d2ab3a12d64e81ae0f5b826feba17fbf5bfbb58bf7184fc4e2c",
+  "threads": 1,
+  "seconds": 11.928816782998183,
+  "output": "'SparseHalfSuite.DirectSubdivided080.checked' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

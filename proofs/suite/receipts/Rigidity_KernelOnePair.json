@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelOnePair",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.133333199948538,
+  "source": "a76d6b7a672d4cfcb115ed9003c611a8ac94ef6eab92d33baf24b124e2907ef6",
+  "olean": "bc1bf4db687dfa83eb9bf8104eb170fff9ca5aeb232820da7b719d220e537785",
+  "output": "'SparseHalfSuite.Graphon.single_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.single_pentagon' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

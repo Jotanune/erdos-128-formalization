@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyFlatPrice",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.584814100002404,
+  "source": "784df04498e1cfeab7927bfa1c3d0675466c7e4657d45aa4b6333ff357c189d1",
+  "olean": "1df601b0614e9f84d921a05e5e528d67138fe61e6ddb71623b8db195fbfc9bf0",
+  "output": "'SparseHalfSuite.ReplayBounds.frozen_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.flat_rows' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ReplayBounds.physical_frozen_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

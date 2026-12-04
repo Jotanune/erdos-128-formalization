@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_PetersenHands",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.423347599979024,
+  "source": "d257430a652eab237860021073cd7a8a69800129344bf31039b16a0de39a086e",
+  "olean": "d8b215b24d9b8501102f7687d439a2ba1407d78c132e55c1b51db4eb4b8ef10c",
+  "output": "'SparseHalfSuite.PetersenPieces.hand_table' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.hand_five' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.hand_center' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.hand_internal' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

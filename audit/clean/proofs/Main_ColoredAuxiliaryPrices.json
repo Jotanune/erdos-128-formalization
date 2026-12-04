@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "ca8bc3b470830d8496248d4552999df1002a281d8f11a37029b71688ad90bc76",
+  "olean": "3f7cbd8947aaa758848b7e3b026eca6325249c5de77bcb240c9e6038fc54e123",
+  "threads": 1,
+  "seconds": 1.5740632930028369,
+  "output": "'SparseHalfSuite.ColoredCuts.auxiliary_prices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.folded_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

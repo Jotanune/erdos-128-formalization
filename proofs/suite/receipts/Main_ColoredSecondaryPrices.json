@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredSecondaryPrices",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.27648959995713,
+  "source": "9042feaa1100fd25a6fd41c0d0a258163905606f4bb48409851a6467a588c71f",
+  "olean": "fddb7101e4afd46d97ec5887c8b61ba8fda717e247f7adf402f625e545f091b0",
+  "output": "'SparseHalfSuite.ColoredCuts.diag_price_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.cross_price_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.quota_sample_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.secondary_sample_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

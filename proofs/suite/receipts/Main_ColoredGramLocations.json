@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredGramLocations",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 2.1027674000361003,
+  "source": "151d8304c165c32f9aa4c5f9f98675faa19230debdf3a61a417089e406b3238e",
+  "olean": "063f6aebfebe284230449c5dd098b9c8d4b5d6f6b633189fdfb9a8c408881312",
+  "local_import_sha256": {
+    "Main_ColoredGramProgram": "8bb4197fbc0aee77213b43beb5833e398bb64bef7a6fa9568d3ef6b549e6aaa9"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.gram_locations' depends on axioms: [propext, Lean.ofReduceBool]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.GramSlot.recovers' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.cell_unique' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n"
+}

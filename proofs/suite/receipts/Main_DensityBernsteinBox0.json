@@ -1,0 +1,13 @@
+{
+  "module": "Main_DensityBernsteinBox0",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.404739400022663,
+  "source": "972cba3ce90b7c68d6ba4c7dfb3e2f9380b3a50d31c24ae85925efdfba61d03c",
+  "olean": "842f7d410a3a19fd08d369f96fda07160343035e214c748775f529b8cd1e8d2d",
+  "local_import_sha256": {
+    "Main_DensityBernstein": "4c1f44f3b254185f7d8729ecfd90fa4dfeb3784c9a6b5175b5d8d89b95efc715"
+  },
+  "output": "'SparseHalfSuite.DensityWindow.Box0.identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.Box0.positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

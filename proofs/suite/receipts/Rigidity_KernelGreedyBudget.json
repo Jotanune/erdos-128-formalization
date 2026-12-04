@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelGreedyBudget",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 19.14060750004137,
+  "source": "5c3dbb4c8d8780f1e827ae0b35d9b3390c97823b9ba9938d1f70bfcb869de4f2",
+  "olean": "6e341d77e77d937da241e17f704a91f27d5cfec0b15a02173fec488ce2b95940",
+  "output": "'SparseHalfSuite.Graphon.greedy_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.greedy_mass_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

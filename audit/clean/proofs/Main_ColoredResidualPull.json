@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "54c3bb00c41a8af28e04155597248e4d196f56ec8ee59e6cc59814344b138128",
+  "olean": "03e6cf0f9a81d278df2f9a4c24f9e8a0f080a73a8a66941b10323c2d93475548",
+  "threads": 1,
+  "seconds": 2.658129336999991,
+  "output": "'SparseHalfSuite.ColoredCuts.pre_shore_mem' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.kernel_pull' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

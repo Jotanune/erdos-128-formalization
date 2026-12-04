@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "6645752aaa21e0cc8df7c85b3f18d219677ec32232183e715db171044fa2df4c",
+  "olean": "f98e837b937896a1f72333e6194ce21326edffc009b09360a113903b33335214",
+  "threads": 1,
+  "seconds": 1.8803170749997662,
+  "output": "'SparseHalfSuite.ReplayBounds.mass_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.residual_to_projection' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

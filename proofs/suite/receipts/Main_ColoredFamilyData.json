@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredFamilyData",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.23232230002759,
+  "source": "32e82ff5ccff1a336d4ae6ac96f3c8ded539d4cfc89f993a87be6a82831f57d6",
+  "olean": "5b953776433bab1927b5301c446ef3f56fd22b0010641ad43f12c8a49a6f8b6d",
+  "local_import_sha256": {
+    "Main_ColoredFamilyForm": "8c46bc2ac1ad8b7707f359c7369fa392dbb6e8b1eba4cb11af47c3655228e8a7",
+    "Main_ColoredJointRegister": "618b4c62bcccd28728a60896418e76f70db316a35d36b82deaed357c183f4023"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.actual_axes' depends on axioms: [propext, Lean.ofReduceBool]\n"
+}

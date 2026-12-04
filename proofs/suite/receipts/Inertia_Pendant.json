@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_Pendant",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.485498900001403,
+  "source": "f533830f14c932c9e81e88a6b063362939a249fda0d2f2c96e2eab60d9e04b64",
+  "olean": "850984e164f8876e22d3ee67447dac6aaf54fa12ca8f664e136135135baf2495",
+  "output": "'SparseHalfSuite.Contacts.Pendant.inverse_exact' depends on axioms: [propext]\n'SparseHalfSuite.Contacts.Pendant.masks_exact' depends on axioms: [propext]\n'SparseHalfSuite.Contacts.Pendant.pairs_exact' depends on axioms: [propext]\n'SparseHalfSuite.Contacts.Pendant.clique_order' does not depend on any axioms\n'SparseHalfSuite.Contacts.Pendant.new_type_bound' depends on axioms: [propext, Quot.sound]\n"
+}

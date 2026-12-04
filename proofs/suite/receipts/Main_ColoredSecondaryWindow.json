@@ -1,0 +1,15 @@
+{
+  "module": "Main_ColoredSecondaryWindow",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 17.44030630000634,
+  "source": "c3386792115ab470cb98770efe970b413e1134252918cff3035bb8f16273c847",
+  "olean": "717de395615ca004826153ecf7b072c12127513a60d1ae4163a17ffeece87c4f",
+  "local_import_sha256": {
+    "Main_ColoredStoredBudgets": "53c937a0f9991ce2e9bb7dc0a329f1a2bcd40149770d403d5aff8f7eef4a6629",
+    "Main_ColoredSecondaryCuts": "0bdc841d0e8f74a4762c76000ae91bbafa2d5f7f13f9c6fed59795ed18dea98f",
+    "Main_InducedDensityCut": "33c47f7ba41eedeb942a567dfd9ef7301e26e8349c5087c8b5417d5157aa5741"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.low_shore_certificates' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.physical_low_shore' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.boxed_secondary_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

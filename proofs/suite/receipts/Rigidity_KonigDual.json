@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KonigDual",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.032282200001646,
+  "source": "f02d4c08c3d4ac39f17962b1d59f2486c30d92ab0d055e5e41d4adf3e3bcf834",
+  "olean": "f268df7cb3592420da362f31dfc8ab15be0aef4e7bf67fd2ac3d0ded984506d6",
+  "output": "'SparseHalfSuite.Transport.cover_bounds_plan' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Transport.weighted_konig' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

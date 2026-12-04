@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "9b59ac897d5539cc6553f479292cc080c096975185864cfb10918200940a2eca",
+  "olean": "5acc223bc736b045d06debf7d7e77f83334568ace241f3bfd663168a2aa60a2f",
+  "threads": 1,
+  "seconds": 4.495334584997181,
+  "output": "'SparseHalfSuite.Cycle.arc_unit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.arc_start' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.arc_mid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.right_arc' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.semi_unit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.signed_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.closing' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "b080827c25c988574a2bf93f8a0997527175cbf8854252ab5b6fa9db0f604295",
+  "olean": "43beb5588f145ef79187184745c6f7d37ab0b9e5b08557a5b9f29b20bb65eea4",
+  "threads": 1,
+  "seconds": 5.269253002999903,
+  "output": "'SparseHalfSuite.ColoredCuts.interpolate_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.interpolated_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

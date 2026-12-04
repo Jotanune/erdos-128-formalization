@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredOriginalRegions",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.324935000040568,
+  "source": "f0a31a2544b6815b581747c59395ab30aa14f5048a2305601720ceb64a4ace0b",
+  "olean": "b6938b412508f798caffbf86f3a5ba4ae7c707eb7b946667131887456fad45a8",
+  "local_import_sha256": {
+    "Main_ColoredBranchLaw": "f708bf72886218a75b1863c283a5339314aa4752fdda5f13cd1ed78f49d6db6e",
+    "Main_ColoredFamilyData": "5b953776433bab1927b5301c446ef3f56fd22b0010641ad43f12c8a49a6f8b6d"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.original_domains' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.original_mark_allowed' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.original_box_contains' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

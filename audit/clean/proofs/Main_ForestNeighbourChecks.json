@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "f2131801a198adeadc9bd6275c184e53d6bc3474006b8b9761af1e9d6c2c4dbb",
+  "olean": "1f826f77019d06cde5294cdd33e0e05eb43df9ee4bc144fc6c51426d3b3c2345",
+  "threads": 1,
+  "seconds": 3.1879662280007324,
+  "output": "'SparseHalfSuite.Cuts.NeighbourExpressions.marked_check_excludes' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.NeighbourExpressions.quadratic_check_excludes' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

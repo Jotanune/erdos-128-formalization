@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelCoreProfile",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 37.56559880002169,
+  "source": "d9e49b730924c3c88f265f1a1b89a533125561226c56dbaa15bf7d1110e81bf5",
+  "olean": "561d0f88fad49c03ea5e36041793be197bc9034dd4f4e25069eb7c6d9d9a0146",
+  "output": "'SparseHalfSuite.Graphon.summable_part_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.core_profile' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

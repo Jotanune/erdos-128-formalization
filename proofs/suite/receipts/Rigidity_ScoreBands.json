@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ScoreBands",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.2142496999586,
+  "source": "bea9620f079f40f20667533aa81419fbd33213c5a31d233fe501501f32edb20e",
+  "olean": "c2cbb83c36d24b40195e2252a95d407c4d45d557eb1e85b03d07741cbf35ee66",
+  "output": "'SparseHalfSuite.Graphon.band_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.band_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.band_parts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.band_degree_split' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.band_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

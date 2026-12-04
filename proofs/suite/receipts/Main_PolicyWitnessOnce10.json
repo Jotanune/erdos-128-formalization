@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyWitnessOnce10",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.877363500010688,
+  "source": "4157ac9a7d1b805a21bba1f82ad54ced5e4ddd1dc679096a5e04eccd8c7acd21",
+  "olean": "bd2150f33ed03a73d71b84effa3a92b372bce7c885c3abcf7fc8e88e5ce30048",
+  "output": "'SparseHalfSuite.ReplayBounds.Once10.bill' depends on axioms: [propext, Lean.ofReduceBool]\n'SparseHalfSuite.ReplayBounds.Once10.physical_cost' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

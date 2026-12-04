@@ -1,0 +1,214 @@
+{
+  "type": "discovery",
+  "candidate": {
+    "name": "b07-tighter-uniform-interior-right-mass",
+    "topic": "weighted-half-energy-in-b07-interior-right-mass",
+    "direction": "upper",
+    "envelope": "min",
+    "formulas": [
+      {
+        "constant": "488999/20000000",
+        "slopes": [
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "hypotheses": [
+      "all-minimum-cut-smaller-masses-in-(3/8,23/50)",
+      "finite-simple-triangle-free-graph",
+      "normalized-nonnegative-capacities",
+      "same-optimal-cut"
+    ]
+  },
+  "ledger": "externally-conditioned",
+  "domain": {
+    "parameters": [
+      "x",
+      "i"
+    ],
+    "box": [
+      [
+        "4339/10000",
+        "23/50"
+      ],
+      [
+        "411/10000",
+        "2/47"
+      ]
+    ],
+    "constraints": [],
+    "strict": [
+      {
+        "constant": "23/50",
+        "slopes": [
+          "-1",
+          "0"
+        ]
+      },
+      {
+        "constant": "-411/10000",
+        "slopes": [
+          "0",
+          "1"
+        ]
+      }
+    ]
+  },
+  "semantics": {
+    "scope": "restricted",
+    "ledger": "externally-conditioned",
+    "impact": 1,
+    "hypotheses": [
+      "all-minimum-cut-smaller-masses-in-(3/8,23/50)",
+      "finite-simple-triangle-free-graph",
+      "normalized-nonnegative-capacities",
+      "same-optimal-cut"
+    ],
+    "external": [
+      "Balogh–Clemen–Lidický, Max Cuts in Triangle-free Graphs, arXiv:2103.14179v1, Theorem 1.2(a,b)",
+      "Balogh–Clemen–Lidický, 10 Problems for Partitions of Triangle-free Graphs, arXiv:2203.15764v1, Theorems 1.1 and 1.6 via the weighted C26 centered law"
+    ],
+    "masses": [],
+    "requires_mass": false,
+    "closes_front": null
+  },
+  "certificate": {
+    "kind": "b07-audited-uniform-right-interior-mass",
+    "audit": "cycles/b07/audit.md",
+    "audit_sha256": "5ad428e077fa8f7b011b21839777f773ef6b9d69e60cdb5a6d01e64bae5491c7",
+    "arithmetic": "cycles/b07/audit_certificate.py",
+    "external": [
+      "Balogh–Clemen–Lidický, Max Cuts in Triangle-free Graphs, arXiv:2103.14179v1, Theorem 1.2(a,b)",
+      "Balogh–Clemen–Lidický, 10 Problems for Partitions of Triangle-free Graphs, arXiv:2203.15764v1, Theorems 1.1 and 1.6 via the weighted C26 centered law"
+    ],
+    "campaign_target": "489/20000",
+    "discovery_target": "488999/20000000",
+    "comparison": "Uniform ceilings on the B05 interior right-mass subproblem; local predecessors retain their scope.",
+    "global_coverage": 0
+  },
+  "verification": {
+    "verified": true,
+    "code": "b07-exact-tighter-uniform-regional-beta-ceiling",
+    "uniform_gain_over_conservative_target": "1/20000000",
+    "uniform_gain_over_accepted_base": "1001/20000000",
+    "prior_pending_boxes_intersected": 9,
+    "external": [
+      "Balogh–Clemen–Lidický, Max Cuts in Triangle-free Graphs, arXiv:2103.14179v1, Theorem 1.2(a,b)",
+      "Balogh–Clemen–Lidický, 10 Problems for Partitions of Triangle-free Graphs, arXiv:2203.15764v1, Theorems 1.1 and 1.6 via the weighted C26 centered law"
+    ],
+    "global_coverage": 0
+  },
+  "obligation_key": "caa171c176c265f1d8d0c2cd5da0ba485d12bb717f79fc4bd0ab815fd7b9dc00",
+  "campaign_ref": "journal:campaign:b07-interior-same-cut-right-mass:1:open:preflight",
+  "semantic": {
+    "allowed": true,
+    "reason": "Semantic conventions verified.",
+    "tier": null,
+    "autopsy": [],
+    "code": ""
+  },
+  "dominance": {
+    "domain": {
+      "parameters": [
+        "x",
+        "i"
+      ],
+      "box": [
+        [
+          "4339/10000",
+          "23/50"
+        ],
+        [
+          "411/10000",
+          "2/47"
+        ]
+      ],
+      "constraints": [],
+      "strict": [
+        {
+          "constant": "23/50",
+          "slopes": [
+            "-1",
+            "0"
+          ]
+        },
+        {
+          "constant": "-411/10000",
+          "slopes": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    "predecessors": [
+      "accepted-universal-49-over-2000",
+      "b07-sealed-original-uniform-target"
+    ],
+    "regimes": [
+      {
+        "relation": "stronger",
+        "where_nonnegative": [
+          {
+            "constant": "1/20000",
+            "slopes": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "constant": "0",
+            "slopes": [
+              "0",
+              "0"
+            ]
+          }
+        ],
+        "where_positive": [
+          {
+            "constant": "1/20000000",
+            "slopes": [
+              "0",
+              "0"
+            ]
+          }
+        ],
+        "witness": [
+          "8939/20000",
+          "39317/940000"
+        ],
+        "incumbent": "b07-sealed-original-uniform-target"
+      }
+    ],
+    "grid_counts": {
+      "stronger": 16,
+      "redundant": 0,
+      "weaker": 0
+    },
+    "incompatible": [
+      "archived-theorem-36-1",
+      "archived-low-cut-energy",
+      "archived-left-mass-proportional",
+      "archived-right-mass-envelope",
+      "archived-balanced-endpoint",
+      "archived-alpha-baseline",
+      "archived-alpha-first-step",
+      "archived-alpha-three-eighths",
+      "b03-certified-low-cut",
+      "b02-compact-cut-guard",
+      "archived-proportional-low-density",
+      "archived-v6-1221-over-50000",
+      "b05-certified-high-cut-exterior",
+      "b05-audited-tighter-lower-root",
+      "archived-density-extremes-plus-low-cut",
+      "archived-c26-uniform-right-of-join"
+    ]
+  },
+  "verified": true,
+  "promoted": true,
+  "opens_campaign": true,
+  "impact": 1,
+  "event_ref": "journal:discovery:externally-conditioned:b07-tighter-uniform-interior-right-mass",
+  "event_sha256": "c803870ab0af00dc866777f912f83b0ec5a2b18c2651011eab6ab678163ff4e6"
+}

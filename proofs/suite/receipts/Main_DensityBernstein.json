@@ -1,0 +1,13 @@
+{
+  "module": "Main_DensityBernstein",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.766341599985026,
+  "source": "5b4799f98315ad111cc92fe08f2f82157bbb0d8b4941436b02869216a3d55afc",
+  "olean": "4c1f44f3b254185f7d8729ecfd90fa4dfeb3784c9a6b5175b5d8d89b95efc715",
+  "local_import_sha256": {
+    "Main_DensityMatching": "14f6a0104ed328336309f709066177ea8440449bda2db7c27c60c8ea9706c419"
+  },
+  "output": "'SparseHalfSuite.DensityWindow.affine_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

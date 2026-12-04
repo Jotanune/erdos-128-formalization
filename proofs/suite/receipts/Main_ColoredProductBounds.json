@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredProductBounds",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.86676930001704,
+  "source": "f6e00dd1c3dd3f496fe7a69afdd22abc846902cd6f4040a214ddb92f84acccb5",
+  "olean": "8057911b53f8fceea577f0b96faeca2931029f49b423d041450ecee67667cfd9",
+  "local_import_sha256": {
+    "Main_ColoredClippedCoordinates": "14b4294a2cc979b52789cd24e9f59c77875e0c829d910043bb67cf0f7f2c3080"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.product_range' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

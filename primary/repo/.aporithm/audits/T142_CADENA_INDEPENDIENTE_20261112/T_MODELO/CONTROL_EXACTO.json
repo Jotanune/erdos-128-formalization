@@ -1,0 +1,48 @@
+{
+  "status": "PASS_CONTROLES_ACOTADOS",
+  "edges": 24,
+  "maximal_independents": 19,
+  "automorphisms": 2,
+  "chamber": [
+    [
+      0,
+      7
+    ]
+  ],
+  "guards": 16,
+  "tree_nodes": 8747,
+  "tree_counts": {
+    "split": 4215,
+    "leaf": 87,
+    "qleaf": 4129,
+    "qsq": 314,
+    "sos": 2
+  },
+  "maxdepth": 44,
+  "multipliers": 314908,
+  "quadratic_rows_compared": {
+    "ROOT": 14418,
+    "00000100000000000000001000000q0q000qqqqq0qqqqqqqqqq0qqqqqqq10000q00q0q1": 18996
+  },
+  "cut_rows": 92,
+  "bipartite_subsets": 2686,
+  "istar_interval": [
+    "123896808543447/4150000000000000",
+    "61948404271737/2075000000000000"
+  ],
+  "sha256": {
+    "Investigacion_Posterior\\R3_CIERRE\\RUTA_COMUN\\ACOPLAMIENTO_DE_TRAZAS\\SIMPLEX_DEL_MODELO_142.md": "e8283faa30eb918ade420675064ab788861c631e1866011c8836fa3946850da0",
+    "Investigacion_Posterior\\R3_CIERRE\\RUTA_COMUN\\ACOPLAMIENTO_DE_TRAZAS\\verificar_modelo_142.py": "6b306c6ce84461888d7521f65f7b0a93b059a82699d38bee68a9d2ce27ef50aa",
+    "Investigacion_Posterior\\R3_CIERRE\\RUTA_COMUN\\ACOPLAMIENTO_DE_TRAZAS\\filas_cuadraticas_142.py": "6df4a68fd761bc3df98fe4545722f550cd8acd76558ec8c361d68cf86fcbe5d4",
+    "Investigacion_Posterior\\R3_CIERRE\\RUTA_COMUN\\ACOPLAMIENTO_DE_TRAZAS\\polarizar_cuadraticas_142.py": "aa888578c1bfc49eb19d4b9e67a40ac1ad90d4b4c3b13812dbb65ac97e9e58d0",
+    "Investigacion_Posterior\\R3_CIERRE\\RUTA_COMUN\\ACOPLAMIENTO_DE_TRAZAS\\guardas_interpolacion_142.json": "b231503fb838fc05df53835bdc96b5a4366657fe902cd59d1e1c1d47fed784e0",
+    "Investigacion_Posterior\\R3_CIERRE\\RUTA_COMUN\\ACOPLAMIENTO_DE_TRAZAS\\arbol_modelo_142.jsonl": "47c424e3dbbbbfa8539de7f6e177d70e1de2ac9bb744fb87de5bec39666fca8b",
+    "Investigacion_Posterior\\filas_nueve.py": "a9bb5eb81b3c74fcaeba3f24c4020060ddbb81ff9ea79d5d15c7dcb71de19b1d",
+    "Investigacion_Posterior\\interpolar_independientes.py": "609ef286464ebc0ffe001e090b598abcd1d31dbcabb69a238debaea5a1d8c7d9",
+    "Investigacion_Posterior\\verificar_arbol_originales.py": "e0067d7c3ad7fc438b3bf9e45d7e5c05af9bf25fc2047293cce778eb575c1adf",
+    "Investigacion_Posterior\\estructuras_clebsch.py": "bb6a1e69e68c9dddaf4f7c1044db4d8ecba636876abfea6981ae12588420fa16",
+    "Investigacion_Posterior\\34_saturacion_estable.md": "9b50882cf9862b60e4b13391df0ef0427899bffb940963f77519efc569cebf45",
+    "Investigacion_Posterior\\COTA_UNIVERSAL_Y_PRECIOS.tex": "bda2253ab64a69e5bc40422158ab7b87ce211d8807ee24b476928f08aef213b1"
+  },
+  "full_tree_leaf_sums": "NOT_RUN_HERE_INTEGRATOR_RESPONSIBLE"
+}

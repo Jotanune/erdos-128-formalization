@@ -1,0 +1,10 @@
+{
+  "module": "Main_FlagMassCell",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 6.8539328999468125,
+  "source": "6908e68006644c0273db77c091accc44d8f77c9349d6e1d9917a5b6d8d03af82",
+  "olean": "552a91f89e202be559962a4fa57e17e10befb78e762a896a5d7c9b30225090b9",
+  "output": "'SparseHalfSuite.FlagMass.cubic_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FlagMass.quartic_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FlagMass.mass_cell' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

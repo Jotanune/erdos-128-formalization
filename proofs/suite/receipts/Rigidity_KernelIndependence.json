@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelIndependence",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.630589499953203,
+  "source": "1cff36e82ac58b6e2e195d1f9749af9b86a907cee0f7c83f6bc5d0d96ec9a9c2",
+  "olean": "fd8b050f9b1ffd6e5fe7c8b4d203f12a01938d97d18c50650195d3a538620f9b",
+  "output": "'SparseHalfSuite.Graphon.mass_partition' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.independent_active' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.independent_size' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.lift_independent' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_FaceVariance",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.364490700012539,
+  "source": "c52e964b685ee287166366b3f6303518a4d8acaacbe9ed9b21dc5cf358eb0ac3",
+  "olean": "4cf304577f034bc3ca1aa5aee29a55ab018ae37a834241bf1ddd0211689b8e6b",
+  "output": "'SparseHalfSuite.FormalMedian.independent_form' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FormalMedian.variance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FormalMedian.exact_direction' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

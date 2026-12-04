@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestNeighbourPurchase",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.888753700011875,
+  "source": "6bb58a894b957b47cb82104301c685b28d41ea632e20c9c22dd87a38ebb2de4c",
+  "olean": "76987b497b9f3e595eec27dae6e82b158ff642620781900b0dfd9b9b4c81bd17",
+  "output": "'SparseHalfSuite.Cuts.neighbourhood_mass_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.neighbourhood_pair_purchase' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

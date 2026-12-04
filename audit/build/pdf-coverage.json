@@ -1,0 +1,528 @@
+{
+  "pdf_sha256": {
+    "main_en": "313c5303954ceb11bf975fe8c89175297a2388f7b3aaaf410f28792a79c39a8e",
+    "main_es": "5c65d352625511c2dd39fa18c49a0f2cd11caa64e19dfa8489a676de9452d13e",
+    "cayley_en": "9d441b1943e9432d1181c28749a998fee8734166bb148e98dfae360967e64795",
+    "cayley_es": "098e27031e17d366b596739264246d45f533c2a5fe725a29762a192bb322a037",
+    "rigidity_en": "84f880dfc01aafca57533ebd1d80f59b4def307024186114536a54ca147450fe",
+    "rigidity_es": "285f698613f7155280c6d54e9b89c3733933584e6ac9bdf3b1b4ea51c1cce5c1",
+    "inertia_en": "b41b0902c99e511c67da656d86f901eb0b5ca0f2e2fe883bb8d6e2bca7fc7cca",
+    "inertia_es": "ef82c96fc67a5bc13dc3cdddc10da400ed1fef70bf462b4471b62701ea326634"
+  },
+  "statements": {
+    "main": {
+      "Teorema 1.1": {
+        "en": 2,
+        "es": 2
+      },
+      "Teorema 1.2": {
+        "en": 2,
+        "es": 2
+      },
+      "Teorema 1.3": {
+        "en": 2,
+        "es": 2
+      },
+      "Teorema 1.4": {
+        "en": 2,
+        "es": 2
+      },
+      "Teorema 1.5": {
+        "en": 2,
+        "es": 2
+      },
+      "Teorema 1.6": {
+        "en": 2,
+        "es": 2
+      },
+      "Proposición 1.7": {
+        "en": 2,
+        "es": 2
+      },
+      "Teorema 1.8": {
+        "en": 2,
+        "es": 2
+      },
+      "Teorema 1.9": {
+        "en": 2,
+        "es": 2
+      },
+      "Teorema 1.10": {
+        "en": 2,
+        "es": 2
+      },
+      "Lema 2.1": {
+        "en": 4,
+        "es": 4
+      },
+      "Proposición 3.1": {
+        "en": 10,
+        "es": 10
+      },
+      "Lema 5.1": {
+        "en": 21,
+        "es": 22
+      },
+      "Corolario 5.2": {
+        "en": 22,
+        "es": 23
+      },
+      "Proposición 5.3": {
+        "en": 22,
+        "es": 23
+      },
+      "Proposición 5.4": {
+        "en": 23,
+        "es": 24
+      },
+      "Proposición 6.1": {
+        "en": 24,
+        "es": 26
+      },
+      "Proposición 6.2": {
+        "en": 25,
+        "es": 26
+      },
+      "Proposición 6.3": {
+        "en": 26,
+        "es": 28
+      },
+      "Proposición 7.1": {
+        "en": 28,
+        "es": 29
+      },
+      "Proposición 7.2": {
+        "en": 31,
+        "es": 32
+      },
+      "Proposición 7.3": {
+        "en": 31,
+        "es": 33
+      }
+    },
+    "cayley": {
+      "Teorema 1.1": {
+        "en": 1,
+        "es": 1
+      },
+      "Lema 2.1": {
+        "en": 2,
+        "es": 2
+      },
+      "Lema 3.1": {
+        "en": 3,
+        "es": 3
+      },
+      "Teorema 5.1": {
+        "en": 4,
+        "es": 4
+      },
+      "Teorema 6.1": {
+        "en": 5,
+        "es": 5
+      },
+      "Proposición 7.1": {
+        "en": 6,
+        "es": 6
+      }
+    },
+    "rigidity": {
+      "Teorema 1.1": {
+        "en": 2,
+        "es": 2
+      },
+      "Lema 3.1": {
+        "en": 3,
+        "es": 3
+      },
+      "Lema 3.2": {
+        "en": 4,
+        "es": 4
+      },
+      "Corolario 5.1": {
+        "en": 6,
+        "es": 6
+      },
+      "Proposición 6.1": {
+        "en": 18,
+        "es": 19
+      },
+      "Corolario 6.2": {
+        "en": 19,
+        "es": 20
+      }
+    },
+    "inertia": {
+      "Teorema 1.1": {
+        "en": 1,
+        "es": 2
+      },
+      "Lema 3.1": {
+        "en": 3,
+        "es": 3
+      },
+      "Teorema 5.1": {
+        "en": 5,
+        "es": 5
+      },
+      "Corolario 6.1": {
+        "en": 8,
+        "es": 8
+      },
+      "Proposición 7.1": {
+        "en": 10,
+        "es": 10
+      }
+    }
+  },
+  "fractions": {
+    "Cuatro referencias en Higman–Sims": {
+      "en": [
+        27
+      ],
+      "es": [
+        29
+      ]
+    },
+    "Bosque universal": {
+      "en": [
+        1,
+        2,
+        3,
+        5,
+        22,
+        23,
+        39
+      ],
+      "es": [
+        1,
+        2,
+        3,
+        5,
+        23,
+        24,
+        41
+      ]
+    },
+    "Frontera": {
+      "en": [
+        1,
+        2,
+        3,
+        9,
+        14,
+        24
+      ],
+      "es": [
+        1,
+        2,
+        3,
+        10,
+        15,
+        25
+      ]
+    },
+    "Ventana de compras sobre la orilla": {
+      "en": [
+        15,
+        16
+      ],
+      "es": [
+        16,
+        17
+      ]
+    },
+    "Límite de densidad de la ventana general": {
+      "en": [
+        15,
+        16
+      ],
+      "es": [
+        16,
+        17
+      ]
+    },
+    "Límite para un corte de coste interno a lo sumo 1/25": {
+      "en": [
+        15,
+        16,
+        19
+      ],
+      "es": [
+        16,
+        17,
+        20
+      ]
+    },
+    "Extremo del presupuesto afín de corte": {
+      "en": [
+        8
+      ],
+      "es": [
+        8
+      ]
+    },
+    "Cota con núcleo conexo y tope de grado": {
+      "en": [
+        13
+      ],
+      "es": [
+        14
+      ]
+    },
+    "Núcleo conexo con pérdida reducida": {
+      "en": [
+        13
+      ],
+      "es": [
+        14
+      ]
+    },
+    "Cota con dos componentes y tope de grado": {
+      "en": [
+        14
+      ],
+      "es": [
+        15
+      ]
+    },
+    "Exclusión sin tope de grado": {
+      "en": [
+        14
+      ],
+      "es": [
+        15
+      ]
+    },
+    "Orilla derecha": {
+      "en": [
+        14
+      ],
+      "es": [
+        15
+      ]
+    },
+    "Cola de densidad": {
+      "en": [
+        15
+      ],
+      "es": [
+        15
+      ]
+    },
+    "Frontera oblicua": {
+      "en": [
+        15
+      ],
+      "es": [
+        15
+      ]
+    },
+    "Transferencia publicada": {
+      "en": [
+        1,
+        2,
+        30
+      ],
+      "es": [
+        1,
+        2,
+        31
+      ]
+    },
+    "Transferencia con la hipótesis del preprint": {
+      "en": [
+        1,
+        2,
+        28,
+        30,
+        31
+      ],
+      "es": [
+        1,
+        2,
+        29,
+        30,
+        31,
+        32,
+        33
+      ]
+    },
+    "Cierre del control que faltaba": {
+      "en": [
+        3,
+        23
+      ],
+      "es": [
+        3,
+        24
+      ]
+    },
+    "Momento cúbico": {
+      "en": [
+        2,
+        31
+      ],
+      "es": [
+        2,
+        33
+      ]
+    },
+    "Techo bipartito centrado": {
+      "en": [
+        2,
+        31
+      ],
+      "es": [
+        2,
+        32
+      ]
+    },
+    "Fallo de la dicotomía reparada": {
+      "en": [
+        3,
+        24
+      ],
+      "es": [
+        3,
+        25
+      ]
+    }
+  },
+  "definitions_recombination_literature": {
+    "en": {
+      "least possible energy": [
+        1
+      ],
+      "normalized residual graph": [
+        2
+      ],
+      "Eriksson": [
+        2,
+        40
+      ]
+    },
+    "es": {
+      "energía mínima se denota": [
+        1
+      ],
+      "residual normalizado": [
+        2,
+        23
+      ],
+      "Eriksson": [
+        2,
+        41
+      ]
+    }
+  },
+  "balanced_law": {
+    "en": {
+      "Carathéodory": [
+        6
+      ],
+      "common expected slack": [
+        5
+      ],
+      "a smallest cover": [
+        10
+      ],
+      "upper endpoint": [
+        6
+      ],
+      "occupied neighbours": [
+        7
+      ],
+      "interaction graph": [
+        7,
+        11,
+        12,
+        15
+      ]
+    },
+    "es": {
+      "Carathéodory": [
+        6
+      ],
+      "holgura esperada": [
+        6,
+        16
+      ],
+      "una cubierta mínima": [
+        10
+      ],
+      "umbral superior": [
+        6,
+        7
+      ],
+      "vecinos ocupados": [
+        7
+      ],
+      "costes cruzados": [
+        7
+      ]
+    }
+  },
+  "direct_forest_counts": {
+    "en": {
+      "99075": [
+        9,
+        39
+      ],
+      "20076": [
+        39
+      ],
+      "4661": [
+        39
+      ],
+      "19584": [
+        37
+      ],
+      "13130": [
+        39
+      ],
+      "2426404": [
+        39
+      ],
+      "18897": [
+        39
+      ],
+      "16632": [
+        39
+      ],
+      "574409": [
+        39
+      ]
+    },
+    "es": {
+      "99075": [
+        9,
+        41
+      ],
+      "20076": [
+        40
+      ],
+      "4661": [
+        40
+      ],
+      "19584": [
+        38
+      ],
+      "13130": [
+        40
+      ],
+      "2426404": [
+        40
+      ],
+      "18897": [
+        40
+      ],
+      "16632": [
+        40
+      ],
+      "574409": [
+        40
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "2d4049c9f57183f758f7ea5ccbc82fdc82639910ae75dce7b709ad81d58105d4",
+  "olean": "a44dbe0b5ef27cb4c111ed4bb96d943ccfe197ec592ec77aad5f1120a208180e",
+  "threads": 1,
+  "seconds": 2.017933589999302,
+  "output": "'SparseHalfSuite.PathStructure.component_connected' does not depend on any axioms\n'SparseHalfSuite.PathStructure.paired_of_no_path' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PathStructure.remaining_contains_path' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

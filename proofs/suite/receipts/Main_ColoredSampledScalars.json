@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredSampledScalars",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.496552299999166,
+  "source": "87a7d0242a709d633b2b6c35a5661552aae50fa0f0b72ccf1b5e375c4695f2ac",
+  "olean": "d6169e8685156b5865c7a151a73e6714ec202a93426d2e90b4d8b4cde5297de5",
+  "local_import_sha256": {
+    "Main_ColoredSampledProducts": "75d4987ebd0a0dbb7eff79ab6efda9a66c9a1216adcb969fe475d0d20a5e8c23",
+    "Main_ColoredSampledQuotas": "e1f0651cbd7a43ed9053dc84f2501d476ef505974ea76a69bbe39650338421bc"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.scalar_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.scalar_regroup' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.scalar_word' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.scalar_gate' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.scalar_point' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.sample_scalar' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

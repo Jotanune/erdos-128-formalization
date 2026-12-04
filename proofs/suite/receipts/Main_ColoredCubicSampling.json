@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredCubicSampling",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.426856099977158,
+  "source": "918e6857880b8e758f3baaa59d839ba8c92fd44b2fce9b819658ab664bcc0d2e",
+  "olean": "129d1ecdb6babaa2e5e358323b1a0b640e579a7c0125e623a375cd82ca3f16ed",
+  "output": "'SparseHalfSuite.ColoredCuts.pair_site_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.cubic_test_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

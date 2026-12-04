@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "46e5f797406fc03dd5b734de44c3b58513b64ce0882f2a463a4ab6e082846269",
+  "olean": "73865130e57c2715bf1079b8b5c336613ea9305cf4f32e363c7bf9452692667a",
+  "threads": 1,
+  "seconds": 2.5863131699989026,
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.certified_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.charges_pass' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

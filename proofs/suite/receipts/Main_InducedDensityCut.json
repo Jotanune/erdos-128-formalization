@@ -1,0 +1,10 @@
+{
+  "module": "Main_InducedDensityCut",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.897467000002507,
+  "source": "993a4dcb1cb64f00eb63f9d4d4a14a5e096de5994aef9e7a041e91e95964f25a",
+  "olean": "33c47f7ba41eedeb942a567dfd9ef7301e26e8349c5087c8b5417d5157aa5741",
+  "output": "'SparseHalfSuite.Cuts.secondary_shore_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.secondary_minimum_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

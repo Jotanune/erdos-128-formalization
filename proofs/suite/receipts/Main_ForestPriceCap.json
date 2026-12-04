@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestPriceCap",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.311240400013048,
+  "source": "997ec4381caaf47501867c839be5d4dd0ea8127adac1fad0d4654ef362df2cfd",
+  "olean": "a8ce3831682fb45c3636ddcb13a4a74d09c258620f2d97cfe1c5e8ff2b50de28",
+  "output": "'SparseHalfSuite.Cuts.high_degree_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.minimum_support_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

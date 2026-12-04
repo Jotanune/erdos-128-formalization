@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_PatternOrder",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.066913900023792,
+  "source": "50472d1f68a2f6fc1a9e13d2ec57e1a6696649a13b52f36cc103cb393e66d190",
+  "olean": "7e37b45667eb4eb7824c0d231264a806e4260342190723c9ceb8b4ade8b50941",
+  "output": "'SparseHalfSuite.Graphon.PatternTriangle.third_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.PatternTriangle.ordered_interfaces' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestNeighbourRecord",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.692288000020199,
+  "source": "122ad4ece7a2640924a0bea307f3d2646bf0046bbb556098a35f46287f4538b3",
+  "olean": "82b360f30a94870707d1dd895864303a17cd7462bff083ef1e40b3ed5057cd70",
+  "output": "'SparseHalfSuite.Cuts.NeighbourExpressions.point_in_priceBox' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.NeighbourExpressions.record_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

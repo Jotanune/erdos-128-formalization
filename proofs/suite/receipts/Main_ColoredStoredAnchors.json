@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredStoredAnchors",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.524087199999485,
+  "source": "01b6687934a113a552ac4ac6d69a4df515dfee2cf8a5b5ee7870207059393acb",
+  "olean": "9f52d05d1d936da6e0587ae2105a5dd2faa3916c079b3e6fd01c3bbc340c933b",
+  "local_import_sha256": {
+    "Main_ColoredBooleanAnchors": "b9bbbc67f33cffc6e6ac7e01f579ab16fc7d4d86044b1aa1800fa96507f10c1d"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.stored_anchor_prices' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_Minimum",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.24900950002484,
+  "source": "dc089069f144ac560b892bfa304887d3f5c6340aa27c0756017a0da320a8f241",
+  "olean": "2cea4599deda3df2d552a1de238e282be045cacc7a8538c364bb547629d165ff",
+  "output": "'SparseHalfSuite.Minimum.merged_safe' depends on axioms: [propext]\n'SparseHalfSuite.Minimum.three_edge_path' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

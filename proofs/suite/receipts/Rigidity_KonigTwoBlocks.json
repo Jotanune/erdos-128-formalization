@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KonigTwoBlocks",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.788769599981606,
+  "source": "efe5dfacd1ab622ffcbaa919c4cd56f03ad835810bd4a550225590ac1df1335c",
+  "olean": "421ac86435364fe1f986d24aa633d4db228bbe4ca8ece13db22c71c2554c3abc",
+  "output": "'SparseHalfSuite.Transport.block_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Transport.two_active_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

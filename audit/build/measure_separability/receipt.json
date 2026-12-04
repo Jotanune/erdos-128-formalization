@@ -1,0 +1,49 @@
+{
+  "commit": "308445d7985027f538e281e18df29ca16ede2ba3",
+  "root": "Mathlib.MeasureTheory.Measure.SeparableMeasure",
+  "base_closure_sha256": "2129593cc088ca32aa18abb17b09310e6b27e4fbc2265a21bfea6b2509d3620c",
+  "image_sha256": "0897e1b66d7ec75dfeb981660fec60190eddb734043d4c3997c4f5e9cd4df8de",
+  "records": {
+    "Mathlib.MeasureTheory.SetSemiring": {
+      "blob": "6cdbd190f9a84326abf2eaec1aa622e01d97aed7",
+      "source_sha256": "41d63a217c842f75d35f7eb257817943b4c9cd8c2194a2ecf24470ace9f8060b",
+      "name": "Mathlib.MeasureTheory.SetSemiring",
+      "imports": [
+        "Mathlib.Data.Nat.Lattice",
+        "Mathlib.Data.Set.Accumulate",
+        "Mathlib.Data.Set.Pairwise.Lattice",
+        "Mathlib.MeasureTheory.PiSystem"
+      ],
+      "hash": "1442869664483436767",
+      "archive": "14061a50b0b8e8df.ltar",
+      "archive_sha256": "7081c7664107262f6575ac5e2b788e3bb42973cad58ca69ce65782ab9542e08c",
+      "olean_sha256": "205bf18e04502cbb4d02f15628573fbeccc269ccedf058e34691244c3295ea55"
+    },
+    "Mathlib.MeasureTheory.SetAlgebra": {
+      "blob": "0ff0ada7f3f9e7b6cb3b58a13002e288c1343d84",
+      "source_sha256": "c2f6a89c5b85e2c930287ea8d1b5cccecccd24535d07d35e0dcfcc2242d2a4ab",
+      "name": "Mathlib.MeasureTheory.SetAlgebra",
+      "imports": [
+        "Mathlib.Data.Finite.Prod",
+        "Mathlib.MeasureTheory.SetSemiring"
+      ],
+      "hash": "7967694274006335647",
+      "archive": "6e92efba410fc09f.ltar",
+      "archive_sha256": "93d01b7a2aa64bb4e8da65fce6ee64f5e1cb0ced3cbb35392d63514556e39b42",
+      "olean_sha256": "958a60f8a8d94b964a8890dfba963638afefc7a14e3be60465de0f5f3877ba69"
+    },
+    "Mathlib.MeasureTheory.Measure.SeparableMeasure": {
+      "blob": "074ad086f166d02a09dce58d5fee60fd0ce3f53b",
+      "source_sha256": "4120701c67be7a4cee64273daf249fee3ee2f5a227f63ddc2c9602e7250bf87e",
+      "name": "Mathlib.MeasureTheory.Measure.SeparableMeasure",
+      "imports": [
+        "Mathlib.MeasureTheory.Function.SimpleFuncDenseLp",
+        "Mathlib.MeasureTheory.SetAlgebra"
+      ],
+      "hash": "5426084839155151605",
+      "archive": "4b4d53699ef9b2f5.ltar",
+      "archive_sha256": "f0ddad236573ef4cc2da36958a7b5446b10349a86578e96feed81d8e5d4b3bb6",
+      "olean_sha256": "f2a12dcad6833c9c717477efb9d2dc651f554b77f966531e6b0ea6e967a33c6c"
+    }
+  }
+}

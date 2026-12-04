@@ -1,0 +1,25 @@
+{
+  "module": "Main_ForestArchiveUpperLast010_002",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.615224700013641,
+  "source": "aab2fa8dd5d346e74e9199e6a4d468bdceebd89144301bcf231b93d1df27f692",
+  "olean": "5aca2779b96a3204dd375c304993dbacf66c6e956ac81b24f39c90d8d341586b",
+  "local_import_sha256": {
+    "Main_ForestArchiveSelected": "6beb95a2053abd99e65d839e13ecd72ac244d00d26daae5179ac0b6ced5da540",
+    "Main_ForestArchiveAddresses": "5fd07d6de940697e3e86d6400b8becd9b8a53c7187bff96503daa2cbb0d00c0c",
+    "Main_ForestArchiveFamilyTail": "d7f06c2c8e9e3cf990ed500df104984090b58a3861f5e1227a32e1aec337440f",
+    "Main_ForestArchiveInstance": "25236c6815e10d51f33c620eb4a6844d71a5cc62ab077311a6e3bf1268746ce3",
+    "Main_ForestArchiveVectorBook": "fb86b82b6c96f366405412f3c607c4d2a4356fa31aced56dfd1beb71c9f4a71a",
+    "Main_ForestVectorLast1_072_024": "8f66cbe4eb5832cd2e45f78fc2ff560ea1c4381bd09d7218b95d865c96513afb",
+    "Main_ForestVectorLast1_096_024": "db2feff457c501ff61522289cd32b86f8f002cbf24fb6a9488ad48fca9ce1936",
+    "Main_ForestVectorLast1_120_024": "458849369db3a3485070cc685b719b1bcc803a1a75086972773772e8ac3d4c78",
+    "Main_ForestVectorLast1_144_024": "5a87ae828adc863c2b0d32d63d5b8f39dc3a13c5c8c959525eaf7bbae9f1338c",
+    "Main_ForestVectorLast1_168_024": "6ec2d28b8eb24a8682959ca7f1873555dba55016e7b2799fe150564fca18b6be",
+    "Main_ForestVectorLast1_192_024": "4e5991118a9f1e2c206ab775183ddaf43905dfce7c260bbbdc163b54ac613a0b",
+    "Main_ForestVectorLast1_216_017": "ef2b8448b6784c9b4e8b5fc14463a0d66d89c4c812a9fc2c3c6dc07111af6070",
+    "Main_ForestArchiveLastShelf": "dbb3c74dbcd5520ddec415c373637044086f2975c63c9999e499df6558501221"
+  },
+  "output": "'SparseHalfSuite.Cuts.Archive.Historical.UpperLast010_002.accepted' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.Cuts.Archive.Historical.UpperLast010_002.physical' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

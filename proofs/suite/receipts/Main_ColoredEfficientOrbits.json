@@ -1,0 +1,15 @@
+{
+  "module": "Main_ColoredEfficientOrbits",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.074507099983748,
+  "source": "cfb0bd67e008ba87530a56d30840da9a41d70eceb25e44b6dc678e1b972dec4f",
+  "olean": "79ff1490a463646d7f7918ff3e2a9f31d3823430604eedb3d65097bf892b1128",
+  "local_import_sha256": {
+    "Main_ColoredObservationKeys": "abadaed0da899a6c7431fb4258965b0926880b629ed06d0aecf00807169bcf71",
+    "Main_ColoredPrimaryFast": "509b54e473df7ae0b689c1391d228718b2997596b1a4b20880f6647bb9716e55",
+    "Main_ColoredMarkedOrbitData": "71839d55d924cf8b6897cc0b009d6f4d5db498ccc64c7dfc55df89d71e1b1976"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.primary_compression' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.marked_compression' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.fast_plain_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.fast_mark_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

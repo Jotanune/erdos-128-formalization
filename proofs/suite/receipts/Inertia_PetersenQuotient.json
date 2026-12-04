@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_PetersenQuotient",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.369222299952526,
+  "source": "a089e318705fa5e33e55c353cf4c35a1cc8312e69765b3557d191158c43e4e5b",
+  "olean": "88743456b7374bf8064a415afce09c3480bb70d5adae4a0c46ca43db2dd69412",
+  "output": "'SparseHalfSuite.PetersenPieces.completed_quotient_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.petersen_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.completed_regular' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.completed_centered' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

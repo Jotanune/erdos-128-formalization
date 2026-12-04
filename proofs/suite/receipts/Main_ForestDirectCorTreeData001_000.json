@@ -1,0 +1,13 @@
+{
+  "module": "Main_ForestDirectCorTreeData001_000",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 22.83554440003354,
+  "source": "571c48dc610577d2caf0f5a81966cacee6a0545ab21d062b6be00d0a6b6ce12d",
+  "olean": "a69e7210e630f3abcb5315b8483286d1532f42ff53962c722d6dfd7f4a994a37",
+  "local_import_sha256": {
+    "Main_ForestDirectCorTreeDecode": "d644742342cd5b25b1397a24b7b09993e3d5d3ea35e2e1a665e0f65a9e7a6ae5"
+  },
+  "output": "'SparseHalfSuite.DirectCorTreeData001_000.verified' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

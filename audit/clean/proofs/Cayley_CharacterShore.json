@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "c9522fa13abd407ce449caa9bd0a975a0fb4c50ea6d2572006194b506ba57fd7",
+  "olean": "e1ba7c3b2f3d0999d726dd882c89ad285347c4a97dad0e7cbcccb155f27ef360",
+  "threads": 1,
+  "seconds": 2.9435026579994883,
+  "output": "'SparseHalfSuite.Induced.sum_neighbors' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Induced.normalized_column' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Induced.character_equation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Induced.fourth_character' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Induced.eighth_character' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

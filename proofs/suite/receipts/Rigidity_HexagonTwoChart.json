@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_HexagonTwoChart",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.076004800037481,
+  "source": "cce1fe8eecf9dcf6dc5a0e8312e14a8e134662ccbd321f28b7322c58177d5627",
+  "olean": "7a9b8de0a7f0eff3e627d0cfdba222cc275117046cf42614c8fe151fe4048a3d",
+  "output": "'SparseHalfSuite.Graphon.Hexagon.Two.chart₀' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.Two.chart₁' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.Two.chart₂' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.Two.charts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.Two.between_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.Two.foreign' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.Two.ranks' depends on axioms: [propext]\n'SparseHalfSuite.Graphon.Hexagon.Two.names' depends on axioms: [propext]\n'SparseHalfSuite.Graphon.Hexagon.Two.disjoint_names' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

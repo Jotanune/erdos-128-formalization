@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestDirectCorFast",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.383766399987508,
+  "source": "d36f3daeac0210a5fa83bc7c4e2e7c7b6b8bcdaca3821f5c852e5a8a7773efdc",
+  "olean": "9ef9630fa42eba9192970192d6c91f063380b5eaace185b5d36146096edc2d6e",
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.Correlated.fast_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.Correlated.fast_table_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

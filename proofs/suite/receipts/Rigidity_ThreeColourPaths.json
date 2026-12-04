@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ThreeColourPaths",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.06920710002305,
+  "source": "daa8c874ac2a224ce096be760c92e2619b972bef0b92c568a8005dec34b277db",
+  "olean": "19e528005f06fb4ca8f3e67c900ff2a9618908d6982b7e82039862e9c4a9dfaf",
+  "output": "'SparseHalfSuite.Graphon.ColourWalk.path_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.ColourWalk.six_period' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.ColourWalk.short_paths' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.ColourWalk.level_facts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.ColourWalk.level_arc' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.ColourWalk.previous' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

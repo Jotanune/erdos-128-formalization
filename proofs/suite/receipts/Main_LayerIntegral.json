@@ -1,0 +1,10 @@
+{
+  "module": "Main_LayerIntegral",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.20107629999984,
+  "source": "3c94bbd63e68e04a782edc10cf10c39ef05c13598d25e7b2ed19d16efb487b97",
+  "olean": "45eed09ec281a8871bd7f24a638ac6c86f49cd2b5c838f73e8a948969f203717",
+  "output": "'SparseHalfSuite.Coarea.beyond' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Coarea.interval_length' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Coarea.weighted_integral' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Coarea.difference_integral' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Coarea.edge_length' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Coarea.edge_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

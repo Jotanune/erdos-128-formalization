@@ -1,0 +1,27 @@
+{
+  "matrix": {
+    "schema_version": 1,
+    "matrix_key": "d5daea52b9cc2c9166f9fd277485b68d3a5c3b4d24d48c3c763f1cf30999fc8f",
+    "domain": "erdos128-bound",
+    "zoo_digest": "189e157f175ed45b995c6cacfd98bc4b8216d302a923c0cf0b15f6dfd16f7726",
+    "cases": [
+      "C5",
+      "Petersen",
+      "Wagner",
+      "Wagner_blowup",
+      "Clebsch",
+      "Clebsch_6_5",
+      "Higman_Sims",
+      "Grotzsch379",
+      "G180_pert",
+      "G200_pert",
+      "Exoo46",
+      "Kalbfleisch35"
+    ],
+    "threshold": "49/2000",
+    "methods": {},
+    "rows": []
+  },
+  "covers": [],
+  "fixed_candidate_covers": []
+}

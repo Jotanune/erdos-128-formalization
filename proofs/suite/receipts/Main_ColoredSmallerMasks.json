@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredSmallerMasks",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.60850820003543,
+  "source": "631a48929611d55212e385e8d12fb4a534815d1615841bb856947c9da8ccc89f",
+  "olean": "ba2840d81dba61c38c3c79a87e7f5a88dc85533b5620d64c97ca6a110135e2c6",
+  "local_import_sha256": {
+    "Main_ColoredFlagEncoder": "829f754d597579c4dcb9ec6b46fa32ba957603105152e6bb57d9cbfaf6e3154e"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.bitList_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.bitList_at' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.small_indices' does not depend on any axioms\n'SparseHalfSuite.ColoredCuts.FlagEncoder.small_graph_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.small_graph_at' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.small_model' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

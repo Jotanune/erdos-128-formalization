@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_SixLevelTable",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 24.185217700025532,
+  "source": "2dfc32ea2e55c1248764bdf6fb2a303f14908deebc38c0940511c6110d10cb59",
+  "olean": "c2df0a5726d6eea3c20705995c8ba83811b9133d973551ac3e5337bc2f1de695",
+  "output": "'SparseHalfSuite.Graphon.ColourWalk.level_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.ColourWalk.colour_shift' depends on axioms: [propext]\n'SparseHalfSuite.Graphon.ColourWalk.populations' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.ColourWalk.four_levels' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

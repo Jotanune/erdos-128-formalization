@@ -1,0 +1,13 @@
+{
+  "module": "Main_VegaDegreeBarycentric",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 2.253009199979715,
+  "source": "0c5eef2a8406d9c08bc1f1ecb27186cfcf948edec3b1680c8b81bd120180fdab",
+  "olean": "393a253bd85e36e5dfd9cdcafca118540d72a3d011f647d0b5971578ba401822",
+  "local_import_sha256": {
+    "Main_VegaDegreeSimplex": "8df736b144dff4e680133cc397e1dcfe085f1317d476cc3b5365ca1809df9402"
+  },
+  "output": "'SparseHalfSuite.VegaDegree.simplex_from_integers' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

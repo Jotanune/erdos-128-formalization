@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_LongCycle",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.255704500013962,
+  "source": "d15bc464c5446aa4124d2a93d825d8481647f67e48af10a5cd47139d29a63a41",
+  "olean": "8eabe5b7b1b36d0b88772cd62ed7d84b4bc31bb55f0128afd2ba8f2af53cf16b",
+  "output": "'SparseHalfSuite.CycleIndex.index_pull' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CycleIndex.without_long_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

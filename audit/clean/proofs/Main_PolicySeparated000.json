@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "98008e929903c19280fac17ff19e2c07bb7bca5ba2d8c9c65a8bc7710cde9135",
+  "olean": "55fe772dd76697d0e1c136918d08ea44f3897bfe5d398e611afa369389a0962b",
+  "threads": 1,
+  "seconds": 14.24023116600074,
+  "output": "'SparseHalfSuite.ReplayBounds.Separated000.bill' depends on axioms: [propext]\n'SparseHalfSuite.ReplayBounds.Separated000.physical_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

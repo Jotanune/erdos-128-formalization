@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "075ef528f2f3e92cafe4254ffe0a503ff15c18b084dd9a53deacc11cfb151555",
+  "olean": "f4d3bde8fb2013fcc00553b88abe183cb22c119b0242a3bfef34165db1b35a86",
+  "threads": 1,
+  "seconds": 4.778704914999253,
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.Correlated.compose_eval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.Correlated.enclosure_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.Correlated.input_fits' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.Correlated.coords_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

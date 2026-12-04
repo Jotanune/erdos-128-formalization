@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "57082ff4806af1c736e7fd8f2d7dc0885d9a4ddcee08cfa1a776c4f6033f1a8b",
+  "olean": "63ac0435c2388607d02699dee823e78142c5d65f2ddaf6f96b91d591dedf9398",
+  "threads": 1,
+  "seconds": 2.09157555999991,
+  "output": "'SparseHalfSuite.Cuts.graph_energy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.cheap_half_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.finite_graph_from_joint_cover' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

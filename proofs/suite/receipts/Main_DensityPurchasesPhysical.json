@@ -1,0 +1,14 @@
+{
+  "module": "Main_DensityPurchasesPhysical",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 6.561200299998745,
+  "source": "b38a1e485b7914a8108218d5b578f1c4f9719bca886762cab13e044d7877e4cd",
+  "olean": "30e89070f4b934c7073c9d76b86491cbeb16ee1161b182e4c34479ebf5f2e44d",
+  "local_import_sha256": {
+    "Main_DensityPurchasesQuota": "6de0dd855b94990349a3cfe97533cdcc29c379f639fc077e9984f3a77bc28727",
+    "Main_DensityPurchasesJoin": "d7923dd440272f2cb83eeba061a0f1e8f6b2ee7ad644223f742efedcc71fcadd"
+  },
+  "output": "'SparseHalfSuite.DensityWindow.scale_form_right' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.independent_fill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.residual_invoices' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

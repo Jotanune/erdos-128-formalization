@@ -1,0 +1,10 @@
+{
+  "module": "Main_SignLaw",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.745782200014219,
+  "source": "75fea96071bd6ddc5eab72e92ef9ca77f7d36ca6e20c90dee08fe66f01e84c68",
+  "olean": "227ad5758863c9c216f4e8cd739229ee2b18298a1565901fdd98b9337878f950",
+  "output": "'SparseHalfSuite.SignLaw.avg_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.SignLaw.avg_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.SignLaw.rms' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.SignLaw.gram_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.SignLaw.sign_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.SignLaw.sample_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

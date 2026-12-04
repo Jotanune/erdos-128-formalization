@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_HexagonDirected",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.913676099968143,
+  "source": "b72e3510ecd34a2bdf12ffcdb580dbba04381e98a80bdbf28a4d2a312452102d",
+  "olean": "ff3cfe7bff0477b82b3cf767a33d11e97a8f81f1f2b0bf26e0d5495c2265c69b",
+  "output": "'SparseHalfSuite.Graphon.Hexagon.third_hub' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.core_compare' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.arc_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Hexagon.tiny_paths' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

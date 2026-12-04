@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "c1818eba789b982149b3967355d1abc1ac19ec431e5775377c08a99fc51d2ed3",
+  "olean": "e79f7386dfd1e5f9f8ea392c90515c3829676b66980451839afbc60fb85c6c06",
+  "threads": 1,
+  "seconds": 5.594705297000473,
+  "output": "'SparseHalfSuite.Graphon.partition_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.partition_push' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.step_edit_stability' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

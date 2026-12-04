@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_DyadicIndependence",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.309260600013658,
+  "source": "670a23fb2666b6250f6795807f2c5705485bef8079c2d25d4155cd596eed9cdf",
+  "olean": "85a929745f9ed410a876ac65e22839c75e0a9e96db92062d5fafd431a14ea480",
+  "output": "'SparseHalfSuite.Dyadic.half_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Dyadic.short_relation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Dyadic.folded_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Dyadic.move_root' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

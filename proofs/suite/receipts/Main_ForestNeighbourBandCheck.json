@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestNeighbourBandCheck",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.570940100005828,
+  "source": "3dbec83efc9cbf6fa16f72d7e8319fdd42bfe13cf733c6e116a2828ef718db5b",
+  "olean": "942dc0805b6ab4b64d7f54c24627967dfd418fab342109e0c0f961e3438f2dc4",
+  "output": "'SparseHalfSuite.Cuts.NeighbourExpressions.neighbour_band_sound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

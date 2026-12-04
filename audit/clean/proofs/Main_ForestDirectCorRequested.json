@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "1c2fb5c439bf83a5ea020ab66aad67210bf42c699dfe48be2d5d97a2a0ef5cab",
+  "olean": "e7b1f6f2693d24cd9b164b0969b316623ef1c7ed62714233d16e7ad34f8e8f8a",
+  "threads": 1,
+  "seconds": 1.7104065579987946,
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.defer_side_agrees' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.defer_piece_agrees' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.deferred_cell_agrees' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.deferred_grid_agrees' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.deferred_table_agrees' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

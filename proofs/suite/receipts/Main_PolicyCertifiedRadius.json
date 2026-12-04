@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyCertifiedRadius",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.404777300020214,
+  "source": "35eb5ab2d410b9b0011312cba1990feff1ac297fe814691ace49f8c43ef51c64",
+  "olean": "dba240cb1f1c13c8f13eabcb7ba321304175c0aaaa0f73f6596be8e2804d83ce",
+  "output": "'SparseHalfSuite.ReplayBounds.rounded_radius' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.enclose_mode' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.point_magnitude' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.nonzero_padded_mode' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

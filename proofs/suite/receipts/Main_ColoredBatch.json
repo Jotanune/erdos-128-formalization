@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredBatch",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.572203800023999,
+  "source": "c6b4e212297bd9229a814cc2f0f5cf89afdea62ce7689812bada0b3239ba08f8",
+  "olean": "cf09cde811773f8f33633d2a7f1d25e4ededb5dc89ffafab635902da65d8b2b0",
+  "output": "'SparseHalfSuite.ColoredCuts.ratioLE_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.covers_points' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.transfer_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.transfer_regional_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

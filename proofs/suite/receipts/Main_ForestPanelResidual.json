@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestPanelResidual",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.121024500054773,
+  "source": "ccf0a2759047b68dfbbfc6dddb5c4883b66188617d999cadd805f43a520f1ef8",
+  "olean": "a14ebd4f1e4670cc842cdf486393acf7b5756d8d11f454598024dbacda767165",
+  "output": "'SparseHalfSuite.Cuts.pair_left_charge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.panel_residual_formula' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.panel_residual_average' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

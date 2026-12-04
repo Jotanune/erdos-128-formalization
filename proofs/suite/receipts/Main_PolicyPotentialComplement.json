@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyPotentialComplement",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.313937500002794,
+  "source": "d139f9641f3e6e93921733f3088fa2418d7ce71e91e566d846044b322863b550",
+  "olean": "8f0fca04b27352932ab171efd6a9475f3d4094ca3326f31337755a52ee44d49b",
+  "output": "'SparseHalfSuite.ReplayBounds.imbalance_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.potential_complement' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.equal_midpoint_times' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,58 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+% \MRhref is called by the amsart/book/proc definition of \MR.
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{10}
+
+\bibitem{PublicCut}
+Pablo~Miguel Argudo, \emph{A cut and independent-set bound for sparse halves}, 2026, Public manuscript dated 9 September 2026 and scalar Lean development, \url{https://github.com/pma1999/erdos-128-sparse-halves}.
+
+\bibitem{BCL}
+J{\'o}zsef Balogh, Felix~Christian Clemen, and Bernard Lidick{\'y}, \emph{Max cuts in triangle-free graphs}, Extended Abstracts EuroComb 2021, Springer, 2021, \url{https://doi.org/10.1007/978-3-030-83823-2_82}; arXiv:2103.14179v1, pp.~509--514.
+
+\bibitem{Partitions}
+\bysame, \emph{10 problems for partitions of triangle-free graphs}, European Journal of Combinatorics 121, 103841, 2024, \url{https://doi.org/10.1016/j.ejc.2023.103841}; arXiv:2203.15764.
+
+\bibitem{BCLNV}
+J{\'o}zsef Balogh, Felix~Christian Clemen, Bernard Lidick{\'y}, Sergey Norin, and Jan Volec, \emph{The spectrum of triangle-free graphs}, SIAM Journal on Discrete Mathematics \textbf{37} (2023), no.~2, 1173--1179, \url{https://doi.org/10.1137/22M150767X}; arXiv:2204.00093v4 (9 September 2026).
+
+\bibitem{BMRS}
+Wiebke Bedenknecht, Guilherme~Oliveira Mota, Christian Reiher, and Mathias Schacht, \emph{On the local density problem for graphs of given odd-girth}, Journal of Graph Theory 90(2), 137--149, 2019, \url{https://doi.org/10.1002/jgt.22372}; arXiv:1609.05712.
+
+\bibitem{CCZ}
+Dongxiu Cai, Zhengbo Chen, and Xiao-Dong Zhang, \emph{A sharp bound for the least signless {Laplacian} eigenvalue of triangle-free graphs}, 2026, Preprint, \url{https://arxiv.org/abs/2610.14503v1}.
+
+\bibitem{Eriksson2026}
+Lluis Eriksson, \emph{Breaking the clebsch barrier on erd{\H{o}}s problem \#128: Unconditional certified sparse halves in triangle-free graphs via non-edge bipartition inequalities}, AIRR.SCIENCE, 2026, Version 1, 3 December 2026, \url{https://airr.science/papers/ARR-2026-23V2TB4BYA9GZBG2/versions/v1/}.
+
+\bibitem{GW}
+Michel~X. Goemans and David~P. Williamson, \emph{Improved approximation algorithms for maximum cut and satisfiability problems using semidefinite programming}, Journal of the ACM \textbf{42} (1995), no.~6, 1115--1145, \url{https://doi.org/10.1145/227683.227684}.
+
+\bibitem{KS}
+Peter Keevash and Benny Sudakov, \emph{Sparse halves in triangle-free graphs}, Journal of Combinatorial Theory, Series B \textbf{96} (2006), no.~4, 614--620, \url{https://doi.org/10.1016/j.jctb.2005.11.003}.
+
+\bibitem{Kri}
+Michael Krivelevich, \emph{On the edge distribution in triangle-free graphs}, Journal of Combinatorial Theory, Series B \textbf{63} (1995), 245--260, \url{https://www.math.tau.ac.il/~krivelev/3.pdf}.
+
+\bibitem{VegaWeights}
+Tomasz {\L}uczak, Joanna Polcyn, and Christian Reiher, \emph{{Andr{\'a}sfai} and {Vega} graphs in {Ramsey}--{Tur{\'a}n} theory}, Journal of Graph Theory \textbf{98} (2021), no.~1, 57--80, \url{https://doi.org/10.1002/jgt.22682}.
+
+\bibitem{NY}
+Sergey Norin and Liana Yepremyan, \emph{Sparse halves in dense triangle-free graphs}, Journal of Combinatorial Theory, Series B \textbf{115} (2015), 1--25, \url{https://doi.org/10.1016/j.jctb.2015.04.006}.
+
+\bibitem{Razborov}
+Alexander Razborov, \emph{More about sparse halves in triangle-free graphs}, Sbornik: Mathematics \textbf{213} (2022), no.~1, 109--128, \url{https://doi.org/10.1070/SM9615}; arXiv:2104.09406v2.
+
+\bibitem{Sarid}
+Amir Sarid, \emph{Sparse halves in triangle-free graphs: a bound of 131/5000, with a flag-algebra certificate and a {Lean} 4 formalization}, 2026, Public manuscript dated 4 August 2026, \url{https://github.com/aimir/erdos-128-sparse-halves}.
+
+\bibitem{Sonny2026}
+{Sonny}, \emph{Unconditional 253/10000 sparse halves in triangle-free graphs (erd{\H{o}}s problem \#128): Exact level-8 flag-algebra certificate, finite-sampling implication, and standalone zero-{Mathlib} {Lean} 4 core}, Zenodo, 2026, Deposit of 28 November 2026, \url{https://doi.org/10.5281/zenodo.24632351}.
+
+\bibitem{Trevisan}
+Luca Trevisan, \emph{Max cut and the smallest eigenvalue}, SIAM Journal on Computing \textbf{41} (2012), no.~6, 1769--1786, \url{https://doi.org/10.1137/090773714}.
+
+\end{thebibliography}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestOuterBand06",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.6354571999982,
+  "source": "c1c9ff1102ee908eed1c05c0722d1c2f0a058a163c9dcca11f5d9aaeeec0096e",
+  "olean": "324c5d9326c42343ec931b3b3cff1549f9b47838122edfdaf41e5def4e072274",
+  "output": "'SparseHalfSuite.OuterBand06.rows192' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.OuterBand06.rows196' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

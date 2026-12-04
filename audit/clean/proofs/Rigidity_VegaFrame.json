@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "78db62bc851eaa38bfaefc98e737d1c750cde255f063461b72ca7ff484a819dd",
+  "olean": "02691508df71365a739c602ce53536870ab38cce82739726204d25ea2b5f37aa",
+  "threads": 1,
+  "seconds": 6.264649851000286,
+  "output": "'SparseHalfSuite.Graphon.Vega.zone_integral' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Vega.zone_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Vega.profile_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Vega.row_core' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Vega.row_outer' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.Vega.row_centres' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

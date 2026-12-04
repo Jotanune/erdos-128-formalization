@@ -1,0 +1,15 @@
+{
+  "module": "Main_ColoredProjectionPorts",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.226254200038966,
+  "source": "989c5e8e30cd79b494c07272e02ae2ae7e3ea915bd9ef06a7f25d3a8cee67b9a",
+  "olean": "68dc90fb1cd0fbe7d3a49e1c09d2c4bf757eefc1444b8b20eab37ab289f14058",
+  "local_import_sha256": {
+    "Main_ColoredPrimaryMoments": "88006d8e3235c3b332d3d84bdceae5718ebebdfd975502a51fa55a2bcb1c9fde",
+    "Main_ColoredSampledBases": "81327c1f4c35c53ede6b0af14d4f2bdf2e3fc96e1eb250263cf16f564814540f",
+    "Main_ColoredProjectionInstances": "de994f1e94383fedeb0f952a83f8ff12e09bd04145d1dfafea7f3a600b656afe"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.prefix_descriptors' depends on axioms: [propext]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.prefix_five_cap' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.prefix_four_cap' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.prefix_five' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.prefix_four' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.projection_frequencies' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

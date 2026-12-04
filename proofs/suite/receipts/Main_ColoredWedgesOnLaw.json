@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredWedgesOnLaw",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.8070075000287034,
+  "source": "fa45cd6dd28f34ff49b03081adb8285da66721b9d8d31f7895ddc771a95ff774",
+  "olean": "448e8f92f4605cf0a3bc30f8451f397d5209e0600bdf1e397ea494bd22169693",
+  "local_import_sha256": {
+    "Main_ColoredWedgeSigns": "cc0c0be90725768e5f19a7e1ed5070fa522189db2a0bd1bdc26947bad0bbe6bd",
+    "Main_ColoredWedgeMoment": "41fe6ea6fc544ba5d49cc9a62662e50cff14097d198ced92a6ef5bbb3a072afc"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.Wedge.Budget.on_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

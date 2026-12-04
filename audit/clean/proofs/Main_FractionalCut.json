@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "ea76c828ee53348df02ce6ca26ef115715429ace8acb50e20ba405603250a735",
+  "olean": "ce62bd1a3fa02e51b7343c91bf173ccf4b4926643dc4b980e9a451fd1f654652",
+  "threads": 1,
+  "seconds": 2.688309422999737,
+  "output": "'SparseHalfSuite.Cuts.fractional_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.round_fractional_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.complementary_cut_balance' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

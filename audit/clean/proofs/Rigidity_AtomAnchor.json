@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "1ef0adf1c7ca3689157c2a250e67c8652fb3367bab0e8a7dd025ac52f4765785",
+  "olean": "1cca37e2b3fbd9279ea05674e4c0ec9ba8ab35ed33b0394f05b56e43b9e1c876",
+  "threads": 1,
+  "seconds": 3.0732336130022304,
+  "output": "'SparseHalfSuite.Graphon.binary_neighbour_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.atom_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

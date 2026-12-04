@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "28d19b2774eca9123f0495d93cedeb90f3aa95da31f680305c7afb7ac9c760e1",
+  "olean": "fe2ae5a097a6ed618366c4d5b877abf673288f6d4be9291a6b9923f63235b139",
+  "threads": 1,
+  "seconds": 2.910784813000646,
+  "output": "'SparseHalfSuite.Transport.extended_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Transport.extended_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Transport.deficit_transport' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

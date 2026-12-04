@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestSharedGrid",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.919793999986723,
+  "source": "2930fc5afaa0f1a5cbaf71ba283374fb2d3954071a88abd1ac6fe6c3ae8d5540",
+  "olean": "46ff645a6cd1d42f1c68391bed2fad9d90b536b7655de1de71f04c926ecc5afd",
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.eq_sharedChoice' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.eq_sharedMixed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.eq_SlabRule_sharedAccept' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.eq_Slab_sharedCheck' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.eq_sharedGrid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.eq_sharedTerminal' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.eq_sharedRawRule' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.eq_sharedRawSlab' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.eq_sharedRawGrid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.eq_sharedRawTerminal' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

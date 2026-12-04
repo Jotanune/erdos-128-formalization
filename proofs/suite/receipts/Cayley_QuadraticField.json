@@ -1,0 +1,10 @@
+{
+  "module": "Cayley_QuadraticField",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 23.22361639997689,
+  "source": "81fecf74875d9c23099b8dacb3e67c3bf79aee24dac70427efffde53f2dc5536",
+  "olean": "512f786a03e21180ddd85a813c7e825b3f837fdf5a4485a61e4c3c10e819b90b",
+  "output": "'SparseHalfSuite.QuadraticField.square_descent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.QuadraticField.independent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.QuadraticField.unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.QuadraticField.zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.QuadraticField.plus' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.QuadraticField.times' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.QuadraticField.summed' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

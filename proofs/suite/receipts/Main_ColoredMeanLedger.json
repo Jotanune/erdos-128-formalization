@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredMeanLedger",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.031989500042982,
+  "source": "98f73c113bd590b19564413457bac7831bd828067d51d9241f5bddec7357dd5e",
+  "olean": "1c160acc49df3a2625705cd4744789a3a3e05379f7c835701dacbe3e5b076800",
+  "local_import_sha256": {
+    "Main_ColoredExpectedCollection": "daf86e78cd853d6132a9b8866161e51812e64eaed458d42adcdfe6c7c489df28"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.IntegerLedger.finite_dot' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.IntegerLedger.expected_dot' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredGramOrbit0198",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 30.138260700041428,
+  "source": "7fa1df4dfb9d073b2be5809f156ffb7e7b06a65cf22056d65e42b799797afa2c",
+  "olean": "a3b890f0d3e788aaaa68d34dc2e04c3fdcc5839ec27e9b3d3a225a11ad7073aa",
+  "local_import_sha256": {
+    "Main_ColoredGramOrbitData": "dabcf68f65f9ff394d4c4c3c45a5ce7e073b2b05c730ffc7c636bf938c984f7e"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.orbit_0198' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n"
+}

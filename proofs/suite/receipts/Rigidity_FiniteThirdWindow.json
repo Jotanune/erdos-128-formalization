@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_FiniteThirdWindow",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.679450900002848,
+  "source": "c027c1ce77792c7ecf9e8d1cfcd8faa2b48780c72f4394e63081dbef5ded71ce",
+  "olean": "d8e1306e689baff9daee4bb40190cbd0b4b2154c812d2e49f985fbbf94a2b8a1",
+  "output": "'SparseHalfSuite.Graphon.finite_third_window' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

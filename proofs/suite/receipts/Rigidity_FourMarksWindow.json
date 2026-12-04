@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_FourMarksWindow",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 15.463028299971484,
+  "source": "5b5298a5466e9fac7a3d733e9161f21227f6c7c184aac42e9634913a788cb656",
+  "olean": "09ba61921b404a718b42a564089e12a05970ee98f780546fe3fdd87318e35e58",
+  "output": "'SparseHalfSuite.Graphon.mark_radius' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'SparseHalfSuite.Graphon.mark_radius_mono' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.finite_four_mark_window' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

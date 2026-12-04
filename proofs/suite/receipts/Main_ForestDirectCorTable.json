@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestDirectCorTable",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.559201400028542,
+  "source": "7d8fe6467016734b9777953fa33decb650f73488e515fc896ca799469a858445",
+  "olean": "81ee32c29435961beba41376aa02b6842d6ec27fc80513a35798f575d9bc4e4d",
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.Correlated.decoded_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.Correlated.checked_coverage' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

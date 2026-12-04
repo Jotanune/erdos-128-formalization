@@ -1,0 +1,10 @@
+{
+  "module": "Main_SignatureRealWeights",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.078141300007701,
+  "source": "b030e9f165ba12f3f244cfa3cb618108ddef496d6d0fd8c61c6c92412a1237d2",
+  "olean": "f48f602696a801889e657b118c208cb991d65d55d2498a176a1ef4f32ea2a4be",
+  "output": "'SparseHalfSuite.SignatureWeights.matching_graph' depends on axioms: [propext]\n'SparseHalfSuite.SignatureWeights.matching_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.SignatureWeights.cost_and_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.SignatureWeights.unique_reference_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.SignatureWeights.irrational_cell_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

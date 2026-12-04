@@ -1,0 +1,14 @@
+{
+  "module": "Main_DensityFusionPeel",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.4032017000135966,
+  "source": "500e64b1e3d32e3939811cc97d67da4a5a225de004bfb88dad2de58dbfd3847c",
+  "olean": "02a856ede0492be792880ac6038c99d2d8c9dd497e2953563e0ef099ce4f6d51",
+  "local_import_sha256": {
+    "Main_DensityFusionPack": "ad384df5741c24fe8b75efe50db8c4038b8468bffd157a11280df67a1f6dfb8e",
+    "Main_CubicUniversal": "acefd1d40a19a88258dca8948986e52b78dad0efd0af87b0fd08a83164d7d69a"
+  },
+  "output": "'SparseHalfSuite.CubicLaw.insert_empty_piece' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubicLaw.peel_to_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CubicLaw.initial_packing' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

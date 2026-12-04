@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "53813dd89adc944c02dc590ca53d21d2170e65c049e8571049ca6c272d1563f5",
+  "olean": "cfca6aa164f5dafe1ddc1c615447f1884b04b8748924e784125277bf92f61a9a",
+  "threads": 1,
+  "seconds": 2.9035357540014957,
+  "output": "'SparseHalfSuite.Cuts.split_move' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.purify_sites' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.minimum_from_unweighted' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.minimum_from_split' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

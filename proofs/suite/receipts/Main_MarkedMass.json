@@ -1,0 +1,10 @@
+{
+  "module": "Main_MarkedMass",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.64059270004509,
+  "source": "b1d56e5a1a8b0285548933bad7b1745fd787d9c094e5d5fac84b90c3a76fa531",
+  "olean": "61c2a1441ec258c2c76a8e5ae6d6b618fc4d62ac43eca286ba918e39d397d7e5",
+  "output": "'SparseHalfSuite.Cuts.true_mark' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.marked_imbalance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.marked_bias_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.block_symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

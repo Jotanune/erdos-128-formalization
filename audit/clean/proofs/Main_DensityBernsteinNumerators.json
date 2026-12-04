@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "3c63df6744cbdef773ae4b23289d4f6c21d5b7e9308e6b434c61c7507ebb6e41",
+  "olean": "454c5f61700e9d81b74dc0367ad3702ee8dde9069c59b428edb9944fa6312d15",
+  "threads": 1,
+  "seconds": 6.852864423999563,
+  "output": "'SparseHalfSuite.DensityWindow.signs_at_trace' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.low_trace_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.central_guard' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DensityWindow.corrected_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

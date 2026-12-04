@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ExteriorIndependent",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.418557800003327,
+  "source": "fa2c36105a86c2939f24b9de45582c9b51bc1ecfe794129a4401643d1c2fe135",
+  "olean": "7083b4a897fa1778fa50e66f2a0c86cbaec234b6faae5b88c2197e162f3ac650",
+  "output": "'SparseHalfSuite.Deletion.matrix_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.independent_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.independent_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

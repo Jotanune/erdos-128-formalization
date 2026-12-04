@@ -1,0 +1,13 @@
+{
+  "module": "Main_ForestGridAssembly",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.833774200000335,
+  "source": "8b91223efe6a7be7e09fcdff24eed6ff1bc275468138392edee449cf876e9abc",
+  "olean": "31b883f6b95c69347367d7fd061df65621fee528b5572101845444c6dd5375dc",
+  "local_import_sha256": {
+    "Main_ForestGridBlocks": "4a2501ba73fee882fb10750be8669ce096f6a0caed9fe471e57837bbc3a4f5c0"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.grid_of_parts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.assembled_frozen_table' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

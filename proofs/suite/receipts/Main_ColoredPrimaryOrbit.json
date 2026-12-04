@@ -1,0 +1,15 @@
+{
+  "module": "Main_ColoredPrimaryOrbit",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.219400900008623,
+  "source": "879c6235386028d48553c7388094b6197080effdfd8dc665b201945844b17c0b",
+  "olean": "ad791054e28eff5268ce1c1d50645c351dedf670a99bcdacfe702714daa04ed8",
+  "local_import_sha256": {
+    "Main_ColoredBaseKindsData": "59e1e124fa2cf4771933dbfcfb1735881fbea1637f8da98be4d0ba2755fca2a2",
+    "Main_ColoredOrdinaryData": "5641026a289f6a2b7a31c905bd04d5a5d12edad47c0c11e74e58669db0ca3ecd",
+    "Main_ColoredHistogramLaw": "bc3ffcf51dbfbe37233aebe32c430a14efb6bda2a78b1856af790c62fb4d4b9c"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.primary_sound' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

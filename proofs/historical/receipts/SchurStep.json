@@ -1,0 +1,8 @@
+{
+  "module": "SchurStep",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "seconds": 5.25,
+  "source": "fda703e007348ab1390f5505d54e9359519443f797ba5d41999dc05f3ec4fb7c",
+  "olean": "5fce91df3d061cd7a3e46db7222a53c26c965ec35a2d916f604240638f4d3f65",
+  "output": "SchurStep.lean:14:25: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\nSchurStep.lean:15:41: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\nSchurStep.lean:21:25: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\nSchurStep.lean:22:41: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\nSchurStep.lean:39:24: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\nSchurStep.lean:46:89: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\nSchurStep.lean:47:16: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.\n'SparseHalf.schur_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

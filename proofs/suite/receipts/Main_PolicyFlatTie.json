@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyFlatTie",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.185829899972305,
+  "source": "79b166b907ceb75887461afb1123bb85e4b6069e8b885fe410ae6d546fac372b",
+  "olean": "23413d5c7e41130da549d19e665f327958ce7f9bfaabfd5986c128cf8e75bef2",
+  "output": "'SparseHalfSuite.ReplayBounds.lift_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.flat_energy_constant' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

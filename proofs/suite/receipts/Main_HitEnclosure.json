@@ -1,0 +1,10 @@
+{
+  "module": "Main_HitEnclosure",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.391699499974493,
+  "source": "0a91736fe1193facc09bae520aae23883d8fdedb89272b6d01f1515d75e2d3e8",
+  "olean": "cb09b058a73e5004197d08d2467cfae8ba9590337700536867693182309d4d89",
+  "output": "'SparseHalfSuite.ReplayBounds.active_indices' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ReplayBounds.endpoint_truth' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

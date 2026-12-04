@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_FiniteMarkedLimit",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.28218520001974,
+  "source": "aa7e7d15baf800a7495657936ffdb9588d107f64272c37d2df3f546963901c78",
+  "olean": "a4fea5bead009d9cb6ea1539be04c55ad8e20420135088a06703120db349e1eb",
+  "output": "'SparseHalfSuite.Graphon.finite_marked_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.finite_three_colour_window' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

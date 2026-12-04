@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ColourAtomDegrees",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.779616700019687,
+  "source": "87aa1069547dcd5a115bd4d695e94315b92b50086331d0d94e0dda0b12d6deeb",
+  "olean": "9600d3387b0cf0dd6b03a0c0285421a68140f0a7597d78317edb1c96d4348600",
+  "output": "'SparseHalfSuite.Graphon.colour_partition' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.split_colour_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.tied_colour_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

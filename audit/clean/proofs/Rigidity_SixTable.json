@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "6e53abcb3e5e143e014d878402a04fcd479fbf97d36263e7af40ac1ff00dad28",
+  "olean": "73387b7c3f2c313eb560e89bb11f34fcc9cc0e82128c299f7dcf300a72d5af53",
+  "threads": 1,
+  "seconds": 3.001088899000024,
+  "output": "'SparseHalfSuite.Graphon.SixCycle.six_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.SixCycle.read_tail' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

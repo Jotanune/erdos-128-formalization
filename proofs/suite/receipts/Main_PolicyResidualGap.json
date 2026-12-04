@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyResidualGap",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.569724500004668,
+  "source": "495f077ead64fc404146de8ad970c0eff0cdcf58857ea35fade18c0fb9264bd1",
+  "olean": "f98e837b937896a1f72333e6194ce21326edffc009b09360a113903b33335214",
+  "output": "'SparseHalfSuite.ReplayBounds.mass_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.residual_to_projection' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

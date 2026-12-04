@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredHalves",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.15440729999682,
+  "source": "13b3d761ded724835bfaad89923a392ef728d60a8a1074d720d86598deb61f1d",
+  "olean": "4dd6b5b5f06cb7bd1386997da33ae7024977d653a483cb386bc3b36f244a877f",
+  "output": "'SparseHalfSuite.Cuts.colored_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.colored_halves' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.colored_bills' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.proportional_profile' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestDegreeCoefficients",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.717941500013694,
+  "source": "cb0df75cfdb32ec8dd29a00ba9fff65846b86b9cda698251eb4582dece494d89",
+  "olean": "0254e2046772bc6ef752be01374b1d2f093522f648bdfaccdbe7b8c5b7ba511d",
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.intercept_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.slope_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.endpoint_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.tail_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.purchase_cubic_coefficients' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

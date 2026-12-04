@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_TwoStep",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.140950300032273,
+  "source": "b17e6074db30adc9c63f3cfdbaeb1e56657fbbedceb12ec2b19fd8a45fb73ce6",
+  "olean": "2f682af738db8d47cfd28e7532203f37428855fe277acb55d3441c2ee0edfcf7",
+  "output": "'SparseHalfSuite.Contacts.TwoStep.inverse_exact' depends on axioms: [propext]\n'SparseHalfSuite.Contacts.TwoStep.masks_exact' depends on axioms: [propext]\n'SparseHalfSuite.Contacts.TwoStep.pairs_exact' depends on axioms: [propext]\n'SparseHalfSuite.Contacts.TwoStep.clique_order' does not depend on any axioms\n'SparseHalfSuite.Contacts.TwoStep.new_type_bound' depends on axioms: [propext, Quot.sound]\n"
+}

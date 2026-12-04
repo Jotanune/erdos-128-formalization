@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "04d0ae87f7fdeeac4ca21c9e0fa488c1faacf1a15e0c663f3325725e2a672107",
+  "olean": "cecdae60bdfcfdc6594e6cc62978221edc5fe8d72581f9d765819730c164de95",
+  "threads": 1,
+  "seconds": 6.172760027002369,
+  "output": "'SparseHalfSuite.VegaDegree.Both.all_polar_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.VegaDegree.Both.physical_halves' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

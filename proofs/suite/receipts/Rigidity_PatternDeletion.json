@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_PatternDeletion",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.290060999977868,
+  "source": "5d6cdc638f64501e4c12a88eaf3178155f02394756ebf0706745db8db8ffe1f6",
+  "olean": "f5b166b690cd58fa8f5e9d86d36a0baaa91bd14103eb840dfaa73bc01c4b325b",
+  "output": "'SparseHalfSuite.Graphon.CoverBudget.trim_subset' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.CoverBudget.enlarge_subset' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.CoverBudget.trim_enlarge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.CoverBudget.palette_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.CoverBudget.palette_subset' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

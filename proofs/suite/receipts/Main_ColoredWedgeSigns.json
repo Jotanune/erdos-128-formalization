@@ -1,0 +1,13 @@
+{
+  "module": "Main_ColoredWedgeSigns",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 5.943709900020622,
+  "source": "a53f8f960ebd4abd5ab468567fed605566523e414beca2c37bd651613a62a8d6",
+  "olean": "cc0c0be90725768e5f19a7e1ed5070fa522189db2a0bd1bdc26947bad0bbe6bd",
+  "local_import_sha256": {
+    "Main_ColoredWedgeLaw": "94af56d4600031eefa92e3e1b34a383f63dd6ec8ef6441c63c1e28ce9523c8d0"
+  },
+  "output": "Try this: ring_nf\nTry this: ring_nf\nTry this: ring_nf\n'SparseHalfSuite.ColoredCuts.Wedge.Budget.cut_prices' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

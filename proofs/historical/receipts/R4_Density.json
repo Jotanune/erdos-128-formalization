@@ -1,0 +1,8 @@
+{
+ "module": "R4_Density",
+ "source": "3643b06aa88ee04963bdb0daa59b131bf03593a34789919185798dcba32bb170",
+ "olean": "adb8f310a0f348b269117061597128b45bcab7bff1f0f058a49ac12c31605fee",
+ "seconds": 12.375,
+ "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+ "output": "R4_Density.lean:11:0: warning: automatically included section variable(s) unused in theorem 'R4Sphere.tendsWeights':\n  [Fintype \u03b9]\n  [DecidableEq \u03b9]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype \u03b9] [DecidableEq \u03b9] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\n'R4Sphere.positiveRationalDensity' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,18 @@
+{
+  "module": "Main_ColoredJointTapes",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 4.342915399989579,
+  "source": "bc80911b96d129358f125be347d9350c120d0f9ad852108f4a72a892315d5799",
+  "olean": "3e007d4179e554b41cdae76aa14edaf2e6d46f72b1e299e8992fa9971c89e3da",
+  "local_import_sha256": {
+    "Main_ColoredFamilyTape00": "504092ee15dd0aeb451bd71082a54f12ed23a69ca72ba7d27960b99f53ddbfc1",
+    "Main_ColoredFamilyTape04": "9e0c02d7ff5c9e5252f56985d5cc0b534ff3196610456355de80acfda6b95a40",
+    "Main_ColoredFamilyTape08": "240c50056d13a9b2caef69e8bb6844cb3130fcd13f79b24ee32ad07e82c66b60",
+    "Main_ColoredFamilyTape12": "0ed9e9a2c503ab1bbea32ecc4e3f1fab207b9e4442a69010b173b7ecbec360c8",
+    "Main_ColoredFamilyTape16": "0a2afd8c5e3b9bdc9c45ddffe7b7f47c6afa8d8f10c0971de14d60e4aa964195",
+    "Main_ColoredOriginalRegions": "b6938b412508f798caffbf86f3a5ba4ae7c707eb7b946667131887456fad45a8"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.signed_0' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.signed_1' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.packet_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

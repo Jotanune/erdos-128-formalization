@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyPhysicalForms",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.533148499962408,
+  "source": "cac5546b9cf305b4e5028b3905f4ce0860f07206a9d9017926b7c1bab45c61b6",
+  "olean": "f629ea69a9953e9a88d66c3a862e85357771b18c95d75496f32bf6be1a8c80dd",
+  "output": "'SparseHalfSuite.ReplayBounds.metric_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.tangent_coercive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.full_metric' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.full_stiffness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.full_forms_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.anchored_forms_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

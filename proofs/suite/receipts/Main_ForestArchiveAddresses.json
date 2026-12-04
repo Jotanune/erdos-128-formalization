@@ -1,0 +1,13 @@
+{
+  "module": "Main_ForestArchiveAddresses",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.958932099980302,
+  "source": "171bec0e02a49ada2313c6092233bca0735a674bde14a30cfa785928e873a35b",
+  "olean": "5fd07d6de940697e3e86d6400b8becd9b8a53c7187bff96503daa2cbb0d00c0c",
+  "local_import_sha256": {
+    "Main_ForestArchiveRegistry": "f231b3a900a3f096c3c92f4e320b52bcb0e4ba17bd4938cec8bbe32b9ce71010"
+  },
+  "output": "'SparseHalfSuite.Cuts.Archive.digits_delimiter' depends on axioms: [propext]\n'SparseHalfSuite.Cuts.Archive.digits_empty' depends on axioms: [propext, Quot.sound]\n"
+}

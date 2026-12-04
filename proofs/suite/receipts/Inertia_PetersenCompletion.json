@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_PetersenCompletion",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.374628200021107,
+  "source": "3955713049f93efe016f5ca03b929e402340d44c510e27c0ef42f07700b985e4",
+  "olean": "9bbdfe9c1f46ce4bc228df21d889fa9b8d32a364ef7acf510af38381b483acf4",
+  "output": "'SparseHalfSuite.PetersenPieces.complete_panels' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.composed_centered' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

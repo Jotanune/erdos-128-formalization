@@ -1,0 +1,10 @@
+{
+  "module": "Main_ReferenceGram",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.101389000017662,
+  "source": "2d435653b1751ad819e0853279a8f0ce765772c21d4e4e4e30367e78b8c59880",
+  "olean": "371a87c2407d8c7354b3c7d6b65252b1456016220121c578f0c383eaff477eaa",
+  "output": "'SparseHalfSuite.Cuts.avg_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.gram_square_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.opposite_block' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

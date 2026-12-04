@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_SharpDeletion",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 6.165064300002996,
+  "source": "87301360c558acacc814d449eb6825c0ba150c394dcb192faa4b2b37b42b1d4c",
+  "olean": "64e8bce8fe204329020928e77bffb7a72d6446fc4006dcabe53cc1af1b0da2b8",
+  "output": "'SparseHalfSuite.Deletion.tight_deletion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.model_identification' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Deletion.sharp_radius' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

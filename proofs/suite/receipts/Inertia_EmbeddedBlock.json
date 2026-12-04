@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_EmbeddedBlock",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.515924800012726,
+  "source": "85b80bda77c10d24b370477d8bb00261ce4d9b5088156f2421e8a7dce90d0804",
+  "olean": "81c0104450c34b8c106ef2e2030843fc1f54f28160e0dbb73d2cd2efd3acc456",
+  "output": "'SparseHalfSuite.Schur.mixed_push' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Schur.embedded_index' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Schur.graph_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

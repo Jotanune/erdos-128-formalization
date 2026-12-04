@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "45b271dab8bc277a24cf8ba6530ef94105f7463aecf2a365b93a50bc70d8b607",
+  "olean": "6c24d72cb68a51198f77b1bf791a13b51036439d6b9f342f409c8303383c93cd",
+  "threads": 1,
+  "seconds": 14.721371783001814,
+  "output": "'SparseHalfSuite.VectorJoint0584_120.checked' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

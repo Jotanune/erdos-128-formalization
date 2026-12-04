@@ -1,0 +1,39 @@
+{
+  "verified": true,
+  "code": "b24-audited-physical-two-component-joint-cut",
+  "verdict": "VALID_WITH_SCOPE",
+  "sources": {
+    "v09_licensed_link": "journal:proof:link:80d919bdc91c29ea3b0a06173bca7452638761abb71d579c3106bd0e857da6a1",
+    "b23_certified_leaf": "journal:proof:certify:f959b823dc433badee78fa2dccf861bbab9c0c734164063e26c00af1a21cc657",
+    "parent_open_at_start": "458007e84a0e3e7d805a7dc0200cac2310661e426a54fd20a25a34c3dbbaa69a",
+    "b23_link_to_wedge_licensed_at_start": false,
+    "l04_high_branch_in_pinned_statement": "a*(1/2-a)/2"
+  },
+  "arithmetic": {
+    "fixed_block_max": "39024419/1600000000",
+    "natural_block_max": "331451097/13600000000",
+    "old_block_max": "1954549/80000000",
+    "old_envelope_at_new_loss": "34793/1000000",
+    "target_margin": "1/50000",
+    "L04_at_degree_cap": "152779/6250000",
+    "L04_high_branch_at_join": "3/128"
+  },
+  "controls": {
+    "reserve_profile_cases": 5,
+    "ordered_graph_guard_truth_tables": 64
+  },
+  "dominance": {
+    "applicable": [
+      "b24-archived-universal-baseline-C0"
+    ],
+    "incompatible": [
+      "b24-coincident-topic-b09-closed-oblique",
+      "b24-coincident-topic-b23-connected-core"
+    ],
+    "C0_gain": "7/100000",
+    "C1": "49/2000 - 2^-7000000",
+    "B23_numeric_separation": "119/5000000",
+    "V09_numeric_separation": "299/20000000",
+    "claim_strictly_below_C1_in_guard": true
+  }
+}

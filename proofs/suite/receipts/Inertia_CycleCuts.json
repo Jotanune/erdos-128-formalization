@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_CycleCuts",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.341821299982257,
+  "source": "09aad7291626cc291d752ff30b560679ee09d6b70bbb48d72c53df0ed770c1b2",
+  "olean": "72598a96d2b3a74fb2c26f4a97d7d4f55a6844804d0215f34049d1bb1e3879c1",
+  "output": "'SparseHalfSuite.PentagonGluing.long_cycle_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PentagonGluing.pentagon_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

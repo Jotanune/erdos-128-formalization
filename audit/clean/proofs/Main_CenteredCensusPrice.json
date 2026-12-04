@@ -1,0 +1,10 @@
+{
+  "release": "dd5c0a41153a051e25c18ae55547e83fd2517ad9d7c80918581dfd4712b8d355",
+  "driver_sha256": "639a913a9bb65f34504a272fa9b7fcef0d2450cbd3fac28bfba37ee9c5756c61",
+  "worker": "replay-work",
+  "closure_sha256": "67e501110f8e205319480f26a8707ac0ee615d313f10a2936797e21c83781630",
+  "olean": "e1829a3e285369ac1a44e0c0d4d140fada6dd1bdbb22d56510cee414bfe2a0f9",
+  "threads": 1,
+  "seconds": 3.4473929249979847,
+  "output": "'SparseHalfSuite.CenteredCensus.physical_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CenteredCensus.physical_degree_band' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CenteredCensus.physical_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

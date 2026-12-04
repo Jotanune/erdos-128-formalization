@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "7ed953b839ae384e2818d12dbe91157a09f879d6edcf5af58cef084b8d0d77b2",
+  "olean": "a6d213d8c8bf72cd2d6b8f6749caf9a15ec2b84116b4c61c3e85f532ee74a73a",
+  "threads": 1,
+  "seconds": 12.504669136000302,
+  "output": "R3_Arcsine.lean:18:71: warning: 'ring' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\nR3_Arcsine.lean:18:71: warning: this tactic is never executed\nnote: this linter can be disabled with `set_option linter.unreachableTactic false`\nR3_Arcsine.lean:18:58: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nR3_Arcsine.lean:29:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'R3Arcsine.centered_moment' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

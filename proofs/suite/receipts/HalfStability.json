@@ -1,0 +1,10 @@
+{
+  "module": "HalfStability",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 18.342230100010056,
+  "source": "6e4a7537f6b241e5b7bfbaaa2290926ce08fa37811f4b3a92355cbd2ef436a35",
+  "olean": "695c0cae394828e325e77f33351b7140343f9ef71a637f2eb479ebcdcaa0d440",
+  "output": "'SparseHalfSuite.form_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.refill_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.transfer_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.beta_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

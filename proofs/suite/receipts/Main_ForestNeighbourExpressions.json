@@ -1,0 +1,10 @@
+{
+  "module": "Main_ForestNeighbourExpressions",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.68572559999302,
+  "source": "106585fdf93c1835a901e2d3eddc10aa135d972e599e403d179dc2fd930b7a8f",
+  "olean": "6dda686419cde397319a2eeca6c0c6ddc8b6077398e077e80af2fdb37f51da71",
+  "output": "'SparseHalfSuite.Cuts.NeighbourExpressions.lower_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.NeighbourExpressions.evaluations' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

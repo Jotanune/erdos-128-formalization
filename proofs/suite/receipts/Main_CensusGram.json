@@ -1,0 +1,14 @@
+{
+  "module": "Main_CensusGram",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.320946899999399,
+  "source": "f32b64fe0ad0166a6b871ef7a3b07c9662e36e716cc280f38eb87cda98299544",
+  "olean": "b449884f67e581057769fe0c77fe1518bdeb61433287ac5ccadccf9c2ef98b9d",
+  "local_import_sha256": {
+    "Main_SphericalHalf": "c1308f8c36931350e58c59b974cc540ac8913214fc165f03606f82b34d26a56e",
+    "Main_PolicyTerminalPhysical": "105597e739a63f56f91236eed77bb09ea2a63a12fbc5f4a981f81b3f4e0bd84c"
+  },
+  "output": "'SparseHalfSuite.Census.private_gram_corr' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Census.census_value_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

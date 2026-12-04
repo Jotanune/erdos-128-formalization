@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_PatternPatchCases",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.25460829999065,
+  "source": "e0ba7c4860f9a5a14619079508b2a5865735a2a0194191fe2d760697fd8d39fa",
+  "olean": "de955dcd2245d34c412ff027f75bb865138c16efe20e87d01c8d7a3b37f2e0de",
+  "output": "'SparseHalfSuite.Graphon.finite_pattern_interface' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.positive_pattern_step' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

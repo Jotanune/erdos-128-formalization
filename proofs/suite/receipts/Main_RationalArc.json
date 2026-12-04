@@ -1,0 +1,10 @@
+{
+  "module": "Main_RationalArc",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.006126599968411,
+  "source": "946acef524779762ad24c0a75beb33b1973f93a3dd7d77035f923227c5c8c5d3",
+  "olean": "5acc223bc736b045d06debf7d7e77f83334568ace241f3bfd663168a2aa60a2f",
+  "output": "'SparseHalfSuite.Cycle.arc_unit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.arc_start' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.arc_mid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.right_arc' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.semi_unit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.signed_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.closing' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

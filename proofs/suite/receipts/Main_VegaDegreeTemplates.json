@@ -1,0 +1,16 @@
+{
+  "module": "Main_VegaDegreeTemplates",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.611704299983103,
+  "source": "42c6eb2f63186859ccc70b628a43aea218e0e82d1aac04c63fdf6e6f785c38ad",
+  "olean": "cfeafd6409287a3b3704836b21a4c322543bf4bc86d04da1a9e67e51fe528f66",
+  "local_import_sha256": {
+    "Main_VegaDegreeDomainBoth": "df843ff4f8ba4a5f2a32913f78f19aba9bc275da994d4b313ca590c1664b95c4",
+    "Main_VegaDegreeDomainFull": "4950c9ee64be91696d02635ceccd5687c27cb6dd10417260c0d2085912f340b5",
+    "Main_VegaDegreeCoverWithoutY": "615c6f13442ca7baf646b0f4875af0ef12af6fa2451c20be9a855f7790123e8c",
+    "Main_VegaDegreeCoverWithoutCore": "4c021a82c6f8706dd0f53f1c47836c9e94522b2feeeafc8754c9d3070594e23d"
+  },
+  "output": "'SparseHalfSuite.VegaDegree.template_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.VegaDegree.parameter_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'_private.Main_VegaDegreeTemplates.0.SparseHalfSuite.VegaDegree.labelled' does not depend on any axioms\n"
+}

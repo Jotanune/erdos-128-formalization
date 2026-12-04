@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_SampleDegrees",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.025344699970447,
+  "source": "20fc3d7e027116e72908401e57b247fdd045275cd2bcc5336042e9ccb2897c3b",
+  "olean": "96729bdb878a2e388536c8b7d78cc72d87cfa9f4c9f4b9d1ecc60ae23c2dfb22",
+  "output": "'SparseHalfSuite.Graphon.row_cut_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.sample_light_sites' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

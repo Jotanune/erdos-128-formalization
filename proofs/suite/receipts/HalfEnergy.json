@@ -1,0 +1,10 @@
+{
+  "module": "HalfEnergy",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.103371599980164,
+  "source": "d5ddf5de5eb63d84c88d1ea3fcd9a43b5ba596775ba2066c152845e4506b62f0",
+  "olean": "66681a8aefbcd727680bf15219f448f96738e3f14b753cb8f803bd2a51d19e3e",
+  "output": "'SparseHalfSuite.half_compact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.half_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.energy_cont' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.beta_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.row_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.row_mono' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.energy_mono' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

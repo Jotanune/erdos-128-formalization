@@ -1,0 +1,13 @@
+{
+  "module": "Main_VegaDegreeConvex",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 2.345576699997764,
+  "source": "ec7f777df38263377b0e67f234e5bb7944452268d29c7e7ea727c161c4eaca7e",
+  "olean": "593c277d376cc390eccd056dc1e8182acd7c7bb08ff87ac7f3dc7e111c9b9394",
+  "local_import_sha256": {
+    "Main_VegaDegreeClip": "0121e980c5079722f4802bfae3fed8e4d98c6cf996e99d565a2f3d19532448e5"
+  },
+  "output": "'SparseHalfSuite.VegaDegree.coalesce' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.VegaDegree.clip_representations' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

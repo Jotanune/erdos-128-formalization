@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_TetraPolar",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.8718869999866,
+  "source": "2e7a83e7be2d3da94c0f9974b46175b216bb632d781f05105da66eea0b3f1fe0",
+  "olean": "b353dfb89b7f787a8b712d7368d00576206c39ff0155cec03bd31674f863b982",
+  "output": "'SparseHalfSuite.ChvatalModel.Tetra.row_mix' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Tetra.form_mix' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ChvatalModel.Tetra.covered_by_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

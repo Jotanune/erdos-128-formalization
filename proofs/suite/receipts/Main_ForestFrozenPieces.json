@@ -1,0 +1,15 @@
+{
+  "module": "Main_ForestFrozenPieces",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 21.584067399962805,
+  "source": "f551e9fbe5bc34cfcd19dfa1d7ea5ea2550022ea0d6d969479aeb09f6db7cda2",
+  "olean": "28eb473e8c8188a09633c927ad37b230250238d375b10709ab7e13d5820c1121",
+  "local_import_sha256": {
+    "Main_ForestFrozenPolys": "c27ac30e5b97e073445ccbdd9a313c29ad824564ed1871d3442aea2429570800",
+    "Main_ForestPricedGrid": "01e9291e2e42e2c79d68e0e64358ba8dd05e84209da4fd3a2de3892f1e133b79",
+    "Main_ForestWideDegree": "4cb068ef0291c77f537ad030df4ea0466b945729629d79036f105ebea9a62090"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.frozen_rule_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cuts.DirectPanels.DegreeTape.frozen_piece_rule' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

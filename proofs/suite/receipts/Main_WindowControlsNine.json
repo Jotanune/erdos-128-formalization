@@ -1,0 +1,14 @@
+{
+  "module": "Main_WindowControlsNine",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 28.07587220001733,
+  "source": "2d9b619b1e5473fc8520c8d3a8dd4988b78728c7fe3f303c8d59d78290e63f54",
+  "olean": "743f6330346df9634fb1eecfe33d24db537b23d3e51b8a828b58a3d403f15e3d",
+  "local_import_sha256": {
+    "Main_WindowControlsSubsets": "f37f80bc1eb5d023287597536148f829c68dba809a10596f6353d41c1cd9cc58",
+    "Main_WindowControlsPaired": "b2eb1c20f567fcbf540cce90e0c60646645fbcd2082ff6f7102f2e20275d054b"
+  },
+  "output": "'SparseHalfSuite.CriticalControls.nine_pass' depends on axioms: [propext, Quot.sound]\n"
+}

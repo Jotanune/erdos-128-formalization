@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_PetersenLightLeaf",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 13.46700940001756,
+  "source": "bcec5052e811455c845467517f8014fd136c5d06cc48d541ac84bd00f8ca869a",
+  "olean": "71e7d07cca123aabc22b3951b9399db24e01ff51892636157879ad8d62e5f119",
+  "output": "'SparseHalfSuite.PetersenPieces.light_leaf_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.interior_hand' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.PetersenPieces.light_leaf_response' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

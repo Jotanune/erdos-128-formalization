@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_UpperBranch",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.552151800016873,
+  "source": "a540e508c88c631f9b08e17256c41445e3b8db44e63b18b94720398cbf243d9a",
+  "olean": "1795ea7e52ff40c18dd0775cb0de0ea11c04588c4c895a7a5e57772811036ea3",
+  "output": "'SparseHalfSuite.Balance.saturated_root_motion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.upper_direction' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

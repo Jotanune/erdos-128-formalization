@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_ClebschIso",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.474487800034694,
+  "source": "943881219c10271107d357f6058a6655cf6ef7a0a488c192b4d83e3e23b90e63",
+  "olean": "1088b52b90b60076fd5425a1e58848696453b593a764a302f27e93ce01088a51",
+  "output": "'SparseHalfSuite.FiveNeighbours.clebsch_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiveNeighbours.rooted_isomorphism' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

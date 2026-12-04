@@ -1,0 +1,13 @@
+{
+  "module": "Main_ControlExtremaBatchPivot059_00",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 32.36088849999942,
+  "source": "fd639dc375d5ae9ddf7b8fae70063de095abc7553a9b0ec0aa11aae9083f0bc5",
+  "olean": "c84380d249b6bf22bb3a15ce50e741f68a748e04be37d0bb36981c382e7af0d3",
+  "local_import_sha256": {
+    "Main_ControlExtremaBatchData": "30e85829c6c538ae578a9748fb183607be5704ca671af55aa23ff54f41ff4e0b"
+  },
+  "output": "'SparseHalfSuite.ControlExtrema.Fixed059.pivot00' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

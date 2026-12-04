@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredPhysicalOperands",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 14.342850500019267,
+  "source": "072f7ddbef90be43bb0304f897a9ed594287d04b5c406b821b0b8a41de1d79ae",
+  "olean": "8c8fb1350be2992ca6a21ad3bda7bdb73e3157ef755da01903e46a364b9ca9f7",
+  "local_import_sha256": {
+    "Main_ColoredPrimaryMoments": "88006d8e3235c3b332d3d84bdceae5718ebebdfd975502a51fa55a2bcb1c9fde",
+    "Main_ColoredSampledBases": "81327c1f4c35c53ede6b0af14d4f2bdf2e3fc96e1eb250263cf16f564814540f"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.operands_match' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.geo_in_bank' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.operand_price' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.omit_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.CutInstance.operand_sum' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]\n"
+}

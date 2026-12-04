@@ -1,0 +1,10 @@
+{
+  "module": "Main_CyclePositive",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.060577400028706,
+  "source": "b97b6a1bb914f8c8c9e91bb33bdb9d07c122645de65823d0e1f0a5050e4695d9",
+  "olean": "8e481b6cbd0fc2955f9bf509710a1565dda9f2a50df3c9dba9bac8a1921d1672",
+  "output": "'SparseHalfSuite.Cycle.antipodal_columns' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Cycle.positive_value' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

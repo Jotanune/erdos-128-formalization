@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "d750051af2ff3b38210aa875e6c1e07088a480f45891054d8d3c73bba2d09e0a",
+  "olean": "9bf424eb9de47e992c144184fe13720ab6fa182366915f2f023f542d49f77137",
+  "threads": 1,
+  "seconds": 3.346455209000851,
+  "output": "'SparseHalfSuite.Graphon.uniform_quotient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.clebsch_quotient_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

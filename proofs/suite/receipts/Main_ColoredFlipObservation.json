@@ -1,0 +1,10 @@
+{
+  "module": "Main_ColoredFlipObservation",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.577928000013344,
+  "source": "aeed84b9434818ed6192470509e338556d9e39eadff145f6767b6e4bff044b67",
+  "olean": "9ab9c776b4e9c28ef9a2727f47bc62a9de7cfc2864bf55de3d27a02a713eb530",
+  "output": "'SparseHalfSuite.ColoredCuts.triple_four_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.sampled_flip' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "driver_sha256": "e681246ec9ac20b9c3e206a7fc68ccd6ea46e278bc83cbf9d7ebd8e26bd11f26",
+  "worker": "replay-work-secondary",
+  "closure_sha256": "515a6b00c4793415b1b8cd39b188634bf0fe1eb53e33146019729b687b64782b",
+  "olean": "1e992e24b5fc2668c2869addabde02f4eb321374658394963a314450d1747193",
+  "threads": 1,
+  "seconds": 14.69944068499899,
+  "output": "'SparseHalfSuite.ReplayBounds.groetzsch_price_check' depends on axioms: [propext]\n'SparseHalfSuite.ReplayBounds.groetzsch_corrected_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

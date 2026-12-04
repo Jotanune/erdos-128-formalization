@@ -1,0 +1,14 @@
+{
+  "module": "Main_ColoredRootedGramPrice",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.292735100025311,
+  "source": "b2bfa12b6f6f6a3f4e31cad173884609c54b368d59f0a8d1cdc8ceadce236179",
+  "olean": "6084e5ec2e8c1a1e1d5cc4f9ec98ea9f4bc82863e4ca382359ac182234c504d7",
+  "local_import_sha256": {
+    "Main_ColoredCollectionSemantics": "f6716ae2bbb9fe038a2f4e05ee325ab07c0af9a50cff456164a020eb7ca65f23",
+    "Main_ColoredFlagEncoder": "829f754d597579c4dcb9ec6b46fa32ba957603105152e6bb57d9cbfaf6e3154e"
+  },
+  "output": "'SparseHalfSuite.ColoredCuts.FlagEncoder.shared_root' depends on axioms: [propext, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.single_gram_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ColoredCuts.FlagEncoder.physical_gram_nonnegative' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

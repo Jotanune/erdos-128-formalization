@@ -1,0 +1,10 @@
+{
+  "module": "Main_Coarea",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.67273250001017,
+  "source": "5b4e0f6df178f20641e2911e46fca4bd93c386b023db1af210d28867b33cbd28",
+  "olean": "09f3fd65436f4a19b2c54bbce23df9388c536b7f8a9da6ad6997b03a69124986",
+  "output": "'SparseHalfSuite.Coarea.edge_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Coarea.signless_coarea' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

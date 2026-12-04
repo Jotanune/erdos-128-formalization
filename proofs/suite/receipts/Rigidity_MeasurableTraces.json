@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_MeasurableTraces",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.8086754999822,
+  "source": "e879bc0a52f7007af9c8dac020fe5c2f9c7e585035b970ff32ad96df8285d52b",
+  "olean": "7954e1d60693422cc41be2f52af58f01ee9a098cddba1cef4a545fb61ead8028",
+  "output": "'SparseHalfSuite.Graphon.flip_involution' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.measurable_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

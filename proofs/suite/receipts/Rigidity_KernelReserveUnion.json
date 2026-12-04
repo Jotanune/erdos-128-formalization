@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelReserveUnion",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.53299799998058,
+  "source": "09e66427e76ccd85819841053e134e217d987ff7418a9d0975a8d04fc1d8ea25",
+  "olean": "8acfa1af80e6c87764b7c4e354878afb9ae4a7c1c60c843e274100ae1597c202",
+  "output": "'SparseHalfSuite.Graphon.balanced_union' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.slice_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

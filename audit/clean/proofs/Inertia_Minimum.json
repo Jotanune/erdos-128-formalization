@@ -1,0 +1,8 @@
+{
+  "release": "4b136545f8af77b17d73c8ed8ad3dcbe4ffc1f23693adc72f1b807f6e271a566",
+  "closure_sha256": "70cc51bbfd94b0e0a94bb68b569ea8c97df1ec1ffde498a7ce092dcecfe57bb5",
+  "olean": "2cea4599deda3df2d552a1de238e282be045cacc7a8538c364bb547629d165ff",
+  "threads": 1,
+  "seconds": 2.1510220439995464,
+  "output": "'SparseHalfSuite.Minimum.merged_safe' depends on axioms: [propext]\n'SparseHalfSuite.Minimum.three_edge_path' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

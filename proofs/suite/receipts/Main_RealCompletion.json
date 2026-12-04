@@ -1,0 +1,10 @@
+{
+  "module": "Main_RealCompletion",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 11.314824200002477,
+  "source": "fd7cbca525fe1ff3a3e248bbcda9c27b7828106d76c47e1396801e7b72a971c9",
+  "olean": "7db131d61b2358f5423e358abd48267dff3bcb4a255b4a3dfb5317e6ad7c32e9",
+  "output": "'SparseHalfSuite.DegreeReduction.completion_interior' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.DegreeReduction.real_completion' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

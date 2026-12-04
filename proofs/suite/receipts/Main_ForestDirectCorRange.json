@@ -1,0 +1,13 @@
+{
+  "module": "Main_ForestDirectCorRange",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 3.0377305999863893,
+  "source": "c4d0a5f6d97c4bd9d86339b281a42cec4d31902c5c0570a2b53e676f08e1bfaf",
+  "olean": "69c96727fd616dab39d32fb7613ff1a39e260f7c53fd7cd4047216dc2b52afe5",
+  "local_import_sha256": {
+    "Main_ForestDirectCorMoments": "44ceae3751db720ff094484fa486133717010fa155b95424313ca662d75620f1"
+  },
+  "output": "'SparseHalfSuite.Cuts.DirectPanels.Correlated.certified_upper' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

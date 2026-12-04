@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_FinitePurchases",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 19.79145839996636,
+  "source": "d14d4e0e4bb8c89c12dff82bf4cd41735aa1fbfc055f832c718660a639d9dc2d",
+  "olean": "d8d63654a6b2474940fa240565e869e4f0a9514b4cd001b1f5aa0a013b1dc1cf",
+  "output": "'SparseHalfSuite.FiniteRows.trace_cells' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.FiniteRows.exterior_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

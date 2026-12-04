@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_ShortestOdd",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.026115399959963,
+  "source": "7aeebe0cc9b7c0ad7743780f3bbd30e671d469129fa3284214ba5b553ab3806a",
+  "olean": "98019f80b83e837271a1d7117a99cd5a7b80b8566b413b7c90ad4912bebc7461",
+  "output": "'SparseHalfSuite.CycleIndex.shortest_chords' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.CycleIndex.pentagon_of_odd' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

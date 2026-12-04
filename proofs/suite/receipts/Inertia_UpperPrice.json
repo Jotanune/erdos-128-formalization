@@ -1,0 +1,10 @@
+{
+  "module": "Inertia_UpperPrice",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.761387399979867,
+  "source": "951a72ec696bc007d466d7f9a79fba7a96e88ffc389955d618fe9407d2c07a88",
+  "olean": "00d5a258bc3480edb0deed3f703ca194bfa614c059cac0f39c9aab717af323df",
+  "output": "'SparseHalfSuite.Balance.upper_price_exists' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.upper_slack_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Balance.covering_pair_complements' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

@@ -1,0 +1,10 @@
+{
+  "module": "Main_PolicyPotentialRead",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 10.32366799999727,
+  "source": "22a5d608c5615314bbd13e0dd7314b285f9a383896badeb6eb9ec0c72724b1b0",
+  "olean": "6c7569218b5b53707a773b7bab5a66087f8a51234cda6755db61087865dac286",
+  "output": "'SparseHalfSuite.ReplayBounds.degree_price_read' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.ReplayBounds.potential_read' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

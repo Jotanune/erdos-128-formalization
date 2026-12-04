@@ -1,0 +1,10 @@
+{
+  "module": "Rigidity_KernelBookExpansion",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "threads": 1,
+  "timeout_seconds": 60,
+  "seconds": 12.035030400031246,
+  "source": "de6f3e4b2bb92ed58f67866b6cd9d28834065c1d0afc43492ac00634903f6340",
+  "olean": "b01ea8eb41b972cb84c2693aabc2378d2b643f784d304e1044e44ce1bc79c379",
+  "output": "'SparseHalfSuite.Graphon.book_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseHalfSuite.Graphon.codegree_defect_books' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

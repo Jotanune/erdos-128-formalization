@@ -1,0 +1,118 @@
+{
+  "candidate": {
+    "name": "b08-tighter-uniform-central-density-tail",
+    "topic": "weighted-half-energy-in-b08-central-density-tail",
+    "direction": "upper",
+    "envelope": "min",
+    "formulas": [
+      {
+        "constant": "48899/2000000",
+        "slopes": [
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "hypotheses": [
+      "P=E(w)<=151/1000",
+      "all-minimum-cut-smaller-masses-in-(3/8,4339/10000)",
+      "finite-simple-triangle-free-graph",
+      "i>411/10000",
+      "normalized-nonnegative-capacities",
+      "same-optimal-cut"
+    ]
+  },
+  "semantic": {
+    "scope": "restricted",
+    "ledger": "externally-conditioned",
+    "impact": 1,
+    "hypotheses": [
+      "P=E(w)<=151/1000",
+      "all-minimum-cut-smaller-masses-in-(3/8,4339/10000)",
+      "finite-simple-triangle-free-graph",
+      "i>411/10000",
+      "normalized-nonnegative-capacities",
+      "same-optimal-cut"
+    ],
+    "external": [
+      "Balogh–Clemen–Lidický, Max Cuts in Triangle-free Graphs, arXiv:2103.14179v1, Theorem 1.2(a)"
+    ],
+    "masses": [],
+    "requires_mass": false,
+    "closes_front": null
+  },
+  "domain": {
+    "parameters": [
+      "x",
+      "i",
+      "P"
+    ],
+    "box": [
+      [
+        "3/8",
+        "4339/10000"
+      ],
+      [
+        "411/10000",
+        "2/47"
+      ],
+      [
+        "411/10000",
+        "151/1000"
+      ]
+    ],
+    "constraints": [
+      {
+        "constant": "0",
+        "slopes": [
+          "0",
+          "-1",
+          "1"
+        ]
+      }
+    ],
+    "strict": [
+      {
+        "constant": "-3/8",
+        "slopes": [
+          "1",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "constant": "4339/10000",
+        "slopes": [
+          "-1",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "constant": "-411/10000",
+        "slopes": [
+          "0",
+          "1",
+          "0"
+        ]
+      }
+    ]
+  },
+  "certificate": {
+    "kind": "b08-audited-central-density-regional-ceiling",
+    "audit": "cycles/b08/audit.md",
+    "audit_sha256": "7ae4a35f0b39c1c8d431b545616a797409547c57e6b39cdd20ff61396510b990",
+    "arithmetic": "cycles/b08/audit_certificate.py",
+    "external": [
+      "Balogh–Clemen–Lidický, Max Cuts in Triangle-free Graphs, arXiv:2103.14179v1, Theorem 1.2(a)"
+    ],
+    "campaign_target": "489/20000",
+    "discovery_target": "48899/2000000",
+    "normalization": "physical mass 1/2; unordered edges once; oriented density rho=2P",
+    "density_complement": "P > 151/1000 at beta < 489/20000 in the same B07 core",
+    "global_coverage": 0
+  },
+  "campaign_ref": "journal:campaign:b08-core-same-cut-density-tail:1:open:preflight",
+  "obligation_key": "e5ff8a769f1b33f23b7cc4fcfdd5f0aadb7c24a3819628bf37aa05297148ea81"
+}

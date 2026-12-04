@@ -43,14 +43,14 @@
       "original_scientific_source": false
     },
     "README.es.md": {
-      "sha256": "942ace065392b63d85d63fb4ad1cb9b7d6da3649ee545b72db86cada8dfe1282",
-      "bytes": 10103,
+      "sha256": "fcf66b5e48190b68ed26ac5cc50acd053f3ed7dab499ecbb3d1deb909433dbf7",
+      "bytes": 11131,
       "distribution": "git",
       "original_scientific_source": false
     },
     "README.md": {
-      "sha256": "d0acc53ef049bc5e57bb8fdd25a9965945c7fbcd1388c69cb629aa093825da5e",
-      "bytes": 10834,
+      "sha256": "45292e5bd1cb14141bfeecd6afd2af80230d8f57fdc4cfbd3e78a00c3fe15ae7",
+      "bytes": 10145,
       "distribution": "git",
       "original_scientific_source": false
     },
@@ -109415,10 +109415,17 @@
       "bytes": 51,
       "distribution": "git",
       "original_scientific_source": false
+    },
+    "docs/images/research-banner.svg": {
+      "sha256": "31174fec543ede8e5cc778d902d68c9100ac9e9f5828db8bb4a4449875321391",
+      "bytes": 1573,
+      "distribution": "git",
+      "original_scientific_source": false
     }
   },
   "exclusions": {
     "files": 1450,
     "detail": "Local per-file inventory retained by author; private historical sources, unrelated reports and workstation discovery omitted."
-  }
+  },
+  "documentation_revision": "Bilingual README refresh; scientific release v1.0.0 unchanged."
 }

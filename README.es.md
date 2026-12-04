@@ -1,71 +1,113 @@
-# Mitades dispersas en grafos libres de triángulos: cotas certificadas y pruebas formales
+<p align="center">
+  <img src="docs/images/research-banner.svg" alt="Problema 128 de Erdős — Mitades dispersas en grafos libres de triángulos. Javier Núñez Gallego-Albertos." width="100%">
+</p>
 
-**Javier Núñez Gallego-Albertos** · Entrega científica **v1.0.0**, 4 de diciembre de 2026  
-[English](README.md) · [Reproducción](REPRODUCING.md) · [Alcance de la verificación](VERIFICATION.md)
+<p align="center">
+  <a href="README.md">English</a> ·
+  <a href="main_paper/es/main_es.pdf">Artículo principal</a> ·
+  <a href="#los-cuatro-artículos">Todos los artículos</a> ·
+  <a href="REPRODUCING.md">Reproducción</a> ·
+  <a href="https://github.com/Jotanune/erdos-128-formalization/releases/tag/v1.0.0">Versión v1.0.0</a>
+</p>
 
-Este repositorio reúne cuatro artículos, sus demostraciones en Lean 4 y los certificados racionales exactos relativos al problema 128 de Erdős. El resultado principal es la cota ponderada universal
+# Problema 128 de Erdős: cotas certificadas y pruebas formales
 
-$$\boxed{\displaystyle \beta(G,w)<\frac{49}{2000}-2^{-7000000}.}$$
+**Javier Núñez Gallego-Albertos**  
+Cuatro artículos en español e inglés, acompañados de formalizaciones en Lean 4, certificados racionales exactos y archivos de verificación reproducible. Entrega científica: **4 de diciembre de 2026**.
 
-La prueba parte de los teoremas publicados de corte máximo de Balogh, Clemen y Lidický, expresados como entradas matemáticas externas. La deducción posterior y la instancia numérica íntegra del certificado de subdivisión racional están formalizadas. **La conjetura $\beta\le1/50$ sigue abierta.** Se trata de una entrega científica del autor, sin atribuirle revisión por pares ni validación de investigadores externos. Por indicación del autor, el repositorio se mantiene privado de momento.
+El resultado principal es la cota ponderada universal
 
-## El problema y las convenciones
+$$
+\boxed{\displaystyle \beta(G,w)<\frac{49}{2000}-2^{-7000000}.}
+$$
 
-El problema pregunta si todo grafo finito simple sin triángulos, de orden $n$, contiene $\lfloor n/2\rfloor$ vértices que inducen a lo sumo $n^2/50$ aristas. Para pesos $w_v\ge0$ de suma uno, una mitad física es una ocupación $0\le f_v\le w_v$ de masa $1/2$. Escribimos
+La demostración parte de los **teoremas publicados de corte máximo de Balogh, Clemen y Lidický**, formulados como entradas externas explícitas. La deducción matemática posterior y la instancia completa del certificado de **99.075 hojas** están enlazadas en Lean.
 
-$$E(f)=\sum_{\{u,v\}\in E(G)}f_uf_v,\qquad\beta(G,w)=\min_fE(f),\qquad\rho=2E(w).$$
+**La conjetura $\beta\le1/50$ sigue abierta.** Tampoco está cerrado el objetivo universal más fuerte $489/20000$.
 
-Cada arista no orientada se cuenta una sola vez. Los vértices de peso cero se pueden suprimir. Los artículos explican los pasos de desdoblamiento, continuidad y redondeo que relacionan esta formulación con las mitades discretas. El pentágono y el grafo de Petersen, con pesos uniformes, muestran la agudeza del valor conjetural $1/50$.
+## El problema
+
+El [problema 128 de Erdős](https://www.erdosproblems.com/128) pregunta si todo grafo finito simple sin triángulos, de orden $n$, contiene $\lfloor n/2\rfloor$ vértices que inducen a lo sumo $n^2/50$ aristas.
+
+Para pesos normalizados $w_v\ge0$, $\sum_vw_v=1$, una **mitad física** es una ocupación $0\le f_v\le w_v$ con $\sum_vf_v=1/2$. Escribimos
+
+$$
+E(f)=\sum_{\{u,v\}\in E(G)}f_uf_v,
+\qquad \beta(G,w)=\min_f E(f),
+\qquad \rho=2E(w).
+$$
+
+Cada arista no orientada se cuenta una sola vez. Los artículos justifican el paso entre esta formulación y los subconjuntos de vértices mediante desdoblamiento, continuidad y redondeo. El pentágono y el grafo de Petersen, con pesos uniformes, alcanzan el valor conjetural $1/50$.
 
 ## Los cuatro artículos
 
-| Artículo | PDF español | PDF inglés | Páginas EN / ES |
-|---|---|---|---:|
-| Cotas certificadas, métodos espectrales por conjuntos de nivel y barreras algorítmicas para subgrafos medios dispersos | [Español](main_paper/es/main_es.pdf) | [English](main_paper/en/main_en.pdf) | 40 / 42 |
-| Bisección espectral exacta y mitades dispersas en grafos de Cayley centrales | [Español](companions/companion_01_cayley/es/cayley_es.pdf) | [English](companions/companion_01_cayley/en/cayley_en.pdf) | 10 / 10 |
-| Rigidez y estabilidad extremales para mitades dispersas en grafones libres de triángulos | [Español](companions/companion_02_rigidity/es/rigidity_es.pdf) | [English](companions/companion_02_rigidity/en/rigidity_en.pdf) | 25 / 26 |
-| Inercia espectral, balance lineal y restricciones estructurales sobre contraejemplos mínimos | [Español](companions/companion_03_inertia_structure/es/inertia_es.pdf) | [English](companions/companion_03_inertia_structure/en/inertia_en.pdf) | 15 / 16 |
+| Artículo | Contenido | Español | English |
+|---|---|---|---|
+| **Cotas certificadas, métodos espectrales por conjuntos de nivel y barreras algorítmicas** | Cota universal, descomposición racional, redondeo físico, SDP y contraejemplos a políticas | [PDF · 42 págs.](main_paper/es/main_es.pdf) · [LaTeX](main_paper/es/main_es.tex) | [PDF · 40 págs.](main_paper/en/main_en.pdf) · [LaTeX](main_paper/en/main_en.tex) |
+| **Bisección espectral exacta y mitades dispersas en grafos de Cayley centrales** | Fórmulas espectrales exactas, vectores propios de signos y racionalidad | [PDF · 10 págs.](companions/companion_01_cayley/es/cayley_es.pdf) · [LaTeX](companions/companion_01_cayley/es/cayley_es.tex) | [PDF · 10 págs.](companions/companion_01_cayley/en/cayley_en.pdf) · [LaTeX](companions/companion_01_cayley/en/cayley_en.tex) |
+| **Rigidez y estabilidad extremales para mitades dispersas en grafones libres de triángulos** | Clasificación medible de igualdad, cocientes por defectos y estabilidad | [PDF · 26 págs.](companions/companion_02_rigidity/es/rigidity_es.pdf) · [LaTeX](companions/companion_02_rigidity/es/rigidity_es.tex) | [PDF · 25 págs.](companions/companion_02_rigidity/en/rigidity_en.pdf) · [LaTeX](companions/companion_02_rigidity/en/rigidity_en.tex) |
+| **Inercia espectral, balance lineal y restricciones estructurales sobre contraejemplos mínimos** | Inercia, balance, soportes pequeños, separadores y pegado de modelos | [PDF · 16 págs.](companions/companion_03_inertia_structure/es/inertia_es.pdf) · [LaTeX](companions/companion_03_inertia_structure/es/inertia_es.tex) | [PDF · 15 págs.](companions/companion_03_inertia_structure/en/inertia_en.pdf) · [LaTeX](companions/companion_03_inertia_structure/en/inertia_en.tex) |
 
-Los fuentes LaTeX están junto a cada PDF. Cada directorio inglés contiene además su paquete `arxiv_*_en_source.tar.gz`, comprobado desde una extracción limpia, con bibliografía compilada y los anexos realmente citados. Estos ocho PDF y cuatro paquetes conservan exactamente los bytes de la cápsula final.
+Cada directorio inglés contiene un **paquete de fuentes para arXiv**, comprobado desde una extracción limpia, con bibliografía compilada y los anexos citados. Los ocho PDF y los cuatro paquetes conservan los bytes de la entrega científica congelada.
 
-## Qué queda demostrado
+## Resultados y alcance
 
-La cota universal utiliza **99.075 hojas racionales**: **189** en una raíz y **98.886** en la otra. Se verifican la instancia completa, las subdivisiones, sus fronteras cerradas y el umbral desplazado exacto. El volumen cuatridimensional original es $19/58750$; compilar un lector general, por sí solo, no acreditaría esta cobertura.
+| Resultado | Ámbito y evidencia |
+|---|---|
+| **Cota universal con margen explícito** | Entradas publicadas sobre cortes; **99.075 hojas exactas**, repartidas en 189 + 98.886, con fronteras cerradas de las subdivisiones y umbral desplazado |
+| **Avance hacia $489/20000$** | Frontera **123 → 57 → 44 → 19 → 16**; **17 duales coloreados**, 76.196 multiplicadores lineales positivos, bloques de Gram y proyecciones enlazados con las ramas originales; **867** hojas de entrada excluidas |
+| **Transferencia espectral** | $q_{\mathrm{SDP}}\le15/188$ a partir del teorema publicado sobre el laplaciano sin signo; $q_{\mathrm{SDP}}\le7/100$ bajo la hipótesis más fuerte del preprint citado, agudo en Higman–Sims uniforme |
+| **Construcción de mitades físicas** | Ventanas de densidad mediante cortes, reparación del recorte impar, recombinación por niveles y redondeo aditivo, cada uno con sus hipótesis |
+| **Teoremas estructurales** | Fórmulas exactas en Cayley, rigidez y estabilidad medibles, restricciones de inercia y balance y pegado de modelos; las entradas externas de clasificación, catálogo y compacidad permanecen explícitas |
+| **Barreras algorítmicas** | Contraejemplos exactos a políticas espectrales y martingalas determinadas; refutan esas políticas, no la conjetura de Erdős |
 
-Para el objetivo más fuerte $489/20000$, la frontera pasa de **123 a 57, 44, 19 y finalmente 16** orígenes. Los **17 certificados duales coloreados** enlazan **76.196 multiplicadores lineales positivos**, sus bloques de Gram, proyecciones y techos racionales con las ramas originales, y excluyen **867 hojas**. Al corte acordado permanecen **16 orígenes y 3.208 hojas abiertos**. Este avance regional no demuestra la cota universal $489/20000$.
+El artículo principal recoge las dos cotas regionales por cortes con sus hipótesis completas de grado, conectividad y cortes mínimos. Para el objetivo más fuerte permanecen **16 orígenes y 3.208 hojas abiertos** al corte de investigación acordado.
 
-El artículo principal recoge también las dos cotas regionales por cortes con sus hipótesis completas: topes de grado, conectividad y cuantificadores sobre cortes mínimos cuando corresponden. La transferencia espectral obtiene $q_{\rm SDP}\le15/188$ a partir del teorema publicado sobre el laplaciano sin signo; el techo $7/100$, agudo en Higman–Sims uniforme, usa una hipótesis más fuerte procedente del preprint citado. Las ventanas de densidad, la reparación del recorte impar, la recombinación por niveles y el redondeo aditivo mantienen sus propios supuestos. Los contraejemplos a políticas espectrales son fallos certificados de esas políticas, no de la conjetura de Erdős.
+Los controles finitos mantienen su propio alcance: los **42/42** controles seleccionados de la ventana crítica tienen presupuestos de mitades físicas menores que $3/125$, y **31** presupuestos no superan $1/50$. El banco de 70 controles contiene **62 óptimos exactos y 8 intervalos racionales**. El censo esférico tiene **1.945 entradas y 1.944 grafos ponderados etiquetados distintos**, con máximo $7/100$; dos entradas de Petersen coinciden tras normalizar los pesos. Los diagnósticos SDP sin colores de orden ocho se presentan como **evidencia numérica**.
 
-Los **42** controles seleccionados de la ventana crítica tienen presupuestos de mitades físicas menores que $3/125$; **31** de esos presupuestos no superan $1/50$. En el banco de 70 controles hay **62 óptimos exactos y 8 intervalos racionales**. El censo esférico tiene **1.945 entradas y 1.944 grafos ponderados etiquetados distintos**: dos entradas de Petersen coinciden al normalizar los pesos. Su máximo es $7/100$. Estos censos finitos no cubren todos los grafos.
+## Verificación formal
 
-El compañero de Cayley estudia fórmulas espectrales exactas bajo sus hipótesis de representación. El de rigidez demuestra la clasificación medible de igualdad y las transferencias de estabilidad con entradas externas explícitas. El de inercia establece restricciones estructurales y resultados de pegado, indicando los catálogos finitos y separadores que emplea. Los cálculos SDP sin colores de orden ocho se presentan como diagnóstico numérico, sin elevarlos a teoremas universales certificados racionalmente.
+| Componente | Inventario de la entrega |
+|---|---|
+| Lean | **4.21.0** |
+| Mathlib | Commit <code>308445d7985027f538e281e18df29ca16ede2ba3</code> |
+| Módulos de investigación | **2.537**: 2.443 nuevos + 94 históricos |
+| Declaraciones nuevas comprobadas | **7.329**, incluidas definiciones, lemas auxiliares, datos y comprobaciones de certificados |
+| Registro de axiomas | Salida literal de <code>#print axioms</code> y recibos de compilación por módulo |
 
-## Lean y reproducción
+**7.329 declaraciones no equivalen a 7.329 teoremas originales independientes.**
 
-Se incluyen **2.537 módulos de investigación**, de los cuales **2.443 son nuevos y 94 históricos**, con **Lean 4.21.0** y Mathlib en el commit **`308445d7985027f538e281e18df29ca16ede2ba3`**. Las **7.329 declaraciones nuevas comprobadas** incluyen definiciones, lemas auxiliares, datos y comprobaciones de certificados: **no equivalen a 7.329 teoremas originales independientes**.
+Los recibos distinguen los fundamentos estándar —<code>propext</code>, <code>Quot.sound</code>, <code>Classical.choice</code>— de la evaluación compilada mediante <code>Lean.ofReduceBool</code>. Esta última aparece directa o transitivamente en **1.068 declaraciones nuevas** y en **19 módulos históricos**. Las entradas matemáticas externas figuran como hipótesis tipadas de los resultados pertinentes. La biblioteca no utiliza <code>sorry</code>, <code>admit</code> ni declaraciones de axiomas propios.
 
-Los recibos conservan la salida literal de `#print axioms`. Se distinguen los fundamentos estándar (`propext`, `Quot.sound`, `Classical.choice`) de la evaluación compilada `Lean.ofReduceBool`, también cuando la dependencia se hereda: aparece en **1.068 declaraciones nuevas** y en **19 de los 94 módulos históricos**. Los teoremas publicados, las afirmaciones de preprints, la compacidad de grafones y los resultados finitos externos pertinentes figuran como hipótesis tipadas. No se ocultan obligaciones mediante axiomas propios o pruebas sin terminar.
+El [alcance y la base de confianza](VERIFICATION.md), el [manifiesto formal](audit/lean_suite_manifest.json), los [fuentes nuevos](proofs/suite/) y los [históricos](proofs/historical/) permiten examinar esa distinción. La comprobación de archivos autentica la evidencia archivada; la elaboración de las pruebas se ejecuta por separado.
 
-La comprobación inicial de integridad es:
+## Reproducir la entrega
 
-```sh
+Con acceso al repositorio, GitHub CLI y Python 3.11 o posterior:
+
+~~~sh
+gh repo clone Jotanune/erdos-128-formalization
+cd erdos-128-formalization
+git checkout v1.0.0
 python3 tools/verify_publication.py
-```
+~~~
 
-[REPRODUCING.md](REPRODUCING.md) detalla cómo descargar el soporte fijado y reconstruir las pruebas a un hilo y con 60 segundos por módulo. Los objetos de referencia sirven para comparar los resultados; no sustituyen la recompilación de los fuentes. Hay órdenes separadas para repetir los auditores racionales regionales y los ocho documentos. Los límites de la comprobación de inventario se explican en [VERIFICATION.md](VERIFICATION.md).
+Para la reconstrucción completa, descarga el soporte fijado y sigue [REPRODUCING.md](REPRODUCING.md). Allí se separan las órdenes de **elaboración nueva de las pruebas Lean**, **repetición racional de los certificados regionales** y **reconstrucción de los ocho artículos y los cuatro paquetes arXiv**. Lean trabaja con un módulo y un hilo cada vez; los objetos publicados sirven de referencia para comparar, no de entradas de prueba.
 
-La cápsula original de **2.379.536.456 bytes** se conserva intacta en el PC, con SHA-256 **`ccfe843e4683fb265c745950a84e3d5ba70925451b00a38fd8b2218a8089d088`**. Supera los 2 GiB por archivo admitidos en una release de GitHub e incluye documentación histórica privada. No se ha subido íntegra. [DISTRIBUTION.md](DISTRIBUTION.md) describe la selección científica, el soporte necesario, las exclusiones y la preparación del depósito posterior en Zenodo.
+La [release](https://github.com/Jotanune/erdos-128-formalization/releases/tag/v1.0.0) incluye los cuatro PDF ingleses, los cuatro paquetes arXiv, el bosque universal, los 17 duales, los manifiestos, las sumas de comprobación y el soporte. [PUBLICATION_MANIFEST.json](PUBLICATION_MANIFEST.json) registra rutas y hashes SHA-256. La cápsula científica original se conserva intacta fuera de GitHub; [DISTRIBUTION.md](DISTRIBUTION.md) recoge su hash, la selección distribuida y el plan de depósito en Zenodo.
 
-## Antecedentes y anuncios recientes
+La documentación de <code>main</code> puede mejorar; **la etiqueta v1.0.0 y sus archivos científicos permanecen congelados**.
 
-La bibliografía distingue las cotas publicadas de Krivelevich, $1/36$, y [Razborov](https://doi.org/10.1070/SM9615), $27/1024$, del teorema de cortes de [Balogh–Clemen–Lidický](https://doi.org/10.1007/978-3-030-83823-2_82) y el resultado espectral publicado de [Balogh–Clemen–Lidický–Norin–Volec](https://doi.org/10.1137/22M150767X). La mejora espectral de [Cai–Chen–Zhang](https://arxiv.org/abs/2610.14503v1) se identifica como entrada de un preprint.
+## Bibliografía y preguntas abiertas
 
-El [depósito de Sonny](https://gocheckyourself.org/reports/gcy-erdos128-0253-v1/), con manuscrito fechado el 27 de noviembre de 2026 y DOI [10.5281/zenodo.24632351](https://doi.org/10.5281/zenodo.24632351), anuncia $253/10000$ mediante contracciones racionales en Python, un núcleo finito y algebraico en Lean y pasos escritos sin revisión por pares. [Lluis Eriksson](https://airr.science/papers/ARR-2026-23V2TB4BYA9GZBG2/versions/v1/) anuncia el 3 de diciembre de 2026 las cotas $259/10000$ en orden siete y $251/10000$ en orden ocho; su [release](https://github.com/lluiseriksson/erdos-128-sparse-halves/releases/tag/v1.0.2) aporta puentes analíticos en Lean y verificación racional separada. Hemos contrastado el alcance declarado en esas fuentes, sin repetir íntegramente sus certificados ni atribuirles validación especializada externa. Nuestra deducción no depende de esos anuncios. [Consulta bibliográfica del 4 de diciembre](RELATED_WORK.md).
+Se distinguen los antecedentes publicados —$1/36$ de Krivelevich y [$27/1024$ de Razborov](https://doi.org/10.1070/SM9615)— de los teoremas publicados de [cortes](https://doi.org/10.1007/978-3-030-83823-2_82) y [espectro](https://doi.org/10.1137/22M150767X) empleados aquí. La entrada espectral más fuerte de [Cai–Chen–Zhang](https://arxiv.org/abs/2610.14503v1) se identifica como resultado de un preprint.
 
-## Autoría, herramientas y derechos
+El [depósito de Sonny de noviembre de 2026](https://gocheckyourself.org/reports/gcy-erdos128-0253-v1/) anuncia $253/10000$; el [manuscrito de Lluis Eriksson del 3 de diciembre de 2026](https://airr.science/papers/ARR-2026-23V2TB4BYA9GZBG2/versions/v1/) anuncia $259/10000$ en orden siete y $251/10000$ en orden ocho. [RELATED_WORK.md](RELATED_WORK.md) recoge el alcance declarado de sus pruebas y verificadores y su estado de revisión. No hemos repetido íntegramente sus certificados, y nuestros resultados no dependen de ellos.
 
-Las búsquedas de certificados, los ensayos adversariales, el código verificador, la formalización y la redacción contaron con herramientas computacionales y asistencia de IA. Esa asistencia no constituye validación científica independiente. El autor único, como en los ocho artículos, es **Javier Núñez Gallego-Albertos**.
+Las principales metas abiertas son la **conjetura exacta de $1/50$**, las **regiones restantes de $489/20000$** y los mecanismos de redondeo físico con garantías universales de balance suficientes. Los fallos certificados de las políticas estudiadas delimitan esos métodos; no resuelven la conjetura.
 
-[CITATION.cff](CITATION.cff) recoge los datos de cita. No se ha asignado una licencia a la obra original del autor. Las dependencias conservan sus licencias en [runtime/licenses](runtime/licenses) y su atribución en [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). La fecha del repositorio acredita la disponibilidad de sus archivos, no determina por sí sola la originalidad o validez matemática.
+## Autoría, transparencia y cita
 
-Siguen abiertos el umbral conjetural $1/50$, el cierre completo de $489/20000$ y la obtención de mecanismos físicos de redondeo con garantías universales suficientes. Las barreras y vías descartadas se conservan con ese alcance preciso.
+El autor científico único es **Javier Núñez Gallego-Albertos**. Las búsquedas de certificados, los ensayos adversariales, el código verificador, la formalización y la redacción contaron con herramientas computacionales y asistencia de IA. Esta entrega procede del autor; ni la verificación automática ni la asistencia de IA constituyen revisión por pares o validación especializada independiente.
+
+[CITATION.cff](CITATION.cff) proporciona los datos de cita de la entrega; las bibliografías de los artículos atribuyen los resultados previos. No se ha asignado una licencia a la obra original del autor. Las dependencias conservan sus [licencias](runtime/licenses/) y [avisos](THIRD_PARTY_NOTICES.md).

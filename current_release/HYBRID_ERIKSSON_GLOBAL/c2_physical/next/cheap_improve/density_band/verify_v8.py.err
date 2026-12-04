@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_physical\next\cheap_improve\density_band\verify_v8.py", line 26, in <module>
+    run(*(Q(s) for s in job.split(",")))
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_physical\next\cheap_improve\density_band\verify_v8.py", line 14, in run
+    sign=sign_first(T,I,l,h,il)
+         ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_physical\next\cheap_improve\density_band\sign_budget_v8.py", line 65, in sign_first
+    if n==30:raise ValueError(("negative sigma unresolved",a1,b1,l,u))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: ('negative sigma unresolved', Fraction(56328191, 147456000), Fraction(191, 500), Fraction(128014258414639, 1267132170240000), Fraction(682743001765337, 6758038241280000))

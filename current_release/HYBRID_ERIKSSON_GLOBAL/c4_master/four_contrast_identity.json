@@ -1,0 +1,61 @@
+{
+  "contrast": [
+    0,
+    14,
+    7,
+    28,
+    21,
+    11,
+    4
+  ],
+  "induced_values": {
+    "one": 0,
+    "two_disjoint_edges": 14,
+    "four_cycle": 7,
+    "edge": 28,
+    "three_edge_path": 21,
+    "two_edge_path": 11,
+    "claw": 4
+  },
+  "mobius": {
+    "one": 0,
+    "edge": 28,
+    "two_edge_path": -45,
+    "two_disjoint_edges": -42,
+    "claw": 55,
+    "three_edge_path": 69,
+    "four_cycle": -117
+  },
+  "labelled_multiplicity": {
+    "one": 1,
+    "edge": 6,
+    "two_edge_path": 12,
+    "two_disjoint_edges": 3,
+    "claw": 4,
+    "three_edge_path": 12,
+    "four_cycle": 3
+  },
+  "homomorphism_coefficients": {
+    "one": 0,
+    "edge": 168,
+    "two_edge_path": -540,
+    "two_disjoint_edges": -126,
+    "claw": 220,
+    "three_edge_path": 828,
+    "four_cycle": -351
+  },
+  "physical_exact": [
+    [
+      5,
+      "24594/2401"
+    ],
+    [
+      7,
+      "11201/1000"
+    ],
+    [
+      9,
+      "345442/28561"
+    ]
+  ]
+}

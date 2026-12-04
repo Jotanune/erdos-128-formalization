@@ -1,3 +1,11 @@
+# Verification scopes in v1.1.0
+
+The strongest current written computer-assisted assertion is β < 477/20000. Its exact coverage/table checker passes for 32 intervals, 33 programs and 13,530 prices. All 189 frozen files are SHA-bound. This gate is **not** an end-to-end Lean theorem and does not regenerate every physical coefficient. The 33 compiled sign modules have archived `[propext, Quot.sound]` output, authenticated source hashes and object hashes. Full graph-to-row semantics remain unfinished. A new compilation attempt met the per-module timeout and is not reported as PASS.
+
+The earlier formal forest and 17-dual assembly retain their original complete acceptance gates. Their independently rebuilt compilation receipts and scientific manifest are unchanged. The retained forest/dual counts and historical frontier refer to that earlier scope. `tools/verify_publication.py` continues to authenticate exactly that formal population, while also checking the distribution's file hashes. It is not a new Lean elaboration.
+
+See [the new receipts](current_release/audit/current-bound-check.json), [archived sign evidence](current_release/audit/lean-archive-check.json) and [scientific status](current_release/CURRENT_RESULTS.md). The following detailed formal inventory belongs to v1.0.0.
+
 # Verification scope and trust base
 
 The scientific contribution is the combination of mathematical arguments, their exact finite certificate instances, and the connection between physical graph quantities and those certificates. Successful compilation of a generic checker alone is insufficient. The released Lean instances verify the complete forest and all 17 coloured dual assemblies.

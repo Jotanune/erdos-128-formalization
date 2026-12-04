@@ -1,0 +1,17 @@
+pilot1 any {'bound': Fraction(21341, 6250000000000), 'worst': 1294, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(2499561, 100000000000000000000), 'seconds': 0.23399999999674037}
+joint pilot1 {'it': 24, 'upper': np.float64(5.662129607933545e-09), 'six': 614, 'eight': 88, 'least': -0.016429521854563676} 18.71899999998277
+leaf7_0 any {'bound': Fraction(206534661, 50000000000000), 'worst': 0, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(142301041, 6400000000000000), 'seconds': 0.375}
+leaf7_0 any {'bound': Fraction(564898553, 25000000000000), 'worst': 5501, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(734975292249, 25000000000000000000), 'seconds': 0.35899999999674037}
+joint leaf7_0 {'it': 24, 'upper': np.float64(1.486180640059619e-09), 'six': 615, 'eight': 88, 'least': -0.027359488891232464} 22.70299999997951
+leaf82_0 any {'bound': Fraction(575768029, 100000000000000), 'worst': 0, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(42895794769, 1562500000000000000), 'seconds': 0.35999999998603016}
+leaf82_0 any {'bound': Fraction(7250633193, 5000000000000), 'worst': 1294, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(73917103129, 6250000000000000000), 'seconds': 0.3600000000442378}
+joint leaf82_0 {'it': 24, 'upper': np.float64(7.384160782719348e-10), 'six': 615, 'eight': 88, 'least': -0.006892660754559313} 27.35999999998603
+43 any {'bound': Fraction(9723067, 1250000000000), 'worst': 1294, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(161569521, 25000000000000000000), 'seconds': 0.35899999999674037}
+43 any {'bound': Fraction(2194227, 100000000000000), 'worst': 1294, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(40589641, 100000000000000000000), 'seconds': 0.3279999999795109}
+joint 43 {'it': 24, 'upper': np.float64(2.463856552405898e-10), 'six': 615, 'eight': 88, 'least': -0.010426687228945151} 81.06300000002375
+82 any {'bound': Fraction(349152098761, 3125000000000), 'worst': 1294, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(42895794769, 1562500000000000000), 'seconds': 0.40600000001722947}
+82 any {'bound': Fraction(95636216393, 1000000000000), 'worst': 1294, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(73917103129, 6250000000000000000), 'seconds': 0.4220000000204891}
+joint 82 {'it': 24, 'upper': np.float64(3.3313928571390526e-08), 'six': 615, 'eight': 88, 'least': -0.013463651186726914} 41.93800000002375
+7 any {'bound': Fraction(31962839688981, 50000000000000), 'worst': 0, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(142301041, 6400000000000000), 'seconds': 0.35899999999674037}
+7 any {'bound': Fraction(51085169738119, 100000000000000), 'worst': 1294, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(734975292249, 25000000000000000000), 'seconds': 0.35899999999674037}
+joint 7 {'it': 24, 'upper': np.float64(8.647619610755906e-05), 'six': 615, 'eight': 88, 'least': -0.007785741310136909} 21.67200000002049

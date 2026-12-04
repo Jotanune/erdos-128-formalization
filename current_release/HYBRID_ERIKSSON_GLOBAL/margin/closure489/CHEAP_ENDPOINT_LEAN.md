@@ -1,0 +1,14 @@
+# El corte barato en Lean 4.21.0
+
+El teorema `SparseHalfSuite.Cuts.cheap_cut_below` toma un grafo finito simple sin triángulos, pesos reales no negativos de suma uno y un corte de coste interno a lo sumo (1/25). Demuestra que alguna mitad ponderada tiene energía estrictamente inferior a (23999999/1000000000), en la convención que cuenta cada arista una vez. Los pesos pueden ser nulos y el corte suministrado puede tener cualquier orientación. La prueba elige un corte de coste mínimo entre todos los subconjuntos, orienta su orilla menor y utiliza la minimalidad únicamente al comparar el segundo corte físico. [Enunciado y demostración](CheapEndpoint.lean)
+
+El registro de dependencias del kernel contiene `propext`, `Classical.choice` y `Quot.sound`. La demostración del caso barato importa la completación discreta demostrada por la suite. No requiere BCL, una extensión de momentos, una premisa SDP ni la condición de maximizador. El corolario `printed_cheap_necessary` sí recibe como entrada la formulación explícita de BCL 1.2(b,c). Dice que un grafo con β al menos ese umbral tiene coste de corte estrictamente mayor que (1/25) en **cada** corte y densidad ordenada estrictamente entre (2486/10000) y (3197/10000). La región central de coste alto necesita un argumento adicional para deducir una cota universal. [Corolario](CheapPrintedBridge.lean) · [Hipótesis impresa y transferencia](PrintedBCL.lean)
+
+| Paso físico | Comprobación |
+|---|---|
+| Estabilidad escalar y de las compras en un sitio de la orilla mayor | [Momento físico](CheapPhysicalMoment.lean), [geometría](RootGeometry.lean), [concentración](RootConcentration.lean), [compra promediada](RootPurchase.lean), [ensamblaje a partir del grafo](PhysicalCheapSites.lean) |
+| Déficit de cobertura, sesgo de las trazas, aristas y recorridos de longitud dos | [Déficit físico](RootBias.lean), [traza](RootTrace.lean), [identidad con la adyacencia](RootAdjacencyTrace.lean) |
+| Dos raíces reales independientes generan un segundo corte de todos los vértices | [Precio cruzado](RootCross.lean), [precios internos](RootInteriors.lean), [identidad con el coste de un corte físico](RootCutIdentity.lean) |
+| Contradicción estricta con el mínimo inicial | [Extremos racionales](CheapArithmetic.lean), [teorema](CheapEndpoint.lean) |
+
+El script de reproducción crea un directorio nuevo sin objetos locales preexistentes y recompila individualmente 19 módulos con un solo hilo, advertencias tratadas como errores y un máximo de 57 segundos por módulo. Comprueba los SHA-256 de la entrega escrita anterior, las hipótesis del kernel y los registros finales. El recibo incluye el fuente, el objeto y el registro de cada módulo. [Reproducción](replay_cheap_lean.py) · [Recibo](cheap_endpoint_lean_receipt.json) · [Demostración matemática original y 65 controles](CHEAP_CUT_STABILITY.md)

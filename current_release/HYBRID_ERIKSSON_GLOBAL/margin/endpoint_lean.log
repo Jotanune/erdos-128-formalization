@@ -1,0 +1,5 @@
+'SparseHalfSuite.Cuts.Archive.Historical.Hybrid.universal_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'SparseHalfSuite.Cuts.Archive.Historical.Hybrid.strict_gain' depends on axioms: [propext, Classical.choice, Quot.sound]

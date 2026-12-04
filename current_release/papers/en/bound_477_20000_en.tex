@@ -1,0 +1,128 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,longtable,booktabs,array}
+\usepackage[margin=27mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\author{Javier N\'u\~nez Gallego-Albertos}
+% \address{Author's institution}
+% \email{Author's email}
+% Personal independent-verification declaration is reserved for the author to complete.
+\date{4 December 2026}
+
+\title{An Exact Rational Certificate for Sparse Halves below $477/20000$}
+\begin{document}
+
+\begin{abstract}
+We record the computer-assisted bound $\beta(G,w)<477/20000=0.02385$ for finite simple triangle-free graphs with arbitrary nonnegative real weights of total mass one. The proof uses a closed cover of the relevant density interval by 32 rational intervals. There are 33 positive combinations of physical inequalities, including two complementary cases in one interval, and 13,530 strictly negative rational prices on the 410 triangle-free types of order eight. The accompanying archive contains the written physical derivations, exact certificates, independent counting receipts and sources. The distinction between these checks and formal verification is essential: 33 concrete sign instances have been checked in Lean 4.21.0, whereas the complete Lean connection from a weighted graph to every physical row is not finished. The earlier, fully assembled formal bound remains separately archived. Neither result resolves the conjectural value $1/50$, and no external peer review is claimed.
+\end{abstract}
+\maketitle
+\section{Statement and scope}
+For a finite simple graph $G=(V,E)$ and $w_v\ge0$ with $\sum_vw_v=1$, put
+\begin{equation}\label{def}
+ E(f)=\sum_{\{u,v\}\in E}f_uf_v,\qquad
+ \rho=2E(w),\qquad
+ \beta(G,w)=\min_{0\le f\le w,\ \sum_vf_v=1/2}E(f).
+\end{equation}
+Every edge is counted once. Zero weights may be discarded. For a cut $X\sqcup Y=V$, its interior cost is $E(w|_X)+E(w|_Y)$.
+\begin{theorem}\label{main}
+For every finite simple triangle-free graph and every such real weight vector,
+\[\beta(G,w)<\frac{477}{20000}.\]
+\end{theorem}
+This is a computer-assisted assertion with the physical-inequality dependencies described below and in the accompanying proof dossier. It is not being presented as a completed Lean theorem. The older bound $49/2000-2^{-7000000}$, and the archived strengthened margin $49/2000-2^{-40}$, use a different formal certificate chain. They must not be used to infer formal completeness of Theorem~\ref{main}.
+
+Erd\H{o}s's proposed bound $1/50$ remains open. Published cut estimates of Balogh, Clemen and Lidick\'y~\cite{BCL} are identified explicitly in the written dependencies wherever invoked. Eriksson's public matching-intersection construction and exact permutation counter~\cite{Eriksson} are reused with attribution and their MIT notice. The new density cover and its physical extensions are distinguished from that antecedent. AI-assisted tools were used for certificate exploration, programming, proof development and exposition; the precise reach of the rational and formal verifiers is recorded without claiming specialist or peer review.
+
+\section{Reduction to a finite certificate}
+Let $b=477/20000$ and suppose, for a fixed graph and fixed weights, that $\beta\ge b$. The proportional half $f=w/2$ gives $\beta\le\rho/8$. The weighted form of Mantel's inequality gives $\rho\le1/2$. Consequently
+\begin{equation}\label{domain}
+ \frac{477}{2500}=8b\le\rho\le\frac12.
+\end{equation}
+No averaging over different weighted graphs is made in this argument.
+
+Draw eight vertices independently with distribution $w$, allowing repetitions. The adjacency graph on their eight positions is simple and triangle-free, even when vertices coincide. Its isomorphism type is one of 410 types. If $p_H$ denotes the probability of type $H$, then $p_H\ge0$ and $\sum_Hp_H=1$.
+
+For each density interval the certificate supplies a local threshold $s\le b$, a cut floor $I$, and a finite list of positive rational multipliers $\mu_r$. A physical inequality supplies an eight-position integrand $F_r$ whose expectation is nonnegative under these same premises. Averaging over the $8!$ orderings gives its price $a_{r,H}$ on type $H$. Thus
+\begin{equation}\label{contradiction}
+ 0\le\sum_r\mu_r\mathbb E F_r
+   =\sum_Hp_H L_H,\qquad
+ L_H=\sum_r\mu_r a_{r,H}.
+\end{equation}
+For every one of the 33 programs the exact price table satisfies $L_H<0$ for all 410 types. Equation~\eqref{contradiction} is impossible. Strict negativity, rather than a tolerance-based numerical optimum, is the acceptance criterion.
+
+\section{Physical inequalities and the complementary cases}
+The proof dossier supplies the hypotheses, formulas and independent counters for the active families. Ordinary rooted squares have the form
+\[\mathbb E\left[\mathbf1_A\left(\mathbb E[Z\mid\text{roots}]\right)^2\right]\ge0.
+\]
+Conditional independence of the two extension blocks realizes the square on eight positions. The same argument applies when a pointwise nonnegative purchase or cut margin multiplies the square. A purchase is a vector $0\le f\le w$ of mass $1/2$; the premise $\beta\ge s$ implies $E(f)-s\ge0$. Every cut has interior cost at least $I$ in the applicable interval. Fractional color assignments are rounded independently per physical vertex, as specified by their recipes. Statements about root positions must retain collisions and cannot silently replace sampling with replacement by injective sampling.
+
+There are 13,039 active row occurrences: 10,044 ordinary flag squares; 113 inherited purchase rows; 523 signed-cut and complementary-half rows; 373 common-antineighborhood and variance rows; 940 four-root cut and quota rows; 106 balanced or cubic purchases; 928 density and independent-quota rows; ten independence budgets; and two complementary-case rows. These counts describe row occurrences, not the 13,530 final host prices.
+
+The cut floors in the table are used on their stated density domains and at their stated thresholds. The physical dossier contains the seven floor values, algebraic cut-floor modules and density-band receipts. A floor that is proved only in one density band is not applied globally. The public table-sign checker authenticates those archived inputs but does not independently prove their analytic validity; that part belongs to the written and partly formal physical derivations.
+
+Only the interval $[5683/20000,1847/6400]$ requires two programs. Let $S$ be the event that four independent positions induce $2K_2$, a single edge with two isolated positions, or $P_4$. Put $z=\Pr(S)$ and $t=2048/4823$. For an event $B$ on four additional independent positions,
+\begin{equation}\label{split}
+ \mathbb E[(\mathbf1_S-t)\mathbf1_B]=(z-t)\Pr(B).
+\end{equation}
+In the case $z\ge t$ use $B=C_4$ and the positive multiplier $31686649379189147/10^{19}$. In the case $z\le t$ reverse the sign and use the single-edge type, with multiplier $5259897051797777/(25\cdot10^{18})$. Both cases include $z=t$. The two programs have the same density interval, floor and pivot. Their exact maximum prices are negative. This is an exhaustive split of one fixed graph, not an assumption that all distributions of eight-position types satisfy one branch.
+
+\section{Closed density cover}
+Table~\ref{cover} is generated directly from the immutable certificate manifest. Adjacent intervals share their closed endpoints. The first interval begins at $19/100<477/2500$ and the last ends at $1/2$. Each row has one program except the indicated complementary pair. All local thresholds are at most $b$; hence the assumption $\beta\ge b$ implies the local half premise. Combining this cover with \eqref{domain} and \eqref{contradiction} proves Theorem~\ref{main}, using the physical derivations in the dossier. No assertion concerning a smaller experimental threshold is part of this theorem.
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{@{}rllll@{}}
+\caption{Exact interval cover and local physical premises.}\label{cover}\\\toprule
+No. & $\rho$: interval & $s$ & $I$ & Cases\\\midrule\endfirsthead
+\toprule
+No. & $\rho$: interval & $s$ & $I$ & Cases\\\midrule\endhead
+1 & $[\frac{19}{100},\frac{1243}{5000}]$ & $\frac{19}{800}$ & $\frac{196871}{5000000}$ & 1\\[4pt]
+2 & $[\frac{1243}{5000},\frac{2131}{8000}]$ & $\frac{119}{5000}$ & $\frac{78999}{2000000}$ & 1\\[4pt]
+3 & $[\frac{2131}{8000},\frac{22021}{80000}]$ & $\frac{119}{5000}$ & $\frac{78999}{2000000}$ & 1\\[4pt]
+4 & $[\frac{22021}{80000},\frac{44753}{160000}]$ & $\frac{477}{20000}$ & $\frac{3962471}{100000000}$ & 1\\[4pt]
+5 & $[\frac{44753}{160000},\frac{7}{25}]$ & $\frac{477}{20000}$ & $\frac{3962471}{100000000}$ & 1\\[4pt]
+6 & $[\frac{7}{25},\frac{5683}{20000}]$ & $\frac{477}{20000}$ & $\frac{799}{20000}$ & 1\\[4pt]
+7 & $[\frac{5683}{20000},\frac{1847}{6400}]$ & $\frac{477}{20000}$ & $\frac{799}{20000}$ & 2\\[4pt]
+8 & $[\frac{1847}{6400},\frac{291}{1000}]$ & $\frac{477}{20000}$ & $\frac{799}{20000}$ & 1\\[4pt]
+9 & $[\frac{291}{1000},\frac{23443}{80000}]$ & $\frac{477}{20000}$ & $\frac{799}{20000}$ & 1\\[4pt]
+10 & $[\frac{23443}{80000},\frac{189}{640}]$ & $\frac{477}{20000}$ & $\frac{799}{20000}$ & 1\\[4pt]
+11 & $[\frac{189}{640},\frac{47597}{160000}]$ & $\frac{477}{20000}$ & $\frac{799}{20000}$ & 1\\[4pt]
+12 & $[\frac{47597}{160000},\frac{299}{1000}]$ & $\frac{477}{20000}$ & $\frac{799}{20000}$ & 1\\[4pt]
+13 & $[\frac{299}{1000},\frac{3}{10}]$ & $\frac{477}{20000}$ & $\frac{799}{20000}$ & 1\\[4pt]
+14 & $[\frac{3}{10},\frac{301}{1000}]$ & $\frac{477}{20000}$ & $\frac{799}{20000}$ & 1\\[4pt]
+15 & $[\frac{301}{1000},\frac{151}{500}]$ & $\frac{477}{20000}$ & $\frac{799}{20000}$ & 1\\[4pt]
+16 & $[\frac{151}{500},\frac{379}{1250}]$ & $\frac{477}{20000}$ & $\frac{1}{25}$ & 1\\[4pt]
+17 & $[\frac{379}{1250},\frac{761}{2500}]$ & $\frac{477}{20000}$ & $\frac{1}{25}$ & 1\\[4pt]
+18 & $[\frac{761}{2500},\frac{49019}{160000}]$ & $\frac{477}{20000}$ & $\frac{1997}{50000}$ & 1\\[4pt]
+19 & $[\frac{49019}{160000},\frac{617}{2000}]$ & $\frac{477}{20000}$ & $\frac{7949}{200000}$ & 1\\[4pt]
+20 & $[\frac{617}{2000},\frac{4973}{16000}]$ & $\frac{477}{20000}$ & $\frac{7949}{200000}$ & 1\\[4pt]
+21 & $[\frac{4973}{16000},\frac{313}{1000}]$ & $\frac{477}{20000}$ & $\frac{7949}{200000}$ & 1\\[4pt]
+22 & $[\frac{313}{1000},\frac{50441}{160000}]$ & $\frac{477}{20000}$ & $\frac{7949}{200000}$ & 1\\[4pt]
+23 & $[\frac{50441}{160000},\frac{3197}{10000}]$ & $\frac{477}{20000}$ & $\frac{7949}{200000}$ & 1\\[4pt]
+24 & $[\frac{3197}{10000},\frac{8}{25}]$ & $\frac{477}{20000}$ & $\frac{7949}{200000}$ & 1\\[4pt]
+25 & $[\frac{8}{25},\frac{13}{40}]$ & $\frac{477}{20000}$ & $\frac{3962471}{100000000}$ & 1\\[4pt]
+26 & $[\frac{13}{40},\frac{33}{100}]$ & $\frac{477}{20000}$ & $\frac{3962471}{100000000}$ & 1\\[4pt]
+27 & $[\frac{33}{100},\frac{67}{200}]$ & $\frac{477}{20000}$ & $\frac{3962471}{100000000}$ & 1\\[4pt]
+28 & $[\frac{67}{200},\frac{17}{50}]$ & $\frac{477}{20000}$ & $\frac{3962471}{100000000}$ & 1\\[4pt]
+29 & $[\frac{17}{50},\frac{7}{20}]$ & $\frac{477}{20000}$ & $\frac{3962471}{100000000}$ & 1\\[4pt]
+30 & $[\frac{7}{20},\frac{7197}{20000}]$ & $\frac{119}{5000}$ & $\frac{78999}{2000000}$ & 1\\[4pt]
+31 & $[\frac{7197}{20000},\frac{2}{5}]$ & $\frac{19}{800}$ & $\frac{196871}{5000000}$ & 1\\[4pt]
+32 & $[\frac{2}{5},\frac{1}{2}]$ & $\frac{19}{800}$ & $\frac{196871}{5000000}$ & 1\\[4pt]
+\bottomrule\end{longtable}\endgroup
+
+\section{Verification record and accompanying proof dossier}
+The frozen manifest has SHA-256
+\begin{center}\scriptsize\texttt{64e639a0632a0acfce947a174ab59036b72ea7b5076bd8756cd3de5a27d8feb9}.\end{center}
+It binds 189 immutable files. The archive additionally preserves the physical family derivations and the independent counting receipts. A standard-library Python checker rechecks the exact signs, multipliers, density endpoints, branch directions and correspondence of the concrete Lean tables. This is a new execution of those checks, not a reconstruction of every physical coefficient. Archived independent permutation replays are preserved with their own, narrower scopes. Reproducing the sign modules does not complete the analytic bridge.
+
+The attached dossier includes the universal argument, a family-by-family dependency table, the two-quartet derivation, catalogue exhaustivity, rooted Gram constructions, residual cut formulas, fractional-root rounding, density-floor derivations and the inherited MIT counter. It also includes unsuccessful experiments, clearly separated by their source records from the frozen accepted cover. They are not additional theorems. The earlier four bilingual articles remain available as their dated scientific release; this note updates the universal bound and the status of the former $489/20000$ frontier.
+
+The full Lean interpretation of all active physical rows and their coefficient extraction remains unfinished. Independent specialist validation is also outstanding. The conjectural $1/50$ and the remaining structural questions are not resolved by this release. Original-work redistribution terms have not been newly assigned; third-party license notices are preserved.
+
+\begin{thebibliography}{9}
+\bibitem{BCL} J. Balogh, F. C. Clemen and B. Lidick\'y, \emph{Max cuts in triangle-free graphs}, European Conference on Combinatorics, Graph Theory and Applications (2021), 509--514. \url{https://arxiv.org/abs/2103.14179}.
+\bibitem{Eriksson} L. Eriksson, \emph{Sparse Halves in Triangle-Free Graphs Below 1/40}, author-issued manuscript and MIT research repository (2026), revision \texttt{b4e09ef25b7f0998e0ae1c01c39f795f07902fdb}. \url{https://github.com/lluiseriksson/erdos128-matching-intersection}. Independent peer review is not asserted.
+\end{thebibliography}
+\end{document}

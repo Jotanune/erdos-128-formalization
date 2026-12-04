@@ -1,0 +1,21 @@
+# Precios HC en los 410 representantes de orden ocho
+
+Cada precio HC se define como la media de la compra sobre las 40.320 permutaciones de ocho posiciones. Las seis primeras forman la marca, y las otras dos determinan el coste de energía y el término cuadrático de masa de la compra. La ley del grafo ponderado muestrea con reemplazo. Dado el grafo etiquetado inducido por esa muestra, permutar las ocho posiciones en su catálogo preserva la ley promedio. El [puente de simetrización](OrbitEight.lean) y la [reducción a dos muestras](HCInteger.lean) permiten distinguir esas dos operaciones.
+
+Este libro de precios se refiere exclusivamente al certificado c3w243 de SHA-256 `12a05da9355fe3c11f02df4478890ac3d28958740352e55362eb57b90c5d0606`. Sus catorce compras tienen los mismos parámetros de margen bajo las hipótesis `β ≥ 243/10000` y densidad de aristas ordenadas `ρ ≤ 3197/10000`. El argumento físico y los axiomas de Lean de la familia constan en [HC_PRICES.md](HC_PRICES.md). La identificación de una entrada del libro con el precio de su observable físico exige un cómputo finito adicional.
+
+## Cómo se cotejan simultáneamente los 410 grafos
+
+Fijadas las dos posiciones libres, se identifica el tipo de la marca de seis vértices y se eligen coordenadas ordenadas salvo automorfismos. Para cada posición se almacenan los indicadores correspondientes a los 410 grafos en un entero de 410 bits. El kernel verifica que las coordenadas son distintas, evitan ambas posiciones libres y reproducen las 15 aristas posibles de la marca y las 12 incidencias con sus posiciones libres. Los enlaces con los datos exteriores y la independencia respecto a la coordenada elegida se prueban en [HCVerticalGeometry.lean](HCVerticalGeometry.lean) y [HCVerticalScore.lean](HCVerticalScore.lean).
+
+En cada uno de los 14 programas se verifica la tabla de compras sobre las 64 firmas de seis bits. Las permutaciones de la raíz que pueden activar la fila se recorren exactamente una vez. Los tres contadores de cada representante son las marcas activas, las coincidencias de signos y las coincidencias que además son aristas. La prueba genérica de este contracálculo usa [HCVerticalCounter.lean](HCVerticalCounter.lean), [HCDecisionTree.lean](HCDecisionTree.lean), [HCVerifiedBuy.lean](HCVerifiedBuy.lean) y [HCPriceGlue.lean](HCPriceGlue.lean). La operación de agregar dos libros de precio coincide, bit a bit en cada columna, con la suma de enteros. El teorema `board_value` convierte una colección verificada de 56 teselas en el precio físico exacto sin suponer la conclusión.
+
+## Evidencia y reproducción
+
+* El verificador entero [hc_vertical.py](hc_vertical.py) reconstruye las 56 teselas y coteja 17.220 contadores de permutaciones y 5.740 precios. El recibo [hc243_vertical_receipt.json](hc243_vertical_receipt.json) fija el SHA-256 de los datos. [hc_local_prices.py](hc_local_prices.py) reconstruye cada una de las 784 compras locales con los árboles que utiliza Lean.
+* Los dos recibos previos [hc_kernel_receipt.json](hc_kernel_receipt.json) y [hc_fast_receipt.json](hc_fast_receipt.json) fijan las comprobaciones definitivas de la fase anterior y certifican directamente 85 precios completos en el kernel.
+* El generador [hc_vertical_jobs.py](hc_vertical_jobs.py) verifica secuencialmente los módulos de las 56 teselas, en bloques por debajo de diez minutos y con tiempo máximo de 57 segundos por módulo. El progreso reanudable se conserva en [hc_products_state.json](hc_products_state.json). El [resumen de objetos compilados](hc_vertical_progress.json) enumera los grupos cuyas huellas han sido cotejadas. El generador [hc_vertical_final.py](hc_vertical_final.py) agrupa las posiciones y prepara las 14 afirmaciones de igualdad con la tabla entera congelada. El generador [hc_vertical_ledger.py](hc_vertical_ledger.py) normaliza a denominador común las sumas ponderadas y separa los 36 términos restantes.
+
+Hasta que haya un recibo de los módulos finales, deben distinguirse los 5.740 precios coincidentes en los verificadores enteros, los precios completos cotejados directamente en el kernel y las teselas parciales cuyo número está en el estado listado. Este informe no atribuye a HC las 360 filas Gram ni las 36 demás filas físicas.
+
+

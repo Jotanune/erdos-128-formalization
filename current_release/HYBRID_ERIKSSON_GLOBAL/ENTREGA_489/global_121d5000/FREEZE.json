@@ -1,0 +1,49 @@
+{
+  "target": "121/5000",
+  "conclusion": "strict",
+  "hypotheses": "Finite simple triangle-free graph with a real normalized nonnegative weight. Published BCL cut/density tails and completion results.",
+  "density": [
+    "1243/5000",
+    "3197/10000"
+  ],
+  "bins": [
+    {
+      "l": "1243/5000",
+      "h": "5683/20000",
+      "terms": 408,
+      "maximum": "-1121515014349979560033102727285484263/53659648000000000000000000000000000000000",
+      "proof": "p242_1243d5000_5683d20000.json",
+      "independent": "external_counter_audit_p242_1243d5000_5683d20000.json"
+    },
+    {
+      "l": "5683/20000",
+      "h": "3197/10000",
+      "terms": 408,
+      "maximum": "-20363428243211597027023672701/28000000000000000000000000000000000",
+      "proof": "p242_5683d20000_3197d10000.json",
+      "independent": "external_counter_audit_p242_5683d20000_3197d10000.json"
+    }
+  ],
+  "types_per_bin": 410,
+  "independently_compared": 820,
+  "lean_modules": [
+    "H121D5000B0",
+    "H121D5000B1"
+  ],
+  "full_graph_to_table_lean": "open",
+  "dependencies": {
+    "margin/closure489/PrintedBCL.lean": "0f34b26c45fdfbabb8870f51d2d21174da844b135c9b41457b947c169b01be4e",
+    "c2_marked/local_gram_independent.json": "8bed33170bb663291e532f8ecd3f7e856d3d017bac10c348a1ed364f66789569",
+    "c2_marked/verify_c4_slab.py": "2bd15aabeb4d989e951a4a3b1e22744a4076d0d014f11b42dc770a64bb472ca4",
+    "c2_marked/DensityLocalizer.lean": "d92bc1751510e7a85d51064c8b0c18d5682bb9cba785ae457ad745e7ffe4cac0",
+    "c2_physical/next/fractional/verified_columns.py": "dd78cda864ff827366c053aaaf73f06fdbd4af988ec6a1b9a2905094fb62e44c"
+  },
+  "files": {
+    "p242_1243d5000_5683d20000.json": "a56194a89d7d325d0f28f63501c875f7091219abd933a287973b4d6b3fdf5b19",
+    "external_counter_audit_p242_1243d5000_5683d20000.json": "22e69a0a1e291e5b43d72811a9e1484c742a38c55373759dc4a613fa3905d7bd",
+    "../H121D5000B0.lean": "982b67eeb170fbd48792113a93703b187286e8599c09b74b987b8c904faea47e",
+    "p242_5683d20000_3197d10000.json": "343c93b7c5c5ccb9a0f53f3be38814e7c06fb7d8e247c46e87e3e8c761f8b2d9",
+    "external_counter_audit_p242_5683d20000_3197d10000.json": "943fcaecb912739a71fe889df965068ca8332b54e085407ed6b12e21dd97104f",
+    "../H121D5000B1.lean": "7a4f917e4c451d5b59b046308eb518ceb990d6a9b5fb1f0db0cd4c2a4a4998a0"
+  }
+}

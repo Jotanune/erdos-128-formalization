@@ -1,0 +1,17 @@
+leaf7_0 any {'bound': Fraction(206534661, 50000000000000), 'worst': 0, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(142301041, 6400000000000000), 'seconds': 0.375}
+leaf7_0 any {'bound': Fraction(564898553, 25000000000000), 'worst': 5501, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(734975292249, 25000000000000000000), 'seconds': 0.35899999999674037}
+leaf7_0 None {'status': 'Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)'} 1361
+leaf82_0 any {'bound': Fraction(575768029, 100000000000000), 'worst': 0, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(42895794769, 1562500000000000000), 'seconds': 0.375}
+leaf82_0 any {'bound': Fraction(7250633193, 5000000000000), 'worst': 1294, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(73917103129, 6250000000000000000), 'seconds': 0.35999999998603016}
+leaf82_0 None {'lower': 4.419248625527086e-12, 'upper': np.float64(7.396462435469646e-08), 'size': 694, 'it': 23} 1361
+pilot1 any {'bound': Fraction(21341, 6250000000000), 'worst': 1294, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(2499561, 100000000000000000000), 'seconds': 0.23399999999674037}
+pilot1 None {'lower': 1.1732939240136e-09, 'upper': np.float64(1.9285776668794828e-09), 'size': 466, 'it': 9} 1360
+43 any {'bound': Fraction(9723067, 1250000000000), 'worst': 1294, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(161569521, 25000000000000000000), 'seconds': 0.32900000002700835}
+43 any {'bound': Fraction(2194227, 100000000000000), 'worst': 1294, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(40589641, 100000000000000000000), 'seconds': 0.2970000000204891}
+43 None {'lower': 1.4996444540080662e-09, 'upper': np.float64(6.835267855936657e-08), 'size': 470, 'it': 9} 1361
+7 any {'bound': Fraction(31962839688981, 50000000000000), 'worst': 0, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(142301041, 6400000000000000), 'seconds': 0.35999999998603016}
+7 any {'bound': Fraction(51085169738119, 100000000000000), 'worst': 1294, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(734975292249, 25000000000000000000), 'seconds': 0.3600000000442378}
+7 None {'lower': 2.6383221370135105e-11, 'upper': np.float64(8.871518986201504e-08), 'size': 646, 'it': 23} 1361
+82 any {'bound': Fraction(349152098761, 3125000000000), 'worst': 1294, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(42895794769, 1562500000000000000), 'seconds': 0.35999999998603016}
+82 any {'bound': Fraction(95636216393, 1000000000000), 'worst': 1294, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(73917103129, 6250000000000000000), 'seconds': 0.3440000000409782}
+82 None {'lower': 2.5715163701485823e-09, 'upper': np.float64(2.5734190250329785e-09), 'size': 509, 'it': 11} 1361

@@ -1,0 +1,77 @@
+{
+ "types": 1031,
+ "upt_rules": [
+  "union",
+  "Xunion",
+  "Yunion",
+  "colorcross",
+  "common",
+  "difference",
+  "common_plus_Y0"
+ ],
+ "root_groups": 28,
+ "anchored_masks": [
+  [
+   0,
+   1
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   0,
+   1,
+   3,
+   4
+  ],
+  [
+   0
+  ],
+  [
+   1
+  ],
+  [
+   3
+  ],
+  [
+   4
+  ],
+  [
+   2,
+   5,
+   6,
+   7,
+   8
+  ],
+  [
+   8
+  ],
+  [
+   2,
+   5
+  ]
+ ],
+ "signature_digits": [
+  "first endpoint",
+  "second endpoint",
+  "neither"
+ ],
+ "colored_subtypes": {
+  "0": 1,
+  "1": 2,
+  "2": 6,
+  "3": 16,
+  "4": 56,
+  "5": 212
+ },
+ "sha256": "3eab4d4a4ac97cc3aace6385db281355f01fc08793fe8bc3da0eb78978bc0873"
+}

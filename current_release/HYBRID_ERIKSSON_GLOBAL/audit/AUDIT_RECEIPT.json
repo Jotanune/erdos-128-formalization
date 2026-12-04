@@ -1,0 +1,30 @@
+{
+  "sha256": {
+    "AUDIT.md": "5a67e56f972d99b0d6f734ad3f0bc6ed15709c0da88b6bb675a6decf8870ea20",
+    "RegionalExample.lean": "def81ccccd3ce0824f8a022dd47ba92767601fa8d525bff20179470fb17fe575",
+    "RegionalUP.lean": "dcf77f9e58c98cb2f22c452bd672eea53ed2b589d715f5b66bf662333eee54a1",
+    "regional_example.json": "1b66f43d030341f479c4ebb69fb7aa6104957651b71a54f4a560323056c48629",
+    "physical_gate.json": "bb942c691a340cb4ff55789355dfbf49beb85cbb5c6eebb6704d148ae35bb003",
+    "coefficient_probe.json": "82e817bfdc3171fab764bb2a397c77f91eebb27cb6fee08c71598ee0f91b74e5",
+    "original_runs.json": "17362da6a8788317bef1ec29a29b159ea190db1bccf1dd640ec6c654d243cb93",
+    "lean_log.txt": "848edd3ac44eadfe6d0c64affa954886a9dca7da4a0b1604a1cddca5c4ac4543",
+    "example_lean_log.txt": "b8aaa7ba3d55a3cf23950a1e268fb043cc4936bd0d26012025392d5b814b8dbb",
+    "saturation_original.log": "c39ba782c1f99589feff6b9d9c52b85cee00ba0ca6bfd2b445038a0c801467d4",
+    "physical_gate.py": "03034154c9975724b1f81e51a270f5908603c708b706c8f6dd2ad47814f9aae5",
+    "coefficient_probe.py": "c955e47a03cbb8806969225b98a9312b9c37ab47086bcec9298c0b9be1fb3e8a",
+    "example_certificate.py": "15fad830804d112b6cea27fcddf944c326e8b53b5a274ebd1da967a20f94cd77",
+    "upt.py": "b42fc664d8830b693d9c89b25b5a166461bee49f0728033db389c7894f3aada7",
+    "lean_audit.sh": "05515c85c2afb488e8dd85412a84d1f5638fae29ff668f6b836cd48d1fed585c",
+    "run_originals.py": "f41b2652cdefeca462362f1853573a66ae63580e16660151b5edb1ce508cc9be",
+    "verify_receipt.py": "455bd6ebe40a937aa32bafc8bb9ebdad081c2b2d4aff1a3f0a8f54e1feb2499d"
+  },
+  "bernstein_nodes_checked": 50,
+  "tiles": 10,
+  "theta": "39532055/42668032",
+  "rows_witnesses": 5760,
+  "fractional_profiles": 518,
+  "original_runs_passed": 4,
+  "unrooted_matching_rows_exact": 410,
+  "unrooted_matching_distinct": 1,
+  "original_saturation": "0.024758 (floating-point, finite optimization protocol)"
+}

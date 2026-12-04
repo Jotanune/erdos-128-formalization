@@ -1,0 +1,8 @@
+'HybridEriksson.Marked.fiber_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridEriksson.Marked.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+SparseHalfSuite.Cuts.Archive.Historical.Hybrid.universal_endpoint {I : Type} [Fintype I] [DecidableEq I]
+  {E : I → I → Prop} [DecidableRel E] (sy : Symmetric E) (ir : Irreflexive E)
+  (tf : SparseHalfSuite.PathStructure.TriangleFree E) {w : R3Spectral.V I} (hw : SparseHalfSuite.capacities w)
+  (bcl : R4Rounding.LargeCut (2 / 47)) (low : SparseHalfSuite.Cuts.DensityCut (Set.Iio (2486 / 10000)) (1 / 25))
+  (high : SparseHalfSuite.Cuts.DensityCut (Set.Ioi (3197 / 10000)) (1 / 25)) :
+  SparseHalfSuite.beta (SparseHalfSuite.Minimum.matrixOf E) w < 49 / 2000 - 1 / 2 ^ 40

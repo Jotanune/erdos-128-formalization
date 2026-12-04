@@ -1,0 +1,8 @@
+# Unión formal de los catorce precios HC
+
+El contrato vertical previo pasó su falsación inicial. El kernel reconstruye la geometría y los catorce selectores sobre los 410 tipos para una pareja de posiciones libres, y el lema `board_value` enlaza 56 de esas comprobaciones con el precio de las 40.320 permutaciones de ocho índices. La evidencia son los módulos `HCPriceGlue`, `HCProducts0` y los recibos de cada compilación. Las compras de posiciones distintas usan los mismos datos de las 410 matrices originales.
+
+La obligación es verificar todos los módulos `HCProducts`, agregar las 56 parejas en ocho grupos de siete y comparar los 410 numeradores enteros de cada una de las catorce filas con los congelados. La suma ponderada debe, además, reproducir exactamente las 410 contribuciones HC del recibo previo `hc243_remaining36.json`. Esto reduce en Lean la obligación del libro físico de 50 a 36 filas para el certificado de 0,0243. Los precios de las 360 filas Gram conservan su obligación separada.
+
+Se usan procesos secuenciales de 425 s y tope de 57 s por módulo. El primer grupo de siete es la prueba de coste de la agregación. Si una comprobación completa de catorce definiciones supera el límite, se separará por recetas. El criterio de promoción es un recibo que registre los módulos alcanzables, la ausencia de marcadores de prueba, el hash de cada objeto y las 5.740 comparaciones. Cada proceso persiste los módulos finalizados antes de continuar. El progreso intermedio se mide por parejas verificadas, grupos de siete y vectores completos de 410 precios. Un fallo detiene la promoción hasta identificar la primera igualdad o límite de tiempo responsable.
+

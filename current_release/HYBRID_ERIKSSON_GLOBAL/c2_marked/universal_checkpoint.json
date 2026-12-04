@@ -1,0 +1,18 @@
+{
+ "strict": true,
+ "threshold": "3367254359939/137438953472000",
+ "decimal": "0.0244999999990905052982270717620849609375",
+ "freeze_sha": "abc511007f2de8bc1792d9487a5ab7b99c0a62ba4b3366fb031eff0f0b04c3e0",
+ "larger_than_target": "34359737743/687194767360000",
+ "dependencies": [
+  "R4Rounding.LargeCut (2/47)",
+  "DensityCut below 2486/10000 at 1/25",
+  "DensityCut above 3197/10000 at 1/25"
+ ],
+ "axiom_note": "Lean.ofReduceBool inherited from archived numerical decision, no new mathematical axioms",
+ "checked_trees": [
+  189,
+  98886
+ ],
+ "archived_forest_target": "49/2000-2^-7000000"
+}

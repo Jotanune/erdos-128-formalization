@@ -1,0 +1,59 @@
+{
+  "roots": 38,
+  "inputs": 4,
+  "thresholds": [
+    "119/5000",
+    "19/800"
+  ],
+  "modes": 10,
+  "policies": 139,
+  "comparisons": 147,
+  "independent_columns": 60270,
+  "minimum_exhaustions": 9,
+  "matched_strict_against_all_binary": 8,
+  "matched_strict_domains": 8,
+  "graph_controls": 6,
+  "weighted_trials": 4608,
+  "minimum_MC": "0",
+  "minimum_HC": "455953/744980000",
+  "Lean": "4.21.0",
+  "BCL": {
+    "type_leafed_cycle": 23,
+    "type_three_edges": 1,
+    "source": "https://arxiv.org/pdf/2103.14179#page=4"
+  },
+  "external_inputs": {
+    "global/gram.pkl.gz": "583ea2cc8bd7e142a4fd7d4b6aa4260fb773af4e2d2a9d00cdc2e9fb2cd48691",
+    "c2_global/localcut.pkl.gz": "0c40bcb7c75823e36bf70834300684efc6192ae787c99f8493cab9bd70c47f7f",
+    "audit/bridge_tables.json": "b020584a28e7ac502feb0436259e157c7a1579e41caadd871a53000038ee6f36"
+  },
+  "sha256": {
+    "frc6_contract.md": "c6851090cc4779a8cd46c4a9c968b43260734e6603e24d1b65bf41169b6d6b91",
+    "frc6_search.py": "53ae1117b0a47dcc37ee7f57dd143007cc25b8a9942549ba1e7984d64b69fdb3",
+    "frc6_rows.py": "6977e27f24c9b97de9da5aa2d6416a55c9a3284c6e1be76319e16cfa757d6526",
+    "frc6_prove.py": "1ea2f64818146e84b9a8f3cd3fcff8eeab7f3b02df46aee272faee36526c3f46",
+    "frc6_bcl.py": "99c1539238161f5612746b7d4e983f96d455a99ea2e3b99a5ae452936e566f6d",
+    "frc6_controls.py": "2bbec043be610a222c477d6b0a67c81b2600e3baf4e06fdd03b0f7a47d017618",
+    "frc6_freeze.py": "2bc11e4ed24bbd5ce030d3bb106d9aed76d5bac722dc6a29daddc8c9ebfdee88",
+    "frc6_candidates.json": "7c5b43f46403c901c6957fe721291147cb4131cf5e4b6f99312a1b238321ca56",
+    "frc6_portfolio.json": "eb6f3ad87068a5f076755d55c9c643826f11786cca8084e2e4a8b29c1f966d4d",
+    "frc6_binary_minima.json": "cff96bccf3097ab67cdbc851639dda6b10291164d9cbfc496a192fa6ba373cf8",
+    "frc6_controls.json": "e9c9cd3b57384eef8f5c6e326cc805eae446853b114cd29a4f0b06bc3599292f",
+    "frc6_BCL_comparison.json": "297e6c47cf7b4559f4a6a0aa653816c0f85076f195980c155cae368710e1476b",
+    "frc6_BCL2103.14179.pdf": "ade5dd285af7a9226f4cc913e94f80808558398eab8d524762208327c2ef0985",
+    "FractionalSix.lean": "b72d541e507faa308143cd237623e2953135c443cae29bb963a0453de777516d",
+    "FractionalSix.log": "89822fa94423a7fa64884c2d1eab853a82d81cf97d9339eba04def08460f9baf",
+    "FractionalSix.olean": "3d779c84189d94a204304a703be0a54165ba1b55790368df7cf47986275e78f4",
+    "FractionalSixLift.lean": "d7215c9b957dfcd211188c3c3fc815150a4a9096fc50206a2254f3d7f8d26725",
+    "FractionalSixLift.log": "9bfba1fc0fb58a0aa93a1e9d7a4cd781e5df59eca801d9322845b82fe29848a8",
+    "FractionalSixLift.olean": "8ea9917b56deae7bc6868a71864b103fd45d6ddc6ef1ba1444bba3b17d9a3bd3",
+    "frc6_lean.sh": "473160ec5f49504a7d1c4b9e440d3b445bc15b2cb079c45c1aaf3e63874b5df4",
+    "s4p_floor_sources.json": "b31cd4f7879dd6c9d1b5f781257f245143869df45c0a55d8b7cb0893eeffb62d",
+    "FRC6.md": "b0ea1b13cbd83676849c5eeac9ec85ad603627da8d5f6dff5df99890d2c796ee",
+    "frc6_146c0c5668ca84a303.npz": "146c0c5668ca84a303fc8421611890ba8e8aee72bef8a3f9b84553835046113a",
+    "frc6_b633d12d6ca6c20268.npz": "b633d12d6ca6c2026883e1d5bed29a4fc029c09ddfa7b60106abf72f2764068f",
+    "frc6_b63897d59e839d521e.npz": "b63897d59e839d521e4f49bd695779207d5c29ce1b4bc90aa30cc385f4371777",
+    "frc6_38a2ba1f66fda29cf6.npz": "38a2ba1f66fda29cf66706a0015b8122cc26e06b1df30deac3684e45db87b0df"
+  },
+  "scope": "separates fixed rationalized primal distributions; no complete density interval certified by this test"
+}

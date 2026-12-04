@@ -1,0 +1,5 @@
+Nat.testBit_and (x y i : ℕ) : (x &&& y).testBit i = (x.testBit i && y.testBit i)
+Nat.testBit_or (x y i : ℕ) : (x ||| y).testBit i = (x.testBit i || y.testBit i)
+Nat.testBit_xor (x y i : ℕ) : (x ^^^ y).testBit i = (x.testBit i ^^ y.testBit i)
+Nat.zero_testBit (i : ℕ) : Nat.testBit 0 i = false
+Nat.testBit_zero (x : ℕ) : x.testBit 0 = decide (x % 2 = 1)

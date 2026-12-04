@@ -1,0 +1,66 @@
+{
+  "target": "243/10000",
+  "conclusion": "strict",
+  "domain": [
+    "1243/5000",
+    "3197/10000"
+  ],
+  "assumptions": "Finite normalized weighted triangle-free graph; cheap-cut theorem and two published BCL density tails. Only a contradicting graph needs all cut prices at least 1/25.",
+  "bins": [
+    {
+      "l": "1243/5000",
+      "h": "5683/20000",
+      "terms": 407,
+      "maximum": "-57610009657103763500101282565157999/7130009600000000000000000000000000000000",
+      "proof": "slab_243d10000_1243d5000_5683d20000.json",
+      "independent": "external_counter_slabcheck_243d10000_1243d5000_5683d20000.json"
+    },
+    {
+      "l": "5683/20000",
+      "h": "12077/40000",
+      "terms": 409,
+      "maximum": "-429342650716783176856982626269693149069/637152476160000000000000000000000000000000000",
+      "proof": "slab_243d10000_5683d20000_12077d40000.json",
+      "independent": "external_counter_slabcheck_243d10000_5683d20000_12077d40000.json"
+    },
+    {
+      "l": "12077/40000",
+      "h": "4973/16000",
+      "terms": 402,
+      "maximum": "-8456913846558981668683232532494505589/3187015104000000000000000000000000000000000",
+      "proof": "slab_243d10000_12077d40000_4973d16000.json",
+      "independent": "external_counter_slabcheck_243d10000_12077d40000_4973d16000.json"
+    },
+    {
+      "l": "4973/16000",
+      "h": "3197/10000",
+      "terms": 399,
+      "maximum": "-1682163974558850857080696265997804861642431/700533291816960000000000000000000000000000000000",
+      "proof": "slab_243d10000_4973d16000_3197d10000.json",
+      "independent": "external_counter_slabcheck_243d10000_4973d16000_3197d10000.json"
+    }
+  ],
+  "proofs": 1640,
+  "lean_table_modules": [
+    "G243D10000B0",
+    "G243D10000B1",
+    "G243D10000B2",
+    "G243D10000B3"
+  ],
+  "full_lean_graph_to_table": "open",
+  "bridge_sha256": "a74d6a608675a5ce3a31d677c8280fa2f34ba8112dd6826b8e4d2ea6943f5156",
+  "files": {
+    "slab_243d10000_1243d5000_5683d20000.json": "57ababc3e9ce5bac4a0ca7262d97925b1130849e77020b60e3fd93c7233e025b",
+    "external_counter_slabcheck_243d10000_1243d5000_5683d20000.json": "4c49d87fcdf76232431426b61f74250dc784b22f8a96f2110906b604571a72b6",
+    "../G243D10000B0.lean": "582c482d01668c0bea99fa42b96f52477d0fb796ae9576f37b8782b25bd17b3b",
+    "slab_243d10000_5683d20000_12077d40000.json": "3d3addd02edaa9cac8c36418b2bf40ee293c309304c104833487857ebc633f20",
+    "external_counter_slabcheck_243d10000_5683d20000_12077d40000.json": "5e91474ac9fb873db3dfce87b9c67c89e68130b9b42d4a0132b91b7208b6bfff",
+    "../G243D10000B1.lean": "e4a2f7afa9c52448f414211e8cfb89a4ba19ca6eaa6338345f45532ae5f222ef",
+    "slab_243d10000_12077d40000_4973d16000.json": "8e4ccbd8d2056cda5f8b172f5e950c17c259845fc850ee69762feded33908c95",
+    "external_counter_slabcheck_243d10000_12077d40000_4973d16000.json": "6199902318751e258f3d032d02a9b0a30340aa6b0ad74bce1b92c65b3c124c2e",
+    "../G243D10000B2.lean": "bfb5a60dd140bbb8c2b5bb667904a191c62d28f659b83e18f5e60310d4e69f9c",
+    "slab_243d10000_4973d16000_3197d10000.json": "423351f22474862c3ac1122b3c31bf148d05bc083bd542849a85f2fe8752a767",
+    "external_counter_slabcheck_243d10000_4973d16000_3197d10000.json": "44b57ca1c382979407bb3fc830ba67f03c16bb9105ef9faac75c39df8bcef78d",
+    "../G243D10000B3.lean": "260b361e5d11df29025b58d76a6004c0e88157df41d38f5eba94595596939a4c"
+  }
+}

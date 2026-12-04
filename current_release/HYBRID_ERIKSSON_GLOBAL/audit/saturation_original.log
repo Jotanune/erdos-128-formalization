@@ -1,0 +1,16 @@
+=== STRUCTURAL PROFILE OF d*_8 (beta_sdp = 0.024813) ===
+  rho = 0.293074, Var(d) = 9.420562e-04, p(2K2) = 0.027528, p(C4) = 0.039543, p(C5) = 0.016591
+
+=== EXHAUSTIVE BOOLEAN + 15-RESTART L-BFGS-B CONTINUOUS SATURATION SCAN ===
+  t3_0 (I3    , |P|= 8,   127 bools): bool_min=0.025948 pats=[1, 3, 4, 5, 6, 7] | frac_min=0.025886
+  t3_1 (K2+K1 , |P|= 6,    31 bools): bool_min=0.025247 pats=[1, 2, 3, 5] | frac_min=0.025247
+  t3_2 (P3    , |P|= 5,    15 bools): bool_min=0.026511 pats=[1, 2, 3] | frac_min=0.026067
+  t4_0 (I4    , |P|=16, 32767 bools): bool_min=0.025978 pats=[2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] | frac_min=0.025850
+  t4_1 (2K2   , |P|= 9,   255 bools): bool_min=0.025424 pats=[1, 3, 4, 5, 12] | frac_min=0.025424
+  t4_2 (C4    , |P|= 7,    63 bools): bool_min=0.027522 pats=[1, 2, 3] | frac_min=0.025953
+  t4_3 (K2+2K1, |P|=12,  2047 bools): bool_min=0.024758 pats=[1, 2, 3, 4, 5, 6, 7, 11] | frac_min=0.024758
+  t4_4 (P4    , |P|= 8,   127 bools): bool_min=0.024819 pats=[1, 3, 4, 5] | frac_min=0.024819
+  t4_5 (P3+K1 , |P|=10,   511 bools): bool_min=0.025054 pats=[1, 2, 3, 5, 6, 7, 9] | frac_min=0.025054
+  t4_6 (K1,3  , |P|= 9,   255 bools): bool_min=0.026022 pats=[4, 5, 6, 8] | frac_min=0.025999
+
+Global exhaustive Boolean min: 0.024758 (K2+2K1) | 15-restart L-BFGS-B min: 0.024758 (K2+2K1) [11.8s]

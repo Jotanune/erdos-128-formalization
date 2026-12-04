@@ -1,0 +1,33 @@
+{
+ "seconds": 24.23499999998603,
+ "source_sha256": "b7c63bef86ac43953c2591d5fcc162750a460ab0eb7540d4802d7a86e54de697",
+ "local_checks": [
+  {
+   "graph": "C5",
+   "threshold": "1/50",
+   "weighted_sum": "0"
+  },
+  {
+   "graph": "Petersen",
+   "threshold": "1/50",
+   "weighted_sum": "0"
+  },
+  {
+   "graph": "Clebsch",
+   "threshold": "1/64",
+   "weighted_sum": "0"
+  }
+ ],
+ "unlabeling": [
+  {
+   "graph": "C5",
+   "pairing": "-1857960006905364414730883449230715174417/86684967385781250000000000000000000000000000000",
+   "residual": "0"
+  },
+  {
+   "graph": "Asym7",
+   "pairing": "-85686222123385178106371837976584130408343153/3997772693364153086250000000000000000000000000000000",
+   "residual": "0"
+  }
+ ]
+}

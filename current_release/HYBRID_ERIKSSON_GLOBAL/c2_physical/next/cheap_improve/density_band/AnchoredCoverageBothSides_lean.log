@@ -1,0 +1,14 @@
+AnchoredCoverageBothSides.lean:34:6: error: unsolved goals
+case inr
+I : Type
+inst✝ : Fintype I
+ν : Law I
+d : I → ℝ
+r h : ℝ
+mean : ν.E d = r
+u : r < h
+v : I
+ll : d v < h
+⊢ -(h * d v * 2) + h ^ 2 + d v ^ 2 ≤ -(h * d v * 2) + h ^ 2 + d v ^ 2
+'CheapDiscount.anchored_two_sided_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CheapDiscount.upper_shortfall_second' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

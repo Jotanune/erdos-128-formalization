@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_marked\c7_search.py", line 96, in <module>
+    if __name__=="__main__":run(F(sys.argv[1]),F(sys.argv[2]),sys.argv[3],list(map(F,sys.argv[4:])),sys.argv[3].startswith(("c8hard","c8warm")))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_marked\c7_search.py", line 95, in run
+    c6.campaign(b,I,tag,points)
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_marked\c6_window.py", line 41, in campaign
+    else:r,archives=cw.solve_window(b,l,h,name,archives,seed,new)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_marked\c7_search.py", line 92, in with_oracle
+    try:return original(b,l,h,name,seeded,all_seed,all_new,cones,hard_gram,14 if hard_gram else 10)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_marked\c5_window.py", line 59, in solve_window
+    try:slabs.solve(b,l,h,base,hard_gram=hard_gram)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_marked\slabs.py", line 112, in solve
+    s=linprog(np.r_[np.zeros(410),-1.],A_ub=sparse.hstack([-A,margin]),b_ub=np.zeros(len(sc)),A_eq=np.r_[np.ones(410),0.][None,:],b_eq=[1.],bounds=[(0,None)]*410+[(None,None)],method="highs",options={"time_limit":36,"threads":1,"dual_feasibility_tolerance":1e-9,"primal_feasibility_tolerance":1e-9})
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_marked\c5_window.py", line 55, in spy
+    ans=solver0(*a,**kw)
+        ^^^^^^^^^^^^^^^^
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_marked\warm_simplex.py", line 59, in __call__
+    take(excluded)
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_marked\warm_simplex.py", line 39, in take
+    assert status==high.HighsStatus.kOk,status
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: HighsStatus.kWarning

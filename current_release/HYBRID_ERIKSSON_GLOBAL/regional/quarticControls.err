@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_marked\quartic_controls.py", line 7, in <module>
+    from density_quartic import ROOT,put,read,base,scalar_poly,tables
+ImportError: cannot import name 'read' from 'density_quartic' (D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_marked\density_quartic.py)

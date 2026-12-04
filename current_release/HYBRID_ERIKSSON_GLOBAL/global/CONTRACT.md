@@ -1,0 +1,3 @@
+# Contrato de separación
+
+Umbral b=489/20000. El catálogo ensaya dos clases independientes disjuntas I,J marcadas mediante las firmas y completa en R con el presupuesto cúbico centrado. Falsación barata mediante la evaluación de cada hipótesis, de las holguras en grafos físicos y del signo contra la distribución publicada. Se aceptan sólo signos exactos sobre los 410 tipos racionalizando los decimales originales. Reoptimización acotada al catálogo comprobado y a formas SOS de la revisión. Un pseudomomento negativo separa ese punto, sin inferir automáticamente una cota universal. Una pasada sobre los tipos y hasta tres rondas de separación a coste de un hilo por proceso.

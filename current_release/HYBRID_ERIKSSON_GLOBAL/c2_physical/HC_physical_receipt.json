@@ -1,0 +1,148 @@
+{
+  "ell": [
+    "1/16",
+    "1/8"
+  ],
+  "test_graphs": {
+    "C5": [
+      {
+        "beta": "1/50",
+        "rho": "2/5",
+        "cap": "2/5",
+        "in_target_density": false,
+        "cuts": 16,
+        "physical_min_slack": "14/625",
+        "row_min_slack": "251/10000"
+      },
+      {
+        "beta": "6/605",
+        "rho": "48/121",
+        "cap": "48/121",
+        "in_target_density": false,
+        "cuts": 16,
+        "physical_min_slack": "9939/366025",
+        "row_min_slack": "10209/366025"
+      }
+    ],
+    "C7": [
+      {
+        "beta": "1/98",
+        "rho": "2/7",
+        "cap": "3197/10000",
+        "in_target_density": true,
+        "cuts": 64,
+        "physical_min_slack": "34/2401",
+        "row_min_slack": "12861789/768320000"
+      },
+      {
+        "beta": "11/3750",
+        "rho": "532/1875",
+        "cap": "3197/10000",
+        "in_target_density": true,
+        "cuts": 64,
+        "physical_min_slack": "6613/390625",
+        "row_min_slack": "21898183/1200000000"
+      }
+    ],
+    "Wagner": [
+      {
+        "beta": "1/64",
+        "rho": "3/8",
+        "cap": "3/8",
+        "in_target_density": false,
+        "cuts": 128,
+        "physical_min_slack": "0",
+        "row_min_slack": "1/256"
+      },
+      {
+        "beta": "26/2523",
+        "rho": "2818/7569",
+        "cap": "2818/7569",
+        "in_target_density": false,
+        "cuts": 128,
+        "physical_min_slack": "23713/2121843",
+        "row_min_slack": "26018009/1833272352"
+      }
+    ],
+    "Petersen": [
+      {
+        "beta": "1/50",
+        "rho": "3/10",
+        "cap": "3197/10000",
+        "in_target_density": true,
+        "cuts": 512,
+        "physical_min_slack": "0",
+        "row_min_slack": "1597/640000"
+      },
+      {
+        "beta": "161/12100",
+        "rho": "1813/6050",
+        "cap": "3197/10000",
+        "in_target_density": true,
+        "cuts": 512,
+        "physical_min_slack": "69/6050",
+        "row_min_slack": "2933828613/234256000000"
+      }
+    ],
+    "Clebsch": [
+      {
+        "beta": "1/64",
+        "rho": "5/16",
+        "cap": "3197/10000",
+        "in_target_density": true,
+        "cuts": 32768,
+        "physical_min_slack": "0",
+        "row_min_slack": "1947/640000"
+      },
+      {
+        "beta": "471/30976",
+        "rho": "4805/15488",
+        "cap": "3197/10000",
+        "in_target_density": true,
+        "cuts": 32768,
+        "physical_min_slack": "1/2816",
+        "row_min_slack": "534299/154880000"
+      }
+    ],
+    "Grotzsch": [
+      {
+        "beta": "1/121",
+        "rho": "40/121",
+        "cap": "40/121",
+        "in_target_density": false,
+        "cuts": 1024,
+        "physical_min_slack": "416/14641",
+        "row_min_slack": "425/14641"
+      },
+      {
+        "beta": "19/2662",
+        "rho": "4810/14641",
+        "cap": "4810/14641",
+        "in_target_density": false,
+        "cuts": 1024,
+        "physical_min_slack": "456201/19487171",
+        "row_min_slack": "163922899/6859484192"
+      }
+    ]
+  },
+  "extra_marked": {
+    "caps": [
+      6,
+      7,
+      8,
+      7,
+      6,
+      8,
+      7
+    ],
+    "beta": "5/686",
+    "rho": "684/2401",
+    "root_events_positive": 15,
+    "rows": 36,
+    "exact_moments_compared": 108,
+    "max_residual": 0,
+    "minimum_nonvacuous_slack": "256480305027/93052205594882800"
+  },
+  "total_cuts": 69024,
+  "seconds": 10.39100000000326
+}

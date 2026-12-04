@@ -1,0 +1,43 @@
+{
+  "beta": "24773/1000000",
+  "cap": "1/2",
+  "R": "37727/125000",
+  "tests": {
+    "Global24773H6": {
+      "interpolation_points": 50,
+      "tiles": 10,
+      "lambda_": "1/12",
+      "theta": "1480747023/1493633024",
+      "source_multiplier": "434699870826940800000000000"
+    },
+    "Global24773H3": {
+      "interpolation_points": 55,
+      "tiles": 11,
+      "lambda_": "1/10",
+      "theta": "2054801055/2077308928",
+      "source_multiplier": "8336131204256814000000000000"
+    }
+  },
+  "regional_premises": [],
+  "lean_version": "4.21.0",
+  "compile_warnings_as_errors": true,
+  "certificate_sha256": "af4fdb7304c2b52dd311a8511f4cad8a7b9ac60b7aa99884300f6404b9bf0409",
+  "input_hashes": {
+    "global24773_SCOPE.md": "b450d80983c85dd62e232e9427b47f5600f34cedf65191802a18bca0a9f0ede0",
+    "global24773_verify.py": "e8f0992457d9cfd72cdbad3a9f010a9d41bbb35bf784dac7c4d55f039446feee",
+    "global24773_generate.py": "4c2b5586638cdc1d7bb5ec16c04586a8eba65c018163618448474e0b279d03cf",
+    "global24773_active.json": "7d04b34ee51fa99118ecb69c61ff31cb6fcee156fad6ac3821d7ab60dfbeaaff",
+    "RegionalUP.lean": "dcf77f9e58c98cb2f22c452bd672eea53ed2b589d715f5b66bf662333eee54a1",
+    "Global24773H6.json": "bb0dc49be94c9e73d063db7968fd2226e075202d6a933e293072c6dba885634e",
+    "Global24773H3.json": "7e121daf52039a381be585b09a7c317e2695ec8f6027ebaa5e139c05e376a820",
+    "../global/cert_hybrid_24773_1000000.json": "af4fdb7304c2b52dd311a8511f4cad8a7b9ac60b7aa99884300f6404b9bf0409",
+    "../global/verify_hybrid.py": "a60bf4e2554509672ff1dffeafdf540dfa6d50aeed8ec1bcc97b390f310f08de",
+    "../sources/second/verify/verify_zero_float.py": "536c220a5ae7e0a35038313d720e54cd0d2d6e1bbd8fcaffaa99f96a606d7244",
+    "Global24773H6.lean": "171a56578beb2541f8c452088b853fc208d5a84ac1f0c0c53a8805b8db4b4fbf",
+    "Global24773H6.log": "220c72b2e4a9946160051eaa05b98c44a521ce7bbab3b225c0723984887ece8f",
+    "Global24773H3.lean": "96da9b03516b24f7b01babeeadea0a9c787335dbf84e03e5e509852d0bfc988b",
+    "Global24773H3.log": "a30b099ded7a3b4521399f7de7ce6e5633630f0087902d4f3aedce20541b9248",
+    "Global24773Scope.lean": "b7a898d194f52e8cb05d14c706b5b0cf81ebdff854c307d5320507cd1ab434bc",
+    "Global24773Scope.log": "87ad653fdb8bda4cab1a452877b347f1c239ef6d118abf4245f1b84a50b047ad"
+  }
+}

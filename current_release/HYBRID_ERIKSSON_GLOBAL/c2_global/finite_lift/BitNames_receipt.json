@@ -1,0 +1,7 @@
+{
+  "toolchain": "4.21.0",
+  "seconds": 20.28100000001723,
+  "source": "98e8ac6879e2ff974c3eb682d5edba575e9565d3ead7ff78a4d0e0baa3e807c8",
+  "object": "085193cc1f607721c68c999a5250852d0aac5056391a00ca20053e83331b2488",
+  "output": "Nat.testBit_and (x y i : \u2115) : (x &&& y).testBit i = (x.testBit i && y.testBit i)\nNat.testBit_or (x y i : \u2115) : (x ||| y).testBit i = (x.testBit i || y.testBit i)\nNat.testBit_xor (x y i : \u2115) : (x ^^^ y).testBit i = (x.testBit i ^^ y.testBit i)\nNat.zero_testBit (i : \u2115) : Nat.testBit 0 i = false\nNat.testBit_zero (x : \u2115) : x.testBit 0 = decide (x % 2 = 1)\n"
+}

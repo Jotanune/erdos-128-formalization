@@ -1,0 +1,3 @@
+'HybridFiniteLift.Grams.all_fit' depends on axioms: [propext, Quot.sound]
+'HybridFiniteLift.Grams.every_actual_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridFiniteLift.Grams.sum_all_360_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,24 @@
+# Auditoría independiente de las 36 reglas HC de fullH
+
+Sea $A$ la matriz simétrica de un grafo finito, $w\ge0$ de suma uno y $P=E_A(w)=\rho/2$, contando cada arista una vez. Supongamos $\beta(A,w)\ge b$ y $\rho\le\bar\rho$ con $R=\bar\rho/2-4b\ge0$. Para **todo** corte de sus vértices, sea $\sigma$ su signo, $s=\sum_v w_v\sigma(v)$ e $I$ la suma de las energías internas de ambos lados. Para todo $\ell>0$ vale
+
+$$I+\big(R\ell/2-2b\big)+\big(R/(2\ell)-2b\big)s^2\ge0.$$
+
+Supóngase que la orilla mayor $U$ tiene masa $(1+z)/2$, $z=|s|$, y denote $e_U,e_D,C$ las energías internas de las dos orillas y el cruce entre ellas. La fracción $1/(1+z)$ de $U$ da una mitad y su complemento da la otra. Así
+$$e_U\ge b(1+z)^2,\qquad
+(1+z)^2 e_D+z(1+z)C+z^2e_U\ge b(1+z)^2.$$
+Usar $C=P-e_U-e_D$ en la segunda da $(1+z)e_D\ge b(1+z)^2+z e_U-z(1+z)P$. Al añadir $(1+z)e_U$ y aplicar la primera desigualdad con coeficiente $1+2z>0$ se obtiene $I+z(P-4b)\ge 2b(1+z^2)$. Los casos $z=0$ y $z=1$ están incluidos. Finalmente $P-4b\le R$ y $z\le\ell/2+z^2/(2\ell)$. El lema canónico R4Rounding.physicalCut ya daba la versión previa a esta última mayoración. El resultado nuevo para la cuenta es conservar el corte a través de la marca y utilizar ambas extensiones en cada tipo. [Núcleo previo](../../agent_spectral_martingale/lean/R4_PhysicalCut.lean) · [Lema formal para el corte y la marca](HCPhys.lean)
+
+Sean seis raíces iid **con reemplazo**. Sea $H$ su grafo inducido, con las etiquetas en el orden de muestreo. Fijada la condición «este grafo etiquetado vale exactamente $H$», una palabra de signos asigna a todo vértice un lado del corte según su máscara de adyacencia a esas seis raíces. La palabra se indexa por las máscaras en orden entero ascendente que son independientes en $H$. Toda máscara que aparece pertenece a la lista, pues dos raíces adyacentes no pueden compartir vecino en un grafo sin triángulos. La palabra no necesita ser invariante por automorfismos de $H$. El corte queda determinado antes de los dos sorteos finales. Para $v,w$ libres iid se tienen
+$$I=\frac14\mathbb E[A(v,w)(1+\sigma(v)\sigma(w))\mid\text{raíces}],\qquad
+s^2=\mathbb E[\sigma(v)\sigma(w)\mid\text{raíces}].$$
+Multiplicar por el indicador del evento de seis raíces y promediar conserva el signo. Una distribución de momentos que viole la desigualdad contradice esta consecuencia física. La condición de densidad tiene que valer para el grafo concreto que se evalúa.
+
+El auditor construyó directamente los cuatro datos necesarios a partir de los grafos. Enumeró las 28 elecciones de seis sitios del tipo de ocho, las identificaciones **etiquetadas** con el patrón requerido y los dos órdenes del par libre. Contó el evento, el producto de signos y la arista monocolor. Reconstruyó los 410 coeficientes para cada una de las 36 palabras activas antes de abrir el catálogo de referencia. Los 14.760 coeficientes coincidieron exactamente, con denominador natural $8!=40320$ antes de introducir los racionales de la regla. La ley de ocho tipos en un grafo ponderado es iid. El promedio inyectivo se usa **dentro del tipo observado de ocho etiquetas**, consecuencia de la invariancia de muestreo bajo permutaciones de las ocho posiciones. [Auditor y orden independiente de enumeración](hc_columns.py) · [Recibo y huellas](HC_columns_receipt.json)
+
+El enlace formal emplea la definición de energía y de $\beta$ de la suite. El teorema HybridHC.markedEight cuantifica sobre cualquier aplicación de las seis raíces a un corte booleano y cualquier evento de seis raíces. Expande el cuadrado de la media del signo como el doble sumatorio sobre los sitios libres. Compiló con Lean 4.21.0 y utiliza los axiomas estándar propext, Classical.choice y Quot.sound. El recuento finito que traduce los tipos no etiquetados de orden ocho al fichero de coeficientes se auditó en aritmética exacta Python. [Recibo Lean](HC_lean_receipt.json)
+
+La validación física recorre todos los cortes hasta complementación en $C_5$, Petersen, Clebsch, Wagner, Grötzsch y $C_7$, con pesos uniformes y con pesos desiguales. Se toma $b=\beta(G,w)$ calculada por enumeración exacta de mitades extremas. En las realizaciones que exceden el tope de densidad del certificado se usa su densidad verdadera y queda registrada. Un control adicional ponderado calcula los momentos marcados directamente desde seis raíces y grados de signo y desde la ley iid completa de ocho sitios, con sus colisiones. [Verificador físico](hc_physical.py) · [Recibo físico](HC_physical_receipt.json)
+
+El dictamen de este expediente cubre las 36 reglas HC usadas en fullH, su significado para el grafo real y los coeficientes aplicados en esa revisión del dual. La conclusión sobre el bosque universal requiere también la validez de las demás filas del dual y el enlace con las regiones externas a esta banda.
+

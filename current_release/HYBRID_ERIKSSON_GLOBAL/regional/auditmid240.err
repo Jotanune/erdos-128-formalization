@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_marked\direct_to_slab.py", line 33, in <module>
+    if __name__=="__main__":run(sys.argv[1])
+                            ^^^^^^^^^^^^^^^^
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_marked\direct_to_slab.py", line 32, in run
+    verify_c4_slab.replay(p)
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_marked\verify_c4_slab.py", line 61, in replay
+    ns=dict(f.__globals__,extra=extra);exec(compile(src,"independent_C4_slab","exec"),ns);ns["run"](path)
+                                                                                          ^^^^^^^^^^^^^^^
+  File "independent_C4_slab", line 46, in run
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_marked\recheck_eriksson.py", line 43, in verify
+    assert possibilities,key
+           ^^^^^^^^^^^^^
+AssertionError: e2sos

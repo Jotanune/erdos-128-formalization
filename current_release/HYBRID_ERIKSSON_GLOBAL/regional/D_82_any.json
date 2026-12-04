@@ -1,0 +1,39 @@
+{
+ "status": "NumericalError",
+ "s": 0.0,
+ "primal_residual": 0.001055499667010632,
+ "dual_residual": 0.0011401930181436685,
+ "dual_objective": 0.019464457028111493,
+ "seconds": 18.514999999955762,
+ "iterations": 12,
+ "scalar_rows": 5041,
+ "nvar": 9682,
+ "branch": "any",
+ "key": "82",
+ "regime": "any",
+ "box": [
+  [
+   "167/400",
+   "351/800"
+  ],
+  [
+   "5/8",
+   "11/16"
+  ],
+  [
+   "1/25",
+   "2/47"
+  ],
+  [
+   "0",
+   "1"
+  ]
+ ],
+ "branch_m": "lo",
+ "mode": "D",
+ "bound": "1110043791311/12500000000000",
+ "exact": false,
+ "checked_seconds": 0.75,
+ "types": 1031,
+ "min_pivot": "60251514405261921/4000000000000000000"
+}

@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_marked\verify_slab.py", line 58, in <module>
+    for name in sys.argv[1:]:run(ME/(name+".json"))
+                             ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_marked\verify_slab.py", line 56, in run
+    verify(q["name"],supplied=q)
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_marked\recheck_eriksson.py", line 17, in verify
+    root=H/"c2_global";data=read(root/(tag+"_dual.json"));src=read(H/"global"/"coeff_input_original.json");T=F(489,20000)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_marked\recheck_eriksson.py", line 13, in read
+    def read(p):return json.loads(p.read_bytes())
+                                  ^^^^^^^^^^^^^^
+  File "C:\Users\PC\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\Proyectos\\Mates\\Erdos128\\HYBRID_ERIKSSON_GLOBAL\\c2_global\\slabcheck_243d10000_1243d5000_3d10_dual.json'

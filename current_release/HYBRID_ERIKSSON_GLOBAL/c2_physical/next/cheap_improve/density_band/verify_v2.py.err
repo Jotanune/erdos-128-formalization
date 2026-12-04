@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_physical\next\cheap_improve\density_band\verify_v2.py", line 25, in <module>
+    run(*(Q(s) for s in job.split(",")))
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_physical\next\cheap_improve\density_band\verify_v2.py", line 17, in run
+    r=check.replay(T,I,h,il=il,rho_lo=l)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_physical\next\cheap_improve\density_band\check_v2.py", line 98, in replay
+    if d>=21:raise ValueError((X,F,d,value))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: (Intv(a=Fraction(163743, 409600), b=Fraction(1309967, 3276800)), Intv(a=Fraction(11, 64), b=Fraction(23, 128)), 21, Fraction(-1081464803958720014021355628261306066964277185265297554054433867454074444943568239791551152574967803099560087, 444367297932795765110428424381647185038726533893969308447057062564811463763721686609409386423499439074181120000000))

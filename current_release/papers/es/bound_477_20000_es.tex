@@ -1,0 +1,129 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-nodecimaldot]{babel}
+\usepackage{lmodern,amsmath,amssymb,longtable,booktabs,array}
+\usepackage[margin=27mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Teorema}[section]
+\newtheorem{lemma}[theorem]{Lema}
+\author{Javier N\'u\~nez Gallego-Albertos}
+% \address{Author's institution}
+% \email{Author's email}
+% Personal independent-verification declaration is reserved for the author to complete.
+\date{4 de diciembre de 2026}
+
+\title{Un certificado racional exacto para mitades dispersas por debajo de $477/20000$}
+\begin{document}
+
+\begin{abstract}
+Se documenta la cota asistida por ordenador $\beta(G,w)<477/20000=0{,}02385$ para grafos finitos simples libres de triángulos, con pesos reales no negativos de suma uno. La demostración cubre el intervalo de densidades pertinente mediante 32 intervalos racionales cerrados. Se emplean 33 combinaciones positivas de desigualdades físicas, con dos casos complementarios en un intervalo, y 13.530 precios racionales estrictamente negativos sobre los 410 tipos de orden ocho libres de triángulos. El archivo adjunto conserva las derivaciones físicas, los certificados exactos, los recibos de recuento independiente y los códigos fuente. Conviene distinguir estas comprobaciones de la verificación formal: Lean 4.21.0 comprueba 33 instancias concretas de signos, pero todavía no está terminado el enlace completo en Lean entre un grafo ponderado y todas las filas físicas. La cota anterior, cuya cadena formal sí está ensamblada, se conserva por separado. Ninguno de estos resultados resuelve la cota conjeturada $1/50$ y no se afirma que haya habido revisión externa por pares.
+\end{abstract}
+\maketitle
+\section{Enunciado y alcance}
+Para un grafo finito simple $G=(V,E)$ y pesos $w_v\ge0$ con $\sum_vw_v=1$, definimos
+\begin{equation}\label{def}
+ E(f)=\sum_{\{u,v\}\in E}f_uf_v,\qquad
+ \rho=2E(w),\qquad
+ \beta(G,w)=\min_{0\le f\le w,\ \sum_vf_v=1/2}E(f).
+\end{equation}
+Cada arista se cuenta una sola vez. Los vértices de peso nulo pueden eliminarse. El coste interior de un corte $X\sqcup Y=V$ es $E(w|_X)+E(w|_Y)$.
+\begin{theorem}\label{main}
+Para todo grafo finito simple libre de triángulos y todo vector de pesos reales que satisfaga esas condiciones,
+\[\beta(G,w)<\frac{477}{20000}.\]
+\end{theorem}
+El enunciado se apoya en una demostración asistida por ordenador y en las desigualdades físicas que se describen a continuación y en el expediente de demostración adjunto. No se presenta como un teorema ya formalizado íntegramente en Lean. La cota anterior $49/2000-2^{-7000000}$ y el margen reforzado archivado $49/2000-2^{-40}$ pertenecen a otra cadena formal de certificados. No permiten atribuir al Teorema~\ref{main} una formalización completa.
+
+La cota $1/50$ propuesta por Erd\H{o}s sigue abierta. Las estimaciones publicadas de cortes de Balogh, Clemen y Lidick\'y~\cite{BCL} se identifican en las dependencias escritas donde se utilizan. Se reutilizan, con atribución y conservando el aviso MIT, la construcción pública por intersecciones de emparejamientos y el contador exacto de permutaciones de Eriksson~\cite{Eriksson}. La nueva cobertura por densidades y sus extensiones físicas se distinguen de ese antecedente. Se emplearon herramientas con asistencia de IA en la exploración de certificados, la programación, el desarrollo de pruebas y la redacción; se registra el alcance preciso de los verificadores sin afirmar una revisión especializada o por pares.
+
+\section{Reducción a un certificado finito}
+Sea $b=477/20000$ y supongamos que $\beta\ge b$ para un grafo y unos pesos fijos. La mitad proporcional $f=w/2$ da $\beta\le\rho/8$. La desigualdad ponderada de Mantel proporciona $\rho\le1/2$. Por tanto,
+\begin{equation}\label{domain}
+ \frac{477}{2500}=8b\le\rho\le\frac12.
+\end{equation}
+En este argumento no se promedian grafos ponderados distintos.
+
+Elegimos ocho vértices de manera independiente según $w$, permitiendo repeticiones. El grafo de adyacencia sobre las ocho posiciones es simple y libre de triángulos, incluso cuando coinciden vértices. Su tipo de isomorfismo pertenece a un catálogo de 410 tipos. Si $p_H$ es la probabilidad del tipo $H$, entonces $p_H\ge0$ y $\sum_Hp_H=1$.
+
+En cada intervalo de densidad, el certificado fija un umbral local $s\le b$, un piso del corte $I$ y multiplicadores racionales positivos $\mu_r$. Cada desigualdad física aporta un integrando $F_r$ sobre ocho posiciones cuya esperanza es no negativa bajo esas mismas premisas. El promedio sobre las $8!$ ordenaciones produce el precio $a_{r,H}$ en el tipo $H$. Así,
+\begin{equation}\label{contradiction}
+ 0\le\sum_r\mu_r\mathbb E F_r
+   =\sum_Hp_H L_H,\qquad
+ L_H=\sum_r\mu_r a_{r,H}.
+\end{equation}
+En los 33 programas, la tabla exacta satisface $L_H<0$ para los 410 tipos. La ecuación~\eqref{contradiction} resulta imposible. La aceptación exige negatividad racional estricta, no un óptimo numérico sujeto a tolerancias.
+
+\section{Desigualdades físicas y casos complementarios}
+El expediente de demostración contiene las hipótesis, las fórmulas y los contadores independientes de las familias activas. Los cuadrados ordinarios con raíces tienen la forma
+\[\mathbb E\left[\mathbf1_A\left(\mathbb E[Z\mid\text{raíces}]\right)^2\right]\ge0.
+\]
+La independencia condicional de los dos bloques de extensión representa el cuadrado sobre ocho posiciones. El argumento se mantiene cuando un margen de compra o de corte no negativo en cada realización multiplica al cuadrado. Una compra es un vector $0\le f\le w$ de masa $1/2$; la premisa $\beta\ge s$ implica $E(f)-s\ge0$. Todo corte tiene coste interior al menos $I$ en el intervalo correspondiente. Las asignaciones fraccionarias de colores se redondean de forma independiente para cada vértice físico, según sus recetas. Los argumentos con posiciones raíz deben conservar las colisiones; no cabe sustituir tácitamente el muestreo con reemplazo por uno inyectivo.
+
+Hay 13.039 apariciones de filas activas: 10.044 cuadrados ordinarios de banderas; 113 compras heredadas; 523 filas de corte firmado y de mitad con su complemento; 373 filas de antivecindario común y varianza; 940 cortes y cuotas con cuatro raíces; 106 compras equilibradas o cúbicas; 928 filas de densidad y cuotas independientes; diez presupuestos de independencia; y dos filas de casos complementarios. Estas cifras cuentan apariciones de filas, no los 13.530 precios finales de los tipos.
+
+Los pisos del corte se aplican en sus dominios de densidad y con sus umbrales declarados. El expediente conserva los siete pisos utilizados, los módulos algebraicos correspondientes y los recibos por bandas de densidad. Un piso demostrado en una banda no se aplica globalmente. El comprobador público de signos autentica esas entradas archivadas, pero no demuestra por sí solo su validez analítica: esta corresponde a las derivaciones físicas escritas y parcialmente formalizadas.
+
+Solo el intervalo $[5683/20000,1847/6400]$ necesita dos programas. Sea $S$ el suceso de que cuatro posiciones independientes induzcan $2K_2$, una arista con dos posiciones aisladas, o $P_4$. Escribimos $z=\Pr(S)$ y $t=2048/4823$. Para un suceso $B$ sobre otras cuatro posiciones independientes,
+\begin{equation}\label{split}
+ \mathbb E[(\mathbf1_S-t)\mathbf1_B]=(z-t)\Pr(B).
+\end{equation}
+En el caso $z\ge t$ se toma $B=C_4$ con multiplicador positivo $31686649379189147/10^{19}$. En el caso $z\le t$ se invierte el signo y se emplea el tipo de una sola arista, con multiplicador $5259897051797777/(25\cdot10^{18})$. La igualdad $z=t$ pertenece a ambos casos. Los dos programas comparten intervalo, piso y pivote; sus precios máximos exactos son negativos. La bifurcación es exhaustiva para un grafo fijo y no supone que toda distribución de tipos de ocho posiciones satisfaga una rama determinada.
+
+\section{Cobertura cerrada de las densidades}
+La Tabla~\ref{cover} se genera directamente a partir del manifiesto inmutable. Los intervalos consecutivos comparten sus extremos cerrados. El primero comienza en $19/100<477/2500$ y el último termina en $1/2$. Cada fila utiliza un programa, salvo la pareja indicada. Todos los umbrales locales son a lo sumo $b$, por lo que $\beta\ge b$ implica la premisa local de mitad. La cobertura, junto con \eqref{domain} y \eqref{contradiction}, demuestra el Teorema~\ref{main} empleando las derivaciones físicas del expediente. Ningún umbral experimental menor forma parte del enunciado.
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{@{}rllll@{}}
+\caption{Cobertura exacta por intervalos y premisas físicas locales.}\label{cover}\\\toprule
+No. & $\rho$: intervalo & $s$ & $I$ & Casos\\\midrule\endfirsthead
+\toprule
+No. & $\rho$: intervalo & $s$ & $I$ & Casos\\\midrule\endhead
+1 & $[\frac{19}{100},\frac{1243}{5000}]$ & $\frac{19}{800}$ & $\frac{196871}{5000000}$ & 1\\[4pt]
+2 & $[\frac{1243}{5000},\frac{2131}{8000}]$ & $\frac{119}{5000}$ & $\frac{78999}{2000000}$ & 1\\[4pt]
+3 & $[\frac{2131}{8000},\frac{22021}{80000}]$ & $\frac{119}{5000}$ & $\frac{78999}{2000000}$ & 1\\[4pt]
+4 & $[\frac{22021}{80000},\frac{44753}{160000}]$ & $\frac{477}{20000}$ & $\frac{3962471}{100000000}$ & 1\\[4pt]
+5 & $[\frac{44753}{160000},\frac{7}{25}]$ & $\frac{477}{20000}$ & $\frac{3962471}{100000000}$ & 1\\[4pt]
+6 & $[\frac{7}{25},\frac{5683}{20000}]$ & $\frac{477}{20000}$ & $\frac{799}{20000}$ & 1\\[4pt]
+7 & $[\frac{5683}{20000},\frac{1847}{6400}]$ & $\frac{477}{20000}$ & $\frac{799}{20000}$ & 2\\[4pt]
+8 & $[\frac{1847}{6400},\frac{291}{1000}]$ & $\frac{477}{20000}$ & $\frac{799}{20000}$ & 1\\[4pt]
+9 & $[\frac{291}{1000},\frac{23443}{80000}]$ & $\frac{477}{20000}$ & $\frac{799}{20000}$ & 1\\[4pt]
+10 & $[\frac{23443}{80000},\frac{189}{640}]$ & $\frac{477}{20000}$ & $\frac{799}{20000}$ & 1\\[4pt]
+11 & $[\frac{189}{640},\frac{47597}{160000}]$ & $\frac{477}{20000}$ & $\frac{799}{20000}$ & 1\\[4pt]
+12 & $[\frac{47597}{160000},\frac{299}{1000}]$ & $\frac{477}{20000}$ & $\frac{799}{20000}$ & 1\\[4pt]
+13 & $[\frac{299}{1000},\frac{3}{10}]$ & $\frac{477}{20000}$ & $\frac{799}{20000}$ & 1\\[4pt]
+14 & $[\frac{3}{10},\frac{301}{1000}]$ & $\frac{477}{20000}$ & $\frac{799}{20000}$ & 1\\[4pt]
+15 & $[\frac{301}{1000},\frac{151}{500}]$ & $\frac{477}{20000}$ & $\frac{799}{20000}$ & 1\\[4pt]
+16 & $[\frac{151}{500},\frac{379}{1250}]$ & $\frac{477}{20000}$ & $\frac{1}{25}$ & 1\\[4pt]
+17 & $[\frac{379}{1250},\frac{761}{2500}]$ & $\frac{477}{20000}$ & $\frac{1}{25}$ & 1\\[4pt]
+18 & $[\frac{761}{2500},\frac{49019}{160000}]$ & $\frac{477}{20000}$ & $\frac{1997}{50000}$ & 1\\[4pt]
+19 & $[\frac{49019}{160000},\frac{617}{2000}]$ & $\frac{477}{20000}$ & $\frac{7949}{200000}$ & 1\\[4pt]
+20 & $[\frac{617}{2000},\frac{4973}{16000}]$ & $\frac{477}{20000}$ & $\frac{7949}{200000}$ & 1\\[4pt]
+21 & $[\frac{4973}{16000},\frac{313}{1000}]$ & $\frac{477}{20000}$ & $\frac{7949}{200000}$ & 1\\[4pt]
+22 & $[\frac{313}{1000},\frac{50441}{160000}]$ & $\frac{477}{20000}$ & $\frac{7949}{200000}$ & 1\\[4pt]
+23 & $[\frac{50441}{160000},\frac{3197}{10000}]$ & $\frac{477}{20000}$ & $\frac{7949}{200000}$ & 1\\[4pt]
+24 & $[\frac{3197}{10000},\frac{8}{25}]$ & $\frac{477}{20000}$ & $\frac{7949}{200000}$ & 1\\[4pt]
+25 & $[\frac{8}{25},\frac{13}{40}]$ & $\frac{477}{20000}$ & $\frac{3962471}{100000000}$ & 1\\[4pt]
+26 & $[\frac{13}{40},\frac{33}{100}]$ & $\frac{477}{20000}$ & $\frac{3962471}{100000000}$ & 1\\[4pt]
+27 & $[\frac{33}{100},\frac{67}{200}]$ & $\frac{477}{20000}$ & $\frac{3962471}{100000000}$ & 1\\[4pt]
+28 & $[\frac{67}{200},\frac{17}{50}]$ & $\frac{477}{20000}$ & $\frac{3962471}{100000000}$ & 1\\[4pt]
+29 & $[\frac{17}{50},\frac{7}{20}]$ & $\frac{477}{20000}$ & $\frac{3962471}{100000000}$ & 1\\[4pt]
+30 & $[\frac{7}{20},\frac{7197}{20000}]$ & $\frac{119}{5000}$ & $\frac{78999}{2000000}$ & 1\\[4pt]
+31 & $[\frac{7197}{20000},\frac{2}{5}]$ & $\frac{19}{800}$ & $\frac{196871}{5000000}$ & 1\\[4pt]
+32 & $[\frac{2}{5},\frac{1}{2}]$ & $\frac{19}{800}$ & $\frac{196871}{5000000}$ & 1\\[4pt]
+\bottomrule\end{longtable}\endgroup
+
+\section{Registro de verificación y expediente de demostración}
+El manifiesto congelado tiene SHA-256
+\begin{center}\scriptsize\texttt{64e639a0632a0acfce947a174ab59036b72ea7b5076bd8756cd3de5a27d8feb9}.\end{center}
+Fija 189 archivos inmutables. El depósito conserva además las derivaciones de las familias físicas y los recibos de recuento independiente. Un comprobador escrito solo con la biblioteca estándar de Python vuelve a comprobar signos exactos, multiplicadores, extremos de densidad, direcciones de las ramas y correspondencia con las tablas concretas de Lean. Esta ejecución no reconstruye todos los coeficientes físicos. Los recibos de permutaciones independientes se conservan con su alcance específico. Reproducir los módulos de signos no completa el puente analítico.
+
+El expediente adjunto contiene el argumento universal, la tabla de dependencias por familias, la derivación de los dos cuartetos, la exhaustividad del catálogo, los cuadrados Gram con raíces, las fórmulas de cortes residuales, el redondeo con raíces fraccionarias, las derivaciones de pisos y el contador heredado con licencia MIT. Conserva también ensayos fallidos, que sus registros distinguen de la cobertura congelada aceptada; no constituyen nuevos teoremas. Los cuatro artículos bilingües anteriores siguen disponibles como entrega científica fechada. Esta nota actualiza la cota universal y el estado de la antigua frontera $489/20000$.
+
+Queda por terminar la interpretación íntegra en Lean de las filas físicas activas y de la extracción de sus coeficientes. También está pendiente la validación especializada independiente. Esta entrega no resuelve la conjetura de $1/50$ ni las cuestiones estructurales que permanecen abiertas. No se ha asignado una licencia nueva al trabajo original; se conservan los avisos de licencia de terceros.
+
+\begin{thebibliography}{9}
+\bibitem{BCL} J. Balogh, F. C. Clemen and B. Lidick\'y, \emph{Max cuts in triangle-free graphs}, European Conference on Combinatorics, Graph Theory and Applications (2021), 509--514. \url{https://arxiv.org/abs/2103.14179}.
+\bibitem{Eriksson} L. Eriksson, \emph{Sparse Halves in Triangle-Free Graphs Below 1/40}, author-issued manuscript and MIT research repository (2026), revision \texttt{b4e09ef25b7f0998e0ae1c01c39f795f07902fdb}. \url{https://github.com/lluiseriksson/erdos128-matching-intersection}. Independent peer review is not asserted.
+\end{thebibliography}
+\end{document}

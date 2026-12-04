@@ -1,0 +1,4 @@
+'HybridFiniteLift.sampleWeight_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridFiniteLift.iid_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridFiniteLift.collision_nonedge' does not depend on any axioms
+'HybridFiniteLift.realization_by_type' depends on axioms: [propext, Classical.choice, Quot.sound]

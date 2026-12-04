@@ -1,0 +1,123 @@
+{
+  "status": "PROVED_WITH_SCOPE",
+  "domain": "finite weighted unit-capacity simplex; beta >= 243/10000; rho <= 3197/10000",
+  "source_dual": "12a05da9355fe3c11f02df4478890ac3d28958740352e55362eb57b90c5d0606",
+  "previous_manifest": "e78e95d10d44395c4f8a3eca74cb2ba16f39f22d815b72e993e8814a4ff74955",
+  "physically_linked_HC_rows": 14,
+  "all_8_position_prices_as_integer_permutation_expression": 5740,
+  "concrete_kernel_price_entries": 71,
+  "standalone_integer_cross_checks_per_entry": 2,
+  "remaining_non_Gram_non_HC_terms": 36,
+  "axioms_at_most": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "compiled": {
+    "HCPhys": {
+      "toolchain": "4.21.0",
+      "seconds": 16.29699999996228,
+      "source": "d0a314eba04f927b169df6f0a2628801060507f04b7c038f6c4f3edfcc6001ac",
+      "object": "37502c58a83cbac9a2b65849b3085ec6eef14e59a6d6d891fdb231d8e869d5c4",
+      "output": "'HybridHC.markedEight' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "HCPair": {
+      "toolchain": "4.21.0",
+      "seconds": 10.01600000000326,
+      "source": "be929d2804a0455ecbe971a5792f616dfbc9b5013259e632f14e171d65166879",
+      "object": "4b9388e97ea3f376f756c6cf8940091a2adc2743f18cd120251d1573b728d9ad",
+      "output": "'HybridFiniteLift.HC.weighted_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'HybridFiniteLift.HC.pair_expect' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "HCConcrete": {
+      "toolchain": "4.21.0",
+      "seconds": 4.671999999962281,
+      "source": "9785c73e096dad2f78f7b8e2e87169f2ae02ede4dcefc3a6dad33d9ad25e042d",
+      "object": "2fab24be25f92c71f903fc5a6e5ea58fa04f21717cf96d3c81a68b51ff64190e",
+      "output": "'HybridFiniteLift.HC.physical_host' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "HCRecipeData": {
+      "toolchain": "4.21.0",
+      "seconds": 8.26600000000326,
+      "source": "649f82dd8dc5d35fc99b7c7478535f1fdb2ab7c0d5690b651d1706257bb4b24d",
+      "object": "5b93e63bf3689084991137c8098013d62aaec06f6967cd36abaee56e155de1e2",
+      "output": ""
+    },
+    "HCInteger": {
+      "toolchain": "4.21.0",
+      "seconds": 18.45300000003772,
+      "source": "bea74c36ebfdf506e29fcb6cf7d81bad6355c24d04f33a635dca815913e16f28",
+      "object": "b5729680705539ad15d8c9d6280ac4c22e807a5712d82efd3f59e8a55a80c5bf",
+      "output": "'HybridFiniteLift.HC.exact_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'HybridFiniteLift.HC.actual_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "HCHostZero": {
+      "toolchain": "4.21.0",
+      "seconds": 6.671999999962281,
+      "source": "bb27333fd89a6dc6306670a0745d3ac9ec2a842ed0dfa0999adb910069b5c5e0",
+      "object": "f99a424d292e0f60b4c9215da69b46509e51051f3d1832e1cf600d8110123301",
+      "output": "'HybridFiniteLift.HC.empty_prices' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "HCCoverSearch": {
+      "toolchain": "4.21.0",
+      "seconds": 9.172000000020489,
+      "source": "2a8cb58641f39eeda41ee49f1a43adaad088898005e215c631bce2c60988f313",
+      "object": "5ca1840d5b33d888c1ed309f93bbd97e66879cad8be054ccda5ad3c752ba9fb3",
+      "output": "'HybridFiniteLift.HC.traverse_sound' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "HCSparse": {
+      "toolchain": "4.21.0",
+      "seconds": 5.672000000020489,
+      "source": "23df1755aaf1bf3a0e868514ee3aede7053933260592c90fc0e4fe95922acb3c",
+      "object": "f572c9a767e993cccb0860fb1a4d3fcf65ab3226d58b2f3d75976f6ee13de0a5",
+      "output": "'HybridFiniteLift.HC.sparse_total' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "HCExample365": {
+      "toolchain": "4.21.0",
+      "seconds": 28.79700000002049,
+      "source": "984c4c39ab4ad1d6ef30ca7ce73ccfe66d2d6591139b5317eadad4021f140213",
+      "object": "5559d0b1cc5055f909cc18f8ecf5ae524dd0ff6c19e037d34cad6e003faadffa",
+      "output": "'HybridFiniteLift.HC.price365' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "HCTwoSlots": {
+      "toolchain": "4.21.0",
+      "seconds": 15.51600000000326,
+      "source": "5d435eaf154e344677c1d87726d1532c7dd36569e801070e5b2da61760070488",
+      "object": "a4343cd4d5542be9dafa084979523fe239d333f2184ea6a3bf39982add891da3",
+      "output": "'HybridFiniteLift.HC.grouped' depends on axioms: [propext, Classical.choice, Quot.sound]\n'HybridFiniteLift.HC.change_root_order' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "HCProfiles": {
+      "toolchain": "4.21.0",
+      "seconds": 12.937999999965541,
+      "source": "0822316918e062ccee846ef39301f4db2582d11ee4b8d59ed82dbb7ebede7ad1",
+      "object": "ad10e054bd004f555d64aecc55c23197b9c96a9b171c20e4872b27f5f8c4f1ef",
+      "output": "'HybridFiniteLift.HC.split_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]\n'HybridFiniteLift.HC.profile_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "HCCompleteBipartite": {
+      "toolchain": "4.21.0",
+      "seconds": 13.264999999955762,
+      "source": "d9b91000bc802d15dcf805ba1efd92fff727850970ed0f01434facfd9b9f3653",
+      "object": "860be2df718f0de88dd42b10066b3c5ad779bfa5f6591e011c089700f9f09f44",
+      "output": "'HybridFiniteLift.HC.omit_complete' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "HCLedger": {
+      "toolchain": "4.21.0",
+      "seconds": 27.01500000001397,
+      "source": "03f88c9e715a16c1cd20256f3722ad1b52f06e862aff9712a1986a0993f7a268",
+      "object": "452dd7705632f165c1d3b8db2e0fac7db409189a35550b7a3e212bb86c17ebaa",
+      "output": "'HybridFiniteLift.HC.ledger_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'HybridFiniteLift.HC.surviving36' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "HCRank": {
+      "toolchain": "4.21.0",
+      "seconds": 1.952999999979511,
+      "source": "8c5d88ecaa7bfdd2ca25e8e63452236a5ae63db8a4657ed6fb2d7645de48bf85",
+      "object": "4df3173c129bc56158abdc0a8097a3d90d5155aed17f20568333b3e8fd37e343",
+      "output": "'HybridFiniteLift.HC.unrank_apply' depends on axioms: [propext, Classical.choice, Quot.sound]\n'HybridFiniteLift.HC.rank_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  },
+  "external_receipts": {
+    "hc243_arithmetic_receipt.json": "c0067da83649d0ca0a7dab90632da8670947c2884fab063ffe617aa3b49e4082",
+    "hc243_factorized_receipt.json": "f5da46bbc72697c56402d78f21e32f85322e7f44ac18f8e8e3b2a58a188cd687",
+    "hc_sparse_support_receipt.json": "0cedeb4a2356ceffe6372afc985b7279df9b3a841fe22918232b5f549e3401fb",
+    "hc243_remaining36.json": "aa568410c2b8426a83d60d7bd2ea47ad87461cad1086aab3c39f0008ddcd9864"
+  },
+  "scope": "HC prices for all 410 hosts have two external exhaustive replays. The in-kernel source explicitly checks 71 numerical HC prices and the arithmetic semantics for all 5740. The independent Gram recount and its outstanding semantic table match are recorded in the previous manifest."
+}

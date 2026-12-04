@@ -1,0 +1,31 @@
+{
+  "assertion": "For every finite simple triangle-free graph with a normalized nonnegative real weighting, if some actual cut costs at most 1/25 then beta<23999999/1000000000.",
+  "proof": "CHEAP_CUT_STABILITY.md",
+  "external_published_input": "none in cheap-cut branch",
+  "downstream": "printed BCL 1.2(b,c) also gives the same strict threshold on the two density tails",
+  "controls": 65,
+  "formal_scope": "Finite signed four-cycle identity, parity and trace estimates, physical first-moment stabilization, numeric separation. Full end-to-end typed assembly from arbitrary cut to final bound remains open.",
+  "files": {
+    "CHEAP_CUT_STABILITY.md": "3e4d3586eb710b758f053de14456764de125b83c79d4f827690192b8d9c572a2",
+    "cheap_stability.py": "c37b7fcaae713d17240e3123a615958bb892bfb334ce2569a75c17bbeb26c399",
+    "cheap_stability.json": "384e38b52240456703f21d4d7966a09a4ea1ab1a5e202bdf65da457b53b38cf4",
+    "cheap_verify.py": "4178f6a3779cfe0895526d9fbe7fb200f418d229ccd04a46035422031f0e927f",
+    "cheap_replay.json": "e33454a2ba41563da4206615dd80e88e281a40a0cd0162483c752bb282364a7f",
+    "two_root_checks.py": "60568fc79e357dfae3881542d96201c8446ef3f5d2325556c17234aee1689d6e",
+    "two_root_witnesses.json": "243028bddf8c3b02306902c4d8786ccd498c59608a12333b86fbb4e95fb7179b",
+    "global_bridge_checks.py": "c8d5116aadcdb9143bcfacc120574444bd03c3b2ac773547ce5dc31947daac8b",
+    "cheap_freeze.py": "2cfba0a125657e12ca2db0f5231eed76637c6b6c2c03b9e61cfdc0a5de15f237",
+    "TwoRootCut.lean": "d9018ff7eb16337f47b0e833dd6ab4895ba6c0fe511638f82e380c3f736f6629",
+    "TwoRootCut.olean": "44d1602070e7db4eb5e040727be690114f6da6627e284bb1145e253859e9cc67",
+    "TwoRootCut.log": "59203106e608e57a8586363ef61c728810b6757ea2429465bad5cfce514512ce",
+    "CheapMomentStability.lean": "75b71ab9eb15af286c35dc11536eb840c69fc9476e1d8b990585dca2bf786f37",
+    "CheapMomentStability.olean": "f85c2563586d53184348963a409b322c10f95f4b1d98f819170f51fd55285c9a",
+    "CheapMomentStability.log": "97626c7db879f977bcc3683247560dad6780faaa532f097cdd0eb3b5d69d84a4",
+    "CheapPhysicalMoment.lean": "c130aabb58cc2a56954d940fa7d16bb13997a6d7358426750f92e4d1340d1782",
+    "CheapPhysicalMoment.olean": "705ade3b1260115f11001a9a947e21c1cca00b11f615b05e987bc15ecb8b1d04",
+    "CheapPhysicalMoment.log": "d261c21709b0d50c3317e878913f75c00e4841be0040f8a4c982dfde0c72f2a2",
+    "CheapArithmetic.lean": "3c8940c6f05433cb82ae0126f655bf9ee8761b8a805ea7f7c03c8869cef7f21b",
+    "CheapArithmetic.olean": "5603757940c1e55f487bf3dbe6bd1635727a8e41982a8d52721d719d28fc70ce",
+    "CheapArithmetic.log": "6dc9a9557dcd4b7ad3a0c0c2e3da3985c4f6bd99cbef7d861ef2354c40eb1568"
+  }
+}

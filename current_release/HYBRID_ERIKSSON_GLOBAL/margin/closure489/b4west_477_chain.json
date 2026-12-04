@@ -1,0 +1,449 @@
+{
+  "sha": "64e639a0632a0acfce947a174ab59036b72ea7b5076bd8756cd3de5a27d8feb9",
+  "hashes": 189,
+  "slabs": [
+    {
+      "lo": "19/100",
+      "hi": "1243/5000",
+      "certified_threshold": "19/800",
+      "required": "196871/5000000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean"
+      ],
+      "actual": "3962471/100000000",
+      "dual_count": 1
+    },
+    {
+      "lo": "1243/5000",
+      "hi": "2131/8000",
+      "certified_threshold": "119/5000",
+      "required": "78999/2000000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean"
+      ],
+      "actual": "3962471/100000000",
+      "dual_count": 1
+    },
+    {
+      "lo": "2131/8000",
+      "hi": "22021/80000",
+      "certified_threshold": "119/5000",
+      "required": "78999/2000000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean"
+      ],
+      "actual": "3962471/100000000",
+      "dual_count": 1
+    },
+    {
+      "lo": "22021/80000",
+      "hi": "44753/160000",
+      "certified_threshold": "477/20000",
+      "required": "3962471/100000000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean"
+      ],
+      "actual": "3962471/100000000",
+      "dual_count": 1
+    },
+    {
+      "lo": "44753/160000",
+      "hi": "7/25",
+      "certified_threshold": "477/20000",
+      "required": "3962471/100000000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean"
+      ],
+      "actual": "3962471/100000000",
+      "dual_count": 1
+    },
+    {
+      "lo": "7/25",
+      "hi": "5683/20000",
+      "certified_threshold": "477/20000",
+      "required": "799/20000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean",
+        "c2_physical/next/cheap_improve/density_band/bound_477d20000_199d5000_7d25_151d500_0.json",
+        "c2_physical/next/cheap_improve/density_band/v9_bound_119d5000_499d12500_7d25_151d500_199d5000.json",
+        "c2_physical/next/cheap_improve/density_band/v4_bound_477d20000_799d20000_7d25_151d500_3987d100000.json"
+      ],
+      "actual": "799/20000",
+      "dual_count": 1
+    },
+    {
+      "lo": "5683/20000",
+      "hi": "1847/6400",
+      "certified_threshold": "477/20000",
+      "required": "799/20000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean",
+        "c2_physical/next/cheap_improve/density_band/bound_477d20000_199d5000_7d25_151d500_0.json",
+        "c2_physical/next/cheap_improve/density_band/v9_bound_119d5000_499d12500_7d25_151d500_199d5000.json",
+        "c2_physical/next/cheap_improve/density_band/v4_bound_477d20000_799d20000_7d25_151d500_3987d100000.json"
+      ],
+      "actual": "799/20000",
+      "dual_count": 2
+    },
+    {
+      "lo": "1847/6400",
+      "hi": "291/1000",
+      "certified_threshold": "477/20000",
+      "required": "799/20000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean",
+        "c2_physical/next/cheap_improve/density_band/bound_477d20000_199d5000_7d25_151d500_0.json",
+        "c2_physical/next/cheap_improve/density_band/v9_bound_119d5000_499d12500_7d25_151d500_199d5000.json",
+        "c2_physical/next/cheap_improve/density_band/v4_bound_477d20000_799d20000_7d25_151d500_3987d100000.json"
+      ],
+      "actual": "799/20000",
+      "dual_count": 1
+    },
+    {
+      "lo": "291/1000",
+      "hi": "23443/80000",
+      "certified_threshold": "477/20000",
+      "required": "799/20000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean",
+        "c2_physical/next/cheap_improve/density_band/bound_477d20000_199d5000_7d25_151d500_0.json",
+        "c2_physical/next/cheap_improve/density_band/v9_bound_119d5000_499d12500_7d25_151d500_199d5000.json",
+        "c2_physical/next/cheap_improve/density_band/v4_bound_477d20000_799d20000_7d25_151d500_3987d100000.json"
+      ],
+      "actual": "799/20000",
+      "dual_count": 1
+    },
+    {
+      "lo": "23443/80000",
+      "hi": "189/640",
+      "certified_threshold": "477/20000",
+      "required": "799/20000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean",
+        "c2_physical/next/cheap_improve/density_band/bound_477d20000_199d5000_7d25_151d500_0.json",
+        "c2_physical/next/cheap_improve/density_band/v9_bound_119d5000_499d12500_7d25_151d500_199d5000.json",
+        "c2_physical/next/cheap_improve/density_band/v4_bound_477d20000_799d20000_7d25_151d500_3987d100000.json"
+      ],
+      "actual": "799/20000",
+      "dual_count": 1
+    },
+    {
+      "lo": "189/640",
+      "hi": "47597/160000",
+      "certified_threshold": "477/20000",
+      "required": "799/20000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean",
+        "c2_physical/next/cheap_improve/density_band/bound_477d20000_199d5000_7d25_151d500_0.json",
+        "c2_physical/next/cheap_improve/density_band/v9_bound_119d5000_499d12500_7d25_151d500_199d5000.json",
+        "c2_physical/next/cheap_improve/density_band/v4_bound_477d20000_799d20000_7d25_151d500_3987d100000.json"
+      ],
+      "actual": "799/20000",
+      "dual_count": 1
+    },
+    {
+      "lo": "47597/160000",
+      "hi": "299/1000",
+      "certified_threshold": "477/20000",
+      "required": "799/20000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean",
+        "c2_physical/next/cheap_improve/density_band/bound_477d20000_199d5000_7d25_151d500_0.json",
+        "c2_physical/next/cheap_improve/density_band/v9_bound_119d5000_499d12500_7d25_151d500_199d5000.json",
+        "c2_physical/next/cheap_improve/density_band/v4_bound_477d20000_799d20000_7d25_151d500_3987d100000.json"
+      ],
+      "actual": "799/20000",
+      "dual_count": 1
+    },
+    {
+      "lo": "299/1000",
+      "hi": "3/10",
+      "certified_threshold": "477/20000",
+      "required": "799/20000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean",
+        "c2_physical/next/cheap_improve/density_band/bound_477d20000_199d5000_7d25_151d500_0.json",
+        "c2_physical/next/cheap_improve/density_band/v9_bound_119d5000_499d12500_7d25_151d500_199d5000.json",
+        "c2_physical/next/cheap_improve/density_band/v4_bound_477d20000_799d20000_7d25_151d500_3987d100000.json"
+      ],
+      "actual": "799/20000",
+      "dual_count": 1
+    },
+    {
+      "lo": "3/10",
+      "hi": "301/1000",
+      "certified_threshold": "477/20000",
+      "required": "799/20000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean",
+        "c2_physical/next/cheap_improve/density_band/bound_477d20000_199d5000_7d25_151d500_0.json",
+        "c2_physical/next/cheap_improve/density_band/v9_bound_119d5000_499d12500_7d25_151d500_199d5000.json",
+        "c2_physical/next/cheap_improve/density_band/v4_bound_477d20000_799d20000_7d25_151d500_3987d100000.json"
+      ],
+      "actual": "799/20000",
+      "dual_count": 1
+    },
+    {
+      "lo": "301/1000",
+      "hi": "151/500",
+      "certified_threshold": "477/20000",
+      "required": "799/20000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean",
+        "c2_physical/next/cheap_improve/density_band/bound_477d20000_199d5000_7d25_151d500_0.json",
+        "c2_physical/next/cheap_improve/density_band/v9_bound_119d5000_499d12500_7d25_151d500_199d5000.json",
+        "c2_physical/next/cheap_improve/density_band/v4_bound_477d20000_799d20000_7d25_151d500_3987d100000.json"
+      ],
+      "actual": "799/20000",
+      "dual_count": 1
+    },
+    {
+      "lo": "151/500",
+      "hi": "379/1250",
+      "certified_threshold": "477/20000",
+      "required": "1/25",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean",
+        "c2_physical/next/cheap_improve/density_band/bound_477d20000_397d10000_151d500_8d25_0.json",
+        "c2_physical/next/cheap_improve/density_band/v9_bound_119d5000_1993d50000_151d500_49019d160000_397d10000.json",
+        "c2_physical/next/cheap_improve/density_band/v5_bound_477d20000_1997d50000_151d500_49019d160000_7949d200000.json",
+        "c2_physical/next/cheap_improve/density_band/v8_bound_477d20000_1d25_151d500_49019d160000_1997d50000.json"
+      ],
+      "actual": "1/25",
+      "dual_count": 1
+    },
+    {
+      "lo": "379/1250",
+      "hi": "761/2500",
+      "certified_threshold": "477/20000",
+      "required": "1/25",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean",
+        "c2_physical/next/cheap_improve/density_band/bound_477d20000_397d10000_151d500_8d25_0.json",
+        "c2_physical/next/cheap_improve/density_band/v9_bound_119d5000_1993d50000_151d500_49019d160000_397d10000.json",
+        "c2_physical/next/cheap_improve/density_band/v5_bound_477d20000_1997d50000_151d500_49019d160000_7949d200000.json",
+        "c2_physical/next/cheap_improve/density_band/v8_bound_477d20000_1d25_151d500_49019d160000_1997d50000.json"
+      ],
+      "actual": "1/25",
+      "dual_count": 1
+    },
+    {
+      "lo": "761/2500",
+      "hi": "49019/160000",
+      "certified_threshold": "477/20000",
+      "required": "1997/50000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean",
+        "c2_physical/next/cheap_improve/density_band/bound_477d20000_397d10000_151d500_8d25_0.json",
+        "c2_physical/next/cheap_improve/density_band/v9_bound_119d5000_1993d50000_151d500_49019d160000_397d10000.json",
+        "c2_physical/next/cheap_improve/density_band/v5_bound_477d20000_1997d50000_151d500_49019d160000_7949d200000.json"
+      ],
+      "actual": "1997/50000",
+      "dual_count": 1
+    },
+    {
+      "lo": "49019/160000",
+      "hi": "617/2000",
+      "certified_threshold": "477/20000",
+      "required": "7949/200000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean",
+        "c2_physical/next/cheap_improve/density_band/bound_477d20000_397d10000_151d500_8d25_0.json",
+        "c2_physical/next/cheap_improve/density_band/v3_bound_477d20000_7949d200000_151d500_8d25_397d10000.json"
+      ],
+      "actual": "7949/200000",
+      "dual_count": 1
+    },
+    {
+      "lo": "617/2000",
+      "hi": "4973/16000",
+      "certified_threshold": "477/20000",
+      "required": "7949/200000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean",
+        "c2_physical/next/cheap_improve/density_band/bound_477d20000_397d10000_151d500_8d25_0.json",
+        "c2_physical/next/cheap_improve/density_band/v3_bound_477d20000_7949d200000_151d500_8d25_397d10000.json"
+      ],
+      "actual": "7949/200000",
+      "dual_count": 1
+    },
+    {
+      "lo": "4973/16000",
+      "hi": "313/1000",
+      "certified_threshold": "477/20000",
+      "required": "7949/200000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean",
+        "c2_physical/next/cheap_improve/density_band/bound_477d20000_397d10000_151d500_8d25_0.json",
+        "c2_physical/next/cheap_improve/density_band/v3_bound_477d20000_7949d200000_151d500_8d25_397d10000.json"
+      ],
+      "actual": "7949/200000",
+      "dual_count": 1
+    },
+    {
+      "lo": "313/1000",
+      "hi": "50441/160000",
+      "certified_threshold": "477/20000",
+      "required": "7949/200000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean",
+        "c2_physical/next/cheap_improve/density_band/bound_477d20000_397d10000_151d500_8d25_0.json",
+        "c2_physical/next/cheap_improve/density_band/v3_bound_477d20000_7949d200000_151d500_8d25_397d10000.json"
+      ],
+      "actual": "7949/200000",
+      "dual_count": 1
+    },
+    {
+      "lo": "50441/160000",
+      "hi": "3197/10000",
+      "certified_threshold": "477/20000",
+      "required": "7949/200000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean",
+        "c2_physical/next/cheap_improve/density_band/bound_477d20000_397d10000_151d500_8d25_0.json",
+        "c2_physical/next/cheap_improve/density_band/v3_bound_477d20000_7949d200000_151d500_8d25_397d10000.json"
+      ],
+      "actual": "7949/200000",
+      "dual_count": 1
+    },
+    {
+      "lo": "3197/10000",
+      "hi": "8/25",
+      "certified_threshold": "477/20000",
+      "required": "7949/200000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean",
+        "c2_physical/next/cheap_improve/density_band/bound_477d20000_397d10000_151d500_8d25_0.json",
+        "c2_physical/next/cheap_improve/density_band/v3_bound_477d20000_7949d200000_151d500_8d25_397d10000.json"
+      ],
+      "actual": "7949/200000",
+      "dual_count": 1
+    },
+    {
+      "lo": "8/25",
+      "hi": "13/40",
+      "certified_threshold": "477/20000",
+      "required": "3962471/100000000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean"
+      ],
+      "actual": "3962471/100000000",
+      "dual_count": 1
+    },
+    {
+      "lo": "13/40",
+      "hi": "33/100",
+      "certified_threshold": "477/20000",
+      "required": "3962471/100000000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean"
+      ],
+      "actual": "3962471/100000000",
+      "dual_count": 1
+    },
+    {
+      "lo": "33/100",
+      "hi": "67/200",
+      "certified_threshold": "477/20000",
+      "required": "3962471/100000000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean"
+      ],
+      "actual": "3962471/100000000",
+      "dual_count": 1
+    },
+    {
+      "lo": "67/200",
+      "hi": "17/50",
+      "certified_threshold": "477/20000",
+      "required": "3962471/100000000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean"
+      ],
+      "actual": "3962471/100000000",
+      "dual_count": 1
+    },
+    {
+      "lo": "17/50",
+      "hi": "7/20",
+      "certified_threshold": "477/20000",
+      "required": "3962471/100000000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean"
+      ],
+      "actual": "3962471/100000000",
+      "dual_count": 1
+    },
+    {
+      "lo": "7/20",
+      "hi": "7197/20000",
+      "certified_threshold": "119/5000",
+      "required": "78999/2000000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean"
+      ],
+      "actual": "3962471/100000000",
+      "dual_count": 1
+    },
+    {
+      "lo": "7197/20000",
+      "hi": "2/5",
+      "certified_threshold": "19/800",
+      "required": "196871/5000000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean"
+      ],
+      "actual": "3962471/100000000",
+      "dual_count": 1
+    },
+    {
+      "lo": "2/5",
+      "hi": "1/2",
+      "certified_threshold": "19/800",
+      "required": "196871/5000000",
+      "premises": [
+        "c2_marked/FloorPrice477D20000.lean"
+      ],
+      "actual": "3962471/100000000",
+      "dual_count": 1
+    }
+  ],
+  "floors": {
+    "196871/5000000": 3,
+    "78999/2000000": 3,
+    "3962471/100000000": 7,
+    "799/20000": 10,
+    "1/25": 2,
+    "1997/50000": 1,
+    "7949/200000": 6
+  },
+  "rows": {
+    "gram": 10044,
+    "edgesh": 35,
+    "edgebase": 16,
+    "C086all": 244,
+    "HC": 503,
+    "nebase": 17,
+    "e2sos": 45,
+    "C086centre": 54,
+    "variance": 48,
+    "BAL": 5,
+    "CUB": 67,
+    "LG": 823,
+    "RATES": 3,
+    "FCUB": 31,
+    "upper": 9,
+    "RHOSOS": 8,
+    "FRC4": 104,
+    "C060b": 4,
+    "cut": 10,
+    "RC4": 836,
+    "lower": 88,
+    "B4S": 2,
+    "RCOST": 7,
+    "C060a": 6,
+    "IP4": 10,
+    "mincut": 20
+  },
+  "verified_prices": 13530
+}

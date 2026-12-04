@@ -1,0 +1,15 @@
+'HybridStructure.buyCheapest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridStructure.largerFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridStructure.blockProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridStructure.greedyQuota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridStructure.centeredGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridStructure.residualBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridStructure.concaveChord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridStructure.blockFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridStructure.twoBlockOptimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridStructure.outsideDiscount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridStructure.noShared' does not depend on any axioms
+'HybridStructure.varianceEnvelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridStructure.tangentSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HybridStructure.degreeBoxProducts' depends on axioms: [propext, Classical.choice, Quot.sound]
+

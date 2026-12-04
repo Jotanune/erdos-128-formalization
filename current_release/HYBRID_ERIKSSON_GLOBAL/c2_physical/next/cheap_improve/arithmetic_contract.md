@@ -1,0 +1,3 @@
+# Cierre aritmético Lean del modelo a 2397/100000
+
+La reducción física produce CheapDiscount.Model desde el grafo. El último objetivo es False desde ese registro a través de certificados racionales de intervalos. Se comienza por una celda piloto fuera del máximo y otra celda difícil; los cálculos de intervalos se reutilizan sólo cuando sus cotas de signo se pueden demostrar en Lean. Prueba barata: construir el predicado numérico y resolver verificador positivo/negativo de una celda con axiomas estándar. Cada módulo admite 57 segundos y una hebra. La verificación Python previa de toda la malla permanece congelada.

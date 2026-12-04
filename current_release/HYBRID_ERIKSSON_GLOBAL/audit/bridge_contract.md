@@ -1,0 +1,4 @@
+# Extensión de 6 a 8 muestras
+
+Objetivo verificable. Proyectar las 30 marginales archivadas a los 38 tipos de seis sitios sin color. Falsación barata mediante programación lineal sobre las 410 extensiones sin color con variables no negativas, proyección fija y posterior de la arista independiente en el intervalo de densidad de la caja. Añadir el funcional híbrido a umbral 489/20000 y tope 3197/10000. Cada separador debe superar comprobación racional en los 410 tipos y tener signo negativo al integrarse contra la marginal candidata. Presupuesto observable de cuatro catálogos por marginal y hasta 160 consultas auxiliares de densidad, 1 hilo y menos de 2700 s por script. La exclusión de una caja exige una desigualdad comprobada en todas sus leyes. Las proyecciones y certificados se guardan bajo el prefijo bridge.
+

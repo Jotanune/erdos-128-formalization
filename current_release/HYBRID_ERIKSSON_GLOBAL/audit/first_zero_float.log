@@ -1,0 +1,15 @@
+[AST Zero-Float Audit] verify_zero_float.py: float_literals=0, float_names=0 -> PASS
+[N=7 Zero-Float Verifier] cert=erdos128_n7_259_10000.json
+  SHA-256: 7d8805eef6ab694605b6815ac9c2aca3f39d0fad125f5a78fcbe1fa32254bb74
+  Target bound: beta <= 259/10000 = 0.025900
+  ALL 107 triangle-free 7-vertex graphs STRICTLY NEGATIVE! (18 SOS blocks, 353 squares)
+  Exact max L(H) = -0.0008083018 < 0  (min = -0.002626) -> PASS!
+  Exact rational eps = 111141502497043/137500000000000000
+
+[N=8 Zero-Float Verifier] cert=erdos128_n8_251_10000.json
+  SHA-256: 1880ac353e88354b6962e310d610b242043573bb8644ad5007bc7021beb14eee
+  Target bound: beta <= 251/10000 = 0.025100
+  Constructed exact integer Gram matrices from 1685 SOS + 88 rooted-SOS squares.
+  ALL 410 triangle-free 8-vertex graphs STRICTLY NEGATIVE!!
+  Exact max L(H) = -0.0006078000 < 0  (min = -2.058843) -> PASS!
+  Exact rational eps = 191457020617963/315000000000000000

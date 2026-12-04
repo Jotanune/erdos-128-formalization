@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\global\official_rank.py", line 66, in <module>
+    if __name__=="__main__":check(F(sys.argv[1]),sys.argv[2] if len(sys.argv)>2 else "A")
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\global\official_rank.py", line 63, in check
+    f=export(b,cfg);start=time.monotonic();erik.ast_audit_self();cols,cert,all_g=erik.verify_n8(str(f),return_L=True)
+                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\sources\second\verify\verify_zero_float.py", line 966, in verify_n8
+    assert neg_count == M and max_L < 0, f"FAILED! max_L = {max_L}"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: FAILED! max_L = 4752733957180616027963616141910634372946018229/93208524991218000000000000000000000000000000000000

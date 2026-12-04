@@ -1,0 +1,17 @@
+pilot1 any {'bound': Fraction(21341, 6250000000000), 'worst': 1294, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(2499561, 100000000000000000000), 'seconds': 0.23500000004423782}
+polish pilot1 {'s': 2.5743692526880547e-06, 'n': 734, 'min': -0.01634147045212078} 10.469000000040978
+leaf7_0 any {'bound': Fraction(206534661, 50000000000000), 'worst': 0, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(142301041, 6400000000000000), 'seconds': 0.35899999999674037}
+leaf7_0 any {'bound': Fraction(564898553, 25000000000000), 'worst': 5501, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(734975292249, 25000000000000000000), 'seconds': 0.35999999998603016}
+polish leaf7_0 {'s': 5.612391517377268e-10, 'n': 735, 'min': -0.014238873556791582} 9.65600000001723
+leaf82_0 any {'bound': Fraction(575768029, 100000000000000), 'worst': 0, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(42895794769, 1562500000000000000), 'seconds': 0.34299999999348074}
+leaf82_0 any {'bound': Fraction(7250633193, 5000000000000), 'worst': 1294, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(73917103129, 6250000000000000000), 'seconds': 0.35899999999674037}
+polish leaf82_0 {'s': 2.1481626562500546e-05, 'n': 735, 'min': -0.009417664779051756} 10.5
+43 any {'bound': Fraction(9723067, 1250000000000), 'worst': 1294, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(161569521, 25000000000000000000), 'seconds': 0.35999999998603016}
+43 any {'bound': Fraction(2194227, 100000000000000), 'worst': 1294, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(40589641, 100000000000000000000), 'seconds': 0.3130000000237487}
+polish 43 {'s': 2.0560208124120622e-05, 'n': 735, 'min': -0.015182371262403098} 10.78100000001723
+82 any {'bound': Fraction(349152098761, 3125000000000), 'worst': 1294, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(42895794769, 1562500000000000000), 'seconds': 0.34299999999348074}
+82 any {'bound': Fraction(95636216393, 1000000000000), 'worst': 1294, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(73917103129, 6250000000000000000), 'seconds': 0.34399999998277053}
+polish 82 {'status': 'Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)'} 30.45300000003772
+7 any {'bound': Fraction(31962839688981, 50000000000000), 'worst': 0, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(142301041, 6400000000000000), 'seconds': 0.35899999999674037}
+7 any {'bound': Fraction(51085169738119, 100000000000000), 'worst': 1294, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(734975292249, 25000000000000000000), 'seconds': 0.3600000000442378}
+polish 7 {'s': 9.817412085677915e-10, 'n': 735, 'min': -0.014817153296154954} 9.764999999955762

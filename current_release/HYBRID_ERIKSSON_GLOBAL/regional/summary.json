@@ -1,0 +1,134 @@
+{
+ "files": 30,
+ "distinct": 25,
+ "hashes": {
+  "round4_primal_leaf7_0_small.json": "606135c142a3f7179276656064c0d27490e4d4c2a6b4a3f15d57cadd2b47beff",
+  "round4_primal_origin7_small.json": "c88855666e69d07a35f80839c006eb36182b7b9f2e0ef5986f4428dacdac6803",
+  "round4_primal_origin82_small.json": "8e0f8505557ea132e3a50fed5dc63fd69257cb16abb4bad9cfb5198e0356afe9",
+  "round4_primal_pilot1_small.json": "cf7f51bb0182ca9077f18935dfa39f8e0e653644c7dd89497e62cb722336f111",
+  "round4_primal_pilot2_small.json": "7ce26cced52139f1dfb2406dca6b589b244145fd6232641b1c44097c02754a63",
+  "round4_primal_pilot3_small.json": "45604e544a9530fec49668f057b28a8c9039a500d76246964e3b5bed782cef91",
+  "round4_primal_quad00_small.json": "26baaebae006dfc113bbde9dc4f3f5d0ee4daa3720298b2114b5d989ac509025",
+  "round4_primal_quad01_small.json": "4f47f464f0aaeaf309b5d7a2993fbf3c41456f25fc98fa2f15c30b65a6881fd6",
+  "round4_primal_quad10_small.json": "8e9c33357714bada772952525ba75d60de37f5b9e44001b5813070cf87d81d11",
+  "round4_primal_quad11_small.json": "ff6f0c9fc85052cd9dda0ec76d6e3ac44eb029c608d85f0bef0a394c932651f8",
+  "round3_jointlaw_cuts_14_small.json": "909e14dd5ada651a7c0aaef61e03cdb4a1bd2a00c2916a164c09b1e9741a1d8c",
+  "round3_jointlaw_cuts_42_small.json": "f4a5d07da94367fcadc5393ca55b0ae5dcf1a115d7fb557592d897fa9ad00d8a",
+  "round3_jointlaw_cuts_43_small.json": "526094245c4585e0194881caf329b8e29e20e313b9f5639f844d7cff45ee8353",
+  "round3_jointlaw_cuts_44_small.json": "e348022b344fc119758a05956b02f67764e24f55cf9e53f8d9f0995e08120064",
+  "round3_jointlaw_cuts_46_small.json": "4ae156ca335ee598a04f884dc46356f001ec261a36fed567166c639b74badd98",
+  "round3_jointlaw_cuts_64_small.json": "50b947635c285cb5270fa40875b7af5aae83be050282c5150448924fa5b53374",
+  "round3_jointlaw_cuts_65_small.json": "07a76a2a2d2103224cda0091c7eb41b7367a0b9241bf110a393631b6619b5751",
+  "round3_jointlaw_cuts_70_small.json": "5d64331eef5fa5d5ac309daffebc6a1275d265dfcf1065a07200781885b1cd49",
+  "round3_jointlaw_cuts_71_small.json": "d2a4b44285bfe43eca021d67a792e2974efa0c1745010b846561987bbde87979",
+  "round3_jointlaw_cuts_72.2_small.json": "cf7f51bb0182ca9077f18935dfa39f8e0e653644c7dd89497e62cb722336f111",
+  "round3_jointlaw_cuts_72.3_small.json": "7ce26cced52139f1dfb2406dca6b589b244145fd6232641b1c44097c02754a63",
+  "round3_jointlaw_cuts_72_small.json": "39e0657d20a058bd3673f61c2dc9e32cb38bdea9cff18e8d03a0d3e47d0b35ab",
+  "round3_jointlaw_cuts_73_small.json": "d28f554a0ddda468ad5e0fdef02d0e55b1f9775c2de185a7687a5e1fddadd67d",
+  "round3_jointlaw_cuts_76_small.json": "7038299b26bbbad6f684137340dddb32ed76752b1faf057d2c28c65d40a8e577",
+  "round3_jointlaw_cuts_77_small.json": "f0471033d24afd2a697c78a00205a5bc01c5a180e891b4b6d9b8ddac0866cccb",
+  "round3_jointlaw_cuts_78.2_small.json": "45604e544a9530fec49668f057b28a8c9039a500d76246964e3b5bed782cef91",
+  "round3_jointlaw_cuts_78_small.json": "2fff80b9c2679501e5f829b3477ce736777732dd5c0581a5fbc099388a5ebbb3",
+  "round3_jointlaw_cuts_79_small.json": "b283335bc6a97e862bdf1820f121795677bac246f2a68d2845ae9bff224d30ab",
+  "round3_jointlaw_cuts_7_small.json": "c88855666e69d07a35f80839c006eb36182b7b9f2e0ef5986f4428dacdac6803",
+  "round3_jointlaw_cuts_82_small.json": "8e0f8505557ea132e3a50fed5dc63fd69257cb16abb4bad9cfb5198e0356afe9"
+ },
+ "violation_range": {
+  "UPT": [
+   4,
+   8
+  ],
+  "crown": [
+   0,
+   0
+  ],
+  "bern": [
+   73,
+   115
+  ]
+ },
+ "outer_density": {
+  "7": [
+   "2517351162752327/8074538516480000",
+   "5047628610509063/16149077032960000"
+  ],
+  "14": [
+   "1142436957683650883/3734835998752768000",
+   "3197/10000"
+  ],
+  "42": [
+   "177535969317907/580357455872000",
+   "2431923760363/7885291520000"
+  ],
+  "43": [
+   "890053088110121/2901787279360000",
+   "7534451/24064000"
+  ],
+  "44": [
+   "224624265645881/725446819840000",
+   "3197/10000"
+  ],
+  "46": [
+   "25514859777250693/81964968706048000",
+   "123252878466681329939/392735460268441600000"
+  ],
+  "64": [
+   "246928564657/800000000000",
+   "1980956866619/6308233216000"
+  ],
+  "65": [
+   "7503731/24064000",
+   "3197/10000"
+  ],
+  "71": [
+   "4748610987880614669/15354025266380800000",
+   "3197/10000"
+  ],
+  "72": [
+   "3397774583/11069440000",
+   "3197/10000"
+  ],
+  "73": [
+   "5575826213783/18136170496000",
+   "3197/10000"
+  ],
+  "76": [
+   "7988202095651/25600000000000",
+   "3197/10000"
+  ],
+  "77": [
+   "503684205429/1600000000000",
+   "3197/10000"
+  ],
+  "78": [
+   "347211327157503857/1102650828390400000",
+   "3197/10000"
+  ],
+  "79": [
+   "697554106910954353/2205301656780800000",
+   "3197/10000"
+  ],
+  "82": [
+   "1400043769837304561/4410603313561600000",
+   "12238217302150307/38353072291840000"
+  ]
+ },
+ "remaining": {
+  "7": 2,
+  "14": 449,
+  "42": 76,
+  "43": 797,
+  "44": 142,
+  "46": 62,
+  "64": 164,
+  "65": 153,
+  "71": 466,
+  "72": 115,
+  "73": 281,
+  "76": 256,
+  "77": 26,
+  "78": 170,
+  "79": 47,
+  "82": 2
+ }
+}

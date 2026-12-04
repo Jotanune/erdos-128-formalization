@@ -1,0 +1,28 @@
+import Prices243
+import Mathlib.Tactic.NormNum
+
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+namespace HybridFiniteLift.C243.Parts
+def data : Array (Int × Int) := LEDGERDATA
+def denom : Int := COMMON_DEN
+theorem positive : 0 < denom := by decide
+def pair (i : Fin 410) := data.getD i.val (0,0)
+
+theorem integer_ledger : ∀ i : Fin 410,
+    ((pair i).1+(pair i).2)*C243.denominator = C243.num i * denom := by decide
+
+noncomputable def gram (i : Fin 410) : ℝ := ((pair i).1 : ℝ)/(denom:ℝ)
+noncomputable def remaining (i : Fin 410) : ℝ := ((pair i).2 : ℝ)/(denom:ℝ)
+
+theorem two_ledgers (i : Fin 410) : gram i + remaining i = C243.price i := by
+  unfold gram remaining C243.price
+  rw [← add_div]
+  apply (div_eq_div_iff (by exact_mod_cast ne_of_gt positive)
+      (by exact_mod_cast ne_of_gt C243.denom_pos)).mpr
+  exact_mod_cast integer_ledger i
+
+end HybridFiniteLift.C243.Parts
+#print axioms HybridFiniteLift.C243.Parts.integer_ledger
+#print axioms HybridFiniteLift.C243.Parts.two_ledgers
+

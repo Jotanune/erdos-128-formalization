@@ -1,0 +1,84 @@
+[
+  {
+    "module": "Global24773H6",
+    "group": "e2_lin_terms",
+    "term_index": 0,
+    "H": 6,
+    "lambda_": "1/12",
+    "delta": "0",
+    "kap": "1/2",
+    "theta": "1480747023/1493633024",
+    "root_adjacency": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "allowed": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "selected": [
+      1,
+      2,
+      3
+    ],
+    "cover_roots": [
+      0,
+      1
+    ],
+    "multiplier": 434699870826940800000000000
+  },
+  {
+    "module": "Global24773H3",
+    "group": "t3_terms",
+    "term_index": 0,
+    "H": 3,
+    "lambda_": "1/10",
+    "delta": "0",
+    "kap": "1/2",
+    "theta": "2054801055/2077308928",
+    "root_adjacency": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "allowed": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "selected": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "cover_roots": [
+      0,
+      1
+    ],
+    "multiplier": 8336131204256814000000000000
+  }
+]

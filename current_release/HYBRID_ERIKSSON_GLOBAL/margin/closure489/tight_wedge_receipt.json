@@ -1,0 +1,108 @@
+{
+  "target": "488999/20000000",
+  "strict_gain": "1/20000000",
+  "B03": "any oriented cut costing at most 411/10000; graph theorem B03TightPhysical",
+  "B05": {
+    "leaf_count": 189,
+    "lower_root": {
+      "counts": {
+        "original:minimo_comun": 60,
+        "one_cost_split": 29,
+        "shifted_pure_degree": 14,
+        "original:mitad_raiz_por_grado": 42,
+        "original:mitad_del_corte": 7,
+        "direct": 4,
+        "original:varianza": 27,
+        "bounded_repair": 4,
+        "original:momento_puro": 1,
+        "original:energia_del_lado": 1
+      },
+      "open": {},
+      "repairs": {
+        "198118": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "one_cost_split"
+          ]
+        ],
+        "198121": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "direct"
+          ]
+        ],
+        "198127": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "direct"
+          ]
+        ],
+        "198139": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "original:varianza"
+          ]
+        ]
+      },
+      "independence_cap": "919/2500"
+    },
+    "exterior_gaps": [
+      "482953/940000000",
+      "356959181/293750000000",
+      "13047027/125000000",
+      "2988999/2500000"
+    ],
+    "scope": "any minimum cut with smaller shore x<=3/8 or x>=23/50, i>411/10000; low cut separate",
+    "archived_audit": "5a13dc1479e83ba663bd567fcf6cd293901febdcdde3d38e382b93bbd8a95d1f"
+  },
+  "B07": {
+    "threshold": "488999/20000000",
+    "check_fields": [
+      "T",
+      "alpha_margin",
+      "closed_compact_cells",
+      "compact_minima",
+      "cubic_join_gap_in_beta",
+      "cubic_derivative_upper",
+      "exterior_gap_in_j",
+      "exterior_slope"
+    ],
+    "archived_audit": "a3d9e4d8501a344f5306015a0f4073f36ae192bad159ca0b7975e6d706185084"
+  },
+  "B08": {
+    "threshold": "48899/2000000",
+    "digest": "846012b784e7568e10817e98aadf2fe9b587c1d2a268865f47d5a3275b758fa4"
+  },
+  "B09": {
+    "threshold": "488899/20000000",
+    "digest": "338a2e0aef8452dede98d42a0bcaabdced840e264eafb7622b46ee5cabf434b4"
+  },
+  "Lean_files": {
+    "B03TightMoment.lean": "1b6ef4fce412dd64cc01ab649e2eeb29052e3954bfba36a71cb261bbc8809591",
+    "B03TightMoment.olean": "ecac85f3c3d7f05983a8cc4dd381efa08d2bc7a4087795609e6b8d3489dfd001",
+    "B03TightMoment.log": "6f1bcf989cf69043ba854022045b0a982a085c29fdb6cd778df74ad4dcd937fc",
+    "B03TightPhysical.lean": "e23b19fa99e7230b5858ba352b68c8742cc363398f524d203d08a842359be84a",
+    "B03TightPhysical.olean": "07ae052ac441fc387ae2c8f4dc26ebc1a67f3963a76fbddd520cd84e557634e6",
+    "B03TightPhysical.log": "aea407de622e5efd6d65e2410423ac1dad1023a7137f82eee0769ea54dd5e048",
+    "IndCapTight.lean": "2af931c0001ddc6da28d61c898e01e69678644cdd597dea9d2d668715a4fe22e",
+    "IndCapTight.olean": "5963cb2362563525a4b5ab8bcf0e4981fbd7b5c1c50d6c7024953421d639efcf",
+    "IndCapTight.log": "d5b009b8c995532b5a579269d88d568d0892094bd35c6148347e63a880cd59ac"
+  },
+  "source_sha256": "40220b52233209ac67cae0fe8d579e5733b4223f3f11c4a30befe7e416afffa4"
+}

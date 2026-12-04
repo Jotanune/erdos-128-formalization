@@ -1,0 +1,42 @@
+{
+  "file": "c3w_dual.json",
+  "dual_sha256": "8d6e275b69fef202ed057949cbf6a58fde8bb374ed03a6279aed465ab7a7c5ab",
+  "threshold": "61/2500",
+  "P": [
+    "1243/10000",
+    "3197/20000"
+  ],
+  "rows": 5,
+  "columns": 410,
+  "compared": 2050,
+  "max_abs_difference": "0",
+  "method": "Unordered root subsets, canonical root embeddings; free-site factorial moments summed over unordered tail edges.",
+  "rules": {
+    "ARMS_5_12_1/10_0_1_--+-+-++++++--": {
+      "columns": 410,
+      "fraction_sha256": "515e040feaeb0e4b6a64fc487df03d1fb983bd6f51de455b7cae281e1c5bf98e",
+      "nonzero": 324
+    },
+    "ARMS_5_12_1/6_0_1_--+-+-++++++--": {
+      "columns": 410,
+      "fraction_sha256": "0e9887cf0e0d528a470a6d7249611c79c4755b16c25a54a403ac04cea9935f3b",
+      "nonzero": 324
+    },
+    "ARMS_5_5_1/10_-1_0_-+++++++-------+++++++++": {
+      "columns": 410,
+      "fraction_sha256": "b4cffe3f698abc8459bc833a87a7b63673852103533e2834370e05dfc32fa57d",
+      "nonzero": 317
+    },
+    "ARMS_5_7_1/10_-1_0_-+++++++-+++++++---+": {
+      "columns": 410,
+      "fraction_sha256": "04bd06e0e6e6658e538625041f60e3145cd38f8b3a44e73ae9018e96159002e3",
+      "nonzero": 373
+    },
+    "ARMS_5_9_1/10_-1_0_-+++-+---++++": {
+      "columns": 410,
+      "fraction_sha256": "cdf74608d7143a84c1a4a372f849a38a9eec53c7c1d059c83e9724e6c7ca38d8",
+      "nonzero": 285
+    }
+  },
+  "seconds": 2.14000000001397
+}

@@ -1,0 +1,103 @@
+{
+  "independent_coefficient_count": 2062,
+  "residual": 0,
+  "tests": {
+    "C5": [
+      {
+        "roots": 20,
+        "actual_max_degree": "2/5",
+        "regional_cap_applies": false,
+        "minimum_slack": "0",
+        "identity_error": 0
+      },
+      {
+        "roots": 4,
+        "actual_max_degree": "5/11",
+        "regional_cap_applies": false,
+        "minimum_slack": "450959/30250000",
+        "identity_error": 0
+      }
+    ],
+    "C7": [
+      {
+        "roots": 42,
+        "actual_max_degree": "2/7",
+        "regional_cap_applies": true,
+        "minimum_slack": "428364313/129778621504",
+        "identity_error": 0
+      },
+      {
+        "roots": 18,
+        "actual_max_degree": "1/3",
+        "regional_cap_applies": true,
+        "minimum_slack": "357653747/57007867500",
+        "identity_error": 0
+      }
+    ],
+    "Wagner": [
+      {
+        "roots": 0,
+        "actual_max_degree": "3/8",
+        "regional_cap_applies": false,
+        "minimum_slack": null,
+        "identity_error": 0
+      },
+      {
+        "roots": 10,
+        "actual_max_degree": "37/87",
+        "regional_cap_applies": false,
+        "minimum_slack": "257545/197530716",
+        "identity_error": 0
+      }
+    ],
+    "Petersen": [
+      {
+        "roots": 60,
+        "actual_max_degree": "3/10",
+        "regional_cap_applies": true,
+        "minimum_slack": "198187/337824400",
+        "identity_error": 0
+      },
+      {
+        "roots": 12,
+        "actual_max_degree": "18/55",
+        "regional_cap_applies": true,
+        "minimum_slack": "3032615006111/432108149620400",
+        "identity_error": 0
+      }
+    ],
+    "Clebsch": [
+      {
+        "roots": 0,
+        "actual_max_degree": "5/16",
+        "regional_cap_applies": true,
+        "minimum_slack": null,
+        "identity_error": 0
+      },
+      {
+        "roots": 0,
+        "actual_max_degree": "63/176",
+        "regional_cap_applies": true,
+        "minimum_slack": null,
+        "identity_error": 0
+      }
+    ],
+    "Grotzsch": [
+      {
+        "roots": 80,
+        "actual_max_degree": "5/11",
+        "regional_cap_applies": false,
+        "minimum_slack": "123/24200",
+        "identity_error": 0
+      },
+      {
+        "roots": 16,
+        "actual_max_degree": "5/11",
+        "regional_cap_applies": false,
+        "minimum_slack": "124717/29282000",
+        "identity_error": 0
+      }
+    ]
+  },
+  "table_sha": "59126c960e4e926c306991a6529329baf52d2307d987d5c4c6a3cf15f5cbdf31"
+}

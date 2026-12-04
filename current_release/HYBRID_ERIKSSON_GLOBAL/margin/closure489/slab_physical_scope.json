@@ -1,0 +1,30 @@
+{
+  "121d5000": {
+    "intervals": 2,
+    "checks": {
+      "positive_rows": 816,
+      "ARMS": 1,
+      "BAL": 5,
+      "LG": 13,
+      "RATES": 3,
+      "cubic_bernstein_nodes": 330,
+      "cubic_endpoint_signs": 12,
+      "CUB": 3,
+      "RHOSOS": 1
+    }
+  },
+  "241d10000": {
+    "intervals": 7,
+    "checks": {
+      "positive_rows": 2847,
+      "BAL": 7,
+      "cubic_bernstein_nodes": 2046,
+      "cubic_endpoint_signs": 76,
+      "CUB": 19,
+      "LG": 44,
+      "RATES": 6,
+      "ARMS": 8,
+      "RHOSOS": 2
+    }
+  }
+}

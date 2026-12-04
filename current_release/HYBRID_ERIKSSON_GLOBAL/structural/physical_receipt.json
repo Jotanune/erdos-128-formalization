@@ -1,0 +1,257 @@
+{
+  "incidence": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "allowed_unordered": 25,
+  "graph_tests": {
+    "C5": [
+      {
+        "beta": "1/50",
+        "min_centered": null,
+        "roots": 0,
+        "applicable_four": 0,
+        "min_residual_slack": null,
+        "min_order8_slack": null
+      },
+      {
+        "beta": "0",
+        "min_centered": null,
+        "roots": 0,
+        "applicable_four": 0,
+        "min_residual_slack": null,
+        "min_order8_slack": null
+      }
+    ],
+    "C7": [
+      {
+        "beta": "1/98",
+        "min_centered": "1/98",
+        "roots": 7,
+        "applicable_four": 0,
+        "min_residual_slack": "1/196",
+        "min_order8_slack": "857/86436"
+      },
+      {
+        "beta": "0",
+        "min_centered": "0",
+        "roots": 7,
+        "applicable_four": 0,
+        "min_residual_slack": "101/25088",
+        "min_order8_slack": null
+      }
+    ],
+    "Wagner": [
+      {
+        "beta": "1/64",
+        "min_centered": "1/64",
+        "roots": 2,
+        "applicable_four": 2,
+        "min_residual_slack": "0",
+        "min_order8_slack": "2279/589824"
+      },
+      {
+        "beta": "0",
+        "min_centered": "0",
+        "roots": 2,
+        "applicable_four": 1,
+        "min_residual_slack": "2205/246016",
+        "min_order8_slack": null
+      }
+    ],
+    "Petersen": [
+      {
+        "beta": "1/50",
+        "min_centered": "1/50",
+        "roots": 15,
+        "applicable_four": 0,
+        "min_residual_slack": "1/400",
+        "min_order8_slack": "287/57600"
+      },
+      {
+        "beta": "0",
+        "min_centered": "0",
+        "roots": 15,
+        "applicable_four": 3,
+        "min_residual_slack": "1435/114244",
+        "min_order8_slack": null
+      }
+    ],
+    "Clebsch": [
+      {
+        "beta": "1/64",
+        "min_centered": "1/64",
+        "roots": 60,
+        "applicable_four": 60,
+        "min_residual_slack": "5/512",
+        "min_order8_slack": "101351/9437184"
+      },
+      {
+        "beta": "77/8450",
+        "min_centered": "77/8450",
+        "roots": 60,
+        "applicable_four": 30,
+        "min_residual_slack": "4529/878800",
+        "min_order8_slack": null
+      }
+    ],
+    "Grotzsch": [
+      {
+        "beta": "1/121",
+        "min_centered": "1/121",
+        "roots": 10,
+        "applicable_four": 5,
+        "min_residual_slack": "3/242",
+        "min_order8_slack": null
+      },
+      {
+        "beta": "0",
+        "min_centered": "0",
+        "roots": 10,
+        "applicable_four": 5,
+        "min_residual_slack": "1125/61952",
+        "min_order8_slack": null
+      }
+    ],
+    "nine_gadget": [
+      {
+        "beta": "0",
+        "min_centered": "0",
+        "roots": 27,
+        "applicable_four": 0,
+        "min_residual_slack": "195/12544",
+        "min_order8_slack": null
+      },
+      {
+        "beta": "0",
+        "min_centered": "0",
+        "roots": 27,
+        "applicable_four": 3,
+        "min_residual_slack": "7641/758912",
+        "min_order8_slack": null
+      }
+    ]
+  },
+  "all_quota_comparisons": 728,
+  "centered_strict_instances": 24,
+  "strict_example": {
+    "root": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "caps": [
+      5,
+      5,
+      5,
+      5,
+      7,
+      6,
+      5,
+      4
+    ],
+    "U": "11/21",
+    "cross_energy": "31/882",
+    "eriksson_aggregate_ceiling": "155/4851",
+    "four_exact": "55/1764"
+  },
+  "elapsed": 9.360000000044238
+}

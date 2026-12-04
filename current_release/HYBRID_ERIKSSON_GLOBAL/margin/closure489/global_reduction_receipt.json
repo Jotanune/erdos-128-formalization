@@ -1,0 +1,32 @@
+{
+  "modules": {
+    "GlobalDensityBridge.lean": "a74d6a608675a5ce3a31d677c8280fa2f34ba8112dd6826b8e4d2ea6943f5156",
+    "GlobalDensityBridge.olean": "bcfd278adf535328b1353afc340b7dfe40476147e6437b48bab5eddddf2d2307",
+    "GlobalDensityBridge.log": "da982b619d9c819de45008dbc4776a3849fe226406c50ca96bccd9fc91ed41d4",
+    "PrintedBCL.lean": "0f34b26c45fdfbabb8870f51d2d21174da844b135c9b41457b947c169b01be4e",
+    "PrintedBCL.olean": "54298ca46a0ca4609cffecbc0ebe94870bde403bd08fc5d40d8ab8822d8c88f8",
+    "PrintedBCL.log": "fae01dec91b5ac2e82297772249b5b510afe674c8999dc2f2e6d3b9a92f20504",
+    "PrintedPortfolio.lean": "d59655531548234598f401a3780535c4fbd325b88c4c202bb5ed71cd6ede439d",
+    "PrintedPortfolio.olean": "4038928471750f64474873c7737e8b1f96078f9c20c9aaadcd364f62ce6dbba3",
+    "PrintedPortfolio.log": "15ad9ae99eee3c36801e045019950fd13247e75bd60602234a8cc34866a73ede",
+    "physical_checks.json": "b94e2fab142a02fcf7d3bb5c00c630c19c1b228c36fe291d5cf800bd3977518c",
+    "global_bridge_checks.py": "c8d5116aadcdb9143bcfacc120574444bd03c3b2ac773547ce5dc31947daac8b",
+    "global_reduction_receipt.py": "38504e239863198d19a248a4bdabf9d04ae327cf1e94a00680afb4143dc1e5de"
+  },
+  "suite_dependencies": {
+    "Main_SmallCutPhysical.lean": "c5c843aa12d0c754ee490b3b7a1d8765dacdf8f73ae30401f13c8d0a7ea7f452",
+    "Main_SmallCutMoment.lean": "a867eaecf7fcbf41b3bd20338af0e02f56de22c473f55b13d79b4a303feb610f",
+    "Main_SmallCutScalar.lean": "fee1882c43cb459e0f0742605588b7e711ed8109b70f26ba81173de1e146ac37",
+    "Main_DensityClones.lean": "2b8fa68d95d62dab23d12850f714417a0f16012e1c12928d0a4f217c12831ece",
+    "Main_ForestDensity.lean": "3745220954bc6326a48c74627adecc989221350952637ab766780c3afc883bfa",
+    "Main_DensityEndpoint.lean": "75ded699efad63cc482c429a877f1c797d935f02d8f8355770ad0ba5efef125a",
+    "Main_DensityBoundary.lean": "7bfddd92a4ac063ce1747c61c9bf86627005424fd25927f0c8e23905b6cd403a",
+    "Main_DiscreteCompletion.lean": "f77808c6501a2e0f1a8b9604d2213ff79b2407c82daf478dceafefbc5aad86cb",
+    "Main_PureCut.lean": "9217c7fd77164a26ded6d4e3c02e6bf87c1c707f981c0325e0a594718e42fb00"
+  },
+  "input": "BCL Max Cuts in Triangle-free Graphs Thm 1.2(b,c), density e/binom(n,2), sufficiently large n",
+  "output": "beta>3/125 implies .2486<2E(w)<.3197 and all cut costs >1/25; both density endpoints included in the tail proof",
+  "endpoint_scope": "the endpoint beta<=3/125 follows once strict violators in the central band are excluded",
+  "source": "https://arxiv.org/html/2103.14179v1#S1.Thmtheorem2",
+  "weighted_controls": 20
+}

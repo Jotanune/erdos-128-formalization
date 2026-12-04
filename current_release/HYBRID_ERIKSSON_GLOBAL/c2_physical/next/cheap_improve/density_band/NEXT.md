@@ -1,0 +1,3 @@
+# Contrato de la banda de densidad [0,28,0,32]
+
+A 191/8000 y 477/20000, verificar en fracciones si la compra de dos raíces mejora los pisos globales 396873/10000000 y 3962471/100000000. Las dos bandas se encuentran en 151/500. La primera falsación se hace en x=2/5 y en los cortes de x y f con peor margen. Se usa simultáneamente el piso y el techo de la densidad al confinar L, y el producto CUT-ALL al confinar su varianza. Dentro de cada banda se promoverán sólo pisos cubiertos por dos implementaciones exactas, o se archivará el primer obstáculo racional del mismo dominio. Cada proceso usará una hebra y como máximo 600 segundos.

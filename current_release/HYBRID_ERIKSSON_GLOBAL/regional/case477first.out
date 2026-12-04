@@ -1,0 +1,201 @@
+preview 23 [[Fraction(299, 1000), Fraction(761, 2500)], [Fraction(49019, 160000), Fraction(50441, 160000)]]
+checked 19/100 1243/5000 1
+checked 1243/5000 2131/8000 1
+checked 2131/8000 22021/80000 1
+checked 22021/80000 44753/160000 1
+[N=8 Zero-Float Verifier] cert=kernel_input_audit_p9outer2385a_44753d160000_7d25.json
+  SHA-256: 9a05e60308d21e64a05df85e18cae212ad4ce703b9a6373a9d7aa859cc59e336
+  Target bound: beta <= 477/20000 = 0.023850 (< 1/40 = 0.025000)
+  [BIPARTITE AUDIT] All Mantel-Bipartite rules independently proved 2-neighborhood-covered!
+  Active SOS blocks: 25 (25 squares), rooted SOS squares: 4
+  Active rules: t3=[], t4=[]
+  [1/4] Standard SOS blocks (t=0,2,4,6) exact accumulation complete!
+  [2/4] All 1-seed (K1) and 2-seed (K2, E2, Quartic) exact int accumulation complete!
+  [3/4] 3-seed t3_1 exact int accumulation complete!
+  [4/4] 4-seed (incl. 2K2 Crown Jewel 9x9 Vise SOS & orthogonal Vises) exact int accumulation complete!
+Eriksson errors 0 0 0
+checked 44753/160000 7/25 1
+[N=8 Zero-Float Verifier] cert=kernel_input_audit_p9west2385_7d25_5683d20000.json
+  SHA-256: 9651f1f905bc99bc8f3c94cfbbf366c91cabd81558d25a4839856b263045cb09
+  Target bound: beta <= 477/20000 = 0.023850 (< 1/40 = 0.025000)
+  [BIPARTITE AUDIT] All Mantel-Bipartite rules independently proved 2-neighborhood-covered!
+  Active SOS blocks: 20 (20 squares), rooted SOS squares: 4
+  Active rules: t3=[], t4=[]
+  [1/4] Standard SOS blocks (t=0,2,4,6) exact accumulation complete!
+  [2/4] All 1-seed (K1) and 2-seed (K2, E2, Quartic) exact int accumulation complete!
+  [3/4] 3-seed t3_1 exact int accumulation complete!
+  [4/4] 4-seed (incl. 2K2 Crown Jewel 9x9 Vise SOS & orthogonal Vises) exact int accumulation complete!
+Eriksson errors 0 0 0
+checked 7/25 5683/20000 1
+checked 5683/20000 1847/6400 2
+[N=8 Zero-Float Verifier] cert=kernel_input_audit_p9westmid2385_1847d6400_291d1000.json
+  SHA-256: 2ce3291650ddefdf4c27bfcf49cd6de20ccecabe5686ec2adac5c2e3b0330fba
+  Target bound: beta <= 477/20000 = 0.023850 (< 1/40 = 0.025000)
+  [BIPARTITE AUDIT] All Mantel-Bipartite rules independently proved 2-neighborhood-covered!
+  Active SOS blocks: 18 (18 squares), rooted SOS squares: 3
+  Active rules: t3=[], t4=[]
+  [1/4] Standard SOS blocks (t=0,2,4,6) exact accumulation complete!
+  [2/4] All 1-seed (K1) and 2-seed (K2, E2, Quartic) exact int accumulation complete!
+  [3/4] 3-seed t3_1 exact int accumulation complete!
+  [4/4] 4-seed (incl. 2K2 Crown Jewel 9x9 Vise SOS & orthogonal Vises) exact int accumulation complete!
+Eriksson errors 0 0 0
+checked 1847/6400 291/1000 1
+[N=8 Zero-Float Verifier] cert=kernel_input_audit_p9westmid2385_291d1000_23443d80000.json
+  SHA-256: 4912a5f488630367c5bec9b918d99cb4e37cb42772f7fff51f1c52b83147a0fe
+  Target bound: beta <= 477/20000 = 0.023850 (< 1/40 = 0.025000)
+  [BIPARTITE AUDIT] All Mantel-Bipartite rules independently proved 2-neighborhood-covered!
+  Active SOS blocks: 18 (18 squares), rooted SOS squares: 3
+  Active rules: t3=[], t4=[]
+  [1/4] Standard SOS blocks (t=0,2,4,6) exact accumulation complete!
+  [2/4] All 1-seed (K1) and 2-seed (K2, E2, Quartic) exact int accumulation complete!
+  [3/4] 3-seed t3_1 exact int accumulation complete!
+  [4/4] 4-seed (incl. 2K2 Crown Jewel 9x9 Vise SOS & orthogonal Vises) exact int accumulation complete!
+Eriksson errors 0 0 0
+checked 291/1000 23443/80000 1
+[N=8 Zero-Float Verifier] cert=kernel_input_audit_p9west2385_23443d80000_189d640.json
+  SHA-256: 572e3497d748d7fbb95535c8faa795ac952aeacf9a4db9280caf1319695b0b3c
+  Target bound: beta <= 477/20000 = 0.023850 (< 1/40 = 0.025000)
+  [BIPARTITE AUDIT] All Mantel-Bipartite rules independently proved 2-neighborhood-covered!
+  Active SOS blocks: 13 (13 squares), rooted SOS squares: 3
+  Active rules: t3=[], t4=[]
+  [1/4] Standard SOS blocks (t=0,2,4,6) exact accumulation complete!
+  [2/4] All 1-seed (K1) and 2-seed (K2, E2, Quartic) exact int accumulation complete!
+  [3/4] 3-seed t3_1 exact int accumulation complete!
+  [4/4] 4-seed (incl. 2K2 Crown Jewel 9x9 Vise SOS & orthogonal Vises) exact int accumulation complete!
+Eriksson errors 0 0 0
+checked 23443/80000 189/640 1
+[N=8 Zero-Float Verifier] cert=kernel_input_audit_p9west2385_189d640_47597d160000.json
+  SHA-256: c4d5ba46d7b981efb3e9fa2617580c5e03360e03e95eabddfaa20215b6d6f5a8
+  Target bound: beta <= 477/20000 = 0.023850 (< 1/40 = 0.025000)
+  [BIPARTITE AUDIT] All Mantel-Bipartite rules independently proved 2-neighborhood-covered!
+  Active SOS blocks: 17 (17 squares), rooted SOS squares: 3
+  Active rules: t3=[], t4=[]
+  [1/4] Standard SOS blocks (t=0,2,4,6) exact accumulation complete!
+  [2/4] All 1-seed (K1) and 2-seed (K2, E2, Quartic) exact int accumulation complete!
+  [3/4] 3-seed t3_1 exact int accumulation complete!
+  [4/4] 4-seed (incl. 2K2 Crown Jewel 9x9 Vise SOS & orthogonal Vises) exact int accumulation complete!
+Eriksson errors 0 0 0
+checked 189/640 47597/160000 1
+[N=8 Zero-Float Verifier] cert=kernel_input_audit_p9westfar2385_47597d160000_299d1000.json
+  SHA-256: 23cd62d8526f9fa1181acfd5134e97c413c25f7bea1a27fc41ef847b1c9b8a25
+  Target bound: beta <= 477/20000 = 0.023850 (< 1/40 = 0.025000)
+  [BIPARTITE AUDIT] All Mantel-Bipartite rules independently proved 2-neighborhood-covered!
+  Active SOS blocks: 15 (15 squares), rooted SOS squares: 3
+  Active rules: t3=[], t4=[]
+  [1/4] Standard SOS blocks (t=0,2,4,6) exact accumulation complete!
+  [2/4] All 1-seed (K1) and 2-seed (K2, E2, Quartic) exact int accumulation complete!
+  [3/4] 3-seed t3_1 exact int accumulation complete!
+  [4/4] 4-seed (incl. 2K2 Crown Jewel 9x9 Vise SOS & orthogonal Vises) exact int accumulation complete!
+Eriksson errors 0 0 0
+checked 47597/160000 299/1000 1
+[N=8 Zero-Float Verifier] cert=kernel_input_audit_p9easttight2385_761d2500_49019d160000.json
+  SHA-256: 96d0205e427b2887adc682f363972b527eca4074737e4447ea183eb2d7acd2d1
+  Target bound: beta <= 477/20000 = 0.023850 (< 1/40 = 0.025000)
+  [BIPARTITE AUDIT] All Mantel-Bipartite rules independently proved 2-neighborhood-covered!
+  Active SOS blocks: 16 (16 squares), rooted SOS squares: 1
+  Active rules: t3=[], t4=[]
+  [1/4] Standard SOS blocks (t=0,2,4,6) exact accumulation complete!
+  [2/4] All 1-seed (K1) and 2-seed (K2, E2, Quartic) exact int accumulation complete!
+  [3/4] 3-seed t3_1 exact int accumulation complete!
+  [4/4] 4-seed (incl. 2K2 Crown Jewel 9x9 Vise SOS & orthogonal Vises) exact int accumulation complete!
+Eriksson errors 0 0 0
+checked 761/2500 49019/160000 1
+[N=8 Zero-Float Verifier] cert=kernel_input_audit_p9east2385_50441d160000_3197d10000.json
+  SHA-256: dcd9edff4f3d7f81dbce4be8ee062ea2cfbce901939f0b16c1298e8e01454ed8
+  Target bound: beta <= 477/20000 = 0.023850 (< 1/40 = 0.025000)
+  [BIPARTITE AUDIT] All Mantel-Bipartite rules independently proved 2-neighborhood-covered!
+  Active SOS blocks: 18 (18 squares), rooted SOS squares: 3
+  Active rules: t3=[], t4=[]
+  [1/4] Standard SOS blocks (t=0,2,4,6) exact accumulation complete!
+  [2/4] All 1-seed (K1) and 2-seed (K2, E2, Quartic) exact int accumulation complete!
+  [3/4] 3-seed t3_1 exact int accumulation complete!
+  [4/4] 4-seed (incl. 2K2 Crown Jewel 9x9 Vise SOS & orthogonal Vises) exact int accumulation complete!
+Eriksson errors 0 0 0
+checked 50441/160000 3197/10000 1
+[N=8 Zero-Float Verifier] cert=kernel_input_audit_p9east2385_3197d10000_8d25.json
+  SHA-256: 5c46c2bfabe3eaeaa37d250c6cdd2a4b7381adabf62c7a4fa7a2ce4c80e3f925
+  Target bound: beta <= 477/20000 = 0.023850 (< 1/40 = 0.025000)
+  [BIPARTITE AUDIT] All Mantel-Bipartite rules independently proved 2-neighborhood-covered!
+  Active SOS blocks: 22 (22 squares), rooted SOS squares: 3
+  Active rules: t3=[], t4=[]
+  [1/4] Standard SOS blocks (t=0,2,4,6) exact accumulation complete!
+  [2/4] All 1-seed (K1) and 2-seed (K2, E2, Quartic) exact int accumulation complete!
+  [3/4] 3-seed t3_1 exact int accumulation complete!
+  [4/4] 4-seed (incl. 2K2 Crown Jewel 9x9 Vise SOS & orthogonal Vises) exact int accumulation complete!
+Eriksson errors 0 0 0
+checked 3197/10000 8/25 1
+[N=8 Zero-Float Verifier] cert=kernel_input_audit_p9high2385_8d25_13d40.json
+  SHA-256: 10d6595cca6dda1773858e41c7124693368a6d978fcf3771eb148696e31f30aa
+  Target bound: beta <= 477/20000 = 0.023850 (< 1/40 = 0.025000)
+  [BIPARTITE AUDIT] All Mantel-Bipartite rules independently proved 2-neighborhood-covered!
+  Active SOS blocks: 21 (21 squares), rooted SOS squares: 3
+  Active rules: t3=[], t4=[]
+  [1/4] Standard SOS blocks (t=0,2,4,6) exact accumulation complete!
+  [2/4] All 1-seed (K1) and 2-seed (K2, E2, Quartic) exact int accumulation complete!
+  [3/4] 3-seed t3_1 exact int accumulation complete!
+  [4/4] 4-seed (incl. 2K2 Crown Jewel 9x9 Vise SOS & orthogonal Vises) exact int accumulation complete!
+Eriksson errors 0 0 0
+checked 8/25 13/40 1
+[N=8 Zero-Float Verifier] cert=kernel_input_audit_p9high2385_13d40_33d100.json
+  SHA-256: 9aff2aeeb8e1bdb414361264165c2b939807ebfec63cede1ee869f7f8d14acfd
+  Target bound: beta <= 477/20000 = 0.023850 (< 1/40 = 0.025000)
+  [BIPARTITE AUDIT] All Mantel-Bipartite rules independently proved 2-neighborhood-covered!
+  Active SOS blocks: 24 (24 squares), rooted SOS squares: 3
+  Active rules: t3=[], t4=[]
+  [1/4] Standard SOS blocks (t=0,2,4,6) exact accumulation complete!
+  [2/4] All 1-seed (K1) and 2-seed (K2, E2, Quartic) exact int accumulation complete!
+  [3/4] 3-seed t3_1 exact int accumulation complete!
+  [4/4] 4-seed (incl. 2K2 Crown Jewel 9x9 Vise SOS & orthogonal Vises) exact int accumulation complete!
+Eriksson errors 0 0 0
+checked 13/40 33/100 1
+[N=8 Zero-Float Verifier] cert=kernel_input_audit_p9high2385_33d100_67d200.json
+  SHA-256: 93c4c0d1240a69c5f6fcb00f079683a6b9e33406c126914c0dff9cc224f8d68b
+  Target bound: beta <= 477/20000 = 0.023850 (< 1/40 = 0.025000)
+  [BIPARTITE AUDIT] All Mantel-Bipartite rules independently proved 2-neighborhood-covered!
+  Active SOS blocks: 26 (26 squares), rooted SOS squares: 3
+  Active rules: t3=[], t4=[]
+  [1/4] Standard SOS blocks (t=0,2,4,6) exact accumulation complete!
+  [2/4] All 1-seed (K1) and 2-seed (K2, E2, Quartic) exact int accumulation complete!
+  [3/4] 3-seed t3_1 exact int accumulation complete!
+  [4/4] 4-seed (incl. 2K2 Crown Jewel 9x9 Vise SOS & orthogonal Vises) exact int accumulation complete!
+Eriksson errors 0 0 0
+checked 33/100 67/200 1
+[N=8 Zero-Float Verifier] cert=kernel_input_audit_p9high2385_67d200_17d50.json
+  SHA-256: 3c722f0241299ae147a94b6c5ed6a5e3ffcdcd3dd60b1d1db0cb3a75d56c83f0
+  Target bound: beta <= 477/20000 = 0.023850 (< 1/40 = 0.025000)
+  [BIPARTITE AUDIT] All Mantel-Bipartite rules independently proved 2-neighborhood-covered!
+  Active SOS blocks: 28 (28 squares), rooted SOS squares: 2
+  Active rules: t3=[], t4=[]
+  [1/4] Standard SOS blocks (t=0,2,4,6) exact accumulation complete!
+  [2/4] All 1-seed (K1) and 2-seed (K2, E2, Quartic) exact int accumulation complete!
+  [3/4] 3-seed t3_1 exact int accumulation complete!
+  [4/4] 4-seed (incl. 2K2 Crown Jewel 9x9 Vise SOS & orthogonal Vises) exact int accumulation complete!
+Eriksson errors 0 0 0
+checked 67/200 17/50 1
+[N=8 Zero-Float Verifier] cert=kernel_input_audit_p9outer2385b_17d50_7d20.json
+  SHA-256: 2523512f5e47448715863bed739e81bdd0584d2fbca1ca47a809832d4463edbc
+  Target bound: beta <= 477/20000 = 0.023850 (< 1/40 = 0.025000)
+  [BIPARTITE AUDIT] All Mantel-Bipartite rules independently proved 2-neighborhood-covered!
+  Active SOS blocks: 27 (27 squares), rooted SOS squares: 2
+  Active rules: t3=[], t4=[]
+  [1/4] Standard SOS blocks (t=0,2,4,6) exact accumulation complete!
+  [2/4] All 1-seed (K1) and 2-seed (K2, E2, Quartic) exact int accumulation complete!
+  [3/4] 3-seed t3_1 exact int accumulation complete!
+  [4/4] 4-seed (incl. 2K2 Crown Jewel 9x9 Vise SOS & orthogonal Vises) exact int accumulation complete!
+Eriksson errors 0 0 0
+checked 17/50 7/20 1
+[N=8 Zero-Float Verifier] cert=kernel_input_audit_p9outer2385b_7d20_7197d20000.json
+  SHA-256: 36c3db6d2f687c5f882e4023ecfa5ca5bd621ed7531b6be04deb7dd0ca75a291
+  Target bound: beta <= 477/20000 = 0.023850 (< 1/40 = 0.025000)
+  [BIPARTITE AUDIT] All Mantel-Bipartite rules independently proved 2-neighborhood-covered!
+  Active SOS blocks: 30 (30 squares), rooted SOS squares: 2
+  Active rules: t3=[], t4=[]
+  [1/4] Standard SOS blocks (t=0,2,4,6) exact accumulation complete!
+  [2/4] All 1-seed (K1) and 2-seed (K2, E2, Quartic) exact int accumulation complete!
+  [3/4] 3-seed t3_1 exact int accumulation complete!
+  [4/4] 4-seed (incl. 2K2 Crown Jewel 9x9 Vise SOS & orthogonal Vises) exact int accumulation complete!
+Eriksson errors 0 0 0
+checked 7/20 7197/20000 1
+checked 7197/20000 2/5 1
+checked 2/5 1/2 1
+verified 23 24 gaps [[Fraction(299, 1000), Fraction(761, 2500)], [Fraction(49019, 160000), Fraction(50441, 160000)]]

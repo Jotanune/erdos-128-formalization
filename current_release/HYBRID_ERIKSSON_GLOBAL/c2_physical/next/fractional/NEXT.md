@@ -1,0 +1,3 @@
+# Contrato de auditoría de cuotas fraccionarias
+
+Falsar y reconstruir la primera fila de quota_c3w240.json desde un grafo físico con pesos reales, mediante submedidas y recuento alternativo de los 410 tipos. Verificar los seis grafos adversarios, aislar la mezcla de signos cuando hay firmas repetidas, y ensayar si la compra cúbica y un 2K2 mejoran con cuotas racionales. Tres experimentos, un hilo, hasta 600 s por proceso y hasta 57 s por módulo Lean. Abandono de una extensión si no mejora el testigo frente a su corte fijo original. Cualquier exclusión de una ley formal se comunica por separado del certificado universal.

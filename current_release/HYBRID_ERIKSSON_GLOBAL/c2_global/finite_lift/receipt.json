@@ -1,0 +1,45 @@
+{
+  "lean": {
+    "FiniteIID": {
+      "toolchain": "4.21.0",
+      "seconds": 10.59399999998277,
+      "source": "ef3cd19cca4a03ca7842478ef2868260d61c7d85a4f04b0a68fd6e1b70e38419",
+      "object": "92d6fd2e8f113bd5e81f2e5730514ed6b4c6cd584279eede1fe1fcbbf996919e",
+      "output": "'HybridFiniteLift.sampleWeight_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'HybridFiniteLift.iid_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]\n'HybridFiniteLift.collision_nonedge' does not depend on any axioms\n'HybridFiniteLift.realization_by_type' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "RootedIID": {
+      "toolchain": "4.21.0",
+      "seconds": 8.171999999962281,
+      "source": "896bd771adbd4444d46f427b6e8e8c73f426c2fbcda0f7d41a480c7c8cd84fd2",
+      "object": "9cd7af4b913ab503d8b0b49b2cf5bf14866d3fcc5cb73b3df4f9224fa0c783a2",
+      "output": "'HybridFiniteLift.expectation_split' depends on axioms: [propext, Classical.choice, Quot.sound]\n'HybridFiniteLift.rooted_gram_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'HybridFiniteLift.rooted_gram_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "OrbitEight": {
+      "toolchain": "4.21.0",
+      "seconds": 5.875,
+      "source": "899673930c77b54d3b256fcf4b84ab1b58e5f7dea905b22a0881d4f7be89980f",
+      "object": "fe3b613d4ee65a070ffc5d356d1e75fb6f6983fff0160bffe76bd52c395c2485",
+      "output": "'HybridFiniteLift.relabel_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'HybridFiniteLift.expectation_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'HybridFiniteLift.classified_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Prices243": {
+      "toolchain": "4.21.0",
+      "seconds": 24.53100000001723,
+      "source": "6c91144feeedd86f05a747bca4a57c66f064fb2572b1ef04bde4c9edb2318952",
+      "object": "47c5fae4c4818e548c50ef470cc4443d02019735985960ad0e7459cd0fcc5b58",
+      "output": "'HybridFiniteLift.C243.checked' does not depend on any axioms\n'HybridFiniteLift.C243.finite_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'HybridFiniteLift.C243.active_gram_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'HybridFiniteLift.C243.active_host_program_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  },
+  "inputs": {
+    "catalogue_witnesses.json": "47485367686cf0e7c5069cf67f75f6039f19d6311a88a47314d557c84827fc1d",
+    "verify_catalogue.py": "ffc7cd286b1b9b23c0e8d8a51f37d7146e2eeb14fc49ceb4ea46dc7146e9ac20",
+    "concrete_gram_receipt.json": "56c3882634d77290a28b5920ea01a7bc32f47b7b69f4e4262171a4166742dd5d",
+    "price_ledger.py": "3e335dff82497dbba33b0048dfba7555b4d38477352e297b927a821f13745be2",
+    "concrete_gram.py": "636d0cdd8cdfbdc37bfa4632c62fb01ef229bcfcc26a1081ae76ef41f0368220",
+    "GramFragment.txt": "99e736c1635723501005720280f0c1ffc279971f45b8e2818b51b474b3366e10",
+    "NumberingFragment.txt": "89b151b9e5cd9dc741d9caebfd225815a028d22368e45b3ad3387f2ca840d596",
+    "PROOF.md": "4df11b63d7d1abd02f04cc4b9e049f0933bb1be4c7328ddd0352f05bde0aabc5"
+  },
+  "catalogue_count": 5602,
+  "concrete_gram_types": 410,
+  "scope": "finite iid orbit and Gram, concrete gram_6_1 and 410 strict ledger signs; full row quotation and in-kernel catalogue witness remain open"
+}

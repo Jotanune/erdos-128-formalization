@@ -1,0 +1,3 @@
+# Contrato de mejora del corte barato
+
+Calcular el descuento que permite una compra física en el mismo corte mínimo i≤1/25 con beta cerca de 3/125. Falsar 239/10000 y 19/800 contra la relajación de momento exacta. Aprovechar la compra anclada sin perder una covarianza y ajustar el segundo corte de raíces si hay margen; verificar con intervalos racionales divididos en x,j. No repetir la formalización del descuento 10⁻⁹. Se acepta una mejora que cierre el dominio entero con verificador separado o un punto racional que descarte el método escalar ensayado; registrar qué parte de las colas queda cubierta. Un hilo, scripts hasta 600 s.

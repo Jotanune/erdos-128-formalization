@@ -1,0 +1,161 @@
+{
+  "target": "2397/100000",
+  "conclusion": "strict",
+  "hypotheses": "Finite simple triangle-free graph with a real normalized nonnegative weight. Published BCL cut/density tails and completion results.",
+  "density": [
+    "1243/5000",
+    "3197/10000"
+  ],
+  "bins": [
+    {
+      "l": "1243/5000",
+      "h": "2131/8000",
+      "terms": 409,
+      "maximum": "-1487836464356636312720953662337385699974943/79108339968000000000000000000000000000000000000",
+      "proof": "c5window2397_1243d5000_2131d8000.json",
+      "independent": "external_counter_audit_c5window2397_1243d5000_2131d8000.json"
+    },
+    {
+      "l": "2131/8000",
+      "h": "22021/80000",
+      "terms": 409,
+      "maximum": "-23775882160583526769285078623753/3584000000000000000000000000000000000",
+      "proof": "c5window2397_2131d8000_22021d80000.json",
+      "independent": "external_counter_audit_c5window2397_2131d8000_22021d80000.json"
+    },
+    {
+      "l": "22021/80000",
+      "h": "44753/160000",
+      "terms": 408,
+      "maximum": "-1547624470574049696342547488086378996376187/497913941606400000000000000000000000000000000000",
+      "proof": "c5window2397_22021d80000_44753d160000.json",
+      "independent": "external_counter_audit_c5window2397_22021d80000_44753d160000.json"
+    },
+    {
+      "l": "44753/160000",
+      "h": "5683/20000",
+      "terms": 410,
+      "maximum": "-4024733418270157626788333703802826940137/7778097008640000000000000000000000000000000000",
+      "proof": "c5window2397_44753d160000_5683d20000.json",
+      "independent": "external_counter_audit_c5window2397_44753d160000_5683d20000.json"
+    },
+    {
+      "l": "5683/20000",
+      "h": "1847/6400",
+      "terms": 410,
+      "maximum": "-496999764393531222776309935965129994772557512537/916400600825937264640000000000000000000000000000000000",
+      "proof": "c5window2397_5683d20000_1847d6400.json",
+      "independent": "external_counter_audit_c5window2397_5683d20000_1847d6400.json"
+    },
+    {
+      "l": "1847/6400",
+      "h": "23443/80000",
+      "terms": 409,
+      "maximum": "-297066054429404282728617420429031170243585851/405010135446935961600000000000000000000000000000000",
+      "proof": "c5window2397_1847d6400_23443d80000.json",
+      "independent": "external_counter_audit_c5window2397_1847d6400_23443d80000.json"
+    },
+    {
+      "l": "23443/80000",
+      "h": "47597/160000",
+      "terms": 410,
+      "maximum": "-1424073656573504244694785030830772850159/3306146816000000000000000000000000000000000000",
+      "proof": "c5window2397_23443d80000_47597d160000.json",
+      "independent": "external_counter_audit_c5window2397_23443d80000_47597d160000.json"
+    },
+    {
+      "l": "47597/160000",
+      "h": "12077/40000",
+      "terms": 407,
+      "maximum": "-64924222193635370318045362677464352174789437/103265287398604800000000000000000000000000000000000",
+      "proof": "c5window2397_47597d160000_12077d40000.json",
+      "independent": "external_counter_audit_c5window2397_47597d160000_12077d40000.json"
+    },
+    {
+      "l": "12077/40000",
+      "h": "4973/16000",
+      "terms": 405,
+      "maximum": "-1042606268820146462989806888238230676740889/9244095627110400000000000000000000000000000000000",
+      "proof": "c5window2397_12077d40000_4973d16000.json",
+      "independent": "external_counter_audit_c5window2397_12077d40000_4973d16000.json"
+    },
+    {
+      "l": "4973/16000",
+      "h": "50441/160000",
+      "terms": 399,
+      "maximum": "-73557154385767308252839743122885273559/136231098752000000000000000000000000000000000",
+      "proof": "c5window2397_4973d16000_50441d160000.json",
+      "independent": "external_counter_audit_c5window2397_4973d16000_50441d160000.json"
+    },
+    {
+      "l": "50441/160000",
+      "h": "3197/10000",
+      "terms": 399,
+      "maximum": "-7698158415218153459380067846907517281148993/4941375318835200000000000000000000000000000000000",
+      "proof": "c5window2397_50441d160000_3197d10000.json",
+      "independent": "external_counter_audit_c5window2397_50441d160000_3197d10000.json"
+    }
+  ],
+  "types_per_bin": 410,
+  "independently_compared": 4510,
+  "lean_modules": [
+    "H2397D100000B0",
+    "H2397D100000B1",
+    "H2397D100000B2",
+    "H2397D100000B3",
+    "H2397D100000B4",
+    "H2397D100000B5",
+    "H2397D100000B6",
+    "H2397D100000B7",
+    "H2397D100000B8",
+    "H2397D100000B9",
+    "H2397D100000B10"
+  ],
+  "full_graph_to_table_lean": "open",
+  "dependencies": {
+    "margin/closure489/PrintedBCL.lean": "0f34b26c45fdfbabb8870f51d2d21174da844b135c9b41457b947c169b01be4e",
+    "c2_marked/local_gram_independent.json": "8bed33170bb663291e532f8ecd3f7e856d3d017bac10c348a1ed364f66789569",
+    "c2_marked/verify_c4_slab.py": "2bd15aabeb4d989e951a4a3b1e22744a4076d0d014f11b42dc770a64bb472ca4",
+    "c2_marked/DensityLocalizer.lean": "d92bc1751510e7a85d51064c8b0c18d5682bb9cba785ae457ad745e7ffe4cac0",
+    "c2_physical/next/fractional/verified_columns.py": "dd78cda864ff827366c053aaaf73f06fdbd4af988ec6a1b9a2905094fb62e44c",
+    "c2_physical/next/cheap_improve/freeze_2397.json": "f4b6aa95c3794752ed91ad6bd4103d042bd9c293bb16b710ed81b4027a9895de",
+    "c2_marked/verify_post240.py": "d878b2e99fb0dd03cffc3e74c370782c885d7bac1ae23123362a0c96659a7f55",
+    "c2_physical/next/cheap_improve/DiscountOperator.lean": "72099322ca77857a22efa552d9720cb1bb653f071f40daecbbecebe1292c761a",
+    "c2_physical/next/cheap_improve/CompletedAnchor.lean": "d47fc20010d2592ab2ec4e4f8c1a5db0d5132d6ea9d94276fdc4906880ad203b"
+  },
+  "files": {
+    "c5window2397_1243d5000_2131d8000.json": "6a2319fa194f5d82bd79b33dedeb39754e2e44673a5c00f26060379db37a98bb",
+    "external_counter_audit_c5window2397_1243d5000_2131d8000.json": "e3955e8d9654f407d750606d9a30395865169efe632f094a9d859e17be6d81f2",
+    "../H2397D100000B0.lean": "333934a3bbb923ce15121f5f77f7dac0fdf3ecd9b5bc8e9496b4ef7a4af4d8e5",
+    "c5window2397_2131d8000_22021d80000.json": "9fb591e3d912590f097d29485d937862f7ff5875d7b8026f19528d2e58872fb2",
+    "external_counter_audit_c5window2397_2131d8000_22021d80000.json": "005ebf1e5f9c272ba47172a5211c32bb861bb86c85ad00bd59c2aeae41f9b9b5",
+    "../H2397D100000B1.lean": "fd779a52afe7e60b57618b1a0a1089aaad91579e579c5581e91a9136d7aa348f",
+    "c5window2397_22021d80000_44753d160000.json": "48c907efc22c184f141a3e23a0698f15e5fc5aea690f72917c7f51b3cd443f02",
+    "external_counter_audit_c5window2397_22021d80000_44753d160000.json": "cec045c2ccd13985ce303950be7c59887cde68c16531b24077ebb45af1f8c0eb",
+    "../H2397D100000B2.lean": "8f7d1e7233491ac0ee24f5b5579a681d684af10b7356aff1145f61b09cb28c6c",
+    "c5window2397_44753d160000_5683d20000.json": "f0a50ab49bfc998280ca22004907e116f1158e3558b9149f3b44fe54bf0bafe5",
+    "external_counter_audit_c5window2397_44753d160000_5683d20000.json": "633e393cc1b357ba09fb15dcf65d36429ae926befa2b80a668593b0fcdaced3b",
+    "../H2397D100000B3.lean": "e3188ed81c2b08b910453cde5ca2b8fddebc688f219886950be19f9a269f1c2f",
+    "c5window2397_5683d20000_1847d6400.json": "db077fef8e9e8febcb33468260970b7802ef7b7267bde2c5da21005064196985",
+    "external_counter_audit_c5window2397_5683d20000_1847d6400.json": "b6444825d0515d2d8e2281c96b8f814d4b04ea59668ddd202c09dbf3c101d2fd",
+    "../H2397D100000B4.lean": "4f623282d507328b8ff046b6c3f1a989e3f0e51211eac4dea3c86388b9e6622f",
+    "c5window2397_1847d6400_23443d80000.json": "03dffb1794372ed8e524ad63115a1ad63cdba07385d387a946658eaa271f4ff1",
+    "external_counter_audit_c5window2397_1847d6400_23443d80000.json": "b7bd55fb8997a9bacf1fb0b7f17c5d67101be9c9cec2557427058790a91d0b2b",
+    "../H2397D100000B5.lean": "98f43bc601569b2c683b6de8b5b0a1df4c4f3be414888b8d9fa23706477a7e9c",
+    "c5window2397_23443d80000_47597d160000.json": "197f62f09bcf276d2818d87f46de308e14bae9d3d1d824dea30f9ebee570a82f",
+    "external_counter_audit_c5window2397_23443d80000_47597d160000.json": "9900593324f1005b3f1644a97477c8afdf8568c1f49e88f29605e4d603504d87",
+    "../H2397D100000B6.lean": "0fb6f46943a67c733bc484ee61f55cd977ad5bdfdfe5a436e119c8825e237366",
+    "c5window2397_47597d160000_12077d40000.json": "dd45e1c9b8a3087925768fb3dd834075b74efbea15c1b8261c1778a674411d91",
+    "external_counter_audit_c5window2397_47597d160000_12077d40000.json": "ecb286f8754d94eaa6f19598f731af4db99ec693afd4a75544ae7b5798bf7d72",
+    "../H2397D100000B7.lean": "33b9727a45b5e0c900ccbd2bf3f99c77fd74724ed0723fa90af481889e334597",
+    "c5window2397_12077d40000_4973d16000.json": "9c5df85db3bf1b666b7ae577ddd4ade1aef1d21d69ec3dc7e90ff85a01e1b17d",
+    "external_counter_audit_c5window2397_12077d40000_4973d16000.json": "dbbccb0f3eeb2cc9ce709be64b349527c660a07db116692b5f80b72d03ce0cd4",
+    "../H2397D100000B8.lean": "1753a8479274628e97a2a8f7ed3ffe162cb631cb4454a6526ed7c24ef30efca2",
+    "c5window2397_4973d16000_50441d160000.json": "77401e7889984c3df07adf148738f4c7585b055bfc5d61ca71e8171bffadd9c7",
+    "external_counter_audit_c5window2397_4973d16000_50441d160000.json": "6e89e2a732b537f6cfadad9da84769c88db33cd2658d92468b628885a61ca4d8",
+    "../H2397D100000B9.lean": "f68c4da4fdf560ee99fcaa30203e80c70bd7ce4accaee4640c9644983f166791",
+    "c5window2397_50441d160000_3197d10000.json": "42f475f15aa6a1793a9066f877eb12fc9f5d0ec9d9952a232c6b173b2f7eef6a",
+    "external_counter_audit_c5window2397_50441d160000_3197d10000.json": "d7495d42b223a043f8dbbcf4dc367f32f339f71cd0a8e858de3f4ec5e18d23bf",
+    "../H2397D100000B10.lean": "2cacf906c479a538cc81907f44dab6643a2b63e2fa49bc4a783b37be737582d0"
+  }
+}

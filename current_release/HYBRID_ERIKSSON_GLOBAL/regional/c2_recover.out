@@ -1,0 +1,11 @@
+leaf7_0 any {'bound': Fraction(206534661, 50000000000000), 'worst': 0, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(142301041, 6400000000000000), 'seconds': 0.35899999999674037}
+leaf7_0 any {'bound': Fraction(564898553, 25000000000000), 'worst': 5501, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(734975292249, 25000000000000000000), 'seconds': 0.35899999999674037}
+joint leaf7_0 {'it': 24, 'upper': np.float64(2.5264963573784213e-09), 'six': 615, 'eight': 89, 'least': -0.01147155243335205} 21.71899999998277
+43 any {'bound': Fraction(9723067, 1250000000000), 'worst': 1294, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(161569521, 25000000000000000000), 'seconds': 0.34399999998277053}
+43 any {'bound': Fraction(2194227, 100000000000000), 'worst': 1294, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(40589641, 100000000000000000000), 'seconds': 0.29699999996228144}
+joint 43 {'status': 'Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)'} 50.71899999998277
+leaf82_0 any {'bound': Fraction(575768029, 100000000000000), 'worst': 0, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(42895794769, 1562500000000000000), 'seconds': 0.3440000000409782}
+leaf82_0 any {'bound': Fraction(7250633193, 5000000000000), 'worst': 1294, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(73917103129, 6250000000000000000), 'seconds': 0.3440000000409782}
+joint leaf82_0 {'status': '(HiGHS Status 0: Not Set)'} 10.063000000023749
+pilot1 any {'bound': Fraction(21341, 6250000000000), 'worst': 1294, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(2499561, 100000000000000000000), 'seconds': 0.23399999999674037}
+joint pilot1 {'it': 24, 'upper': np.float64(6.084946654700744e-09), 'six': 614, 'eight': 89, 'least': -0.013190449782415988} 18.84399999998277

@@ -1,0 +1,3 @@
+# Contrato de la componente estructural
+
+Comprobar el precio exacto en cuatro firmas y construir el optimizador en nueve firmas. Falsadores: comparar con vértices físicos, probar clases vacías, interior mínimo de una cuadrática y el fichero histórico de firmas B4. Buscar una fila de grado a lo sumo ocho obtenida al aplicar una retirada centrada en el antivecindario común. Aceptación regional sólo con demostración, testigos exactos y Lean para los lemas indicados. Una fila con holgura positiva en d* no acredita separación. Una pasada sobre 410 tipos y un conjunto de grafos de control basta para medir esta familia; el objetivo global sigue sujeto al certificado completo.

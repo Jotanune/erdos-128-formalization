@@ -1,0 +1,109 @@
+{
+  "target": "241/10000",
+  "conclusion": "strict",
+  "hypotheses": "Finite simple triangle-free graph with a real normalized nonnegative weight. Published BCL cut/density tails and completion results.",
+  "density": [
+    "1243/5000",
+    "3197/10000"
+  ],
+  "bins": [
+    {
+      "l": "1243/5000",
+      "h": "5683/20000",
+      "terms": 410,
+      "maximum": "-100865995835726194486719047116727565298450229/14682868522721280000000000000000000000000000000000",
+      "proof": "p241_1243d5000_5683d20000.json",
+      "independent": "external_counter_audit_p241_1243d5000_5683d20000.json"
+    },
+    {
+      "l": "5683/20000",
+      "h": "23443/80000",
+      "terms": 410,
+      "maximum": "-605170224773843324018678257/350000000000000000000000000000000",
+      "proof": "p241_5683d20000_23443d80000.json",
+      "independent": "external_counter_audit_p241_5683d20000_23443d80000.json"
+    },
+    {
+      "l": "23443/80000",
+      "h": "47597/160000",
+      "terms": 408,
+      "maximum": "-1117727427021803309490103890951279203268664610203/905138514058945904640000000000000000000000000000000000",
+      "proof": "p241_23443d80000_47597d160000.json",
+      "independent": "external_counter_audit_p241_23443d80000_47597d160000.json"
+    },
+    {
+      "l": "47597/160000",
+      "h": "12077/40000",
+      "terms": 407,
+      "maximum": "-1016200761151083889907114201/1400000000000000000000000000000000",
+      "proof": "p241_47597d160000_12077d40000.json",
+      "independent": "external_counter_audit_p241_47597d160000_12077d40000.json"
+    },
+    {
+      "l": "12077/40000",
+      "h": "49019/160000",
+      "terms": 405,
+      "maximum": "-230969783115765029503899961/280000000000000000000000000000000",
+      "proof": "p241_12077d40000_49019d160000.json",
+      "independent": "external_counter_audit_p241_12077d40000_49019d160000.json"
+    },
+    {
+      "l": "49019/160000",
+      "h": "4973/16000",
+      "terms": 404,
+      "maximum": "-52600143084213001510645476042346723/39922176000000000000000000000000000000000",
+      "proof": "p241_49019d160000_4973d16000.json",
+      "independent": "external_counter_audit_p241_49019d160000_4973d16000.json"
+    },
+    {
+      "l": "4973/16000",
+      "h": "3197/10000",
+      "terms": 403,
+      "maximum": "-5283428008118027268324461509/22400000000000000000000000000000000",
+      "proof": "p241_4973d16000_3197d10000.json",
+      "independent": "external_counter_audit_p241_4973d16000_3197d10000.json"
+    }
+  ],
+  "types_per_bin": 410,
+  "independently_compared": 2870,
+  "lean_modules": [
+    "H241D10000B0",
+    "H241D10000B1",
+    "H241D10000B2",
+    "H241D10000B3",
+    "H241D10000B4",
+    "H241D10000B5",
+    "H241D10000B6"
+  ],
+  "full_graph_to_table_lean": "open",
+  "dependencies": {
+    "margin/closure489/PrintedBCL.lean": "0f34b26c45fdfbabb8870f51d2d21174da844b135c9b41457b947c169b01be4e",
+    "c2_marked/local_gram_independent.json": "8bed33170bb663291e532f8ecd3f7e856d3d017bac10c348a1ed364f66789569",
+    "c2_marked/verify_c4_slab.py": "2bd15aabeb4d989e951a4a3b1e22744a4076d0d014f11b42dc770a64bb472ca4",
+    "c2_marked/DensityLocalizer.lean": "d92bc1751510e7a85d51064c8b0c18d5682bb9cba785ae457ad745e7ffe4cac0",
+    "c2_physical/next/fractional/verified_columns.py": "dd78cda864ff827366c053aaaf73f06fdbd4af988ec6a1b9a2905094fb62e44c"
+  },
+  "files": {
+    "p241_1243d5000_5683d20000.json": "58d653f43e18f0153d28a2f1ce2179fa249b8aba89feae7451c5d6252e9c0645",
+    "external_counter_audit_p241_1243d5000_5683d20000.json": "9634758343435f93cad061f5cf3abca3f6e3284ff343cda1913ad2beb9e9a382",
+    "../H241D10000B0.lean": "1e733515a8abaaf57470fd025409f62374bc4da3ca7e75e219dd894a2508a731",
+    "p241_5683d20000_23443d80000.json": "f98a3ee299e83f59b4108a9c1998556876d168cc7612304d0e78be138e7d0c68",
+    "external_counter_audit_p241_5683d20000_23443d80000.json": "e3e349e9f4506379abd338433f08c109e4a8e327caa38057cb1ecaf7d6275379",
+    "../H241D10000B1.lean": "ac816d11c259e17beb897dd20692be9e00a474e3395fc5691b9752200e9e36d8",
+    "p241_23443d80000_47597d160000.json": "d0e043670db96fc281b2e60f07f010f4cbc381fb1e8b85f9e315a6d072aab3c5",
+    "external_counter_audit_p241_23443d80000_47597d160000.json": "d49819f6ea410e9e876923afe735c15cc4e304772c1c0b65429faeeb73b110e3",
+    "../H241D10000B2.lean": "d4432b44ee14fa4f40701e522d5bcd6a25e430934ccb2357075d077b8a60cfb0",
+    "p241_47597d160000_12077d40000.json": "878063718c4096e69cad1fe425b1750c484fd6c853d75125b0a5e6b3a6d43215",
+    "external_counter_audit_p241_47597d160000_12077d40000.json": "d8d83cab3ebad5799526221273edb7996bc6b5f67469c1e465e4dc5893d03455",
+    "../H241D10000B3.lean": "bb61b7ad6bbebdee1a2fd1e3c7b4550d9c9a242c6e9b1a72db00f865edc262ad",
+    "p241_12077d40000_49019d160000.json": "10fafedc4bb8f8a950b4e3e05cc526ffae6307f9053010f5e2381b7c6186f738",
+    "external_counter_audit_p241_12077d40000_49019d160000.json": "624cca23325d5eb03608e282806612031bce61b80d34f121c0a5e7e11ccdc25d",
+    "../H241D10000B4.lean": "e75b0730f2fe8d901ad34d71b4f9a8d7480fe67c0b4167a4bba308d14bcd616d",
+    "p241_49019d160000_4973d16000.json": "0d7c334652697cca64855cdc074d6bb23c51c01de098f8795de8b66bae1bce30",
+    "external_counter_audit_p241_49019d160000_4973d16000.json": "0792d4269827dffea721358d05d55d2de0e7c55987731e9fdbc492f05932bb55",
+    "../H241D10000B5.lean": "89c580e6bdbfcc11cdd6fde3a9b6e9c74d7f35d1698208cdef0e92e8496ea711",
+    "p241_4973d16000_3197d10000.json": "9b198cc17ae45da696675ccb50f41df4c6f3dc410c91c0882b69b39fbdb03627",
+    "external_counter_audit_p241_4973d16000_3197d10000.json": "cdbe041e837694220540d6531b41b9629aaba76dee4501d953cf915468368931",
+    "../H241D10000B6.lean": "399141f3bb411ef99d8ceffec2bd96eeca63f346fb73ec8fdb9b9f3a610f0ab3"
+  }
+}

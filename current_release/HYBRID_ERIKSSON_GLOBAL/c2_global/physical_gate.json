@@ -1,0 +1,337 @@
+{
+ "witnesses": [
+  {
+   "graph": "C5",
+   "weights": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "edges": 5,
+   "min_cut": "1/25",
+   "true_beta": "1/50",
+   "minimum_slacks": {
+    "C060a": "3557/2500000",
+    "C060b": "7559/2500000",
+    "C086all": "331/312500",
+    "C086centre": "3987/1250000",
+    "C086upper": "3987/1250000",
+    "cut_R_using_actual_i": "4/1175",
+    "variance_edge": "0"
+   }
+  },
+  {
+   "graph": "C5",
+   "weights": [
+    3,
+    6,
+    2,
+    5,
+    1
+   ],
+   "edges": 5,
+   "min_cut": "3/289",
+   "true_beta": "0",
+   "minimum_slacks": {
+    "C060a": "803557/28900000",
+    "C060b": "807559/28900000",
+    "C086all": "100331/3612500",
+    "C086centre": "403987/14450000",
+    "C086upper": "403987/14450000",
+    "cut_R_using_actual_i": "98/13583",
+    "variance_edge": "8/289"
+   }
+  },
+  {
+   "graph": "C7",
+   "weights": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "edges": 7,
+   "min_cut": "1/49",
+   "true_beta": "1/98",
+   "minimum_slacks": {
+    "C060a": "160813/4900000",
+    "C060b": "139231/4900000",
+    "C086all": "10027/306250",
+    "C086centre": "67783/2450000",
+    "C086upper": "67783/2450000",
+    "cut_R_using_actual_i": "36/2303",
+    "variance_edge": "2/49"
+   }
+  },
+  {
+   "graph": "C7",
+   "weights": [
+    3,
+    6,
+    2,
+    5,
+    1,
+    4,
+    7
+   ],
+   "edges": 7,
+   "min_cut": "1/196",
+   "true_beta": "0",
+   "minimum_slacks": {
+    "C060a": "174603/4900000",
+    "C060b": "3339/100000",
+    "C086all": "698493/19600000",
+    "C086centre": "647209/19600000",
+    "C086upper": "647209/19600000",
+    "cut_R_using_actual_i": "79/4606",
+    "variance_edge": "31/784"
+   }
+  },
+  {
+   "graph": "Wagner",
+   "weights": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "edges": 12,
+   "min_cut": "1/32",
+   "true_beta": "1/64",
+   "minimum_slacks": {
+    "C060a": "19657/1600000",
+    "C060b": "16459/1600000",
+    "C086all": "19723/1600000",
+    "C086centre": "15949/1600000",
+    "C086upper": "15949/1600000",
+    "cut_R_using_actual_i": "1/188",
+    "variance_edge": "1/64"
+   }
+  },
+  {
+   "graph": "Wagner",
+   "weights": [
+    3,
+    6,
+    2,
+    5,
+    1,
+    4,
+    7,
+    3
+   ],
+   "edges": 12,
+   "min_cut": "14/961",
+   "true_beta": "0",
+   "minimum_slacks": {
+    "C060a": "120316/3003125",
+    "C060b": "119617/3003125",
+    "C086all": "961817/24025000",
+    "C086centre": "955821/24025000",
+    "C086upper": "955821/24025000",
+    "cut_R_using_actual_i": "440/45167",
+    "variance_edge": "39/961"
+   }
+  },
+  {
+   "graph": "Petersen",
+   "weights": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "edges": 15,
+   "min_cut": "3/100",
+   "true_beta": "1/50",
+   "minimum_slacks": {
+    "C060a": "11607/625000",
+    "C060b": "12009/625000",
+    "C086all": "22371/1250000",
+    "C086centre": "23923/1250000",
+    "C086upper": "23923/1250000",
+    "cut_R_using_actual_i": "79/2350",
+    "variance_edge": "1/50"
+   }
+  },
+  {
+   "graph": "Petersen",
+   "weights": [
+    3,
+    6,
+    2,
+    5,
+    1,
+    4,
+    7,
+    3,
+    6,
+    2
+   ],
+   "edges": 15,
+   "min_cut": "35/1521",
+   "true_beta": "0",
+   "minimum_slacks": {
+    "C060a": "10296517/152100000",
+    "C060b": "10303879/152100000",
+    "C086all": "197419/2925000",
+    "C086centre": "5148397/76050000",
+    "C086upper": "5148397/76050000",
+    "cut_R_using_actual_i": "1405/71487",
+    "variance_edge": "8/117"
+   }
+  },
+  {
+   "graph": "Clebsch",
+   "weights": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "edges": 40,
+   "min_cut": "1/32",
+   "true_beta": "1/64",
+   "minimum_slacks": {
+    "C060a": "280313/6400000",
+    "C060b": "294731/6400000",
+    "C086all": "275057/6400000",
+    "C086centre": "295691/6400000",
+    "C086upper": "295691/6400000",
+    "cut_R_using_actual_i": "65/1504",
+    "variance_edge": "11/256"
+   }
+  },
+  {
+   "graph": "Clebsch",
+   "weights": [
+    3,
+    6,
+    2,
+    5,
+    1,
+    4,
+    7,
+    3,
+    6,
+    2,
+    5,
+    1,
+    4,
+    7,
+    3,
+    6
+   ],
+   "edges": 40,
+   "min_cut": "23/845",
+   "true_beta": "77/8450",
+   "minimum_slacks": {
+    "C060a": "755533/16900000",
+    "C060b": "768511/16900000",
+    "C086all": "93809/2112500",
+    "C086centre": "384643/8450000",
+    "C086upper": "384643/8450000",
+    "cut_R_using_actual_i": "5224/198575",
+    "variance_edge": "788756/17850625"
+   }
+  },
+  {
+   "graph": "Grotzsch",
+   "weights": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "edges": 20,
+   "min_cut": "4/121",
+   "true_beta": "1/121",
+   "minimum_slacks": {
+    "C060a": "696413/12100000",
+    "C060b": "703631/12100000",
+    "C086all": "173033/3025000",
+    "C086centre": "351833/6050000",
+    "C086upper": "351833/6050000",
+    "cut_R_using_actual_i": "130/5687",
+    "variance_edge": "831/14641"
+   }
+  },
+  {
+   "graph": "Grotzsch",
+   "weights": [
+    3,
+    6,
+    2,
+    5,
+    1,
+    4,
+    7,
+    3,
+    6,
+    2,
+    5
+   ],
+   "edges": 20,
+   "min_cut": "3/121",
+   "true_beta": "0",
+   "minimum_slacks": {
+    "C060a": "2780313/48400000",
+    "C060b": "2794731/48400000",
+    "C086all": "2775057/48400000",
+    "C086centre": "2795691/48400000",
+    "C086upper": "2795691/48400000",
+    "cut_R_using_actual_i": "177/22748",
+    "variance_edge": "111/1936"
+   }
+  }
+ ],
+ "archival_replays": {
+  "060": {
+   "output": "Cobertura de 28 y 158 hojas de energ\u00eda y desequilibrio; cuatro proyecciones escalares.",
+   "sha256": "4e8b60e3e59eedb4a3b8a774cc1a97c78277c24dbc5d8d66fd0bbd7fce02c72c"
+  },
+  "084": {
+   "output": "Sharp centered cubic 8/27: both full subdomains audited on 23797 rational nodes, balanced edge equality, 1250 exact bipartite tests, 249 physical regional kernel reconstructions and 8 strict improvements for independent sets.",
+   "sha256": "c614166d5bb3027915af35228c4786e2ccb54fe517bd1d14e9eea0d66ca91027"
+  },
+  "086": {
+   "output": "713 nodos exactos, cinco rectas y seis proyecciones.",
+   "sha256": "f3b24319b25810dd1c046012c5bdcb268be35116888dfe8414bd4e92f375b499"
+  }
+ },
+ "seconds": 5.907000000006519
+}

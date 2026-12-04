@@ -1,0 +1,18 @@
+[AST AUDIT] ZERO_FLOAT_AST_CLEAN (0 float literals, 0 float names, pure stdlib)
+[N=8 Zero-Float Verifier] cert=cert_4959_200000.json
+  SHA-256: b836b2e9403b8fa09e4a0e6599b1ba12d3a379369d2c50efd782ce6c4a6dc2ea
+  Target bound: beta <= 4959/200000 = 0.024795 (< 1/40 = 0.025000)
+  [BIPARTITE AUDIT] All Mantel-Bipartite rules independently proved 2-neighborhood-covered!
+  Active SOS blocks: 48 (1690 squares), rooted SOS squares: 185
+  Active rules: t3=[0, 1], t4=['2K2_crown', '2K2_r1', '2K2_r2', 'K2_2K1_w11m11', 'K2_2K1_w1001', 'P4_r1', 'P4_r2', 'P3K1_r1', 'P3K1_r2', 'I4_maj', 'K13_r1']
+  [1/4] Standard SOS blocks (t=0,2,4,6) exact accumulation complete!
+  [2/4] All 1-seed (K1) and 2-seed (K2, E2, Quartic) exact int accumulation complete!
+  [3/4] 3-seed t3_1 exact int accumulation complete!
+  [4/4] 4-seed (incl. 2K2 Crown Jewel 9x9 Vise SOS & orthogonal Vises) exact int accumulation complete!
+
+=== EXACT ZERO-FLOAT VERIFICATION RESULT (N=8, M=410 graphs, 18547 ms) ===
+  Strictly negative graphs: 410/410
+  max_H L(H) = -0.000000279252  (worst graph h=201)
+  Exact margin eps = -max_H L(H) ~ 0.000000279252
+  min_H L(H) = -0.071101796458
+  VERIFIED 100% ZERO-FLOAT: beta(G) <= 4959/200000 = 0.024795 (< 1/40) FOR ALL TRIANGLE-FREE GRAPHS G!

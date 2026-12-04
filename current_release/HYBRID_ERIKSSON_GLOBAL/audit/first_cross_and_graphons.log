@@ -1,0 +1,51 @@
+[Cross-Check 1] OEIS A006785(1..8) = [1, 2, 3, 7, 14, 38, 107, 410] -> EXACT MATCH!
+[Cross-Check 2] Read & Wilson Graph Atlas (networkx.graph_atlas_g): all 107 N=7 TF graphs match 1-to-1!
+D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\audit\pydeps\networkx\algorithms\graph_hashing.py:211: UserWarning: The hashes produced for graphs without node or edge attributeschanged in v3.5 due to a bugfix (see documentation).
+  node_labels = _init_node_labels(G, edge_attr, node_attr)
+[Cross-Check 3] NetworkX VF2 isomorphism check: all 410 N=8 TF graphs are triangle-free & pairwise non-isomorphic!
+
+[Graphon Sign Diagnostic] C_5 (m=5, beta_true=1/50):
+  alpha_rho*(rho-8b)   = +0.0000000012 >= 0  PASS
+  K2_SOS               = +0.0000000000 >= 0  PASS
+  shE_SOS              = +0.0000000000 >= 0  PASS
+  E2_UP_lin            = +0.2249296648 >= 0  PASS
+  E2_UP_SOS            = +0.0000244935 >= 0  PASS
+  neV4_SOS             = +0.0000000664 >= 0  PASS
+  neV6_lin             = +0.0000000100 >= 0  PASS
+  K1_lin               = +0.0000000084 >= 0  PASS
+
+[Graphon Sign Diagnostic] Petersen (m=10, beta_true=1/50):
+  alpha_rho*(rho-8b)   = +0.0000000007 >= 0  PASS
+  K2_SOS               = +0.0163819388 >= 0  PASS
+  shE_SOS              = +0.0000000068 >= 0  PASS
+  E2_UP_lin            = +0.0225497822 >= 0  PASS
+  E2_UP_SOS            = +0.0000195548 >= 0  PASS
+  neV4_SOS             = +0.0000000057 >= 0  PASS
+  neV6_lin             = +0.0000000168 >= 0  PASS
+  K1_lin               = +0.0000000131 >= 0  PASS
+
+[Graphon Sign Diagnostic] Clebsch (m=16, beta_true=1/64):
+  alpha_rho*(rho-8b)   = +0.0000000009 >= 0  PASS
+  K2_SOS               = +0.0370434743 >= 0  PASS
+  shE_SOS              = +0.0000000186 >= 0  PASS
+  E2_UP_lin            = +0.1621219997 >= 0  PASS
+  E2_UP_SOS            = +0.0000568552 >= 0  PASS
+  neV4_SOS             = +0.0000000037 >= 0  PASS
+  neV6_lin             = +0.0000000222 >= 0  PASS
+  K1_lin               = +0.0000000183 >= 0  PASS
+  [Clebsch Check] beta_int(Clebsch) = 4/256 = 1/64 (witness S); K2 bound 27/1024 -> E2 bipartition bound 3/128!
+
+[N=7 Zero-Float Verifier] cert=erdos128_n7_259_10000.json
+  SHA-256: 7d8805eef6ab694605b6815ac9c2aca3f39d0fad125f5a78fcbe1fa32254bb74
+  Target bound: beta <= 259/10000 = 0.025900
+[Cross-Check 4A - N=7 Bit-for-Bit Unlabeling Identity] ALL 14 5-vertex TF graphs + Asym_C5_6v PASSED!
+  Exact Fraction equality on 15/15 graphs | SOS types exercised: 18/18 (100%) | F_7 support union: 53/107
+
+[N=8 Zero-Float Verifier] cert=erdos128_n8_251_10000.json
+  SHA-256: 1880ac353e88354b6962e310d610b242043573bb8644ad5007bc7021beb14eee
+  Target bound: beta <= 251/10000 = 0.025100
+  Constructed exact integer Gram matrices from 1685 SOS + 88 rooted-SOS squares.
+[Cross-Check 4B - N=8 Bit-for-Bit Unlabeling Identity] C_5 + Asym_C5_6v + ALL 38 6-vertex TF graphs + C_7 PASSED!
+  Exact Fraction equality on 41/41 graphs | SOS types exercised: 48/48 (100%, incl. all 38 t=6 types!) | F_8 support union: 190/410
+
+ALL INDEPENDENT CROSS-CHECKS & FULL-TYPE BIT-FOR-BIT UNLABELING AUDITS PASSED 100%!

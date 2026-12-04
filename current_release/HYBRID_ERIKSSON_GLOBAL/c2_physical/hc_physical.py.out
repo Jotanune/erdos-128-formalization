@@ -1,0 +1,7 @@
+C5 {'beta': '1/50', 'rho': '2/5', 'cap': '2/5', 'in_target_density': False, 'cuts': 16, 'physical_min_slack': '14/625', 'row_min_slack': '251/10000'}
+C7 {'beta': '1/98', 'rho': '2/7', 'cap': '3197/10000', 'in_target_density': True, 'cuts': 64, 'physical_min_slack': '34/2401', 'row_min_slack': '12861789/768320000'}
+Wagner {'beta': '1/64', 'rho': '3/8', 'cap': '3/8', 'in_target_density': False, 'cuts': 128, 'physical_min_slack': '0', 'row_min_slack': '1/256'}
+Petersen {'beta': '1/50', 'rho': '3/10', 'cap': '3197/10000', 'in_target_density': True, 'cuts': 512, 'physical_min_slack': '0', 'row_min_slack': '1597/640000'}
+Clebsch {'beta': '1/64', 'rho': '5/16', 'cap': '3197/10000', 'in_target_density': True, 'cuts': 32768, 'physical_min_slack': '0', 'row_min_slack': '1947/640000'}
+Grotzsch {'beta': '1/121', 'rho': '40/121', 'cap': '40/121', 'in_target_density': False, 'cuts': 1024, 'physical_min_slack': '416/14641', 'row_min_slack': '425/14641'}
+gate 69024 {'caps': [6, 7, 8, 7, 6, 8, 7], 'beta': '5/686', 'rho': '684/2401', 'root_events_positive': 15, 'rows': 36, 'exact_moments_compared': 108, 'max_residual': 0, 'minimum_nonvacuous_slack': '256480305027/93052205594882800'} 10.39100000000326

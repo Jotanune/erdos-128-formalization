@@ -1,0 +1,136 @@
+{
+  "theorem": "SparseHalfSuite.Cuts.cheap_cut_below",
+  "statement": "For every finite triangle-free simple graph and every real nonnegative unit-mass weighting, existence of one cut of internal cost at most 1/25 implies beta<23999999/1000000000.",
+  "cheap_external_inputs": [],
+  "printed_bcl_corollary": "SparseHalfSuite.Cuts.GlobalDensityBridge.printed_cheap_necessary",
+  "tail_external_inputs": [
+    "BCL Theorem 1.2(b,c), expressed by PrintedBCL"
+  ],
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "cheap_freeze": "32af15ea9dfb775392ebd4f8ab16c2ef32df571e529c42d5359c958479d039b9",
+  "accepted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "kernel": "cbf5fd536e142ef1beaccf33f788fd8a7f3f29fb214e75c11319a8d8677b4b2b",
+  "replay_tool_sha256": "54d882a96239ed985c51e566e357b09128af20c2726a25e743dfc9ea228d27df",
+  "local_evidence": "endpoint_replay_1796380789255077900",
+  "module_timeout_s": 57,
+  "modules": {
+    "TwoRootCut": {
+      "nanoseconds": 13528109836,
+      "lean": "d9018ff7eb16337f47b0e833dd6ab4895ba6c0fe511638f82e380c3f736f6629",
+      "olean": "44d1602070e7db4eb5e040727be690114f6da6627e284bb1145e253859e9cc67",
+      "log": "7ce341538e348bff9f9ff68aa7a1f97d9bd2b58e922d7af1860eae5f877e3ade"
+    },
+    "CheapMomentStability": {
+      "nanoseconds": 4710990615,
+      "lean": "75b71ab9eb15af286c35dc11536eb840c69fc9476e1d8b990585dca2bf786f37",
+      "olean": "f85c2563586d53184348963a409b322c10f95f4b1d98f819170f51fd55285c9a",
+      "log": "4d9ceeca0942e16270a4e1b0c23b10a30c2022f3578564ca57e265a5101e2d1d"
+    },
+    "CheapPhysicalMoment": {
+      "nanoseconds": 7481481549,
+      "lean": "c130aabb58cc2a56954d940fa7d16bb13997a6d7358426750f92e4d1340d1782",
+      "olean": "705ade3b1260115f11001a9a947e21c1cca00b11f615b05e987bc15ecb8b1d04",
+      "log": "a72efb63888ad6ed68339d27495209e7436cc7be2cef9922eceb4b9b8898b8f8"
+    },
+    "CheapArithmetic": {
+      "nanoseconds": 8221035672,
+      "lean": "3c8940c6f05433cb82ae0126f655bf9ee8761b8a805ea7f7c03c8869cef7f21b",
+      "olean": "5603757940c1e55f487bf3dbe6bd1635727a8e41982a8d52721d719d28fc70ce",
+      "log": "8000ea6f9037dbcbe2c9cf1901a515cb19a3a34782ee63c95dbcf2ef1f33d3d6"
+    },
+    "RootMean": {
+      "nanoseconds": 4160031986,
+      "lean": "486c0b63974f1dcb26b5dfc2d1c27291a8a7b75cfdd6792859f7ece7788d287f",
+      "olean": "1d9b84658f27daf4c7c93573ae836e1494ceb4986f5269333a4abf086d51a700",
+      "log": "cdcc80d4acc087510ab98ff5df4225b0b4aa74c04a671a15f7cc65fe9f925252"
+    },
+    "RootConcentration": {
+      "nanoseconds": 4296604517,
+      "lean": "3e05427994040a6eaec94b79cd09085f23ad7b326a08e15ac7af19c34597296a",
+      "olean": "736fefc8f0257e527e416d7b12aa715168e64febc08ee7a41a1e5c388a0f3951",
+      "log": "b5890b6c02cf9ec849b1352404d3fc27fae8b2e94a0fd794b9e81078beb5ed0a"
+    },
+    "RootGeometry": {
+      "nanoseconds": 19624225786,
+      "lean": "fc18178c0ddb4c0bab2497876f974f91af7e1745267fcad9f7f0ae5620f63154",
+      "olean": "85510b36f432c3fe30b60d1fc8f664c8c0247478e52e94be8427bc46342fe37f",
+      "log": "8fe51ee02a8891dd513fc167bdcd8d6bd3b312ba6cd2e874d8159ea40e523a23"
+    },
+    "RootTrace": {
+      "nanoseconds": 9034582540,
+      "lean": "50d61e628df5f554ec43f58159b14fe7b0187478b98946248c804d6aaff31246",
+      "olean": "937ab72af86a75ea9691f33aedbffa9ee39bd991a1e5e0db9c82faba9f76ddfe",
+      "log": "a373d6f2bdd865f68ccc762c1dc50ba0ad7770742f1fd66b2d33c900595d6e02"
+    },
+    "RootBias": {
+      "nanoseconds": 6100586406,
+      "lean": "71ccce379560ab87c824565d67caed9ae68a011164071713bd7dbfbbb5e6294e",
+      "olean": "7ce566e8e51983ff06a923e7822b6e4aa480a5be6b140dd6f476e3e998b4c8a2",
+      "log": "8d427cc44ed37990cf7b62ba83ad71e023105861e073cf49706b6c9fbb05a6fe"
+    },
+    "RootPurchase": {
+      "nanoseconds": 6880638461,
+      "lean": "877321f6a5344effb91beb548b1526d69aa38ca6f41c71d73ed94bb1d5861cf5",
+      "olean": "09b1ed06e3d539bb95dbef29045c8f758c430102deb027c9a3c2cd95e0938c4e",
+      "log": "a97f4d52c8f4f06940999393edc00c73a17de051231be06b68a8704122ac4e06"
+    },
+    "RootAdjacencyTrace": {
+      "nanoseconds": 4331206898,
+      "lean": "d3c1e5cf77c45b843c3cbfda48800d6a8a884ab610d5c95d273508a0a60cf3e3",
+      "olean": "81296f1dc129dbdab361c1b522d42e6c4185aef2c6289ebefd6e73da16c82c19",
+      "log": "602849c585b8446fa8df4fb6a678901d81a548e6e3fea0f600c44370321582d4"
+    },
+    "RootCross": {
+      "nanoseconds": 4597771093,
+      "lean": "c0a4465867258d09bd7f3573e92cd5f8ca2f34d406aa5a5c5c59e163cf54a9f8",
+      "olean": "9bded646b4de0bbb8baa5c297a2f352775aadeb14ddfacb74d6114c3c64b5cd8",
+      "log": "f72b6628544e9529c5a6facad8bd5483dbff751f8b0f220b42049cd55d6507b9"
+    },
+    "RootInteriors": {
+      "nanoseconds": 4740274945,
+      "lean": "55518fe28ed2b94272234e3d023ce4213048d124707bb4271e81c91562ef48d9",
+      "olean": "441bb292293b7557245f21ad806878de47e4658f6cb54600b4b716987046ca83",
+      "log": "48ff9dba45993ae2fa4b9bf5325b5cc209f061880c31f17ce897b2d75d95dced"
+    },
+    "RootCutIdentity": {
+      "nanoseconds": 7552348220,
+      "lean": "4d3e0f7425f644798976668e7ee8d6e9b6e8c1255cd69fd9427a92f5bbca6aa2",
+      "olean": "e4447b3aff20f4c96e5ef342f4f58771265433b1e310a79527979f80d42ba864",
+      "log": "5418bb02fe8c5a4e2adce4ec150600f0a59bed680fd5e34aaa1234e2b1f1dcbc"
+    },
+    "PhysicalCheapSites": {
+      "nanoseconds": 9509480924,
+      "lean": "777a4cfdc42ededab4539d8afd46d02358b81b7722536a0701090fa356e13213",
+      "olean": "ece3ef8a85cd343bdc6a0157ae5bcd5ca4bf27a60b89df3e5d5847e860abca6f",
+      "log": "8b7518d474a9334255868271322c7490e65089cb55a330f0b4cc58c28078e8cd"
+    },
+    "CheapEndpoint": {
+      "nanoseconds": 6463161746,
+      "lean": "cb79eb715577a34f7fc8414c5f9d2285954d876d407989a57ee8d70539458483",
+      "olean": "4cf161d4785a076742c95414674783415f73c6a2f181412bee2ed44ac188dcf1",
+      "log": "0708d6da621f7d4d66112483b96d50e50c8f36fcd923af976e883a4b030f2e9d"
+    },
+    "GlobalDensityBridge": {
+      "nanoseconds": 18175721571,
+      "lean": "a74d6a608675a5ce3a31d677c8280fa2f34ba8112dd6826b8e4d2ea6943f5156",
+      "olean": "bcfd278adf535328b1353afc340b7dfe40476147e6437b48bab5eddddf2d2307",
+      "log": "fab89d72b3bd06b1265016b914b6acb0c56ef8f50744196ebcce9129e542af17"
+    },
+    "PrintedBCL": {
+      "nanoseconds": 5004173170,
+      "lean": "0f34b26c45fdfbabb8870f51d2d21174da844b135c9b41457b947c169b01be4e",
+      "olean": "54298ca46a0ca4609cffecbc0ebe94870bde403bd08fc5d40d8ab8822d8c88f8",
+      "log": "f0fa60cde6a52e3f4feecf42df601dc5ee7dcc87a15e6c2d7df5dbc785714a11"
+    },
+    "CheapPrintedBridge": {
+      "nanoseconds": 3608770443,
+      "lean": "698c15c07ae7b1d5c177d90a32736f472100ea91688b6cbc869bcfa12e86cd7a",
+      "olean": "5a1083692009c03c411bb60bec14d65e3c8db1decd356cc6f83def3f7a3492e5",
+      "log": "89b9146864f31d3546715d32496e9185bfc1791b02d24b96c389aed41662ed50"
+    }
+  }
+}

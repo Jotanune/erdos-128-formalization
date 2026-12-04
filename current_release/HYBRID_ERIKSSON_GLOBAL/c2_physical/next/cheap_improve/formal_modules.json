@@ -1,0 +1,288 @@
+{
+  "toolchain": "4.21.0",
+  "math_freeze_sha256": "f4b6aa95c3794752ed91ad6bd4103d042bd9c293bb16b710ed81b4027a9895de",
+  "modules": {
+    "AveragedAnchor": {
+      "source": "24a01b0b18b7ee1ddc7fc0df65ae9f17675527c6608541856e4df062e6500def",
+      "object": "e59352e3e62a2561049a5e0fb60f2f15c97df50caa37cd97f6920b86016eb023",
+      "diagnostics": [
+        "'CheapDiscount.anchored_average' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CheapDiscount.anchor_normalize' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "BiasedGraph": {
+      "source": "b525252e6f52945c9ea75d563b148b59ccc36e8a1fad9e8e0fa8883487fc75f8",
+      "object": "e3627c51ea28165a090a317191b730839c3ee2ccf65d22f235188887b4131892",
+      "diagnostics": [
+        "'CheapDiscount.physical_trace' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "BiasedPhysicalCut": {
+      "source": "9ca34d79a5017810299903259bac465464359efd614d17d20c68787262258a27",
+      "object": "7750136b79937a5be2b1bcd5202dc25ce2075f67913e4c1771f08636a2867917",
+      "diagnostics": [
+        "'CheapDiscount.arbitrary_root_cut' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CheapDiscount.degree_bias_absolute' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "BiasedRoot": {
+      "source": "b772d8fcedca2e3430350ef7f8956439a41a4ad49b064ad6225a64bcf625f0d2",
+      "object": "6e7ca116900f3b44146a34b5b9f6aed2f56f332e714d76b22e4bae7c56e9dda3",
+      "diagnostics": [
+        "'CheapDiscount.biased_sign' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CheapDiscount.mixed_cross_identity' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "BiasedTrace": {
+      "source": "403b2b2eb86841743a090f1899f41ae717ee705e142179c30bdcd545d50fe61e",
+      "object": "83cdee035a8a424430c3def01a4f6b408d58fdaae07d6aee756403ac2612b3eb",
+      "diagnostics": [
+        "'CheapDiscount.biased_trace' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "BiasProjection": {
+      "source": "15ccddc5a2ffffdbe973163dc956479d53deeb527707e8c801832cda314f2081",
+      "object": "6565dcbabf78e66d09aa5f35b19cdf95369654745bd3f1dc3f68b0e99d2ce08c",
+      "diagnostics": [
+        "'CheapDiscount.projection' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapDiscountEndpoint": {
+      "source": "034899220afeebcdb67a71dcac7c2a57dbe553fdd5ee61912b77ac8c03120201",
+      "object": "17ac87b5e6075e84a1418225ff45b8ded70e8389e5e8d3feead073ddc1961cf8",
+      "diagnostics": [
+        "'CheapDiscount.inexpensive_cut_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapDiscountModel": {
+      "source": "fbcdd7dc49114b31bfb9d788c8d2a0c209765e16af5cf9290d480bb1b7aeeb7f",
+      "object": "794d9861124657eff03992459fc6ddce788ea3489e35f8bea1f78b0ffc541f88",
+      "diagnostics": [
+        "'CheapDiscount.oriented_model' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapDiscountReduction": {
+      "source": "f2d02b986c5e798bbd45ea950c0cefd66c3ba163e223b095a1a02a81fb3b7cf4",
+      "object": "837e7382bc3e263bf4cb4d9ae5ad98d79bc51326f5b5d19b8d55c082db5bbe80",
+      "diagnostics": [
+        "'CheapDiscount.model_of_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapGeometry2397": {
+      "source": "5f5797bde4985f817c70a5a001d9d246b3cbe2cd6831c0020c38f4cf9d353dd6",
+      "object": "037b44aeb032635c456c53efd7502accc7b6325eed05a381ee86b9ccb4ac0622",
+      "diagnostics": [
+        "'CheapDiscount.geometry_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapIntervals": {
+      "source": "a7f6fe9ef5ea231fd4d5f8a044c9a8087cb28041a02a12d25674a3ddf00f5542",
+      "object": "09bbb58b2cc2486d2167d514ee718355c38926fb966ff62d42c3e302048fe34a",
+      "diagnostics": [
+        "'CheapDiscount.Iv.hp_mul' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CheapDiscount.Iv.hp_sq' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapMeshClosed": {
+      "source": "00e055d286a1d3c5a3cd002cb9d7d0d7adf01e144a9571bf7f68e120f31f9884",
+      "object": "26b619503ff3a482dfb26b9f5622dbfe17a59c51d7056b468fa79badfcf2005a",
+      "diagnostics": [
+        "'CheapDiscount.Mesh.Computed.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapMeshCost": {
+      "source": "4e293f6a71da55756dd0df40ab20b28e069ad38053e9daa129596cde6287ab1f",
+      "object": "8c11061837df190eeeb8976209b56ac4d4ef6d2d05d6e7ba3ea5dcd503413381",
+      "diagnostics": [
+        "'CheapDiscount.Mesh.final_price' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapMeshGeometry": {
+      "source": "44b1da8d8d15cc00fb7def67e194da2a90c072273030915b4554af1cdfd5d125",
+      "object": "f4942939c3e25a8f2f17e8b3c025ee28f2af862f8244f5a7dcb983be2bbbbcee",
+      "diagnostics": [
+        "'CheapDiscount.Mesh.locate' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapMeshGroup000": {
+      "source": "98d9a6a88ac75ff2af576968dc7fb8f2c4b8fe8cefdb39e40af1439221027669",
+      "object": "248bfd8e2f50aad2f042b991d7940820babe17845e2f1c8fddcf87ffc7b4c70e",
+      "diagnostics": [
+        "'CheapDiscount.Mesh.Computed.leaf0' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapMeshGroup001": {
+      "source": "09334f9e309af76a0a9322a0c025ffae32e9ed5c27dc7c3ef180d3f269f15429",
+      "object": "239c85756c74829b406e2de50b4d9f764d6cf9b05803860b2a3b88ed5ac047e7",
+      "diagnostics": [
+        "'CheapDiscount.Mesh.Computed.leaf16' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapMeshGroup002": {
+      "source": "2392c3485de53940a9f3b8f9b733bfe857b9e6956e37acf0ca2315cde14f6c5b",
+      "object": "2ee7adb35fa5743e3f1d82093f5ab2759045a38652145c7a8d5a5777e36b0501",
+      "diagnostics": [
+        "'CheapDiscount.Mesh.Computed.leaf32' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapMeshGroup003": {
+      "source": "227c9dd6cb238844cd3b26167453d8e71ff5915c2d9be67816c11baacbc0ac8a",
+      "object": "a71e63a0d0b5fe2a8c6e47b71697852e537f251afdf0cc54af1cf2fce38eb2fb",
+      "diagnostics": [
+        "'CheapDiscount.Mesh.Computed.leaf48' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapMeshGroup004": {
+      "source": "287122c41c0cc0dd334374121d27852329efaa5c3672f9f87f9d87c41446c0c1",
+      "object": "bc2cc75de5bcb7aa10c58a4980c1912419003b487cf5d2bb39805fb98dc41c7c",
+      "diagnostics": [
+        "'CheapDiscount.Mesh.Computed.leaf64' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapMeshGroup005": {
+      "source": "7e3ed679ac5132834b367dcf3818655f6a79f05a07f95adfa14cda63b14609f4",
+      "object": "c1b8f4c2c0dc16082162bddfac6c3cd8a3faa63b664e35cf524fdbac481bdd5e",
+      "diagnostics": [
+        "'CheapDiscount.Mesh.Computed.leaf80' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapMeshGroup006": {
+      "source": "dd6943bfe69d91149567d8b0910ebe36439ed37f6327b588cb5706c5b565c4ec",
+      "object": "825897457acbe8ae07635cdd6b9d9f3a7ff26879abd59d437c0649f5a003139d",
+      "diagnostics": [
+        "'CheapDiscount.Mesh.Computed.leaf96' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapMeshGroup007": {
+      "source": "8e7717864e6c26f3d3a5f44d60fa815c59da0048c5b2e204eeb44efb709e9a52",
+      "object": "964bd8e6a8ac05379fd451adf02c47652ee38b55b2fd82a199239a9b3f232905",
+      "diagnostics": [
+        "'CheapDiscount.Mesh.Computed.leaf112' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapMeshGroup008": {
+      "source": "99ce3517b17090228ae904691944c674722b5feb4323a1ee7889668909e32354",
+      "object": "d708985e29697fb5d4d8dd472492fd08c1814dfa2fe6587338e751f6d9456c89",
+      "diagnostics": [
+        "'CheapDiscount.Mesh.Computed.leaf128' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapMeshGroup009": {
+      "source": "898501c1ccbbefcbebdb7be0a36d5cd4d275594b02d33f33c36e03a843a7b546",
+      "object": "3a4c99cf1186dc1cb48913836d75d4d0b262acc39d6f7485d97d71a02b411d5f",
+      "diagnostics": [
+        "'CheapDiscount.Mesh.Computed.leaf144' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapMeshGroup010": {
+      "source": "849ed7ad89e999222d779d89b53090a48f1d37284d16b6a3ecab7f95be80aaf5",
+      "object": "be53f60359299d32430f0e2d3e2a3fe0b60db9fef31cf846ecacf20efbc69f4b",
+      "diagnostics": [
+        "'CheapDiscount.Mesh.Computed.leaf160' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapMeshGroup011": {
+      "source": "69692e6e93fc53ac15c8d32b4dd08e95954f4217c48bfc8e442109610a45eee7",
+      "object": "455c4af994dab41b52513d80086800d890a5c77e59b2cfea88c76fa85fef23a2",
+      "diagnostics": [
+        "'CheapDiscount.Mesh.Computed.leaf176' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapMeshGroup012": {
+      "source": "c351ded477957c84b84b9851b75301a77ef11016365802aa312c07f1d760988b",
+      "object": "a58cc991b5f41cfa714c61bda0186dac79e60b2b7162accff4e85b08926301d4",
+      "diagnostics": [
+        "'CheapDiscount.Mesh.Computed.leaf192' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapMeshGroup013": {
+      "source": "3c270198976b297c510d0a530805abb6190109d1fdebc54cb756240cfcadd8f8",
+      "object": "a4741e60dd0ca353b485920c0a83118b0e70b46190cb41ded55f7e8d152ca79c",
+      "diagnostics": [
+        "'CheapDiscount.Mesh.Computed.leaf208' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapMeshGroup014": {
+      "source": "7df0c33d3021d2535a58932a829a8f6dec313693635f47de3655c43afd551ecf",
+      "object": "e508340b93366bf64a78f83bd6de7575e3ed4388e5ea5cc55121e5bfd8061835",
+      "diagnostics": [
+        "'CheapDiscount.Mesh.Computed.leaf224' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapMeshInversion": {
+      "source": "93038ffc6f54bc42fb9213725cae0c6863155be178e2da00e8a3427b8a7a9653",
+      "object": "1434acf5b8854c7b7f021bdaacbd098dbbce8d48389e4711564dea139c6c8a48",
+      "diagnostics": [
+        "'CheapDiscount.Mesh.local_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapMeshPilot": {
+      "source": "9c95dda5179cfbc3ef531e6067c95dda67a745fc27cfdd860acc1b8037645e70",
+      "object": "10b3116f0035dee432f4d3f57640a1d4d342f23c2babbf2005facfc4c2f66301",
+      "diagnostics": [
+        "'CheapDiscount.Mesh.Computed.leaf1' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapMeshQuadratic": {
+      "source": "b3cb4ec31fd53be895f59a2aebc9794857105c62d3eba4a44b389ca385e0a43a",
+      "object": "e4c3b7be6018a5be5554d03d0b5a91455527671b84f8c26e6ded2e9f0f2a56bb",
+      "diagnostics": [
+        "'CheapDiscount.Mesh.variance_cert' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapMeshVerify": {
+      "source": "2efc6ce01c1a690e223ba74096d70a0c5c2cc32ad438a6baa68e65bb08811186",
+      "object": "34deb38a110ff5fe5f440415f1e8b288725bffedaf0b72ba4c150ecba6c99a8a",
+      "diagnostics": [
+        "'CheapDiscount.Mesh.Box.certified' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CheapPhysicalShore2397": {
+      "source": "df8b630359a877683edd123e2a0af9670549de1f45907501aa2ac27b302a8f9f",
+      "object": "23794ad865fecf5d974a09996db87a293a9d7a9d40b5b0804b235b7dc257a32e",
+      "diagnostics": [
+        "'SparseHalfSuite.Cuts.physical_discount_shores' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CompletedAnchor": {
+      "source": "d47fc20010d2592ab2ec4e4f8c1a5db0d5132d6ea9d94276fdc4906880ad203b",
+      "object": "10086db5275bc789ba5e9bc6e32e45f2b7d7de9e9b087440ec75f2bad9731c0e",
+      "diagnostics": [
+        "'CheapDiscount.physical_completed_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "CutCoverageVariance": {
+      "source": "a90807fb062cc4c8da4e2592f903ea3ff84aeb3579e8f7392498f0df02bd5b90",
+      "object": "d5e8e3a3872f6423c032d2465846d5aa120e9221ce54e80674a9d9f87d6a50c9",
+      "diagnostics": [
+        "'CheapDiscount.coverage_variance' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CheapDiscount.cut_degree_support' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "DiscountOperator": {
+      "source": "72099322ca77857a22efa552d9720cb1bb653f071f40daecbbecebe1292c761a",
+      "object": "09fe68d67d69e4da5ef44b46eab67e2ca7458fed3b117bd89441891eefe06d7f",
+      "diagnostics": [
+        "'CheapDiscount.four_twentyseven' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "ShoreBias": {
+      "source": "6902c7e40439c2a88f2f0d6dd5a4b6df3e9ec5ff865c0603efd67da0776317ef",
+      "object": "219d48077a0de949634fdcb64f5f1e29a89b0cfbb1087ea941ec8079f3d4829d",
+      "diagnostics": [
+        "'CheapDiscount.sign_mean_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CheapDiscount.shore_bias_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "VarianceAndTail": {
+      "source": "48088875d9a877b8185c8a589032d1f348d0873e60e8fb301a62a39fb772b347",
+      "object": "f36cc0cc1d1ddac9b95473e7f0de78a872d53bd6f59ecc65863af073a74d2b28",
+      "diagnostics": [
+        "'CheapDiscount.finite_cs' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CheapDiscount.variance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CheapDiscount.lower_shortfall' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'CheapDiscount.weighted_defect_square' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    }
+  }
+}

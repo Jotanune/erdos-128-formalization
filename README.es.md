@@ -1,113 +1,64 @@
-<p align="center">
-  <img src="docs/images/research-banner.svg" alt="Problema 128 de Erdős — Mitades dispersas en grafos libres de triángulos. Javier Núñez Gallego-Albertos." width="100%">
-</p>
+![Problema 128 de Erdős — mitades dispersas](docs/images/research-banner.svg)
 
-<p align="center">
-  <a href="README.md">English</a> ·
-  <a href="main_paper/es/main_es.pdf">Artículo principal</a> ·
-  <a href="#los-cuatro-artículos">Todos los artículos</a> ·
-  <a href="REPRODUCING.md">Reproducción</a> ·
-  <a href="https://github.com/Jotanune/erdos-128-formalization/releases/tag/v1.0.0">Versión v1.0.0</a>
-</p>
+# Mitades dispersas en grafos libres de triángulos
 
-# Problema 128 de Erdős: cotas certificadas y pruebas formales
+**Javier Núñez Gallego-Albertos** · [English](README.md) · [Zenodo](https://doi.org/10.5281/zenodo.24833292) · [Reproducción](REPRODUCING.md)
 
-**Javier Núñez Gallego-Albertos**  
-Cuatro artículos en español e inglés, acompañados de formalizaciones en Lean 4, certificados racionales exactos y archivos de verificación reproducible. Entrega científica: **4 de diciembre de 2026**.
+La cota universal actual asistida por ordenador es
 
-El resultado principal es la cota ponderada universal
+$$\boxed{\beta(G,w)<\frac{477}{20000}=0{,}02385.}$$
 
-$$
-\boxed{\displaystyle \beta(G,w)<\frac{49}{2000}-2^{-7000000}.}
-$$
+La conjetura de **1/50 sigue abierta**. El resultado se refiere a grafos finitos simples libres de triángulos, con pesos reales no negativos de suma uno. Cada arista se cuenta una vez; una mitad física tiene masa 1/2 y está comprendida entre cero y los pesos dados.
 
-La demostración parte de los **teoremas publicados de corte máximo de Balogh, Clemen y Lidický**, formulados como entradas externas explícitas. La deducción matemática posterior y la instancia completa del certificado de **99.075 hojas** están enlazadas en Lean.
+**Demostración actual:** [PDF en español](current_release/papers/es/bound_477_20000_es.pdf) · [PDF en inglés](current_release/papers/en/bound_477_20000_en.pdf) · [certificados exactos](current_release/HYBRID_ERIKSSON_GLOBAL/ENTREGA_489/cases_477d20000/FREEZE.json) · [hipótesis físicas](current_release/HYBRID_ERIKSSON_GLOBAL/ENTREGA_489/DEPENDENCIAS_477.md).
 
-**La conjetura $\beta\le1/50$ sigue abierta.** Tampoco está cerrado el objetivo universal más fuerte $489/20000$.
+## Resultado y verificaciones
 
-## El problema
+| Componente | Alcance |
+|---|---|
+| Demostración escrita y certificados | 32 intervalos cerrados de densidad, 33 programas y 13.530 precios racionales negativos sobre 410 tipos |
+| Comprobación de esta entrega | 189 archivos congelados, signos exactos, multiplicadores positivos, extremos de intervalos, casos complementarios y tablas concretas de Lean |
+| Lean para la nueva cota | 33 módulos de signos compilados con Lean 4.21.0; hashes y registros literales de axiomas contrastados; **sigue pendiente el enlace completo del grafo a todas las filas físicas** |
+| Cota formal anterior | Bosque universal completamente ensamblado para 49/2000 − 2⁻⁷⁰⁰⁰⁰⁰⁰, con entradas publicadas explícitas; un corolario posterior mejora el margen a 2⁻⁴⁰ |
+| Validación externa | No se afirma revisión por pares ni validación especializada independiente |
 
-El [problema 128 de Erdős](https://www.erdosproblems.com/128) pregunta si todo grafo finito simple sin triángulos, de orden $n$, contiene $\lfloor n/2\rfloor$ vértices que inducen a lo sumo $n^2/50$ aristas.
+El comprobador autentica los recibos archivados de otros contadores; no ejecuta de nuevo toda la reconstrucción de coeficientes físicos. Un intento local de recompilación alcanzó el límite de 60 segundos por módulo y se consigna por separado de las 33 compilaciones anteriores satisfactorias. [Alcance de los verificadores](VERIFICATION.md).
 
-Para pesos normalizados $w_v\ge0$, $\sum_vw_v=1$, una **mitad física** es una ocupación $0\le f_v\le w_v$ con $\sum_vf_v=1/2$. Escribimos
+La nueva cota implica matemáticamente la antigua frontera de 489/20000. Los cuatro artículos fechados conservan su estado histórico de 16 orígenes y 3.208 hojas; esta nota lo actualiza sin modificar los certificados originales. Los umbrales experimentales menores no son nuevos teoremas universales. [Registro actual](current_release/CURRENT_RESULTS.md).
 
-$$
-E(f)=\sum_{\{u,v\}\in E(G)}f_uf_v,
-\qquad \beta(G,w)=\min_f E(f),
-\qquad \rho=2E(w).
-$$
+## Artículos y material de demostración
 
-Cada arista no orientada se cuenta una sola vez. Los artículos justifican el paso entre esta formulación y los subconjuntos de vértices mediante desdoblamiento, continuidad y redondeo. El pentágono y el grafo de Petersen, con pesos uniformes, alcanzan el valor conjetural $1/50$.
+Se conservan sin cambiar sus bytes los cuatro artículos originales, sus ocho PDF, fuentes y cuatro paquetes arXiv. La nota bilingüe es el suplemento actual de la suite. Los resultados estructurales, espectrales, de Cayley y de barreras mantienen las hipótesis de sus enunciados.
 
-## Los cuatro artículos
-
-| Artículo | Contenido | Español | English |
+| Artículo | Inglés | Español | Alcance del artículo fechado |
 |---|---|---|---|
-| **Cotas certificadas, métodos espectrales por conjuntos de nivel y barreras algorítmicas** | Cota universal, descomposición racional, redondeo físico, SDP y contraejemplos a políticas | [PDF · 42 págs.](main_paper/es/main_es.pdf) · [LaTeX](main_paper/es/main_es.tex) | [PDF · 40 págs.](main_paper/en/main_en.pdf) · [LaTeX](main_paper/en/main_en.tex) |
-| **Bisección espectral exacta y mitades dispersas en grafos de Cayley centrales** | Fórmulas espectrales exactas, vectores propios de signos y racionalidad | [PDF · 10 págs.](companions/companion_01_cayley/es/cayley_es.pdf) · [LaTeX](companions/companion_01_cayley/es/cayley_es.tex) | [PDF · 10 págs.](companions/companion_01_cayley/en/cayley_en.pdf) · [LaTeX](companions/companion_01_cayley/en/cayley_en.tex) |
-| **Rigidez y estabilidad extremales para mitades dispersas en grafones libres de triángulos** | Clasificación medible de igualdad, cocientes por defectos y estabilidad | [PDF · 26 págs.](companions/companion_02_rigidity/es/rigidity_es.pdf) · [LaTeX](companions/companion_02_rigidity/es/rigidity_es.tex) | [PDF · 25 págs.](companions/companion_02_rigidity/en/rigidity_en.pdf) · [LaTeX](companions/companion_02_rigidity/en/rigidity_en.tex) |
-| **Inercia espectral, balance lineal y restricciones estructurales sobre contraejemplos mínimos** | Inercia, balance, soportes pequeños, separadores y pegado de modelos | [PDF · 16 págs.](companions/companion_03_inertia_structure/es/inertia_es.pdf) · [LaTeX](companions/companion_03_inertia_structure/es/inertia_es.tex) | [PDF · 15 págs.](companions/companion_03_inertia_structure/en/inertia_en.pdf) · [LaTeX](companions/companion_03_inertia_structure/en/inertia_en.tex) |
+| Sparse halves: cuts, spectrum, SDP and formal barriers | [PDF](main_paper/en/main_en.pdf) · [LaTeX](main_paper/en/main_en.tex) | [PDF](main_paper/es/main_es.pdf) · [LaTeX](main_paper/es/main_es.tex) | General four-paper synthesis; read with the new bound note |
+| Central Cayley graphs | [PDF](companions/companion_01_cayley/en/cayley_en.pdf) · [LaTeX](companions/companion_01_cayley/en/cayley_en.tex) | [PDF](companions/companion_01_cayley/es/cayley_es.pdf) · [LaTeX](companions/companion_01_cayley/es/cayley_es.tex) | Exact spectral bisection and arithmetic obstructions |
+| Rigidity and stability | [PDF](companions/companion_02_rigidity/en/rigidity_en.pdf) · [LaTeX](companions/companion_02_rigidity/en/rigidity_en.tex) | [PDF](companions/companion_02_rigidity/es/rigidity_es.pdf) · [LaTeX](companions/companion_02_rigidity/es/rigidity_es.tex) | Equality models, local stability and measurable structure |
+| Inertia and minimal counterexamples | [PDF](companions/companion_03_inertia_structure/en/inertia_en.pdf) · [LaTeX](companions/companion_03_inertia_structure/en/inertia_en.tex) | [PDF](companions/companion_03_inertia_structure/es/inertia_es.pdf) · [LaTeX](companions/companion_03_inertia_structure/es/inertia_es.tex) | Spectral inertia, balance, small supports and gluing |
 
-Cada directorio inglés contiene un **paquete de fuentes para arXiv**, comprobado desde una extracción limpia, con bibliografía compilada y los anexos citados. Los ocho PDF y los cuatro paquetes conservan los bytes de la entrega científica congelada.
+## Reproducción
 
-## Resultados y alcance
-
-| Resultado | Ámbito y evidencia |
-|---|---|
-| **Cota universal con margen explícito** | Entradas publicadas sobre cortes; **99.075 hojas exactas**, repartidas en 189 + 98.886, con fronteras cerradas de las subdivisiones y umbral desplazado |
-| **Avance hacia $489/20000$** | Frontera **123 → 57 → 44 → 19 → 16**; **17 duales coloreados**, 76.196 multiplicadores lineales positivos, bloques de Gram y proyecciones enlazados con las ramas originales; **867** hojas de entrada excluidas |
-| **Transferencia espectral** | $q_{\mathrm{SDP}}\le15/188$ a partir del teorema publicado sobre el laplaciano sin signo; $q_{\mathrm{SDP}}\le7/100$ bajo la hipótesis más fuerte del preprint citado, agudo en Higman–Sims uniforme |
-| **Construcción de mitades físicas** | Ventanas de densidad mediante cortes, reparación del recorte impar, recombinación por niveles y redondeo aditivo, cada uno con sus hipótesis |
-| **Teoremas estructurales** | Fórmulas exactas en Cayley, rigidez y estabilidad medibles, restricciones de inercia y balance y pegado de modelos; las entradas externas de clasificación, catálogo y compacidad permanecen explícitas |
-| **Barreras algorítmicas** | Contraejemplos exactos a políticas espectrales y martingalas determinadas; refutan esas políticas, no la conjetura de Erdős |
-
-El artículo principal recoge las dos cotas regionales por cortes con sus hipótesis completas de grado, conectividad y cortes mínimos. Para el objetivo más fuerte permanecen **16 orígenes y 3.208 hojas abiertos** al corte de investigación acordado.
-
-Los controles finitos mantienen su propio alcance: los **42/42** controles seleccionados de la ventana crítica tienen presupuestos de mitades físicas menores que $3/125$, y **31** presupuestos no superan $1/50$. El banco de 70 controles contiene **62 óptimos exactos y 8 intervalos racionales**. El censo esférico tiene **1.945 entradas y 1.944 grafos ponderados etiquetados distintos**, con máximo $7/100$; dos entradas de Petersen coinciden tras normalizar los pesos. Los diagnósticos SDP sin colores de orden ocho se presentan como **evidencia numérica**.
-
-## Verificación formal
-
-| Componente | Inventario de la entrega |
-|---|---|
-| Lean | **4.21.0** |
-| Mathlib | Commit <code>308445d7985027f538e281e18df29ca16ede2ba3</code> |
-| Módulos de investigación | **2.537**: 2.443 nuevos + 94 históricos |
-| Declaraciones nuevas comprobadas | **7.329**, incluidas definiciones, lemas auxiliares, datos y comprobaciones de certificados |
-| Registro de axiomas | Salida literal de <code>#print axioms</code> y recibos de compilación por módulo |
-
-**7.329 declaraciones no equivalen a 7.329 teoremas originales independientes.**
-
-Los recibos distinguen los fundamentos estándar —<code>propext</code>, <code>Quot.sound</code>, <code>Classical.choice</code>— de la evaluación compilada mediante <code>Lean.ofReduceBool</code>. Esta última aparece directa o transitivamente en **1.068 declaraciones nuevas** y en **19 módulos históricos**. Las entradas matemáticas externas figuran como hipótesis tipadas de los resultados pertinentes. La biblioteca no utiliza <code>sorry</code>, <code>admit</code> ni declaraciones de axiomas propios.
-
-El [alcance y la base de confianza](VERIFICATION.md), el [manifiesto formal](audit/lean_suite_manifest.json), los [fuentes nuevos](proofs/suite/) y los [históricos](proofs/historical/) permiten examinar esa distinción. La comprobación de archivos autentica la evidencia archivada; la elaboración de las pruebas se ejecuta por separado.
-
-## Reproducir la entrega
-
-Con acceso al repositorio, GitHub CLI y Python 3.11 o posterior:
-
-~~~sh
+```sh
 gh repo clone Jotanune/erdos-128-formalization
 cd erdos-128-formalization
-git checkout v1.0.0
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+python3 current_release/tools/verify_current_bound.py --report current-check.json
 python3 tools/verify_publication.py
-~~~
+```
 
-Para la reconstrucción completa, descarga el soporte fijado y sigue [REPRODUCING.md](REPRODUCING.md). Allí se separan las órdenes de **elaboración nueva de las pruebas Lean**, **repetición racional de los certificados regionales** y **reconstrucción de los ocho artículos y los cuatro paquetes arXiv**. Lean trabaja con un módulo y un hilo cada vez; los objetos publicados sirven de referencia para comparar, no de entradas de prueba.
+El primer comprobador usa solo la biblioteca estándar de Python y no inicia solvers. El segundo autentica la distribución y los recibos de aceptación de la suite formal anterior; no recompila Lean. [REPRODUCING.md](REPRODUCING.md) detalla el entorno fijado, las pruebas desde fuentes, las auditorías regionales exactas y la reconstrucción de documentos. Algunos scripts históricos contienen rutas locales, órdenes de solvers o configuraciones antiguas de hilos; los puntos de entrada admitidos se indican expresamente.
 
-La [release](https://github.com/Jotanune/erdos-128-formalization/releases/tag/v1.0.0) incluye los cuatro PDF ingleses, los cuatro paquetes arXiv, el bosque universal, los 17 duales, los manifiestos, las sumas de comprobación y el soporte. [PUBLICATION_MANIFEST.json](PUBLICATION_MANIFEST.json) registra rutas y hashes SHA-256. La cápsula científica original se conserva intacta fuera de GitHub; [DISTRIBUTION.md](DISTRIBUTION.md) recoge su hash, la selección distribuida y el plan de depósito en Zenodo.
+Las **2.537 fuentes formales**, incluidas 94 históricas, y las **7.329 declaraciones nuevas** pertenecen a la suite congelada anterior. Las declaraciones incluyen definiciones, datos y lemas auxiliares; no son otros tantos teoremas matemáticos originales independientes. Tampoco describen una formalización completa de la nueva cota.
 
-La documentación de <code>main</code> puede mejorar; **la etiqueta v1.0.0 y sus archivos científicos permanecen congelados**.
+## Atribución y alcance de confianza
 
-## Bibliografía y preguntas abiertas
+La prueba actual reutiliza y extiende [la construcción y el contador MIT de Lluis Eriksson](https://github.com/lluiseriksson/erdos128-matching-intersection), revisión `b4e09ef25b7f0998e0ae1c01c39f795f07902fdb`, conservando sus avisos. [Trabajos relacionados](RELATED_WORK.md) distingue resultados publicados, reivindicaciones de autor y evaluación por modelos. Se explicitan las estimaciones de Balogh–Clemen–Lidický donde se utilizan; las consecuencias de BCLNV publicado, del preprint CCZ y de leyes externas de redondeo siguen separadas.
 
-Se distinguen los antecedentes publicados —$1/36$ de Krivelevich y [$27/1024$ de Razborov](https://doi.org/10.1070/SM9615)— de los teoremas publicados de [cortes](https://doi.org/10.1007/978-3-030-83823-2_82) y [espectro](https://doi.org/10.1137/22M150767X) empleados aquí. La entrada espectral más fuerte de [Cai–Chen–Zhang](https://arxiv.org/abs/2610.14503v1) se identifica como resultado de un preprint.
+Se usaron herramientas computacionales y asistencia de IA en exploración, código, pruebas formales y redacción. Esto no sustituye las verificaciones declaradas. Los registros distinguen los fundamentos estándar de Lean y la evaluación compilada de enumeraciones finitas. No se asigna una licencia nueva al trabajo original del autor; se conservan las [licencias de terceros](THIRD_PARTY_NOTICES.md).
 
-El [depósito de Sonny de noviembre de 2026](https://gocheckyourself.org/reports/gcy-erdos128-0253-v1/) anuncia $253/10000$; el [manuscrito de Lluis Eriksson del 3 de diciembre de 2026](https://airr.science/papers/ARR-2026-23V2TB4BYA9GZBG2/versions/v1/) anuncia $259/10000$ en orden siete y $251/10000$ en orden ocho. [RELATED_WORK.md](RELATED_WORK.md) recoge el alcance declarado de sus pruebas y verificadores y su estado de revisión. No hemos repetido íntegramente sus certificados, y nuestros resultados no dependen de ellos.
+## Versiones, acceso y cuestiones abiertas
 
-Las principales metas abiertas son la **conjetura exacta de $1/50$**, las **regiones restantes de $489/20000$** y los mecanismos de redondeo físico con garantías universales de balance suficientes. Los fallos certificados de las políticas estudiadas delimitan esos métodos; no resuelven la conjetura.
+La [nueva versión en Zenodo](https://doi.org/10.5281/zenodo.24833292) recoge la cota actual y su demostración. La [anterior](https://doi.org/10.5281/zenodo.24823078) conserva la cápsula de 2,38 GB, SHA-256 `ccfe843e4683fb265c745950a84e3d5ba70925451b00a38fd8b2218a8089d088`. Las [releases de GitHub](https://github.com/Jotanune/erdos-128-formalization/releases) mantienen los artefactos versionados. GitHub permanece **privado** y se conserva la restricción de acceso elegida en Zenodo.
 
-## Autoría, transparencia y cita
-
-El autor científico único es **Javier Núñez Gallego-Albertos**. Las búsquedas de certificados, los ensayos adversariales, el código verificador, la formalización y la redacción contaron con herramientas computacionales y asistencia de IA. Esta entrega procede del autor; ni la verificación automática ni la asistencia de IA constituyen revisión por pares o validación especializada independiente.
-
-[CITATION.cff](CITATION.cff) proporciona los datos de cita de la entrega; las bibliografías de los artículos atribuyen los resultados previos. No se ha asignado una licencia a la obra original del autor. Las dependencias conservan sus [licencias](runtime/licenses/) y [avisos](THIRD_PARTY_NOTICES.md).
+Siguen pendientes 1/50, el puente completo de las nuevas filas físicas en Lean y la validación especializada independiente. Los ensayos y métodos descartados se conservan como registros, no como teoremas aceptados. [CITATION.cff](CITATION.cff) contiene la atribución y [DISTRIBUTION.md](DISTRIBUTION.md), el inventario y los criterios de integridad.

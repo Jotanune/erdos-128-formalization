@@ -1,0 +1,38 @@
+{
+  "threshold": "4889/200000",
+  "strict_gain_against_489": "1/200000",
+  "low_cut": "B03FloorPhysical.b03_floor_physical",
+  "independence_mass_lt": "919/2500",
+  "upper_density_le": "3197/10000",
+  "b05_terminal_count": 189,
+  "b05_exterior": [
+    "4783/9400000",
+    "3538091/2937500000",
+    "130497/1250000",
+    "29889/25000"
+  ],
+  "b07_join": "439/1000",
+  "b07_gap": "2809381/93060000000",
+  "b08_gap": "1099407795907374415745594051384908736940657322125867520/774585152195127307245983768219561314452650558508628370727",
+  "b09_gap": "20731227917512343743450271517834011761800324143239483574132603950392508516743552289228919912596/80721749535854243019682282991125916340791749123466646864648308733435703547215599911679098866189875",
+  "formal_scope": "B03 and independent mass cap and high-density cap are physical Lean theorems; B05/B07/B08/B09 reach WedgeToEveryCut via original physical proofs and the re-evaluated rational inputs. Their four inequalities remain explicit inputs to WedgeToEveryCut in Lean.",
+  "file_sha256": {
+    "B03FloorMoment.lean": "61a617f6c05bb4bb674f37b191f43a9a76979ffc422746f6ab1964716c5afd6c",
+    "B03FloorMoment.olean": "99d649bfc4fa4ba00f9c8f54e7183ed03fac1021243711567710c7db3f0057c4",
+    "B03FloorMoment.log": "388c85c5236c7fb9266ed85522ea81271ea79cb0d6c77ae456a135da9faae539",
+    "B03FloorPhysical.lean": "8efa1298dfe64421d860711dd9c1121859d57a366d135b3864e83c7c094d1ad2",
+    "B03FloorPhysical.olean": "0fb8d1658b4e55972404b018d3e5454f952def3066c15994015ec6326ddfef9f",
+    "B03FloorPhysical.log": "1e7e7f3cd71d969030576241d471a9bf4a9d366fb6563461cbce2df67f8ea01f",
+    "IndCapFloor.lean": "923470e944918c372b2b0238ef095ac9c788dedb76f8a2024e5014c47f29e0e4",
+    "IndCapFloor.olean": "b0061fa51645df4fb46bbbf5474b6313b5cb32887a051a8be87d2a394e0fc3e7",
+    "IndCapFloor.log": "df4855ab4ab3a4b626c657f395593f38753dbfdea89c72cf6169d03769b0656f",
+    "WedgeToEveryCut.lean": "0ea219811c1fbe28bfdebe3c76d2d6b56aaf47a5c1855b29a989371d08c4179c",
+    "WedgeToEveryCut.olean": "cb5fd6212dab87e21470c137f0fc43125b3650ce4ad81a658701d6847e73ec53",
+    "WedgeToEveryCut.log": "b7dc282c47c978e129aae05fdb8db95488391c7b7634a1328908c0e50e86eeac",
+    "regional_4889_200000.json": "c713c3eb6d88ca86c19d6c0f98998574e42aaf833c82bd2457da228108765e64",
+    "regional_floor.py": "738ab850e3f2bf38f4b0db9b583aee22b638ab7b72c959e7f06a17d270c14c60",
+    "stretch_native.py": "cd7a0bdb2efa70b978b9b3546fe350d50762285d81d85c311c3ae3c411b7e911",
+    "guards_replayed.json": "ed75f53ba0df4dbd748a83153db556ccfe7a352e330c61e7dd1d2cd8f10c77e4",
+    "floor_freeze.py": "10837a4f779906bcb354ffa7efff4ea2facee2a8990834e1edcfb1c92196afab"
+  }
+}

@@ -1,0 +1,4 @@
+# Contrato de localización de cuadrados por densidad
+
+En un único grafo ponderado, la densidad dirigida \(\rho\) es un escalar. Multiplicar un cuadrado de banderas con cuatro o seis posiciones por \(\rho-l\), \(u-\rho\) o \((\rho-l)(u-\rho)\) conserva su esperanza no negativa si \(l\le\rho\le u\) y las posiciones de los factores son disjuntas. Las filas anteriores sólo multiplicaban indicadores de tipos por extremos de densidad. El primal final de C3 viola exactamente el polinomio \((u-\rho)(\rho-1196/4603)^2\); medir si esta violación persiste al añadir los cuadrados con raíces y reoptimizar. Presupuesto de un recuento de orden seis, un gate físico, una optimización completa a 3/125 y una transferencia a 0,0242/0,0241 si el coste lo permite. Se congela exclusivamente una contradicción de signo global verificada de forma independiente.
+

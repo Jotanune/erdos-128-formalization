@@ -1,0 +1,98 @@
+{
+  "C5": [
+    {
+      "beta": "1/50",
+      "floor": "1/25",
+      "rooted_tests": 228,
+      "repeated": 228,
+      "minimum": "251/10000"
+    },
+    {
+      "beta": "0",
+      "floor": "1/75",
+      "rooted_tests": 222,
+      "repeated": 222,
+      "minimum": "119/2250"
+    }
+  ],
+  "C7": [
+    {
+      "beta": "1/98",
+      "floor": "1/49",
+      "rooted_tests": 396,
+      "repeated": 216,
+      "minimum": "549/38416"
+    },
+    {
+      "beta": "0",
+      "floor": "1/147",
+      "rooted_tests": 522,
+      "repeated": 378,
+      "minimum": "97/3969"
+    }
+  ],
+  "Wagner": [
+    {
+      "beta": "1/64",
+      "floor": "1/32",
+      "rooted_tests": 348,
+      "repeated": 240,
+      "minimum": "1/448"
+    },
+    {
+      "beta": "0",
+      "floor": "7/484",
+      "rooted_tests": 228,
+      "repeated": 102,
+      "minimum": "751/27104"
+    }
+  ],
+  "Petersen": [
+    {
+      "beta": "1/50",
+      "floor": "3/100",
+      "rooted_tests": 600,
+      "repeated": 198,
+      "minimum": "1/800"
+    },
+    {
+      "beta": "0",
+      "floor": "1/60",
+      "rooted_tests": 486,
+      "repeated": 162,
+      "minimum": "139/7200"
+    }
+  ],
+  "Clebsch": [
+    {
+      "beta": "1/64",
+      "floor": "1/32",
+      "rooted_tests": 510,
+      "repeated": 132,
+      "minimum": "31/1792"
+    },
+    {
+      "beta": "51/4418",
+      "floor": "61/2209",
+      "rooted_tests": 558,
+      "repeated": 114,
+      "minimum": "2332595/273262136"
+    }
+  ],
+  "Grotzsch": [
+    {
+      "beta": "1/121",
+      "floor": "4/121",
+      "rooted_tests": 420,
+      "repeated": 150,
+      "minimum": "268/9317"
+    },
+    {
+      "beta": "0",
+      "floor": "5/256",
+      "rooted_tests": 444,
+      "repeated": 150,
+      "minimum": "915/28672"
+    }
+  ]
+}

@@ -1,3 +1,11 @@
+# Reproducing the current update (v1.1.0)
+
+Run `python3 current_release/tools/verify_current_bound.py --report current-check.json` with OMP/OPENBLAS/MKL threads set to 1. This authenticates the frozen 477/20000 instance and checks exact table signs and the exhaustive closed cover. See [the update guide](current_release/README.md) for the distinction between archived physical-family replay, new table checks and incomplete full Lean semantics. The new package SHA-256 is e991541ad0c5a9fb0d8cf1c243d8b8ef4cfd1237117e8968ba4de908c749d3cf. It contains no dependency cache and no solver is needed by its release checker.
+
+For fresh sign-module elaboration, use `python3 current_release/tools/replay_signs.py /path/to/lean-4.21.0/bin/lean /matching/stdlib/objects`. Its timeout is 60 seconds per module and failures remain failures. One local attempt timed out; the release authenticates the 33 archived compilations separately. No fresh full replay is claimed.
+
+The instructions below refer specifically to the earlier fully formalized v1.0.0 suite. Checking that suite does not complete the new 477/20000 physical bridge.
+
 # Reproducing the scientific release
 
 The repository preserves the relative paths of the final scientific capsule. Original mathematical sources, certificates, paper files and compilation receipts are byte-identical. Publication documentation and the selective distribution verifier are new; they do not replace the original mathematical verifiers.

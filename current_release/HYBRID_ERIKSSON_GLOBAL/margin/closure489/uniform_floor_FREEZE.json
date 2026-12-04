@@ -1,0 +1,47 @@
+{
+  "universal_cut_floor": [
+    {
+      "b": "2397/100000",
+      "floor": "1996249/50000000",
+      "infimum_discriminant_gap": "2147797/6849250000",
+      "min_scalar_price_margin": "12929999/3375000000000000"
+    },
+    {
+      "b": "239/10000",
+      "floor": "198749/5000000",
+      "infimum_discriminant_gap": "251864/1069921875",
+      "min_scalar_price_margin": "42037/1250000000000"
+    },
+    {
+      "b": "19/800",
+      "floor": "196871/5000000",
+      "infimum_discriminant_gap": "196007/1825000000",
+      "min_scalar_price_margin": "112151/3750000000000"
+    }
+  ],
+  "scope": "All finite triangle-free simple graphs, all nonnegative real weights summing to one, every actual cut; no density or externally assumed theorem.",
+  "independent_scalar_witness": {
+    "x": "2/5",
+    "i": "3939/100000",
+    "j": "3563/100000",
+    "B": "19/800"
+  },
+  "files": {
+    "AllCutFloor.lean": "d346bb945f9c54c4bb1d22937231cf899c6de448e4f458d90954efc2357d305d",
+    "AllCutFloor.log": "0854d46dba8734abf41a4370fbc13f21388d6feceb71ec67d87f3ea934a30ed9",
+    "AllCutFloor.olean": "3cd1473d47668110d2323af8f2d91095b6686f5d27f6da0f25bea91e90f16fa0",
+    "Floor2375.lean": "15dd8e634d7c95005e9f19a627dcd05404b08f8ed1470d6edfefd376f43ce844",
+    "Floor2375.log": "ba2a3fe5f8350ed3854744164c6b881ed6036527149c5ad09e335a871f0bf45f",
+    "Floor2375.olean": "a116a7c67b448d55df36aa79f15d55a8da59d465f70d1cfb6581a3ce55d9ae86",
+    "Floor2390.lean": "70d2a03db1cc04472b64ae491f575a33ad69702a158bed4933d4d774c6d32ced",
+    "Floor2390.log": "12418461717d92ce139f70f5afc35ce8cb307ab1fdabf5417ed8ef67f21da2b0",
+    "Floor2390.olean": "6579ecc41e36f0bad73ebd1c2ec5bed081e4b3ab2116456d89865f0ee0b06d29",
+    "Floor2397.lean": "3eb95bc5488d1bbbe5238054d3f5d954f8faed54a6a10852a87c0032673d8e50",
+    "Floor2397.log": "f3de602f2b688e19d82df868d9dcc37efdb9df06c37e3d4571952ca4a70f3a52",
+    "Floor2397.olean": "d0d270b22666d4fd226ec5c6171f5851fe006d38618b67b961bf1a17e16889b0",
+    "UNIFORM_CUT_FLOORS.md": "9d39637d43f96b14869caeef5b51dd8087aa53a15370cad23efa0a6fd616aa4f",
+    "generate_floor_instances.py": "437f41cb24d51dcfc837f93bd42a02333b0e9d68a9ff9aeab9efc6110fc4cced",
+    "uniform_floor_numeric.json": "85f36443376b976abdbd32ad6142ce177eca7d460f763f2dc06164f081c6c4e9",
+    "verify_uniform_floors.py": "66e4f47928fc516f006e76bd4f1ed8ea949913bf7440c16513bb92085e02ba8c"
+  }
+}

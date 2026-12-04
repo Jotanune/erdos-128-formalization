@@ -1,0 +1,264 @@
+{
+  "modules": {
+    "ResidueCuts.lean": "913c525261fe4917c658ffcf2d4c9ba5c78b0a8b8579f3982be88b7f7d7179e6",
+    "ResidueCuts.olean": "57600745557db294d0e6d97fedfae0008dec576d7d9a2616403a6c894733ea13",
+    "ResidueCuts.log": "ed3203fdf579aca274106722ae55bb6e38bed1c2e5554552c8d3abd86bfebb71",
+    "ResidueEnvelope.lean": "85ecd845516ede8fba7423baf20deb7676186c6a7c43d1cc550e356699ce85fc",
+    "ResidueEnvelope.olean": "f6f349bf90bbd6579cdf2c5907d968e17ba8b7ffc93d8cc4007913d38a0cc76a",
+    "ResidueEnvelope.log": "52602a120387c19ff8d7dfb38d6ab8bece8066320563a7cece66d6b25343313c",
+    "ResidueOrient.lean": "13a98c6331f1b58e0469d8510f694cbd408d0dd3d5c1852d037475646fd5f555",
+    "ResidueOrient.olean": "f60735bdb180755fd3d267dc1040387b79f8cc860a72c1f78686759b64390af7",
+    "ResidueOrient.log": "24d1e999fd3e648488e74d717b13e26f60ff5c39c0fc28c3815dba93563a6a31",
+    "ResidueDilution.lean": "70c7df5d4b5c73bbadee4494eba72a36c5486e9e5efdec821b2eefd25970097a",
+    "ResidueDilution.olean": "fc8d0126fd990bf18be318b705e94bf8c37c1464bfb49a0c06f9643ebdcc2e7d",
+    "ResidueDilution.log": "c271935ba1c4569d428aab0efadb71d953e9f1187eee64f018cd991361b20dfd",
+    "ResidueImproved.lean": "582e4531373ce27362ff5cc28eb29c42f75734b56a65295763ede5370b8c8ef4",
+    "ResidueImproved.olean": "3d0d35e13919a4e9c7c49885386266d73724645f47240a308b8d8f8cc0bbe351",
+    "ResidueImproved.log": "e369ba23de56df5f6f81ccf23d926021b183805030ca846571a7923517f49ee3"
+  },
+  "physical_examples": {
+    "C5": {
+      "balanced": {
+        "edges": 5,
+        "zero_mass": 0,
+        "slacks": {
+          "two_orientations": "0",
+          "price_low": "18421/13013125",
+          "row_low": "36842/13013125",
+          "price_high": "49741/23588125",
+          "row_high": "99482/23588125",
+          "price_diluted": "443/306875",
+          "row_diluted": "886/306875",
+          "jensen": "0",
+          "star_neighborhood": "0",
+          "BCL_tails": "1/25"
+        }
+      },
+      "unbalanced": {
+        "edges": 5,
+        "zero_mass": 0,
+        "slacks": {
+          "two_orientations": "5/361",
+          "price_low": "73684/187909525",
+          "row_low": "2749993/187909525",
+          "price_high": "198964/340612525",
+          "row_high": "5115553/340612525",
+          "price_diluted": "1772/4431275",
+          "row_diluted": "64919/4431275",
+          "jensen": "0",
+          "star_neighborhood": "0",
+          "BCL_tails": "1/25"
+        }
+      }
+    },
+    "Petersen": {
+      "balanced": {
+        "edges": 15,
+        "zero_mass": 0,
+        "slacks": {
+          "two_orientations": "1/50",
+          "price_low": "88684/13013125",
+          "row_low": "875261/26026250",
+          "price_high": "168964/23588125",
+          "row_high": "1619381/47176250",
+          "price_diluted": "2072/306875",
+          "row_diluted": "20563/613750",
+          "jensen": "0",
+          "star_neighborhood": "1/16",
+          "isolate_dilution": "50/1243"
+        }
+      },
+      "unbalanced": {
+        "edges": 15,
+        "zero_mass": 0,
+        "slacks": {
+          "two_orientations": "65/6724",
+          "price_low": "1814601/875002525",
+          "row_low": "48350933/3500010100",
+          "price_high": "3384021/1586065525",
+          "row_high": "88401293/6344262100",
+          "price_diluted": "42333/20634275",
+          "row_diluted": "1136539/82537100",
+          "jensen": "1937/419904",
+          "star_neighborhood": "1136/29791",
+          "isolate_dilution": "76000/1890603",
+          "BCL_tails": "1/25"
+        }
+      }
+    },
+    "Clebsch": {
+      "balanced": {
+        "edges": 40,
+        "zero_mass": 0,
+        "slacks": {
+          "two_orientations": "1/32",
+          "price_low": "188289/33313600",
+          "row_low": "354407/8328400",
+          "price_high": "402669/60385600",
+          "row_high": "673097/15096400",
+          "price_diluted": "4437/785600",
+          "row_diluted": "2089/49100",
+          "jensen": "0",
+          "star_neighborhood": "1/18",
+          "BCL_tails": "1/25"
+        }
+      },
+      "unbalanced": {
+        "edges": 40,
+        "zero_mass": 0,
+        "slacks": {
+          "two_orientations": "75/3844",
+          "price_low": "1065829/320143696",
+          "row_low": "4188979/160071848",
+          "price_high": "2110909/580305616",
+          "row_high": "7772059/290152808",
+          "price_diluted": "24971/7549616",
+          "row_diluted": "98621/3774808",
+          "jensen": "12654/7890481",
+          "star_neighborhood": "217/5324",
+          "BCL_tails": "1/25"
+        }
+      }
+    },
+    "Wagner": {
+      "balanced": {
+        "edges": 12,
+        "zero_mass": 0,
+        "slacks": {
+          "two_orientations": "0",
+          "price_low": "18421/8328400",
+          "row_low": "25921/4164200",
+          "price_high": "34741/15096400",
+          "row_high": "34741/7548200",
+          "price_diluted": "443/196400",
+          "row_diluted": "593/98200",
+          "jensen": "0",
+          "star_neighborhood": "0",
+          "BCL_tails": "1/25",
+          "isolate_dilution": "100/1243"
+        }
+      },
+      "unbalanced": {
+        "edges": 12,
+        "zero_mass": 0,
+        "slacks": {
+          "two_orientations": "1/864",
+          "price_low": "25621/26984016",
+          "row_low": "164947/53968032",
+          "price_high": "35341/48912336",
+          "row_high": "254587/97824672",
+          "price_diluted": "587/636336",
+          "row_diluted": "3821/1272672",
+          "jensen": "0",
+          "star_neighborhood": "0",
+          "BCL_tails": "1/25",
+          "isolate_dilution": "96/1243"
+        }
+      }
+    },
+    "Groetzsch": {
+      "balanced": {
+        "edges": 20,
+        "zero_mass": 0,
+        "slacks": {
+          "two_orientations": "2/121",
+          "price_low": "17799/5725775",
+          "row_low": "1432628/62983525",
+          "price_high": "387669/114166525",
+          "row_high": "2662388/114166525",
+          "price_diluted": "417/135025",
+          "row_diluted": "33724/1485275",
+          "jensen": "1/64",
+          "star_neighborhood": "1/32",
+          "BCL_tails": "1/25"
+        }
+      },
+      "unbalanced": {
+        "edges": 20,
+        "zero_mass": 0,
+        "slacks": {
+          "two_orientations": "96/8281",
+          "price_low": "194589/172418701",
+          "row_low": "2512920/172418701",
+          "price_high": "390069/312533221",
+          "row_high": "4629720/312533221",
+          "price_diluted": "27/24059",
+          "row_diluted": "59208/4065971",
+          "jensen": "1328/1185921",
+          "star_neighborhood": "8/1331",
+          "BCL_tails": "1/25",
+          "isolate_dilution": "1400/32657"
+        }
+      }
+    },
+    "C7": {
+      "balanced": {
+        "edges": 7,
+        "zero_mass": 0,
+        "slacks": {
+          "two_orientations": "0",
+          "price_low": "225789/25505725",
+          "row_low": "451578/25505725",
+          "price_high": "327669/46232725",
+          "row_high": "655338/46232725",
+          "price_diluted": "741/85925",
+          "row_diluted": "1482/85925",
+          "jensen": "2/81",
+          "star_neighborhood": "0",
+          "isolate_dilution": "800/11187",
+          "BCL_tails": "1/25"
+        }
+      },
+      "unbalanced": {
+        "edges": 7,
+        "zero_mass": 0,
+        "slacks": {
+          "two_orientations": "8/841",
+          "price_low": "103384/17510461",
+          "row_low": "373336/17510461",
+          "price_high": "139564/31740181",
+          "row_high": "581056/31740181",
+          "price_diluted": "2366/412931",
+          "row_diluted": "8660/412931",
+          "jensen": "0",
+          "star_neighborhood": "0",
+          "isolate_dilution": "2875/60907",
+          "BCL_tails": "1/25"
+        }
+      }
+    },
+    "K2": {
+      "balanced": {
+        "edges": 1,
+        "zero_mass": 1,
+        "slacks": {
+          "two_orientations": "0",
+          "price_low": "0",
+          "row_low": "0",
+          "price_high": "0",
+          "row_high": "0",
+          "price_diluted": "0",
+          "row_diluted": "0"
+        }
+      },
+      "unbalanced": {
+        "edges": 1,
+        "zero_mass": 1,
+        "slacks": {
+          "two_orientations": "0",
+          "price_low": "0",
+          "row_low": "0",
+          "price_high": "0",
+          "row_high": "0",
+          "price_diluted": "0",
+          "row_diluted": "0"
+        }
+      }
+    }
+  },
+  "total_rooted_unordered_edge_tests": 200,
+  "external": [
+    "BCL Theorem 1.2(a),(b),(c)"
+  ],
+  "ferudun_used": false
+}

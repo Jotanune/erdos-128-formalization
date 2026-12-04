@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\margin\extension\lower.py", line 75, in <module>
+    if __name__=='__main__':main(sys.argv[1])
+                            ^^^^^^^^^^^^^^^^^
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\margin\extension\lower.py", line 66, in main
+    else:raise ValueError(tag)
+         ^^^^^^^^^^^^^^^^^^^^^
+ValueError: t
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\PC\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python312\\python.exe', '-B', 'extension/lower.py', '40']' returned non-zero exit status 1.

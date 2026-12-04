@@ -1,0 +1,18 @@
+{
+ "cfg": "EL",
+ "beta": "489/20000",
+ "status": "solved (inaccurate - reached time_limit_secs)",
+ "s": 1.946028240429779e-05,
+ "objective_dual": -1.3698389861472547e-05,
+ "seconds": 70.0611671,
+ "total_seconds": 73.56300000002375,
+ "normalized_numerical_dual_ceiling": 1.7401127572962554e-05,
+ "max_scalar_violation": 0.0,
+ "residual_primal": 3.9000419766580564e-05,
+ "residual_dual": 4.686142789177873e-05,
+ "physical_rows": 4959,
+ "psd_blocks": 125,
+ "min_weight": -1.868992832470182e-06,
+ "density": 0.3048627469059097,
+ "iterations": 1800
+}

@@ -1,0 +1,13 @@
+{
+  "statement": "Any intersection of linear halfspaces containing every uncoloured triangle-free graphon moment vector contains the barycentre of the empty graphon and the balanced complete bipartite graphon.",
+  "empty_rho": "0",
+  "bipartite_rho": "1/2",
+  "mixture_weights": [
+    "1/2",
+    "1/2"
+  ],
+  "edge_marginal": "1/4",
+  "two_disjoint_edges": "1/8",
+  "factorization_defect": "1/16",
+  "scope": "An obstruction for enforcing fixed-graphon multiplicativity on the unrestricted moment hull. Both endpoint graphons have beta=0. It imposes no negative result for the restricted hypothetical class beta>=489/20000."
+}

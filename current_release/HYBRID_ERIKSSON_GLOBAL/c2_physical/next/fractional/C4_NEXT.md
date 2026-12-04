@@ -1,0 +1,3 @@
+# Contrato de integración y falsación C4
+
+Publicar un catálogo, separador y lector autocontenido por etiqueta para compras cúbicas fraccionarias de cinco raíces. Recontar cualquier fila activa sobre los 410 tipos, certificar sus cuatro mayorantes por Bernstein y comparar el denominador del certificado. Probar una política simultánea de las dos biparticiones del matching, diferenciándola de la mera mezcla constante de orientaciones equivalentes. Falsadores: primales c4x240 y c3w240c a 3/125. Un ensayo independiente por construcción, sin resolver SDP aquí. Abandonar si no se separa ninguna ley y conservar el primer fallo. Un hilo, 600 s por proceso, hasta 57 s en Lean.

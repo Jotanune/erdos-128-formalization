@@ -1,0 +1,24 @@
+
+theorem combinedBalance {s p I d a k b L H u v C AL AH : ℝ}
+    (cut : 0≤I+(p-4*b)*|s|-2*b*(1+s^2)+(a+k*s)*(d-s*p))
+    (um : 0≤u) (vm : 0≤v) (one : u+v=1) (pval : p=u*L+v*H)
+    (posL : 0<C+k*L) (posH : 0<C+k*H)
+    (idL : 4*(C+k*L)*AL=(L-4*b)^2) (idH : 4*(C+k*H)*AH=(H-4*b)^2) :
+    0≤I+a*d+k*s*d-a*s*p+u*AL+v*AH+(C-2*b)*s^2-2*b := by
+  have lp := priceYoung (s:=s) posL idL
+  have hp := priceYoung (s:=s) posH idH
+  have h := affineEnvelope um vm one pval lp hp
+  nlinarith only [cut,h]
+
+/-- A root event can be tested on a repeated iid sample. The sign partition may depend on the roots. -/
+theorem marked {t : ℕ} (w : V ι) (hw : capacities w) (r : (Fin t → ι) → ℝ)
+    (event : (Fin t → ι) → Prop) [DecidablePred event]
+    (step : ∀ x, event x → 0≤r x) :
+    0≤ ∑ x : Fin t → ι, (∏ j, w (x j)) * (if event x then r x else 0) := by
+  apply sum_nonneg
+  intro x _
+  apply mul_nonneg (prod_nonneg (fun j _ => hw.1 (x j)))
+  split <;> rename_i hh
+  · exact step x hh
+  · exact le_rfl
+

@@ -1,0 +1,315 @@
+{
+  "method": "Every labelled cut; physical beta recomputed by all pure subsets and one residual vertex. Tests use actual beta, widening the band only when necessary.",
+  "orientations": 138048,
+  "physical_affine_prices": 7,
+  "rules": 13,
+  "examples": {
+    "C5": [
+      {
+        "beta": "1/50",
+        "P": "1/5",
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "P_envelope": [
+          "1243/10000",
+          "1/5"
+        ],
+        "in_published_band": false,
+        "oriented_cuts": 32,
+        "physical_min": "14/625",
+        "envelope_min": "57/2500",
+        "envelope_minus_physical_min": "1/2500"
+      },
+      {
+        "beta": "6/605",
+        "P": "24/121",
+        "weights": [
+          11,
+          9,
+          12,
+          10,
+          13
+        ],
+        "P_envelope": [
+          "1243/10000",
+          "24/121"
+        ],
+        "in_published_band": false,
+        "oriented_cuts": 32,
+        "physical_min": "3582/366025",
+        "envelope_min": "4584/366025",
+        "envelope_minus_physical_min": "6/1830125"
+      }
+    ],
+    "C7": [
+      {
+        "beta": "1/98",
+        "P": "1/7",
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "P_envelope": [
+          "1243/10000",
+          "3197/20000"
+        ],
+        "in_published_band": true,
+        "oriented_cuts": 128,
+        "physical_min": "34/2401",
+        "envelope_min": "2442861380619/165869915680000",
+        "envelope_minus_physical_min": "94016260619/165869915680000"
+      },
+      {
+        "beta": "11/3750",
+        "P": "266/1875",
+        "weights": [
+          11,
+          9,
+          12,
+          10,
+          13,
+          11,
+          9
+        ],
+        "P_envelope": [
+          "1243/10000",
+          "3197/20000"
+        ],
+        "in_published_band": true,
+        "oriented_cuts": 128,
+        "physical_min": "1582/390625",
+        "envelope_min": "280883/37500000",
+        "envelope_minus_physical_min": "217238519/2004900000000"
+      }
+    ],
+    "Wagner": [
+      {
+        "beta": "1/64",
+        "P": "3/16",
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "P_envelope": [
+          "1243/10000",
+          "3/16"
+        ],
+        "in_published_band": false,
+        "oriented_cuts": 256,
+        "physical_min": "0",
+        "envelope_min": "1/160",
+        "envelope_minus_physical_min": "1/384"
+      },
+      {
+        "beta": "26/2523",
+        "P": "1409/7569",
+        "weights": [
+          11,
+          9,
+          12,
+          10,
+          13,
+          11,
+          9,
+          12
+        ],
+        "P_envelope": [
+          "1243/10000",
+          "1409/7569"
+        ],
+        "in_published_band": false,
+        "oriented_cuts": 256,
+        "physical_min": "104840/19096587",
+        "envelope_min": "7792193/1145795220",
+        "envelope_minus_physical_min": "1097/127310580"
+      }
+    ],
+    "Petersen": [
+      {
+        "beta": "1/50",
+        "P": "3/20",
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "P_envelope": [
+          "1243/10000",
+          "3197/20000"
+        ],
+        "in_published_band": true,
+        "oriented_cuts": 1024,
+        "physical_min": "0",
+        "envelope_min": "1283/375000",
+        "envelope_minus_physical_min": "383/375000"
+      },
+      {
+        "beta": "161/12100",
+        "P": "1813/12100",
+        "weights": [
+          11,
+          9,
+          12,
+          10,
+          13,
+          11,
+          9,
+          12,
+          10,
+          13
+        ],
+        "P_envelope": [
+          "1243/10000",
+          "3197/20000"
+        ],
+        "in_published_band": true,
+        "oriented_cuts": 1024,
+        "physical_min": "44373/18301250",
+        "envelope_min": "68862693612717/15111678868000000",
+        "envelope_minus_physical_min": "6315442883231/55408395988000000"
+      }
+    ],
+    "Clebsch": [
+      {
+        "beta": "1/64",
+        "P": "5/32",
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "P_envelope": [
+          "1243/10000",
+          "3197/20000"
+        ],
+        "in_published_band": true,
+        "oriented_cuts": 65536,
+        "physical_min": "0",
+        "envelope_min": "3/640",
+        "envelope_minus_physical_min": "19197/377440000"
+      },
+      {
+        "beta": "471/30976",
+        "P": "4805/30976",
+        "weights": [
+          11,
+          9,
+          12,
+          10,
+          13,
+          11,
+          9,
+          12,
+          10,
+          13,
+          11,
+          9,
+          12,
+          10,
+          13,
+          11
+        ],
+        "P_envelope": [
+          "1243/10000",
+          "3197/20000"
+        ],
+        "in_published_band": true,
+        "oriented_cuts": 65536,
+        "physical_min": "3/15488",
+        "envelope_min": "87141/54517760",
+        "envelope_minus_physical_min": "585962829/8935086080000"
+      }
+    ],
+    "Grotzsch": [
+      {
+        "beta": "1/121",
+        "P": "20/121",
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "P_envelope": [
+          "1243/10000",
+          "20/121"
+        ],
+        "in_published_band": false,
+        "oriented_cuts": 2048,
+        "physical_min": "82/14641",
+        "envelope_min": "764/73205",
+        "envelope_minus_physical_min": "4/73205"
+      },
+      {
+        "beta": "19/2662",
+        "P": "2405/14641",
+        "weights": [
+          11,
+          9,
+          12,
+          10,
+          13,
+          11,
+          9,
+          12,
+          10,
+          13,
+          11
+        ],
+        "P_envelope": [
+          "1243/10000",
+          "2405/14641"
+        ],
+        "in_published_band": false,
+        "oriented_cuts": 2048,
+        "physical_min": "97870/19487171",
+        "envelope_min": "46013227/4287177620",
+        "envelope_minus_physical_min": "1987/3429742096"
+      }
+    ]
+  },
+  "seconds": 3.2810000000172295
+}

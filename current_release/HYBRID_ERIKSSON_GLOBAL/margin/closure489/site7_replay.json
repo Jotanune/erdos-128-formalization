@@ -1,0 +1,27 @@
+{
+  "hosts": 410,
+  "scopes": {
+    "477/20000": {
+      "cap": "185911/500000",
+      "lowerEnvelope": "11924949763/500000000000",
+      "families": {
+        "DGE7": 34,
+        "DGO7": 111
+      },
+      "comparisons": 59450,
+      "differences": 0
+    },
+    "191/8000": {
+      "cap": "92909/250000",
+      "lowerEnvelope": "2984371843/125000000000",
+      "families": {
+        "DGE7": 34,
+        "DGO7": 111
+      },
+      "comparisons": 59450,
+      "differences": 0
+    }
+  },
+  "snapshots": 6,
+  "physical_source": "ParametricSignature.independent_cap_parametric plus AnchorMarkedDegree.conditional_degree_price"
+}

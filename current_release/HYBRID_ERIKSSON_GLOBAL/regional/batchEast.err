@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_marked\disjoint_batch.py", line 110, in <module>
+    if __name__=="__main__":run(sys.argv[1],F(sys.argv[2]),F(sys.argv[3]))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_marked\disjoint_batch.py", line 64, in run
+    model,sc=fixed_lp(base);T,e=tables();marg=T.sum(axis=2)
+             ^^^^^^^^^^^^^^
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_marked\disjoint_batch.py", line 51, in fixed_lp
+    assert m.passModel(lp)==high.HighsStatus.kOk
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,1196 @@
+{
+  "host_prices": 1640,
+  "results": [
+    {
+      "beta": "19/800",
+      "side": "negative",
+      "gain": "9902526898196530543238380683608247033882723773941/81468728376782120737033406400000000000000000000000000000000",
+      "active": [
+        [
+          [
+            1,
+            1
+          ],
+          "5159701/9553777170000000"
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          "235707239/70364483500000000"
+        ],
+        [
+          [
+            6,
+            2
+          ],
+          "62196223/15941239920000000"
+        ]
+      ],
+      "residual": 0
+    },
+    {
+      "beta": "19/800",
+      "side": "positive",
+      "gain": "44929083894869474148384346088362597679858680669788959213078790575381/8684599307511691807390622983041146080111130726400000000000000000000000000000000",
+      "active": [
+        [
+          [
+            0,
+            0
+          ],
+          "3169117/82508961000000000"
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          "1943649/94819692500000000"
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          "5730427/80126397000000000"
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          "1087597/56455285800000000"
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          "1820663/19489998875000000"
+        ],
+        [
+          [
+            4,
+            0
+          ],
+          "22706351/98539472500000000"
+        ],
+        [
+          [
+            5,
+            0
+          ],
+          "786973/2928060837500000"
+        ],
+        [
+          [
+            5,
+            4
+          ],
+          "14525243/52356021400000000"
+        ],
+        [
+          [
+            6,
+            2
+          ],
+          "1516399/98225791900000000"
+        ],
+        [
+          [
+            6,
+            4
+          ],
+          "19783237/89088998400000000"
+        ],
+        [
+          [
+            7,
+            2
+          ],
+          "4455193/21364345300000000"
+        ],
+        [
+          [
+            7,
+            4
+          ],
+          "78166157/96615411000000000"
+        ],
+        [
+          [
+            8,
+            4
+          ],
+          "65685409/97698689800000000"
+        ],
+        [
+          [
+            9,
+            3
+          ],
+          "27338041/95862548200000000"
+        ]
+      ],
+      "residual": 0
+    },
+    {
+      "beta": "239/10000",
+      "side": "negative",
+      "gain": "120778043/985898776953125000",
+      "active": [
+        [
+          [
+            1,
+            1
+          ],
+          "26713207/49947765250000000"
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          "120778043/36055726700000000"
+        ],
+        [
+          [
+            6,
+            1
+          ],
+          "182425579/29394895650000000"
+        ]
+      ],
+      "residual": 0
+    },
+    {
+      "beta": "239/10000",
+      "side": "positive",
+      "gain": "360827721071078332342934105030912229384463/69244338078558584524800000000000000000000000000000000",
+      "active": [
+        [
+          [
+            0,
+            0
+          ],
+          "2675041/69641173300000000"
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          "5997543/82914059600000000"
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          "237107/12837696280000000"
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          "9582853/99983006500000000"
+        ],
+        [
+          [
+            4,
+            0
+          ],
+          "11082999/49543134950000000"
+        ],
+        [
+          [
+            5,
+            0
+          ],
+          "5127889/18901415460000000"
+        ],
+        [
+          [
+            5,
+            4
+          ],
+          "4154001/13345369060000000"
+        ],
+        [
+          [
+            6,
+            2
+          ],
+          "1019/143932606718750"
+        ],
+        [
+          [
+            6,
+            4
+          ],
+          "3333007/13557258375000000"
+        ],
+        [
+          [
+            7,
+            2
+          ],
+          "2638659/12505332275000000"
+        ],
+        [
+          [
+            7,
+            4
+          ],
+          "8708469/10249612300000000"
+        ],
+        [
+          [
+            8,
+            4
+          ],
+          "35476119/65137166600000000"
+        ],
+        [
+          [
+            9,
+            3
+          ],
+          "5102507/26943629900000000"
+        ]
+      ],
+      "residual": 0
+    }
+  ],
+  "physical_C5_controls": [
+    {
+      "event": [
+        0,
+        0
+      ],
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "degree_cap": "2/5",
+      "trials": 55,
+      "score": "0"
+    },
+    {
+      "event": [
+        0,
+        0
+      ],
+      "weights": [
+        0,
+        3,
+        7,
+        5,
+        1
+      ],
+      "degree_cap": "1/2",
+      "trials": 55,
+      "score": "50505/67108864"
+    },
+    {
+      "event": [
+        1,
+        1
+      ],
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "degree_cap": "2/5",
+      "trials": 10,
+      "score": "0"
+    },
+    {
+      "event": [
+        1,
+        1
+      ],
+      "weights": [
+        0,
+        3,
+        7,
+        5,
+        1
+      ],
+      "degree_cap": "1/2",
+      "trials": 10,
+      "score": "1545/67108864"
+    },
+    {
+      "event": [
+        2,
+        0
+      ],
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "degree_cap": "2/5",
+      "trials": 10,
+      "score": "0"
+    },
+    {
+      "event": [
+        2,
+        0
+      ],
+      "weights": [
+        0,
+        3,
+        7,
+        5,
+        1
+      ],
+      "degree_cap": "1/2",
+      "trials": 10,
+      "score": "675/4194304"
+    },
+    {
+      "event": [
+        2,
+        2
+      ],
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "degree_cap": "2/5",
+      "trials": 10,
+      "score": "0"
+    },
+    {
+      "event": [
+        2,
+        2
+      ],
+      "weights": [
+        0,
+        3,
+        7,
+        5,
+        1
+      ],
+      "degree_cap": "1/2",
+      "trials": 10,
+      "score": "2715/33554432"
+    },
+    {
+      "event": [
+        3,
+        1
+      ],
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "degree_cap": "2/5",
+      "trials": 10,
+      "score": "0"
+    },
+    {
+      "event": [
+        3,
+        1
+      ],
+      "weights": [
+        0,
+        3,
+        7,
+        5,
+        1
+      ],
+      "degree_cap": "1/2",
+      "trials": 10,
+      "score": "1215/33554432"
+    },
+    {
+      "event": [
+        4,
+        0
+      ],
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "degree_cap": "2/5",
+      "trials": 15,
+      "score": "0"
+    },
+    {
+      "event": [
+        4,
+        0
+      ],
+      "weights": [
+        0,
+        3,
+        7,
+        5,
+        1
+      ],
+      "degree_cap": "1/2",
+      "trials": 15,
+      "score": "21555/33554432"
+    },
+    {
+      "event": [
+        5,
+        0
+      ],
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "degree_cap": "2/5",
+      "trials": 0,
+      "score": "0"
+    },
+    {
+      "event": [
+        5,
+        0
+      ],
+      "weights": [
+        0,
+        3,
+        7,
+        5,
+        1
+      ],
+      "degree_cap": "1/2",
+      "trials": 0,
+      "score": "0"
+    },
+    {
+      "event": [
+        5,
+        4
+      ],
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "degree_cap": "2/5",
+      "trials": 10,
+      "score": "0"
+    },
+    {
+      "event": [
+        5,
+        4
+      ],
+      "weights": [
+        0,
+        3,
+        7,
+        5,
+        1
+      ],
+      "degree_cap": "1/2",
+      "trials": 10,
+      "score": "0"
+    },
+    {
+      "event": [
+        6,
+        1
+      ],
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "degree_cap": "2/5",
+      "trials": 10,
+      "score": "0"
+    },
+    {
+      "event": [
+        6,
+        1
+      ],
+      "weights": [
+        0,
+        3,
+        7,
+        5,
+        1
+      ],
+      "degree_cap": "1/2",
+      "trials": 10,
+      "score": "14175/16777216"
+    },
+    {
+      "event": [
+        6,
+        2
+      ],
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "degree_cap": "2/5",
+      "trials": 30,
+      "score": "0"
+    },
+    {
+      "event": [
+        6,
+        2
+      ],
+      "weights": [
+        0,
+        3,
+        7,
+        5,
+        1
+      ],
+      "degree_cap": "1/2",
+      "trials": 30,
+      "score": "3285/4194304"
+    },
+    {
+      "event": [
+        6,
+        4
+      ],
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "degree_cap": "2/5",
+      "trials": 10,
+      "score": "0"
+    },
+    {
+      "event": [
+        6,
+        4
+      ],
+      "weights": [
+        0,
+        3,
+        7,
+        5,
+        1
+      ],
+      "degree_cap": "1/2",
+      "trials": 10,
+      "score": "0"
+    },
+    {
+      "event": [
+        7,
+        2
+      ],
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "degree_cap": "2/5",
+      "trials": 35,
+      "score": "0"
+    },
+    {
+      "event": [
+        7,
+        2
+      ],
+      "weights": [
+        0,
+        3,
+        7,
+        5,
+        1
+      ],
+      "degree_cap": "1/2",
+      "trials": 35,
+      "score": "14175/16777216"
+    },
+    {
+      "event": [
+        7,
+        4
+      ],
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "degree_cap": "2/5",
+      "trials": 10,
+      "score": "0"
+    },
+    {
+      "event": [
+        7,
+        4
+      ],
+      "weights": [
+        0,
+        3,
+        7,
+        5,
+        1
+      ],
+      "degree_cap": "1/2",
+      "trials": 10,
+      "score": "0"
+    },
+    {
+      "event": [
+        8,
+        4
+      ],
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "degree_cap": "2/5",
+      "trials": 35,
+      "score": "0"
+    },
+    {
+      "event": [
+        8,
+        4
+      ],
+      "weights": [
+        0,
+        3,
+        7,
+        5,
+        1
+      ],
+      "degree_cap": "1/2",
+      "trials": 35,
+      "score": "22695/16777216"
+    },
+    {
+      "event": [
+        9,
+        3
+      ],
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "degree_cap": "2/5",
+      "trials": 40,
+      "score": "0"
+    },
+    {
+      "event": [
+        9,
+        3
+      ],
+      "weights": [
+        0,
+        3,
+        7,
+        5,
+        1
+      ],
+      "degree_cap": "1/2",
+      "trials": 40,
+      "score": "1755/524288"
+    }
+  ],
+  "degree_controls": [
+    {
+      "name": "C5",
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "requested_alpha": "373/1000",
+      "actual_degree_le_requested": false,
+      "ceiling_enforced": "2/5",
+      "minimum_conditional_slack": "0"
+    },
+    {
+      "name": "C5",
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "requested_alpha": "93/250",
+      "actual_degree_le_requested": false,
+      "ceiling_enforced": "2/5",
+      "minimum_conditional_slack": "0"
+    },
+    {
+      "name": "C5",
+      "weights": [
+        2,
+        4,
+        1,
+        3,
+        5
+      ],
+      "requested_alpha": "373/1000",
+      "actual_degree_le_requested": false,
+      "ceiling_enforced": "3/5",
+      "minimum_conditional_slack": "0"
+    },
+    {
+      "name": "C5",
+      "weights": [
+        2,
+        4,
+        1,
+        3,
+        5
+      ],
+      "requested_alpha": "93/250",
+      "actual_degree_le_requested": false,
+      "ceiling_enforced": "3/5",
+      "minimum_conditional_slack": "0"
+    },
+    {
+      "name": "C7",
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "requested_alpha": "373/1000",
+      "actual_degree_le_requested": true,
+      "ceiling_enforced": "373/1000",
+      "minimum_conditional_slack": "611/7000"
+    },
+    {
+      "name": "C7",
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "requested_alpha": "93/250",
+      "actual_degree_le_requested": true,
+      "ceiling_enforced": "93/250",
+      "minimum_conditional_slack": "151/1750"
+    },
+    {
+      "name": "C7",
+      "weights": [
+        2,
+        4,
+        1,
+        3,
+        5,
+        2,
+        4
+      ],
+      "requested_alpha": "373/1000",
+      "actual_degree_le_requested": false,
+      "ceiling_enforced": "3/7",
+      "minimum_conditional_slack": "0"
+    },
+    {
+      "name": "C7",
+      "weights": [
+        2,
+        4,
+        1,
+        3,
+        5,
+        2,
+        4
+      ],
+      "requested_alpha": "93/250",
+      "actual_degree_le_requested": false,
+      "ceiling_enforced": "3/7",
+      "minimum_conditional_slack": "0"
+    },
+    {
+      "name": "Wagner",
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "requested_alpha": "373/1000",
+      "actual_degree_le_requested": false,
+      "ceiling_enforced": "3/8",
+      "minimum_conditional_slack": "0"
+    },
+    {
+      "name": "Wagner",
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "requested_alpha": "93/250",
+      "actual_degree_le_requested": false,
+      "ceiling_enforced": "3/8",
+      "minimum_conditional_slack": "0"
+    },
+    {
+      "name": "Wagner",
+      "weights": [
+        2,
+        4,
+        1,
+        3,
+        5,
+        2,
+        4,
+        1
+      ],
+      "requested_alpha": "373/1000",
+      "actual_degree_le_requested": false,
+      "ceiling_enforced": "13/22",
+      "minimum_conditional_slack": "0"
+    },
+    {
+      "name": "Wagner",
+      "weights": [
+        2,
+        4,
+        1,
+        3,
+        5,
+        2,
+        4,
+        1
+      ],
+      "requested_alpha": "93/250",
+      "actual_degree_le_requested": false,
+      "ceiling_enforced": "13/22",
+      "minimum_conditional_slack": "0"
+    },
+    {
+      "name": "Petersen",
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "requested_alpha": "373/1000",
+      "actual_degree_le_requested": true,
+      "ceiling_enforced": "373/1000",
+      "minimum_conditional_slack": "73/1000"
+    },
+    {
+      "name": "Petersen",
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "requested_alpha": "93/250",
+      "actual_degree_le_requested": true,
+      "ceiling_enforced": "93/250",
+      "minimum_conditional_slack": "9/125"
+    },
+    {
+      "name": "Petersen",
+      "weights": [
+        2,
+        4,
+        1,
+        3,
+        5,
+        2,
+        4,
+        1,
+        3,
+        5
+      ],
+      "requested_alpha": "373/1000",
+      "actual_degree_le_requested": false,
+      "ceiling_enforced": "2/5",
+      "minimum_conditional_slack": "0"
+    },
+    {
+      "name": "Petersen",
+      "weights": [
+        2,
+        4,
+        1,
+        3,
+        5,
+        2,
+        4,
+        1,
+        3,
+        5
+      ],
+      "requested_alpha": "93/250",
+      "actual_degree_le_requested": false,
+      "ceiling_enforced": "2/5",
+      "minimum_conditional_slack": "0"
+    },
+    {
+      "name": "Clebsch",
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "requested_alpha": "373/1000",
+      "actual_degree_le_requested": true,
+      "ceiling_enforced": "373/1000",
+      "minimum_conditional_slack": "121/2000"
+    },
+    {
+      "name": "Clebsch",
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "requested_alpha": "93/250",
+      "actual_degree_le_requested": true,
+      "ceiling_enforced": "93/250",
+      "minimum_conditional_slack": "119/2000"
+    },
+    {
+      "name": "Clebsch",
+      "weights": [
+        2,
+        4,
+        1,
+        3,
+        5,
+        2,
+        4,
+        1,
+        3,
+        5,
+        2,
+        4,
+        1,
+        3,
+        5,
+        2
+      ],
+      "requested_alpha": "373/1000",
+      "actual_degree_le_requested": false,
+      "ceiling_enforced": "19/47",
+      "minimum_conditional_slack": "0"
+    },
+    {
+      "name": "Clebsch",
+      "weights": [
+        2,
+        4,
+        1,
+        3,
+        5,
+        2,
+        4,
+        1,
+        3,
+        5,
+        2,
+        4,
+        1,
+        3,
+        5,
+        2
+      ],
+      "requested_alpha": "93/250",
+      "actual_degree_le_requested": false,
+      "ceiling_enforced": "19/47",
+      "minimum_conditional_slack": "0"
+    },
+    {
+      "name": "Grotzsch",
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "requested_alpha": "373/1000",
+      "actual_degree_le_requested": false,
+      "ceiling_enforced": "5/11",
+      "minimum_conditional_slack": "0"
+    },
+    {
+      "name": "Grotzsch",
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "requested_alpha": "93/250",
+      "actual_degree_le_requested": false,
+      "ceiling_enforced": "5/11",
+      "minimum_conditional_slack": "0"
+    },
+    {
+      "name": "Grotzsch",
+      "weights": [
+        2,
+        4,
+        1,
+        3,
+        5,
+        2,
+        4,
+        1,
+        3,
+        5,
+        2
+      ],
+      "requested_alpha": "373/1000",
+      "actual_degree_le_requested": false,
+      "ceiling_enforced": "9/16",
+      "minimum_conditional_slack": "0"
+    },
+    {
+      "name": "Grotzsch",
+      "weights": [
+        2,
+        4,
+        1,
+        3,
+        5,
+        2,
+        4,
+        1,
+        3,
+        5,
+        2
+      ],
+      "requested_alpha": "93/250",
+      "actual_degree_le_requested": false,
+      "ceiling_enforced": "9/16",
+      "minimum_conditional_slack": "0"
+    }
+  ]
+}

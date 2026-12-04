@@ -1,0 +1,250 @@
+import CheapMeshGroup000
+import CheapMeshGroup001
+import CheapMeshGroup002
+import CheapMeshGroup003
+import CheapMeshGroup004
+import CheapMeshGroup005
+import CheapMeshGroup006
+import CheapMeshGroup007
+import CheapMeshGroup008
+import CheapMeshGroup009
+import CheapMeshGroup010
+import CheapMeshGroup011
+import CheapMeshGroup012
+import CheapMeshGroup013
+import CheapMeshGroup014
+namespace CheapDiscount.Mesh.Computed
+open CheapDiscount.Mesh
+set_option maxRecDepth 20000
+set_option maxHeartbeats 0
+theorem branch0: (⟨⟨(1251/3200),(313/800)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) leaf2 leaf3
+theorem branch1: (⟨⟨(25/64),(313/800)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (1251/3200) leaf1 branch0
+theorem branch2: (⟨⟨(39/100),(313/800)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (25/64) leaf0 branch1
+theorem branch3: (⟨⟨(313/800),(1253/3200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) leaf4 leaf5
+theorem branch4: (⟨⟨(1253/3200),(627/1600)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) leaf6 leaf7
+theorem branch5: (⟨⟨(313/800),(627/1600)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (1253/3200) branch3 branch4
+theorem branch6: (⟨⟨(627/1600),(251/640)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2509/6400) leaf8 leaf9
+theorem branch7: (⟨⟨(627/1600),(251/640)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch6 leaf10
+theorem branch8: (⟨⟨(251/640),(157/400)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2511/6400) leaf11 leaf12
+theorem branch9: (⟨⟨(251/640),(157/400)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch8 leaf13
+theorem branch10: (⟨⟨(627/1600),(157/400)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (251/640) branch7 branch9
+theorem branch11: (⟨⟨(313/800),(157/400)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (627/1600) branch5 branch10
+theorem branch12: (⟨⟨(39/100),(157/400)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (313/800) branch2 branch11
+theorem branch13: (⟨⟨(157/400),(1257/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2513/6400) leaf14 leaf15
+theorem branch14: (⟨⟨(157/400),(1257/3200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch13 leaf16
+theorem branch15: (⟨⟨(1257/3200),(629/1600)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (503/1280) leaf17 leaf18
+theorem branch16: (⟨⟨(1257/3200),(629/1600)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch15 leaf19
+theorem branch17: (⟨⟨(157/400),(629/1600)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (1257/3200) branch14 branch16
+theorem branch18: (⟨⟨(629/1600),(1259/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2517/6400) leaf20 leaf21
+theorem branch19: (⟨⟨(629/1600),(1259/3200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch18 leaf22
+theorem branch20: (⟨⟨(1259/3200),(63/160)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2519/6400) leaf23 leaf24
+theorem branch21: (⟨⟨(1259/3200),(63/160)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch20 leaf25
+theorem branch22: (⟨⟨(629/1600),(63/160)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (1259/3200) branch19 branch21
+theorem branch23: (⟨⟨(157/400),(63/160)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (629/1600) branch17 branch22
+theorem branch24: (⟨⟨(63/160),(1261/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2521/6400) leaf26 leaf27
+theorem branch25: (⟨⟨(63/160),(1261/3200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch24 leaf28
+theorem branch26: (⟨⟨(1261/3200),(631/1600)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2523/6400) leaf29 leaf30
+theorem branch27: (⟨⟨(1261/3200),(631/1600)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch26 leaf31
+theorem branch28: (⟨⟨(63/160),(631/1600)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (1261/3200) branch25 branch27
+theorem branch29: (⟨⟨(631/1600),(1263/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (101/256) leaf32 leaf33
+theorem branch30: (⟨⟨(631/1600),(1263/3200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch29 leaf34
+theorem branch31: (⟨⟨(1263/3200),(79/200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2527/6400) leaf35 leaf36
+theorem branch32: (⟨⟨(1263/3200),(79/200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch31 leaf37
+theorem branch33: (⟨⟨(631/1600),(79/200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (1263/3200) branch30 branch32
+theorem branch34: (⟨⟨(63/160),(79/200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (631/1600) branch28 branch33
+theorem branch35: (⟨⟨(157/400),(79/200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (63/160) branch23 branch34
+theorem branch36: (⟨⟨(39/100),(79/200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (157/400) branch12 branch35
+theorem branch37: (⟨⟨(79/200),(253/640)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2529/6400) leaf38 leaf39
+theorem branch38: (⟨⟨(79/200),(253/640)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch37 leaf40
+theorem branch39: (⟨⟨(253/640),(633/1600)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2531/6400) leaf41 leaf42
+theorem branch40: (⟨⟨(253/640),(633/1600)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch39 leaf43
+theorem branch41: (⟨⟨(79/200),(633/1600)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (253/640) branch38 branch40
+theorem branch42: (⟨⟨(633/1600),(2533/6400)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) leaf44 leaf45
+theorem branch43: (⟨⟨(2533/6400),(1267/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) leaf46 leaf47
+theorem branch44: (⟨⟨(633/1600),(1267/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2533/6400) branch42 branch43
+theorem branch45: (⟨⟨(633/1600),(1267/3200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch44 leaf48
+theorem branch46: (⟨⟨(1267/3200),(507/1280)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) leaf49 leaf50
+theorem branch47: (⟨⟨(507/1280),(317/800)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) leaf51 leaf52
+theorem branch48: (⟨⟨(1267/3200),(317/800)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (507/1280) branch46 branch47
+theorem branch49: (⟨⟨(1267/3200),(317/800)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch48 leaf53
+theorem branch50: (⟨⟨(633/1600),(317/800)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (1267/3200) branch45 branch49
+theorem branch51: (⟨⟨(79/200),(317/800)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (633/1600) branch41 branch50
+theorem branch52: (⟨⟨(317/800),(2537/6400)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) leaf54 leaf55
+theorem branch53: (⟨⟨(2537/6400),(1269/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) leaf56 leaf57
+theorem branch54: (⟨⟨(317/800),(1269/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2537/6400) branch52 branch53
+theorem branch55: (⟨⟨(317/800),(1269/3200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch54 leaf58
+theorem branch56: (⟨⟨(1269/3200),(2539/6400)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) leaf59 leaf60
+theorem branch57: (⟨⟨(2539/6400),(127/320)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) leaf61 leaf62
+theorem branch58: (⟨⟨(1269/3200),(127/320)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2539/6400) branch56 branch57
+theorem branch59: (⟨⟨(1269/3200),(127/320)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch58 leaf63
+theorem branch60: (⟨⟨(317/800),(127/320)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (1269/3200) branch55 branch59
+theorem branch61: (⟨⟨(127/320),(2541/6400)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) leaf64 leaf65
+theorem branch62: (⟨⟨(2541/6400),(1271/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) leaf66 leaf67
+theorem branch63: (⟨⟨(127/320),(1271/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2541/6400) branch61 branch62
+theorem branch64: (⟨⟨(127/320),(1271/3200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch63 leaf68
+theorem branch65: (⟨⟨(1271/3200),(2543/6400)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) leaf69 leaf70
+theorem branch66: (⟨⟨(2543/6400),(159/400)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) leaf71 leaf72
+theorem branch67: (⟨⟨(1271/3200),(159/400)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2543/6400) branch65 branch66
+theorem branch68: (⟨⟨(1271/3200),(159/400)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch67 leaf73
+theorem branch69: (⟨⟨(127/320),(159/400)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (1271/3200) branch64 branch68
+theorem branch70: (⟨⟨(317/800),(159/400)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (127/320) branch60 branch69
+theorem branch71: (⟨⟨(79/200),(159/400)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (317/800) branch51 branch70
+theorem branch72: (⟨⟨(159/400),(509/1280)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) leaf74 leaf75
+theorem branch73: (⟨⟨(509/1280),(1273/3200)⟩,⟨0,(1/4)⟩⟩:Box).closed := Box.splitX _ (5091/12800) leaf76 leaf77
+theorem branch74: (⟨⟨(509/1280),(1273/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) branch73 leaf78
+theorem branch75: (⟨⟨(159/400),(1273/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (509/1280) branch72 branch74
+theorem branch76: (⟨⟨(159/400),(1273/3200)⟩,⟨(1/2),1⟩⟩:Box).closed := Box.splitX _ (509/1280) leaf79 leaf80
+theorem branch77: (⟨⟨(159/400),(1273/3200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch75 branch76
+theorem branch78: (⟨⟨(1273/3200),(2547/6400)⟩,⟨0,(1/4)⟩⟩:Box).closed := Box.splitX _ (5093/12800) leaf81 leaf82
+theorem branch79: (⟨⟨(1273/3200),(2547/6400)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) branch78 leaf83
+theorem branch80: (⟨⟨(2547/6400),(637/1600)⟩,⟨0,(1/4)⟩⟩:Box).closed := Box.splitX _ (1019/2560) leaf84 leaf85
+theorem branch81: (⟨⟨(2547/6400),(637/1600)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) branch80 leaf86
+theorem branch82: (⟨⟨(1273/3200),(637/1600)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2547/6400) branch79 branch81
+theorem branch83: (⟨⟨(1273/3200),(637/1600)⟩,⟨(1/2),1⟩⟩:Box).closed := Box.splitX _ (2547/6400) leaf87 leaf88
+theorem branch84: (⟨⟨(1273/3200),(637/1600)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch82 branch83
+theorem branch85: (⟨⟨(159/400),(637/1600)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (1273/3200) branch77 branch84
+theorem branch86: (⟨⟨(637/1600),(2549/6400)⟩,⟨0,(1/4)⟩⟩:Box).closed := Box.splitX _ (5097/12800) leaf89 leaf90
+theorem branch87: (⟨⟨(637/1600),(2549/6400)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) branch86 leaf91
+theorem branch88: (⟨⟨(2549/6400),(51/128)⟩,⟨0,(1/4)⟩⟩:Box).closed := Box.splitX _ (5099/12800) leaf92 leaf93
+theorem branch89: (⟨⟨(2549/6400),(51/128)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) branch88 leaf94
+theorem branch90: (⟨⟨(637/1600),(51/128)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2549/6400) branch87 branch89
+theorem branch91: (⟨⟨(637/1600),(51/128)⟩,⟨(1/2),1⟩⟩:Box).closed := Box.splitX _ (2549/6400) leaf95 leaf96
+theorem branch92: (⟨⟨(637/1600),(51/128)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch90 branch91
+theorem branch93: (⟨⟨(51/128),(2551/6400)⟩,⟨0,(1/4)⟩⟩:Box).closed := Box.splitX _ (5101/12800) leaf97 leaf98
+theorem branch94: (⟨⟨(51/128),(2551/6400)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) branch93 leaf99
+theorem branch95: (⟨⟨(2551/6400),(319/800)⟩,⟨0,(1/4)⟩⟩:Box).closed := Box.splitX _ (5103/12800) leaf100 leaf101
+theorem branch96: (⟨⟨(2551/6400),(319/800)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) branch95 leaf102
+theorem branch97: (⟨⟨(51/128),(319/800)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2551/6400) branch94 branch96
+theorem branch98: (⟨⟨(51/128),(319/800)⟩,⟨(1/2),1⟩⟩:Box).closed := Box.splitX _ (2551/6400) leaf103 leaf104
+theorem branch99: (⟨⟨(51/128),(319/800)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch97 branch98
+theorem branch100: (⟨⟨(637/1600),(319/800)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (51/128) branch92 branch99
+theorem branch101: (⟨⟨(159/400),(319/800)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (637/1600) branch85 branch100
+theorem branch102: (⟨⟨(319/800),(2553/6400)⟩,⟨0,(1/4)⟩⟩:Box).closed := Box.splitX _ (1021/2560) leaf105 leaf106
+theorem branch103: (⟨⟨(319/800),(2553/6400)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) branch102 leaf107
+theorem branch104: (⟨⟨(2553/6400),(1277/3200)⟩,⟨0,(1/4)⟩⟩:Box).closed := Box.splitX _ (5107/12800) leaf108 leaf109
+theorem branch105: (⟨⟨(2553/6400),(1277/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) branch104 leaf110
+theorem branch106: (⟨⟨(319/800),(1277/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2553/6400) branch103 branch105
+theorem branch107: (⟨⟨(319/800),(1277/3200)⟩,⟨(1/2),1⟩⟩:Box).closed := Box.splitX _ (2553/6400) leaf111 leaf112
+theorem branch108: (⟨⟨(319/800),(1277/3200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch106 branch107
+theorem branch109: (⟨⟨(1277/3200),(511/1280)⟩,⟨0,(1/4)⟩⟩:Box).closed := Box.splitX _ (5109/12800) leaf113 leaf114
+theorem branch110: (⟨⟨(1277/3200),(511/1280)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) branch109 leaf115
+theorem branch111: (⟨⟨(511/1280),(639/1600)⟩,⟨0,(1/4)⟩⟩:Box).closed := Box.splitX _ (5111/12800) leaf116 leaf117
+theorem branch112: (⟨⟨(511/1280),(639/1600)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) branch111 leaf118
+theorem branch113: (⟨⟨(1277/3200),(639/1600)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (511/1280) branch110 branch112
+theorem branch114: (⟨⟨(1277/3200),(639/1600)⟩,⟨(1/2),1⟩⟩:Box).closed := Box.splitX _ (511/1280) leaf119 leaf120
+theorem branch115: (⟨⟨(1277/3200),(639/1600)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch113 branch114
+theorem branch116: (⟨⟨(319/800),(639/1600)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (1277/3200) branch108 branch115
+theorem branch117: (⟨⟨(639/1600),(2557/6400)⟩,⟨0,(1/4)⟩⟩:Box).closed := Box.splitX _ (5113/12800) leaf121 leaf122
+theorem branch118: (⟨⟨(639/1600),(2557/6400)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) branch117 leaf123
+theorem branch119: (⟨⟨(2557/6400),(1279/3200)⟩,⟨0,(1/4)⟩⟩:Box).closed := Box.splitX _ (1023/2560) leaf124 leaf125
+theorem branch120: (⟨⟨(2557/6400),(1279/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) branch119 leaf126
+theorem branch121: (⟨⟨(639/1600),(1279/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2557/6400) branch118 branch120
+theorem branch122: (⟨⟨(639/1600),(1279/3200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch121 leaf127
+theorem branch123: (⟨⟨(1279/3200),(2559/6400)⟩,⟨0,(1/4)⟩⟩:Box).closed := Box.splitX _ (5117/12800) leaf128 leaf129
+theorem branch124: (⟨⟨(1279/3200),(2559/6400)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) branch123 leaf130
+theorem branch125: (⟨⟨(2559/6400),(2/5)⟩,⟨0,(1/4)⟩⟩:Box).closed := Box.splitX _ (5119/12800) leaf131 leaf132
+theorem branch126: (⟨⟨(2559/6400),(2/5)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) branch125 leaf133
+theorem branch127: (⟨⟨(1279/3200),(2/5)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2559/6400) branch124 branch126
+theorem branch128: (⟨⟨(1279/3200),(2/5)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch127 leaf134
+theorem branch129: (⟨⟨(639/1600),(2/5)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (1279/3200) branch122 branch128
+theorem branch130: (⟨⟨(319/800),(2/5)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (639/1600) branch116 branch129
+theorem branch131: (⟨⟨(159/400),(2/5)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (319/800) branch101 branch130
+theorem branch132: (⟨⟨(79/200),(2/5)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (159/400) branch71 branch131
+theorem branch133: (⟨⟨(39/100),(2/5)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (79/200) branch36 branch132
+theorem branch134: (⟨⟨(2/5),(2561/6400)⟩,⟨0,(1/4)⟩⟩:Box).closed := Box.splitX _ (5121/12800) leaf135 leaf136
+theorem branch135: (⟨⟨(2/5),(2561/6400)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) branch134 leaf137
+theorem branch136: (⟨⟨(2561/6400),(1281/3200)⟩,⟨0,(1/4)⟩⟩:Box).closed := Box.splitX _ (5123/12800) leaf138 leaf139
+theorem branch137: (⟨⟨(2561/6400),(1281/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) branch136 leaf140
+theorem branch138: (⟨⟨(2/5),(1281/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2561/6400) branch135 branch137
+theorem branch139: (⟨⟨(2/5),(1281/3200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch138 leaf141
+theorem branch140: (⟨⟨(1281/3200),(2563/6400)⟩,⟨0,(1/4)⟩⟩:Box).closed := Box.splitX _ (205/512) leaf142 leaf143
+theorem branch141: (⟨⟨(1281/3200),(2563/6400)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) branch140 leaf144
+theorem branch142: (⟨⟨(2563/6400),(641/1600)⟩,⟨0,(1/4)⟩⟩:Box).closed := Box.splitX _ (5127/12800) leaf145 leaf146
+theorem branch143: (⟨⟨(2563/6400),(641/1600)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) branch142 leaf147
+theorem branch144: (⟨⟨(1281/3200),(641/1600)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2563/6400) branch141 branch143
+theorem branch145: (⟨⟨(1281/3200),(641/1600)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch144 leaf148
+theorem branch146: (⟨⟨(2/5),(641/1600)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (1281/3200) branch139 branch145
+theorem branch147: (⟨⟨(641/1600),(513/1280)⟩,⟨0,(1/4)⟩⟩:Box).closed := Box.splitX _ (5129/12800) leaf149 leaf150
+theorem branch148: (⟨⟨(641/1600),(513/1280)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) branch147 leaf151
+theorem branch149: (⟨⟨(513/1280),(1283/3200)⟩,⟨0,(1/4)⟩⟩:Box).closed := Box.splitX _ (5131/12800) leaf152 leaf153
+theorem branch150: (⟨⟨(513/1280),(1283/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) branch149 leaf154
+theorem branch151: (⟨⟨(641/1600),(1283/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (513/1280) branch148 branch150
+theorem branch152: (⟨⟨(641/1600),(1283/3200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch151 leaf155
+theorem branch153: (⟨⟨(1283/3200),(2567/6400)⟩,⟨0,(1/4)⟩⟩:Box).closed := Box.splitX _ (5133/12800) leaf156 leaf157
+theorem branch154: (⟨⟨(1283/3200),(2567/6400)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) branch153 leaf158
+theorem branch155: (⟨⟨(2567/6400),(321/800)⟩,⟨0,(1/4)⟩⟩:Box).closed := Box.splitX _ (1027/2560) leaf159 leaf160
+theorem branch156: (⟨⟨(2567/6400),(321/800)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) branch155 leaf161
+theorem branch157: (⟨⟨(1283/3200),(321/800)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2567/6400) branch154 branch156
+theorem branch158: (⟨⟨(1283/3200),(321/800)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch157 leaf162
+theorem branch159: (⟨⟨(641/1600),(321/800)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (1283/3200) branch152 branch158
+theorem branch160: (⟨⟨(2/5),(321/800)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (641/1600) branch146 branch159
+theorem branch161: (⟨⟨(321/800),(2569/6400)⟩,⟨0,(1/4)⟩⟩:Box).closed := Box.splitX _ (5137/12800) leaf163 leaf164
+theorem branch162: (⟨⟨(321/800),(2569/6400)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) branch161 leaf165
+theorem branch163: (⟨⟨(2569/6400),(257/640)⟩,⟨0,(1/4)⟩⟩:Box).closed := Box.splitX _ (5139/12800) leaf166 leaf167
+theorem branch164: (⟨⟨(2569/6400),(257/640)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) branch163 leaf168
+theorem branch165: (⟨⟨(321/800),(257/640)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2569/6400) branch162 branch164
+theorem branch166: (⟨⟨(321/800),(257/640)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch165 leaf169
+theorem branch167: (⟨⟨(257/640),(2571/6400)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) leaf170 leaf171
+theorem branch168: (⟨⟨(2571/6400),(643/1600)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) leaf172 leaf173
+theorem branch169: (⟨⟨(257/640),(643/1600)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2571/6400) branch167 branch168
+theorem branch170: (⟨⟨(257/640),(643/1600)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch169 leaf174
+theorem branch171: (⟨⟨(321/800),(643/1600)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (257/640) branch166 branch170
+theorem branch172: (⟨⟨(643/1600),(2573/6400)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) leaf175 leaf176
+theorem branch173: (⟨⟨(2573/6400),(1287/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) leaf177 leaf178
+theorem branch174: (⟨⟨(643/1600),(1287/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2573/6400) branch172 branch173
+theorem branch175: (⟨⟨(643/1600),(1287/3200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch174 leaf179
+theorem branch176: (⟨⟨(1287/3200),(103/256)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) leaf180 leaf181
+theorem branch177: (⟨⟨(103/256),(161/400)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) leaf182 leaf183
+theorem branch178: (⟨⟨(1287/3200),(161/400)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (103/256) branch176 branch177
+theorem branch179: (⟨⟨(1287/3200),(161/400)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch178 leaf184
+theorem branch180: (⟨⟨(643/1600),(161/400)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (1287/3200) branch175 branch179
+theorem branch181: (⟨⟨(321/800),(161/400)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (643/1600) branch171 branch180
+theorem branch182: (⟨⟨(2/5),(161/400)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (321/800) branch160 branch181
+theorem branch183: (⟨⟨(161/400),(2577/6400)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) leaf185 leaf186
+theorem branch184: (⟨⟨(2577/6400),(1289/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) leaf187 leaf188
+theorem branch185: (⟨⟨(161/400),(1289/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2577/6400) branch183 branch184
+theorem branch186: (⟨⟨(161/400),(1289/3200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch185 leaf189
+theorem branch187: (⟨⟨(1289/3200),(2579/6400)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) leaf190 leaf191
+theorem branch188: (⟨⟨(2579/6400),(129/320)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) leaf192 leaf193
+theorem branch189: (⟨⟨(1289/3200),(129/320)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2579/6400) branch187 branch188
+theorem branch190: (⟨⟨(1289/3200),(129/320)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch189 leaf194
+theorem branch191: (⟨⟨(161/400),(129/320)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (1289/3200) branch186 branch190
+theorem branch192: (⟨⟨(129/320),(2581/6400)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) leaf195 leaf196
+theorem branch193: (⟨⟨(2581/6400),(1291/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) leaf197 leaf198
+theorem branch194: (⟨⟨(129/320),(1291/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2581/6400) branch192 branch193
+theorem branch195: (⟨⟨(129/320),(1291/3200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch194 leaf199
+theorem branch196: (⟨⟨(1291/3200),(2583/6400)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitF _ (1/4) leaf200 leaf201
+theorem branch197: (⟨⟨(1291/3200),(323/800)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2583/6400) branch196 leaf202
+theorem branch198: (⟨⟨(1291/3200),(323/800)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch197 leaf203
+theorem branch199: (⟨⟨(129/320),(323/800)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (1291/3200) branch195 branch198
+theorem branch200: (⟨⟨(161/400),(323/800)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (129/320) branch191 branch199
+theorem branch201: (⟨⟨(323/800),(1293/3200)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (517/1280) leaf204 leaf205
+theorem branch202: (⟨⟨(323/800),(1293/3200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch201 leaf206
+theorem branch203: (⟨⟨(1293/3200),(647/1600)⟩,⟨0,(1/2)⟩⟩:Box).closed := Box.splitX _ (2587/6400) leaf207 leaf208
+theorem branch204: (⟨⟨(1293/3200),(647/1600)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) branch203 leaf209
+theorem branch205: (⟨⟨(323/800),(647/1600)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (1293/3200) branch202 branch204
+theorem branch206: (⟨⟨(647/1600),(259/640)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) leaf210 leaf211
+theorem branch207: (⟨⟨(259/640),(81/200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) leaf212 leaf213
+theorem branch208: (⟨⟨(647/1600),(81/200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (259/640) branch206 branch207
+theorem branch209: (⟨⟨(323/800),(81/200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (647/1600) branch205 branch208
+theorem branch210: (⟨⟨(161/400),(81/200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (323/800) branch200 branch209
+theorem branch211: (⟨⟨(2/5),(81/200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (161/400) branch182 branch210
+theorem branch212: (⟨⟨(81/200),(1297/3200)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) leaf214 leaf215
+theorem branch213: (⟨⟨(1297/3200),(649/1600)⟩,⟨0,1⟩⟩:Box).closed := Box.splitF _ (1/2) leaf216 leaf217
+theorem branch214: (⟨⟨(81/200),(649/1600)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (1297/3200) branch212 branch213
+theorem branch215: (⟨⟨(649/1600),(13/32)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (1299/3200) leaf218 leaf219
+theorem branch216: (⟨⟨(81/200),(13/32)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (649/1600) branch214 branch215
+theorem branch217: (⟨⟨(13/32),(651/1600)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (1301/3200) leaf220 leaf221
+theorem branch218: (⟨⟨(13/32),(163/400)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (651/1600) branch217 leaf222
+theorem branch219: (⟨⟨(81/200),(163/400)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (13/32) branch216 branch218
+theorem branch220: (⟨⟨(163/400),(327/800)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (653/1600) leaf223 leaf224
+theorem branch221: (⟨⟨(163/400),(41/100)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (327/800) branch220 leaf225
+theorem branch222: (⟨⟨(81/200),(41/100)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (163/400) branch219 branch221
+theorem branch223: (⟨⟨(2/5),(41/100)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (81/200) branch211 branch222
+theorem branch224: (⟨⟨(39/100),(41/100)⟩,⟨0,1⟩⟩:Box).closed := Box.splitX _ (2/5) branch133 branch223
+theorem impossible (m:Model) : False := by
+  apply branch224 m
+  · constructor <;> norm_num [Iv.has] <;> first | exact m.xl | exact m.xh
+  · constructor <;> norm_num [Iv.has] <;> first | exact m.fl | exact m.fh
+#print axioms impossible
+end CheapDiscount.Mesh.Computed

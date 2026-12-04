@@ -1,0 +1,306 @@
+[
+  {
+    "name": "C5",
+    "profile": "uniform",
+    "beta": "1/50",
+    "rho": "2/5",
+    "matchings": 0,
+    "binary_sets": 16,
+    "branches": [
+      6,
+      10
+    ],
+    "fractional_examples": 37,
+    "row_min": "21424429/1003520000",
+    "strong_fill_min": "256/15625",
+    "feature_residual": "0",
+    "fractional_upt_min": "361/5625",
+    "rows": 96
+  },
+  {
+    "name": "C5",
+    "profile": "mild_skew",
+    "beta": "189/10816",
+    "rho": "1081/2704",
+    "matchings": 0,
+    "binary_sets": 16,
+    "branches": [
+      6,
+      10
+    ],
+    "fractional_examples": 37,
+    "row_min": "331043/14623232",
+    "strong_fill_min": "13267521/760408064",
+    "feature_residual": "0",
+    "fractional_upt_min": "37217227/526436352",
+    "rows": 96
+  },
+  {
+    "name": "C5",
+    "profile": "skew",
+    "beta": "0",
+    "rho": "10/27",
+    "matchings": 0,
+    "binary_sets": 16,
+    "branches": [
+      0,
+      0
+    ],
+    "fractional_examples": 0
+  },
+  {
+    "name": "Petersen",
+    "profile": "uniform",
+    "beta": "1/50",
+    "rho": "3/10",
+    "matchings": 120,
+    "binary_sets": 61,
+    "branches": [
+      46,
+      15
+    ],
+    "fractional_examples": 37,
+    "row_min": "1621751/593920000",
+    "strong_fill_min": "0",
+    "feature_residual": "0",
+    "fractional_upt_min": "571/15000",
+    "rows": 366
+  },
+  {
+    "name": "Petersen",
+    "profile": "mild_skew",
+    "beta": "1599/87362",
+    "rho": "13100/43681",
+    "matchings": 120,
+    "binary_sets": 61,
+    "branches": [
+      34,
+      27
+    ],
+    "fractional_examples": 37,
+    "row_min": "344852963230131/53955784565652992",
+    "strong_fill_min": "1166064640/398778220049",
+    "feature_residual": "0",
+    "fractional_upt_min": "731724814/17172267849",
+    "rows": 366
+  },
+  {
+    "name": "Petersen",
+    "profile": "skew",
+    "beta": "3/722",
+    "rho": "104/361",
+    "matchings": 120,
+    "binary_sets": 61,
+    "branches": [
+      35,
+      26
+    ],
+    "fractional_examples": 37,
+    "row_min": "9039/521284",
+    "strong_fill_min": "1158852/47045881",
+    "feature_residual": "0",
+    "fractional_upt_min": "350521/4691556",
+    "rows": 366
+  },
+  {
+    "name": "Gr\u00f6tzsch",
+    "profile": "uniform",
+    "beta": "1/121",
+    "rho": "40/121",
+    "matchings": 80,
+    "binary_sets": 77,
+    "branches": [
+      32,
+      45
+    ],
+    "fractional_examples": 37,
+    "row_min": "294/14641",
+    "strong_fill_min": "32356/1771561",
+    "feature_residual": "0",
+    "fractional_upt_min": "17969/263538",
+    "rows": 462
+  },
+  {
+    "name": "Gr\u00f6tzsch",
+    "profile": "mild_skew",
+    "beta": "4/529",
+    "rho": "1747/5290",
+    "matchings": 80,
+    "binary_sets": 77,
+    "branches": [
+      32,
+      45
+    ],
+    "fractional_examples": 37,
+    "row_min": "23002283/1119364000",
+    "strong_fill_min": "354919019/18504486125",
+    "feature_residual": "0",
+    "fractional_upt_min": "889612/12592845",
+    "rows": 462
+  },
+  {
+    "name": "Gr\u00f6tzsch",
+    "profile": "skew",
+    "beta": "0",
+    "rho": "142/441",
+    "matchings": 80,
+    "binary_sets": 77,
+    "branches": [
+      0,
+      0
+    ],
+    "fractional_examples": 0
+  },
+  {
+    "name": "C7",
+    "profile": "uniform",
+    "beta": "1/98",
+    "rho": "2/7",
+    "matchings": 56,
+    "binary_sets": 36,
+    "branches": [
+      22,
+      14
+    ],
+    "fractional_examples": 37,
+    "row_min": "100955537/6372753408",
+    "strong_fill_min": "1384/117649",
+    "feature_residual": "0",
+    "fractional_upt_min": "5/98",
+    "rows": 216
+  },
+  {
+    "name": "C7",
+    "profile": "mild_skew",
+    "beta": "99/10658",
+    "rho": "1522/5329",
+    "matchings": 56,
+    "binary_sets": 36,
+    "branches": [
+      22,
+      14
+    ],
+    "fractional_examples": 37,
+    "row_min": "3444971/227185928",
+    "strong_fill_min": "21393792/2073071593",
+    "feature_residual": "0",
+    "fractional_upt_min": "6062985/113592964",
+    "rows": 216
+  },
+  {
+    "name": "C7",
+    "profile": "skew",
+    "beta": "0",
+    "rho": "46/169",
+    "matchings": 56,
+    "binary_sets": 36,
+    "branches": [
+      0,
+      0
+    ],
+    "fractional_examples": 0
+  },
+  {
+    "name": "Wagner",
+    "profile": "uniform",
+    "beta": "1/64",
+    "rho": "3/8",
+    "matchings": 16,
+    "binary_sets": 39,
+    "branches": [
+      19,
+      20
+    ],
+    "fractional_examples": 37,
+    "row_min": "1013/66560",
+    "strong_fill_min": "0",
+    "feature_residual": "0",
+    "fractional_upt_min": "1199/18432",
+    "rows": 234
+  },
+  {
+    "name": "Wagner",
+    "profile": "mild_skew",
+    "beta": "777/55778",
+    "rho": "10452/27889",
+    "matchings": 16,
+    "binary_sets": 39,
+    "branches": [
+      14,
+      25
+    ],
+    "fractional_examples": 37,
+    "row_min": "11998935/777796321",
+    "strong_fill_min": "61666459668/21691961596369",
+    "feature_residual": "0",
+    "fractional_upt_min": "481522634/7000166889",
+    "rows": 234
+  },
+  {
+    "name": "Wagner",
+    "profile": "skew",
+    "beta": "0",
+    "rho": "26/75",
+    "matchings": 16,
+    "binary_sets": 39,
+    "branches": [
+      0,
+      0
+    ],
+    "fractional_examples": 0
+  },
+  {
+    "name": "Clebsch",
+    "profile": "uniform",
+    "beta": "1/64",
+    "rho": "5/16",
+    "matchings": 480,
+    "binary_sets": 147,
+    "branches": [
+      107,
+      40
+    ],
+    "fractional_examples": 37,
+    "row_min": "581661/51380224",
+    "strong_fill_min": "0",
+    "feature_residual": "0",
+    "fractional_upt_min": "3799/73728",
+    "rows": 882
+  },
+  {
+    "name": "Clebsch",
+    "profile": "mild_skew",
+    "beta": "1751/112225",
+    "rho": "35068/112225",
+    "matchings": 480,
+    "binary_sets": 147,
+    "branches": [
+      62,
+      85
+    ],
+    "fractional_examples": 37,
+    "row_min": "21016777/2015112100",
+    "strong_fill_min": "234250234682/1413412221390625",
+    "feature_residual": "0",
+    "fractional_upt_min": "435571/8416875",
+    "rows": 882
+  },
+  {
+    "name": "Clebsch",
+    "profile": "skew",
+    "beta": "25/1922",
+    "rho": "298/961",
+    "matchings": 480,
+    "binary_sets": 147,
+    "branches": [
+      63,
+      84
+    ],
+    "fractional_examples": 37,
+    "row_min": "75675/7388168",
+    "strong_fill_min": "4141090/887503681",
+    "feature_residual": "0",
+    "fractional_upt_min": "998501/16623378",
+    "rows": 882
+  }
+]

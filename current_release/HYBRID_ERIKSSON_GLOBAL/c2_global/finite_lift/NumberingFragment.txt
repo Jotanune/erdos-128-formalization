@@ -1,0 +1,49 @@
+namespace HybridFiniteLift.C243
+open scoped BigOperators
+
+abbrev GramPositions := Fin 6 ⊕ (Unit ⊕ Unit)
+def number : GramPositions ≃ Fin 8 where
+  toFun s := match s with
+    | .inl i => ⟨i.val, Nat.lt_trans i.isLt (by decide : 6 < 8)⟩
+    | .inr (.inl _) => 6
+    | .inr (.inr _) => 7
+  invFun i := if h : i.val < 6 then .inl ⟨i.val,h⟩ else
+    if i.val = 6 then .inr (.inl ()) else .inr (.inr ())
+  left_inv := by
+    rintro (i | t)
+    · simp [i.isLt]
+    · rcases t with (u|u) <;> cases u <;> rfl
+  right_inv := by
+    intro i
+    fin_cases i <;> rfl
+
+theorem expectation_reindex {A B V : Type*} [Fintype A] [Fintype B] [DecidableEq A]
+    [DecidableEq B] [Fintype V] (w : V → ℝ) (e : A ≃ B) (f : (A → V) → ℝ) :
+    expectation B w (fun x => f (fun a => x (e a))) = expectation A w f := by
+  classical
+  let t : (B → V) ≃ (A → V) :=
+    { toFun := fun x a => x (e a)
+      invFun := fun y b => y (e.symm b)
+      left_inv := fun _ => by ext; simp
+      right_inv := fun _ => by ext; simp }
+  apply Fintype.sum_equiv t
+  intro x
+  change sampleWeight w x * f (fun a => x (e a)) = sampleWeight w (fun a => x (e a)) * f _
+  congr 1
+  exact (Equiv.prod_comp e (fun b => w (x b))).symm
+
+noncomputable def gramHost (H : TFGraph Positions) : ℝ :=
+  rootedProduct (gate H) (value H) number
+
+theorem active_host_program_nonnegative {V : Type*} [Fintype V] (w : V → ℝ)
+    (hw : ∀ v, 0 ≤ w v) (G : TFGraph V) :
+    0 ≤ expectation Positions w (fun x => orbit8 gramHost (induced G x)) := by
+  rw [expectation_orbit]
+  change 0 ≤ expectation Positions w (fun x =>
+    rootedProduct (gate G) (value G) (fun a => x (number a)))
+  rw [expectation_reindex]
+  exact active_gram_nonneg w hw G
+
+end HybridFiniteLift.C243
+#print axioms HybridFiniteLift.C243.active_host_program_nonnegative
+

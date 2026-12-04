@@ -1,0 +1,27 @@
+namespace HybridFiniteLift.C243
+open scoped BigOperators
+
+def rootMask : Array Nat := ROOT_TABLE
+def flagWeights : Array Int := SCORE_TABLE
+
+noncomputable def gate {V : Type*} (G : TFGraph V) (r : Fin 6 → V) : ℝ := by
+  classical
+  exact if ∀ i j, G.edge (r i) (r j) = (rootMask[i.val]!).testBit j.val then 1 else 0
+
+def signature {V : Type*} (G : TFGraph V) (r : Fin 6 → V) (v : V) : Nat :=
+  ∑ i : Fin 6, if G.edge (r i) v then 2^i.val else 0
+
+noncomputable def value {V : Type*} (G : TFGraph V) (r : Fin 6 → V) (u : Unit → V) : ℝ :=
+  (flagWeights[signature G r (u ())]! : ℝ)
+
+theorem active_gram_nonneg {V : Type*} [Fintype V] (w : V → ℝ) (hw : ∀ v, 0 ≤ w v)
+    (G : TFGraph V) : 0 ≤ expectation (Fin 6 ⊕ (Unit ⊕ Unit)) w
+       (rootedProduct (gate G) (value G)) := by
+  apply rooted_gram_nonneg _ hw
+  intro r
+  unfold gate
+  split <;> norm_num
+
+end HybridFiniteLift.C243
+#print axioms HybridFiniteLift.C243.active_gram_nonneg
+

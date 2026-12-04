@@ -1,0 +1,98 @@
+{
+  "checked": 11070,
+  "differences": 0,
+  "wins": [
+    [
+      "c6mid239_47597d160000_12077d40000",
+      "FRC4_1_1/14_32_0.-32.-32.-32.32.32.32.-32.32_0.38844.-21263.20109.21263.51329.-38844.-51329.-20109",
+      "-9113479955316173846977368802579/666420358062568828438460160000000000000",
+      "3971319728178918408545858969641/16660508951564220710961504000000000000000"
+    ]
+  ],
+  "controls": {
+    "C5": [
+      {
+        "count": 764,
+        "repeated": 737,
+        "min_slack": "1527/224000",
+        "identity_error": 0
+      },
+      {
+        "count": 682,
+        "repeated": 670,
+        "min_slack": "3211/81000",
+        "identity_error": 0
+      }
+    ],
+    "C7": [
+      {
+        "count": 968,
+        "repeated": 934,
+        "min_slack": "5857/1229312",
+        "identity_error": 0
+      },
+      {
+        "count": 1274,
+        "repeated": 1238,
+        "min_slack": "19/882",
+        "identity_error": 0
+      }
+    ],
+    "Wagner": [
+      {
+        "count": 891,
+        "repeated": 859,
+        "min_slack": "1/448",
+        "identity_error": 0
+      },
+      {
+        "count": 833,
+        "repeated": 788,
+        "min_slack": "751/27104",
+        "identity_error": 0
+      }
+    ],
+    "Petersen": [
+      {
+        "count": 1131,
+        "repeated": 993,
+        "min_slack": "3103/5120000",
+        "identity_error": 0
+      },
+      {
+        "count": 1110,
+        "repeated": 967,
+        "min_slack": "20350099/829440000",
+        "identity_error": 0
+      }
+    ],
+    "Clebsch": [
+      {
+        "count": 1022,
+        "repeated": 538,
+        "min_slack": "31/1792",
+        "identity_error": 0
+      },
+      {
+        "count": 1120,
+        "repeated": 678,
+        "min_slack": "1387063/136631068",
+        "identity_error": 0
+      }
+    ],
+    "Grotzsch": [
+      {
+        "count": 909,
+        "repeated": 770,
+        "min_slack": "143635/4770304",
+        "identity_error": 0
+      },
+      {
+        "count": 1297,
+        "repeated": 1116,
+        "min_slack": "60141147/1879048192",
+        "identity_error": 0
+      }
+    ]
+  }
+}

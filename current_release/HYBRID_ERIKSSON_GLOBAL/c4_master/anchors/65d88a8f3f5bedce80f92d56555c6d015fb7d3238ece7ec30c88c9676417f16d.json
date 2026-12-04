@@ -1,0 +1,31 @@
+{
+  "b": "19/800",
+  "lo": "151/500",
+  "hi": "49019/160000",
+  "I": "3947/100000",
+  "contrast": [
+    0,
+    9,
+    2,
+    34,
+    21,
+    4,
+    0
+  ],
+  "negative": {
+    "source": "anchor_1b15625d3f347638b9c7.json",
+    "counter": "external_counter_audit_anchor_1b15625d3f347638b9c7.json",
+    "sha": "77a62a22d03797f655f2cc12d92a84bd524ad79adf4f3165e9f7a50cda8bb91f",
+    "replay_sha": "6ba81d9d642f5047f70c10a38435c0ec09e5ebaf5759c1af75ff7dd03cbbd422"
+  },
+  "positive": {
+    "source": "anchor_b49eec95f0d6f57406ca.json",
+    "counter": "external_counter_audit_anchor_b49eec95f0d6f57406ca.json",
+    "sha": "9bfbfcf11e0f83ffee65921f3a1662a012dad3ebb321ba5b9f2cd8987320038c",
+    "replay_sha": "b87ff846f49e8edb6963c7b57237185987347233ef266fb6c2f75bcd970adcfe"
+  },
+  "bounds": [
+    "119341/10000",
+    "125517/10000"
+  ]
+}

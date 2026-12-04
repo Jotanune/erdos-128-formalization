@@ -1,0 +1,7 @@
+# Identidades simultáneas para dos muestras disjuntas de cuatro posiciones
+
+En un único grafo ponderado, el grafo inducido por las primeras cuatro posiciones es independiente del inducido por las últimas cuatro. Ambos tienen la misma ley u sobre los siete tipos sin triángulos. La matriz de sus probabilidades conjuntas es exactamente uuᵀ. Esto admite coincidencias de vértices físicos entre las muestras. La igualdad deja de ser necesaria después de mezclar grafos; para una clase de grafos de densidades distintas puede persistir una covarianza genuina.
+
+En tres primales centrales se calcula exactamente la matriz M−uuᵀ y se mide qué parte persiste en direcciones distintas de la densidad. Antes de subdividir, se busca un contraste de coeficientes enteros v para el que Var(v·u) sea grande. Para cualquier cota física Z=v·u∈[L,H], la matriz de dos marcas proporciona siete filas (Z−L)u_j y siete filas (H−Z)u_j. El producto (Z−L)(H−Z) tiene también orden ocho. La raíz cuadrada del autovalor se utiliza exclusivamente para elegir la dirección. Una partición racional que trate ambas ramas es necesaria para elevar esta separación a un resultado sobre grafos.
+
+Este ensayo extiende la separación previa por densidad y varianza del grado, permitiendo cualquier contraste de los siete tipos. Si después de descontar la densidad la covarianza residual es numéricamente despreciable, se registra y se vuelve a las desigualdades estructurales. Unidades, sentido y rango del contraste quedan almacenados con el perfil.

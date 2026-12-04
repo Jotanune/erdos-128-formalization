@@ -1,0 +1,10 @@
+# Comprobación por grupos de permutaciones de seis plazas
+
+El teorema **quote_board** identifica el precio de ocho plazas de una fila HC, para un representante cualquiera de orden ocho, con la suma de 56 enteros. Cada sumando corresponde al par ordenado de plazas libres y utiliza los automorfismos de una sola matriz canónica de seis vértices. Se justifican la descomposición de permutaciones, el cálculo de las máscaras de adyacencia, la lectura de la palabra de signos y el tratamiento de aristas monocromáticas. [Identidad principal](HCLastMile.lean) · [Un sumando](HCThinPrice.lean) · [Proyecciones físicas](HCPair.lean).
+
+Para reconocer los 720 órdenes de la raíz, el cálculo usa 225 enteros de 720 bits. Fijado un par de plazas y su par imagen, el bit de cada orden registra si se produce esa incidencia. Las uniones recuperan las aristas de cada una de las 38 raíces canónicas. Las intersecciones reconocen las nueve marcas distintas del dual. La enumeración independiente de las 342 parejas de matrices y marcas comprueba 246.240 incidencias, con igualdad exacta en cada bit. [Demostración para las operaciones sobre bits](HCBitLogic.lean) · [Paso del bit a la marca física](HCBitPrice.lean) · [Auditor externo](hc_bitsets.py).
+
+La numeración factorial de todas las permutaciones está probada en Lean y las 720 palabras de seis vértices se compararon con esa numeración dentro del kernel. Se usa una sola lista de rangos de automorfismos por tipo de raíz. El fichero de cotas congela los datos anteriores a esta optimización; la prueba por cuatro testigos del precio del tipo 365 sigue siendo reproducible. [Equivalencia factorial](HCRank.lean) · [Todas las palabras](HCRanksDone.lean) · [Comprobación de pertenencia a las listas](HCBooks.lean) · [Primer recibo HC](hc_kernel_receipt.json).
+
+El tipo 240, segundo peor precio del certificado, tiene 56 comprobaciones de geometría en Lean. En cada pareja se comprueban las 36 adyacencias del núcleo, las dos máscaras de vecindad y la arista libre. Esas comprobaciones, el libro común de marcas y la aritmética de las 14 palabras constituyen obligaciones distintas. [Las 56 comprobaciones](HCBoard240.lean).
+

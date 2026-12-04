@@ -1,0 +1,158 @@
+{
+  "target": "3/125",
+  "conclusion": "strict",
+  "hypotheses": "Finite simple triangle-free graph with a real normalized nonnegative weight. Published BCL cut/density tails and completion results.",
+  "density": [
+    "1243/5000",
+    "3197/10000"
+  ],
+  "bins": [
+    {
+      "l": "1243/5000",
+      "h": "2131/8000",
+      "terms": 409,
+      "maximum": "-27458827803027047830598481257553150266659/1876847616000000000000000000000000000000000000",
+      "proof": "p240_1243d5000_2131d8000.json",
+      "independent": "external_counter_audit_p240_1243d5000_2131d8000.json"
+    },
+    {
+      "l": "2131/8000",
+      "h": "22021/80000",
+      "terms": 409,
+      "maximum": "-2026217041227849600175098042446848428389/464983859200000000000000000000000000000000000",
+      "proof": "p240_2131d8000_22021d80000.json",
+      "independent": "external_counter_audit_p240_2131d8000_22021d80000.json"
+    },
+    {
+      "l": "22021/80000",
+      "h": "44753/160000",
+      "terms": 409,
+      "maximum": "-309334610871654206569704997506677/224000000000000000000000000000000000000",
+      "proof": "p240_22021d80000_44753d160000.json",
+      "independent": "external_counter_audit_p240_22021d80000_44753d160000.json"
+    },
+    {
+      "l": "44753/160000",
+      "h": "5683/20000",
+      "terms": 409,
+      "maximum": "-9777302367141813115956088125117350941856861/38998713212928000000000000000000000000000000000000",
+      "proof": "c5window240_44753d160000_5683d20000.json",
+      "independent": "external_counter_audit_c5window240_44753d160000_5683d20000.json"
+    },
+    {
+      "l": "5683/20000",
+      "h": "1847/6400",
+      "terms": 410,
+      "maximum": "-6381219909452440641605006198206487/4871659520000000000000000000000000000000",
+      "proof": "c5window240_5683d20000_1847d6400.json",
+      "independent": "external_counter_audit_c5window240_5683d20000_1847d6400.json"
+    },
+    {
+      "l": "1847/6400",
+      "h": "23443/80000",
+      "terms": 410,
+      "maximum": "-1082179223378166675606870962543/2867200000000000000000000000000000000",
+      "proof": "c5window240_1847d6400_23443d80000.json",
+      "independent": "external_counter_audit_c5window240_1847d6400_23443d80000.json"
+    },
+    {
+      "l": "23443/80000",
+      "h": "47597/160000",
+      "terms": 410,
+      "maximum": "-73360460741328454249972519426969641/94274560000000000000000000000000000000000",
+      "proof": "c5window240_23443d80000_47597d160000.json",
+      "independent": "external_counter_audit_c5window240_23443d80000_47597d160000.json"
+    },
+    {
+      "l": "47597/160000",
+      "h": "12077/40000",
+      "terms": 409,
+      "maximum": "-375173760684732674560637512206484555329/397641507200000000000000000000000000000000000",
+      "proof": "c5window240_47597d160000_12077d40000.json",
+      "independent": "external_counter_audit_c5window240_47597d160000_12077d40000.json"
+    },
+    {
+      "l": "12077/40000",
+      "h": "4973/16000",
+      "terms": 406,
+      "maximum": "-207193117234681733637704174938268432852335963499879/323305300975472760913920000000000000000000000000000000000",
+      "proof": "p240_12077d40000_4973d16000.json",
+      "independent": "external_counter_audit_p240_12077d40000_4973d16000.json"
+    },
+    {
+      "l": "4973/16000",
+      "h": "50441/160000",
+      "terms": 402,
+      "maximum": "-14858968846584054529279956166417653590443121881/9874418497563820032000000000000000000000000000000000",
+      "proof": "p240_4973d16000_50441d160000.json",
+      "independent": "external_counter_audit_p240_4973d16000_50441d160000.json"
+    },
+    {
+      "l": "50441/160000",
+      "h": "3197/10000",
+      "terms": 400,
+      "maximum": "-11192274060864569073906173290655532470243361/764168362409984000000000000000000000000000000000000",
+      "proof": "p240_50441d160000_3197d10000.json",
+      "independent": "external_counter_audit_p240_50441d160000_3197d10000.json"
+    }
+  ],
+  "types_per_bin": 410,
+  "independently_compared": 4510,
+  "lean_modules": [
+    "H3D125B0",
+    "H3D125B1",
+    "H3D125B2",
+    "H3D125B3",
+    "H3D125B4",
+    "H3D125B5",
+    "H3D125B6",
+    "H3D125B7",
+    "H3D125B8",
+    "H3D125B9",
+    "H3D125B10"
+  ],
+  "full_graph_to_table_lean": "open",
+  "dependencies": {
+    "margin/closure489/PrintedBCL.lean": "0f34b26c45fdfbabb8870f51d2d21174da844b135c9b41457b947c169b01be4e",
+    "c2_marked/local_gram_independent.json": "8bed33170bb663291e532f8ecd3f7e856d3d017bac10c348a1ed364f66789569",
+    "c2_marked/verify_c4_slab.py": "2bd15aabeb4d989e951a4a3b1e22744a4076d0d014f11b42dc770a64bb472ca4",
+    "c2_marked/DensityLocalizer.lean": "d92bc1751510e7a85d51064c8b0c18d5682bb9cba785ae457ad745e7ffe4cac0",
+    "c2_physical/next/fractional/verified_columns.py": "dd78cda864ff827366c053aaaf73f06fdbd4af988ec6a1b9a2905094fb62e44c",
+    "margin/closure489/cheap_freeze.json": "32af15ea9dfb775392ebd4f8ab16c2ef32df571e529c42d5359c958479d039b9"
+  },
+  "files": {
+    "p240_1243d5000_2131d8000.json": "021c0a1e3ce293d6968de435fcac5c2fa5627210a1b85a1bfd0182b2233348a6",
+    "external_counter_audit_p240_1243d5000_2131d8000.json": "a81bb0b64c8841161d6b393166f9866ec2a990c5d7f695ee6b98614b5dc51514",
+    "../H3D125B0.lean": "a04361115ca7fbc76e91d118953d52b0cfe9dc4c999a984ea1533b021fc76909",
+    "p240_2131d8000_22021d80000.json": "671a34016907496212db832074c03c1b3f5b5c87760c56dc482b6550c86c48f1",
+    "external_counter_audit_p240_2131d8000_22021d80000.json": "83b21aad6da66297fd2f7f2e13ad14c161f155c4411b78a1ea86cbde3c8c604e",
+    "../H3D125B1.lean": "8aec284fb0fb3adcfa7437fd126a8c881d692ab8a43a7a5cc1d33b12ec0beb82",
+    "p240_22021d80000_44753d160000.json": "7972bf0375525c695be3f6e01387db787b196faa7e1a340786107504d3a55f7c",
+    "external_counter_audit_p240_22021d80000_44753d160000.json": "75b48e61eb67a73387c6e6ee863ecd4066f65911c91863c17dc66103fab9890a",
+    "../H3D125B2.lean": "0e634b729180b565c206d75e041cbe3bef3a2c0d6c546ea67da72a06c149f19d",
+    "c5window240_44753d160000_5683d20000.json": "fe7d454ebc3056abc2bc319de5b309cf69c10f53a75c24224ac810fcdfedf425",
+    "external_counter_audit_c5window240_44753d160000_5683d20000.json": "07b2da16541597f36792074d651b1c89ae41444dbd05fb2a5c56b354b7e4f1cf",
+    "../H3D125B3.lean": "203159e0e50b94fc96c22198c844e17940f73db45811dac34ad2ada240bc1577",
+    "c5window240_5683d20000_1847d6400.json": "6487a08b270768b06cc4f531db18a1378412a0fb3535361c88b9c346155307bd",
+    "external_counter_audit_c5window240_5683d20000_1847d6400.json": "17c1767b62491af8c23b27b282bfab99ff60daa123096c9b44871bc759dc3aa2",
+    "../H3D125B4.lean": "33891e603311ce8c247247f28ce0f644b0e898eae1b57adebe667892b6297cb6",
+    "c5window240_1847d6400_23443d80000.json": "d5f8c70bb74116cb73c34c14fdca5de54c7b15406f2b8327b8cd7e4639694fe5",
+    "external_counter_audit_c5window240_1847d6400_23443d80000.json": "699ea1040acf6b436865b133da86ef6f444042c59beb34570081e74d231224ff",
+    "../H3D125B5.lean": "6906951839d7bb88a40bf7846138159d64c0ab3ecaf8c8a7dbccb204696b4b86",
+    "c5window240_23443d80000_47597d160000.json": "a6f990c456c1980adaaf729723f7832bbdaa96cc667118a977692dfbca794e70",
+    "external_counter_audit_c5window240_23443d80000_47597d160000.json": "d648f2c3c1afe4c7b53566357c590b886feeadda21fddf390ca5e1666a5900c9",
+    "../H3D125B6.lean": "54aed33a86e24a3d7ff89a29a99ce0f730939678f6ad999880270ed986734ffe",
+    "c5window240_47597d160000_12077d40000.json": "d27e3cd3c80937374d0fd9b63c09c53d285ee4f2062c3a4ad6c5369f9c8aeb4d",
+    "external_counter_audit_c5window240_47597d160000_12077d40000.json": "199f556a9ef5cce05ff62b32b2b6db330c004858a99e84138e7e17b177b19b18",
+    "../H3D125B7.lean": "08995472407be951abc5d9f4ea99931285633b470311866c0a9d3ce6b97c4e05",
+    "p240_12077d40000_4973d16000.json": "767983490760a794860b5ca1f4396e690817a831aff108d31e2eb3f8a3626eb0",
+    "external_counter_audit_p240_12077d40000_4973d16000.json": "6a94e692fb1efc0e95f48a38a617148a5639a404dbc747995e01e3e7cb2a8870",
+    "../H3D125B8.lean": "ebb7f9c274d743d7c4224f5b25bef0d82e4d4d47ff208e1443071a6d9ade9c9a",
+    "p240_4973d16000_50441d160000.json": "90d0db029d244c3f387644a4015f42517bd02f532710acb2d07e0692ad0392ce",
+    "external_counter_audit_p240_4973d16000_50441d160000.json": "bc9ac78eb4730a03ef47b03af0b2f53610d78b09b7babdf5ccaddff5d3fa099c",
+    "../H3D125B9.lean": "c338f2169325adb8c268c4b08f496fd8fd4328bd411166648ba40eb723a6eede",
+    "p240_50441d160000_3197d10000.json": "72a86fcd9a4fffabd1251ad6ae04a3a936362de743a0fea99e3b5d5f3089197d",
+    "external_counter_audit_p240_50441d160000_3197d10000.json": "5ddd962277347a30f3542f5cffd8484b7e743d565dfdf71662eb6b0b5b028c01",
+    "../H3D125B10.lean": "60c5f230b23f8a5b4a9916d14d0704a017b16e26afc40e104edffe123f017dab"
+  }
+}

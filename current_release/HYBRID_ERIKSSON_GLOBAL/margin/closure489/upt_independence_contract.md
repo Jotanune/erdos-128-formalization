@@ -1,0 +1,3 @@
+# Contrato de penalización UPT por independencia
+
+Se prueba primero si el tope de independencia α reduce el intervalo de optimización de la rama bipartita: para una partición bipartita U de masa (1+h)/2 es necesario h≤4α−1. Se ensayan los parámetros en dos instantáneas de la banda central, comparando los precios del mismo funcional con el techo anterior. Si la mejora de coeficiente queda dominada o el precio pasa, se cambia una sola vez al uso simultáneo de dos bloques dentro de un matching inducido. En ese caso se pide un precio racional físicamente válido u obstrucción analítica explícita. El presupuesto usa dos leyes congeladas y una familia de orden ocho por mecanismo. Los ensayos sobre marginales no alteran las coberturas ni la cadena Lean de otros frentes.

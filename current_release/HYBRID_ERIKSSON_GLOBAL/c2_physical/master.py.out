@@ -1,0 +1,5 @@
+pilot1 any {'bound': Fraction(21341, 6250000000000), 'worst': 1294, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(2499561, 100000000000000000000), 'seconds': 0.23399999999674037}
+pilot1 {'status': 'Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)'} 23.31199999997625
+leaf7_0 any {'bound': Fraction(206534661, 50000000000000), 'worst': 0, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(142301041, 6400000000000000), 'seconds': 0.32900000002700835}
+leaf7_0 any {'bound': Fraction(564898553, 25000000000000), 'worst': 5501, 'types': 1031, 'refinements': 5927, 'min_LDL_pivot': Fraction(734975292249, 25000000000000000000), 'seconds': 0.3600000000442378}
+leaf7_0 {'status': 'Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)'} 47.31300000002375

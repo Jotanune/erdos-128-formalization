@@ -1,0 +1,54 @@
+{
+ "global488": {
+  "threshold": "61/2500",
+  "density": [
+   "1243/5000",
+   "3197/10000"
+  ],
+  "cut_floor": "1/25",
+  "sha256_dual": "0cdb3b7e8ec1d75e530764b6b65d0a6fd5674703916dc98281b17367e8f76889",
+  "sha256_receipt": "c0dc7da5b62fc524bbfc55e25a5f3a2279f8e75df1438a80f456babf957cccd5",
+  "maximum": "9007267316907496323784486415398147/12029696000000000000000000000000000000000",
+  "nonnegative": 410,
+  "types": 410
+ },
+ "c3w": {
+  "threshold": "61/2500",
+  "density": [
+   "1243/5000",
+   "3197/10000"
+  ],
+  "cut_floor": "1/25",
+  "sha256_dual": "8d6e275b69fef202ed057949cbf6a58fde8bb374ed03a6279aed465ab7a7c5ab",
+  "sha256_receipt": "00d6d497c766df9070c39bb0aae90eb817ec735cd3e8f172d02ac98d12c08da1",
+  "maximum": "-3506515136714655423206549193498122309/35071719424000000000000000000000000000000000",
+  "nonnegative": 0,
+  "types": 410
+ },
+ "c3w243": {
+  "threshold": "243/10000",
+  "density": [
+   "1243/5000",
+   "3197/10000"
+  ],
+  "cut_floor": "1/25",
+  "sha256_dual": "12a05da9355fe3c11f02df4478890ac3d28958740352e55362eb57b90c5d0606",
+  "sha256_receipt": "c38f01e2739e3db89fac04eea2813fd8da7c748484db98a369906bf1ebbe83ab",
+  "maximum": "-65196933824402981029661089/350000000000000000000000000000000",
+  "nonnegative": 0,
+  "types": 410
+ },
+ "c3w240c": {
+  "threshold": "3/125",
+  "density": [
+   "1243/5000",
+   "3197/10000"
+  ],
+  "cut_floor": "1/25",
+  "sha256_dual": "0450a6eeafd5b028a579ccee0702b850f2d95cd2617240f8be78f4ac6f421f0c",
+  "sha256_receipt": "b82378ffbceaeaa6a580f00580e1d9427764495cb8be0449ac32ac2a9b248924",
+  "maximum": "968310931707154347764328565350391/255960000000000000000000000000000000000",
+  "nonnegative": 408,
+  "types": 410
+ }
+}

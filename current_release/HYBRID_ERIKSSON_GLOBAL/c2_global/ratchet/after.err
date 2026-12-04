@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_global\ratchet\after_probe.py", line 3, in <module>
+    import independent_gate
+  File "D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\c2_global\ratchet\independent_gate.py", line 2, in <module>
+    from physical_gate import named,true_beta,energy
+ImportError: cannot import name 'named' from 'physical_gate' (D:\Proyectos\Mates\Erdos128\HYBRID_ERIKSSON_GLOBAL\audit\physical_gate.py)

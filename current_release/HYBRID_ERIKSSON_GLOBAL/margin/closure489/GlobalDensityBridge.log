@@ -1,0 +1,6 @@
+'SparseHalfSuite.Cuts.GlobalDensityBridge.arbitrary_small_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SparseHalfSuite.Cuts.GlobalDensityBridge.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseHalfSuite.Cuts.GlobalDensityBridge.strict_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseHalfSuite.Cuts.GlobalDensityBridge.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

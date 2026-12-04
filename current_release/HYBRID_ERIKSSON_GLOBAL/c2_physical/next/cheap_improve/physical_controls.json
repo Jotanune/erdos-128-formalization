@@ -1,0 +1,1018 @@
+{
+  "cuts": 59,
+  "low_sites": 192,
+  "high_sites": 191,
+  "two_root_assignments": 1126,
+  "results": [
+    {
+      "graph": "C5",
+      "weights": "uniform",
+      "X": [
+        0,
+        2,
+        4
+      ],
+      "roots": 6,
+      "low": 1,
+      "high": 2,
+      "anchored_min_slack": "0",
+      "expected_second_cut": "1/25",
+      "variance": "2/81",
+      "D": "0",
+      "corr_floor_slack": "0"
+    },
+    {
+      "graph": "C5",
+      "weights": "uniform",
+      "X": [
+        1,
+        2
+      ],
+      "roots": 6,
+      "low": 0,
+      "high": 3,
+      "anchored_min_slack": "1/6",
+      "expected_second_cut": "2/25",
+      "variance": "2/81",
+      "D": "2/9",
+      "corr_floor_slack": "5/2"
+    },
+    {
+      "graph": "C5",
+      "weights": "uniform",
+      "X": [
+        0,
+        1
+      ],
+      "roots": 6,
+      "low": 0,
+      "high": 3,
+      "anchored_min_slack": "1/6",
+      "expected_second_cut": "2/25",
+      "variance": "2/81",
+      "D": "2/9",
+      "corr_floor_slack": "5/2"
+    },
+    {
+      "graph": "C5",
+      "weights": "uniform",
+      "X": [
+        3,
+        4
+      ],
+      "roots": 6,
+      "low": 0,
+      "high": 3,
+      "anchored_min_slack": "1/6",
+      "expected_second_cut": "2/25",
+      "variance": "2/81",
+      "D": "2/9",
+      "corr_floor_slack": "5/2"
+    },
+    {
+      "graph": "C5",
+      "weights": "skew",
+      "X": [
+        0,
+        2,
+        4
+      ],
+      "roots": 6,
+      "low": 2,
+      "high": 1,
+      "anchored_min_slack": "9/49",
+      "expected_second_cut": "8/147",
+      "variance": "111/9604",
+      "D": "0",
+      "corr_floor_slack": "1/98"
+    },
+    {
+      "graph": "C5",
+      "weights": "skew",
+      "X": [
+        1,
+        2
+      ],
+      "roots": 6,
+      "low": 0,
+      "high": 2,
+      "anchored_min_slack": "98/55",
+      "expected_second_cut": "121/1470",
+      "variance": "252/14641",
+      "D": "168/605",
+      "corr_floor_slack": "78/25"
+    },
+    {
+      "graph": "C5",
+      "weights": "skew",
+      "X": [
+        0,
+        1
+      ],
+      "roots": 6,
+      "low": 2,
+      "high": 1,
+      "anchored_min_slack": "67/240",
+      "expected_second_cut": "43/735",
+      "variance": "975/16384",
+      "D": "93/640",
+      "corr_floor_slack": "826/325"
+    },
+    {
+      "graph": "C5",
+      "weights": "skew",
+      "X": [
+        3,
+        4
+      ],
+      "roots": 6,
+      "low": 0,
+      "high": 3,
+      "anchored_min_slack": "4/9",
+      "expected_second_cut": "37/441",
+      "variance": "2/81",
+      "D": "5/18",
+      "corr_floor_slack": "119/36"
+    },
+    {
+      "graph": "C5",
+      "weights": "zeros",
+      "X": [
+        0,
+        1
+      ],
+      "roots": 6,
+      "low": 0,
+      "high": 3,
+      "anchored_min_slack": "0",
+      "expected_second_cut": "0",
+      "variance": "6/625",
+      "D": "0",
+      "corr_floor_slack": "0"
+    },
+    {
+      "graph": "C7",
+      "weights": "uniform",
+      "X": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "roots": 12,
+      "low": 2,
+      "high": 2,
+      "anchored_min_slack": "0",
+      "expected_second_cut": "5/147",
+      "variance": "1/64",
+      "D": "1/24",
+      "corr_floor_slack": "19/18"
+    },
+    {
+      "graph": "C7",
+      "weights": "uniform",
+      "X": [
+        1,
+        2,
+        3
+      ],
+      "roots": 12,
+      "low": 0,
+      "high": 4,
+      "anchored_min_slack": "1/4",
+      "expected_second_cut": "5/49",
+      "variance": "1/64",
+      "D": "7/24",
+      "corr_floor_slack": "197/54"
+    },
+    {
+      "graph": "C7",
+      "weights": "uniform",
+      "X": [
+        0,
+        1
+      ],
+      "roots": 10,
+      "low": 2,
+      "high": 3,
+      "anchored_min_slack": "1/15",
+      "expected_second_cut": "9/98",
+      "variance": "6/625",
+      "D": "6/25",
+      "corr_floor_slack": "63/20"
+    },
+    {
+      "graph": "C7",
+      "weights": "uniform",
+      "X": [
+        5,
+        6
+      ],
+      "roots": 10,
+      "low": 2,
+      "high": 3,
+      "anchored_min_slack": "1/15",
+      "expected_second_cut": "9/98",
+      "variance": "6/625",
+      "D": "6/25",
+      "corr_floor_slack": "63/20"
+    },
+    {
+      "graph": "C7",
+      "weights": "skew",
+      "X": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "roots": 12,
+      "low": 3,
+      "high": 1,
+      "anchored_min_slack": "10/171",
+      "expected_second_cut": "71/2352",
+      "variance": "470/130321",
+      "D": "10/1083",
+      "corr_floor_slack": "149/171"
+    },
+    {
+      "graph": "C7",
+      "weights": "skew",
+      "X": [
+        0,
+        1
+      ],
+      "roots": 10,
+      "low": 3,
+      "high": 2,
+      "anchored_min_slack": "89/1035",
+      "expected_second_cut": "3193/47824",
+      "variance": "7702/279841",
+      "D": "422/2645",
+      "corr_floor_slack": "102141/35075"
+    },
+    {
+      "graph": "C7",
+      "weights": "skew",
+      "X": [
+        5,
+        6
+      ],
+      "roots": 10,
+      "low": 2,
+      "high": 3,
+      "anchored_min_slack": "10/147",
+      "expected_second_cut": "5673/55664",
+      "variance": "4532/194481",
+      "D": "2/7",
+      "corr_floor_slack": "6203/1491"
+    },
+    {
+      "graph": "C7",
+      "weights": "zeros",
+      "X": [
+        1,
+        2,
+        3
+      ],
+      "roots": 12,
+      "low": 0,
+      "high": 3,
+      "anchored_min_slack": "4/27",
+      "expected_second_cut": "10/81",
+      "variance": "2/81",
+      "D": "4/9",
+      "corr_floor_slack": "6"
+    },
+    {
+      "graph": "C7",
+      "weights": "zeros",
+      "X": [
+        0,
+        1
+      ],
+      "roots": 10,
+      "low": 4,
+      "high": 1,
+      "anchored_min_slack": "0",
+      "expected_second_cut": "2/81",
+      "variance": "1/128",
+      "D": "1/16",
+      "corr_floor_slack": "1"
+    },
+    {
+      "graph": "C7",
+      "weights": "zeros",
+      "X": [
+        5,
+        6
+      ],
+      "roots": 10,
+      "low": 1,
+      "high": 4,
+      "anchored_min_slack": "4/27",
+      "expected_second_cut": "10/81",
+      "variance": "2/81",
+      "D": "4/9",
+      "corr_floor_slack": "6"
+    },
+    {
+      "graph": "Wagner",
+      "weights": "uniform",
+      "X": [
+        0,
+        1
+      ],
+      "roots": 12,
+      "low": 0,
+      "high": 6,
+      "anchored_min_slack": "0",
+      "expected_second_cut": "15/224",
+      "variance": "1/162",
+      "D": "1/6",
+      "corr_floor_slack": "13/7"
+    },
+    {
+      "graph": "Wagner",
+      "weights": "uniform",
+      "X": [
+        6,
+        7
+      ],
+      "roots": 12,
+      "low": 0,
+      "high": 6,
+      "anchored_min_slack": "0",
+      "expected_second_cut": "15/224",
+      "variance": "1/162",
+      "D": "1/6",
+      "corr_floor_slack": "13/7"
+    },
+    {
+      "graph": "Wagner",
+      "weights": "skew",
+      "X": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "roots": 16,
+      "low": 1,
+      "high": 3,
+      "anchored_min_slack": "49/342",
+      "expected_second_cut": "4039/172405",
+      "variance": "2054/130321",
+      "D": "0",
+      "corr_floor_slack": "317/19475"
+    },
+    {
+      "graph": "Wagner",
+      "weights": "skew",
+      "X": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "roots": 16,
+      "low": 1,
+      "high": 3,
+      "anchored_min_slack": "389/1980",
+      "expected_second_cut": "44431/1014246",
+      "variance": "1011/40000",
+      "D": "181/1800",
+      "corr_floor_slack": "34294/27135"
+    },
+    {
+      "graph": "Wagner",
+      "weights": "skew",
+      "X": [
+        0,
+        1
+      ],
+      "roots": 12,
+      "low": 3,
+      "high": 3,
+      "anchored_min_slack": "101/1140",
+      "expected_second_cut": "2693/54665",
+      "variance": "71/5184",
+      "D": "17/144",
+      "corr_floor_slack": "1537/1040"
+    },
+    {
+      "graph": "Wagner",
+      "weights": "skew",
+      "X": [
+        6,
+        7
+      ],
+      "roots": 12,
+      "low": 2,
+      "high": 4,
+      "anchored_min_slack": "50/1173",
+      "expected_second_cut": "3641/81577",
+      "variance": "2982/279841",
+      "D": "188/1587",
+      "corr_floor_slack": "29527/20079"
+    },
+    {
+      "graph": "Wagner",
+      "weights": "zeros",
+      "X": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "roots": 16,
+      "low": 2,
+      "high": 2,
+      "anchored_min_slack": "11/32",
+      "expected_second_cut": "0",
+      "variance": "3/256",
+      "D": "0",
+      "corr_floor_slack": "3/10"
+    },
+    {
+      "graph": "Wagner",
+      "weights": "zeros",
+      "X": [
+        0,
+        1
+      ],
+      "roots": 12,
+      "low": 2,
+      "high": 4,
+      "anchored_min_slack": "0",
+      "expected_second_cut": "5/48",
+      "variance": "120/14641",
+      "D": "30/121",
+      "corr_floor_slack": "29/9"
+    },
+    {
+      "graph": "Wagner",
+      "weights": "zeros",
+      "X": [
+        6,
+        7
+      ],
+      "roots": 12,
+      "low": 0,
+      "high": 6,
+      "anchored_min_slack": "6/35",
+      "expected_second_cut": "1/36",
+      "variance": "54/2401",
+      "D": "18/245",
+      "corr_floor_slack": "23/25"
+    },
+    {
+      "graph": "Petersen",
+      "weights": "uniform",
+      "X": [
+        0,
+        1
+      ],
+      "roots": 16,
+      "low": 5,
+      "high": 3,
+      "anchored_min_slack": "0",
+      "expected_second_cut": "1/18",
+      "variance": "7/1024",
+      "D": "1/8",
+      "corr_floor_slack": "31/18"
+    },
+    {
+      "graph": "Petersen",
+      "weights": "uniform",
+      "X": [
+        8,
+        9
+      ],
+      "roots": 16,
+      "low": 5,
+      "high": 3,
+      "anchored_min_slack": "0",
+      "expected_second_cut": "1/18",
+      "variance": "7/1024",
+      "D": "1/8",
+      "corr_floor_slack": "31/18"
+    },
+    {
+      "graph": "Petersen",
+      "weights": "skew",
+      "X": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "roots": 25,
+      "low": 0,
+      "high": 5,
+      "anchored_min_slack": "176/1173",
+      "expected_second_cut": "24639/296480",
+      "variance": "7354/279841",
+      "D": "2324/8993",
+      "corr_floor_slack": "2245981/724523"
+    },
+    {
+      "graph": "Petersen",
+      "weights": "skew",
+      "X": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "roots": 25,
+      "low": 0,
+      "high": 5,
+      "anchored_min_slack": "1/22",
+      "expected_second_cut": "5287/118400",
+      "variance": "893/58564",
+      "D": "179/2178",
+      "corr_floor_slack": "61057/65934"
+    },
+    {
+      "graph": "Petersen",
+      "weights": "skew",
+      "X": [
+        0,
+        1
+      ],
+      "roots": 16,
+      "low": 6,
+      "high": 2,
+      "anchored_min_slack": "17/175",
+      "expected_second_cut": "96323/1496000",
+      "variance": "21474/1500625",
+      "D": "186/1225",
+      "corr_floor_slack": "389437/163625"
+    },
+    {
+      "graph": "Petersen",
+      "weights": "skew",
+      "X": [
+        8,
+        9
+      ],
+      "roots": 16,
+      "low": 3,
+      "high": 5,
+      "anchored_min_slack": "4/319",
+      "expected_second_cut": "5177/121440",
+      "variance": "4618/707281",
+      "D": "1054/9251",
+      "corr_floor_slack": "332996/242121"
+    },
+    {
+      "graph": "Petersen",
+      "weights": "zeros",
+      "X": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "roots": 25,
+      "low": 2,
+      "high": 3,
+      "anchored_min_slack": "2/15",
+      "expected_second_cut": "187/2366",
+      "variance": "80/6561",
+      "D": "17/81",
+      "corr_floor_slack": "73/28"
+    },
+    {
+      "graph": "Petersen",
+      "weights": "zeros",
+      "X": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "roots": 25,
+      "low": 1,
+      "high": 4,
+      "anchored_min_slack": "4/21",
+      "expected_second_cut": "29/507",
+      "variance": "76/2401",
+      "D": "4/49",
+      "corr_floor_slack": "235/126"
+    },
+    {
+      "graph": "Petersen",
+      "weights": "zeros",
+      "X": [
+        0,
+        1
+      ],
+      "roots": 16,
+      "low": 7,
+      "high": 1,
+      "anchored_min_slack": "1/12",
+      "expected_second_cut": "9/169",
+      "variance": "43/2592",
+      "D": "1/8",
+      "corr_floor_slack": "70/33"
+    },
+    {
+      "graph": "Petersen",
+      "weights": "zeros",
+      "X": [
+        8,
+        9
+      ],
+      "roots": 16,
+      "low": 7,
+      "high": 1,
+      "anchored_min_slack": "1/12",
+      "expected_second_cut": "22/169",
+      "variance": "59/5184",
+      "D": "11/36",
+      "corr_floor_slack": "43/10"
+    },
+    {
+      "graph": "Clebsch",
+      "weights": "uniform",
+      "X": [
+        0,
+        1
+      ],
+      "roots": 28,
+      "low": 14,
+      "high": 0,
+      "anchored_min_slack": "79/448",
+      "expected_second_cut": "135/1984",
+      "variance": "3/2401",
+      "D": "15/98",
+      "corr_floor_slack": "384/217"
+    },
+    {
+      "graph": "Clebsch",
+      "weights": "uniform",
+      "X": [
+        14,
+        15
+      ],
+      "roots": 28,
+      "low": 14,
+      "high": 0,
+      "anchored_min_slack": "79/448",
+      "expected_second_cut": "135/1984",
+      "variance": "3/2401",
+      "D": "15/98",
+      "corr_floor_slack": "384/217"
+    },
+    {
+      "graph": "Clebsch",
+      "weights": "skew",
+      "X": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "roots": 64,
+      "low": 0,
+      "high": 8,
+      "anchored_min_slack": "85/116",
+      "expected_second_cut": "1513435/22229254",
+      "variance": "175/65536",
+      "D": "1469/7424",
+      "corr_floor_slack": "647283/346492"
+    },
+    {
+      "graph": "Clebsch",
+      "weights": "skew",
+      "X": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "roots": 64,
+      "low": 1,
+      "high": 7,
+      "anchored_min_slack": "497567/3453088",
+      "expected_second_cut": "220063/3560997",
+      "variance": "259/16384",
+      "D": "817/7424",
+      "corr_floor_slack": "47693/37004"
+    },
+    {
+      "graph": "Clebsch",
+      "weights": "skew",
+      "X": [
+        0,
+        1
+      ],
+      "roots": 28,
+      "low": 14,
+      "high": 0,
+      "anchored_min_slack": "202331/1041880",
+      "expected_second_cut": "346374/4707065",
+      "variance": "2379/614656",
+      "D": "81/490",
+      "corr_floor_slack": "33471/16100"
+    },
+    {
+      "graph": "Clebsch",
+      "weights": "skew",
+      "X": [
+        14,
+        15
+      ],
+      "roots": 28,
+      "low": 14,
+      "high": 0,
+      "anchored_min_slack": "30277/208376",
+      "expected_second_cut": "48769/636291",
+      "variance": "7479/2458624",
+      "D": "1359/7840",
+      "corr_floor_slack": "1826/855"
+    },
+    {
+      "graph": "Clebsch",
+      "weights": "zeros",
+      "X": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "roots": 64,
+      "low": 0,
+      "high": 8,
+      "anchored_min_slack": "25/128",
+      "expected_second_cut": "23/288",
+      "variance": "3/1024",
+      "D": "13/64",
+      "corr_floor_slack": "99/52"
+    },
+    {
+      "graph": "Clebsch",
+      "weights": "zeros",
+      "X": [
+        0,
+        1
+      ],
+      "roots": 28,
+      "low": 14,
+      "high": 0,
+      "anchored_min_slack": "119/207",
+      "expected_second_cut": "43/576",
+      "variance": "456/279841",
+      "D": "86/529",
+      "corr_floor_slack": "1673/713"
+    },
+    {
+      "graph": "Clebsch",
+      "weights": "zeros",
+      "X": [
+        14,
+        15
+      ],
+      "roots": 28,
+      "low": 10,
+      "high": 4,
+      "anchored_min_slack": "93/665",
+      "expected_second_cut": "641/10080",
+      "variance": "654/130321",
+      "D": "274/1805",
+      "corr_floor_slack": "5979/3325"
+    },
+    {
+      "graph": "Grotzsch",
+      "weights": "uniform",
+      "X": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "roots": 30,
+      "low": 0,
+      "high": 6,
+      "anchored_min_slack": "2/5",
+      "expected_second_cut": "309/4235",
+      "variance": "1/162",
+      "D": "17/90",
+      "corr_floor_slack": "48/25"
+    },
+    {
+      "graph": "Grotzsch",
+      "weights": "uniform",
+      "X": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "roots": 30,
+      "low": 0,
+      "high": 6,
+      "anchored_min_slack": "3/10",
+      "expected_second_cut": "128/1815",
+      "variance": "1/36",
+      "D": "7/45",
+      "corr_floor_slack": "811/450"
+    },
+    {
+      "graph": "Grotzsch",
+      "weights": "uniform",
+      "X": [
+        0,
+        1
+      ],
+      "roots": 18,
+      "low": 7,
+      "high": 2,
+      "anchored_min_slack": "53/363",
+      "expected_second_cut": "102/1573",
+      "variance": "80/6561",
+      "D": "4/27",
+      "corr_floor_slack": "74/39"
+    },
+    {
+      "graph": "Grotzsch",
+      "weights": "uniform",
+      "X": [
+        9,
+        10
+      ],
+      "roots": 18,
+      "low": 6,
+      "high": 3,
+      "anchored_min_slack": "53/363",
+      "expected_second_cut": "102/1573",
+      "variance": "62/6561",
+      "D": "4/27",
+      "corr_floor_slack": "218/117"
+    },
+    {
+      "graph": "Grotzsch",
+      "weights": "skew",
+      "X": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "roots": 30,
+      "low": 0,
+      "high": 6,
+      "anchored_min_slack": "3/26",
+      "expected_second_cut": "552067/7858250",
+      "variance": "995/57122",
+      "D": "1143/5746",
+      "corr_floor_slack": "213766/93925"
+    },
+    {
+      "graph": "Grotzsch",
+      "weights": "skew",
+      "X": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "roots": 30,
+      "low": 0,
+      "high": 5,
+      "anchored_min_slack": "10/7",
+      "expected_second_cut": "46555/750694",
+      "variance": "813/58564",
+      "D": "12/77",
+      "corr_floor_slack": "10397/6699"
+    },
+    {
+      "graph": "Grotzsch",
+      "weights": "skew",
+      "X": [
+        0,
+        1
+      ],
+      "roots": 18,
+      "low": 7,
+      "high": 2,
+      "anchored_min_slack": "472/3135",
+      "expected_second_cut": "41789/674885",
+      "variance": "3921/260642",
+      "D": "517/3610",
+      "corr_floor_slack": "3831/1825"
+    },
+    {
+      "graph": "Grotzsch",
+      "weights": "skew",
+      "X": [
+        9,
+        10
+      ],
+      "roots": 18,
+      "low": 5,
+      "high": 4,
+      "anchored_min_slack": "91/1265",
+      "expected_second_cut": "5267/64715",
+      "variance": "9158/1185921",
+      "D": "1204/5445",
+      "corr_floor_slack": "212543/80850"
+    },
+    {
+      "graph": "Grotzsch",
+      "weights": "zeros",
+      "X": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "roots": 30,
+      "low": 1,
+      "high": 4,
+      "anchored_min_slack": "1312/6075",
+      "expected_second_cut": "37/675",
+      "variance": "74/6561",
+      "D": "32/243",
+      "corr_floor_slack": "101/72"
+    },
+    {
+      "graph": "Grotzsch",
+      "weights": "zeros",
+      "X": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "roots": 30,
+      "low": 0,
+      "high": 6,
+      "anchored_min_slack": "17/28",
+      "expected_second_cut": "1199/18900",
+      "variance": "3/64",
+      "D": "17/112",
+      "corr_floor_slack": "545/294"
+    },
+    {
+      "graph": "Grotzsch",
+      "weights": "zeros",
+      "X": [
+        0,
+        1
+      ],
+      "roots": 18,
+      "low": 8,
+      "high": 1,
+      "anchored_min_slack": "19/91",
+      "expected_second_cut": "1/25",
+      "variance": "19/2401",
+      "D": "9/98",
+      "corr_floor_slack": "359/252"
+    },
+    {
+      "graph": "Grotzsch",
+      "weights": "zeros",
+      "X": [
+        9,
+        10
+      ],
+      "roots": 18,
+      "low": 6,
+      "high": 3,
+      "anchored_min_slack": "1499/8100",
+      "expected_second_cut": "866/16875",
+      "variance": "95/5184",
+      "D": "13/108",
+      "corr_floor_slack": "737/450"
+    }
+  ],
+  "seconds": 0.9529999999795109
+}

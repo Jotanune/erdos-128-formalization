@@ -1,0 +1,65 @@
+{
+  "target": "489/20000",
+  "scope": "uniform physical exclusion, conditional only on the separately stated physical theorems and published cut inputs; arithmetic layer is checked here",
+  "density": [
+    "151/500",
+    "3197/10000"
+  ],
+  "all_P_polytope_inside_before_intersection": true,
+  "intersection_range": [
+    "1142436957683650883/3734835998752768000",
+    "3197/10000"
+  ],
+  "negative": 410,
+  "maximum": "-1803158028669216925853465790128352641/451036364800000000000000000000000000000000",
+  "preexisting_open_origins": 16,
+  "preexisting_open_leaves": 3208,
+  "remaining_relative_to_this_functional": 0,
+  "by_origin": {
+    "7": 2,
+    "14": 449,
+    "42": 76,
+    "43": 797,
+    "44": 142,
+    "46": 62,
+    "64": 164,
+    "65": 153,
+    "71": 466,
+    "72": 115,
+    "73": 281,
+    "76": 256,
+    "77": 26,
+    "78": 170,
+    "79": 47,
+    "82": 2
+  },
+  "physical_guards": {
+    "B03": {
+      "scope": "minimum interior cut energy i(G,w) <= 411/10000",
+      "hashed_inputs": 31
+    },
+    "B05": {
+      "scope": "i(G,w) > 411/10000 and some minimum cut has smaller-side mass x <= 3/8 or x >= 23/50",
+      "hashed_inputs": 41
+    },
+    "B07": {
+      "scope": "i(G,w) > 411/10000 and every minimum cut has smaller-side mass 3/8 < x < 23/50 and some minimum cut has smaller-side mass x >= 4339/10000",
+      "hashed_inputs": 31
+    },
+    "B08": {
+      "scope": "i(G,w) > 411/10000 and every minimum cut has smaller-side mass 3/8 < x < 4339/10000 and P=E(w) <= 151/1000",
+      "hashed_inputs": 42
+    },
+    "B09": {
+      "scope": "i(G,w) > 411/10000 and every minimum cut has smaller-side mass 3/8 < x < 4339/10000 and P=E(w) > 151/1000 and i(G,w) + (3/20)(P - 151/1000) <= 2/47",
+      "hashed_inputs": 42
+    }
+  },
+  "inputs": {
+    "agent_489_boxes\\round3_survivors.json": "e18663d29fd7646772022962e533d77aa513e0a6f3529aff1b4b2e7496862424",
+    "agent_489_boxes\\round4_verified_coverage.json": "36fd944e09599e4c8058974439a056e71e42abe4a74ca285999b1acc44498e0b",
+    "HYBRID_ERIKSSON_GLOBAL\\regional\\frontier.json": "de8b76b48a06eb9b8a6a889a6c7ec3e58a779f0955b5fda2161601a0fed4628d",
+    "HYBRID_ERIKSSON_GLOBAL\\margin\\closure489\\guards_replayed.json": "ed75f53ba0df4dbd748a83153db556ccfe7a352e330c61e7dd1d2cd8f10c77e4",
+    "HYBRID_ERIKSSON_GLOBAL\\ENTREGA_489\\BAND_FREEZE.json": "98ab08aa3cc0d52ff5aec96ad885221c82f75c3c6b975e7e2acf95e0486f2a2d"
+  }
+}

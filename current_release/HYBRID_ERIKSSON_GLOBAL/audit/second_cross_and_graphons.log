@@ -1,0 +1,33 @@
+=== AUDIT 1: EXACT ZERO-FLOAT VERIFICATION OF 31/1250 ===
+[N=8 Zero-Float Verifier] cert=erdos128_n8_31_1250.json
+  SHA-256: 00e13a131198549303dfdc0233cd411e1879c76329c58e7c49780cf5c6fb2659
+  Target bound: beta <= 31/1250 = 0.024800 (< 1/40 = 0.025000)
+  [BIPARTITE AUDIT] All Mantel-Bipartite rules independently proved 2-neighborhood-covered!
+  Active SOS blocks: 48 (1690 squares), rooted SOS squares: 185
+  Active rules: t3=[0, 1], t4=['2K2_crown', '2K2_r1', '2K2_r2', 'K2_2K1_w11m11', 'K2_2K1_w1001', 'P4_r1', 'P4_r2', 'P3K1_r1', 'P3K1_r2', 'I4_maj', 'K13_r1']
+  [1/4] Standard SOS blocks (t=0,2,4,6) exact accumulation complete!
+  [2/4] All 1-seed (K1) and 2-seed (K2, E2, Quartic) exact int accumulation complete!
+  [3/4] 3-seed t3_1 exact int accumulation complete!
+  [4/4] 4-seed (incl. 2K2 Crown Jewel 9x9 Vise SOS & orthogonal Vises) exact int accumulation complete!
+
+=== EXACT ZERO-FLOAT VERIFICATION RESULT (N=8, M=410 graphs, 15344 ms) ===
+  Strictly negative graphs: 410/410
+  max_H L(H) = -0.000281441058  (worst graph h=409)
+  Exact margin eps = -max_H L(H) ~ 0.000281441058
+  min_H L(H) = -3.118558841010
+  VERIFIED 100% ZERO-FLOAT: beta(G) <= 31/1250 = 0.024800 (< 1/40) FOR ALL TRIANGLE-FREE GRAPHS G!
+
+=== AUDIT 2: GRAPH ATLAS (N=7) & VF2 NON-ISOMORPHISM (N=8, 410 GRAPHS) ===
+  [PASS] N=7 matches Read & Wilson Graph Atlas 107/107!
+  [PASS] All 410 N=8 graphs triangle-free & VF2 pairwise non-isomorphic (794 same-deg-seq pairs checked)!
+
+=== AUDIT 3: EXTREMAL GRAPHON SOUNDNESS AT TRUE BETA (C5, PETERSEN, CLEBSCH) ===
+  [PASS] C5         (true beta=1/50): ALL 12 constraint families >= 0 in exact Fraction!
+  [PASS] Petersen   (true beta=1/50): ALL 12 constraint families >= 0 in exact Fraction!
+  [PASS] Clebsch    (true beta=1/64): ALL 12 constraint families >= 0 in exact Fraction!
+
+=== AUDIT 4: BIT-FOR-BIT EXACT Fraction UNLABELING IDENTITY AUDIT ===
+  C5 (5v)                         : L_N8 = -0.000475220187, L_direct = -0.000475220187, exact diff = 0
+  Asym_7v (|Aut|=1, all 7 t4 types): L_N8 = -0.000482427412, L_direct = -0.000482427412, exact diff = 0
+
+[ALL 4 INDEPENDENT AUDITS PASSED BIT-FOR-BIT WITH EXACT ZERO DIFFERENCE!]

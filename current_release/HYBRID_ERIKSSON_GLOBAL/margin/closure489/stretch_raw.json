@@ -1,0 +1,520 @@
+{
+  "48899/2000000": {
+    "B05": {
+      "counts": {
+        "original:minimo_comun": 61,
+        "one_cost_split": 29,
+        "shifted_pure_degree": 14,
+        "original:mitad_raiz_por_grado": 41,
+        "original:mitad_del_corte": 7,
+        "direct": 4,
+        "original:varianza": 27,
+        "bounded_repair": 4,
+        "original:momento_puro": 1,
+        "original:energia_del_lado": 1
+      },
+      "open": {},
+      "repairs": {
+        "198118": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "one_cost_split"
+          ]
+        ],
+        "198121": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "direct"
+          ]
+        ],
+        "198127": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "direct"
+          ]
+        ],
+        "198139": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "original:varianza"
+          ]
+        ]
+      },
+      "independence_cap": "919/2500"
+    },
+    "B07": {
+      "T": "48899/2000000",
+      "alpha_margin": "243/50000000",
+      "closed_compact_cells": 256,
+      "compact_minima": {
+        "q_guard_slack": "3757224882/61188516025",
+        "D_lower": "9547696247560175707/33124216531354889850",
+        "negative_price_slope_slack": "36892702143689846645892514510636001665924460096270248721629924311798458624/5781212413602890744252334534659450858948289683148116887252355466271664175",
+        "K_lower": "22544329933/2380737963058",
+        "linear_gap_in_normalized_J": "619901800512541048766901466077970101494/1021900314248545763751804255965508118874925",
+        "convex_gap_in_normalized_J": "29515709889103131194297932232182176993245507324346737/35179540558555069632609574822052035178909628525765926400",
+        "derived_i_floor_surplus_over_411_10000": "82375085771/90998784000000"
+      },
+      "cubic_join_gap_in_beta": "402131/198105000000",
+      "cubic_derivative_upper": "-20272281/117500000",
+      "exterior_gap_in_j": "35667281/29375000000",
+      "exterior_slope": "1304727/12500000"
+    }
+  },
+  "48898/2000000": {
+    "B05": {
+      "counts": {
+        "original:minimo_comun": 64,
+        "one_cost_split": 29,
+        "shifted_pure_degree": 14,
+        "original:mitad_raiz_por_grado": 40,
+        "original:mitad_del_corte": 5,
+        "direct": 4,
+        "original:varianza": 27,
+        "bounded_repair": 4,
+        "original:momento_puro": 1,
+        "original:energia_del_lado": 1
+      },
+      "open": {},
+      "repairs": {
+        "198118": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "one_cost_split"
+          ]
+        ],
+        "198121": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "direct"
+          ]
+        ],
+        "198127": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "direct"
+          ]
+        ],
+        "198139": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "original:varianza"
+          ]
+        ]
+      },
+      "independence_cap": "919/2500"
+    },
+    "B07": {
+      "T": "24449/1000000",
+      "alpha_margin": "109/25000000",
+      "closed_compact_cells": 256,
+      "compact_minima": {
+        "q_guard_slack": "498379534/8116829175",
+        "D_lower": "33411540286498374271/115934757859742114475",
+        "negative_price_slope_slack": "129081042456850769674786521121121072353510196884125353090575579164420584704/20230975771904925461904692814331208526586183919037418923422307042268846275",
+        "K_lower": "22271885033/2380737963058",
+        "linear_gap_in_normalized_J": "3897369469354136176549174407712600381004/7154196908756365069926375510803820788041275",
+        "convex_gap_in_normalized_J": "298843231605652862815561075680115857253297331550491/386855548392323947856171053514509556848690389816537600",
+        "derived_i_floor_surplus_over_411_10000": "82270228171/90998784000000"
+      },
+      "cubic_join_gap_in_beta": "606157/396210000000",
+      "cubic_derivative_upper": "-10136493/58750000",
+      "exterior_gap_in_j": "17817731/14687500000",
+      "exterior_slope": "652377/6250000"
+    }
+  },
+  "48897/2000000": {
+    "B05": {
+      "counts": {
+        "original:minimo_comun": 64,
+        "one_cost_split": 29,
+        "shifted_pure_degree": 14,
+        "original:mitad_raiz_por_grado": 39,
+        "original:mitad_del_corte": 5,
+        "direct": 5,
+        "original:varianza": 27,
+        "bounded_repair": 4,
+        "original:momento_puro": 1,
+        "original:energia_del_lado": 1
+      },
+      "open": {},
+      "repairs": {
+        "198118": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "one_cost_split"
+          ]
+        ],
+        "198121": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "direct"
+          ]
+        ],
+        "198127": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "direct"
+          ]
+        ],
+        "198139": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "original:varianza"
+          ]
+        ]
+      },
+      "independence_cap": "919/2500"
+    },
+    "B07": {
+      "T": "48897/2000000",
+      "alpha_margin": "193/50000000",
+      "closed_compact_cells": 256,
+      "compact_minima": {
+        "q_guard_slack": "48838465198/795447809975",
+        "D_lower": "494905832689424201/1717551968292475770",
+        "negative_price_slope_slack": "30343945814202225351974130456268294610773730035139267388977880810216704/4756662691640148928612866492029239046879095578378936799873338025299675",
+        "K_lower": "21999440133/2380737963058",
+        "linear_gap_in_normalized_J": "6094232973291373232404965808286262114/12619209202421357660652771128481630941725",
+        "convex_gap_in_normalized_J": "2149500932898882170787111865200419836949903825541879/3044409688172039779512282696581739866331656258591449600",
+        "derived_i_floor_surplus_over_411_10000": "9129485619/10110976000000"
+      },
+      "cubic_join_gap_in_beta": "102013/99052500000",
+      "cubic_derivative_upper": "-20273691/117500000",
+      "exterior_gap_in_j": "35603643/29375000000",
+      "exterior_slope": "1304781/12500000"
+    }
+  },
+  "48896/2000000": {
+    "B05": {
+      "counts": {
+        "original:minimo_comun": 64,
+        "one_cost_split": 30,
+        "shifted_pure_degree": 14,
+        "original:mitad_raiz_por_grado": 38,
+        "original:mitad_del_corte": 5,
+        "direct": 5,
+        "original:varianza": 27,
+        "bounded_repair": 4,
+        "original:momento_puro": 1,
+        "original:energia_del_lado": 1
+      },
+      "open": {},
+      "repairs": {
+        "198118": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "one_cost_split"
+          ]
+        ],
+        "198121": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "direct"
+          ]
+        ],
+        "198127": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "direct"
+          ]
+        ],
+        "198139": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "original:varianza"
+          ]
+        ]
+      },
+      "independence_cap": "919/2500"
+    },
+    "B07": {
+      "T": "382/15625",
+      "alpha_margin": "21/6250000",
+      "closed_compact_cells": 256,
+      "compact_minima": {
+        "q_guard_slack": "1526116752/24857698775",
+        "D_lower": "33400747126573892864/115934757859742114475",
+        "negative_price_slope_slack": "29640215730020000956818521764638225474988713374967604542477783096133376/4647160023091576556973285087402911205680267457508143051355797992395425",
+        "K_lower": "21726995233/2380737963058",
+        "linear_gap_in_normalized_J": "14699973092546734146559155863047680512/34907250374582704962213985116557798535975",
+        "convex_gap_in_normalized_J": "769996490179433900284768979813282854403210866710011/1203743342233951656081018711012191564063963588188684800",
+        "derived_i_floor_surplus_over_411_10000": "82060512971/90998784000000"
+      },
+      "cubic_join_gap_in_beta": "209947/396210000000",
+      "cubic_derivative_upper": "-5068599/29375000",
+      "exterior_gap_in_j": "2223239/1835937500",
+      "exterior_slope": "163101/1562500"
+    }
+  },
+  "48895/2000000": {
+    "B05": {
+      "counts": {
+        "original:minimo_comun": 65,
+        "one_cost_split": 30,
+        "shifted_pure_degree": 14,
+        "original:mitad_raiz_por_grado": 37,
+        "original:mitad_del_corte": 5,
+        "direct": 5,
+        "original:varianza": 27,
+        "bounded_repair": 4,
+        "original:momento_puro": 1,
+        "original:energia_del_lado": 1
+      },
+      "open": {},
+      "repairs": {
+        "198118": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "one_cost_split"
+          ]
+        ],
+        "198121": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "direct"
+          ]
+        ],
+        "198127": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "direct"
+          ]
+        ],
+        "198139": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "original:varianza"
+          ]
+        ]
+      },
+      "independence_cap": "919/2500"
+    },
+    "B07": {
+      "T": "9779/400000",
+      "alpha_margin": "143/50000000",
+      "closed_compact_cells": 256,
+      "compact_minima": {
+        "q_guard_slack": "9766601386/159088982325",
+        "D_lower": "66790701093223304321/231869515719484228950",
+        "negative_price_slope_slack": "3967717240101754222744589907212153097169753162597329054839390794806102784/622189930608903047168284881335403079611929046249059950078138331483781885",
+        "K_lower": "21454550333/2380737963058",
+        "linear_gap_in_normalized_J": "5651786010065555227176267024645813454/15729408869903295034983764105361786056685",
+        "convex_gap_in_normalized_J": "311169787836836569944919323444281022377280661558417/542719968294472432643346754048082663941452558706490880",
+        "derived_i_floor_surplus_over_411_10000": "81955655371/90998784000000"
+      },
+      "cubic_join_gap_in_beta": "5921/198105000000",
+      "cubic_derivative_upper": "-20275101/117500000",
+      "exterior_gap_in_j": "7108001/5875000000",
+      "exterior_slope": "260967/2500000"
+    }
+  },
+  "48894/2000000": {
+    "B05": {
+      "counts": {
+        "original:minimo_comun": 68,
+        "one_cost_split": 31,
+        "shifted_pure_degree": 13,
+        "original:mitad_raiz_por_grado": 36,
+        "original:mitad_del_corte": 3,
+        "direct": 5,
+        "original:varianza": 27,
+        "bounded_repair": 4,
+        "original:momento_puro": 1,
+        "original:energia_del_lado": 1
+      },
+      "open": {},
+      "repairs": {
+        "198118": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "one_cost_split"
+          ]
+        ],
+        "198121": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "direct"
+          ]
+        ],
+        "198127": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "direct"
+          ]
+        ],
+        "198139": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "original:varianza"
+          ]
+        ]
+      },
+      "independence_cap": "919/2500"
+    },
+    "B07": {
+      "error": "proof_at",
+      "line": 163
+    }
+  },
+  "48890/2000000": {
+    "B05": {
+      "counts": {
+        "original:minimo_comun": 72,
+        "one_cost_split": 32,
+        "shifted_pure_degree": 13,
+        "original:mitad_raiz_por_grado": 32,
+        "original:mitad_del_corte": 2,
+        "direct": 5,
+        "original:varianza": 27,
+        "bounded_repair": 4,
+        "original:momento_puro": 1,
+        "original:energia_del_lado": 1
+      },
+      "open": {},
+      "repairs": {
+        "198118": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "one_cost_split"
+          ]
+        ],
+        "198121": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "direct"
+          ]
+        ],
+        "198127": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "direct"
+          ]
+        ],
+        "198139": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "original:varianza"
+          ]
+        ]
+      },
+      "independence_cap": "919/2500"
+    },
+    "B07": {
+      "error": "proof_at",
+      "line": 163
+    }
+  }
+}

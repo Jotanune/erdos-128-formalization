@@ -1,0 +1,16 @@
+# Criterio conjunto sobre el mismo emparejamiento
+
+Sea $G$ finito, simple, libre de triángulos, con pesos no negativos de suma uno. Escribamos $P=\rho/2$ para la energía total, contando cada arista una vez. Muestreemos cuatro sitios iid y retengamos el suceso $F$ en que inducen exactamente las aristas ordenadas $03$ y $12$. Sea $Q=\Pr(F)$. Todas las esperanzas a continuación usan esa misma marca.
+
+Supongamos que en el soporte $D(v)\le M<1/2$, con $M>0$. Para una raíz válida $c_{03}$ es la energía entre las vecindades de los extremos de la primera arista. En el antivecindario común de esos dos extremos, $c_{ST}$ es la energía entre las vecindades residuales de los extremos de la segunda arista. Sean $s=(1/2-M)/(1-M)$, $K=s(1-s)/M^2$ y $u=s^2/(2K)$. Si $Q>0$, definamos $J=\mathbb E[c_{ST}\mid F]$, $C=\mathbb E[c_{03}\mid F]$ y $t=\min(J,u)$. Entonces
+
+$$
+\beta(G,w)\ \le\ \frac{P-C}{4}-K(2tJ-t^2).
+$$
+
+**Demostración.** En cada raíz, la mitad física centrada del antivecindario da $P-c_{03}-4\beta-4K(2k c_{ST}-k^2)\ge0$ para toda constante $0\le k\le u$. Se multiplica por la probabilidad de esa raíz y se suma. Al dividir por $Q>0$ se obtiene $\beta\le(P-C)/4-K(2kJ-k^2)$. El término descontado vale $K[J^2-(k-J)^2]$. Lo maximiza la proyección de $J$ sobre $[0,u]$. Para un SDP basta fijar un precio racional por fila y multiplicar la desigualdad por $Q$. Seis sitios bastan para cada una de esas filas. Elegir el precio a partir de una marginal tentativa sirve para descubrir una fila aplicable a todo el dominio en que se demostraron sus hipótesis. [Compra física y constantes](structural/RESULTS.md) · [Tablas de seis sitios](structural/moment6.json) · [Suma finita y elección del precio en Lean](regional/ResidualDichotomy.lean)
+
+**Aplicación a la dicotomía del proyecto.** En la Región 4 con su marca y $1243/5000\le\rho\le3197/10000$, C059 paga $\beta\le 1/50$ cuando $Q/\rho\le1/4000$ y C086 la paga cuando $Q/\rho\ge7752/100000$. Entre esos extremos, el criterio anterior excluye toda realización con $\beta\ge b$ si $C+4K(2tJ-t^2)>P-4b$ y se dispone de la hipótesis de grado. Si $Q=0$ y $\rho>0$ se aplica el primer extremo de C059 con sus hipótesis. Si $\rho=0$, la energía de cualquier mitad es cero. El uso del cociente en las otras dos ramas requiere $Q>0$. Esta formulación permite incorporar la segunda arista al presupuesto de compra del antivecindario sin identificar marginales procedentes de raíces distintas. Queda abierta la cobertura uniforme del intervalo intermedio. [C059](../nexus_region4/cycle_059/proof.md) · [Identidades de C060](../nexus_region4/cycle_060/proof.md) · [Umbrales y dispersión de C086](../nexus_region4/cycle_086/proof.md)
+
+**Prueba adversaria.** En la distribución decimal publicada por Eriksson, tratada como vector racional normalizado, el mejor precio de esta familia para $M=2/5$ conserva una holgura positiva de aproximadamente $4,96367\cdot10^{-5}$ a $489/20000$. La familia no separa ese vector mediante un precio escalar incoloro. Conservar los colores de las cuatro raíces genera las 16 familias correspondientes. [Resultados y normalización](structural/moment6.json) · [Comprobación independiente de las columnas](structural/six_receipt.json)
+

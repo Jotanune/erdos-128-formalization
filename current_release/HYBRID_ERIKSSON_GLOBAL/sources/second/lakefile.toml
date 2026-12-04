@@ -1,0 +1,7 @@
+name = "erdos128_matching_intersection"
+version = "1.0.0"
+defaultTargets = ["Erdos128Matching"]
+
+[[lean_lib]]
+name = "Erdos128Matching"
+globs = ["Erdos128Matching"]

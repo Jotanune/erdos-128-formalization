@@ -1,0 +1,238 @@
+{
+  "result": "PASS",
+  "scope": "source hashes, existing compiled objects and archived literal axiom logs; not a new full elaboration",
+  "modules": [
+    {
+      "module": "CaseWorld477D20000B0All",
+      "source_sha256": "57bafca999f1b9f01a4837635e736d13a2df4b80218659c53cb57575164102cd",
+      "archived_olean_sha256": "6d2d72dc5f841527b9c9de75c899a66870be8c05c2e6c0adf7b295aed6a794a7",
+      "log_sha256": "153c8b7e58571116294f868f56ee9d050a2026af920e5381efdf8da3fe0145b6",
+      "axiom_output": "'CaseWorld477D20000B0All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B1All",
+      "source_sha256": "679e6660c4e1d1055a22bbb981f4c8a114f5bcf320549e57e43b81c08ea8ccc8",
+      "archived_olean_sha256": "03331f22cbd6d90b0ca5cd298b5837b3fdc608039930e528d2b1f97a3519eac8",
+      "log_sha256": "6d48898ca3cd50c3ec061a43509526a60d5c66bff6748576272044ccfbd0b358",
+      "axiom_output": "'CaseWorld477D20000B1All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B2All",
+      "source_sha256": "c6dddb3103b153a0ed1725a684c6f57ef8bae15107b41f27a965e7b87258e81b",
+      "archived_olean_sha256": "5b26fdbb3c0774fa16f7177c4f008d754e749a94515dfdfebad2f269f90a42c0",
+      "log_sha256": "f1d9f4d6d838419126b9e80cd25c32b2f66ce87ec552769e98e50de857055a67",
+      "axiom_output": "'CaseWorld477D20000B2All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B3All",
+      "source_sha256": "8c4d1c19179b6b7ba9a9279aabe960d83d36a48b23cb1487049256fdc51e425e",
+      "archived_olean_sha256": "f4a7a75a3eaa89adcf1786a62d0094358818f8f96b051a11cfb89cd9d3a7d792",
+      "log_sha256": "2c5cd96e69b7ab2ed3c84bdfbff2feec0aef9240ab7970032cf51153a37c956f",
+      "axiom_output": "'CaseWorld477D20000B3All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B4All",
+      "source_sha256": "3d14e207a34b55a79e7b7d7689e8c9c50747478b6bc7eae6cea2db43decc6bdb",
+      "archived_olean_sha256": "3b86fddea932c9e9d9d3d87d9590ab181f93c133bfac1d2132a64b2fda8ed819",
+      "log_sha256": "bc4a797c38d13ac580b946c878bba97619056034cacf80cc7fbcffd55ec80f9a",
+      "axiom_output": "'CaseWorld477D20000B4All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B5All",
+      "source_sha256": "adcaeb3d0a58b81141f10be68803113848565ce568146e38c7e5c5186c3e74df",
+      "archived_olean_sha256": "20c2be4e4aeb069fcd8c2e9b0123b2e2324f24d38f4218c6d8ca3b488a299d9a",
+      "log_sha256": "88d17be6ab67a38a263fb3bb0e5bda3074309f4249fe138762507b0132f7813f",
+      "axiom_output": "'CaseWorld477D20000B5All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B6Hi",
+      "source_sha256": "5c2297f074a41f3cf3ac1d88a9e8614fde9e3740ead910319358a3a7b35e240f",
+      "archived_olean_sha256": "62c58b351990e71fb23c742c26d3ca185c5a9cdb96bd6681e4a9a1f178b36575",
+      "log_sha256": "b6ad585260eb2bb2abbe3c9b32103d46adb9d3e4b0d31c4c1632e7f65fd74deb",
+      "axiom_output": "'CaseWorld477D20000B6Hi.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B6Lo",
+      "source_sha256": "e4ff6f9165c2f7cedcefc4f4dcffb6a506abefecda07a4468fbfb01ffdb5069d",
+      "archived_olean_sha256": "aa07bc78587c1c0ac1e00872f0b527e0f29ba1f504ab5318fd9fce73c5e453dc",
+      "log_sha256": "92dfd7878dae505be4dd3e37daab79ce343941993d383f74bdd36ed947d1438e",
+      "axiom_output": "'CaseWorld477D20000B6Lo.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B7All",
+      "source_sha256": "8681c70fc95ba00e4c9bf0586729839cb7371aeb555ea181b7080166d1639964",
+      "archived_olean_sha256": "2805481bb5b85f72f632c0ded0f995dd142dcfae877ae6c5cd43333bcd1e4692",
+      "log_sha256": "cf9bdf06a1bdb2c09cf3ffebfc7042e19e49e2eec26f93a6c4055b7f10cbd186",
+      "axiom_output": "'CaseWorld477D20000B7All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B8All",
+      "source_sha256": "90e4da659b4139f5f81ce92a417322e549f01778f3b756fd86f765df7b8e88c1",
+      "archived_olean_sha256": "902d69d3b889836956e069219a0b3a953ea770efb41c5700589931dac5acd5d3",
+      "log_sha256": "d9e49cd481fad0fc85c8d932ee5d94ddb737ac87f6c650d08c6106fb4826b53c",
+      "axiom_output": "'CaseWorld477D20000B8All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B9All",
+      "source_sha256": "f7b2e36f42b9901d5d7fca68228fc012bc2445cb749e82535fd78c2b09b26543",
+      "archived_olean_sha256": "baac224316394f3be57ea8b56b5cbd73c644fa8b154762425a1aa793cbc856e4",
+      "log_sha256": "ca50a14fa3bdcfa0a8b958afb7153442c2436248a490cfea8489ff9c58e0e70f",
+      "axiom_output": "'CaseWorld477D20000B9All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B10All",
+      "source_sha256": "a83f86176b67cc9c7bcf64f483dc2ea392782ea722829e3086a52557cb2a0425",
+      "archived_olean_sha256": "f44d2eb416520b576e16f98fda31c71a75df206536eea8bec67c6d98faa4597b",
+      "log_sha256": "3f08f09aab606967a786482fa2e940a8b9030758454013c23b636bf750c372bb",
+      "axiom_output": "'CaseWorld477D20000B10All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B11All",
+      "source_sha256": "d85985aaafdc98b48f28167d2da0f69605ba660729a916de872e83f6a98539c0",
+      "archived_olean_sha256": "e04b86623bcc6b212e454967b8b2f86b9106d255e0a746e9ad6241bc30d5f512",
+      "log_sha256": "78f6dbcbb5a31c76c76dd94703a5d0dbac2217483603e5fdceac8b2c49df1bff",
+      "axiom_output": "'CaseWorld477D20000B11All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B12All",
+      "source_sha256": "90b0d083db34980cc506439a14e460e122dffd227fea835afb3c5fe5580aceaf",
+      "archived_olean_sha256": "ec371b54101472cef92f1cf183c6595306f7f0d1b539d947556aab78467e1c67",
+      "log_sha256": "dc8e84d0b38e45888f2fa20353cee448c41f573102ffb2dcb5eb7eecc9276272",
+      "axiom_output": "'CaseWorld477D20000B12All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B13All",
+      "source_sha256": "0e577bedb65173edf35fe4880e5339767074d8edcb6d55a92d662e58cf2fb696",
+      "archived_olean_sha256": "704491e962a34907d14f1de1533b8e85d3cc29dec8298271fd46105b549e2212",
+      "log_sha256": "09062e44657ff36ab1b4a4b2d2dd8c9f6792dfd1e02ae86f5b689ebdc8df7bac",
+      "axiom_output": "'CaseWorld477D20000B13All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B14All",
+      "source_sha256": "3841bf2f986ae42f7d1bc7f55c66ac9b7a93d3bcfcebcbc842f6416e0490f07a",
+      "archived_olean_sha256": "7b80de707a52ab22699e8aee6636f6e77b8a98e1c3219360e9972b799369f05a",
+      "log_sha256": "0f9a57d893d02851e7104280dc0640410956592b7371f1e5099734af848d09a2",
+      "axiom_output": "'CaseWorld477D20000B14All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B15All",
+      "source_sha256": "58fa5fa33498398987c47012b603a36f94f5245f8072ea0c69cf2e7c162af13a",
+      "archived_olean_sha256": "011271343bde7c8c4b0e958a7c77b098cae9b4ee26c479c625d604c0bbf2affe",
+      "log_sha256": "1595fd15d94141992ad324fd99150d820cc123552031f2a34602ec0b4c543881",
+      "axiom_output": "'CaseWorld477D20000B15All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B16All",
+      "source_sha256": "b20218c8fdb1ce9e2be66c3d8dd25085232ba08cf107ba75fb6c10dc1536370f",
+      "archived_olean_sha256": "affabce06f748f4d97974e7a397290c92291a450fbd39d1423be89ad80f2df88",
+      "log_sha256": "4e61ccde5b1aa10814a937c39bc5ca425a9ea1bd4760ef941a01d7ec146ff726",
+      "axiom_output": "'CaseWorld477D20000B16All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B17All",
+      "source_sha256": "fee91ec5500a58e5eaddc6d0bc9c1a7df32c5ba58c9b20050669a6eb3ae3db38",
+      "archived_olean_sha256": "494763a79632b8ca19614933e7ba6868c101db15fd1855a2b600ea2ee13c7706",
+      "log_sha256": "f016a847fe09d96016d80c11bdb5bf5e937e296c118cbeba06b4e4c08d102c1d",
+      "axiom_output": "'CaseWorld477D20000B17All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B18All",
+      "source_sha256": "1e6f8b6b400c83933cf16d525cea29ff536f02886b132247a1316805ab172d68",
+      "archived_olean_sha256": "ca16f5017eb336fb5eac63d164eea1584ff68730b1cfa38d9d8f03f6e0785fdd",
+      "log_sha256": "151986e3c97b3b88cda1da391f34c790daf32d0a5f92f4d33721cdb0df50aaf6",
+      "axiom_output": "'CaseWorld477D20000B18All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B19All",
+      "source_sha256": "5eb0570105d53bfa06e885be3e01af4fd93b71848256ecb47954f646f8ed0edd",
+      "archived_olean_sha256": "420de32a67f68f3ac39c6b59f5e8bbe5b201ee9e343eb20de3eef35eaf29c744",
+      "log_sha256": "7afb37c25004a0a27c46dda7bd44d28082b7fd645d24adcceba9917dd350171d",
+      "axiom_output": "'CaseWorld477D20000B19All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B20All",
+      "source_sha256": "e25dda8b63ac3a796754f55fa4f58eb397c8eb44e7f971a866934ff19df82723",
+      "archived_olean_sha256": "f5fd2ff41bfa2c1678f3027c97cc0179548819794abc944d1fd9f26af0d3f60c",
+      "log_sha256": "40eea21395585ce4132a705ee28d0612f21cd69de2e1ae55ed66fa58e1ec7767",
+      "axiom_output": "'CaseWorld477D20000B20All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B21All",
+      "source_sha256": "df04596828a440e3baffad551f2a63cf320a0875ae7c8f2ba9a92a43b8cd7ea3",
+      "archived_olean_sha256": "3db0b32ca971f08c858ae24e79fd0bc5b9a2ed6d9c46bdb62b4919d99430e0fd",
+      "log_sha256": "e83b0d5f6ae8190d3896648c3c12b18b1b2af119c71e7036bccc3387c3ee3a2c",
+      "axiom_output": "'CaseWorld477D20000B21All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B22All",
+      "source_sha256": "20c4c382e3c8a6f9a090222a3e184b82fd29b59a492c5fbd830bf802e87d0f7c",
+      "archived_olean_sha256": "247ba96ab2cd284dc3b60830f8ee442f3f5cb4ce5540a3dd25d9d1e19bb02edf",
+      "log_sha256": "cabca13280dffc1b289e3403e42986ee2b3afd4eeaa180966e42dff2b9691f06",
+      "axiom_output": "'CaseWorld477D20000B22All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B23All",
+      "source_sha256": "065a1e2f6a1407e744f0d4fb5c5254b3f46bd86086c447ef3e068ff0f9236f58",
+      "archived_olean_sha256": "42253d217b6aeffc5573921e03c8e7f9e7873bd9512c5dfdb41dc67f896a9cf7",
+      "log_sha256": "a9c27c9d3db81e1bb0d129a0b0c5b8c4b1520150febe20fbc92c2d5ea5e773a1",
+      "axiom_output": "'CaseWorld477D20000B23All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B24All",
+      "source_sha256": "2d6bc3dfebcfbd966ffbeffd6ade86362f93ffeec99e21fb21372337ecee873a",
+      "archived_olean_sha256": "ef4a57b8f85ff6f32d5111a990feae77f4bf95ce2b333175022351821c788546",
+      "log_sha256": "345a27fb9842ec6ed3d1f8776f2646b3f4094e8edc46c4a10f0d4bebc117fd6c",
+      "axiom_output": "'CaseWorld477D20000B24All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B25All",
+      "source_sha256": "b6a971fc01917d408c4e81498d7f7128284daa3f07ec4db50645948aa3fe1299",
+      "archived_olean_sha256": "5e407ac84f8d90cbca21e98484fa319ee41a6a5812761dc6c4b53889678f9e01",
+      "log_sha256": "f48eb014c8bf9c7e75f9c9e8e926bcc2b40b4b9ef4c8a208b399cba80a17fda4",
+      "axiom_output": "'CaseWorld477D20000B25All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B26All",
+      "source_sha256": "b3450ea741a2d54e4a15af6d0d7ac7a28695600d71cf8dbcddf11a2c34f39da2",
+      "archived_olean_sha256": "a62a259748c2f65a7a1499da112d3d6e5e9c25eea44456c71847b0ac0c96e79a",
+      "log_sha256": "3f85bb154a86eb349d815f61210930a082811dc03c86e5618c9aad02befa5316",
+      "axiom_output": "'CaseWorld477D20000B26All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B27All",
+      "source_sha256": "ec1e19cb5cca0724af76418942654f031b09d9b63a69a814ea5ee9d34ecbb9cb",
+      "archived_olean_sha256": "db4d963968bc708c91fe6e63eabf406177f58c85ae5a5809cbc9e3902ab3a872",
+      "log_sha256": "9dc428604eb7bada0ffff72f3547d8b7e9ac974a556958778c1617362f43763d",
+      "axiom_output": "'CaseWorld477D20000B27All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B28All",
+      "source_sha256": "afd782b80c6332f3ff12b0aa179cff7331ef2d54b0e0bdba1c0d74c1d914b703",
+      "archived_olean_sha256": "a1181c39b2b1ea1fe377aabfbc0ab4b1250a0e4be1d817b9d592a7fb3521b702",
+      "log_sha256": "cc40b72100034571ea18433a7a071532325e78f0684e41369ea93320c28be7f8",
+      "axiom_output": "'CaseWorld477D20000B28All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B29All",
+      "source_sha256": "594190a7a8bb1bc58140076b1c89e32c1289ae6cdaa22da740ed68e83c5c5f22",
+      "archived_olean_sha256": "ce08998d15a1242211278ff8684dbf58e1dca39933c35b0be12e7de02fd1f220",
+      "log_sha256": "9822f45898f01fde6f2ba5c011eef4c3251633baf8c23c29fff3425f8a4377d8",
+      "axiom_output": "'CaseWorld477D20000B29All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B30All",
+      "source_sha256": "a4824aeb49764f9467ab208cc689ec2e86d1fe07d87c6d6bcd1f62e8d3849ede",
+      "archived_olean_sha256": "e53193b7d7d6953f55118d16af039a5ff59aa6d3a60e133d1a892e1675ef2bac",
+      "log_sha256": "b519e50551dbeb76478cbba1fef3165e11b72b46cfd2dad4c2980e4c059f1afa",
+      "axiom_output": "'CaseWorld477D20000B30All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "module": "CaseWorld477D20000B31All",
+      "source_sha256": "2fa4c8e16e797e0ed5fd7e2e692302cb1e635677d3bda902b025807465467c3b",
+      "archived_olean_sha256": "a2893a1a0256c8c653050771b5db49abe28d4a4f51bc8fce9140be5a7731d783",
+      "log_sha256": "e093b61d3ddf1a19cdea8e91cc8da1aaede47cc560799df82ce0ca464a422ced",
+      "axiom_output": "'CaseWorld477D20000B31All.strict_on_every_type' depends on axioms: [propext, Quot.sound]\n"
+    }
+  ],
+  "full_graph_to_certificate_lean": false
+}

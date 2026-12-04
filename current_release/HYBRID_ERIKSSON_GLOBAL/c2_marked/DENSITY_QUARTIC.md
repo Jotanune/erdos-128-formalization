@@ -1,0 +1,6 @@
+# Cuatro aristas independientes y momentos de la densidad
+
+Sobre la banda física l≤ρ≤h ponemos z=(ρ−l)/(h−l). Para cualquier polinomio cuadrático q y cualquier polinomio afín r, q(z)² y z(1−z)r(z)² son no negativos sobre el grafo. Cada potencia ρᵏ, k≤4, es la esperanza del producto de las adyacencias en k pares disjuntos de posiciones iid. El valor condicionado al tipo de ocho posiciones se calcula contando matchings de tamaño k en ese tipo.
+
+En el primer ensayo de productos de compras, seis de los siete candidatos orientales negativos, y los seis occidentales, sólo involucraban factores de densidad. Entre ellos había incluso una cuarta potencia centrada negativa en una distribución formal. El contrato contrasta esas leyes con dos matrices de momentos, de tamaños tres y dos. Se centra y escala antes de proponer direcciones y se comprueba cada signo en racionales sobre los 410 tipos. Se reensayan a 119/5000 las dos primeras bandas que conserven ese defecto. Si los signos no sobreviven a la racionalización, o si no se reduce ningún intervalo, se archiva el efecto exacto en las marginales ensayadas. La no negatividad de la primera familia ya se deduce de los cuadrados ordinarios completos. Su separación explícita permite comprobar direcciones mal condicionadas en las bases numéricas grandes.
+

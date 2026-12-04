@@ -1,0 +1,52 @@
+{
+  "T": "19/800",
+  "rho": [
+    "7/25",
+    "151/500"
+  ],
+  "cut": [
+    "793/20000",
+    "199/5000"
+  ],
+  "first": {
+    "sigma": {
+      "preliminary": 1025,
+      "CUT-ALL": 1345,
+      "pure": 777,
+      "variance": 405
+    },
+    "counts": {
+      "empty": 192,
+      "proved": 56
+    },
+    "margin": "1991971188136535575249630740944505204587923795689112207297358698327352693947787072243525302103516109525527/280877301787390360047552269224212898945074406733168269261217464320000000000000000000000000000000000000000000000"
+  },
+  "second": {
+    "T": "19/800",
+    "cut_cap": "199/5000",
+    "rho_ceiling": "151/500",
+    "sigma_pure_and_tilted": {
+      "pure": 1551,
+      "affine": 22,
+      "CUT-ALL": 1802,
+      "variance": 304
+    },
+    "empty": 243,
+    "verified": 73,
+    "depth": 11,
+    "minimum": "34445938633276256241455854671724668762879866961523391702465662338917588149725610033/2059248057544576791575663284467196008619292937579859526906420976227216402971361280000000"
+  },
+  "sha256": {
+    "gate_v3.py": "b7a011c18b5640b4a0e16d69b7492d34b31fe86d50dd16e1e70dc8f1cd4be684",
+    "check_v8.py": "b4b176a4d9aaafc6ddf71880b0402c9254ac664c1b6f4a7f38aa7eaa98d1ca1a",
+    "gate_v7.py": "9495c0d9b81d7fc497644909d201b3684a4d2f3fe550fd6cc5b98e3087b925e0",
+    "joint_check.py": "954e7e39c48eaa873969667c3b5ca9b379a20178d5948a19d6c2152f537c9c55",
+    "joint_rows.py": "3e68498a4aa4be7720ce4904e1c936c55bb7f7ac905e6c148e0a426502a85515",
+    "sign_budget_v8.py": "8b8419dde93430a5a77432c3f92d4424ae0c39d2b32ff3c60c45de2fba467a32",
+    "sign_verify_v8.py": "d61a83cf9e2ee60bedbedc39653e8769f8159fb7266c58709ccef2cb1ee3ce4b",
+    "check_v3.py": "48014f99de825880f9dba4b592a54ff2938ef095941ae6dbf19861e1f5dc0a89",
+    "verify_v8.py": "61acb35b0d37fc2fcfe12dfa2292a0720ae3ce1dd5983f78ddca1f13cefa5383",
+    "independent.py": "9f002101e276a17a313a1121aba51ce2df67e8dffd00d7c81121b324b184d445",
+    "certify.py": "1ed58864f2e739a5d5d6eb993386a54e21016dfefe25e108f6cd28a0abd5994e"
+  }
+}

@@ -1,0 +1,68 @@
+"""Exact cell test for the negative-sigma alternative using planted cut coverage."""
+import os
+for v in ("OMP_NUM_THREADS","OPENBLAS_NUM_THREADS","MKL_NUM_THREADS"):os.environ[v]="1"
+import sys
+from fractions import Fraction as Q
+import gate_v3
+from certify import upper_root
+one=Q(1);H=Q(1,2)
+def sign_region(T,I,lo,hi,il,a,b,ml,mh):
+    y,z=1-b,1-a;kl,kh=H-b,H-a;K=4*T
+    if mh<ml:return "empty"
+    N=lambda u:-(3+4*K)*u*u+(1+3*K)*u-K
+    assert 1+3*K-2*(3+4*K)*mh>0
+    if N(mh)<0:return "pure"
+    jl=ml*y*y;jh=mh*z*z
+    if a*jl>=T*z:return "positive"
+    if jl>I:return "empty"
+    q0,qt=kl/z,kh/y;p0=1-qt
+    if qt>=1:return
+    qmax=I+(hi/2-I)*qt-T
+    if jl*(1-qt*qt)>qmax:return "empty"
+    el=(a*jl-T*z)/(y*y*kl);eu=min(0,(b*jh-T*y)/(z*z*kh)) if b*jh<T*y else Q(0)
+    rl,rh=2*ml,2*mh
+    c=(T-I+jl)/(a*kh);L=min(one,(hi/2-il)/(a*(1-a)))
+    L0=max(Q(0),(lo/2-I)/(b*(1-b)))
+    if L<L0:return "empty"
+    if c<=0:return
+    best=None
+    for theta in [Q(0),Q(1,100),Q(2,100),Q(3,100),Q(1,20),Q(1,12),Q(1,8)]:
+        for index in (10,25,40,55,70,80,90):
+            gamma=Q(index,100);res=1-gamma;A=K+res
+            C=K-mh+res*(rl+theta)**2;B=rl+el-2*K-2*res*(rh+theta)
+            minim=max(Q(0),min(qt,-B/(2*A)))
+            if A*minim*minim+B*minim+C>=0:
+                v=(rl*eu+res*theta*theta)/gamma
+                if best is None or v<best:best=v
+    if best is None:return
+    if best<0:return "variance"
+    rq=rl-qt
+    eta=(upper_root(rq*rq+best)-rq)/2
+    m=upper_root(best/(rl*rl+best));L=min(L,(1+m)/2)
+    if L<L0:return "means"
+    intr=mh-p0*K*(1-qt)
+    pen=max(Q(0),L-c+max(y/b*intr,z/a*intr))
+    dd=max(rl*(1-2*c),rh*(1-2*c))+2*eta*pen/p0
+    if dd<0:return "deficit"
+    gap_from_half=max(Q(0),L0-H,H-L)
+    vw=Q(1,4)-gap_from_half**2-y/b*rl/2
+    if vw<0:return "covariance"
+    cov=2*upper_root(vw*best)
+    if L<H and rl*(1-2*L)-dd>cov:return "CUT-ALL"
+    if L0>H and rl*(2*L0-1)>cov:return "CUT-ALL"
+    return None
+
+def sign_first(T,I,lo,hi,il):
+    n,w,bad=gate_v3.init_floor(T,I,hi,n=18000)
+    counts={"preliminary":n-len(bad)}
+    for sa,sb,sm in bad:
+        a,b,m=Q(sa),Q(sb),Q(sm);todo=[(4*T,m,0)]
+        while todo:
+            l,u,n=todo.pop();key=sign_region(T,I,lo,hi,il,a,b,l,u)
+            if key:counts[key]=counts.get(key,0)+1;continue
+            if n==14:raise ValueError(("negative sigma unresolved",a,b,l,u))
+            mid=(l+u)/2;todo.extend([(l,mid,n+1),(mid,u,n+1)])
+    return counts
+if __name__=="__main__":
+    print(sign_first(*(Q(z) for z in sys.argv[1:])))
+

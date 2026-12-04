@@ -1,0 +1,76 @@
+{
+  "checked_labelled": 104960,
+  "checked_missing_pairs": 2938880,
+  "classes": 49849,
+  "law_scores": {
+    "leaf7_0": {
+      "support": "-327755621/3500000000",
+      "optimized": "-193888822036661/875000000000000",
+      "TV_lower_fixed_eight": "327755621/3500000000"
+    },
+    "43": {
+      "support": "-8567318993/35000000000",
+      "optimized": "-5359386191955437/28000000000000000",
+      "TV_lower_fixed_eight": "8567318993/35000000000"
+    },
+    "leaf82_0": {
+      "support": "-77581518121/280000000000",
+      "optimized": "-337748492954841/2000000000000000",
+      "TV_lower_fixed_eight": "77581518121/280000000000"
+    },
+    "pilot1": {
+      "support": "-4608122919/40000000000",
+      "optimized": "-15725707032943/700000000000000",
+      "TV_lower_fixed_eight": "4608122919/40000000000"
+    }
+  },
+  "physical": {
+    "C5": {
+      "weights": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "ordered_assignments": 390625,
+      "independent_identities": 6186,
+      "max_residual": 0
+    },
+    "C7": {
+      "weights": [
+        5,
+        3,
+        2,
+        3,
+        2,
+        1,
+        1
+      ],
+      "ordered_assignments": 5764801,
+      "independent_identities": 6186,
+      "max_residual": 0
+    },
+    "empty": {
+      "weights": [
+        1,
+        0,
+        2,
+        1
+      ],
+      "ordered_assignments": 65536,
+      "independent_identities": 6186,
+      "max_residual": 0
+    },
+    "K2": {
+      "weights": [
+        6,
+        1
+      ],
+      "ordered_assignments": 256,
+      "independent_identities": 6186,
+      "max_residual": 0
+    }
+  },
+  "sha256_table": "a433eb5def4a9a295de0dd8d0d6b69a9e519e70035d82b33be7ca425344071d9"
+}

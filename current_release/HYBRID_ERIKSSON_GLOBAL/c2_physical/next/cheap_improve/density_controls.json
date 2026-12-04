@@ -1,0 +1,447 @@
+[
+  {
+    "graph": "C5",
+    "weights": "uniform",
+    "X": [
+      0,
+      2
+    ],
+    "r": "2/9",
+    "coverage_variance_slack": "0",
+    "total_bias": "1/3",
+    "h": "0"
+  },
+  {
+    "graph": "C5",
+    "weights": "uniform",
+    "X": [
+      0,
+      3
+    ],
+    "r": "2/9",
+    "coverage_variance_slack": "0",
+    "total_bias": "1/3",
+    "h": "0"
+  },
+  {
+    "graph": "C5",
+    "weights": "uniform",
+    "X": [
+      1,
+      3
+    ],
+    "r": "2/9",
+    "coverage_variance_slack": "0",
+    "total_bias": "1/3",
+    "h": "0"
+  },
+  {
+    "graph": "C7",
+    "weights": "uniform",
+    "X": [
+      0,
+      2,
+      4
+    ],
+    "r": "1/8",
+    "coverage_variance_slack": "1/9",
+    "total_bias": "0",
+    "h": "1/9"
+  },
+  {
+    "graph": "C7",
+    "weights": "uniform",
+    "X": [
+      0,
+      2,
+      5
+    ],
+    "r": "1/8",
+    "coverage_variance_slack": "1/9",
+    "total_bias": "0",
+    "h": "1/9"
+  },
+  {
+    "graph": "C7",
+    "weights": "uniform",
+    "X": [
+      0,
+      3,
+      5
+    ],
+    "r": "1/8",
+    "coverage_variance_slack": "1/9",
+    "total_bias": "0",
+    "h": "1/9"
+  },
+  {
+    "graph": "Wagner",
+    "weights": "uniform",
+    "X": [
+      0,
+      2,
+      3,
+      5
+    ],
+    "r": "1/8",
+    "coverage_variance_slack": "5/32",
+    "total_bias": "1/4",
+    "h": "0"
+  },
+  {
+    "graph": "Wagner",
+    "weights": "uniform",
+    "X": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "r": "1/8",
+    "coverage_variance_slack": "5/32",
+    "total_bias": "1/4",
+    "h": "0"
+  },
+  {
+    "graph": "Wagner",
+    "weights": "uniform",
+    "X": [
+      1,
+      3,
+      4,
+      6
+    ],
+    "r": "1/8",
+    "coverage_variance_slack": "5/32",
+    "total_bias": "1/4",
+    "h": "0"
+  },
+  {
+    "graph": "Wagner",
+    "weights": "skew",
+    "X": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "r": "3/32",
+    "coverage_variance_slack": "63/676",
+    "total_bias": "209/676",
+    "h": "25/169"
+  },
+  {
+    "graph": "Wagner",
+    "weights": "zeros",
+    "X": [
+      0,
+      1,
+      6
+    ],
+    "r": "4/121",
+    "coverage_variance_slack": "2/11",
+    "total_bias": "3/22",
+    "h": "1/4"
+  },
+  {
+    "graph": "Wagner",
+    "weights": "zeros",
+    "X": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "r": "4/121",
+    "coverage_variance_slack": "2/11",
+    "total_bias": "3/22",
+    "h": "1/4"
+  },
+  {
+    "graph": "Wagner",
+    "weights": "zeros",
+    "X": [
+      1,
+      4,
+      6
+    ],
+    "r": "1/9",
+    "coverage_variance_slack": "10/147",
+    "total_bias": "20/49",
+    "h": "1/49"
+  },
+  {
+    "graph": "Petersen",
+    "weights": "uniform",
+    "X": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "r": "1/6",
+    "coverage_variance_slack": "1/8",
+    "total_bias": "0",
+    "h": "0"
+  },
+  {
+    "graph": "Petersen",
+    "weights": "uniform",
+    "X": [
+      0,
+      4,
+      5,
+      6
+    ],
+    "r": "1/6",
+    "coverage_variance_slack": "1/8",
+    "total_bias": "0",
+    "h": "0"
+  },
+  {
+    "graph": "Petersen",
+    "weights": "uniform",
+    "X": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      7
+    ],
+    "r": "1/6",
+    "coverage_variance_slack": "1/8",
+    "total_bias": "0",
+    "h": "0"
+  },
+  {
+    "graph": "Petersen",
+    "weights": "skew",
+    "X": [
+      0,
+      1,
+      4,
+      6,
+      8
+    ],
+    "r": "9/200",
+    "coverage_variance_slack": "753/4000",
+    "total_bias": "18/125",
+    "h": "3/25"
+  },
+  {
+    "graph": "Petersen",
+    "weights": "zeros",
+    "X": [
+      0,
+      4,
+      5,
+      6
+    ],
+    "r": "1/24",
+    "coverage_variance_slack": "5/24",
+    "total_bias": "1/16",
+    "h": "1/16"
+  },
+  {
+    "graph": "Petersen",
+    "weights": "zeros",
+    "X": [
+      0,
+      3,
+      4,
+      5,
+      6
+    ],
+    "r": "1/24",
+    "coverage_variance_slack": "5/24",
+    "total_bias": "1/16",
+    "h": "1/16"
+  },
+  {
+    "graph": "Clebsch",
+    "weights": "uniform",
+    "X": [
+      0,
+      1,
+      6,
+      7,
+      10,
+      11,
+      12,
+      13
+    ],
+    "r": "1/8",
+    "coverage_variance_slack": "3/16",
+    "total_bias": "0",
+    "h": "0"
+  },
+  {
+    "graph": "Clebsch",
+    "weights": "uniform",
+    "X": [
+      0,
+      2,
+      5,
+      7,
+      9,
+      11,
+      12,
+      14
+    ],
+    "r": "1/8",
+    "coverage_variance_slack": "3/16",
+    "total_bias": "0",
+    "h": "0"
+  },
+  {
+    "graph": "Clebsch",
+    "weights": "uniform",
+    "X": [
+      0,
+      3,
+      4,
+      7,
+      9,
+      10,
+      13,
+      14
+    ],
+    "r": "1/8",
+    "coverage_variance_slack": "3/16",
+    "total_bias": "0",
+    "h": "0"
+  },
+  {
+    "graph": "Clebsch",
+    "weights": "skew",
+    "X": [
+      0,
+      1,
+      5,
+      6,
+      8,
+      11,
+      12,
+      13
+    ],
+    "r": "7/64",
+    "coverage_variance_slack": "1975/13456",
+    "total_bias": "20425/376768",
+    "h": "37/841"
+  },
+  {
+    "graph": "Clebsch",
+    "weights": "zeros",
+    "X": [
+      1,
+      2,
+      4,
+      7,
+      11,
+      14
+    ],
+    "r": "11/128",
+    "coverage_variance_slack": "43/256",
+    "total_bias": "-29/176",
+    "h": "3/176"
+  },
+  {
+    "graph": "Clebsch",
+    "weights": "zeros",
+    "X": [
+      1,
+      2,
+      3,
+      4,
+      7,
+      11,
+      14
+    ],
+    "r": "11/128",
+    "coverage_variance_slack": "43/256",
+    "total_bias": "-29/176",
+    "h": "3/176"
+  },
+  {
+    "graph": "Clebsch",
+    "weights": "zeros",
+    "X": [
+      1,
+      2,
+      4,
+      7,
+      8,
+      11,
+      14
+    ],
+    "r": "11/128",
+    "coverage_variance_slack": "43/256",
+    "total_bias": "-29/176",
+    "h": "3/176"
+  },
+  {
+    "graph": "Grotzsch",
+    "weights": "uniform",
+    "X": [
+      0,
+      3,
+      5,
+      6,
+      7,
+      8
+    ],
+    "r": "1/9",
+    "coverage_variance_slack": "13/75",
+    "total_bias": "2/25",
+    "h": "1/25"
+  },
+  {
+    "graph": "Grotzsch",
+    "weights": "uniform",
+    "X": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      9
+    ],
+    "r": "1/9",
+    "coverage_variance_slack": "13/75",
+    "total_bias": "2/25",
+    "h": "1/25"
+  },
+  {
+    "graph": "Grotzsch",
+    "weights": "uniform",
+    "X": [
+      1,
+      3,
+      5,
+      6,
+      8,
+      9
+    ],
+    "r": "1/9",
+    "coverage_variance_slack": "13/75",
+    "total_bias": "2/25",
+    "h": "1/25"
+  },
+  {
+    "graph": "Grotzsch",
+    "weights": "skew",
+    "X": [
+      1,
+      3,
+      5,
+      6,
+      8,
+      9
+    ],
+    "r": "58/625",
+    "coverage_variance_slack": "1037/8100",
+    "total_bias": "2336/19575",
+    "h": "175/783"
+  }
+]

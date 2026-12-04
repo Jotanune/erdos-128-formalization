@@ -1,0 +1,98 @@
+{
+  "C5": [
+    {
+      "b": "1/50",
+      "alpha": "2/5",
+      "min_slack": "6/625",
+      "cases": 50,
+      "strict_improvements": 40
+    },
+    {
+      "b": "0",
+      "alpha": "23/38",
+      "min_slack": "2651/130321",
+      "cases": 48,
+      "strict_improvements": 29
+    }
+  ],
+  "C7": [
+    {
+      "b": "1/98",
+      "alpha": "3/7",
+      "min_slack": "67/2401",
+      "cases": 98,
+      "strict_improvements": 70
+    },
+    {
+      "b": "0",
+      "alpha": "18/29",
+      "min_slack": "84667/2829124",
+      "cases": 98,
+      "strict_improvements": 65
+    }
+  ],
+  "Wagner": [
+    {
+      "b": "1/64",
+      "alpha": "3/8",
+      "min_slack": "9/512",
+      "cases": 128,
+      "strict_improvements": 80
+    },
+    {
+      "b": "13/1296",
+      "alpha": "4/9",
+      "min_slack": "1391/104976",
+      "cases": 128,
+      "strict_improvements": 73
+    }
+  ],
+  "Petersen": [
+    {
+      "b": "1/50",
+      "alpha": "2/5",
+      "min_slack": "12/625",
+      "cases": 160,
+      "strict_improvements": 144
+    },
+    {
+      "b": "7/1681",
+      "alpha": "39/82",
+      "min_slack": "136649/5651522",
+      "cases": 160,
+      "strict_improvements": 98
+    }
+  ],
+  "Clebsch": [
+    {
+      "b": "1/64",
+      "alpha": "5/16",
+      "min_slack": "467/16384",
+      "cases": 256,
+      "strict_improvements": 176
+    },
+    {
+      "b": "197/15376",
+      "alpha": "45/124",
+      "min_slack": "1297235/59105344",
+      "cases": 256,
+      "strict_improvements": 151
+    }
+  ],
+  "Grotzsch": [
+    {
+      "b": "1/121",
+      "alpha": "5/11",
+      "min_slack": "456/14641",
+      "cases": 176,
+      "strict_improvements": 124
+    },
+    {
+      "b": "27/16562",
+      "alpha": "44/91",
+      "min_slack": "1863423/68574961",
+      "cases": 176,
+      "strict_improvements": 100
+    }
+  ]
+}

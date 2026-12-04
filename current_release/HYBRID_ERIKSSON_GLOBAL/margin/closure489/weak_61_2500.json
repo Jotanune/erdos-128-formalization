@@ -1,0 +1,222 @@
+{
+  "B05": {
+    "error": "general",
+    "line": 26,
+    "detail": {
+      "counts": {
+        "one_cost_split": 128,
+        "shifted_pure_degree": 5,
+        "original:minimo_comun": 16,
+        "bounded_repair": 9,
+        "original:varianza": 22,
+        "direct": 3,
+        "original:momento_puro": 1,
+        "original:energia_del_lado": 1
+      },
+      "open": {
+        "197799": [
+          [
+            "575/1536",
+            "3/8"
+          ],
+          [
+            "1/2",
+            "3/4"
+          ],
+          [
+            "1/25",
+            "2/47"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "197820": [
+          [
+            "287/768",
+            "575/1536"
+          ],
+          [
+            "1/2",
+            "3/4"
+          ],
+          [
+            "1/25",
+            "2/47"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "197844": [
+          [
+            "191/512",
+            "287/768"
+          ],
+          [
+            "1/2",
+            "3/4"
+          ],
+          [
+            "1/25",
+            "2/47"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "197890": [
+          [
+            "571/1536",
+            "143/384"
+          ],
+          [
+            "1/2",
+            "3/4"
+          ],
+          [
+            "1/25",
+            "2/47"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ]
+      },
+      "repairs": {
+        "198027": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            2,
+            "original:varianza"
+          ],
+          [
+            4,
+            "original:varianza"
+          ],
+          [
+            4,
+            "direct"
+          ],
+          [
+            3,
+            "original:minimo_comun"
+          ]
+        ],
+        "198040": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "direct"
+          ]
+        ],
+        "198118": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "one_cost_split"
+          ]
+        ],
+        "198121": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "one_cost_split"
+          ]
+        ],
+        "198127": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            2,
+            "original:varianza"
+          ],
+          [
+            2,
+            "direct"
+          ]
+        ],
+        "198128": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "direct"
+          ]
+        ],
+        "198131": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "direct"
+          ]
+        ],
+        "198138": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "original:varianza"
+          ]
+        ],
+        "198139": [
+          [
+            1,
+            "original:varianza"
+          ],
+          [
+            1,
+            "direct"
+          ]
+        ]
+      },
+      "independence_cap": "46/125"
+    }
+  },
+  "B05_ends": [
+    "109/235000",
+    "81293/73437500",
+    "6537/62500",
+    "747/625"
+  ],
+  "B07": {
+    "error": "compact_cell",
+    "line": 25,
+    "detail": null
+  },
+  "B08": {
+    "error": "density",
+    "line": 12,
+    "detail": null
+  },
+  "B09": {
+    "error": "check_cell",
+    "line": 205,
+    "detail": null
+  }
+}

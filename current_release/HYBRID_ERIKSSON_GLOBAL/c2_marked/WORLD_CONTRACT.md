@@ -1,0 +1,5 @@
+# Cobertura sin hipótesis de coste mínimo
+
+Para evitar que las dos colas de densidad limiten las mejoras por debajo de 3/125, se retiran todos los términos que requieren un coste mínimo ≥ 1/25. Permanecen la compra en la arista, los descuentos del antivecindario, las dos compras por clase de firmas y las consecuencias de una densidad confinada al intervalo efectivamente calculado. El grafo físico tiene densidad dirigida al menos 8β por la mitad proporcional w/2 y a lo sumo 1/2 por Mantel. Este intervalo cubre también las posibles leyes sin corte caro.
+
+La prueba barata consiste en reevaluar los activos C4 sobre las colas de densidad a 239/10000. La dirección que antes quedó abierta fue [3197/10000,7197/20000]. Si el techo se hace negativo, auditar las fracciones y explorar la región central con un contrato propio. Si continúa siendo positivo, conservar la ley y buscar allí una separación matemática antes de subdividir otra vez. [Primer cálculo exterior](world_frontier_239d10000.json) · [Localización de la densidad](DENSITY_SOS.md)

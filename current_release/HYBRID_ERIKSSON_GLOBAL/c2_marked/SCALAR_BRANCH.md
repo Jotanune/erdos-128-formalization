@@ -1,0 +1,10 @@
+# Bifurcación por la probabilidad de un patrón de cuatro vértices
+
+Para un grafo físico fijo, sea z la probabilidad de que cuatro muestras iid induzcan un tipo del conjunto S. El vértice físico puede repetirse. En cuatro muestras adicionales sea B cualquier evento medible en ese segundo grupo. Entonces E[1_S 1_B]=z P(B). En la rama z≤t se deduce E[(t−1_S)1_B]≥0. En la rama z≥t se deduce E[(1_S−t)1_B]≥0. Las dos ramas incluyen la igualdad y su unión contiene cualquier grafo. Cada fila usa ocho posiciones. También se puede elegir como segundo factor una función con media física no negativa bajo las hipótesis de la rama. [Factorización formal](MixedFour.lean)
+
+El contrato selecciona S y un umbral racional a partir de una marginal de un intervalo central a 477/20000. El primer falsador comprueba si la misma distribución infringe alguna de las siete filas de cada rama. Los 410 coeficientes se reconstruyen por dos clasificaciones distintas de los tipos inducidos. Si se cumple el falsador se ensaya una pareja de programas sobre el mismo intervalo completo de densidad y el mismo piso de corte. El presupuesto inicial es de dos pares. Una mejora de cobertura requiere un dual independiente con 410 precios negativos en cada rama y la coincidencia del dominio, de S y de t. Una sola rama o la exclusión de la marginal elegida no cambian la cuenta del bosque.
+
+
+## Primer intervalo certificado
+
+En la banda 5683/20000≤ρ≤1847/6400 y bajo β≥477/20000, el piso físico del coste de corte es 799/20000. El conjunto S detectado contiene 2K₂, una arista con dos posiciones aisladas y P₄. El pivote es t=2048/4823. En la rama z≥t basta marcar un C₄ en el segundo grupo. En la rama z≤t se marca una única arista con dos posiciones aisladas. Son los únicos términos de bifurcación en sus respectivas carteras. Los 410 precios en cada caso son estrictamente negativos. La igualdad z=t queda cubierta en ambos. [Recibo y dos carteras](../c4_master/branch4/p9west2385_5683d20000_1847d6400_replay.json)

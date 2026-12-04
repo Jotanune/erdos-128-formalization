@@ -1,0 +1,594 @@
+{
+  "b": "477/20000",
+  "covered": [
+    {
+      "lo": "19/100",
+      "hi": "1243/5000",
+      "s": "19/800",
+      "I": "196871/5000000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9outer2375_19d100_1243d5000.json",
+          "replay": "c2_marked/external_counter_audit_p9outer2375_19d100_1243d5000.json",
+          "terms": 402,
+          "maximum": "-1154057089335125610083944223129104386149/31033959936000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B0All"
+        }
+      ]
+    },
+    {
+      "lo": "1243/5000",
+      "hi": "2131/8000",
+      "s": "119/5000",
+      "I": "78999/2000000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9outer238a_1243d5000_2131d8000.json",
+          "replay": "c2_marked/external_counter_audit_p9outer238a_1243d5000_2131d8000.json",
+          "terms": 410,
+          "maximum": "-461384530266409574157565495930319705979553/58227901286400000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B1All"
+        }
+      ]
+    },
+    {
+      "lo": "2131/8000",
+      "hi": "22021/80000",
+      "s": "119/5000",
+      "I": "78999/2000000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9outer238a_2131d8000_22021d80000.json",
+          "replay": "c2_marked/external_counter_audit_p9outer238a_2131d8000_22021d80000.json",
+          "terms": 410,
+          "maximum": "-2317844360554075614218159677090297754920204847669477/2013258153193494423552000000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B2All"
+        }
+      ]
+    },
+    {
+      "lo": "22021/80000",
+      "hi": "44753/160000",
+      "s": "477/20000",
+      "I": "3962471/100000000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9outer2385a_22021d80000_44753d160000.json",
+          "replay": "c2_marked/external_counter_audit_p9outer2385a_22021d80000_44753d160000.json",
+          "terms": 410,
+          "maximum": "-2214274675337712548160030646341482544538692398383/702156535982899200000000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B3All"
+        }
+      ]
+    },
+    {
+      "lo": "44753/160000",
+      "hi": "7/25",
+      "s": "477/20000",
+      "I": "3962471/100000000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9outer2385a_44753d160000_7d25.json",
+          "replay": "c2_marked/external_counter_audit_p9outer2385a_44753d160000_7d25.json",
+          "terms": 410,
+          "maximum": "-41363557325423417099252159041439849003/9986168640000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B4All"
+        }
+      ]
+    },
+    {
+      "lo": "7/25",
+      "hi": "5683/20000",
+      "s": "477/20000",
+      "I": "799/20000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9west2385_7d25_5683d20000.json",
+          "replay": "c2_marked/external_counter_audit_p9west2385_7d25_5683d20000.json",
+          "terms": 410,
+          "maximum": "-45643759876960639050547766995381483527/103252172800000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B5All"
+        }
+      ]
+    },
+    {
+      "lo": "5683/20000",
+      "hi": "1847/6400",
+      "s": "477/20000",
+      "I": "799/20000",
+      "mask": 26,
+      "pivot": "2048/4823",
+      "programs": [
+        {
+          "side": "hi",
+          "proof": "c4_master/branch4/hi802bd23392_5683d20000_1847d6400.json",
+          "replay": "c2_marked/external_counter_audit_hi802bd23392_5683d20000_1847d6400.json",
+          "terms": 410,
+          "maximum": "-611555204284482391633546375937054661036853/25691698496178176000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B6Hi"
+        },
+        {
+          "side": "lo",
+          "proof": "c4_master/branch4/lo802bd23392_5683d20000_1847d6400.json",
+          "replay": "c2_marked/external_counter_audit_lo802bd23392_5683d20000_1847d6400.json",
+          "terms": 410,
+          "maximum": "-47598773953100564080884774048084605164097939/8066542905053208576000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B6Lo"
+        }
+      ]
+    },
+    {
+      "lo": "1847/6400",
+      "hi": "291/1000",
+      "s": "477/20000",
+      "I": "799/20000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9westmid2385_1847d6400_291d1000.json",
+          "replay": "c2_marked/external_counter_audit_p9westmid2385_1847d6400_291d1000.json",
+          "terms": 410,
+          "maximum": "-6780877422600238952480836432170253/35524608000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B7All"
+        }
+      ]
+    },
+    {
+      "lo": "291/1000",
+      "hi": "23443/80000",
+      "s": "477/20000",
+      "I": "799/20000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9westmid2385_291d1000_23443d80000.json",
+          "replay": "c2_marked/external_counter_audit_p9westmid2385_291d1000_23443d80000.json",
+          "terms": 410,
+          "maximum": "-18906533362867518362957694604623710166281/175525113200640000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B8All"
+        }
+      ]
+    },
+    {
+      "lo": "23443/80000",
+      "hi": "189/640",
+      "s": "477/20000",
+      "I": "799/20000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9west2385_23443d80000_189d640.json",
+          "replay": "c2_marked/external_counter_audit_p9west2385_23443d80000_189d640.json",
+          "terms": 410,
+          "maximum": "-6552557111599342982624688675849746693/39677374464000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B9All"
+        }
+      ]
+    },
+    {
+      "lo": "189/640",
+      "hi": "47597/160000",
+      "s": "477/20000",
+      "I": "799/20000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9west2385_189d640_47597d160000.json",
+          "replay": "c2_marked/external_counter_audit_p9west2385_189d640_47597d160000.json",
+          "terms": 410,
+          "maximum": "-3261030768781001111316686910093009134650087/399902625147691008000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B10All"
+        }
+      ]
+    },
+    {
+      "lo": "47597/160000",
+      "hi": "299/1000",
+      "s": "477/20000",
+      "I": "799/20000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9westfar2385_47597d160000_299d1000.json",
+          "replay": "c2_marked/external_counter_audit_p9westfar2385_47597d160000_299d1000.json",
+          "terms": 410,
+          "maximum": "-19793762437748298741748959647771563/569673216000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B11All"
+        }
+      ]
+    },
+    {
+      "lo": "299/1000",
+      "hi": "3/10",
+      "s": "477/20000",
+      "I": "799/20000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9westfar2385_299d1000_3d10.json",
+          "replay": "c2_marked/external_counter_audit_p9westfar2385_299d1000_3d10.json",
+          "terms": 409,
+          "maximum": "-119336342811956158041535342744058011/638346240000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B12All"
+        }
+      ]
+    },
+    {
+      "lo": "3/10",
+      "hi": "301/1000",
+      "s": "477/20000",
+      "I": "799/20000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9westfar2385_3d10_301d1000.json",
+          "replay": "c2_marked/external_counter_audit_p9westfar2385_3d10_301d1000.json",
+          "terms": 410,
+          "maximum": "-39000874887898077349175297/1400000000000000000000000000000000",
+          "module": "CaseWorld477D20000B13All"
+        }
+      ]
+    },
+    {
+      "lo": "301/1000",
+      "hi": "151/500",
+      "s": "477/20000",
+      "I": "799/20000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9westfar2385_301d1000_151d500.json",
+          "replay": "c2_marked/external_counter_audit_p9westfar2385_301d1000_151d500.json",
+          "terms": 410,
+          "maximum": "-2842774571525766832680096080438433697/20446594560000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B14All"
+        }
+      ]
+    },
+    {
+      "lo": "151/500",
+      "hi": "379/1250",
+      "s": "477/20000",
+      "I": "1/25",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9eastfull2385_151d500_379d1250.json",
+          "replay": "c2_marked/external_counter_audit_p9eastfull2385_151d500_379d1250.json",
+          "terms": 410,
+          "maximum": "-124997468990128594093780980313/423360000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B15All"
+        }
+      ]
+    },
+    {
+      "lo": "379/1250",
+      "hi": "761/2500",
+      "s": "477/20000",
+      "I": "1/25",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9eastfull2385_379d1250_761d2500.json",
+          "replay": "c2_marked/external_counter_audit_p9eastfull2385_379d1250_761d2500.json",
+          "terms": 409,
+          "maximum": "-22138729930797213587252155331550900601/115850112000000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B16All"
+        }
+      ]
+    },
+    {
+      "lo": "761/2500",
+      "hi": "49019/160000",
+      "s": "477/20000",
+      "I": "1997/50000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9easttight2385_761d2500_49019d160000.json",
+          "replay": "c2_marked/external_counter_audit_p9easttight2385_761d2500_49019d160000.json",
+          "terms": 409,
+          "maximum": "-66788749121325582868578648749203/33868800000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B17All"
+        }
+      ]
+    },
+    {
+      "lo": "49019/160000",
+      "hi": "617/2000",
+      "s": "477/20000",
+      "I": "7949/200000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9eastcut2385_49019d160000_617d2000.json",
+          "replay": "c2_marked/external_counter_audit_p9eastcut2385_49019d160000_617d2000.json",
+          "terms": 407,
+          "maximum": "-5485591398569963426222112033411593/912056320000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B18All"
+        }
+      ]
+    },
+    {
+      "lo": "617/2000",
+      "hi": "4973/16000",
+      "s": "477/20000",
+      "I": "7949/200000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9eastcut2385_617d2000_4973d16000.json",
+          "replay": "c2_marked/external_counter_audit_p9eastcut2385_617d2000_4973d16000.json",
+          "terms": 405,
+          "maximum": "-18488410583194802377587807274932729047/77308640640000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B19All"
+        }
+      ]
+    },
+    {
+      "lo": "4973/16000",
+      "hi": "313/1000",
+      "s": "477/20000",
+      "I": "7949/200000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9eastcut2385_4973d16000_313d1000.json",
+          "replay": "c2_marked/external_counter_audit_p9eastcut2385_4973d16000_313d1000.json",
+          "terms": 406,
+          "maximum": "-126449077526289430503758187198478837/283293696000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B20All"
+        }
+      ]
+    },
+    {
+      "lo": "313/1000",
+      "hi": "50441/160000",
+      "s": "477/20000",
+      "I": "7949/200000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9eastcut2385_313d1000_50441d160000.json",
+          "replay": "c2_marked/external_counter_audit_p9eastcut2385_313d1000_50441d160000.json",
+          "terms": 405,
+          "maximum": "-276624325959247306138820053758875138647277/3495090093465600000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B21All"
+        }
+      ]
+    },
+    {
+      "lo": "50441/160000",
+      "hi": "3197/10000",
+      "s": "477/20000",
+      "I": "7949/200000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9east2385_50441d160000_3197d10000.json",
+          "replay": "c2_marked/external_counter_audit_p9east2385_50441d160000_3197d10000.json",
+          "terms": 406,
+          "maximum": "-162298264426770376785476473602383854438850597/1677579616876584960000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B22All"
+        }
+      ]
+    },
+    {
+      "lo": "3197/10000",
+      "hi": "8/25",
+      "s": "477/20000",
+      "I": "7949/200000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9east2385_3197d10000_8d25.json",
+          "replay": "c2_marked/external_counter_audit_p9east2385_3197d10000_8d25.json",
+          "terms": 402,
+          "maximum": "-6841264960951716420344448116719946327/994488320000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B23All"
+        }
+      ]
+    },
+    {
+      "lo": "8/25",
+      "hi": "13/40",
+      "s": "477/20000",
+      "I": "3962471/100000000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9high2385_8d25_13d40.json",
+          "replay": "c2_marked/external_counter_audit_p9high2385_8d25_13d40.json",
+          "terms": 402,
+          "maximum": "-161301366305399105935949669806651130803/191539874560000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B24All"
+        }
+      ]
+    },
+    {
+      "lo": "13/40",
+      "hi": "33/100",
+      "s": "477/20000",
+      "I": "3962471/100000000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9high2385_13d40_33d100.json",
+          "replay": "c2_marked/external_counter_audit_p9high2385_13d40_33d100.json",
+          "terms": 395,
+          "maximum": "-47683742335941342391924329819953609/1110592000000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B25All"
+        }
+      ]
+    },
+    {
+      "lo": "33/100",
+      "hi": "67/200",
+      "s": "477/20000",
+      "I": "3962471/100000000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9high2385_33d100_67d200.json",
+          "replay": "c2_marked/external_counter_audit_p9high2385_33d100_67d200.json",
+          "terms": 393,
+          "maximum": "-52375909357246463742668132032183901/108386700000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B26All"
+        }
+      ]
+    },
+    {
+      "lo": "67/200",
+      "hi": "17/50",
+      "s": "477/20000",
+      "I": "3962471/100000000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9high2385_67d200_17d50.json",
+          "replay": "c2_marked/external_counter_audit_p9high2385_67d200_17d50.json",
+          "terms": 380,
+          "maximum": "-2012005021440907639084614214821791/829080000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B27All"
+        }
+      ]
+    },
+    {
+      "lo": "17/50",
+      "hi": "7/20",
+      "s": "477/20000",
+      "I": "3962471/100000000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9outer2385b_17d50_7d20.json",
+          "replay": "c2_marked/external_counter_audit_p9outer2385b_17d50_7d20.json",
+          "terms": 393,
+          "maximum": "-2530055187399697525234545229389589/5644800000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B28All"
+        }
+      ]
+    },
+    {
+      "lo": "7/20",
+      "hi": "7197/20000",
+      "s": "119/5000",
+      "I": "78999/2000000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9outer238b_7d20_7197d20000.json",
+          "replay": "c2_marked/external_counter_audit_p9outer238b_7d20_7197d20000.json",
+          "terms": 371,
+          "maximum": "-64523805741438342447710104383514547833/11531690992500000000000000000000000000000000",
+          "module": "CaseWorld477D20000B29All"
+        }
+      ]
+    },
+    {
+      "lo": "7197/20000",
+      "hi": "2/5",
+      "s": "19/800",
+      "I": "196871/5000000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9outer2375_7197d20000_2d5.json",
+          "replay": "c2_marked/external_counter_audit_p9outer2375_7197d20000_2d5.json",
+          "terms": 323,
+          "maximum": "-1068808741393043285979650489920813/33726000000000000000000000000000000000",
+          "module": "CaseWorld477D20000B30All"
+        }
+      ]
+    },
+    {
+      "lo": "2/5",
+      "hi": "1/2",
+      "s": "19/800",
+      "I": "196871/5000000",
+      "mask": null,
+      "pivot": null,
+      "programs": [
+        {
+          "side": "all",
+          "proof": "c4_master/p9outer2375_2d5_1d2.json",
+          "replay": "c2_marked/external_counter_audit_p9outer2375_2d5_1d2.json",
+          "terms": 172,
+          "maximum": "-6760754080174410045059849167/5600000000000000000000000000000",
+          "module": "CaseWorld477D20000B31All"
+        }
+      ]
+    }
+  ],
+  "gaps": [],
+  "intervals": 32,
+  "programs": 33,
+  "prices": 13530,
+  "full_lean": false
+}

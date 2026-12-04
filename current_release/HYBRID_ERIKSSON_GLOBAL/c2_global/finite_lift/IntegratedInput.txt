@@ -1,0 +1,84 @@
+import Coverage243
+import AllGrams243
+import LedgerParts243
+import Mathlib.Tactic.Linarith
+
+namespace HybridFiniteLift.Grams
+open scoped BigOperators
+
+noncomputable def quoteGram (q : Recipe) (H : TFGraph Positions) : ℝ :=
+  (q.weightNum:ℝ)/(q.weightDen:ℝ) * orbit8 (host q q.fits) H
+
+noncomputable def gramLedger (H : TFGraph Positions) : ℝ :=
+  (active.toList.map (fun q => quoteGram q H)).sum
+
+theorem expectation_add {I V : Type*} [Fintype I] [DecidableEq I] [Fintype V]
+    (w : V → ℝ) (f g : (I → V) → ℝ) :
+    expectation I w (fun x => f x + g x) = expectation I w f + expectation I w g := by
+  simp only [expectation, mul_add, Finset.sum_add_distrib]
+
+theorem gram_ledger_nonnegative {V : Type*} [Fintype V] (w : V → ℝ)
+    (hw : ∀ v, 0 ≤ w v) (G : TFGraph V) :
+    0 ≤ expectation Positions w (fun x => gramLedger (induced G x)) := by
+  have separate (q : Recipe) : 0 ≤ expectation Positions w (fun x => quoteGram q (induced G x)) := by
+    unfold quoteGram
+    rw [expectation_const_mul]
+    exact weighted_gram w hw G q q.fits
+  have combine (ls : List Recipe) : 0 ≤ expectation Positions w
+      (fun x => (ls.map (fun q => quoteGram q (induced G x))).sum) := by
+    induction ls with
+    | nil => simp [expectation]
+    | cons h t ih =>
+      simp only [List.map_cons, List.sum_cons, expectation_add]
+      exact add_nonneg (separate h) ih
+  exact combine _
+
+/-- After discharging the 360 concrete square directions, a quoted total ledger
+forces a negative expectation on the physically priced remainder. -/
+theorem remainder_negative {V : Type*} [Fintype V] (w : V → ℝ) (hw : ∀ v, 0 ≤ w v)
+    (norm : ∑ v, w v = 1) (G : TFGraph V) (remaining : TFGraph Positions → ℝ)
+    (quoted : ∀ h, orbit8 (fun H => gramLedger H + remaining H)
+       (Catalogue.representative h) = C243.price h) :
+    expectation Positions w (fun x => remaining (induced G x)) < 0 := by
+  have neg := Catalogue.finite_certificate_243 w hw norm G
+    (fun H => gramLedger H + remaining H) quoted
+  rw [expectation_add] at neg
+  linarith only [neg,gram_ledger_nonnegative w hw G]
+
+theorem gram_invariant (H : TFGraph Positions) (p : Equiv.Perm Positions) :
+    gramLedger (induced H p) = gramLedger H := by
+  have aux (l : List Recipe) :
+      (l.map (fun q => quoteGram q (induced H p))).sum =
+      (l.map (fun q => quoteGram q H)).sum := by
+    induction l with
+    | nil => rfl
+    | cons h t ih =>
+      simp only [List.map_cons, List.sum_cons, quoteGram, relabel_orbit]
+      exact congrArg (fun z => _ + z) ih
+  exact aux _
+
+theorem gram_orbit (H : TFGraph Positions) : orbit8 gramLedger H = gramLedger H := by
+  have card : Fintype.card (Equiv.Perm Positions) = 40320 := by
+    rw [Fintype.card_perm, Fintype.card_fin]; decide
+  simp only [orbit8, gram_invariant, Finset.sum_const, Finset.card_univ, card, nsmul_eq_mul]
+  ring
+
+theorem typed_remainder {V : Type*} [Fintype V] (w : V → ℝ) (hw : ∀ v, 0 ≤ w v)
+    (norm : ∑ v, w v = 1) (G : TFGraph V) (remaining : TFGraph Positions → ℝ)
+    (gram_prices : ∀ h, gramLedger (Catalogue.representative h) = C243.Parts.gram h)
+    (other_prices : ∀ h, orbit8 remaining (Catalogue.representative h) = C243.Parts.remaining h) :
+    expectation Positions w (fun x => remaining (induced G x)) < 0 := by
+  apply remainder_negative w hw norm G remaining
+  intro h
+  have add (H : TFGraph Positions) :
+      orbit8 (fun L => gramLedger L + remaining L) H =
+      orbit8 gramLedger H + orbit8 remaining H := by
+    simp only [orbit8, Finset.sum_add_distrib, add_div]
+  rw [add, gram_orbit, gram_prices, other_prices, C243.Parts.two_ledgers]
+
+end HybridFiniteLift.Grams
+#print axioms HybridFiniteLift.Grams.gram_ledger_nonnegative
+#print axioms HybridFiniteLift.Grams.remainder_negative
+
+
+#print axioms HybridFiniteLift.Grams.typed_remainder

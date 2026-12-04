@@ -1,3 +1,13 @@
+# Distribution update — v1.1.0
+
+`current_release/` adds 6,405 packaged members (6,384 captured research source/data files plus publication notes, checking tools and manifests). All old scientific sources, eight PDFs, four arXiv archives and v1.0.0 release assets are preserved. New bilingual proof notes accompany the dated suite rather than silently rewriting its old accepted cut. The current payload manifest is `current_release/PUBLICATION_UPDATE_MANIFEST.json`.
+
+The 95,807,773-byte source package has SHA-256 e991541ad0c5a9fb0d8cf1c243d8b8ef4cfd1237117e8968ba4de908c749d3cf. It excludes new dependency caches, compiler objects, transient files and third-party manuscripts without a redistribution grant. Existing archived compilation objects remain on the author's machine; their hashes and logs are included. MIT code and notices are retained. The complete older capsule remains intact, with its original SHA-256, in the preceding Zenodo version.
+
+Working research records include unsuccessful attempts. Only the immutable 477/20000 cover is the newly accepted universal assertion. Smaller trial thresholds are not advertised as theorems. Historical scripts are retained as evidence and may require adaptation of local paths; supported release checking commands are documented separately. No new license is assigned to original work. Repository privacy and Zenodo file-access restrictions are preserved.
+
+The inventory below describes the earlier v1.0.0 distribution and pinned reproduction support, which remain available.
+
 # Distribution, exclusions and later archival deposit
 
 The Git tree contains the 2,537 research Lean sources, original compilation/axiom receipts, final paper sources and PDFs, four arXiv archives, rational/finite certificates, mathematical audit records and their verifiers. Their relative paths are preserved. `PUBLICATION_MANIFEST.json` gives the exact distributed inventory and identifies every source taken unchanged from the frozen capsule.

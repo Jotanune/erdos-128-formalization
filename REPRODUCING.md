@@ -4,7 +4,7 @@
 
 Run `python3 current_release/tools/verify_current_bound.py --report current-check.json` with OMP/OPENBLAS/MKL threads set to 1. This authenticates the frozen 477/20000 instance and checks exact table signs and the exhaustive closed cover. See [the update guide](current_release/README.md) for the distinction between archived physical-family replay, new table checks and incomplete full Lean semantics. The new package SHA-256 is e991541ad0c5a9fb0d8cf1c243d8b8ef4cfd1237117e8968ba4de908c749d3cf. It contains no dependency cache and no solver is needed by its release checker.
 
-For fresh sign-module elaboration, use `python3 current_release/tools/replay_signs.py /path/to/lean-4.21.0/bin/lean /matching/stdlib/objects`. Its timeout is 60 seconds per module and failures remain failures. One local attempt timed out; the release authenticates the 33 archived compilations separately. No fresh full replay is claimed.
+For a fresh build of all 33 sign modules and their conjunction, follow the [Lean 4.21.0 sign-checking instructions](lean_bound_477_20000/README.md). The initial local attempt timed out; the later sign-only build completed successfully, as shown in the [fresh compilation receipts](lean_bound_477_20000/verification/fresh-compilation.json). This verifies the 13,530 certificate signs, not the full graph-to-row formalization or a fresh reconstruction of every physical coefficient.
 
 The instructions below refer specifically to the earlier fully formalized v1.0.0 suite. Checking that suite does not complete the new 477/20000 physical bridge.
 
@@ -14,10 +14,10 @@ The repository preserves the relative paths of the final scientific capsule. Ori
 
 ## 1. Obtain and check the sources
 
-For the currently private repository, authenticate with an account that has access. On Linux, macOS or Windows with GitHub CLI and Python 3.11 or newer:
+The repository is public. On Linux, macOS or Windows with Git and Python 3.11 or newer:
 
 ```sh
-gh repo clone Jotanune/erdos-128-formalization
+git clone https://github.com/Jotanune/erdos-128-formalization.git
 cd erdos-128-formalization
 git checkout v1.0.0
 python3 tools/verify_publication.py

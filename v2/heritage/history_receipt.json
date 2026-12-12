@@ -1,0 +1,38 @@
+{
+ "scope": "No theorem acceptance by hash alone. Article locators identify passages, not full proof equivalence. Dates of files or ZIP members are metadata only.",
+ "file_sha256": {
+  "checkpoint": "66655571dfbd9d0ed55751cf8c18104e67fbed84a423c32e43df1d5c14cd2bf5",
+  "monograph": "462f6e81b833f85d402e779b7c38c70201f21b5fa027eb4469ca829574b0ee8c",
+  "witness": "0e8ebdcca1a3c8d3482a4aa42dd505f003b13891e7ffcfb9793d2eb4a770a20c",
+  "reconciliation": "466232966491b193df727f1db6edef22a790921d8aab2bcba8ff52ff4ff569f9",
+  "manifest": "b92f714c999f364e86d264e59636a867e2e2cf532d4598a2e449ff96833dba8c",
+  "frozen": "821282d296a9912214d363027bf0716333ba06e3b1fac68ae567213b0a28deb4"
+ },
+ "catalogue": {
+  "total": 2046,
+  "occurrences": 3319,
+  "unique_verified_source_digests": 909,
+  "cards_with_any_preexisting_article_passage": 197,
+  "cards_with_raw_evidence_in_manifest": 27,
+  "passages_with_pairs": 197,
+  "cycles": 83,
+  "cycles_with_public_passages": 42,
+  "passage_checks": 579,
+  "passage_issues": []
+ },
+ "lean_dossier": {
+  "manifest": "9155ea30684ec9c36d96d5e7d9a5e4d03f0d565d724e9b4604b776550a213083",
+  "pinned": 847,
+  "changed": [],
+  "archived_audit_log_sha256": "1c9df26774883733a177e87629cf81b2ea9bd8224dc641fcb7a72dc12aa2607d",
+  "compiled_type_index_sha256": "4d6ed27519d232df6b356908a0fefbde1789b4dc217f705b83836d3495a15790",
+  "types": 7120,
+  "modules": 599,
+  "axioms": {
+   "[]": 268,
+   "Classical.choice, Quot.sound, propext": 2138,
+   "propext": 4182,
+   "Quot.sound, propext": 532
+  }
+ }
+}

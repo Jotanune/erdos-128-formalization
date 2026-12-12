@@ -1,0 +1,28 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+% \MRhref is called by the amsart/book/proc definition of \MR.
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{1}
+
+\bibitem{PublicCut}
+Pablo~Miguel Argudo, \emph{A cut and independent-set bound for sparse halves}, 2026, Public manuscript dated 9 September 2026 and scalar Lean development, \url{https://github.com/pma1999/erdos-128-sparse-halves}.
+
+\bibitem{BCL}
+J{\'o}zsef Balogh, Felix~Christian Clemen, and Bernard Lidick{\'y}, \emph{Max cuts in triangle-free graphs}, Extended Abstracts EuroComb 2021, Springer, 2021, \url{https://doi.org/10.1007/978-3-030-83823-2_82}; arXiv:2103.14179v1, pp.~509--514.
+
+\bibitem{NY}
+Sergey Norin and Liana Yepremyan, \emph{Sparse halves in dense triangle-free graphs}, Journal of Combinatorial Theory, Series B \textbf{115} (2015), 1--25, \url{https://doi.org/10.1016/j.jctb.2015.04.006}.
+
+\bibitem{EarlierBudget}
+Javier N{\'u}{\~n}ez Gallego-Albertos, \emph{Certified bounds, spectral level-set methods, and algorithmic barriers for sparse half-subgraphs in triangle-free graphs}, Research archive, version 1.0.0, main paper, Section 3, 2026, \url{https://doi.org/10.5281/zenodo.24823078}, \href{https://github.com/Jotanune/erdos-128-formalization/blob/c8c8bae64600a4570eacdd2c6cd82734b8b7e3d6/main_paper/en/main_en.pdf}{PDF}.
+
+\bibitem{Rigidity}
+\bysame, \emph{Extremal rigidity and stability for sparse halves in triangle-free graphons}, Research archive, version 1.0.0, rigidity paper, Sections 3--5, 2026, \url{https://doi.org/10.5281/zenodo.24823078}, \href{https://github.com/Jotanune/erdos-128-formalization/blob/c8c8bae64600a4570eacdd2c6cd82734b8b7e3d6/companions/companion_02_rigidity/en/rigidity_en.pdf}{PDF}.
+
+\bibitem{Razborov}
+Alexander Razborov, \emph{More about sparse halves in triangle-free graphs}, Sbornik: Mathematics \textbf{213} (2022), no.~1, 109--128, \url{https://doi.org/10.1070/SM9615}; arXiv:2104.09406v2.
+
+\end{thebibliography}

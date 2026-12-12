@@ -1,0 +1,474 @@
+{
+  "lean": "4.21.0",
+  "lean_commit_prefix": "6741444a63ee",
+  "mathlib": "308445d7985027f538e281e18df29ca16ede2ba3",
+  "base_manifest": "f070208b36cecbf519296423ffab70f34c548cccff9f1fb251d6e55feb3e60f7",
+  "base_inputs": "102637cea1557edf34892bb456f01c2e4fa9a0406f332384c59033ed9341d1e3",
+  "base_records": "08fb7fa2fab08723d905369ab2bf5544009deeba3388429d678798865d920914",
+  "entry_point": "ThirdAddendum",
+  "roots": [
+    "SparseHalfSuite.Graphon.Third.Arc.ordinary",
+    "SparseHalfSuite.Graphon.Third.weighted_vega",
+    "SparseHalfSuite.Graphon.Third.small_hexagon",
+    "SparseHalfSuite.Graphon.Third.finite_reduction",
+    "SparseHalfSuite.Graphon.Third.Finite.four_bound",
+    "SparseHalfSuite.Graphon.Third.Finite.strict_degree",
+    "SparseHalfSuite.Graphon.Third.Finite.to_three",
+    "SparseHalfSuite.Graphon.Third.Sweep.consecutive",
+    "SparseHalfSuite.Graphon.Third.Sweep.enough"
+  ],
+  "proofs": 153,
+  "modules": {
+    "HexRanking": {
+      "source": "066d1220094de4cf7d323013693bdd0e01fb86b352afd50bc3d695a1227cc7b3",
+      "imports": [
+        "ThirdHexEnd",
+        "ThirdVegaBase"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Six.earlier_trans",
+        "SparseHalfSuite.Graphon.Third.Six.rank_lt",
+        "SparseHalfSuite.Graphon.Third.Six.rank_le",
+        "SparseHalfSuite.Graphon.Third.Six.oriented"
+      ]
+    },
+    "HexOrder": {
+      "source": "6d6517452e0746d0f510b3a69491e3c3383bfd04d42d08ffcb0903a569639a6f",
+      "imports": [
+        "HexRanking"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Six.via_order",
+        "SparseHalfSuite.Graphon.Third.Six.tint_cases",
+        "SparseHalfSuite.Graphon.Third.Six.inner_bounds"
+      ]
+    },
+    "HexTags": {
+      "source": "5e093d71cd76cca4a14a74e9833dab63d6b4dfbf97e95f14ef8be0e2009ec888",
+      "imports": [
+        "HexOrder"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Six.fit",
+        "SparseHalfSuite.Graphon.Third.Six.core_seat",
+        "SparseHalfSuite.Graphon.Third.Six.core_label",
+        "SparseHalfSuite.Graphon.Third.Six.match_core",
+        "SparseHalfSuite.Graphon.Third.Six.outside_tags",
+        "SparseHalfSuite.Graphon.Third.Six.fitted_cost"
+      ]
+    },
+    "HexAcyclic": {
+      "source": "e855aa764142a86e57b2a1c5c8f865e9449b24929ffedf54a856c9ee410d4690",
+      "imports": [
+        "HexOrder"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Six.winding",
+        "SparseHalfSuite.Graphon.Third.Six.separate",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.inner_info",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.drops",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.core_sparse"
+      ]
+    },
+    "HexMapping": {
+      "source": "84287dc6f83d68e22d81fdb480c79223b39355acd4ae00f51e5ad19334f58da5",
+      "imports": [
+        "HexTags",
+        "HexAcyclic"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Six.fee_nonnegative",
+        "SparseHalfSuite.Graphon.Third.Six.inCore_iff",
+        "SparseHalfSuite.Graphon.Third.Six.core_identified",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.projection",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.harvest"
+      ]
+    },
+    "HexWeights": {
+      "source": "09a315db953de188548ed011b0a58a422db06d3b3d5c15659542bcc439adfc51",
+      "imports": [
+        "HexMapping"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Six.label_centre",
+        "SparseHalfSuite.Graphon.Third.Six.outside_fibre",
+        "SparseHalfSuite.Graphon.Third.Six.centre_share",
+        "SparseHalfSuite.Graphon.Third.Six.total_centres",
+        "SparseHalfSuite.Graphon.Third.Six.choose_face",
+        "SparseHalfSuite.Graphon.Third.Six.share_pos"
+      ]
+    },
+    "HexPoles": {
+      "source": "2dea3b037b627ed14e0ad0b4f1c73926d0d6979804a0b72e42ebd2af7ae4c5b2",
+      "imports": [
+        "HexWeights"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Six.pole_cover",
+        "SparseHalfSuite.Graphon.Third.Six.adjacent_indices",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.poles",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.inner_symm",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.inner_pure",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.inner_free"
+      ]
+    },
+    "HexJoin": {
+      "source": "7b589feed2a88747411aa5b8b6314df81dba143ec849962895123e12cc5f335b",
+      "imports": [
+        "HexPoles",
+        "ThirdBorderSmall"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Six.decomposition",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.crossing",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.setup"
+      ]
+    },
+    "HexCompletion": {
+      "source": "5bd3a61659b8de96a640497d0e39438c6f615ee82d6b788d751e5cbf261865fb",
+      "imports": [
+        "HexJoin"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Six.last_strict",
+        "SparseHalfSuite.Graphon.Third.Six.finite_split"
+      ]
+    },
+    "ArcPeriod": {
+      "source": "33430b0e8ab5564f18ea52085bc029f89c01b14ea88da26e3e9db6fb375c7a78",
+      "imports": [
+        "ThirdLedger"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Arc.Circle.near_far",
+        "SparseHalfSuite.Graphon.Third.Arc.Circle.near_shift",
+        "SparseHalfSuite.Graphon.Third.Arc.Circle.periodic",
+        "SparseHalfSuite.Graphon.Third.Arc.Circle.length_count",
+        "SparseHalfSuite.Graphon.Third.Arc.Circle.complement"
+      ]
+    },
+    "ArcSorting": {
+      "source": "6af3c7f6c41bcce2608bc5421191fbc35b54e5d1acb176ca65db66048ba54f79",
+      "imports": [
+        "ArcPeriod"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Arc.sorted",
+        "SparseHalfSuite.Graphon.Third.Arc.Sequence.level_mono",
+        "SparseHalfSuite.Graphon.Third.Arc.Sequence.point_shift",
+        "SparseHalfSuite.Graphon.Third.Arc.Sequence.level_lap",
+        "SparseHalfSuite.Graphon.Third.Arc.Sequence.hit",
+        "SparseHalfSuite.Graphon.Third.Arc.Sequence.point_repeats"
+      ]
+    },
+    "ArcGraph": {
+      "source": "88b0c1e8727cd798543165161426dcb1c03465b0cdd09e5c32622668114ef999",
+      "imports": [
+        "ArcSorting"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Arc.edges_commute",
+        "SparseHalfSuite.Graphon.Third.Arc.no_self",
+        "SparseHalfSuite.Graphon.Third.Arc.no_triangle",
+        "SparseHalfSuite.Graphon.Third.Arc.graph_eq",
+        "SparseHalfSuite.Graphon.Third.Arc.symmetric",
+        "SparseHalfSuite.Graphon.Third.Arc.diagonal",
+        "SparseHalfSuite.Graphon.Third.Arc.nonnegative",
+        "SparseHalfSuite.Graphon.Third.Arc.strict_degree"
+      ]
+    },
+    "ArcTotals": {
+      "source": "004e216abfe74f1cd0a029611edf8a549891ef0786e2cb0847243ddeb3604467",
+      "imports": [
+        "ArcGraph"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Arc.Sequence.one_way",
+        "SparseHalfSuite.Graphon.Third.Arc.Sequence.two_way",
+        "SparseHalfSuite.Graphon.Third.Arc.Sequence.count_row",
+        "SparseHalfSuite.Graphon.Third.Arc.Sequence.total",
+        "SparseHalfSuite.Graphon.Third.Arc.Sequence.enum_sum",
+        "SparseHalfSuite.Graphon.Third.Arc.Sequence.credit"
+      ]
+    },
+    "ArcBill": {
+      "source": "4c7117f23bf02f574921e3dbf974f3ecedb633349811754d4a1ded0c401dee92",
+      "imports": [
+        "ArcPeriod"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Arc.Circle.early",
+        "SparseHalfSuite.Graphon.Third.Arc.Circle.late",
+        "SparseHalfSuite.Graphon.Third.Arc.Circle.threshold"
+      ]
+    },
+    "ArcPrefix": {
+      "source": "a2a7b30d2226c44a3eb8f873a082d8f2764bc75f219ebec3c22e58e1d08dde91",
+      "imports": [
+        "ArcPeriod"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Arc.balanced_start",
+        "SparseHalfSuite.Graphon.Third.Arc.Circle.start"
+      ]
+    },
+    "ArcCost": {
+      "source": "385fe890726f75c0fdd05d9924cd1cd02bda02a32e614f3fe3d2056cf3d94e7d",
+      "imports": [
+        "ArcBill",
+        "ArcPrefix"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Arc.triangle",
+        "SparseHalfSuite.Graphon.Third.Arc.Circle.bill",
+        "SparseHalfSuite.Graphon.Third.Arc.Circle.cheap"
+      ]
+    },
+    "ArcEnergy": {
+      "source": "faeca24073950ffffc4fe17ad7f9e7fb5fedcc0ce13d2bba39cf118975e9749e",
+      "imports": [
+        "ArcGraph",
+        "ArcCost"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Arc.Sequence.distinct",
+        "SparseHalfSuite.Graphon.Third.Arc.Sequence.upper",
+        "SparseHalfSuite.Graphon.Third.Arc.Sequence.segment_size",
+        "SparseHalfSuite.Graphon.Third.Arc.Sequence.segment_price",
+        "SparseHalfSuite.Graphon.Third.Arc.shore_energy"
+      ]
+    },
+    "ArcMain": {
+      "source": "0f1ba08f087f222b455f296d922799b7c22bdd345a987da5e9effbc9345c3fd2",
+      "imports": [
+        "ArcTotals",
+        "ArcEnergy"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Arc.consecutive_half",
+        "SparseHalfSuite.Graphon.Third.Arc.ordinary"
+      ]
+    },
+    "ThirdCompletion": {
+      "source": "fd7e9e3c2b4a7d93a62c548787a0b13fb532ebc10a00ed16cb221f3d1f0e5726",
+      "imports": [
+        "HexCompletion",
+        "ArcMain"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.weighted_vega",
+        "SparseHalfSuite.Graphon.Third.small_hexagon",
+        "SparseHalfSuite.Graphon.Third.finite_reduction"
+      ]
+    },
+    "FiniteMirror": {
+      "source": "c81cdf4239f8c72b9deedd8d1c2af6b62c733b61c9ff1d40402ffb88b85e445b",
+      "imports": [
+        "ThirdCompletion"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Finite.swap_twice",
+        "SparseHalfSuite.Graphon.Third.Finite.swap_eq",
+        "SparseHalfSuite.Graphon.Third.Finite.zone_reverse",
+        "SparseHalfSuite.Graphon.Third.Finite.base_reverse",
+        "SparseHalfSuite.Graphon.Third.Finite.mirror_twice",
+        "SparseHalfSuite.Graphon.Third.Finite.mirror_graph",
+        "SparseHalfSuite.Graphon.Third.Finite.mirror_root",
+        "SparseHalfSuite.Graphon.Third.Finite.mirror_centre"
+      ]
+    },
+    "FiniteTargets": {
+      "source": "43546b903fd31044b91cb48c75f0ffd425eb796e53a50dcca3d4720fe5dfff3f",
+      "imports": [
+        "FiniteMirror"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Finite.calibrated",
+        "SparseHalfSuite.Graphon.Third.Finite.and_bound",
+        "SparseHalfSuite.Graphon.Third.Finite.vega_bound",
+        "SparseHalfSuite.Graphon.Third.Finite.four_bound"
+      ]
+    },
+    "FiniteMaximal": {
+      "source": "7ef39665bbaf2770248f3fd4d097acee0b57cb2bf7a91efc8a4da00571419237",
+      "imports": [
+        "FiniteTargets"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Finite.insert_edge",
+        "SparseHalfSuite.Graphon.Third.Finite.complete",
+        "SparseHalfSuite.Graphon.Third.Finite.strict_occurrence"
+      ]
+    },
+    "FiniteSupport": {
+      "source": "b39aa05786ad502d72ce362ebbbe8b693554cb8796a6990c49c7d66c12478f17",
+      "imports": [
+        "FiniteMaximal"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Finite.on_live",
+        "SparseHalfSuite.Graphon.Third.Finite.live_law",
+        "SparseHalfSuite.Graphon.Third.Finite.same_half",
+        "SparseHalfSuite.Graphon.Third.Finite.matrix_rise",
+        "SparseHalfSuite.Graphon.Third.Finite.prepare"
+      ]
+    },
+    "FiniteStrict": {
+      "source": "285172dd07e01758e9dde498850c83333cd8b806ca8b1b981b19e52f145558a1",
+      "imports": [
+        "FiniteSupport"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Finite.strict_degree",
+        "SparseHalfSuite.Graphon.Third.Finite.to_three"
+      ]
+    },
+    "SweepVector": {
+      "source": "21e16a2d436c5c718388ad642fed22f84b12cdeb956358002bafae85e680551e",
+      "imports": [
+        "ThirdBlocks"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Sweep.head_full",
+        "SparseHalfSuite.Graphon.Third.Sweep.tail_full",
+        "SparseHalfSuite.Graphon.Third.Sweep.head_empty",
+        "SparseHalfSuite.Graphon.Third.Sweep.tail_empty",
+        "SparseHalfSuite.Graphon.Third.Sweep.head_tail",
+        "SparseHalfSuite.Graphon.Third.Sweep.lead_skew",
+        "SparseHalfSuite.Graphon.Third.Sweep.lead_bounds",
+        "SparseHalfSuite.Graphon.Third.Sweep.mass_tail",
+        "SparseHalfSuite.Graphon.Third.Sweep.tri_skew",
+        "SparseHalfSuite.Graphon.Third.Sweep.tri_tail",
+        "SparseHalfSuite.Graphon.Third.Sweep.tri_right",
+        "SparseHalfSuite.Graphon.Third.Sweep.tri_left_zero",
+        "SparseHalfSuite.Graphon.Third.Sweep.tri_right_zero",
+        "SparseHalfSuite.Graphon.Third.Sweep.amount_zero",
+        "SparseHalfSuite.Graphon.Third.Sweep.tri_nonneg",
+        "SparseHalfSuite.Graphon.Third.Sweep.tri_upper"
+      ]
+    },
+    "SweepPrefix": {
+      "source": "17f8cc72e08a16a512d624dac590eef12edcaee820f047a046a16afbcb14a398",
+      "imports": [
+        "SweepVector"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Sweep.pair_order",
+        "SparseHalfSuite.Graphon.Third.Sweep.prefix_zero",
+        "SparseHalfSuite.Graphon.Third.Sweep.prefix_one",
+        "SparseHalfSuite.Graphon.Third.Sweep.head_pos",
+        "SparseHalfSuite.Graphon.Third.Sweep.tail_pos",
+        "SparseHalfSuite.Graphon.Third.Sweep.amount_pos",
+        "SparseHalfSuite.Graphon.Third.Sweep.amount_le",
+        "SparseHalfSuite.Graphon.Third.Sweep.stroke_ok",
+        "SparseHalfSuite.Graphon.Third.Sweep.stroke_size"
+      ]
+    },
+    "SweepChoose": {
+      "source": "41b038bfa7e452e26d1971a5469148d14c2eb6e40d0b5b73e521ae93a25334ca",
+      "imports": [
+        "SweepPrefix"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Sweep.include_rank",
+        "SparseHalfSuite.Graphon.Third.Sweep.choose"
+      ]
+    },
+    "SweepLoss": {
+      "source": "4d03ae6f49f0bbc52c7dec3922954a2551567f6d46b62e51daf17eac1b0fd1a1",
+      "imports": [
+        "SweepPrefix"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Sweep.diagonal",
+        "SparseHalfSuite.Graphon.Third.Sweep.diagonal_rev",
+        "SparseHalfSuite.Graphon.Third.Sweep.fee_cap",
+        "SparseHalfSuite.Graphon.Third.Sweep.fee_le",
+        "SparseHalfSuite.Graphon.Third.Sweep.fee_total",
+        "SparseHalfSuite.Graphon.Third.Sweep.fee_cross"
+      ]
+    },
+    "SweepBills": {
+      "source": "71e2f06ba6316fb8cbbc278b4ca105d82a07451ef330b38b398b6162bbf4f0d0",
+      "imports": [
+        "SweepLoss"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Sweep.one_turn",
+        "SparseHalfSuite.Graphon.Third.Sweep.two_turns"
+      ]
+    },
+    "SweepEdges": {
+      "source": "a31282a26cb79496a8ad8a747f57ff4d748b0a4b9f1f3c0bb75a6c49ec25253c",
+      "imports": [
+        "SweepChoose",
+        "SweepBills"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Sweep.before",
+        "SparseHalfSuite.Graphon.Third.Sweep.after",
+        "SparseHalfSuite.Graphon.Third.Sweep.do_not_meet",
+        "SparseHalfSuite.Graphon.Third.Sweep.score_lower"
+      ]
+    },
+    "SweepPayment": {
+      "source": "efa466c8dca44902a13d8f6f42c0d1398d66e2c6ea418c9d8ea1595c19c25145",
+      "imports": [
+        "SweepEdges"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Sweep.first_bill",
+        "SparseHalfSuite.Graphon.Third.Sweep.second_bill"
+      ]
+    },
+    "SweepPotential": {
+      "source": "1ad5881c85a1baa3a64625d046043aee7a21e50bdfbe5f1e5938ab824770dc1d",
+      "imports": [
+        "SweepPayment"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Sweep.Admissible.move",
+        "SparseHalfSuite.Graphon.Third.Sweep.Admissible.cycle",
+        "SparseHalfSuite.Graphon.Third.Sweep.Admissible.near"
+      ]
+    },
+    "SweepChoice": {
+      "source": "5597126efb34a9d1d19b64102beebf7e9da5029a47803169070ed25abfa095dc",
+      "imports": [
+        "SweepPotential"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Sweep.consecutive"
+      ]
+    },
+    "SweepBudget": {
+      "source": "8c23c539a79d01a8ea02f87ed272519e18279016092855395300d29b0c4ed54b",
+      "imports": [
+        "SweepChoice"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Sweep.toll",
+        "SparseHalfSuite.Graphon.Third.Sweep.enough",
+        "SparseHalfSuite.Graphon.Third.Sweep.charge_bound"
+      ]
+    },
+    "ThirdAddendum": {
+      "source": "5d37025bf574f8839a484619270694d593e0aa5a4bc49c360f2e69facc56bce4",
+      "imports": [
+        "FiniteStrict",
+        "SweepBudget"
+      ],
+      "observed": [
+        "SparseHalfSuite.Graphon.Third.Arc.ordinary",
+        "SparseHalfSuite.Graphon.Third.weighted_vega",
+        "SparseHalfSuite.Graphon.Third.small_hexagon",
+        "SparseHalfSuite.Graphon.Third.finite_reduction",
+        "SparseHalfSuite.Graphon.Third.Finite.four_bound",
+        "SparseHalfSuite.Graphon.Third.Finite.strict_degree",
+        "SparseHalfSuite.Graphon.Third.Finite.to_three",
+        "SparseHalfSuite.Graphon.Third.Sweep.consecutive",
+        "SparseHalfSuite.Graphon.Third.Sweep.enough"
+      ]
+    }
+  }
+}

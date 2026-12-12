@@ -1,0 +1,621 @@
+\pdfoutput=1
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\documentclass[11pt,reqno]{amsart}
+\usepackage[letterpaper,hmargin=1.38in,vmargin=1.0in,includeheadfoot]{geometry}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs,url}
+\urlstyle{same}
+\raggedbottom
+\usepackage[hidelinks,bookmarksopen=false]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[1]
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{cor}[theorem]{Corollary}
+\newtheorem{prop}[theorem]{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\EE}{\mathbb E}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\ind}{\mathbf1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\leanname}[1]{\texttt{\small #1}}
+\newcommand{\half}{\tfrac12}
+\newcommand{\ep}{\varepsilon}
+\newcommand{\R}{\mathbb R}
+\author{Javier N\'u\~nez Gallego-Albertos}
+% \address{}
+% \email{}
+% I have independently checked the mathematical statements, proofs and certificates in this paper.
+\date{}
+\subjclass[2020]{05C35, 05C50, 05C80}
+\title[The bipartisation profile of sparse halves]{The bipartisation profile of sparse halves and linear stability at the Petersen graph}
+\keywords{Sparse half, triangle-free graph, graphon, bipartisation, Petersen graph, stability}
+\begin{document}
+\begin{abstract}
+In a triangle-free graphon let $\beta$ be the least edge weight in half the mass and $i$ the least weight of edges left inside the parts of a bipartition. Each edge is counted once. We determine the supremum of $\beta$ subject to $i\le I$ for every $0\le I\le3/100$. It is $(\sqrt{1+32I}-1)/8-I$. The same formula holds for finite weighted graphs. At the right endpoint equality forces the balanced Petersen graph, up to splitting vertices into twins. The proof uses two lower bounds with the same tangent for the cost of a side and a linear combination of the three cut weights. A family built from four binary words and three regular bipartite graphs realizes the whole curve. We also obtain a linear stability estimate for $\beta-\lambda i$ near the Petersen graph, simultaneously for $0\le\lambda\le1/4$. We give an explicit, though small, extension past the endpoint on which $\beta\le1/50$, with a loss controlled by the distance to the Petersen graph. The argument works with arbitrary real vertex weights and fractional edge intensities.
+\end{abstract}
+\maketitle
+
+\section{The profile and its endpoint}
+The balanced pentagon and the balanced Petersen graph both attain the value $1/50$ in the sparse-half problem of Erd\H{o}s and Rousseau. They behave differently under bipartisation. To obtain a bipartite graph one must delete edge weight $1/25$ in the former and only $3/100$ in the latter. How expensive can the cheapest half be if one prescribes an upper bound on this deletion cost?
+
+For a finite simple triangle-free graph $G=(V,E)$ let $w_v\ge0$, $\sum_v w_v=1$, and put
+\begin{gather*}
+ E(f)=\sum_{uv\in E} f_u f_v,\qquad P_0=E(w)=\rho/2,\\
+ \beta=\min_{0\le f\le w,\ \sum f_v=1/2} E(f).
+\end{gather*}
+Write $i$ for the least value of $E(w\ind_X)+E(w\ind_Y)$ over bipartitions. A feasible $f$ is a physical half. For uniform weights one can transfer mass between partial sites until at most one remains, as the cost is concave in the transfer. Discarding any last fraction gives $\lfloor |V|/2\rfloor$ vertices. Thus $\beta\le1/50$ implies the desired discrete bound of $|V|^2/50$ edges.
+
+We work on a standard probability space $(\Omega,\mu)$ with a symmetric measurable kernel $0\le W\le1$. Triangle-freeness means $\int W_{12}W_{23}W_{31}=0$ on the product of three copies. An occupation $0\le f\le1$ now specifies the fraction taken at each point. With $|A|=\mu(A)$ use
+\begin{gather*}
+ E(f)=\half\int W(u,v)f(u)f(v)\dd\mu(u)\dd\mu(v),\\
+ \beta=\inf_{\int f=1/2}E(f),\quad i=\inf_{X\sqcup Y=\Omega}(E(X)+E(Y)).
+\end{gather*}
+Here $E(A)=E(\ind_A)$, and $E(A,B)=\int_{A\times B}W$ counts a crossing once for disjoint sets. In the finite model the mass at $v$ is $w_v$ times its occupation. Let $\alpha$ be the largest mass of an independent set, one on whose square $W=0$ almost everywhere. These conventions also apply to graphons on the unit interval.
+
+\begin{theorem}\label{t:profile}
+Among triangle-free graphons and, separately, among finite triangle-free graphs with probability weights, one has
+\begin{equation}\label{e:curve}
+       \sup_{i\le I}\beta=\frac{\sqrt{1+32I}-1}{8}-I,\qquad 0\le I\le3/100 .
+\end{equation}
+At $I=3/100$ equality holds precisely for the balanced Petersen graph, allowing twins and changes on null sets.
+\end{theorem}
+
+For the stronger parametric statement put
+\[
+  r_*=\frac{\sqrt{17}-1}{8},\qquad t=\half-r,\qquad
+  I_r=\frac{(1-r)t}{2},\qquad T_r=\frac{rt}{2}.
+\]
+\begin{theorem}\label{t:extension}
+For $r_*\le r\le1/2$, the inequality $i\le I_r$ implies $\beta\le T_r$. The conclusion is strict for $r<2/5$. For every $2/5\le r\le1/2$ there is an example with $i=I_r$, $\alpha=r$ and $\beta=T_r$, finite if $r$ is rational.
+\end{theorem}
+
+In particular $i-\beta\ge4(i+\beta)^2$ for $i\le3/100$. The tangent to \eqref{e:curve} at $3/100$ gives
+\[
+                4\beta-i\le1/20-(5/7)(3/100-i).
+\]
+To state a complementary estimate, realize the Petersen graph $P$ on the ten two-element subsets of $\{0,1,2,3,4\}$, joining disjoint pairs. Let $d_1$ be the infimum of $\EE|W(u,v)-P_{ab}|$ over couplings of $\mu$ and the uniform measure on these ten types. Here $(u,a)$ and $(v,b)$ are independent draws from the coupling. This distance uses ordered pairs.
+
+\begin{theorem}\label{t:window}
+Set $\eta=2\cdot10^{-14}$. If $i\le3/100+\eta$, then
+\begin{equation}\label{e:window}
+               \beta\le1/50-\min\{\eta,d_1/6000\}.
+\end{equation}
+Equality $\beta=1/50$ in this range requires the balanced Petersen graph up to twins. Moreover
+\begin{equation}\label{e:lambda}
+       \beta-\lambda i\le1/50-3\lambda/100-d_1/6000
+                  \qquad(0\le\lambda\le1/4)
+\end{equation}
+holds if also $\beta\ge1/50-\eta$, or under the single assumption $d_1\le10^{-8}$.
+\end{theorem}
+
+Our starting points are Razborov's completion estimate \cite{Razborov} and the use of this estimate after deleting the edges in the smaller side of a cut, as in Argudo's manuscript \cite{PublicCut}. The general cut bounds of Balogh, Clemen and Lidick\'y \cite{BCL} concern the size of $i$. An earlier argument at a fixed budget \cite{EarlierBudget} gave $\beta<23/1000$ for $i\le3/80$. Here we determine the exact extremal curve on the smaller budget interval $0\le I\le3/100$. We fix $i$ as a constraint and compare two ways to attain the same mass with a prescribed independent trace. This gives coincident tangents and forces the side sizes in an extremal cut. A three-coordinate description of the Petersen graph also occurs in the classification at $\alpha=2/5$ in \cite{Rigidity}. Here that description follows from the cut itself.
+
+Norin and Yepremyan \cite[Theorem~6.3]{NY} proved the existence of sparse halves sufficiently close to the Petersen graph in edit distance. Our local estimate makes a different quantitative assertion. Both the half and a linear combination with the deletion cost lose an explicit multiple of the edit distance, even for real weights and edge intensities. We prove it by perturbing a distribution on sixty halves. The small extension in \eqref{e:window} requires a second argument to recover the ten classes from the two scalar inequalities on $i$ and $\beta$.
+
+\section{Independent sets and fractional cuts}
+All assertions concerning rows hold almost everywhere. An integral without a specified measure uses $\mu$. We may take a product with the unit interval and split points into twins. The kernel is pulled back from the first coordinate. Conditional averaging along the new coordinate preserves mass and energy, so $\beta$ is unchanged. Every original cut lifts, hence the infimum of the cut cost can only decrease. Any coupling with the ten labels on the enlarged space projects to one of exactly the same cost.
+
+The order interval $0\le f\le1$ in $L^2(\mu)$ is weakly compact. The quadratic energy is weakly continuous there, since the kernel operator is Hilbert--Schmidt and hence compact. A maximum independent occupation thus exists, and its support is independent. A minimum of $E(f)+E(1-f)$ also exists. Such an $f$ is a genuine cut after splitting, of cost at most $i$. For a finite simple graph the cut cost is affine in each occupation separately and can be rounded without increase. These facts cover the attainment issues below. For equality descriptions, a binary model with distinct rows on a refinement descends to the original space. Indeed, two independent labels above the same point must have equal rows almost surely, which forces the labels to agree.
+
+For the next lemma only, one may replace $W$ by $\ind_{\{W>0\}}$. This preserves independent sets and triangle-freeness and increases costs weakly. Neighbourhoods in this support are independent by Fubini.
+\begin{lemma}\label{lem:completion}
+If there is an independent set of mass $x\in[3/8,1/2]$, then
+\[
+             \beta\le x(1/2-x)/2.
+\]
+\end{lemma}
+\begin{proof}
+We give the completion argument behind Razborov's independence bound \cite[Theorem~3.6 in the preprint]{Razborov}. One may split a point into twins to select any fraction of its mass. Projection by averaging preserves the cost. Take a maximum independent set $A$, of mass $\alpha\ge x$. If $\alpha\ge1/2$ we are done. Otherwise set $k=1/2-\alpha$ and minimize
+\[
+                  E(B)-k|B|,\qquad A\subseteq B,\quad |B|\le1/2.
+\]
+Write $b=|B|=\alpha+z$ and $\ell=1/2-b=k-z$. Comparison with $A$ gives $E(B)\le kz$. If $\ell=0$, use $k^2\le\alpha k/2$. Suppose $\ell>0$. Almost every point outside $B$ has degree $s=d_B$ at least $k$ into $B$. Indeed, otherwise a small increase of the occupation on a set with $s<k$ would have negative first variation. Those with $s>b/2$ form an independent set, since adjacent points have disjoint neighbourhoods. We may therefore choose $D$ outside $B$, of mass $d=1-b-\alpha=k+\ell$, on which $k\le s\le b/2$.
+
+Choose $v$ at random according to the normalized restriction to $B$ and let $U=N(v)\cap D$, $a=|U|$. This set is independent almost surely. If $a\ge\ell$ for an admissible choice, adding mass $\ell$ from $U$ costs in total at most
+\[
+ kz+b\ell/2=\alpha k/2+(3/4-2\alpha)z-z^2/2\le \alpha k/2.
+\]
+Otherwise add $U$ and the fraction $(\ell-a)/(d-a)$ of $D\setminus U$. The cost is at most
+\[
+     kz+E(B,U)+ b(\ell-a)/2+a(\ell-a)+(\ell-a)^2/4 .
+\]
+The last term follows from the weighted Mantel inequality. For mass $p$, the degrees at the ends of each edge sum to at most $p$, so integrating and using Cauchy--Schwarz gives energy at most $p^2/4$. Now
+\[
+ R=\EE a=\frac1b\int_D s\le d/2,\qquad
+ \EE E(B,U)=\frac1b\int_D s^2\le(k+b/2)R-kd/2 .
+\]
+Indeed, $(s-k)(s-b/2)\le0$. Use concavity in $a$ and substitute. The resulting bound is
+\[
+ \frac{\alpha k}{2}+\frac{1-3\alpha}{2}z-\frac{3z^2}{16}
+       +\frac{z}{4}(R-d/2)-\frac34(R-d/2)^2\le\frac{\alpha k}{2}.
+\]
+Since $x(1/2-x)$ decreases on the interval in question, this proves the claim.
+\end{proof}
+
+If $3/8\le x=|X|\le1/2$, deleting the edges of $X$ and restoring them on the very same half gives
+\begin{equation}\label{e:remove}
+                 \beta\le E(X)+x(1/2-x)/2 .
+\end{equation}
+
+
+\section{Two inequalities with a common tangent}
+Consider a cut $(X,Y)$. Throughout this section put
+\begin{gather*}
+ x=|X|\le y=|Y|,\qquad h=1/2-x,\qquad
+ q=E(X),\quad j=E(Y),\quad C=E(X,Y).
+\end{gather*}
+An independent set $A\subseteq Y$ will be called a trace. It may, for example, consist of the neighbours in $Y$ of a point of $X$.
+
+\begin{lemma}\label{l:tangent}
+Suppose $0<x<1/2$ and $\beta\ge T>0$. For any trace of mass $a$,
+\begin{equation}\label{e:tangent}
+       \min\{j,y(q+j)+hC\}\ge S+B(a-y/2),
+       \qquad S=Ty/x,\qquad B=8Th^2/x^2 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+We have $a<1/2$. Write $s=1/2-a$, $n=y-a=s+h$, $J=E(Y\setminus A)$. First suppose $a\ge h$. To obtain a half from $Y$ remove mass $h$ proportionally from $A$ or from its complement in $Y$. The respective costs are
+\begin{equation}\label{e:withdraw}
+       j-h(j-J)/a,\qquad js/n-hJs/n^2 .
+\end{equation}
+Multiply the lower bounds by $as,n^2$ and add. The terms in $J$ cancel, leaving $sj/2\ge T(as+n^2)$. In particular
+\[
+ j\ge2TG(a),\qquad G(a)=\frac{as+n^2}{s}=y+h+\frac{h^2}{s}.
+\]
+Starting instead with $X$, take mass $h$ from $A$ with probability $a/y$ and from $Y\setminus A$ with probability $n/y$, using a constant fraction in either case. The mean cost is $q+hC/y+h^2J/(yn)$. Use $hJ/n\le j-Tn/s$ from the second choice in \eqref{e:withdraw}. This gives
+\[
+             y(q+j)+hC\ge TG(a)+j/2\ge2TG(a).
+\]
+The tangent to $2TG$ at $y/2$ is the right side of \eqref{e:tangent}. The exact remainder is $B(a-y/2)^2/s$.
+
+If $a<h$, use a constant fraction of $Y$, first alone and then to complete $X$. This gives
+\[
+ j\ge4y^2T,\qquad q+hC/y+(h/y)^2j\ge T .
+\]
+In particular $y(q+j)+hC\ge4y^2T$. At $a=h$ the tangent has value $T(1+4h)\le4y^2T$, proving the lemma.
+\end{proof}
+
+For $v\in X$ put $A_v=\{z\in Y:W(v,z)>0\}$. Define
+\begin{gather*}
+ M=\operatorname*{ess\,sup}_{v\in X}|A_v|,\quad m=C/x,\\
+ D=M-y/2,\quad d=m-y/2,\quad e=I+xh/2-T/x .
+\end{gather*}
+If $q+j\le I$, then $d\le D$, and passage to the supremum in \eqref{e:tangent} yields
+\begin{align}
+  BD&\le j-S\le I-S,\qquad BD\le ye+hx d,\label{e:chain}\\
+  (hx-B)d&\ge-ye .\notag
+\end{align}
+For $x\ge3/8$, \eqref{e:remove} gives the additional bound $j-S\le e$.
+
+\begin{prop}\label{p:forced}
+Let $r_*\le r<1/2$, $I=I_r$, $T=T_r$. If $q+j\le I$ and $\beta\ge T$, then
+\[
+         x=r,\quad D=d=0,\quad j=I,\quad q=0,\quad \beta=T .
+\]
+\end{prop}
+\begin{proof}
+Scaling $Y$ gives $4y^2T\le I$. Thus $x\ge1-\frac12\sqrt{(1-r)/r}>3/8$, since $r_*>16/41$. If $x=1/2$, both sides cost at least $T$, contrary to $I<2T$. Now $hx>B>0$, since $x^3>8Th$ by $x>3/8$, $T<3/128$ and $h<1/8$.
+
+Two factorizations will determine $x$. Namely,
+\begin{equation}\label{e:factor}
+ x(I-S)=(x-r)t/2,\qquad xe=(x-r)H(x),\qquad
+ H(x)=\frac{t(1+x)-x^2}{2}.
+\end{equation}
+If $x<r$, use \eqref{e:chain} and $d\le D$ to obtain
+\begin{align*}
+ 0&\le (hx-B)(I-S)+Bye\\
+  &=\frac{x-r}{x}\,\frac{ht}{2}\bigl[x-4rh(y+t)\bigr]<0 .
+\end{align*}
+Indeed $4rh(y+t)<2(1/8)(5/8+1/8)<x$. If $x>r$, then $H(x)<H(r)=(1-r-4r^2)/4\le0$. Hence $e<0$, forcing $D<0<d$ by $BD\le e$ and \eqref{e:chain}. Thus $x=r$. The same inequalities give $d=D=0$ and $j=S=I$, so $q=0$. If $\beta>T$, using $\beta$ as the lower bound in \eqref{e:tangent} at the supremal trace gives $j>S$, a contradiction.
+\end{proof}
+
+\section{Equality, complementary columns and three signs}
+Continue under the hypotheses of Proposition~\ref{p:forced}. The coincidence $M=m=y/2$ implies that $W$ is binary between $X$ and $Y$, and almost every $A_v$ has mass $y/2$. In \eqref{e:withdraw}, $s=x/2$, $n=y/2$ and $js/n=T$. Hence $J=0$ for almost every such trace. Both $A_v$ and $Y\setminus A_v$ are independent.
+
+Let $\pi,\nu$ be the normalized restrictions to $X,Y$, respectively. Set $g(z)=\int_X W(v,z)\dd\pi(v)$ and $\mu_v=\int_{A_v}g$. Completing $X$ with a constant fraction of $Y\setminus A_v$ gives $xh(m-\mu_v)/n\ge T$, so $\mu_v\le y/4$. But $\EE_\pi\mu_v=\int_Yg^2$ and $\int_Yg=y/2$. Equality in Cauchy--Schwarz forces $g=1/2$ almost everywhere.
+
+In $A_v$ the mean degree within $Y$ is $j/(y/2)=h$. Removing a uniform fraction of mass $h$ saves $h^2$ and leaves exactly $T$. Since $0<h<y/2$, taking the top mass $h$ instead would save strictly more unless these degrees were constant. The saving is linear because $A_v$ is independent. Since $g=1/2$, integration over $v$ gives internal degree $h$ almost everywhere on $Y$. Thus the total degree equals $y/2=x/2+h$ on both sides. Moreover $\alpha=x$, since $X$ is independent and a larger independent set would contradict Lemma~\ref{lem:completion} or give a zero-cost half.
+
+\subsection{A cut with two reference points}
+For $v\in X,z\in Y$ set $\sigma_{vz}=2W(v,z)-1$. Rows and columns have mean zero. Take independent $v\sim\pi,u\sim\nu$, and assign signs
+\[
+          -\sigma_{bu}\sigma_{vu}\quad(b\in X),\qquad
+           \sigma_{vz}\quad(z\in Y).
+\]
+Each colour has mass $1/2$ and the cut separates every edge within $Y$ up to null sets. Put
+\[
+ K_{uz}=\int_X\sigma_{vu}\sigma_{vz}\dd\pi(v),\qquad
+ \Gamma=\int K_{uz}^2\dd\nu(u)\dd\nu(z).
+\]
+The mean internal cost is $C/2-xy\Gamma/4=xy(1-\Gamma)/4$. To see this, expand $W(b,z)=(1+\sigma_{bz})/2$ in the term with three signs. The constant term vanishes by centering, and integration over $b,v$ of the four signs gives $K_{uz}^2$. Both colours cost at least $T$, whence $\Gamma\le1-4h/y$.
+
+Group the columns $\sigma_{\cdot z}$ up to equality in $L^1(\pi)$, pairing each one with its negative. On almost every edge of $Y$ the columns are opposite, since both parts of every typical trace are independent. For a typical $z$ its opposite class has mass at least $h$, by the degree bound. Taking a typical point of this class gives the same lower bound for the class of $z$. The classes are measurable as zero sets of integrated absolute differences. Thus, outside a null set there are finitely many pairs, say $k\le y/(2h)$, of combined $\nu$-masses $p_i$. Within each pair $K^2=1$. Hence
+\[
+      1-4h/y\ge\Gamma\ge\sum_i p_i^2\ge 1/k\ge2h/y .
+\]
+We get $y\ge6h$, or $r\ge2/5$, proving strictness for smaller $r$.
+
+\subsection{The endpoint}
+At $r=2/5$ all these inequalities are equalities. There are three pairs of classes, each class of mass $1/10$ with all links to its opposite present by the degree condition. Distinct pairs are orthogonal. On $X$ the three sign coordinates therefore have mean zero and pairwise product means zero. Expanding $\prod_i(1+s_i\sigma_i)/8$ for each sign word $s$ shows that its physical mass takes two values $p,q$, according to parity. Reverse a coordinate if necessary to have $p\ge q$. Then $p+q=1/10$.
+
+Take in $Y$ the three classes avoided by a word of mass $q$. Add that word and mass $1/5-q$ from the three words at Hamming distance one. They have total mass $3p\ge1/5-q$. The cost is $(1/5-q)/10$, so $q=0$. Label the four remaining words by $\{0,j\}$ for $1\le j\le4$. Label each class of $Y$ by the two indices $j$ of words missing it. The three coordinates give the three distinct partitions into two pairs. Adjacency now means disjointness of labels, as required.
+
+
+\section{Examples on the whole curve}
+\begin{proof}[Completion of the proofs of Theorems~\ref{t:profile} and~\ref{t:extension}]
+The upper bound follows from Proposition~\ref{p:forced} on a minimizing cut after splitting. For $r=1/2$ the larger side costs zero and a balanced complete bipartite graph works. Fix $2/5\le r<1/2$. Measure masses in units of $t=1/2-r$ and energies in units of $t^2$. In this section only write
+\[
+ L=\frac{1-r}{6t}\ge1,\qquad m=3L-1,\qquad r/t=2m,\qquad
+                  1/(2t)=2m+1 .
+\]
+Let $X$ consist of four independent classes with no edges between them, of mass $m/2$ each, indexed by the even binary words of length three. Let $Y$ consist of three pairs of classes, each class of mass $L$. Join opposite classes of each pair by any bipartite kernel of constant degree one on both sides. Use no other edges within $Y$. Join a word completely to the three classes it selects, one from each pair. The graph is triangle-free. For graphons the constant intensity $1/L$ between opposite classes suffices. If $L=a/b$ with positive integers $a\ge b$, split each such class into $a$ sites of mass $1/b$ and use $b$ distinct cyclic shifts between opposite classes. This gives a finite simple graph with rational weights.
+
+This cut costs $3L=I_r/t^2$. Taking all of $X$ and one unit from one class of $Y$ costs $m=T_r/t^2$. Fix an arbitrary occupation of $X$ of mass $z$. We must take mass $n=2m+1-z=3L-(z-m)$ in $Y$.
+
+In one pair let $a,b$ be the occupied masses. Its internal cost is at least $(a+b-L)_+$, since removing mass $2L-a-b$ from the entire pair saves at most that amount. The two prices per unit for edges to $X$ sum to $z$. Write $c$ for the smaller. At fixed $a+b$ the least cost is obtained by filling the cheaper class first at price $c$, then the other at $1+z-c$. Indeed this minimizes the crossing cost and simultaneously attains the internal lower bound. All three first prices are at most $z/2$ and all second prices at least $1+z/2$.
+
+If $z\ge m+1$, every crossing price is at least $z-m$, as only mass $m$ in $X$ can avoid a fixed class. The total is at least $n(m+1-n)\ge m$ for $1\le n\le m$. If $z\le m-1$, the sum of the three positive excesses over $L$ is at least $m-z$. In each pair every occupied unit of $X$ pays for at least that pair's excess in crossing edges. The internal cost pays it once more. Hence the total is at least $(1+z)(m-z)\ge m$.
+
+For two classes from distinct pairs the multiplicities of their links to the four words are $0,1,1,2$. Hence their prices sum to at least $z-m/2$. For three classes, one per pair, the multiplicities are $0,2,2,2$ or $1,1,1,3$. Thus the sum is at least $z$ if $z\ge m$, and at least $2z-m$ if $z\le m$. These two domains are important.
+
+When $z=m+e$, $0\le e\le1$, we use $L,L,L-e$ of the first classes. The cost is at least
+\[
+              (L-e)(m+e)+e(m/2+e)=m+(L-1)(m-e/2)\ge m .
+\]
+When $z=m-e$, $0\le e\le1$, we fill the three first classes and take $e$ from an opposite class. In this last pair, equal amounts $e$ on each side contribute $ez$ in crossing edges, and the internal cost of the pair is $e$. Thus we pay at least
+\begin{align*}
+  &(L-e)(m-2e)+e(m/2-e)+e(1+m-e)\\
+  &\hspace{35mm}=m+(L-1)(m-e/2)\ge m .
+\end{align*}
+We have covered all occupations. On restoring the units, $\beta=T_r$. The upper bound and strict monotonicity of the curve force $i=I_r$, and Lemma~\ref{lem:completion} gives $\alpha=r$. Eliminating $t$ via $I_r-T_r=t^2$, $I_r+T_r=t/2$ gives \eqref{e:curve}. For an irrational $r$, take rational values decreasing to $r$, so the cut cost stays within the budget. The finite rational examples can be blown up to even uniform graphs by a common denominator.
+\end{proof}
+
+\section{Recognizing a local cut}
+We turn to the stability assertion. We first prove \eqref{e:lambda} from ten approximately correct classes, even allowing a small uncovered set. All terminating decimals below are exact rationals. A star in $P$ consists of the four pairs through one symbol.
+
+\begin{prop}\label{p:local}
+Put $p=1/10$, $e_0=10^{-5}$, $d_0=10^{-8}$, $\tau=1/25$, $m_0=1/2000000$. Suppose there are disjoint measurable classes $V_k$, one per type of $P$, leaving mass $s_0$ uncovered, with
+\begin{align}
+  \big||V_k|-p\big|&\le e_0,\qquad s_0+2D_0/\tau\le m_0,\label{e:local}\\
+  D_0&=\sum_{kl\in E(P)}\int_{V_k\times V_l}(1-W)\le d_0.\notag
+\end{align}
+Each edge occurs once. Then \eqref{e:lambda} holds. Equality with the Petersen value $1/50-3\lambda/100$ requires its complete balanced model.
+\end{prop}
+
+For $d_1\le10^{-8}$ take a coupling of cost less than $2\cdot10^{-8}$. On it the ten classes have mass $p$ and $2D_0$ is bounded by the cost. Thus \eqref{e:local} applies. Since lifting may only decrease $i$ and every new coupling projects, \eqref{e:lambda} descends to the original space.
+
+\subsection{Reassigning the points}
+Write $N_k$ for the three neighbours of type $k$ in $P$ and $r_j^0(v)=\int_{V_j}W(v,x)\dd\mu(x)$. Define
+\[
+          U_k=\left\{v\mathrel{:}\sum_{j\in N_k}(|V_j|-r_j^0(v))\le\tau\right\}.
+\]
+For each edge $jl$ of $P$, $r_j^0(v)r_l^0(v)\le D_0$ almost surely. Indeed, by triangle-freeness the product of the two row entries can be multiplied by $1-W(x,y)$ without changing its integral. The indices with $r_j^0(v)>\sqrt{d_0}$ therefore form an independent set. An intersecting family of two-element subsets either shares a symbol or consists of pairs from a triple. It has at most four members, whereas distinct neighbourhoods in $P$ have union of size at least five. Since $p-e_0-\tau>\sqrt{d_0}$, the $U_k$ are disjoint up to null sets.
+
+If $k,l$ are equal or nonadjacent, they have a common neighbour $j$. Two points of $U_k,U_l$ each see more than half of $V_j$, so $W$ vanishes almost everywhere on these pairs. Let $B$ be the unassigned set and put
+\begin{gather*}
+ s=|B|,\quad a_k=|U_k|-p,\quad A=\sum_k|a_k|,\quad R=A+s,\\
+ D_{kl}=\int_{U_k\times U_l}(1-W)\quad(kl\in E(P)),\qquad D=\sum_{kl\in E(P)}D_{kl}.
+\end{gather*}
+The total mass changing type or outside the initial or final classes is at most $m_0$, since the original within-type assignment errors cost at least $\tau$ per changed point, charged against $2D_0$. Hence
+\begin{align}
+ s&\le m_0,\qquad |a_k|\le E_0=e_0+m_0,\qquad \sum_k a_k=-s,\label{e:budgets}\\
+ R&\le R_0=10e_0+3m_0=203/2000000,\qquad D\le d_0+m_0.\notag
+\end{align}
+For the last bound charge every unordered pair touching a reassigned point.
+
+\begin{lemma}\label{l:star}
+The infimum defining $i$ may be taken over cuts of the $U_k$ into a star and its complement, with arbitrary colours on $B$.
+\end{lemma}
+\begin{proof}
+One such cut costs at most $3(p+E_0)^2+m_0$. For any cut of at most this cost, independently give each type the colour of a random point of $U_k$. The expected number $M$ of monochromatic edges of $P$ satisfies
+\[
+          \EE M\le\frac{3(p+E_0)^2+d_0+2m_0}{(p-E_0)^2}<3+1/500 .
+\]
+The minimum of $M$ is three, attained only by stars and their complements. Indeed a smaller part of size $k\le4$ cuts at most $3k$ edges and equality requires an independent set. A part of size five induces at least two edges, since removing an endpoint of a unique edge would leave a four-star, and any fifth type sees two of its members. Thus a five-set cuts at most eleven edges.
+
+The probability of missing the minimum is less than $1/500$. Distinct minimizers differ in at least four coordinates. Conditioning on all colours but one shows that every minority fraction is less than $1/500$, since at most one extension minimizes. The majority pattern has probability at least $1-10/500$, so it minimizes.
+
+Recolour all minority points together. A point of $U_k$ has at least two neighbouring types across the prescribed cut and at most one on its own side. Its margin against the pure pattern is at least $p-3E_0-\tau-m_0$, allowing for missing contacts and reassignment. Restricting to points already aligned loses at most $1/500$ more, and interactions with $B$ at most $m_0$. This leaves a positive margin. Edges between two recoloured points do not change status. Hence the operation cannot increase the cost.
+\end{proof}
+
+
+\section{Sixty halves and a perturbation}
+By symmetry fix the star $X$ through zero and its complement $Y$ in $P$. There are twelve crossing edges and three disjoint edges inside $Y$. It suffices to prove \eqref{e:lambda} at $\lambda=0,1/4$, by affinity. For every star and every type outside it, use their union $H$ with threshold $t=2$, and the complement of this union with $t=1$. Each of the sixty sets has five types and two edges. Put $n_H(k)=|N_k\cap H|$ and $\ell_H(k)=(t-n_H(k))_+$. Directly,
+\[
+           \max_{k\in H}n_H(k)=t=\min_{k\notin H}n_H(k).
+\]
+Choose a law $\pi$ on these sets by the following table. Within each column distribute its total probability uniformly.
+\begin{center}
+\small
+\begin{tabular}{@{}crrrrrr@{}}
+\toprule
+$(t,|H\cap X|)$ &$(1,0)$&$(1,2)$&$(1,3)$&$(2,1)$&$(2,2)$&$(2,4)$\\
+\midrule
+Number&6&12&12&12&12&6\\
+$150\pi,\ \lambda=0$ &24&48&48&12&12&6\\
+$40\pi,\ \lambda=1/4$ &20&7&4&0&0&9\\
+$\sum_X\ell_H$ &0&0&1&1&2&6\\
+$|E(H\cap X,H\cap Y)|$ &0&2&2&1&2&2\\
+\bottomrule
+\end{tabular}
+\end{center}
+In the last row we count edges of $P$. Using $\sum_k\ell_H(k)=5t-4$ and the two edge orbits gives, for $K=1/5,29/80$ respectively,
+\begin{align}
+ \EE_\pi\ell_H(k)+\lambda\ind_{k\in Y}&=K,\label{e:law}\\
+ \PP_\pi(k,l\in H)-\lambda\ind_{k,l\in Y}&\ge1/12 \qquad(kl\in E(P)).\notag
+\end{align}
+
+\subsection{The cost of an additional point}
+For $0\le q_j\le1$ supported on an independent set in $P$, and $C=X$ or $Y$, write
+\[
+       G_C(q)=\EE_\pi\left(t-\sum_{j\in H}q_j\right)_+
+                   +\lambda\sum_{j\in C}q_j .
+\]
+The support lies in a star or in $N_k$ for some $k$. In the second case, if $k\in C$ or $\lambda=0$, use the minorant $z_+\ge z$ when $k\in H$ and $z_+\ge0$ otherwise. It is exact at $q=\ind_{N_k}$ by the threshold property. Equation \eqref{e:law} gives
+\begin{equation}\label{e:normal}
+        G_C(q)\ge K+\frac1{12}\sum_{j\in N_k}(1-q_j).
+\end{equation}
+For a star, or an opposite-colour neighbourhood at $\lambda=1/4$, we claim $G_C(q)\ge K+1/25$. For $\lambda=0$ fill the star, since this minimizes the price. Direct counting gives $G_C=6/25$. For $\lambda=1/4$ and the star $X$, it suffices to take $C=Y$ since that choice minimizes the colour penalty. For each of the remaining supports $J$, including this last case, set
+\begin{gather*}
+ b_H=\ind_{\{5t>2|H\cap J\cap C|+5|(H\cap J)\setminus C|\}},\\
+ c=\EE_\pi b_Ht,\qquad r_j=\EE_\pi[b_H\ind_{j\in H}]-\lambda\ind_{j\in C}.
+\end{gather*}
+From $z_+\ge b_Hz$ a lower bound for $G_C(q)-K$ is $c-K-\sum_{j\in J}(r_j)_+$. The following entries are obtained by summing the sixty terms. The two middle prices are per coordinate of $J$ in the indicated part.
+\begin{center}
+\small
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+$J$&$C$&$c$&$r_j,\ j\in X$&$r_j,\ j\in Y$&Lower bound\\
+\midrule
+$X$&$Y$&$1/2$&$0$&--&$11/80$\\
+Other star&$X$&$83/160$&$-1/40$&$3/80$&$7/160$\\
+Other star&$Y$&$13/16$&$9/40$&$-1/60$&$9/40$\\
+$N_k,\ k\in X$&$Y$&$149/160$&--&$1/32$&$19/40$\\
+$N_k,\ k\in Y$&$X$&$11/16$&$11/240$&$3/80$&$47/240$\\
+\bottomrule
+\end{tabular}
+\end{center}
+In particular all five bounds exceed $1/25$. The table can be reproduced by running over a symbol and a pair avoiding it, then using the union of the star with the pair and its complement. No continuous optimization is required.
+
+\subsection{Adjusting the law to the masses}
+Let $\delta=3/1000$ and $u_k=\operatorname{sgn}(a_k)-\frac1{10}\sum_l\operatorname{sgn}(a_l)$. Each set of threshold one has a unique type $k$ with $\ell_H(k)=1$, and all its other entries vanish. Each type occurs this way three times, with each relevant set having probability at least $1/200$. Add $\delta u_k/3$ to each of the corresponding three probabilities. Since $\sum u_k=0$, $|u_k|\le2$ and $\sum|u_k|\le10$ by Cauchy--Schwarz, the result is a probability law $\pi'$ at total variation distance at most $5\delta$. Now
+\begin{equation}\label{e:perturb}
+ \sum_k a_k\bigl(\EE_{\pi'}\ell_H(k)+\lambda\ind_{k\in Y}\bigr)
+               \ge-sK+\delta(A-s).
+\end{equation}
+Indeed $\sum a_k u_k\ge A-s$. Each edge price in \eqref{e:law} falls by at most $5\delta$. The same holds for $G_C$, as only sets of threshold one have changed probability.
+
+\section{Restoring the half mass}
+\begin{proof}[Proof of Proposition~\ref{p:local}]
+Fix a cut as in Lemma~\ref{l:star}. For $v\in B$ write $C=C(v)$ for its colour and $r_j(v)=\int_{U_j}W(v,x)\dd\mu(x)$. Put $q_j(v)=\min(1,r_j(v)/p)$ if $r_j^0(v)>\sqrt{d_0}$ and zero otherwise. The support is independent. The total contact discarded in small coordinates is at most $10\sqrt{d_0}+m_0$, allowing for all newly assigned mass. The clipping in other coordinates costs at most $A$, so
+\[
+           \sum_j|r_j(v)-pq_j(v)|\le 10\sqrt{d_0}+m_0+R_0.
+\]
+If the support is contained in $N_k$, the fact that $v\notin U_k$ gives $\sum_{j\in N_k}p(1-q_j(v))\ge\tau-3e_0-m_0$. Consider the price
+\[
+    \mathcal L_v=\EE_{\pi'}\left(pt-\sum_{j\in H}r_j(v)\right)_+
+                      +\lambda\sum_{j\in C}r_j(v).
+\]
+It is $1$-Lipschitz in the sum norm on contacts, since every coordinate slope lies between $-1$ and $1/4$. Apply \eqref{e:normal} or the star and opposite-colour estimates, then account for the perturbation. We get
+\begin{align}
+ \mathcal L_v-pK
+ &\ge\min\{p/25,(\tau-3e_0-m_0)/12\}\notag\\
+ &\qquad -(10\sqrt{d_0}+m_0+R_0)-5p\delta\ge2p\delta .\label{e:point}
+\end{align}
+
+For each $H$ take the full classes $U_k$ with $k\in H$ and those $v\in B$ with $\sum_{j\in H}r_j(v)<pt$. Let $a_H$ be the excess over mass $1/2$. It equals $\sum_{k\in H}a_k$ plus the mass selected in $B$. Hence $|a_H|\le R/2$ by $\sum a_k=-s$. If positive, remove $a_H$ proportionally from a full class with $n_H(k)=t$. If negative, add $-a_H$ proportionally to an empty class with the same property. Such classes exist, are independent, and each weighs at least $p-E_0>R/2$. The average price removed is at least $pt-A-D/(p-E_0)$. The average price added is at most $pt+A+s$. In both cases the change of cost is at most
+\[
+                 -pt a_H+\frac{R}{2}\left(R+\frac D{p-E_0}\right).
+\]
+Before correction the energy within full classes is
+\[
+  \frac1{50}+p\sum_{k\in H}a_kn_H(k)
+       +\sum_{kl\in E(P[H])}(a_ka_l-D_{kl}).
+\]
+The fixed cut costs at least
+\[
+  \frac3{100}+p\sum_{k\in Y}a_k+\sum_{kl\in E(P[Y])}(a_ka_l-D_{kl})
+              +\int_B\sum_{j\in C(v)}r_j(v)\dd\mu(v).
+\]
+Here we dropped the internal contribution from $B$. In the occupation it costs at most $s^2/4$. Both quadratic sums in the $a_k$ are bounded in absolute value by $A^2/4$ by Mantel applied to $|a_k|$. The total error after subtraction of $\lambda$ times the cut is at most
+\[
+   \frac{(1+\lambda)A^2+s^2}4+\frac{R^2}2+\frac{RD}{2(p-E_0)}
+                      \le R^2+6RD .
+\]
+The linear terms after mass correction are $-p\ell_H(k)a_k$ in the selected classes, and the negative positive-part prices in $B$. Averaging with $\pi'$, using \eqref{e:law}, \eqref{e:perturb}, \eqref{e:point} and taking the infimum of cut costs gives
+\begin{align*}
+ \beta-\lambda i
+ &\le1/50-3\lambda/100-p[-sK+\delta(A-s)]\\
+ &\quad -(1/12-5\delta)D-s(pK+2p\delta)+R^2+6RD\\
+ &\le 1/50-3\lambda/100-R/6000-D/15 .
+\end{align*}
+Indeed $p\delta-R_0>1/6000$ and $1/12-5\delta-6R_0>1/15$. To make the classes exactly balanced one need only relabel mass $s+\sum_k(a_k)_+=R/2$. In ordered distance this costs at most $R$, and the remaining discrepancy is at most $2D$. Thus $d_1\le R+2D$. Equality at the Petersen value forces $R=D=0$.
+\end{proof}
+
+
+\section{Recovering degrees from two near equalities}
+It remains to deduce \eqref{e:local} from $i\le0.03+\ep$ and $\beta\ge0.02-\ep$, where $0<\ep\le\eta=2\cdot10^{-14}$. Take a cut of cost at most $I=0.03+\ep$, splitting points if necessary. Return to the notation of \eqref{e:tangent}--\eqref{e:factor}, with $T=0.02-\ep$, $r=0.4$ and $t=0.1$.
+
+\subsection{The cut parameters}
+The proportional halves give $3/8<x<1/2$ and again $hx>B>0$. By \eqref{e:chain},
+\[
+ Bd\le BD\le j-S\le\min(I-S,e),\qquad (hx-B)d\ge-ye.
+\]
+Hence $e\ge0$. This time $x(I-S)=(x-r)t/2+\ep$ and $xe=(x-r)H(x)+(1+x)\ep$. For $x>r$, the bound $H(x)\le-0.01$ implies $x-r\le150\ep$. For $x<r$ use
+\begin{align*}
+ 0&\le(hx-B)(I-S)+Bye\\
+  &=\frac{x-r}{x}\left(\frac{hxt}{2}-\frac{Bx^2(y+t)}{2}\right)
+                 +\ep(h-Bx).
+\end{align*}
+The bracket is at least $ht[x-4rh(y+t)]/2$, since $T\le rt/2$. Thus $r-x\le35\ep$, using $x>0.375$, $h<0.125$ and $y<0.625$. Substitution gives
+\begin{align}
+ 0&\le e\le5\ep,\qquad -110\ep\le d\le D\le520\ep,\label{e:small}\\
+ |j-0.03|&\le23\ep,\quad q\le24\ep,\quad q-(T-xh/2)\le6.2\ep .\notag
+\end{align}
+For details, $H(x)\ge-0.01$ to the left of $r$, so $xe\le(0.35+1+x)\ep$. We have $0.0099<B<0.0101$ and $hx-B>0.029$, giving the bounds on $D,d$. Use $S-0.03=-(x-r)/(20x)-\ep y/x$, $j\ge S+Bd$ and $q-(T-xh/2)\le e-Bd$. In particular $(T-q)/(xh)\ge p'=1/2-160\ep$.
+
+\subsection{The traces and the columns}
+For $v\sim\pi$ on $X$ use $A=A_v$, $a=|A|$, $n=y-a$, $s=1/2-a$ and $J=E(Y\setminus A)$. Define
+\[
+ g(z)=\int_X W(v,z)\dd\pi(v),\quad g_*(z)=\pi\{v:z\in A_v\},\quad
+ L(z)=\int_Y W(z,w)\dd\mu(w).
+\]
+We have $m=\int_Yg\le\bar a=\EE a=\int_Yg_*\le M$. From the upper bound $a\le y/2+520\ep<0.301$ and the mean lower bound $\bar a\ge y/2-110\ep$ we get
+\begin{equation}\label{e:a}
+ \bar a-m\le630\ep,\quad \EE|a-y/2|\le1150\ep,\quad
+                       \PP(a<0.2)\le6400\ep .
+\end{equation}
+The last bound uses $\EE(y/2-a)_+\le630\ep$.
+
+The second cost in \eqref{e:withdraw} applies to every $a$. Hence
+\[
+ J\le F(a)=\frac{y-a}{h}\left(j-T\frac{y-a}{1/2-a}\right),\qquad
+                   F''(a)=-2Th/(1/2-a)^3 .
+\]
+Since $j-Tn/s=j-S-Th(a-y/2)/(sx/2)$ and $j-S\le5\ep$, Jensen's inequality gives $\EE J\le F(\bar a)\le35\ep$. Indeed at $\bar a$ we have $n\le y/2+110\ep$ and $s\ge x/2-520\ep$. Taking $X$ and the fraction $h/n$ of $Y\setminus A$ gives
+\[
+        \int_A g\le m-p'n+\frac{hJ}{xn}\le m-p'n+0.85J.
+\]
+Now $\EE\int_A g=\int_Y gg_*\ge\int_Yg^2$, so
+\begin{equation}\label{e:variance}
+       \int_Y(g-1/2)^2\le y/4-p'(y-\bar a)+0.85\EE J\le350\ep .
+\end{equation}
+We also have $\int_A(g-p')\le620\ep+0.85J$.
+
+We use a simple quantile estimate. If every mass $h$ in a set $A$ of mass $a>h$ has nonnegative integral of $f$, then
+\begin{equation}\label{e:quantile}
+                   \int_A f_-\le\frac{h}{a-h}\int_A f,
+                  \qquad f_-=(-f)_+.
+\end{equation}
+Indeed the negative set has mass less than $h$. Complete it with a proportion at most $h/a$ of the rest and rearrange. For $a\ge0.2$ apply this to $g-p'$, since $A$ is independent and can supply the mass missing from $X$. Here $h/(a-h)\le1.01$. For $a<0.2$ bound $\int_A|g-1/2|$ by $0.1$. Thus
+\begin{align*}
+ \EE\int_A|g-1/2|
+ &\le [3.02(620+0.85\cdot35)+160\cdot0.301+640]\ep\\
+ &\le2700\ep .
+\end{align*}
+Multiply $|g-1/2|$ by $1=2g-2(g-1/2)$, use $g\le g_*$ in the first term and \eqref{e:variance} in the second. It follows that
+\begin{equation}\label{e:column}
+          \int_Y|g-1/2|\le7000\ep,\qquad
+          \int_Y|g_*-1/2|\le8000\ep .
+\end{equation}
+
+\subsection{The cost of withdrawal}
+Write $P'=(j-T)/h$. On a trace of mass $a\ge0.2$, removing mass $h$ saves the integral of $L$ on the removed part, since the trace is independent. Thus \eqref{e:quantile} applies to $P'-L$. Since $\int_A L=j-J$,
+\begin{align*}
+ P'-h&=(j-S)/h+2(T-xh/2)/x\le171\ep,\\
+ \int_A(P'-L)&=(j-S)(a/h-1)+(2T/x)(a-y/2)+J\\
+              &\le64\ep+J .
+\end{align*}
+For the first line use $T-xh/2\le q\le24\ep$. On smaller traces use $\int_A(L-h)_+\le j$. Averaging gives
+\[
+ \EE\int_A(L-h)_+\le[1.01(64+35)+171\cdot0.301+6400I]\ep\le360\ep .
+\]
+On $\{g\ge1/4\}$ we can pass to the whole set at a factor of four, since $g_*\ge g$. Its complement has mass at most $16\cdot350\ep$ by \eqref{e:variance} and $(L-h)_+\le1/2$. Therefore $\int_Y(L-h)_+\le4300\ep$. Using $\int_Y L=2j$ and \eqref{e:small} gives
+\begin{equation}\label{e:degree}
+                   \int_Y|L-0.1|\le10000\ep .
+\end{equation}
+
+
+\section{Three pairs and four words}
+In this section use the signs of the support, $\sigma_{vz}=2\ind_{\{W(v,z)>0\}}-1$. Write $\ell(z,w)$ for the probability under $\pi$ that the columns at $z,w$ disagree. The correlation is $K_{zw}=1-2\ell(z,w)$, and $\Gamma=\int K^2\dd\nu\dd\nu$ as before. Set
+\[
+           F(z)=\int_Y W(z,w)(1-\ell(z,w))\dd\mu(w).
+\]
+On an edge of $Y$, agreeing signs must both be negative. Thus $\int_Y F=2\EE J\le70\ep$.
+
+\subsection{Approximate orthogonality}
+Again take $v\sim\pi,u\sim\nu$ independently and use the signs $-\sigma_{bu}\sigma_{vu}$ on $X$ and $\sigma_{vz}$ on $Y$. By \eqref{e:a} and \eqref{e:column} the mean absolute deviation of one colour mass from $1/2$ is at most $(2300+16000)\ep/2=9150\ep$, using $x/y\le1$. If the deviation is $a'$, complete the smaller part at cost at most $a'/2$, since the occupied mass never exceeds $1/2$ during addition. Trimming the larger part is free. The cut therefore costs at least $2T-a'/2$.
+
+The internal contributions from $X,Y$ have mean at most $q+\EE J$. Across the old cut the mean contribution is $C/2$ minus half the mean integral over $b,z$ of $W(b,z)\sigma_{bu}\sigma_{vu}\sigma_{vz}$. Replacing $W$ in this second term by its support costs at most $x(\bar a-m)/2$. The four-sign term in the expansion is $-xy\Gamma/4$. The absolute value of the remaining term is at most $2300x\ep/4$ on integrating first in $z$. Using $C=x(y/2+d)$ and $|xy-0.24|\le150\ep$ gives
+\begin{equation}\label{e:gamma}
+       2T-9150\ep/2\le0.06(1-\Gamma)+600\ep,\qquad
+                  \Gamma\le0.334 .
+\end{equation}
+
+\subsection{Separating the centres}
+Call $z\in Y$ good if $L(z)\ge0.095$ and $F(z)\le0.000025$. The other points have mass at most $5\cdot10^6\ep$ by \eqref{e:degree} and the integral of $F$. For good $z$, at least $0.09$ mass lies within Hamming distance $0.005$ of its negative column. Indeed, outside that ball the contact mass is at most $F(z)/0.005$. Choose a good point in the ball and repeat. The ball of radius $0.01$ about the original column also contains mass at least $0.09$. Each ball contains good mass at least $0.089$.
+
+Identify opposite columns and use the quotient distance $\min(\ell,1-\ell)$. Choose good centres successively at distance greater than $0.02$ from previous ones, until they cover all good points within $0.02$. All balls are measurable by Fubini, and we work on a fixed set of full measure where the previous row estimates hold. The radius-$0.01$ pairs of balls are disjoint, so there are at most three centres. Assign each good point to a nearest centre, breaking ties in a fixed order. Every group retains mass at least $0.178$, since the two inner balls go to their own centre.
+
+With $k$ groups the contribution to $\Gamma$ from within them is at least $0.92^2(1-5\cdot10^6\ep/y)^2/k$ by Cauchy--Schwarz. This forces $k=3$ by \eqref{e:gamma}. If two centres had quotient distance at most $0.12$, then $|K|\ge0.68$ between their groups. Adding $2(0.178/y)^2\cdot0.68^2$ to the previous lower bound exceeds $0.334$. Consequently all three centres are separated by more than $0.12$.
+
+\subsection{The six classes}
+Use the ordinary balls of radius $0.04$ about each centre and its negative as classes $V_i^\pm$, $1\le i\le3$. They are disjoint. The remaining set $R\subset Y$ contains only bad points, and $1-\ell\ge0.02$ between $R$ and good points. Thus
+\[
+ 0.1|R|-10000\ep\le\int_R L\le3500\ep+5\cdot10^6\ep |R|.
+\]
+It follows that $|R|\le140000\ep$ and $\int_R L\le3501\ep$. Among the six classes, except between opposite ones, $1-\ell\ge0.04$. The ordered total of such contacts is at most $1750\ep$.
+
+For opposite classes $V,\bar V$ with $|V|<0.1$ one has
+\[
+   |\bar V|(0.1-|V|)\le\int_{\bar V}|L-0.1|+\int_{\bar V\times(Y\setminus V)} W.
+\]
+Summing and using $|\bar V|\ge0.089$ gives $\sum_V(0.1-|V|)_+\le172000\ep$, and thus $\sum_V\big||V|-0.1\big|\le350000\ep$. The missing mass $D_Y$ on opposite links, counted once, satisfies
+\[
+ D_Y\le\sum_i|V_i^+||V_i^-|-j+(3501+1750)\ep\le5350\ep .
+\]
+For the last inequality expand about $0.1$ using $\sum_V(|V|-0.1)\le150\ep$ and $(350000\ep)^2\le350000^2\eta\ep$.
+
+\subsection{The four words}
+Write $B_i=\int_{V_i^+\times V_i^-}(1-\ell)$. Then $\sum B_i\le(5350+70)\ep$ by the bounds on $D_Y$ and $\int_Y F$. Choose $v_i\in V_i^+$ with integrated distance to the negatives of columns in $V_i^-$ at most $B_i/|V_i^+|$. Its integrated distance to columns of $V_i^+$ is at most $2B_i/|V_i^-|$ by the triangle inequality through those same negatives. Hence
+\[
+ \sum_i\left(\int_{V_i^+}\ell(v_i,z)+\int_{V_i^-}(1-\ell(v_i,z))\right)
+                    \le183000\ep .
+\]
+Give each $b\in X$ its three signs $\sigma_{bv_i}$. In the model each word sees exactly the three corresponding classes. The total absolute discrepancy across the cut, excluding $R$, is at most $x(183000+630)\ep\le74000\ep$ by \eqref{e:a}. Write $p_s$ for the physical mass of word $s$, and $c_i$ for the mass choosing the positive sign in coordinate $i$. Integrate the difference between $c_i/x$ and $g_*(z)$ on $V_i^+$ and use \eqref{e:column} to obtain
+\[
+             \sum_i|c_i-x/2|\le\frac{x(183000+8000)}{0.089}\ep
+                                      \le870000\ep .
+\]
+
+Fix a word $s$. Denote the masses at Hamming distances $0,1,2,3$ from it by $A,B,C,D$. In particular $A=p_s$, $D=p_{-s}$, and $|B+2C+3D-3x/2|\le870000\ep$. Take the three classes avoided by $s$ and the nearest mass $x/2$ of $X$. Filling in order of distance gives for its distance integral
+\begin{align*}
+ &\max\{0,x/2-A,x-2A-B,3x/2-3A-2B-C\}\\
+ &\qquad\le x/2-\min(A,D)+870000\ep .
+\end{align*}
+Indeed the third term is $x/2-D+(B+2C+3D-3x/2)$ and the fourth is $B+2C+3D-3x/2$.
+
+At class sizes $0.1$ the model crossing cost is a tenth of that integral. The size error contributes at most $350000(x/2)\ep$, the crossing discrepancy $74000\ep$, and the two interiors $(24+1750)\ep$. Restoring mass $1/2$ costs at most $(350000+75)\ep/2$. Comparing with $\beta\ge T$ gives
+\[
+                         \min(p_s,p_{-s})\le4200000\ep.
+\]
+With $Z=\sum_s p_s s_1s_2s_3$, expansion in signs gives
+\[
+ p_s-p_{-s}=\frac14\left(\sum_i s_i(2c_i-x)+s_1s_2s_3Z\right).
+\]
+This differs from $s_1s_2s_3 Z/4$ by at most $435000\ep$. Summing the absolute differences over the four opposite pairs gives $|Z|\ge x-(8\cdot4200000+1740000)\ep$. Thus the dominant words all have the same parity. Their masses differ from $0.1$ by at most $14000000\ep$, using $|Z|\le x$. The four smaller masses sum to at most $4\cdot4200000\ep$.
+
+\begin{proof}[Completion of the proof of Theorem~\ref{t:window}]
+The six classes and the four dominant words have the Petersen labels from Section~4. We have left uncovered at most $s_0\le17000000\ep$, including $R$, with missing link mass $D_0\le(74000+5350)\ep\le80000\ep$. Hence
+\[
+ s_0+2D_0/\tau\le21000000\ep\le4.2\cdot10^{-7}.
+\]
+Both the sizes and the missing links are within \eqref{e:local}. Apply Proposition~\ref{p:local} at $\ep=\eta$ and project back to the original space. This proves \eqref{e:lambda} with the two scalar assumptions and characterizes equality. When $\beta<1/50-\eta$, \eqref{e:window} already holds.
+\end{proof}
+
+\section{Scope and verification}
+The profile gives no sharp value for budgets above $3/100$. In particular the balanced pentagon, whose deletion cost is $1/25$, lies beyond the quantitative window. The question whether $4\beta-i\le1/20$ holds without a cut or proximity hypothesis is left open. The width in Theorem~\ref{t:window} only serves to make the stability implication explicit.
+
+In Lean~4.21.0, \leanname{L128.PetersenCurve.}\allowbreak\leanname{finite\_profile} proves the supremum formula of Theorem~\ref{t:profile} for finite simple triangle-free graphs with real probability weights. In the same namespace \leanname{L128.PetersenCurve.}\allowbreak\leanname{Examples.rational} constructs the rational examples, and \leanname{L128.PetersenCurve.}\allowbreak\leanname{extension\_upper} gives the bound in Theorem~\ref{t:extension}, sharpened for $r<2/5$ by \leanname{L128.PetersenCurve.}\allowbreak\leanname{finite\_extension}. The statements \leanname{L128.PetersenCurve.}\allowbreak\leanname{finite\_petersen} and \leanname{L128.PetersenCurve.}\allowbreak\leanname{balanced\_values} identify the endpoint in both directions, including all positive sites of a weighted blow-up. Adjacency of two classes is disjointness of two-element subsets of a five-element set.
+
+Here is a short way to recognise the parity class in the finite proof. Orient each of the three complementary pairs and write $k$ for the number of chosen classes seen by a point of the smaller side. Simultaneously reversing the orientations replaces $k$ by $3-k$, so we may assume that $k\le1$ on mass at least $1/5$. Take the three chosen classes and complete to a half by taking $1/5$ uniformly from that set. Its cost is at most $1/50$, strictly less if $k=0$ on positive mass. Thus $k\ge1$ throughout the support. The first and second moments now give $\int_X(k-1)(3-k)=0$. This recovers the four odd words.
+
+The finite completion steps are \leanname{Erdos128.\allowbreak{}independent\_\allowbreak{}completion} and \leanname{Erdos128.\allowbreak{}deleted\_\allowbreak{}cut\_\allowbreak{}completion}, on the relevant branch of the independence estimate. The earlier calculation \leanname{SparseHalfSuite.\allowbreak{}FiniteCheck.\allowbreak{}Petersen.\allowbreak{}exact\_\allowbreak{}half} checks the uniform model separately.
+
+For finite simple triangle-free graphs with real probability weights, including zero weights, the three parts of Theorem~\ref{t:window} are formalized in \leanname{L128.\allowbreak{}PetersenStability}. The result \leanname{finite\_lambda} proves \eqref{e:lambda} under either hypothesis, with $d_1$ defined by the infimum over couplings of the ordered discrepancy. The other two results, \leanname{finite\_window} and \leanname{finite\_equality}, give \eqref{e:window} and characterize equality at $1/50$ on the positive support.
+
+The finite proof uses the same sixty halves and checks the lower bounds for the cost of an additional point for all five choices of the reference star. It suffices to identify a minimizing star cut when $i\le3/100$, since for larger $i$ the estimate at $\lambda=0$ implies the others. Even the coarser quadratic error $9R^2/8+11RD$ leaves the full saving $R/6000+D/15$ by \eqref{e:budgets}. These proofs use only standard Lean foundations. The argument for general kernels, including fractional edge intensities, is given in the text.
+
+Exact rational arithmetic was used to check the polynomial identities, tables and scalar margins. AI-assisted tools contributed to the development of the proofs, verification code and exposition. The finite computations can be repeated from the displayed formulas by enumerating the ten labels and the sixty sets. No numerical solver is an input to a theorem.
+
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

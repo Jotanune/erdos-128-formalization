@@ -1,0 +1,56 @@
+{
+  "density_theorem": {
+    "object": "3dc308b54e9b05b36c0e09c5b3add9a4d4460f650dff476de86cffd80ee8dca0",
+    "output": "L128.Density.weighted.{u} {V : Type u} [Fintype V] {G : SimpleGraph V} {A : V → V → ℝ} {w : V → ℝ}\n  (h : L128.Colours.Scene G w A) {b : ℝ} (hb : 1 / 50 ≤ b) (high : b ≤ L128.Colours.beta A w) :\n  7751 / 800 * b < L128.Colours.rho A w\nL128.Density.intensities.{u} {V : Type u} [Fintype V] {A : V → V → ℝ} {w : V → ℝ} (hw : Erdos128.Normalized w)\n  (hs : ∀ (i j : V), A i j = A j i) (lo : ∀ (i j : V), 0 ≤ A i j) (hi : ∀ (i j : V), A i j ≤ 1)\n  (tf : ∀ (i j k : V), A i j ≠ 0 → A j k ≠ 0 → A k i = 0) {b : ℝ} (hb : 1 / 50 ≤ b) (high : b ≤ L128.Colours.beta A w) :\n  7751 / 800 * b < L128.Colours.rho A w\nL128.Density.physical.{u} {V : Type u} [Fintype V] {G : SimpleGraph V} {A : V → V → ℝ} {w : V → ℝ}\n  (h : L128.Colours.Scene G w A) (hr : L128.Colours.rho A w ≤ 7751 / 40000) :\n  ∃ f, Erdos128.PhysicalHalf w f ∧ L128.Colours.E A f < 1 / 50\nL128.Density.simple.{u} {V : Type u} [Fintype V] {G : SimpleGraph V} {w : V → ℝ} (tf : Erdos128.TriangleFree G)\n  (hw : Erdos128.Normalized w) (hr : 2 * Erdos128.energy G w ≤ 7751 / 40000) :\n  ∃ f, Erdos128.PhysicalHalf w f ∧ Erdos128.energy G f < 1 / 50\nL128.Density.original.{u} {V : Type u} [Fintype V] {G : SimpleGraph V} {w : V → ℝ} (tf : Erdos128.TriangleFree G)\n  (hw : Erdos128.Normalized w) {b : ℝ} (hb : 1 / 50 ≤ b) (high : b ≤ L128.Bound23.beta G w) :\n  7751 / 800 * b < 2 * Erdos128.energy G w\nL128.Density.ordinary {W : Type} [Fintype W] {H : SimpleGraph W} (tf : Erdos128.TriangleFree H)\n  (hn : 0 < Fintype.card W) (he : 80000 * H.edgeSet.ncard ≤ 7751 * Fintype.card W ^ 2) :\n  ∃ D, D.card = Fintype.card W / 2 ∧ 50 * (SimpleGraph.induce (↑D) H).edgeSet.ncard < Fintype.card W ^ 2\n'L128.Density.weighted' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Density.intensities' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Density.physical' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Density.simple' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Density.original' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Density.ordinary' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+    "source": "9472a420c0ab8c5b2f6b845a7ab963be9bd2d4a293bff09903303f04b989eee9",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "en": {
+    "archive": "bb0fe957e0bf2eb02daf89639584f6bdcd3b71f67b42d087e10c0e8540a571f9",
+    "inputs": {
+      "anc/check_density.py": "33144c8ec5dfd64e81bc502de4fa492f141bacf8ddeb9727a23cd4f9d6e76fab",
+      "anc/check_forms.py": "f4326621afe2767e6c2c5a9b8b82a4d7b4432d1dc07bda81f579b50b593b9f2e",
+      "anc/check_ordered.py": "21eaaf2a9b44ec53160dec3fc919e04fa2b352d704d72bcfe8bf013c429b2d1d",
+      "anc/density7751.json.gz": "4118a381811a7cce8998cbb812c7b59d4a25dda884f11e2ecdd374d3d3a20567",
+      "anc/separation.json": "3757f5613ce0345c00f2d6e7ed3e4292290c90f75f73f69a1078da56b6ad6357",
+      "density_en.bbl": "b027f686f56ba22fb5a339bde16fa1eccede65170c8094b07683fca154a36b67",
+      "density_en.tex": "25536fd4d1bbb2e8bd28b7c152a85d14e0fd2b790aa6a1fdbb3d34b0ee0da785",
+      "references.bib": "3dc4a36560ffb12dff284d365bbecdc8156862058e993f85e193a0e40e828dce"
+    },
+    "pages": 12,
+    "pdf": "1b997ff5a084a9dab36a77c9945b11e62d2beb851153ca6fc89b0ed6010aea1d"
+  },
+  "es": {
+    "archive": "d699e3348d4eb743315779a384bae31cd45823593820ecfb69fb6e9be67b5347",
+    "inputs": {
+      "anc/check_density.py": "33144c8ec5dfd64e81bc502de4fa492f141bacf8ddeb9727a23cd4f9d6e76fab",
+      "anc/check_forms.py": "f4326621afe2767e6c2c5a9b8b82a4d7b4432d1dc07bda81f579b50b593b9f2e",
+      "anc/check_ordered.py": "21eaaf2a9b44ec53160dec3fc919e04fa2b352d704d72bcfe8bf013c429b2d1d",
+      "anc/density7751.json.gz": "4118a381811a7cce8998cbb812c7b59d4a25dda884f11e2ecdd374d3d3a20567",
+      "anc/separation.json": "3757f5613ce0345c00f2d6e7ed3e4292290c90f75f73f69a1078da56b6ad6357",
+      "density_es.bbl": "b027f686f56ba22fb5a339bde16fa1eccede65170c8094b07683fca154a36b67",
+      "density_es.tex": "fc9a1bde6b60c2a017b44c22ec101c557b7113f38f15da9a2e4636a845779b28",
+      "references.bib": "3dc4a36560ffb12dff284d365bbecdc8156862058e993f85e193a0e40e828dce"
+    },
+    "pages": 13,
+    "pdf": "5cc33619489dfd01dd1605c623b40348fd11c914ae94d3c3692ffc18f0fd2e99"
+  },
+  "provenance": {
+    "primary_hash": "b89bda2e74b6b228bb0820df5956e48f6ace7bc7b15c49dd3a35ccdae48edc0f",
+    "primary_projection": "1e42192d9cf1758e826fde5258de9b9e9a851ad328da7b98d45a76ee2beac491",
+    "unchanged_fields": [
+      "R",
+      "agg",
+      "b",
+      "fac",
+      "l",
+      "policies"
+    ]
+  },
+  "theorem": {
+    "object": "ad511ddee1f432b1c51a56fc0d4497418fb394941f27d6c8f574b7212f9f607f",
+    "output": "L128.Balance.selection.{u} {V : Type u} [Fintype V] {G : SimpleGraph V} {H : V → ℝ} {a M : ℝ}\n  (tf : Erdos128.TriangleFree G) (hn : ∀ (v : V), 0 ≤ H v) (hm : ∑ v, H v = M) (hp : 0 < M) (ha : 0 ≤ a) (hu : a ≤ M) :\n  L128.Universal.Fill.Model G H a (a / M) (8 * a ^ 3 / (27 * M))\n'L128.Balance.selection' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Balance.linear_selection' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Balance.cut_selection' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+    "source": "c380ead992debb2d7c854907887ad015e06a6ac00adea89a5212d11a06d2d2ce",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  }
+}

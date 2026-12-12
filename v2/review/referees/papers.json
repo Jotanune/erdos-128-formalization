@@ -1,0 +1,261 @@
+{
+  "review_date": "2026-12-12",
+  "review": "Independent internal read and arithmetic checks",
+  "PAPER_LEAN_MAP.json": "93f74e4aa62b9760dc260d5fe6bc3bd3d1b8d014890e8e768835d2e004a00319",
+  "matching_Lean_declarations": 22,
+  "sources_and_object_hashes_match": true,
+  "papers": {
+    "cut_height": {
+      "languages": {
+        "en": {
+          "pages": 8,
+          "displayed_equations_and_tables": 40,
+          "minimum_ink_to_page_edge_at_105dpi_in_pixels": 105,
+          "sha256": {
+            "cut_height_en.tex": "b23ad911fed0088aa076a26f473b6db7541f399fe647c8c7fa705c6d1fc05943",
+            "cut_height_en.bbl": "78c6cd00b2596dda835fef0edf2fc616b1b2d71b16c12d697808397744ebc317",
+            "references.bib": "1e5e8d28c27bf0e6048a3cd60cf7912609cb93fcff7ca69613647e15f770edd2",
+            "cut_height_en.pdf": "af62af874604ece9bb02e47ab1b6779d8edf33f7be65737e2d74c756684e679e",
+            "cut_height_en_arxiv.tar.gz": "23fcf7b5581a5131d6fea8c6303873499581019313cf38ae58617d977810e2d9"
+          }
+        },
+        "es": {
+          "pages": 8,
+          "displayed_equations_and_tables": 40,
+          "minimum_ink_to_page_edge_at_105dpi_in_pixels": 105,
+          "sha256": {
+            "cut_height_es.tex": "2c0e3f159761ded53a657b40fea4702f78db7f72fb098832918c1dcc3635d5eb",
+            "cut_height_es.bbl": "78c6cd00b2596dda835fef0edf2fc616b1b2d71b16c12d697808397744ebc317",
+            "references.bib": "1e5e8d28c27bf0e6048a3cd60cf7912609cb93fcff7ca69613647e15f770edd2",
+            "cut_height_es.pdf": "63c3d016e6e0fbdcb84acdfdf6c94f57f558ff150448154b8143538f36910e45",
+            "cut_height_es_arxiv.tar.gz": "1a6cf32e4fc8fbdcdbfc92a42c4cd15c951ac0419e3f3c2125de20f1bba68886"
+          }
+        }
+      },
+      "matching_labels_and_numbers": [
+        [
+          "app:raz",
+          "A"
+        ],
+        [
+          "eq:A",
+          "4.1"
+        ],
+        [
+          "eq:P",
+          "4.2"
+        ],
+        [
+          "eq:basic",
+          "1.2"
+        ],
+        [
+          "eq:cancel",
+          "3.1"
+        ],
+        [
+          "eq:degree",
+          "2.1"
+        ],
+        [
+          "eq:degrees",
+          "2.2"
+        ],
+        [
+          "eq:h",
+          "1.1"
+        ],
+        [
+          "eq:high",
+          "1.3"
+        ],
+        [
+          "eq:internal",
+          "3.2"
+        ],
+        [
+          "eq:other",
+          "2.4"
+        ],
+        [
+          "eq:paid",
+          "1.4"
+        ],
+        [
+          "eq:profiles",
+          "2.3"
+        ],
+        [
+          "lem:cap",
+          "3.1"
+        ],
+        [
+          "lem:completion",
+          "2.1"
+        ],
+        [
+          "lem:internal",
+          "3.2"
+        ],
+        [
+          "prop:surplus",
+          "5.1"
+        ],
+        [
+          "th:height",
+          "1.1"
+        ]
+      ],
+      "matches_displayed_mathematics_after_header_translation": true,
+      "clean_rebuild_matches_recorded_by_typesetter": true
+    },
+    "petersen_profile": {
+      "languages": {
+        "en": {
+          "pages": 16,
+          "displayed_equations_and_tables": 77,
+          "minimum_ink_to_page_edge_at_105dpi_in_pixels": 105,
+          "sha256": {
+            "petersen_profile_en.tex": "040d531e4af7c000cc6f86d788e6be646e7921463871cd930940cf254afbb18c",
+            "petersen_profile_en.bbl": "7c1eb7f265edb2669983f26906a22d7ff19dab9c97a3145a5d143d4055437987",
+            "references.bib": "32fdc5949e3e9e5b41546c0b75ae217392ce25401b000d8db5f14e0fd174c424",
+            "petersen_profile_en.pdf": "ffc34c03123bec1272752bb591468bbfe8d183afe2b8a32b3e7eecafdeb07ac6",
+            "petersen_profile_en_arxiv.tar.gz": "7b4ca5eeb3293dfcd7c42a1606ef08c2e9f39ff1f4eaf6f4d05570e5ea61fe19"
+          }
+        },
+        "es": {
+          "pages": 17,
+          "displayed_equations_and_tables": 77,
+          "minimum_ink_to_page_edge_at_105dpi_in_pixels": 105,
+          "sha256": {
+            "petersen_profile_es.tex": "c1c74fd583bc0899ad815d7bb77e3076ce0b1e1e73fa702b9c809c6a60a20b7e",
+            "petersen_profile_es.bbl": "7c1eb7f265edb2669983f26906a22d7ff19dab9c97a3145a5d143d4055437987",
+            "references.bib": "32fdc5949e3e9e5b41546c0b75ae217392ce25401b000d8db5f14e0fd174c424",
+            "petersen_profile_es.pdf": "50fd28ae009de4e1cf6d109ec54778fc7fe8ab9d691ca3ab73eacb4197144ca9",
+            "petersen_profile_es_arxiv.tar.gz": "27b81a682a854864f68f1e7d81bdeddede48d2b7ad25f2ba1db30f8b0ad90a42"
+          }
+        }
+      },
+      "matching_labels_and_numbers": [
+        [
+          "e:a",
+          "9.2"
+        ],
+        [
+          "e:budgets",
+          "6.2"
+        ],
+        [
+          "e:chain",
+          "3.3"
+        ],
+        [
+          "e:column",
+          "9.5"
+        ],
+        [
+          "e:curve",
+          "1.1"
+        ],
+        [
+          "e:degree",
+          "9.6"
+        ],
+        [
+          "e:factor",
+          "3.4"
+        ],
+        [
+          "e:gamma",
+          "10.1"
+        ],
+        [
+          "e:lambda",
+          "1.3"
+        ],
+        [
+          "e:law",
+          "7.1"
+        ],
+        [
+          "e:local",
+          "6.1"
+        ],
+        [
+          "e:normal",
+          "7.2"
+        ],
+        [
+          "e:perturb",
+          "7.3"
+        ],
+        [
+          "e:point",
+          "8.1"
+        ],
+        [
+          "e:quantile",
+          "9.4"
+        ],
+        [
+          "e:remove",
+          "2.1"
+        ],
+        [
+          "e:small",
+          "9.1"
+        ],
+        [
+          "e:tangent",
+          "3.1"
+        ],
+        [
+          "e:variance",
+          "9.3"
+        ],
+        [
+          "e:window",
+          "1.2"
+        ],
+        [
+          "e:withdraw",
+          "3.2"
+        ],
+        [
+          "l:star",
+          "6.2"
+        ],
+        [
+          "l:tangent",
+          "3.1"
+        ],
+        [
+          "lem:completion",
+          "2.1"
+        ],
+        [
+          "p:forced",
+          "3.2"
+        ],
+        [
+          "p:local",
+          "6.1"
+        ],
+        [
+          "t:extension",
+          "1.2"
+        ],
+        [
+          "t:profile",
+          "1.1"
+        ],
+        [
+          "t:window",
+          "1.3"
+        ]
+      ],
+      "matches_displayed_mathematics_after_header_translation": true,
+      "clean_rebuild_matches_recorded_by_typesetter": true
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "subsets": 1024,
+  "maximal_independent": 15,
+  "oriented_minima": 10,
+  "admissible_halves": 60,
+  "checks": 300,
+  "strict_or_normal_activations": 9360,
+  "least_edge_price": "1/12",
+  "margins": [
+    [
+      "general",
+      "0",
+      50
+    ],
+    [
+      "general",
+      "187/1200",
+      30
+    ],
+    [
+      "general",
+      "189/400",
+      5
+    ],
+    [
+      "general",
+      "3/800",
+      20
+    ],
+    [
+      "general",
+      "37/200",
+      20
+    ],
+    [
+      "general",
+      "39/400",
+      5
+    ],
+    [
+      "general",
+      "87/200",
+      20
+    ],
+    [
+      "neighbour",
+      "0",
+      150
+    ]
+  ],
+  "arithmetic_gaps": [
+    "919/48000000",
+    "3301/6000000"
+  ]
+}

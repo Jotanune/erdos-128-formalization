@@ -1,0 +1,60 @@
+[
+  {
+    "order": 10,
+    "offsets": 1,
+    "capacity_denominator": 20,
+    "core_capacity": 2,
+    "wing_capacity": 2,
+    "core_patterns": 81,
+    "alpha": "2/5",
+    "cut": "3/100",
+    "minimum": "1/50",
+    "cut_numerator": 12,
+    "minimum_numerator": 8
+  },
+  {
+    "order": 16,
+    "offsets": 1,
+    "capacity_denominator": 44,
+    "core_capacity": 5,
+    "wing_capacity": 2,
+    "core_patterns": 1296,
+    "alpha": "5/11",
+    "cut": "3/242",
+    "minimum": "5/484",
+    "cut_numerator": 24,
+    "minimum_numerator": 20
+  },
+  {
+    "order": 22,
+    "offsets": 2,
+    "capacity_denominator": 64,
+    "core_capacity": 7,
+    "wing_capacity": 2,
+    "core_patterns": 4096,
+    "alpha": "7/16",
+    "cut": "9/512",
+    "minimum": "7/512",
+    "cut_numerator": 72,
+    "minimum_numerator": 56
+  },
+  {
+    "order": 28,
+    "offsets": 3,
+    "capacity_denominator": 84,
+    "core_capacity": 9,
+    "wing_capacity": 2,
+    "core_patterns": 10000,
+    "alpha": "3/7",
+    "cut": "1/49",
+    "minimum": "3/196",
+    "cut_numerator": 144,
+    "minimum_numerator": 108
+  },
+  {
+    "order": 2,
+    "alpha": "1/2",
+    "cut": "0",
+    "minimum": "0"
+  }
+]

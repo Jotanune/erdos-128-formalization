@@ -1,0 +1,179 @@
+{
+  "by_directory": {
+    "Balance": {
+      "compiled_call_files": 3,
+      "compiled_calls": 3,
+      "compiled_report_files": 7,
+      "compiled_reports": 10,
+      "modules": 140,
+      "prints": 154
+    },
+    "Bound23": {
+      "compiled_call_files": 0,
+      "compiled_calls": 0,
+      "compiled_report_files": 0,
+      "compiled_reports": 0,
+      "modules": 5,
+      "prints": 9
+    },
+    "Colours": {
+      "compiled_call_files": 0,
+      "compiled_calls": 0,
+      "compiled_report_files": 0,
+      "compiled_reports": 0,
+      "modules": 34,
+      "prints": 92
+    },
+    "Density": {
+      "compiled_call_files": 48,
+      "compiled_calls": 48,
+      "compiled_report_files": 54,
+      "compiled_reports": 63,
+      "modules": 81,
+      "prints": 122
+    },
+    "Erdos128": {
+      "compiled_call_files": 0,
+      "compiled_calls": 0,
+      "compiled_report_files": 0,
+      "compiled_reports": 0,
+      "modules": 20,
+      "prints": 70
+    },
+    "Even": {
+      "compiled_call_files": 1,
+      "compiled_calls": 1,
+      "compiled_report_files": 1,
+      "compiled_reports": 1,
+      "modules": 7,
+      "prints": 6
+    },
+    "HostData": {
+      "compiled_call_files": 0,
+      "compiled_calls": 0,
+      "compiled_report_files": 0,
+      "compiled_reports": 0,
+      "modules": 26,
+      "prints": 33
+    },
+    "OMA": {
+      "compiled_call_files": 0,
+      "compiled_calls": 0,
+      "compiled_report_files": 0,
+      "compiled_reports": 0,
+      "modules": 1,
+      "prints": 1
+    },
+    "Region": {
+      "compiled_call_files": 0,
+      "compiled_calls": 0,
+      "compiled_report_files": 0,
+      "compiled_reports": 0,
+      "modules": 10,
+      "prints": 12
+    },
+    "Selection": {
+      "compiled_call_files": 0,
+      "compiled_calls": 0,
+      "compiled_report_files": 0,
+      "compiled_reports": 0,
+      "modules": 34,
+      "prints": 142
+    },
+    "Tariff": {
+      "compiled_call_files": 0,
+      "compiled_calls": 0,
+      "compiled_report_files": 5,
+      "compiled_reports": 5,
+      "modules": 57,
+      "prints": 63
+    },
+    "Universal": {
+      "compiled_call_files": 0,
+      "compiled_calls": 0,
+      "compiled_report_files": 0,
+      "compiled_reports": 0,
+      "modules": 12,
+      "prints": 16
+    },
+    "Verify": {
+      "compiled_call_files": 0,
+      "compiled_calls": 0,
+      "compiled_report_files": 0,
+      "compiled_reports": 0,
+      "modules": 14,
+      "prints": 9
+    }
+  },
+  "data_bytes": 5904878,
+  "data_files": 113,
+  "data_sha256": "1a3a1cae10fadcdef3013790e2eb0c463f33e2de51cb608f24ce72d9121b1510",
+  "diagnostic_modules": [
+    "Bound23.Rounding",
+    "Colours.Coins",
+    "Colours.Sample",
+    "Colours.Selector",
+    "Density.Sample",
+    "Density.Seed",
+    "OMA.Sparse",
+    "Region.Cut",
+    "Universal.Sampling"
+  ],
+  "files_sha256": "5f46214afa5f660f6449b79fe51c26ebb36516393e62b70a7d382888b304aa95",
+  "library_boundary": [
+    "Lean.Elab.Term",
+    "Mathlib.Algebra.BigOperators.Field",
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Pi",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Sigma",
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Algebra.Order.BigOperators.Ring.Finset",
+    "Mathlib.Combinatorics.SimpleGraph.Basic",
+    "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+    "Mathlib.Data.Fin.Tuple.Basic",
+    "Mathlib.Data.Finset.Max",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.Data.Fintype.EquivFin",
+    "Mathlib.Data.Fintype.Option",
+    "Mathlib.Data.Fintype.Perm",
+    "Mathlib.Data.Fintype.Powerset",
+    "Mathlib.Data.Nat.Bitwise",
+    "Mathlib.Data.Rat.Cast.Order",
+    "Mathlib.Data.Real.Archimedean",
+    "Mathlib.Data.Real.Basic",
+    "Mathlib.Data.Real.Sqrt",
+    "Mathlib.Data.Set.Card",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Topology.Algebra.Ring.Real",
+    "Mathlib.Topology.ContinuousOn",
+    "Mathlib.Topology.Order.Basic"
+  ],
+  "project_total": {
+    "compiled_call_files": 52,
+    "compiled_calls": 52,
+    "compiled_report_files": 67,
+    "compiled_reports": 79,
+    "modules": 441,
+    "prints": 729
+  },
+  "roots": {
+    "Density.Complete": "288e481b0989ca4af2afe36574027a5b09770ed3d310da7264a6f292da83e32e",
+    "Density.Conversion": "9efa6f2c0bec6454cbf8548ad74d066217b084aa6f97b54d8c79e1b02ff7e677",
+    "Density.Main": "d2f3c13a46cdb5489c87f7cb46419928913c374692a72694d9c964a03815d08f",
+    "Density.Ready": "263642ec46cd9af2d702f47441a5a801041a6cdd745c34c265d252896d600b19",
+    "Tariff.Main": "6bd4221ef3a61d49d7928098c96c1b2313f593f318144be70a9731973870588c"
+  },
+  "status": "PASS",
+  "terminal_logs": {
+    "Density.Complete": "'L128.Density.Data.all_negative' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+    "Density.Conversion": "'L128.Density.certified' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Density.Kit.threshold_actual' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Density.Kit.scaled' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Density.Kit.graph_case' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Density.Kit.discrete' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+    "Density.Main": "L128.Density.weighted.{u} {V : Type u} [Fintype V] {G : SimpleGraph V} {A : V → V → ℝ} {w : V → ℝ}\n  (h : L128.Colours.Scene G w A) {b : ℝ} (hb : 1 / 50 ≤ b) (high : b ≤ L128.Colours.beta A w) :\n  7751 / 800 * b < L128.Colours.rho A w\nL128.Density.intensities.{u} {V : Type u} [Fintype V] {A : V → V → ℝ} {w : V → ℝ} (hw : Erdos128.Normalized w)\n  (hs : ∀ (i j : V), A i j = A j i) (lo : ∀ (i j : V), 0 ≤ A i j) (hi : ∀ (i j : V), A i j ≤ 1)\n  (tf : ∀ (i j k : V), A i j ≠ 0 → A j k ≠ 0 → A k i = 0) {b : ℝ} (hb : 1 / 50 ≤ b) (high : b ≤ L128.Colours.beta A w) :\n  7751 / 800 * b < L128.Colours.rho A w\nL128.Density.physical.{u} {V : Type u} [Fintype V] {G : SimpleGraph V} {A : V → V → ℝ} {w : V → ℝ}\n  (h : L128.Colours.Scene G w A) (hr : L128.Colours.rho A w ≤ 7751 / 40000) :\n  ∃ f, Erdos128.PhysicalHalf w f ∧ L128.Colours.E A f < 1 / 50\nL128.Density.simple.{u} {V : Type u} [Fintype V] {G : SimpleGraph V} {w : V → ℝ} (tf : Erdos128.TriangleFree G)\n  (hw : Erdos128.Normalized w) (hr : 2 * Erdos128.energy G w ≤ 7751 / 40000) :\n  ∃ f, Erdos128.PhysicalHalf w f ∧ Erdos128.energy G f < 1 / 50\nL128.Density.original.{u} {V : Type u} [Fintype V] {G : SimpleGraph V} {w : V → ℝ} (tf : Erdos128.TriangleFree G)\n  (hw : Erdos128.Normalized w) {b : ℝ} (hb : 1 / 50 ≤ b) (high : b ≤ L128.Bound23.beta G w) :\n  7751 / 800 * b < 2 * Erdos128.energy G w\nL128.Density.ordinary {W : Type} [Fintype W] {H : SimpleGraph W} (tf : Erdos128.TriangleFree H)\n  (hn : 0 < Fintype.card W) (he : 80000 * H.edgeSet.ncard ≤ 7751 * Fintype.card W ^ 2) :\n  ∃ D, D.card = Fintype.card W / 2 ∧ 50 * (SimpleGraph.induce (↑D) H).edgeSet.ncard < Fintype.card W ^ 2\n'L128.Density.weighted' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Density.intensities' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Density.physical' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Density.simple' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Density.original' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Density.ordinary' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+    "Density.Ready": "'L128.Density.Data.checked' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+    "Tariff.Main": "L128.Tariff.rates_valid.{u} (r : L128.Tariff.Rate) (h : r ∈ L128.Tariff.rates) : L128.Tariff.Valid r\n'L128.Tariff.rates_valid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n"
+  },
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+}

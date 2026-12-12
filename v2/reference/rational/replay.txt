@@ -1,0 +1,38 @@
+SHA256 422 files checked
+CHECK check_join
+CHECK check_selection
+CHECK check_catalogues
+01 S149/verify.py 25.547s
+02 S170G/receive.py 11.422s
+03 S170J/verify.py 6.047s
+04 S170R/rebuild.py 23.172s
+05 S172G/receive.py 38.281s
+06 S173J/verify.py 8.922s
+07 S173R/audit_sum.py 29.703s
+08 S203/base203.py 14.672s
+09 S203/quota203.py 5.281s
+10 S203/odd203.py 34.813s
+11 S203N/check.py 57.937s
+12 S203R/curvature.py 0.125s
+13 S203R/verify.py 11.422s
+14 S203R/physical.py 5.406s
+15 S203/ten203.py 77.844s
+16 S203T/compare.py 5.359s
+17 S176J/verify.py 7.360s
+18 S177G/replay.py 36.828s
+19 S203/aggregate203.py 0.609s
+20 S203/direct203.py 0.625s
+21 S189J/verify.py 78.422s
+22 S210/quota210.py 9.172s
+23 S210/fixed210.py 1.469s
+24 S210N/verify.py 51.843s
+25 S210R/verify.py 40.735s
+26 S210/replay210.py 34.797s
+27 S210G/gram.py 9.078s
+28 S210G/polar.py 29.562s
+29 S210G/compare.py 1.953s
+30 S210G/join.py 0.454s
+31 S210/assemble210.py 4.484s
+PASS exact certificate replay for beta < 23/1000, 31 readers and 3 additional checks
+The analytic arguments and external partition theorems remain mathematical inputs.
+elapsed_seconds 670.844

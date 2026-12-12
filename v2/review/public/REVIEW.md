@@ -1,0 +1,34 @@
+# Internal review of the strict 23/1000 bound
+
+12 December 2026 · [Español](REVIEW.es.md) · [Reproduction record](reproduction.json) · [Arithmetic supplement](supplement/README.md)
+
+**Finding.** The written argument, with the support convention below, and the reproduced rational certificates support the strict bound for nonnegative real weights of mass one on every finite simple triangle-free graph. The review found no remaining mathematical defect in this chain. The proof uses two published balanced-partition theorems. This internal audit used AI assistance. It does not constitute external refereeing or establish the scope of a separate formal proof in Lean.
+
+## From the graph to the contradiction
+
+Every edge is counted once in $E(f)=f^\top Af/2$. A physical half satisfies $0\le f\le w$ and $\sum f=1/2$. If every half cost at least $b=23/1000$, then $w/2$ would give $\rho=w^\top Aw\ge 8b$. The disjoint neighbourhoods of the endpoints of every edge give $\sum_i w_i(Aw)_i^2\le\rho/2$, so $\rho\le1/2$. This uses neither positive minimum weight nor maximization over the simplex. In the uniform case, moving mass between two partial entries is concave along that line. Successive endpoint choices and deletion of a possible last fractional coordinate give $\lfloor n/2\rfloor$ vertices with fewer than $23n^2/1000$ internal edges for $n\ge1$.
+
+The six exclusion intervals meet at $2617/10000$, $59/200$, $157107/500000$, $15763/50000$ and $3197/10000$. Each is closed. The coarse first table already reaches the first junction. No extra endpoint optimization is needed. The objective signs in order are $-1,0,0,1,1,0$. With Bernstein weights $B_j$ and the law $\pi$ of eight independent sample positions, the proof gives
+\[
+  10^{30}a\rho\le\sum_{j,i}B_j\pi_iU_{ji}.
+\]
+The right side is at most the largest entry. For each of the six objectives this is strictly less than the smaller signed endpoint value on the interval being excluded. The smallest integer gap equals $49369467845148332737073$. The comparison proves strictness at the stated threshold, with no inference about a lower threshold. The target $1/50$ remains open.
+
+The sampling is with replacement. Conditional squares use the actual sampled roots and a shared identification of their type. The product ignores cross edges between the two remaining groups. No division by the mass of a particular vertex or by a Bernstein weight is required. Permutations act on positions, including when vertices coincide. Deleting a pair from nine positions with an edge indicator requires division by all 36 pairs. Its marginal is $\rho\pi_7$. This identity only replaces the corresponding signed term after the nodes have been combined.
+
+## Review findings and controls
+
+In the basic filling argument a maximum residual degree was defined on the positive support. A pointwise claim about a fraction extended beyond that support can fail. Three disjoint edges with mass $1/6$ at each endpoint and an extra vertex $x$ of weight zero joined to one endpoint of each edge give a counterexample to the auxiliary claim. At $k=5$ the formula gives $-1/20$ at $x$ for a nonadjacent positive root. Set the fraction equal to $1/k$ outside the residual support and take the weighted operator on the support. This repairs the claim, leaves the pointwise mean unchanged and affects neither the subweights nor any energy or certificate entry. The guides in the archive specify this convention.
+
+The stronger selection lemma uses [Balogh, Clemen and Lidický, Theorems 1.1 and 1.6](https://arxiv.org/pdf/2203.15764v1#page=2), [published article](https://doi.org/10.1016/j.ejc.2023.103841). The bounds $n^2/16$ and $n^2/36$ apply to the sum of internal edges in the two and three balanced classes for sufficiently large divisible orders. Independent cloning with a sufficiently large common denominator, a uniform choice of class and a compactness argument for the finitely many projected columns transfer these bounds to expected costs $M^2/32$ and $M^2/108$ at total mass $M$. The partition theorems themselves remain external. [Earlier work by qper74](https://github.com/qper74/erdos-128-sparse-halves/blob/dc4c689fb9a9efa390d7d7d37356c3515521cbc4/problems/erdos-128/cut_profiles.md#L57-L88) gives the normalized estimate $5/8$ and the example forcing at least $16/27$. The exact interpolation test recovered all 199 positive coefficients used by the local proof of $16/27$.
+
+The review traced both orientations of a purchase, the retention of independent pieces, and the three quota chambers, including the zero-demand, zero-supply intersection. It checked the compact first-contact argument for heavy-side curvature, the seven interval refinements and the induction on positive support for density-dependent selection. It also checked the placement of nonnegative terms and the joint transport of signed terms. For the ten-position central law the physical slope must retain its original endpoint even after the affine law has been restricted. Deliberately changing both yields 4,183 negative residuals among 12,172 host classes. The incorrect alternative and its witness remain recorded in [the controls](supplement/controls.json).
+
+The independent catalogue check verifies the 410, 1,897 and 12,172 classes at orders eight, nine and ten by counting labelled extensions and testing quotient isomorphisms with twin multiplicities. It checks all 17,073 single deletions and 547,740 pair deletions used in the test. A further calculation starts from pairs of flags and enumerates admissible cross edges. This recovers 15,176 residuals and 17,220 coordinates in fourteen nine-position rows. The three minima of the shared law in units of $9!$ are 321120, 161280 and 212096.
+
+## Reproduction
+
+The unmodified historical archive passed its 31-step command in 598.468 seconds. A separate clean extraction of the public certificate package passed all 31 readers and three extra checks in 624.344 seconds under CPython 3.12.10. The full in-memory high-density receipt was matched against its archived copy. Reader access lists matched the documented dependencies. Files remained unchanged. Five deliberately invalid inputs were rejected.
+
+The additional arithmetic export observes the original summands without editing the readers. The 10,951 paid occurrences, 672 Gram blocks containing 23,660 squares, 1,078 guards, 304 signed links and three nonzero objectives form 13,008 grouped terms. An independent integer sum after upward rounding of each contribution reproduced all 5,740 table coordinates. Repeating the export from the certificate package reproduced the six compressed files byte for byte. The [manifest](SHA256SUMS) and [documentation](supplement/README.md) identify these files. The correspondence of physical graphs with the row inequalities still requires the mathematical arguments in the paper and the archive guides.
+

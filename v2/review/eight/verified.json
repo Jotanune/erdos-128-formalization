@@ -1,0 +1,580 @@
+{
+  "N": 47157955586297880400272613071785430594300070015158851591728971128426530198416574753180670490923414990856821153363677892442463481120753750625000000000000000000,
+  "blocks": [
+    {
+      "congruence": "f7b177547711fb4ddb645e821d72d371640af5701226f2f7042f03bc4e1e3251",
+      "excluded": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gram": "64c47f7fa70b9cc72aa85213c08e6810090cfec7b1ed098683296b035a2ad61f",
+      "k": 0,
+      "n": 7,
+      "rank": 1,
+      "root": 0,
+      "slack_bits": 907
+    },
+    {
+      "congruence": "ba833de98f0da1b7a8513133969f25294aa15b5007a277ca7144f5840477b59d",
+      "excluded": [
+        10,
+        41,
+        50,
+        53,
+        56
+      ],
+      "gram": "b9cb89a187cbceab2fb5c37e18f724941b5534921eaa23fdea88dfefef2ba4e6",
+      "k": 2,
+      "n": 57,
+      "rank": 52,
+      "root": 0,
+      "slack_bits": 875
+    },
+    {
+      "congruence": "5ffbb105d10d5cdcce8f91250dd9e9402240fe7361710823d346efb4cfeacfe7",
+      "excluded": [
+        6,
+        23,
+        30,
+        32
+      ],
+      "gram": "3ac7dc2d6a97cafe3d71f43cc9b1c1877ef22792aafe48e9b12d4b381cb03ed9",
+      "k": 2,
+      "n": 34,
+      "rank": 30,
+      "root": 1,
+      "slack_bits": 873
+    },
+    {
+      "congruence": "0f61a120d22f1bf2ba9c7c9f12a3e425e9f103e4b10139cef9fcee47c037335f",
+      "excluded": [
+        136
+      ],
+      "gram": "b5e7fd752ac28285a0a6c6cf69652d16faf8fbe9efd3aacdeba30013044671b6",
+      "k": 4,
+      "n": 177,
+      "rank": 176,
+      "root": 0,
+      "slack_bits": 880
+    },
+    {
+      "congruence": "69f07b144ea39fc32cf68f0ed0dcc39105e3f8b6cbaeafc82846ec14406b4613",
+      "excluded": [
+        78
+      ],
+      "gram": "baec1fb39139a44c896406080b91fceaeb021965a506b07ce97ccfa862d9bea4",
+      "k": 4,
+      "n": 110,
+      "rank": 109,
+      "root": 1,
+      "slack_bits": 877
+    },
+    {
+      "congruence": "a56d112f155295b5ae889c4f3bfd3eec5033e2c14548fc00774debb099bc9e00",
+      "excluded": [
+        55
+      ],
+      "gram": "648772c862b09a15c4474d2ca4bc9487dfbe6f59e278143812c4bc3bca0dcf1a",
+      "k": 4,
+      "n": 81,
+      "rank": 80,
+      "root": 3,
+      "slack_bits": 875
+    },
+    {
+      "congruence": "21b05861767f8a2da977b0c0b29770fc5b5f275f8c8803716aa8029882df4177",
+      "excluded": [
+        45
+      ],
+      "gram": "9fb7ee284ac7068a232623882ece03ee9cb04d7e954845303a6faacbf3bcefca",
+      "k": 4,
+      "n": 67,
+      "rank": 66,
+      "root": 11,
+      "slack_bits": 876
+    },
+    {
+      "congruence": "da3cf2db38a8c6deeb15e11cea2b01e648f6cd01c2f80f35e052ec9418c07a2d",
+      "excluded": [
+        45
+      ],
+      "gram": "00551bc2b09e4052803e59b77d9b1a0e102e2304d19956768bf5a5898679b1fa",
+      "k": 4,
+      "n": 70,
+      "rank": 69,
+      "root": 12,
+      "slack_bits": 874
+    },
+    {
+      "congruence": "b331889407bfe497a592ec2b1a831b24e2f52447a2b97dd23b9425f0c15698ea",
+      "excluded": [
+        36
+      ],
+      "gram": "92447b97b5b8bee3bd1600f51206e4a44e40b30b99ec6b406b26f9c496e4447b",
+      "k": 4,
+      "n": 57,
+      "rank": 56,
+      "root": 13,
+      "slack_bits": 875
+    },
+    {
+      "congruence": "fe8bef43a2145e2e2dc8649cae682180a07740ccd3de4e1cb37c1ea23c1374a7",
+      "excluded": [
+        28
+      ],
+      "gram": "aff2516db7dc660f075ed74d7573ee31753bc225f7414ac52888d837449a41b4",
+      "k": 4,
+      "n": 46,
+      "rank": 45,
+      "root": 30,
+      "slack_bits": 873
+    },
+    {
+      "congruence": "1544707c7fc2250ce47627b469d21c88e79c8eb00516cb3d75d38c281acd6bc7",
+      "excluded": [],
+      "gram": "9da97cf83e0d59b0ad954ae10c71e847391d1589ec0b0aecf36c7c170710c7c9",
+      "k": 6,
+      "n": 64,
+      "rank": 64,
+      "root": 0,
+      "slack_bits": 892
+    },
+    {
+      "congruence": "da738b2991d8af4f05d56862ca95e892f9292f91ff434b1b6ab8f9bf0f6866e3",
+      "excluded": [],
+      "gram": "bd964e360e4ee8e14ac2a5bfa1efb1a10efad384f6a8088dbd2ac43a7fa73b7a",
+      "k": 6,
+      "n": 48,
+      "rank": 48,
+      "root": 1,
+      "slack_bits": 889
+    },
+    {
+      "congruence": "414b07c7044fcf1e7b13e4657dd8ed52969838c2f26731f03c7ecb6ddb96ab16",
+      "excluded": [],
+      "gram": "4ee3792767f39ed09607698b46f7a4f5ad43191e6e7efc9d0dced994be515222",
+      "k": 6,
+      "n": 40,
+      "rank": 40,
+      "root": 3,
+      "slack_bits": 888
+    },
+    {
+      "congruence": "8c7c8eeeb948fff74017d4a4826773fa4fb0a89fa7f8722d516996f308df8135",
+      "excluded": [],
+      "gram": "6ba242e1325ddf400973d80e11b76450df641bae8be5e1fab99da703cb1c2fe5",
+      "k": 6,
+      "n": 36,
+      "rank": 36,
+      "root": 11,
+      "slack_bits": 887
+    },
+    {
+      "congruence": "bdc31b8df30d20d01a8bb619adb53b73b675d26866ed02e3b79a56783c51ab6a",
+      "excluded": [],
+      "gram": "ef1beff38f406fba5c215489ef1ae492076500c3680e856deedd85723a647485",
+      "k": 6,
+      "n": 36,
+      "rank": 36,
+      "root": 12,
+      "slack_bits": 886
+    },
+    {
+      "congruence": "11d6505bd233e853eb632e39ffdfb4273c5ceec53b6f8ea32d964cb9d78a769d",
+      "excluded": [],
+      "gram": "3eb33fcf94cbb4eefb7a0317e56383b3fd4358b12af7ae72cb5662a81c638236",
+      "k": 6,
+      "n": 32,
+      "rank": 32,
+      "root": 13,
+      "slack_bits": 886
+    },
+    {
+      "congruence": "93dae4f7147979333bfd860246aa8c452c396313a0423826a6aa179c9e324790",
+      "excluded": [],
+      "gram": "9973ced13cc7cfe9392f03d40040ac55f86971c82864bf2a1ef130175ebfeefe",
+      "k": 6,
+      "n": 28,
+      "rank": 28,
+      "root": 30,
+      "slack_bits": 886
+    },
+    {
+      "congruence": "f990350f21aa94b322b7685fc5d11d836cb720b26d133a7e0b9db4bdfd48312a",
+      "excluded": [],
+      "gram": "ecb6ac5297eb2ea71795438bf30a628905148462ad6e65d7d1c1e08511d14fef",
+      "k": 6,
+      "n": 34,
+      "rank": 34,
+      "root": 75,
+      "slack_bits": 887
+    },
+    {
+      "congruence": "ef5739dd2435017ab01809b8b42256461605d6b2d30c8f6299980c4911d76e45",
+      "excluded": [],
+      "gram": "8280d41d31f2b386f01fc6d0d92d0423ea18a779b2e1b6a2c46d638a0f27d38c",
+      "k": 6,
+      "n": 30,
+      "rank": 30,
+      "root": 76,
+      "slack_bits": 885
+    },
+    {
+      "congruence": "9503d859fe21435e1f87f9326a973c2e0382e40b56cde937cd172b2210e636ca",
+      "excluded": [],
+      "gram": "16f1c8576a718536d2e333c72bf5e3032d64f2e9d81ac2d1848f9ab092ae8cc1",
+      "k": 6,
+      "n": 28,
+      "rank": 28,
+      "root": 77,
+      "slack_bits": 886
+    },
+    {
+      "congruence": "f4ebacbc3d519421c5f73332eb7017251f74298217d6ed5f3417a1ff71367244",
+      "excluded": [],
+      "gram": "09e0987a2332a94f396b6adc0e431448838b0fdeecb4082676c4207d7a4b8ea6",
+      "k": 6,
+      "n": 26,
+      "rank": 26,
+      "root": 86,
+      "slack_bits": 884
+    },
+    {
+      "congruence": "9656b264a5d0f52182e00f747b23c55ea08d116fc7fb49d640bf11735862f08b",
+      "excluded": [],
+      "gram": "0c1ba0e73cade7eb4558af2bc186054a3a80ec52b1a4be9f71c6322e9f6e8014",
+      "k": 6,
+      "n": 24,
+      "rank": 24,
+      "root": 94,
+      "slack_bits": 884
+    },
+    {
+      "congruence": "2a2baa3965d83b1df58cdece8cb263e7d2415bdd6d0e18309acc726f8ce25be4",
+      "excluded": [],
+      "gram": "cf8c18dd49b41ee6c423897df765d73339d758d4ffed46eb873e0621235745a1",
+      "k": 6,
+      "n": 22,
+      "rank": 22,
+      "root": 222,
+      "slack_bits": 886
+    },
+    {
+      "congruence": "46cc842fee7891ca4f00b30e910ba5707148f50a77fa8092ad4e74b1508b5722",
+      "excluded": [],
+      "gram": "8a26b7a9ccbc42054ac24b66bd1cff73e80afd83d8b263ea343855f49da386d7",
+      "k": 6,
+      "n": 22,
+      "rank": 22,
+      "root": 236,
+      "slack_bits": 885
+    },
+    {
+      "congruence": "10e3ea643f438ad27988b35619ae3e178b4fb3e45ceed270c59c12ad9f42cd79",
+      "excluded": [],
+      "gram": "d01d16b31e63251f10ac4fc968d9f1c17e3f73a7d965fb5157ce37bdc11d5639",
+      "k": 6,
+      "n": 33,
+      "rank": 33,
+      "root": 1099,
+      "slack_bits": 888
+    },
+    {
+      "congruence": "504bf2f86080191551287af1e06aa5ece4ae7f0b456028398d71863303f4b63d",
+      "excluded": [],
+      "gram": "d301863d25df35ad965f8e7e23831066e775b17ddc68e631c39e067ee9d12ad1",
+      "k": 6,
+      "n": 27,
+      "rank": 27,
+      "root": 1100,
+      "slack_bits": 885
+    },
+    {
+      "congruence": "b9595ffbe84774ba9932de853c580102fe214f8d80f15178396dd64acb0cb487",
+      "excluded": [],
+      "gram": "51bfc209f925d0794d6572ac4f5f97d4b41e23699c0086761a234442d1fcc584",
+      "k": 6,
+      "n": 26,
+      "rank": 26,
+      "root": 1101,
+      "slack_bits": 886
+    },
+    {
+      "congruence": "c83d25f5483fed2217a41a86dd04fe596283ece1492bd0be1e2fea4af3c73a35",
+      "excluded": [],
+      "gram": "5a43f10bb92da2aba84c0138a0ec34222271a1ccc6887a3f523be83f5cc975be",
+      "k": 6,
+      "n": 25,
+      "rank": 25,
+      "root": 1108,
+      "slack_bits": 875
+    },
+    {
+      "congruence": "2946720ccc7a48f0eac99e8441265ed23a8d314e8383d5b5c7b2e6dc6d66241a",
+      "excluded": [],
+      "gram": "932a8539aabc6386deeedc70e0069ed47c3b88c79f57739a43de52f1a1e84bca",
+      "k": 6,
+      "n": 24,
+      "rank": 24,
+      "root": 1109,
+      "slack_bits": 886
+    },
+    {
+      "congruence": "ff292dca9e2dd8f5c3ca14e1cf854d5af95989c8cc26508d6b187a5c06d18bec",
+      "excluded": [],
+      "gram": "8ee0fd8d730f7a1bb446dfd1b34672b6bf24d0d77a76f70e75ba8fb092ea7282",
+      "k": 6,
+      "n": 23,
+      "rank": 23,
+      "root": 1110,
+      "slack_bits": 884
+    },
+    {
+      "congruence": "f433bfeb41c03afcb396658dd84aa1f56415f5e0e2b1885ec0ff337129aa55fd",
+      "excluded": [],
+      "gram": "089d8427bb8fc5a0c35e4357ef0c2bfa4505a64d847d2f3bce87d51086f0e05e",
+      "k": 6,
+      "n": 22,
+      "rank": 22,
+      "root": 1118,
+      "slack_bits": 885
+    },
+    {
+      "congruence": "1f8be3cfc2a43bf950f12c2a50be92795d52f40d317d2c8b83e59cfd08480e29",
+      "excluded": [],
+      "gram": "58ecced280334bd796aee71ff59e485b5acb22281627fef1cf1128a83188d1df",
+      "k": 6,
+      "n": 21,
+      "rank": 21,
+      "root": 1182,
+      "slack_bits": 882
+    },
+    {
+      "congruence": "f65845fe23a4d8f829e96ff103f5231b52cdd484e71c1fa356c5d4917c14134f",
+      "excluded": [],
+      "gram": "d1858e51497dce00aa305bc0ed358000712c2057a8a7b20a2a78f5a8c67b92c5",
+      "k": 6,
+      "n": 27,
+      "rank": 27,
+      "root": 1184,
+      "slack_bits": 884
+    },
+    {
+      "congruence": "5e94b60dd87a2a5fd28f366caa48d47a4f94e603a917159d466359621bd98865",
+      "excluded": [],
+      "gram": "3aec42198a5c0eb15ac26ed58152e66ae52656fedc6716036ae5f502d00e29b5",
+      "k": 6,
+      "n": 24,
+      "rank": 24,
+      "root": 1185,
+      "slack_bits": 884
+    },
+    {
+      "congruence": "0641521789bdca4ca87b8ab8a9558388d21212a53494cbccf5f682d8a515f492",
+      "excluded": [],
+      "gram": "5b948d08fa8331a0500ffa6679bfab2fa15150a839ddcf4232c0de1cbff0d008",
+      "k": 6,
+      "n": 22,
+      "rank": 22,
+      "root": 1187,
+      "slack_bits": 884
+    },
+    {
+      "congruence": "21ba0347e9215cb4263c91b4acef5ce5699747b653adf23723cc3b0bacc8d8c3",
+      "excluded": [],
+      "gram": "646eba1c7598104f44d15bbbeea6d2f3449d4aa01b9cf63769331de8e19c2e40",
+      "k": 6,
+      "n": 21,
+      "rank": 21,
+      "root": 1196,
+      "slack_bits": 883
+    },
+    {
+      "congruence": "baf90f90701808b82109917d162e89c885514cdef7608f4b79c66d9683397434",
+      "excluded": [],
+      "gram": "3a8c7cbff36405bd037d076ad85ac18eee18be11c85b891bfec7cf361111126a",
+      "k": 6,
+      "n": 20,
+      "rank": 20,
+      "root": 1197,
+      "slack_bits": 884
+    },
+    {
+      "congruence": "58002919b61dc16f48c777ecc2a981e26a4cea672166246de9b147d372e41f03",
+      "excluded": [],
+      "gram": "5ec0217ebbe6afc4f1d0018207498fc7f1d472134325b182e4486e36a2cb0b58",
+      "k": 6,
+      "n": 20,
+      "rank": 20,
+      "root": 1246,
+      "slack_bits": 885
+    },
+    {
+      "congruence": "cb464bc8683e2d73d99214024e319fade6b26cfd696a16c57d42fc55b817d4c8",
+      "excluded": [],
+      "gram": "9a4f5d101aac557c47a0217efddd70f7553298067e51fffb814293087ee0bd61",
+      "k": 6,
+      "n": 19,
+      "rank": 19,
+      "root": 1260,
+      "slack_bits": 884
+    },
+    {
+      "congruence": "80e304732ec0e1ff8af3136655302fa7621c6c949e3056ab608f64c4a3a40c69",
+      "excluded": [],
+      "gram": "bee6de37932c0d424946583a2ba0a7779d662e3913a56e93efd352dc5b615f12",
+      "k": 6,
+      "n": 21,
+      "rank": 21,
+      "root": 1456,
+      "slack_bits": 884
+    },
+    {
+      "congruence": "0a6c0f5d8c3f380b216b0d1eb506203d07db8f8b0f2b63abb7cf5879c91ce6fb",
+      "excluded": [],
+      "gram": "1c28daded1dc64a9452e4cb1e14c5f0b8474eabcdf448d22b8df36c3ac39b23e",
+      "k": 6,
+      "n": 19,
+      "rank": 19,
+      "root": 1457,
+      "slack_bits": 884
+    },
+    {
+      "congruence": "023c9fbd4de285c96ae6fa586f932a51b25abc5cfb5eb03ce2a877014312273e",
+      "excluded": [],
+      "gram": "fb4bd94e6dc220710466d03b1ea146575531f3e44c04ebded5e5448e36cf025a",
+      "k": 6,
+      "n": 18,
+      "rank": 18,
+      "root": 1459,
+      "slack_bits": 885
+    },
+    {
+      "congruence": "b7a59fb721deb54e63babd7771dd65405adb06e31536438101f2c97678eb8272",
+      "excluded": [],
+      "gram": "76b93ae9136e033ecee60c8ff56ec45e56d61cbcb72c3055937b8f8dd827fc01",
+      "k": 6,
+      "n": 19,
+      "rank": 19,
+      "root": 3294,
+      "slack_bits": 887
+    },
+    {
+      "congruence": "586cd0a9855ce990b55a03a635d9964e235b9c9f44443be033009602314094ab",
+      "excluded": [],
+      "gram": "c0a327879266e50bf08388180e5e5a24a99f1c3bc23eab07e42c0d963a3a330d",
+      "k": 6,
+      "n": 17,
+      "rank": 17,
+      "root": 3308,
+      "slack_bits": 885
+    },
+    {
+      "congruence": "b25b1aef68377158c7abb5acb3939f73637c473947e715fb7b6095c504c402c0",
+      "excluded": [],
+      "gram": "dc7ef27ab604d0e9eb14ffa73ed32ce288a06257e22f5c8b20515c199bfa9b3c",
+      "k": 6,
+      "n": 18,
+      "rank": 18,
+      "root": 3440,
+      "slack_bits": 882
+    },
+    {
+      "congruence": "2361f1f88832335d915ee1f40327e06cca54185ea4ebe04a3abe0caf26c01671",
+      "excluded": [],
+      "gram": "2610ca96e9a9b0871b00270ae64fa79bb7fb3d0363fbf127f9ac43e990859689",
+      "k": 6,
+      "n": 17,
+      "rank": 17,
+      "root": 3448,
+      "slack_bits": 881
+    },
+    {
+      "congruence": "f13999933b92849c8e15d7c3a4772abfbaa6fea6b01271c36e256907ccd974fc",
+      "excluded": [],
+      "gram": "596f261cece28a1ffc337c82ccf9913284da8162c9b5ac06e42a53210f4c7b2b",
+      "k": 6,
+      "n": 16,
+      "rank": 16,
+      "root": 3576,
+      "slack_bits": 885
+    },
+    {
+      "congruence": "cb8b03e80c4834681bb1ab5ba0de3a12c67853c5be32ca5fdd3354daee77f0fd",
+      "excluded": [],
+      "gram": "6e9c480832c3f32113d92986b0531bc35ee9b0c2c70052691db584a88cc4efdf",
+      "k": 6,
+      "n": 15,
+      "rank": 15,
+      "root": 7672,
+      "slack_bits": 886
+    }
+  ],
+  "centred_rows": 35,
+  "connected": [
+    0,
+    0,
+    1,
+    1,
+    3,
+    6,
+    19,
+    59,
+    267
+  ],
+  "cyclic_expectation": "-226712221750473218096238729357431809288913166932314090904216565482625053600541674243649811976794888324169503166099468249235357617853339819656287525926878190044090089401884333/20959091371687946844565605809682413597466697784515045151879542723745124532629588779191409107077073329269698290383856841085539324942557222500000000000000000000",
+  "cyclic_relative": "-680136665251419654288716188072295427866739500796942272712649696447875160801625022730949435930384664972508509498298404747706072853560019458968862577780634570132270268205652999/3080795910444005011559622759949464933769417110063813748328618171894562055366363775171317600040748102474349731853807345882219466171102785457481849300255343507945000000000000000000000",
+  "derivative_bounds": [
+    0,
+    0,
+    56,
+    672,
+    6720,
+    107520,
+    645120,
+    10321920,
+    82575360
+  ],
+  "first_argument_failed": 375,
+  "host_order": "596eabf5a528b69ec062c482343c38bf14a858b22989c40cb3831e9594d61ec5",
+  "host_rows": 410,
+  "input": "0f21e693306334b6a148f55d0ae47aa5793370cd58bb929fca6d3744835f9066",
+  "joint": {
+    "2": {
+      "positive": 11578,
+      "sha256": "57e1a7d46bcd835a5f2f4be064a6d47fdbb1a0658376596c09e4990e89830d16",
+      "tested": 65536
+    },
+    "3": {
+      "positive": 2716,
+      "sha256": "aba1d35d3f877bca82e7bb943a5b79585450558e57b94e0ac3b7e1ee2955a85e",
+      "tested": 8192
+    },
+    "4": {
+      "positive": 1681,
+      "sha256": "a936f3b2339de2d60c8941a32e0c85f7ff05479a445f76b181eccb8b0d7852da",
+      "tested": 4096
+    }
+  },
+  "labelled": [
+    1,
+    1,
+    2,
+    7,
+    41,
+    388,
+    5789,
+    133501,
+    4682270
+  ],
+  "minimum_probability": "2187801288223499255510496952842549247887461472941824268044273852662047609153778196623539670203410338904701090416880315452564794596113335508159621994951/130994321073049667778535036310515084984166861153219032199247142023407028328934929869946306919231708307935614314899105256784620780890982640625000000000000000",
+  "nullity": 22,
+  "orbits_of_F": 57,
+  "permutations": 16531200,
+  "rank": 1668,
+  "shift": "1/1152921504606846976"
+}

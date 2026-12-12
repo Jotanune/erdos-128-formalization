@@ -1,0 +1,245 @@
+{
+  "ceilings": 5740,
+  "cells": 13626760,
+  "programs": [
+    {
+      "binary_sha256": "25798fcc2f4853b4f30dd6b325036787bda3e8ee786427bcb75d39d5793f8591",
+      "coordinates": 4537470,
+      "exact": 2115375,
+      "families": {
+        "J4": 48,
+        "M10": 342,
+        "extra": 1170,
+        "rules": 1672,
+        "struct": 5
+      },
+      "groups": {
+        "gram": 144,
+        "guard": 231,
+        "link": 76,
+        "objective": 1,
+        "price": 3237
+      },
+      "interval": [
+        "23/125",
+        "2617/10000"
+      ],
+      "negative_multipliers": {
+        "link": 36,
+        "objective": 1
+      },
+      "program": "A",
+      "scale": 1000000000000000000000000000000,
+      "shifted_margins": [
+        5068812992203249755495335,
+        20916038933405782038617911,
+        20946361050654074804743989
+      ],
+      "slope": -1,
+      "support": [
+        "23/125",
+        "59/200"
+      ],
+      "table_sha256": "2f6bab07e90588c8c2bfe60ad8f2dbf5972c077f0893c9473e4208abc065b0b5",
+      "terms": 3689
+    },
+    {
+      "binary_sha256": "ca9c19d5a18a1db2fdb5e8bdadecd1b16fab04a72f50980f948aa96697b185b8",
+      "coordinates": 4343130,
+      "exact": 1669967,
+      "families": {
+        "I22a": 3,
+        "affine": 10,
+        "linear": 18,
+        "pairs": 1170,
+        "pin": 1,
+        "quota": 154,
+        "reserve": 50,
+        "rules": 1672,
+        "ten": 2
+      },
+      "groups": {
+        "gram": 144,
+        "guard": 231,
+        "link": 76,
+        "price": 3080
+      },
+      "interval": [
+        "2617/10000",
+        "59/200"
+      ],
+      "negative_multipliers": {
+        "link": 27
+      },
+      "program": "B",
+      "scale": 1000000000000000000000000000000,
+      "shifted_margins": [
+        86445673365649509822173,
+        49369467845148332737073,
+        58106500541799331586211
+      ],
+      "slope": 0,
+      "support": [
+        "2617/10000",
+        "59/200"
+      ],
+      "table_sha256": "176e665c61ff598f43f1c308ee12d4b50216249693afd795486e0c2e45f9f5e2",
+      "terms": 3531
+    },
+    {
+      "binary_sha256": "ec3616768c31e137c5b94da475683f5992293fbe1a1d5aff2d04d511dc2527f6",
+      "coordinates": 278800,
+      "exact": 208714,
+      "families": {
+        "native": 29,
+        "nine": 5,
+        "odd": 1,
+        "quota": 6,
+        "reserve": 10,
+        "ten": 1
+      },
+      "groups": {
+        "gram": 96,
+        "guard": 154,
+        "link": 38,
+        "price": 52
+      },
+      "interval": [
+        "59/200",
+        "157107/500000"
+      ],
+      "negative_multipliers": {
+        "link": 19
+      },
+      "program": "C",
+      "scale": 1000000000000000000000000000000,
+      "shifted_margins": [
+        271726434919421949297506333,
+        271726434755294356785217490
+      ],
+      "slope": 0,
+      "support": [
+        "59/200",
+        "157107/500000"
+      ],
+      "table_sha256": "56a7b7c3d7884149dc518a4fd585de3f7f2c06a8d797c0cc855a8dd131909815",
+      "terms": 340
+    },
+    {
+      "binary_sha256": "899ed5b936bcf0f80c05a5b89d2bdaac9612f6c28e6450e96c7176443a1b043f",
+      "coordinates": 1696580,
+      "exact": 808142,
+      "families": {
+        "J4": 12,
+        "extra": 185,
+        "hinge": 242,
+        "low": 164,
+        "rules": 1002,
+        "shear": 160,
+        "struct": 15
+      },
+      "groups": {
+        "gram": 96,
+        "guard": 154,
+        "link": 38,
+        "objective": 1,
+        "price": 1780
+      },
+      "interval": [
+        "157107/500000",
+        "15763/50000"
+      ],
+      "negative_multipliers": {
+        "link": 20
+      },
+      "program": "D",
+      "scale": 1000000000000000000000000000000,
+      "shifted_margins": [
+        1067755638237624294597105,
+        920742420988389918447604
+      ],
+      "slope": 1,
+      "support": [
+        "59/200",
+        "15763/50000"
+      ],
+      "table_sha256": "b8eac0d9a6912b35107c1559bc663e494404d18ef618d927d98128ff4f39b143",
+      "terms": 2069
+    },
+    {
+      "binary_sha256": "5d1add68a4ab70b489d3947907f5b94ee2159eb3ef3d87aa920fb8e77cc6d46e",
+      "coordinates": 1430900,
+      "exact": 719197,
+      "families": {
+        "J4": 12,
+        "extra": 185,
+        "hinge": 242,
+        "rules": 1002,
+        "struct": 15
+      },
+      "groups": {
+        "gram": 96,
+        "guard": 154,
+        "link": 38,
+        "objective": 1,
+        "price": 1456
+      },
+      "interval": [
+        "15763/50000",
+        "3197/10000"
+      ],
+      "negative_multipliers": {
+        "link": 19
+      },
+      "program": "E",
+      "scale": 1000000000000000000000000000000,
+      "shifted_margins": [
+        2296509015755264000311643,
+        2261292016828215609641290
+      ],
+      "slope": 1,
+      "support": [
+        "59/200",
+        "3197/10000"
+      ],
+      "table_sha256": "f2cf9bb8091ba3521e70bd7faffdb6b6b130122025826a64db9a97ccba5dce4f",
+      "terms": 1745
+    },
+    {
+      "binary_sha256": "5d13b892a9d2e13391082e31240e5da29743fcb9403431e8c265654389bf066b",
+      "coordinates": 1339880,
+      "exact": 695387,
+      "families": {
+        "extra": 290,
+        "rules": 1056
+      },
+      "groups": {
+        "gram": 96,
+        "guard": 154,
+        "link": 38,
+        "price": 1346
+      },
+      "interval": [
+        "3197/10000",
+        "1/2"
+      ],
+      "negative_multipliers": {
+        "link": 12
+      },
+      "program": "F",
+      "scale": 1000000000000000000000000000000,
+      "shifted_margins": [
+        8318074213990244907076596973,
+        8420414274380759391013199339
+      ],
+      "slope": 0,
+      "support": [
+        "3197/10000",
+        "1/2"
+      ],
+      "table_sha256": "5a683d020f29d02d3b9508d5cb6ea90b4f928c804ede27bbac89f1d57b9f18d6",
+      "terms": 1634
+    }
+  ],
+  "terms": 13008
+}

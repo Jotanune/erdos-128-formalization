@@ -1,0 +1,3280 @@
+{
+  "closure": {
+    "Bound23.Minimum": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "f208d20099097ac464fcfbb72525bd38a327376b96413f49108ee06b45379646",
+      "source": "d51441c4d35a3b34cc7aac8d9139a8699e68b68ab908bee50d0d011b442eb477"
+    },
+    "Erdos128.BCLTransfer": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "f63996775fe53cbaff8dfcdd8398dc11bcf15c886492706fb5ae330015e3c7b8",
+      "source": "125fa59ae06c6a9ab1b5ed8d3d8cbf2127c122311a60caa8fea0a57b7253b0c9"
+    },
+    "Erdos128.BCLWeightedTransfer": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "71825c8b50ec85f790bf7543fe2c18dd6f1fe426463f8c32409c0b78a5a4be83",
+      "source": "a231259e1747b61f7d8d876fe71e0048a8b4616a954ec4f870122e47018afcff"
+    },
+    "Erdos128.BoundaryGuard": {
+      "axioms": [],
+      "key": "bdf4f9b27da53de69d3f6f0dd5fa9d564ae8584a5e9ff477699d1687c3ba2305",
+      "source": "bcd309a8b32595d9b5511b4c502da42ed41bd8003ad582ac67d3f5f478bc2108"
+    },
+    "Erdos128.CutHalves": {
+      "axioms": [],
+      "key": "7cf12f5ae024cdcdb98e5914089497b5b57993d9cfc413350577759f6db99a21",
+      "source": "5a2d0e352f66fbd605a536d92ca0e54ab68ff1ec4603ed57fe73b12f159f207a"
+    },
+    "Erdos128.Definitions": {
+      "axioms": [],
+      "key": "45e0dff1f12fe6d66b1c6eb77bb99b01890f36d8b39e9a459ddceb40ccf27fc8",
+      "source": "43f3750bd8390431d178d9c014b40d1da347ae529c0a91899d821017dec554dc"
+    },
+    "Erdos128.DegreeLaw": {
+      "axioms": [],
+      "key": "f8ec4931a478428b2166ad8ea95e8eb984536c91863fd44a2c0e81f24563e560",
+      "source": "5b813430a3ed588fca4cf12feca02e652f5dab32b1fb5baa95e558de07151282"
+    },
+    "Erdos128.DeletedCutCompletion": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "c542cf1f7fa6d0fd628be73121c84773d7993194b71e90fe5cffe939f043cb65",
+      "source": "4901ab9c4ceaf150317dbf1ed3330cd89a64698f4860b821f2813ece4d8dd288"
+    },
+    "Erdos128.EdgeVariance": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "322e0be3fe02567db845567176ae01608ad0149a1cb4d7fd16d29d7811d5a0b2",
+      "source": "7e00a68e402e7ff609d3d8257f4fad3261cea754e407ab0c4895a3f02b68e392"
+    },
+    "Erdos128.GramFactor": {
+      "axioms": [],
+      "key": "03e16cea3a96e07dc9c0db1d70d0cc3f4b6744edc54f9c72c0f24990d7d6ae6b",
+      "source": "58a62122e2f5895a9aba55512e8c87ce7be31aecfcf8256d72e9da6fc10f5ccd"
+    },
+    "Erdos128.GraphMoment": {
+      "axioms": [],
+      "key": "e026c3183315a16bd49ddc949e069ca89a1bbf03df993a3e61fc3337675c65d0",
+      "source": "84df76e493a4f23e47b4b6160e984519606721817aaa34c1d158c112d2b71ca7"
+    },
+    "Erdos128.IndependentCompletion": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "28c708e6ab5685307d7fdd7338b192126e809a12a2d9fe68ee68e853096f23fa",
+      "source": "d7102f9a4e2186aec7633d37760d16fcaa4a8aa333aa89cd7a15a46aaa07963f"
+    },
+    "Erdos128.MixedMoment": {
+      "axioms": [],
+      "key": "7a60e94ac699acbdef4aa2b1c3c5a23f2ffbe8a7875ff31c4432f6edecbe58b8",
+      "source": "ddc8f1ad36c8a5595e1004ee9780ab9dc21b93ce51302f36cc4eaaa6098ff9cd"
+    },
+    "Erdos128.NormalizedMoment": {
+      "axioms": [],
+      "key": "f2f15bedcfcf60a17558bd6286041e334d8d7f4c0b01c23680ee66566db0a632",
+      "source": "5a467eb3df84df7541b6e747b9a0e6c21c006f13541a7d4a7054a3e1c3174cfc"
+    },
+    "Erdos128.OriginalDomain": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "a934151966c89b2214ecb3b319d6d71df995bdf9abccd7dffbea72e45a91e279",
+      "source": "9c6fe5415020afed9cd2b6a8d1c8c1806be602ef0de9e4f95cb616827a434481"
+    },
+    "Erdos128.OriginalMoment": {
+      "axioms": [],
+      "key": "2ae3f9d77998b32ded4433901f6e43a38d4ceed9ca4e9ee21795b016197d055f",
+      "source": "088e1436d807410f81d7ba64eb0f7550c5ab8ed638d32e498a86b7ca9e6e2542"
+    },
+    "Erdos128.OuterReduction": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "6be0cded38688e66e0dd5fe96643a189e8a4f5ede70bf81e8cc0627fca4e6e4a",
+      "source": "86519e8a02a28bd2e533c1bfd1fdbabfce185963737a1d1dc7caa1606cac46a4"
+    },
+    "Erdos128.PhysicalDuality": {
+      "axioms": [],
+      "key": "476e67b2a2715f3c73be7aca6bd65e0d42d4ca6a4e34e4c82b65d9c802a91451",
+      "source": "53e9886ca93712d57a1b02744f9380599d812cbc8871122eb253955f695d569f"
+    },
+    "Erdos128.PureProfiles": {
+      "axioms": [],
+      "key": "ea1299587635bf8ee32140f4075dbed454231759da2b040697bd295a59ca7479",
+      "source": "0aa48d33a5d6bf221e1d3d5ca3db3ee734e4cfc7ba622fec65994b0f2f9d7285"
+    },
+    "Erdos128.UniformPurity": {
+      "axioms": [],
+      "key": "c56350cf230098dd830cdf4c231de6e4ca1e62df1360baec58850e4ca0de48db",
+      "source": "3fa894ff2bfeb61b881a061c3cae86af201bc769804f83325e8005004eecafab"
+    },
+    "Erdos128.WeightedMantel": {
+      "axioms": [],
+      "key": "08d402228399ba0ad9c40eb855325e98df007a56af0ee2f38dc4bd8cbb00bcb9",
+      "source": "3e2193c6a655c161abe88a0d4a301803a845978900ea12c8560a27e8866be0a3"
+    },
+    "PetersenCurve.Base": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "2fe8bde653c776d24d18d24ede199ea35bda7276674eb6fcf5157ae425e61eb5",
+      "source": "e0b20346d0194959d452572a2a39b331aedd598edbf17e371043e548d284b5d1"
+    },
+    "PetersenCurve.Basket": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "9c6783f7ef099fc760aad0dfdef60b50b227f17d14856d9ff3d87626aea94d92",
+      "source": "1394742e980ea5824d7cd7c5157f5901fcb854c4563fd5b3f7b6768878b0f778"
+    },
+    "PetersenCurve.Correlation": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "c4dc0df34ca54b8d043c5e7f771401b518dfe8931a4f553e1199c08b06b7f42f",
+      "source": "85d7d0c86ec740cf25bfd8b561280dd59d518c4d96a994a3e5ba579fa41ede26"
+    },
+    "PetersenCurve.Endpoint": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "670ae189669af0b9042c09ca06e150e40e62e87dc679e68093342ea240885737",
+      "source": "bc4031d11594024d7b9d01c6d99c7ab8eebb97b08237916a5dfe9bee1c03421a"
+    },
+    "PetersenCurve.Energy": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "51a65406203bbb2a18033b99d50916e5411dee2405e5b9fa645fb1dcbb20793b",
+      "source": "cdbba9143436edc314868a39fd3436e80ee0cea2680c158b45bad27c388784e7"
+    },
+    "PetersenCurve.Examples": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5cf1360e6be7bbc33747e28e1356dc54575ee8a8a57572ddff1e7221ae453a13",
+      "source": "8bd9153f0b310d7eeee0b5d5424ff8bf5cf2917f5f8266bb82aaf357fe663975"
+    },
+    "PetersenCurve.Force": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "cb999691ba2913459c5f9d11f4c3254168d109a0718429b90574b02440912a2b",
+      "source": "b8542527735b7e71fb1ae53fc77fb85fe49bdcfb3a36568035ca47aa2c2c6367"
+    },
+    "PetersenCurve.Frame": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "466359c4dfc2f1b764f47b6403b103cc4194daf08f312800b8519b2aff697d5c",
+      "source": "753aaec38415c7469de066cb39c4cedbd4d44891150a3c9c543466543f1aa0e2"
+    },
+    "PetersenCurve.Graph": {
+      "axioms": [
+        "propext"
+      ],
+      "key": "c03d91c3b099695fa61a588b4f793b1de7909ba5bdfa6bacfb30245f92c14167",
+      "source": "427dd4ad60f412e4d1fcb42f77ef2ff3e2f792448f2eb86aa15f24bac8b57265"
+    },
+    "PetersenCurve.Identification": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "10a23380b3a397eff37a73c79fc4afa1691639fafcfa198abbcc2e6e71e4358b",
+      "source": "d1c37eae57cdb2278b1a272e82864815a1358d2f5b32ec1b6c03b61350b305f4"
+    },
+    "PetersenCurve.Incidence": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "1a13d6eabc0f4b722f197ca1581da30eb5b0abe68493dbcd55faaced6212c9df",
+      "source": "a98c06cc3369ae30cc1f7299f3fff4e504aa7a9e3a5682abe5941c4142c38c7e"
+    },
+    "PetersenCurve.LargeLabels": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5e06c2f7a588f57d4fa44fd4f5a3ff9a572305d049b0bfa641ba7260658ea054",
+      "source": "fcb74d5db3c3ab0d7d5dc59e950554dabec4bfba15706ddf53655fd8da35d5ac"
+    },
+    "PetersenCurve.Market": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "ab76a18cb29b8a68616ea93f01757b14224d254d172853634e90e1308475f2e3",
+      "source": "b2a3deb1cad982918a634dc3b77c486ac9509d12e85553b2ad4d72591dd18506"
+    },
+    "PetersenCurve.Mean": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "b0895cacd4a577a076632f81a9fc9051bc0a624d59d99523f43bd05a423b224e",
+      "source": "a3164a930d911860aec7a7ef189b26a253bc887401b0e572f0106018a1668488"
+    },
+    "PetersenCurve.Normalize": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "01ae52b1eaf6929b769a28f0cc51d3823d47849eaadf2a0e31dae155cefb4d85",
+      "source": "c97e938715e0485461cfcdf084c6bba2a60377c300f7a537c106e9aed0c17dd5"
+    },
+    "PetersenCurve.Optimal": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "8a6e4ee548b268639c9206977403bb0044fbf1d1fbb1707fd9699337d6a73711",
+      "source": "080750e56daf3e2f7bb0288ebc10fbd3b11fa8d7622b178efe299f1496bc8089"
+    },
+    "PetersenCurve.Orientation": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "73ae7675c33cd431fef0557d583df694a2f770370dbcc71c085e559417cc7497",
+      "source": "b8e815187449d3b758bfbb69253102c61fd9312ce60c3e58e9a11b30ed0be1a0"
+    },
+    "PetersenCurve.Parity": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "7586b12a18ceb69b5448f05ab00a3f87d930bf35991d007ed06fbf93648a9f23",
+      "source": "46217dddf954011d577db413c75edc53a6667bf96398c1634a8003e1cb984ae7"
+    },
+    "PetersenCurve.Pole": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "7b13ee507088a9582fba860f5377a90100654063dde8f976e2943b724d8a9a91",
+      "source": "36f51d1f6f616508ee2e5d6097571e4926d8d0147f27804e64a38387a0da5158"
+    },
+    "PetersenCurve.Push": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "f86d5dd73d50331155824fdd390a14cf4c7d77b67e559125e6e849893c614f00",
+      "source": "149ce964ce083a6e63cdb50c36ffc3c42c7b7d703a0de8a17d6dca9319f9e302"
+    },
+    "PetersenCurve.Quotient": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "454f2fad5d38e946a17bc653ea3969cb6788c050401eca4081adbf9c1bdca741",
+      "source": "7aec344cfa39a2e49d7ff4b64f5eb8492215a788cdadeb62ec847e32dc7884d7"
+    },
+    "PetersenCurve.Raw": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "061b874b426f370bf86cc50e1c5fd4f207f74f6e8309aa66e143d331f3679cef",
+      "source": "b6c2e383325b0e373c0e96816ba1c16d80d441f861d638e4f561738bdee6b3b9"
+    },
+    "PetersenCurve.Ring": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "e1b14e90ea38f55574d1942998a95b06caf6c14eec46031ede2fe2687dee535d",
+      "source": "a6df7ec436c1f56194e7198ea5bac0fcd1ac2481234a626375606b2756f0f8a9"
+    },
+    "PetersenCurve.Signs": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "03e13f819ea68564e6bc9f69c456ffc25091c5765c2e6a9dda0aa2ff6beccae4",
+      "source": "677a4f200c9529eb84177b230575a6933d5bb0e1b7f02ecf04b9d4d798ed32bd"
+    },
+    "PetersenCurve.Squeeze": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "bde9675dd65e3dcb90ba4c6f17f3b87ac739336f84c5c44aef5e6f547b20bdef",
+      "source": "a25e1a2e36c94faee814b13f95979376ee3517902e890adb5ed4ccb2c4b7f41e"
+    },
+    "PetersenCurve.Swap": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5986c857c0e673a902e5a531beace6776b18d27745b653cdd30cfd33a0a05b02",
+      "source": "5c7d65fbfd33b0756386c5b0bda0a83f48c4ef97d54f72379272d6d13a2397e2"
+    },
+    "PetersenCurve.Tangent": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "fb111c285847d7afc01b36bfe325789d17d6835f0039cf6cc31ed927b64ccb0a",
+      "source": "eb69990afa235b174da70aad4a3e255910d044b04e7a9423fe73df8d09e7aabd"
+    },
+    "PetersenCurve.Tight": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "702cb0580ea4f3ef2ae481cd7329aa309a3575bba4871865e096597d0f569252",
+      "source": "545828d58e3899e183619d2020e3dbf8f056d3b4ed72fa328d24e5c9009d1622"
+    },
+    "PetersenCurve.Trace": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "ebbfa673201eb8feafac1282bbb1eb7159445b09df5bea7689265f4857e1ae7f",
+      "source": "9af08ca9af29401df79784585b5de7e3efae356c9eeaef320607288b9cf3f9d1"
+    },
+    "PetersenCurve.Upper": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "91191887f6b6cb503928b74efbbe55b4c79001c59fc042423177469de5428193",
+      "source": "6c6af5903b14a70c2d61a9956d049b7acb36f9b4b89bbf9748beceeec1e24f89"
+    },
+    "PetersenCurve.Word": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "24b8b2df54862cdca2c5993b22ba10adfb372dcca6ff6addf329f1ea99d02a79",
+      "source": "7fd6d7f13a17bc3a63ac8d344b78585783879b94050d78e6861283429aff9f14"
+    },
+    "PetersenCurve.WordLabels": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "d646d1ea5ae5980e04befd99aa3c939e7e3feff859c44a3e65ddae93eadc9a51",
+      "source": "f6c2d1e594006946997ed76179baacf030ceafed9553a9e7931e2bf894586a3e"
+    },
+    "PetersenStability.Activation": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "2218edb520b2f049e08a211520f6a675b8158d70d3df78e47fd863505f75f42e",
+      "source": "e26df2712c82f25f216bfaa5b52fa0ac4bc1ab9b6e99a442addef8879f8c0a83"
+    },
+    "PetersenStability.Assignment": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "4ac366ea931cce00442595df5a5c19b81edf575d4e13b7a8ead72c9173125496",
+      "source": "c8ae43afae46b267c16575ba43299635a69898a7931eef0e43cf19a244ca1fcc"
+    },
+    "PetersenStability.Bias": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "dc28a62d9232a2ce0dfe02938a6851d45ec09f6da5edf4c03f06478893dcc249",
+      "source": "3440a990b7838c6e3964d46d020297c24e0877f11a43b7c14feb3a767f28c990"
+    },
+    "PetersenStability.Blur": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "3a3ec0e8bf21d6d9509071be6ad0f840c1a52188e80931df46d9f6b4f4d4740b",
+      "source": "8255449a41bd6530ad5f538da89f06b6a3ce7eb88346f3cc6ecfde8a4d7c70ee"
+    },
+    "PetersenStability.Budget": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "c726fe8b0c56d9fe408610c33c3092da09cd86529c2aabaa06d97467032bf8f3",
+      "source": "7c7bd6afa45a64fdfbda7c90d772f0a7d6b0c04520aa102dcb2e6432e7c652f7"
+    },
+    "PetersenStability.Charge": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "82231b142530e971c16ec00917e86733a49c11ad47675a156f518048a0b85aa5",
+      "source": "befea1f6cd99dc4fefe618632891bc404f65356cbfce745485107ed807f1170c"
+    },
+    "PetersenStability.Choose": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "e1db50c0c0f899cc56f4498a4a724f18949a1c42ee8561ebc1d20fc83b7ed8c7",
+      "source": "c5e349545295c5186ca092b908338d26b2f4ccfd65240c71d3b6770047e6b78e"
+    },
+    "PetersenStability.Clusters": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "ec1304465a7017e90b0960d80c67806fd10cef7d2a99f9b46a1b6582550dc094",
+      "source": "05f7363660037abdcf4c3e3efc6e39c6e04c5e9664d72a749255d27f40ed3837"
+    },
+    "PetersenStability.ColumnBound": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "4b371fd9c6a01222b58d2f4351f9f493226cde09e4880efc8a571efa9ff1809c",
+      "source": "151b1b7a23182092c61128606108a1f6fad0731ea650c0a735d4ee63550162d9"
+    },
+    "PetersenStability.Columns": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "a6fc3bdd287ded8ac9d40519a73258f1660bc0275d169ffafc4b8a04f06ef956",
+      "source": "affe26f60c5f19d41a378e58913e03f3e3790b3c8c71c41e2fe4ae0189ef8a83"
+    },
+    "PetersenStability.Concentration": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "bf9e8b878d76b0d93fd05c2b382031d2fc5deb967e3d5d4fb6a1d8ceb793bc6b",
+      "source": "b9bc0e6cfc63a8ca881e2bce0255348b4bd423540cb78060a14ed9ac0c560654"
+    },
+    "PetersenStability.Contact": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "8337c4b5836622c1b5c5ed608a752b6c138d455d43f3f73ff3becf9fe4c05e84",
+      "source": "705d0532bffbb7de561e9c10dcb81bd66b3d66083f14044af6ffa1162bf52856"
+    },
+    "PetersenStability.ContactRows": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "6cc386bf65a2cdbb632f3a2ca04fe72eca8eac2c504474651ed2faa9b023cb83",
+      "source": "6f7f3fdce8d20cb0aa7b86a790889dcee3aa50af8966b05fe10cf0f40373e8f9"
+    },
+    "PetersenStability.Coupling": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "48e053bc502d239316c36474bc247e005c21b7f5043924583fa7fa5aa8136a5c",
+      "source": "ef60a4adf5149ecf68b94171ca8f78fd69867e5f7465b3dec6b1c363d59159d0"
+    },
+    "PetersenStability.Cover": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "8990583213ffa9f78e6c6a47b6dd9f284be5902900219818846f79261b9e9d72",
+      "source": "85b71d1181d60b922d16055b541c48019946ecc7e335537a4206613830eb8bba"
+    },
+    "PetersenStability.Debits": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "edb33ad757a544c26f44c5c2d20ac00aca878c26508760df80dc48eac332bf62",
+      "source": "3c38b8728a4bdf386030dbacaf454f25f0423b6f3b2659157e97cb1f78dd6e56"
+    },
+    "PetersenStability.Degree": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "7a387050adc3780d32ac982b70a8077d3bc526b4bd3b2a496f604d1a9afbf4dd",
+      "source": "6ce015ccd2eb19ed8d741ce8907b164fb8fdadb6ded876dfde46b5ff65dbab65"
+    },
+    "PetersenStability.Distance": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "67258e6f759bf0b7b5ac2387d65e45a7eb0cb54c31d477f1b45751a6c0340593",
+      "source": "dbc1803132b4be82b9d0cddd6825e4f52d0784f0a8e2ab6a792b3ac582d42eee"
+    },
+    "PetersenStability.Encoding": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "2eca56d418ae99701738f7c559329d4234c6f29fd6586f24df36d5621267cacb",
+      "source": "713c1fb54138ab2784a76b4639fd9275094f9b09c85c12e96e28a17f8574c4e5"
+    },
+    "PetersenStability.Expansion": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "164ccea6f36d6645dbc2d989291590a602632fbf55d1e6941bd2d28f79a80b7f",
+      "source": "9be883f08bb6dfcce3abc9f740601b893ef4042f3745069ab6dd1b1631d1bb09"
+    },
+    "PetersenStability.Gamma": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "d7efe4d9e21695b89761a0a4c4b95d2d85c1b68d15c79f02fe235ae18f1fbb45",
+      "source": "272e6214da807980808a8bbb0dcb1ebc658761e80f9a37b7bc0b1956ad41fb7b"
+    },
+    "PetersenStability.Hamming": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "733c810a62868e90a690cd1e198ace64879dcf2a582737c5d418f0d4474092aa",
+      "source": "20a18ea42703a96075983b2bfcfaaa5b50c05a613f551a02288fd83bbc0c48a4"
+    },
+    "PetersenStability.Hinge": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "62d28cf740ff655b3d11e4366603c17928ca9af7e15d24ec6363bbf0cf753e17",
+      "source": "2272e0005e83f7dbb9236092b11b0af9565949931de721a9eda5c90326dc721b"
+    },
+    "PetersenStability.Labels": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "022a9c125f99db476ca8f3239d87c9dd317b3a6ccf5eededcf593370d4d7badb",
+      "source": "893bcc217d2cb24132f4e991862eac2cdfa8b490b3ff6a81ec6fb3e1e191da83"
+    },
+    "PetersenStability.Links": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "6b05000a901b7dd551768698b85f7548c212a3c0322862996981526853ca9633",
+      "source": "6b1dea5d82c81e1822481ac1658883fa6854fa7a47feedc1275d0966e9a510ef"
+    },
+    "PetersenStability.Lock": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "8e6dae9475264fab8943c01e9d5508df61aa503ecfddf63dff5fdbc034a304f9",
+      "source": "521f8cdadc4ca47221a4a4c8400f99c157eda3631a2b73ed57b9cd3413506971"
+    },
+    "PetersenStability.Loss": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "d03ff5618368ede25e7e2926217a3e0dd898e13438c04ef8ecf40514a227c492",
+      "source": "03c54845156411f7983722260e0b9459ba6b840574ccd083fae5926763f77984"
+    },
+    "PetersenStability.Main": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "0a26073ad861d8fd181afc635cdd1f1cbcedcdd79e4f45a28887ead3a0422b33",
+      "source": "9e3293f114f2005e16e540d4947c3c68adf67bcad537d801dcf90b73c98a525a"
+    },
+    "PetersenStability.Majority": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "73ef9618fcd7db696f8e1ba6df4c81608d608d611722aa2879b213332b8775fd",
+      "source": "1b9570dca385b64418ec8212267a5f9bd29dcbd63ecb9000515b3302fa9a1df4"
+    },
+    "PetersenStability.Mass": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "6e4479d904c037c437201d8ea073b2663b6a7436460bf21d2cfb3f70bfa29e90",
+      "source": "e58f95fc0c68cee41d2835cbc8e045e3728ad367e015c4f207821ec3c4486030"
+    },
+    "PetersenStability.Mean": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "341ea5eb9aeb6c05c2528a5705704b09b0cc1c7721ade6bc354a422c858f9810",
+      "source": "8383f8c179e44b3d1c0500e60652950347bb0c74bf8ff87326a1edc0e305fbc7"
+    },
+    "PetersenStability.Metric": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "776f8a0cb73d8a9e93f8a53fb9cbb8140d09ac1d7ebe84c772a80a9cbb34bfa5",
+      "source": "6a621f22573796e094392cae92079b0697a2abd4987c14ad1adfad2a3017504a"
+    },
+    "PetersenStability.Missing": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "00b40b423b6876494eae6e44563921027fbf8cf69fc085e9ae981efcb736b4ea",
+      "source": "bd78d519e9e83d86eb26e24e8d884f53098c1842d363b254aff71a76de9cfc7a"
+    },
+    "PetersenStability.Monotone": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "00f9c1033968cc4d40ec5e28df61d8f2ad7251afc58dbcadfef355bb31063140",
+      "source": "cf528fc7a2af601a8988221e41ecb1978b58f8b2322a705dc18c999105fbbc10"
+    },
+    "PetersenStability.Motion": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "8b33eb6aedc123d54ef54f88a9a9da86e2f7c8a6859e9766870a2d185b3f1f81",
+      "source": "4556ace06bcae51a78c858f4cfd78dc67bf0941d5c54a797e6b32d10d9ad3a1f"
+    },
+    "PetersenStability.Move": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "d20313e3e1282abef111bb330e38e5d96a849418ae4e4ee7aa843f63a10ef914",
+      "source": "1aeb17b09e864d683eaaafe3ebeb2d2535ecc6beae69233a2398b1982ffd3e76"
+    },
+    "PetersenStability.Multi": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "6f78f838be43a13839c0cf96d23d71803dcd96c387edb7b8968789c0151382d4",
+      "source": "9aec0827aaebf78864c335d21acc79907a138f677e3d545c50f9dd30f6cbb3e6"
+    },
+    "PetersenStability.Neighbours": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "f385ba7924749c0e577e34f9b2e46c46c3c36d2a5119686959d7e5876867ee92",
+      "source": "4309a0a91cf08ba8eb3d607a74700a34a741b6fe1c5cd7f2823ce34128ab991e"
+    },
+    "PetersenStability.Offers": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "c0e038b3305a1959c53755db60a8ef35ed8629509f0cbaf564c726d366e79e3f",
+      "source": "777bf6ca628bd6b9a54a38a2eac58b8b5a1b113a7c8342c887bb4f6c99b99719"
+    },
+    "PetersenStability.Outsider": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "88b16d032ac8a3b9389097a78bda9b5bebf9bd1fdd5ba60c2ecb6f42dd2843bc",
+      "source": "f1cf186b15f99a3e738af04145592945b05cea18a3e40781fb169b46f4cd9890"
+    },
+    "PetersenStability.Packing": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "860d90a1be09d17c85611531ad599906a92ab31ca3901e1dcd954ab70558b6b7",
+      "source": "c89184f212ba4957450c6ef93ebb4d83d1ae40d0c3ae7b83272414e6cb2126b9"
+    },
+    "PetersenStability.Parameters": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "2a65fdfc284eb04434c8039a579996d11e7d91b0be6de1437d48d8dfa6773035",
+      "source": "b70df0ffb7cf98bc4b291ac715f09ba1359378db0399281a91a75ded0d3d54a3"
+    },
+    "PetersenStability.Payment": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "61191f49b8883abbdd6aba98ee7920220a09b00a4552e3710c4b552079bbb7f1",
+      "source": "f96e3fd8466eac119c3863cb2c30b19fbf1c35a464b8627c684faee0395b4368"
+    },
+    "PetersenStability.Payout": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "0b6f664700662d5fab06f51178c5a35424ac4ca5b4bb04f57595e0308e7c3fac",
+      "source": "68d0c2a901a7b642b1e424f4c817817872658aeebc63c9c6347f6e15c04a7dbe"
+    },
+    "PetersenStability.Physical": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "94fdc800150f9ed61b9d922a6d84d9845d89c9d9b6877230c9391b2e2b1f52ff",
+      "source": "1f09e9ef6cd16cc592c44ddff37a2007b1654485c73a378c93c13516690f2e2f"
+    },
+    "PetersenStability.Pin": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "dffed9ec4c370612bcf2e981a318a9e46b31e033b40063df3a1177b8a6dec931",
+      "source": "42f3770867e0203c13d8ca9b0774100c4dac4a20a302548de59cb81757566d23"
+    },
+    "PetersenStability.Pointwise": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5b1fa8bd16f2675a13224c74aad80eae534c1845ee2fca83c24ecdff7838a7b7",
+      "source": "e52cd1c8ea1c053d905c921bfce5c6ebbadaf3c7ae3cd96272aeab1d2e5b5ab3"
+    },
+    "PetersenStability.Price1": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "a98a96074b4eb60a08d15a581c7182c9f5a4dcbf5c5c5b6dc5e02bbc64ad1009",
+      "source": "c31b028cfa1cf219c10c46abc09a062774eb2738a1a04f32782ba9ee7d006511"
+    },
+    "PetersenStability.Price2": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "16effc94b4ce042575da06a8f7e0babe9491df92ef02cead7be96e5ba9afa8a2",
+      "source": "3cbb78699bc9d0aac3163b4995710d55055f197274184bff2b8a69813a573e81"
+    },
+    "PetersenStability.Price3": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "ce1cb47af6f1cffa9bab07ce35e23f8c848ba10b086669934101cd81c6e8414a",
+      "source": "5cd770b16099997dd2ff62c018dd166e99b0bba4da553cee88ef5510839302f6"
+    },
+    "PetersenStability.Price4": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "8f5b01ff4bb06a17825d4a3a1c80beb5e441c6ed97adf34f98f4a7e8072fac56",
+      "source": "3c99cf724b93219e57ed041f4414a589f2175c9b26df5f25395a83df8acd889a"
+    },
+    "PetersenStability.Projective": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "dc408c8d9d17e92bef985ebdc0cc23f51575a3d528f297165049aab85626ed11",
+      "source": "aae5f4d7ad920c5b0eac1df8f2d0c0a366c3209e498c9cd1e177f6f3aab8da1a"
+    },
+    "PetersenStability.Purchase": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "187e90cd4415d5cb75861377fb7322413cfeb93f41fa7275897b58f1e5686dba",
+      "source": "8879b412a91a7d93e130b5e0902bd422604b1e69f076eb94bae860ad431774a2"
+    },
+    "PetersenStability.Quantile": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "e6467e4c99512787c37074d18dccc27af98ba27f1687b6014a26266f9d2644f4",
+      "source": "97c8a66099b0bb632d98da1b95338595bd7b650039f2ae4290e4f814cce1912d"
+    },
+    "PetersenStability.Quota": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "637fe65c83facc55da25b98b89fdf55e5c359b6a2552a37179ce3d3150b33a95",
+      "source": "c5fa7b7edc3c932ce5ded03f5bab4b41430d04e742de2fd00cd1db0e058e41ca"
+    },
+    "PetersenStability.Rates": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5076a717c28e87c5544677de4b53d1223aabba5bc543afaeca7546f110a97e44",
+      "source": "34dc7a1a8a9c397542995ec1d47cf1ac81cd1c508fb6f565900351baea87977a"
+    },
+    "PetersenStability.Recognize": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "91a26a7f2edddbc16221c90629cc8a93d54fd0f9a39bb9b19fa0c0d71498b18b",
+      "source": "28ce00a6e2dd32fbd6caa19d3b93836fa44dc33b41609bbad02ccf400bcedded"
+    },
+    "PetersenStability.Regular": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "ee3b2c880a8821a8ccd35b7a08451e8a5b75316bf5106b42c213a9acf162195d",
+      "source": "d5a342b409fae71986170c01d1e3af735226aff2f571183c88a6e56179f2d3c0"
+    },
+    "PetersenStability.Repair": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "43b0b7ea53a7c03ccbc535f4243c434a8df29a5aec3f544c124b123b98ce09e6",
+      "source": "37e709674d12ca06c3bdcee69ad3114c99491841fa2a6723f6108f02d3efb41c"
+    },
+    "PetersenStability.Residue": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "ad5ddafb1c83faac0abdc45f25c485a4d6bcfc76643695b2103314e9340d609c",
+      "source": "4158b357b34fa00be4ed60f1bd9a97702471bfc84ae3744937ebad222c03a4a8"
+    },
+    "PetersenStability.Rows": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "1f5ee7cffb11157754a381a2a510f7fd21778650e4cf3c1a66ad6d4268894561",
+      "source": "cc5004fd86750daa6cf32cba841111d5b025a1eb373a2041b960fc6a5eadd054"
+    },
+    "PetersenStability.Savings": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "7084fb47a4b65fa485b524058de103e9e1e5b144c0b30679659a72c1c0a56690",
+      "source": "edcd25f7c30fa57126fc00bc74ad883dc0cbcef42674b126084c0c1ede933bd4"
+    },
+    "PetersenStability.Seed": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "14186684c420bc67a8fe702b1931f51765cb0acdf0948453c1e162c27dbb1700",
+      "source": "b8d1285a34ead487d64b601780df2a805a545291e17f85bf9afbbcff4e735a92"
+    },
+    "PetersenStability.Side": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "7aa8b90d0654da2e8041db204261250d68931c2f23c2056c189fd9cca3ed424d",
+      "source": "954b57ace6dc5afcea5e4201aa93f8f232281c2e68665be9131b5e83b27308a1"
+    },
+    "PetersenStability.Signed": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "4d0a175687304a25b8ec81d9a4c1cd316c077daaf014e7927c46cefc8a31b925",
+      "source": "aee165543bd9eb5c98a422460dc402f447486ca2383902fb1271362dde86d0fe"
+    },
+    "PetersenStability.Six": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "6f28040ade6a14834ef514c90ec16602ee410b9f7148165fd579d8ef2b75286e",
+      "source": "8694ed79bd5556eb45d465daaade6acfa847cad2bb43685f72972d0dcc162c41"
+    },
+    "PetersenStability.Sizes": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "2a82b9eb6a799ffec186bf12752145bc8bc2b65c49bd1b15b15429cafd6f83d7",
+      "source": "3d8a8cfe2c85bb35f146163fcd039118f99a704c762f8791f686b96ae0212955"
+    },
+    "PetersenStability.Spectrum": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "a306943c407dfd6576082c0a7778bfa5b66a9b0251396be0939d9b92437164bb",
+      "source": "61ec7fe36e826327c6c3266e1099678705f9cb4f529e58a0964878f5e32c6033"
+    },
+    "PetersenStability.StarBound": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "bba45daa279544117b550e1bcc73d83d015a96e97c5652a08282ea87a3a81ad2",
+      "source": "80583c840df39fe0cb845b52793c441c34e80684762d053e13a1935e19e752b8"
+    },
+    "PetersenStability.StarCut": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "63189a6e0bf8ab3fb41b5718152263a27fb6ec0163407c37abcc13cd52de74a8",
+      "source": "81ba39471757588bcc641bc31a733b84c7df7df884ae6d7f9e3df85f25fe3ae5"
+    },
+    "PetersenStability.Stars": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "f2779117b52ee9c9c0fb07db4aee50b0f387dc33650d6ddee0a14782a9841f00",
+      "source": "f4b532d1c98e44e0cfa98d12d8ef81070f0d70be5b47a9d88ea68377862a7093"
+    },
+    "PetersenStability.Stripe": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "58aa3cf7baec9b318c6aa92d5f63a5b4797b1f551d6cfdd2eac2eca82c0f0d63",
+      "source": "c3f04d372c71acdb793caa06672ae8eeba8f4e13c272730961bbf151eff80693"
+    },
+    "PetersenStability.Tariffs": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "e78402f8696ace6bb6fa1d92fad53f7aad393c57c0ab5609d7e8484782a73e00",
+      "source": "921605a1893edef9697a9d7ef7eb6696c4ea05fb7abef2b323574a819fdd136f"
+    },
+    "PetersenStability.Three": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "cf5bc264b1428655b631a5eea20c07eebd54a4b6311a833b04f2ae333642f166",
+      "source": "b58acc7aa33dc44e62d2abb25d692fa3bea45c549585854d64338dae8dc6236a"
+    },
+    "PetersenStability.Threshold": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "617d7783f48bd25009823ab92f09e5587f52ac6445443febbe7c5ca696a0b77f",
+      "source": "ca2e0d9f887d012584b030b960a36be5facccb7526fd3effdee225e9e8186abf"
+    },
+    "PetersenStability.Tight": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "c4db8b4a8c25dabee3071b857f191fbbc5a09a3c2992a1ee938463d9a35801bc",
+      "source": "791a13a887dbde5f5802d41c8642fabfd5badbfaf79ecbdecfabddfc06985216"
+    },
+    "PetersenStability.Tilt": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "559460d12bab3ee1dc0c9427f8117e36da5792ba97be6c1c42c40a550f11c300",
+      "source": "2d688447115873f20cd4fbf5ad58c8d8c8e9ad1503e5973306dbe64e2c19d0be"
+    },
+    "PetersenStability.Tone": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "24b7c9c59ea29c4894556e6897891a08484dbde345c50b10763b1c1270bb372e",
+      "source": "5a61ac2724b2f7d7a42ae6709fb6baa86c4d5ae5b8a120b10a1560fb6338f87b"
+    },
+    "PetersenStability.Trial": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "27f563862b7870a3722f3d74ed2674e4a00bf911580b13053452fbbc244f6837",
+      "source": "bccf4d34915d2d80068cb50921058304328d940ad6bf7534311ef1546336c396"
+    },
+    "PetersenStability.TrialCost": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "52b4b2049326e1622ad9ca790cc9ebe77b4ed182ad5aeecd6af7dc5f4e5f4ebf",
+      "source": "24639d1448da1e8b751b2a1487406dc971d8d1a072765fbc59d7787ddfc04e6f"
+    },
+    "PetersenStability.Trim": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "ab24cbe6ee6e9ef3b635b1c4b7c6eb7f7dc4eb77bc5cbf680591cbdd279a6b2a",
+      "source": "6330e298bc153b165f8de77647fc42c22a3d8dad4fd3f108a520061b3d6260f6"
+    },
+    "PetersenStability.UnitPrice": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "515cd789e65bc89228c9347a83da6b448e907d0483cce6fed83ff5ac5485b2f1",
+      "source": "e00efe54694efc9cbbc4f9d20ab4a0ff941312e6591c4d53cac8b59d66a9605e"
+    },
+    "PetersenStability.Variance": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "d0f366291646bf0b37c39da4d1604ced2def3c5c1738c6819cbda9ff6385e9a2",
+      "source": "64f24597cf6233e52ec391588a136552bdb5c8f8f4884d1e937eb83c7227f16a"
+    },
+    "PetersenStability.Views": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "3b445b5f16b0425fe3217558fefa1b6eaf11e8c2c7448bd0e56af6572ff34ce2",
+      "source": "73971fc4c917a1c098f8ab55fc9c21c14aef660a300c5f3db21650ba4eb7f04c"
+    },
+    "PetersenStability.Votes": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "e0e2de158bc79030194213c29d2a868a1297c10c1b653cbda413363a7686c423",
+      "source": "08f05e4a22d1445de07e68481bdba436b9e0a038c4eafda5a2b75302eb431665"
+    },
+    "PetersenStability.Walsh": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5e3a64973f64537eb0567afc7114a336a4fbe3fbb2cfd8a79f00e3b14a46466c",
+      "source": "6182a28c37627804f63c25b2ed1cf0a66625d557cd6ae1c5704ece8200b3575d"
+    },
+    "PetersenStability.Withdrawal": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "7d0fa5f2d0bde05dfee1ea0ff8da7d76865c1b3cf1f81d2cb7e056206555fefd",
+      "source": "0bb97fb05aca6737acd476cc66d4122cffb5c2f234c8fbf01aa6e50a1950ad4d"
+    },
+    "Selection.Basis": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "db6b80ebc6035a08a26aa3480df3ca4de397eace5302c705829be1dfa2e35b5f",
+      "source": "6f6d5018b8ec59076047fcb1129552191f94e600cdd6076998dd40bdbbc8874f"
+    },
+    "Selection.Columns": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "3060e40fd34d13acacd82451e472a605ced86565de86e4e0a0f0ab104c1c35ba",
+      "source": "9a36f58ce5a3cfc0b7eb70017cb768707ef1718b12204df1c23182c50f0ff824"
+    },
+    "Selection.Cut": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5de182f4d5dd0c09bfcd5022a8b0b48f3868e82c9beeb01dae5b82373c1c4263",
+      "source": "5e72d76d4dc8eb52ee8262ceec62f582eb3b3f0735edec0577b068e394a02609"
+    },
+    "Selection.Input": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "47488c8cfcc875496d23c9abcad551d58b9012fc75bf34511a2029ab573dd9fb",
+      "source": "0b5eaa65c34e19a619fd552d6b94becec92a7f6c46cf45ebb570b80df595d83d"
+    },
+    "Selection.Laws": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5260b5a28065a10148e3e74b7b20f1b1965e2c3569752a2d9815dcd03c1657fa",
+      "source": "2a94ccc883c1c0fa7ff85c579d8aef010beeb198f2896da4862b486ec36c21d1"
+    },
+    "Selection.Transfer": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "970b9bafb8d7b71f2754c994da9e1b833742e66c77c95f5a4aa5f71fc2857fdb",
+      "source": "5a9c955149841bc56b4181eaaebae4964591016ea1579946ddbd1de549a6fce3"
+    },
+    "Universal.Centered": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "a597898de7a28441c57639b57d4677529ed6fb114712e548008768ffc7325e67",
+      "source": "4235c98ddfd8d033c2fedbeab87335c1567cb52c944e136329732f8d5465358a"
+    },
+    "Universal.Deletion": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "ff247e0686a297c38fb517e470f69d3d9a208632e4fc257bc6c437186b27b836",
+      "source": "651473730535b4e3dde52ff68e0db9a556abb2692bfae0e50ff2b30c0343afea"
+    },
+    "Universal.Density": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "b3c34968557390d88e418f22f8aa5f0e4dd4f0e5b905dcfa3646e9473e5b9291",
+      "source": "5f248d0966b0cae88303b6d1bec5ac1207d4b38133a4b2018d69ba0e9c7dfac8"
+    },
+    "Universal.Filling": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "98e886968f98392413329672a6000ec9d45398f5525f448645a99e90d331331c",
+      "source": "bc1a2b11a25fb918655f51a0099f72f1d7bf7e10eefd7e4c3583d0d5af6735db"
+    },
+    "Universal.Moments": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "63f1faa43b6af6b6050099c4126cadf4dc92d2ab640004ff9be1c2079240adbd",
+      "source": "1fd700f2f3b4989347f3bc6a54799150ce44b536947ba1daec9cca2822725ce2"
+    },
+    "Universal.Quota": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5bb010028c331567a3550cb3f741eacc8c171922ab8013c4c9d862087f3a2dee",
+      "source": "7d0e6c7c777f97c2a98991516dc602807a7e74a24fd99a7219d44800faf84302"
+    },
+    "Universal.Sampling": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5f6833769ddcd50d5d1f7b859ba55c45cd78c4c8bee87673c9300d907bc225c3",
+      "source": "cd077ac53183d5dfd6d24744923b6f8d04e5be0eba0eb7369a2ba1af2a369a7c"
+    },
+    "Universal.SignedHalf": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "4b24784e4aadaa9c4a58d66a5229d5cec92af01e3b38669823e306e68a268eb8",
+      "source": "02074584d65b4630903b1496b23212ff2b29859612741c9a1bedb51e069888fc"
+    },
+    "Universal.SmallQuota": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "80576cba1f872cd31c50e2375bf1d856173b974db99f423b9797a705182d0229",
+      "source": "f6fb3e812a6893662beae0ee4b2d3e635af37f103dae470bca4a93e00a1e22f6"
+    },
+    "Verify.Bernstein": {
+      "axioms": [],
+      "key": "faf10c6eeb0d586b31cdb42399768cc65861248b2b44f7185baa72fb55c0b50e",
+      "source": "9bee174ee64760dbe9afea0b95f083b38551a8d4eeed3620b422b4aecf8358ed"
+    },
+    "Verify.Cover": {
+      "axioms": [],
+      "key": "29cfa8729146e278a8e5c21f2fee3b02a6d58d28555bdea9c4b6f37d127df5fb",
+      "source": "c4beab3fd36fb7aa1d0c2e1af26d2b09a39679c9caba17ce2d6edaa2d29b826c"
+    },
+    "Verify.Flags": {
+      "axioms": [],
+      "key": "a4f22097802e8ed8294c886026d691e5d4f3ccb73183f0beb0a14051f4518cfb",
+      "source": "1545350b6c2a45687aa5dbb55ab78ed8db3407b61ed88f3b6c3c3872ed814cd9"
+    }
+  },
+  "compiled_modules": [],
+  "receipts": {
+    "PetersenStability.Activation": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Rates": "5076a717c28e87c5544677de4b53d1223aabba5bc543afaeca7546f110a97e44"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "2218edb520b2f049e08a211520f6a675b8158d70d3df78e47fd863505f75f42e",
+      "module": "PetersenStability.Activation",
+      "object": "1a85290a869fdad8dea290ddd4f6c5df3ca2fe0d6532a0feb72c4e4833bdbdb9",
+      "ok": true,
+      "output": "'L128.PetersenStability.price0' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 9.55139,
+      "source": "e26df2712c82f25f216bfaa5b52fa0ac4bc1ab9b6e99a442addef8879f8c0a83",
+      "threads": 1,
+      "utc": "2026-12-12T17:02:01.633045+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Assignment": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Neighbours": "f385ba7924749c0e577e34f9b2e46c46c3c36d2a5119686959d7e5876867ee92"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "4ac366ea931cce00442595df5a5c19b81edf575d4e13b7a8ead72c9173125496",
+      "module": "PetersenStability.Assignment",
+      "object": "3c91ebd466e9ab5382abada162e7d0ef9a461ef55f6ea65a7f1cbee575d43048",
+      "ok": true,
+      "output": "'L128.PetersenStability.Plan.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.only_edges' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.partition' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.59846,
+      "source": "c8ae43afae46b267c16575ba43299635a69898a7931eef0e43cf19a244ca1fcc",
+      "threads": 1,
+      "utc": "2026-12-12T16:47:52.400530+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Bias": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Encoding": "2eca56d418ae99701738f7c559329d4234c6f29fd6586f24df36d5621267cacb"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "dc28a62d9232a2ce0dfe02938a6851d45ec09f6da5edf4c03f06478893dcc249",
+      "module": "PetersenStability.Bias",
+      "object": "26aca584ded908511386d22cbea61dae9074987c0d4bd4626b95ee6f95eefc8e",
+      "ok": true,
+      "output": "'L128.PetersenStability.Near.total_bias' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Centers.codes' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.68504,
+      "source": "3440a990b7838c6e3964d46d020297c24e0877f11a43b7c14feb3a767f28c990",
+      "threads": 1,
+      "utc": "2026-12-12T16:35:33.948253+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Blur": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Sizes": "2a82b9eb6a799ffec186bf12752145bc8bc2b65c49bd1b15b15429cafd6f83d7"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "3a3ec0e8bf21d6d9509071be6ad0f840c1a52188e80931df46d9f6b4f4d4740b",
+      "module": "PetersenStability.Blur",
+      "object": "926d4f42b40ce5fb41755adb96ea68a8a649158637ddf4834f3cb3c96eda049b",
+      "ok": true,
+      "output": "'L128.PetersenStability.Centers.blur_total' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Centers.representative' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.92563,
+      "source": "8255449a41bd6530ad5f538da89f06b6a3ce7eb88346f3cc6ecfde8a4d7c70ee",
+      "threads": 1,
+      "utc": "2026-12-12T16:33:51.274914+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Budget": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Move": "d20313e3e1282abef111bb330e38e5d96a849418ae4e4ee7aa843f63a10ef914"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "c726fe8b0c56d9fe408610c33c3092da09cd86529c2aabaa06d97467032bf8f3",
+      "module": "PetersenStability.Budget",
+      "object": "a8e7ee20123fc2d85d8e23c0b3c22cd2fea16ce83d94d1af284ee7441154f692",
+      "ok": true,
+      "output": "'L128.PetersenStability.Plan.err_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.hole_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.team_independent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.family_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.3811,
+      "source": "7c7bd6afa45a64fdfbda7c90d772f0a7d6b0c04520aa102dcb2e6432e7c652f7",
+      "threads": 1,
+      "utc": "2026-12-12T16:49:16.406646+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Charge": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Cover": "8990583213ffa9f78e6c6a47b6dd9f284be5902900219818846f79261b9e9d72"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "82231b142530e971c16ec00917e86733a49c11ad47675a156f518048a0b85aa5",
+      "module": "PetersenStability.Charge",
+      "object": "86ebc63907535c33f7be09181906737ee533b128a93e9fa26cf08cfb176bc8ae",
+      "ok": true,
+      "output": "'L128.PetersenStability.Centers.missed_total' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Centers.across_total' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.80641,
+      "source": "befea1f6cd99dc4fefe618632891bc404f65356cbfce745485107ed807f1170c",
+      "threads": 1,
+      "utc": "2026-12-12T16:32:21.226565+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Choose": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Quota": "637fe65c83facc55da25b98b89fdf55e5c359b6a2552a37179ce3d3150b33a95"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "e1db50c0c0f899cc56f4498a4a724f18949a1c42ee8561ebc1d20fc83b7ed8c7",
+      "module": "PetersenStability.Choose",
+      "object": "a49b0cb5df027836b813ccbbb2dcdb79fd99b659a67c5748798ddbb2d3db46a3",
+      "ok": true,
+      "output": "'L128.PetersenStability.Centers.pick_range' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Centers.pick_size' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Centers.pick_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.08984,
+      "source": "c5e349545295c5186ca092b908338d26b2f4ccfd65240c71d3b6770047e6b78e",
+      "threads": 1,
+      "utc": "2026-12-12T16:39:47.118906+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Clusters": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Packing": "860d90a1be09d17c85611531ad599906a92ab31ca3901e1dcd954ab70558b6b7"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "ec1304465a7017e90b0960d80c67806fd10cef7d2a99f9b46a1b6582550dc094",
+      "module": "PetersenStability.Clusters",
+      "object": "a134a39a79b9bb6b61f3518c24104a474d26580c3bdbdf9ca5e39edcc2f42508",
+      "ok": true,
+      "output": "'L128.PetersenStability.Packing.intra' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Packing.surplus' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Packing.extra' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.05374,
+      "source": "05f7363660037abdcf4c3e3efc6e39c6e04c5e9664d72a749255d27f40ed3837",
+      "threads": 1,
+      "utc": "2026-12-12T16:20:09.800732+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.ColumnBound": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Offers": "c0e038b3305a1959c53755db60a8ef35ed8629509f0cbaf564c726d366e79e3f"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "4b371fd9c6a01222b58d2f4351f9f493226cde09e4880efc8a571efa9ff1809c",
+      "module": "PetersenStability.ColumnBound",
+      "object": "4dec942d4d7bcdb42fadc1f1256921593030fdb50b925be0bdc8889253b0e6b5",
+      "ok": true,
+      "output": "'L128.PetersenStability.Near.column_local' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.column_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.column_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.86996,
+      "source": "151b1b7a23182092c61128606108a1f6fad0731ea650c0a735d4ee63550162d9",
+      "threads": 1,
+      "utc": "2026-12-12T16:03:54.294781+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Columns": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Rows": "1f5ee7cffb11157754a381a2a510f7fd21778650e4cf3c1a66ad6d4268894561"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "a6fc3bdd287ded8ac9d40519a73258f1660bc0275d169ffafc4b8a04f06ef956",
+      "module": "PetersenStability.Columns",
+      "object": "87b0bb96a5443194348645fc41c7cfabdc338de2063ee5eb25a0f95a1de9ea44",
+      "ok": true,
+      "output": "'L128.PetersenStability.fubini' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.col_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.residual_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.35533,
+      "source": "affe26f60c5f19d41a378e58913e03f3e3790b3c8c71c41e2fe4ae0189ef8a83",
+      "threads": 1,
+      "utc": "2026-12-12T16:01:41.331767+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Concentration": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Degree": "7a387050adc3780d32ac982b70a8077d3bc526b4bd3b2a496f604d1a9afbf4dd"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "bf9e8b878d76b0d93fd05c2b382031d2fc5deb967e3d5d4fb6a1d8ceb793bc6b",
+      "module": "PetersenStability.Concentration",
+      "object": "3ed04b38108ac9cee9c1b42fc77999eebc07343814d680a9a2221b700c0d3810",
+      "ok": true,
+      "output": "'L128.PetersenStability.concentration' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.29755,
+      "source": "b9bc0e6cfc63a8ca881e2bce0255348b4bd423540cb78060a14ed9ac0c560654",
+      "threads": 1,
+      "utc": "2026-12-12T16:05:38.018278+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Contact": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Distance": "67258e6f759bf0b7b5ac2387d65e45a7eb0cb54c31d477f1b45751a6c0340593"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "8337c4b5836622c1b5c5ed608a752b6c138d455d43f3f73ff3becf9fe4c05e84",
+      "module": "PetersenStability.Contact",
+      "object": "2cabd640309894508e5b380cb2384b2f4828760576ce58ecedfa0fa692779c27",
+      "ok": true,
+      "output": "'L128.PetersenStability.residual_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.lost_avg' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 6.10903,
+      "source": "705d0532bffbb7de561e9c10dcb81bd66b3d66083f14044af6ffa1162bf52856",
+      "threads": 1,
+      "utc": "2026-12-12T16:13:43.615107+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.ContactRows": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Tone": "24b7c9c59ea29c4894556e6897891a08484dbde345c50b10763b1c1270bb372e"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "6cc386bf65a2cdbb632f3a2ca04fe72eca8eac2c504474651ed2faa9b023cb83",
+      "module": "PetersenStability.ContactRows",
+      "object": "2610dfe1b24d4f79c95a1969937c554a8ae98036ecf60f207f9a1a6ae7a6e3d5",
+      "ok": true,
+      "output": "'L128.PetersenStability.degree_compare' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.lost_contact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.gained_contact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.tint_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.37931,
+      "source": "6f7f3fdce8d20cb0aa7b86a790889dcee3aa50af8966b05fe10cf0f40373e8f9",
+      "threads": 1,
+      "utc": "2026-12-12T16:55:01.579273+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Coupling": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Budget": "c726fe8b0c56d9fe408610c33c3092da09cd86529c2aabaa06d97467032bf8f3"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "48e053bc502d239316c36474bc247e005c21b7f5043924583fa7fa5aa8136a5c",
+      "module": "PetersenStability.Coupling",
+      "object": "a90d27a79a714ee7fff7e40a31951ecd2a2825abffc71fe67f377b00dc951cf2",
+      "ok": true,
+      "output": "'L128.PetersenStability.couple_extend' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.clip_total' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.distance' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.99916,
+      "source": "ef60a4adf5149ecf68b94171ca8f78fd69867e5f7465b3dec6b1c363d59159d0",
+      "threads": 1,
+      "utc": "2026-12-12T16:50:00.209569+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Cover": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Residue": "ad5ddafb1c83faac0abdc45f25c485a4d6bcfc76643695b2103314e9340d609c"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "8990583213ffa9f78e6c6a47b6dd9f284be5902900219818846f79261b9e9d72",
+      "module": "PetersenStability.Cover",
+      "object": "81548a2360da8b8e160768d46174322ad47bc1aae0560af0d1ea17ed6c37531a",
+      "ok": true,
+      "output": "'L128.PetersenStability.both' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.flip_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Centers.covered' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Centers.charge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Centers.plus_charge' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.54827,
+      "source": "85b71d1181d60b922d16055b541c48019946ecc7e335537a4206613830eb8bba",
+      "threads": 1,
+      "utc": "2026-12-12T16:31:46.004770+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Debits": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Labels": "022a9c125f99db476ca8f3239d87c9dd317b3a6ccf5eededcf593370d4d7badb"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "edb33ad757a544c26f44c5c2d20ac00aca878c26508760df80dc48eac332bf62",
+      "module": "PetersenStability.Debits",
+      "object": "942a18c50259e13b8e53d82e7db20065f726de1089c68ba439a5fc2e093d4434",
+      "ok": true,
+      "output": "'L128.PetersenStability.Encoding.single_missing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Encoding.sum_missing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Encoding.proposal_debt' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.6779,
+      "source": "3c38b8728a4bdf386030dbacaf454f25f0423b6f3b2659157e97cb1f78dd6e56",
+      "threads": 1,
+      "utc": "2026-12-12T16:44:02.824938+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Degree": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Withdrawal": "7d0fa5f2d0bde05dfee1ea0ff8da7d76865c1b3cf1f81d2cb7e056206555fefd"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "7a387050adc3780d32ac982b70a8077d3bc526b4bd3b2a496f604d1a9afbf4dd",
+      "module": "PetersenStability.Degree",
+      "object": "2feb806e00956fefd333dc93ae387416ff0f439177e9c73aa4cc5857ed43d03b",
+      "ok": true,
+      "output": "'L128.PetersenStability.Near.excess_local' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.excess_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.degree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.84472,
+      "source": "6ce015ccd2eb19ed8d741ce8907b164fb8fdadb6ded876dfde46b5ff65dbab65",
+      "threads": 1,
+      "utc": "2026-12-12T16:05:19.215550+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Distance": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Gamma": "d7efe4d9e21695b89761a0a4c4b95d2d85c1b68d15c79f02fe235ae18f1fbb45"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "67258e6f759bf0b7b5ac2387d65e45a7eb0cb54c31d477f1b45751a6c0340593",
+      "module": "PetersenStability.Distance",
+      "object": "620bf0b986610e47a0e0430c098755dc89f74480a454d2a8a9d3ba07f212746e",
+      "ok": true,
+      "output": "'L128.PetersenStability.Near.tri' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.inv' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.corr_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.69499,
+      "source": "dbc1803132b4be82b9d0cddd6825e4f52d0784f0a8e2ab6a792b3ac582d42eee",
+      "threads": 1,
+      "utc": "2026-12-12T16:12:48.114946+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Encoding": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Blur": "3a3ec0e8bf21d6d9509071be6ad0f840c1a52188e80931df46d9f6b4f4d4740b"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "2eca56d418ae99701738f7c559329d4234c6f29fd6586f24df36d5621267cacb",
+      "module": "PetersenStability.Encoding",
+      "object": "01ab2e62feb09e5849c2bd0a81a3f9bd83f7da40b5ae8904585d1d4d3e4e2957",
+      "ok": true,
+      "output": "'L128.PetersenStability.plus_shadow' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.minus_shadow' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Centers.encode' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.02061,
+      "source": "713c1fb54138ab2784a76b4639fd9275094f9b09c85c12e96e28a17f8574c4e5",
+      "threads": 1,
+      "utc": "2026-12-12T16:34:35.197678+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Expansion": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Stripe": "58aa3cf7baec9b318c6aa92d5f63a5b4797b1f551d6cfdd2eac2eca82c0f0d63"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "164ccea6f36d6645dbc2d989291590a602632fbf55d1e6941bd2d28f79a80b7f",
+      "module": "PetersenStability.Expansion",
+      "object": "6ece244ed720b89e3562632d98738ea452c3746a36e5da1899bc44ce12dcdf0b",
+      "ok": true,
+      "output": "'L128.PetersenStability.edge_quad' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.stripe_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.stripe_above' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.stripe_below' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 6.00437,
+      "source": "9be883f08bb6dfcce3abc9f740601b893ef4042f3745069ab6dd1b1631d1bb09",
+      "threads": 1,
+      "utc": "2026-12-12T17:12:30.960934+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Gamma": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Signed": "4d0a175687304a25b8ec81d9a4c1cd316c077daaf014e7927c46cefc8a31b925"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "d7efe4d9e21695b89761a0a4c4b95d2d85c1b68d15c79f02fe235ae18f1fbb45",
+      "module": "PetersenStability.Gamma",
+      "object": "01f2b4f6bde83cb5ba99c06bcfe01807a41d23c118d7517ae9d251d7673a20d8",
+      "ok": true,
+      "output": "'L128.PetersenStability.Near.gamma_unscaled' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.gamma_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.31526,
+      "source": "272e6214da807980808a8bbb0dcb1ebc658761e80f9a37b7bc0b1956ad41fb7b",
+      "threads": 1,
+      "utc": "2026-12-12T16:12:01.059408+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Hamming": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Threshold": "617d7783f48bd25009823ab92f09e5587f52ac6445443febbe7c5ca696a0b77f"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "733c810a62868e90a690cd1e198ace64879dcf2a582737c5d418f0d4474092aa",
+      "module": "PetersenStability.Hamming",
+      "object": "64b80cf37455920ad124e40f6a9264015479f339ccce97c1a045268f81dc3679",
+      "ok": true,
+      "output": "'L128.PetersenStability.ham_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.ham_ceil' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.ham1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.ham2' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.72774,
+      "source": "20a18ea42703a96075983b2bfcfaaa5b50c05a613f551a02288fd83bbc0c48a4",
+      "threads": 1,
+      "utc": "2026-12-12T16:38:39.289559+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Hinge": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Price4": "8f5b01ff4bb06a17825d4a3a1c80beb5e441c6ed97adf34f98f4a7e8072fac56"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "62d28cf740ff655b3d11e4366603c17928ca9af7e15d24ec6363bbf0cf753e17",
+      "module": "PetersenStability.Hinge",
+      "object": "f5a64b5e2f08b90ff3875fabd65185b9931d7af6f80c00d4f7ae412e34a21ba5",
+      "ok": true,
+      "output": "'L128.PetersenStability.price_test' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.due_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.penalty_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.offshore' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.49446,
+      "source": "2272e0005e83f7dbb9236092b11b0af9565949931de721a9eda5c90326dc721b",
+      "threads": 1,
+      "utc": "2026-12-12T17:03:39.410737+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Labels": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Seed": "14186684c420bc67a8fe702b1931f51765cb0acdf0948453c1e162c27dbb1700"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "022a9c125f99db476ca8f3239d87c9dd317b3a6ccf5eededcf593370d4d7badb",
+      "module": "PetersenStability.Labels",
+      "object": "7e8b5df01495126910a25724dd5d2bfa45f56f42fdfeeb0e8ca8ab0bffeb0390",
+      "ok": true,
+      "output": "'L128.PetersenStability.p_edges' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.label_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.debt_split' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.52383,
+      "source": "893bcc217d2cb24132f4e991862eac2cdfa8b490b3ff6a81ec6fb3e1e191da83",
+      "threads": 1,
+      "utc": "2026-12-12T16:43:31.809971+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Links": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Majority": "73ef9618fcd7db696f8e1ba6df4c81608d608d611722aa2879b213332b8775fd"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "6b05000a901b7dd551768698b85f7548c212a3c0322862996981526853ca9633",
+      "module": "PetersenStability.Links",
+      "object": "b5399c970d1a5e4290ca195a946544330253b68b868bf6ba26134104f4ab08e7",
+      "ok": true,
+      "output": "PetersenStability/Links.lean:77:0: warning: automatically included section variable(s) unused in theorem 'L128.PetersenStability.split_at':\n  [Fintype V]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype V] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\n'L128.PetersenStability.edge_flip' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.links_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.vacancy_same' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.04442,
+      "source": "6b1dea5d82c81e1822481ac1658883fa6854fa7a47feedc1275d0966e9a510ef",
+      "threads": 1,
+      "utc": "2026-12-12T16:53:53.260848+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Lock": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.ContactRows": "6cc386bf65a2cdbb632f3a2ca04fe72eca8eac2c504474651ed2faa9b023cb83"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "8e6dae9475264fab8943c01e9d5508df61aa503ecfddf63dff5fdbc034a304f9",
+      "module": "PetersenStability.Lock",
+      "object": "ba28cce5286bf764b695c19397cf01256c4a8aedc60df904ab73318444935dbd",
+      "ok": true,
+      "output": "'L128.PetersenStability.Plan.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.imbalance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.83191,
+      "source": "521f8cdadc4ca47221a4a4c8400f99c157eda3631a2b73ed57b9cd3413506971",
+      "threads": 1,
+      "utc": "2026-12-12T16:55:58.349217+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Loss": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Mean": "341ea5eb9aeb6c05c2528a5705704b09b0cc1c7721ade6bc354a422c858f9810"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "d03ff5618368ede25e7e2926217a3e0dd898e13438c04ef8ecf40514a227c492",
+      "module": "PetersenStability.Loss",
+      "object": "992ee70a30d67a0e0fba2a412eee9ba4966062e04db735f462f5227991fc3441",
+      "ok": true,
+      "output": "'L128.PetersenStability.loss_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.residual_offers' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.upper_loss' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.27863,
+      "source": "03c54845156411f7983722260e0b9459ba6b840574ccd083fae5926763f77984",
+      "threads": 1,
+      "utc": "2026-12-12T16:00:36.015354+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Main": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Tight": "c4db8b4a8c25dabee3071b857f191fbbc5a09a3c2992a1ee938463d9a35801bc"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "0a26073ad861d8fd181afc635cdd1f1cbcedcdd79e4f45a28887ead3a0422b33",
+      "module": "PetersenStability.Main",
+      "object": "e787b27ba47601944172cc721dc28f1d8baa2e85c0f6939c698a562485b3fb13",
+      "ok": true,
+      "output": "L128.PetersenStability.finite_lambda.{u_1} {V : Type u_1} [Fintype V] {G : SimpleGraph V} {w : V \u2192 \u211d}\n  (tf : Erdos128.TriangleFree G) (hw : Erdos128.Normalized w)\n  (h :\n    L128.PetersenCurve.cut G w \u2264 3 / 100 + L128.PetersenStability.\u03b7 \u2227\n        1 / 50 - L128.PetersenStability.\u03b7 \u2264 L128.Bound23.beta G w \u2228\n      L128.PetersenStability.dOne G w \u2264 1 / 100000000)\n  {l : \u211d} (hl : 0 \u2264 l) (hu : l \u2264 1 / 4) :\n  L128.Bound23.beta G w - l * L128.PetersenCurve.cut G w \u2264 1 / 50 - 3 * l / 100 - L128.PetersenStability.dOne G w / 6000\nL128.PetersenStability.finite_window.{u_1} {V : Type u_1} [Fintype V] {G : SimpleGraph V} {w : V \u2192 \u211d}\n  (tf : Erdos128.TriangleFree G) (hw : Erdos128.Normalized w)\n  (hc : L128.PetersenCurve.cut G w \u2264 3 / 100 + L128.PetersenStability.\u03b7) :\n  L128.Bound23.beta G w \u2264 1 / 50 - min L128.PetersenStability.\u03b7 (L128.PetersenStability.dOne G w / 6000)\nL128.PetersenStability.finite_equality.{u_1} {V : Type u_1} [Fintype V] {G : SimpleGraph V} {w : V \u2192 \u211d}\n  (tf : Erdos128.TriangleFree G) (hw : Erdos128.Normalized w)\n  (hc : L128.PetersenCurve.cut G w \u2264 3 / 100 + L128.PetersenStability.\u03b7) :\n  L128.Bound23.beta G w = 1 / 50 \u2194\n    \u2203 \u03c0,\n      (\u2200 (a : L128.PetersenCurve.Name), (\u2211 i, if \u03c0 i = a then w i else 0) = 1 / 10) \u2227\n        \u2200 (i j : V),\n          0 < w i \u2192\n            0 < w j \u2192\n              (G.Adj i j \u2194\n                L128.PetersenCurve.separate (L128.PetersenCurve.label (\u03c0 i)) (L128.PetersenCurve.label (\u03c0 j)))\n'L128.PetersenStability.finite_lambda' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.finite_window' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.finite_equality' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 6.29559,
+      "source": "9e3293f114f2005e16e540d4947c3c68adf67bcad537d801dcf90b73c98a525a",
+      "threads": 1,
+      "utc": "2026-12-12T17:18:34.387982+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Majority": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Multi": "6f78f838be43a13839c0cf96d23d71803dcd96c387edb7b8968789c0151382d4"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "73ef9618fcd7db696f8e1ba6df4c81608d608d611722aa2879b213332b8775fd",
+      "module": "PetersenStability.Majority",
+      "object": "275cf07c8f56fcbac1e3643bc0f498d307fd00ac82871df6afd1b7bdf9ff7610",
+      "ok": true,
+      "output": "'L128.PetersenStability.relaxed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.minority' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.majority_star' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.70413,
+      "source": "1b9570dca385b64418ec8212267a5f9bd29dcbd63ecb9000515b3302fa9a1df4",
+      "threads": 1,
+      "utc": "2026-12-12T16:53:10.953616+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Mass": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Contact": "8337c4b5836622c1b5c5ed608a752b6c138d455d43f3f73ff3becf9fe4c05e84"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "6e4479d904c037c437201d8ea073b2663b6a7436460bf21d2cfb3f70bfa29e90",
+      "module": "PetersenStability.Mass",
+      "object": "68c5660f4efe53bd769157a995ed4c8adac3db597ef3e7b36820067b8f5e8fba",
+      "ok": true,
+      "output": "'L128.PetersenStability.vol_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.vol_exists' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.av_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.av_box' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 6.70439,
+      "source": "e58f95fc0c68cee41d2835cbc8e045e3728ad367e015c4f207821ec3c4486030",
+      "threads": 1,
+      "utc": "2026-12-12T16:14:22.790980+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Mean": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Side": "7aa8b90d0654da2e8041db204261250d68931c2f23c2056c189fd9cca3ed424d"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "341ea5eb9aeb6c05c2528a5705704b09b0cc1c7721ade6bc354a422c858f9810",
+      "module": "PetersenStability.Mean",
+      "object": "ffa5b05b24a0e4a8f556e758c39be9ab8369cb0e1d69154ef0150773fb4efbe0",
+      "ok": true,
+      "output": "'L128.PetersenStability.Near.trace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.trace_error' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.11388,
+      "source": "8383f8c179e44b3d1c0500e60652950347bb0c74bf8ff87326a1edc0e305fbc7",
+      "threads": 1,
+      "utc": "2026-12-12T15:59:59.212692+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Metric": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Recognize": "91a26a7f2edddbc16221c90629cc8a93d54fd0f9a39bb9b19fa0c0d71498b18b"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "776f8a0cb73d8a9e93f8a53fb9cbb8140d09ac1d7ebe84c772a80a9cbb34bfa5",
+      "module": "PetersenStability.Metric",
+      "object": "87e624e2ffbc53cb51cb2ed6fc03f53083fac418f1bdde7fb52feb3587458c3d",
+      "ok": true,
+      "output": "'L128.PetersenStability.ten_total' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.edit_box' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.dOne_nn' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.seed_close' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.74323,
+      "source": "6a621f22573796e094392cae92079b0697a2abd4987c14ad1adfad2a3017504a",
+      "threads": 1,
+      "utc": "2026-12-12T16:45:43.041446+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Missing": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Expansion": "164ccea6f36d6645dbc2d989291590a602632fbf55d1e6941bd2d28f79a80b7f"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "00b40b423b6876494eae6e44563921027fbf8cf69fc085e9ae981efcb736b4ea",
+      "module": "PetersenStability.Missing",
+      "object": "4d0944786298a4d8782d8b81b55920f6acc90c9c9fff7a0fba0e6a887a659eb1",
+      "ok": true,
+      "output": "'L128.PetersenStability.Plan.debts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.refund' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 6.01601,
+      "source": "bd78d519e9e83d86eb26e24e8d884f53098c1842d363b254aff71a76de9cfc7a",
+      "threads": 1,
+      "utc": "2026-12-12T17:12:43.612138+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Monotone": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Metric": "776f8a0cb73d8a9e93f8a53fb9cbb8140d09ac1d7ebe84c772a80a9cbb34bfa5"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "00f9c1033968cc4d40ec5e28df61d8f2ad7251afc58dbcadfef355bb31063140",
+      "module": "PetersenStability.Monotone",
+      "object": "c675152509b935649ac7e67c0b3ba2d3178f64c59c034cf2b37832e8124f2d06",
+      "ok": true,
+      "output": "'L128.PetersenStability.debt_extra' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.edit_extra' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.cut_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.24177,
+      "source": "cf528fc7a2af601a8988221e41ecb1978b58f8b2322a705dc18c999105fbbc10",
+      "threads": 1,
+      "utc": "2026-12-12T16:46:29.199849+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Motion": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Correlation": "c4dc0df34ca54b8d043c5e7f771401b518dfe8931a4f553e1199c08b06b7f42f",
+        "PetersenStability.Trim": "ab24cbe6ee6e9ef3b635b1c4b7c6eb7f7dc4eb77bc5cbf680591cbdd279a6b2a"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "8b33eb6aedc123d54ef54f88a9a9da86e2f7c8a6859e9766870a2d185b3f1f81",
+      "module": "PetersenStability.Motion",
+      "object": "c227ef832dd37c39752a5fbb5b68317b1217aabeeff94a59505d8fbda7229990",
+      "ok": true,
+      "output": "'L128.PetersenStability.rotated_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.balance_y' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.turn_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.36055,
+      "source": "4556ace06bcae51a78c858f4cfd78dc67bf0941d5c54a797e6b32d10d9ad3a1f",
+      "threads": 1,
+      "utc": "2026-12-12T16:07:27.544781+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Move": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Assignment": "4ac366ea931cce00442595df5a5c19b81edf575d4e13b7a8ead72c9173125496"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "d20313e3e1282abef111bb330e38e5d96a849418ae4e4ee7aa843f63a10ef914",
+      "module": "PetersenStability.Move",
+      "object": "07900100bc79f0171d31c04fd1b6f3f35cb16d0b18e54b8316524e853e4da3c1",
+      "ok": true,
+      "output": "PetersenStability/Move.lean:13:0: warning: automatically included section variable(s) unused in theorem 'L128.PetersenStability.cover_nn':\n  [Fintype V]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype V] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\nPetersenStability/Move.lean:16:0: warning: automatically included section variable(s) unused in theorem 'L128.PetersenStability.cover_atom':\n  [Fintype V]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype V] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\n'L128.PetersenStability.Plan.moved' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.left_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.delta_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.86421,
+      "source": "1aeb17b09e864d683eaaafe3ebeb2d2535ecc6beae69233a2398b1982ffd3e76",
+      "threads": 1,
+      "utc": "2026-12-12T16:48:35.700205+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Multi": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Stars": "f2779117b52ee9c9c0fb07db4aee50b0f387dc33650d6ddee0a14782a9841f00"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "6f78f838be43a13839c0cf96d23d71803dcd96c387edb7b8968789c0151382d4",
+      "module": "PetersenStability.Multi",
+      "object": "96e7584abe24b94836068623e373e6707b9708e03c013d6f6367653e92134e01",
+      "ok": true,
+      "output": "'L128.PetersenStability.cube' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.exact_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.corner' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.13065,
+      "source": "9aec0827aaebf78864c335d21acc79907a138f677e3d545c50f9dd30f6cbb3e6",
+      "threads": 1,
+      "utc": "2026-12-12T16:52:36.511849+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Neighbours": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Monotone": "00f9c1033968cc4d40ec5e28df61d8f2ad7251afc58dbcadfef355bb31063140"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "f385ba7924749c0e577e34f9b2e46c46c3c36d2a5119686959d7e5876867ee92",
+      "module": "PetersenStability.Neighbours",
+      "object": "6bc936867005fb1f731de7b25f7459ff6055b3098b985b0980dc0c108e6fc8ff",
+      "ok": true,
+      "output": "'L128.PetersenStability.neighbours' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.debit_row' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.debt_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.10899,
+      "source": "4309a0a91cf08ba8eb3d607a74700a34a741b6fe1c5cd7f2823ce34128ab991e",
+      "threads": 1,
+      "utc": "2026-12-12T16:46:53.674836+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Offers": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Quantile": "e6467e4c99512787c37074d18dccc27af98ba27f1687b6014a26266f9d2644f4"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "c0e038b3305a1959c53755db60a8ef35ed8629509f0cbaf564c726d366e79e3f",
+      "module": "PetersenStability.Offers",
+      "object": "eff7cb5e8f5894b25b39ed5f19e8d4bbbd9f0c706d9a0b3a07303ee2c0290828",
+      "ok": true,
+      "output": "'L128.PetersenStability.Near.buy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.remove' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.trace_vol' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.98302,
+      "source": "777bf6ca628bd6b9a54a38a2eac58b8b5a1b113a7c8342c887bb4f6c99b99719",
+      "threads": 1,
+      "utc": "2026-12-12T16:03:26.352088+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Outsider": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Tariffs": "e78402f8696ace6bb6fa1d92fad53f7aad393c57c0ab5609d7e8484782a73e00"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "88b16d032ac8a3b9389097a78bda9b5bebf9bd1fdd5ba60c2ecb6f42dd2843bc",
+      "module": "PetersenStability.Outsider",
+      "object": "efe234daf339a7cf16158900d450c9b27496cb6ee8bbf028087258c055d10135",
+      "ok": true,
+      "output": "'L128.PetersenStability.Plan.call_set' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.shortened_below' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.minimum_reward' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.54222,
+      "source": "f1cf186b15f99a3e738af04145592945b05cea18a3e40781fb169b46f4cd9890",
+      "threads": 1,
+      "utc": "2026-12-12T17:09:24.306486+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Packing": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Projective": "dc408c8d9d17e92bef985ebdc0cc23f51575a3d528f297165049aab85626ed11"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "860d90a1be09d17c85611531ad599906a92ab31ca3901e1dcd954ab70558b6b7",
+      "module": "PetersenStability.Packing",
+      "object": "e7e0306d00501e550a9af73c001bc4fb20870920c07f4fba83dce46344a85c48",
+      "ok": true,
+      "output": "'L128.PetersenStability.Near.packing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Packing.volumes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Packing.keeps' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.16518,
+      "source": "c89184f212ba4957450c6ef93ebb4d83d1ae40d0c3ae7b83272414e6cb2126b9",
+      "threads": 1,
+      "utc": "2026-12-12T16:19:24.063680+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Parameters": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Force": "cb999691ba2913459c5f9d11f4c3254168d109a0718429b90574b02440912a2b"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "2a65fdfc284eb04434c8039a579996d11e7d91b0be6de1437d48d8dfa6773035",
+      "module": "PetersenStability.Parameters",
+      "object": "c8226c9cccb3e871f55d6249dee473ef6d5053797b05d301f22e3c6393d60685",
+      "ok": true,
+      "output": "'L128.PetersenStability.Bounds.signed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Bounds.expand' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.67039,
+      "source": "b70df0ffb7cf98bc4b291ac715f09ba1359378db0399281a91a75ded0d3d54a3",
+      "threads": 1,
+      "utc": "2026-12-12T15:56:50.112881+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Payment": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Physical": "94fdc800150f9ed61b9d922a6d84d9845d89c9d9b6877230c9391b2e2b1f52ff"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "61191f49b8883abbdd6aba98ee7920220a09b00a4552e3710c4b552079bbb7f1",
+      "module": "PetersenStability.Payment",
+      "object": "3a6aaface514386bebedacd902b715a8e9d0232f3e90bdab0f86a372736c47ca",
+      "ok": true,
+      "output": "'L128.PetersenStability.Plan.overcharge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.paid_trial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.average_trial' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.96671,
+      "source": "f96e3fd8466eac119c3863cb2c30b19fbf1c35a464b8627c684faee0395b4368",
+      "threads": 1,
+      "utc": "2026-12-12T17:17:08.413111+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Payout": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Payment": "61191f49b8883abbdd6aba98ee7920220a09b00a4552e3710c4b552079bbb7f1"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "0b6f664700662d5fab06f51178c5a35424ac4ca5b4bb04f57595e0308e7c3fac",
+      "module": "PetersenStability.Payout",
+      "object": "e5d8e5fcc93d6d088fb7c405877369f83ee581747a21b94ca853755c1611233d",
+      "ok": true,
+      "output": "'L128.PetersenStability.price_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.earnings' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.unpenalized' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.penalized' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.interval' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 7.01453,
+      "source": "68d0c2a901a7b642b1e424f4c817817872658aeebc63c9c6347f6e15c04a7dbe",
+      "threads": 1,
+      "utc": "2026-12-12T17:17:15.434979+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Physical": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Repair": "43b0b7ea53a7c03ccbc535f4243c434a8df29a5aec3f544c124b123b98ce09e6"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "94fdc800150f9ed61b9d922a6d84d9845d89c9d9b6877230c9391b2e2b1f52ff",
+      "module": "PetersenStability.Physical",
+      "object": "977da1cf1671bdd6ebf1fc2be7005be675228e44423746a6171f7433cbca0bae",
+      "ok": true,
+      "output": "'L128.PetersenStability.Plan.trial_absent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.repaired_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.77149,
+      "source": "1f09e9ef6cd16cc592c44ddff37a2007b1654485c73a378c93c13516690f2e2f",
+      "threads": 1,
+      "utc": "2026-12-12T17:16:05.035754+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Pin": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Parameters": "2a65fdfc284eb04434c8039a579996d11e7d91b0be6de1437d48d8dfa6773035"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "dffed9ec4c370612bcf2e981a318a9e46b31e033b40063df3a1177b8a6dec931",
+      "module": "PetersenStability.Pin",
+      "object": "54b32026a8d33e770fd84fd96d7bdc4232417760a42093f544e6cba983a46b43",
+      "ok": true,
+      "output": "'L128.PetersenStability.Bounds.left' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Bounds.right' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Bounds.e_small' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Bounds.slopes' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 8.16789,
+      "source": "42f3770867e0203c13d8ca9b0774100c4dac4a20a302548de59cb81757566d23",
+      "threads": 1,
+      "utc": "2026-12-12T15:57:27.792129+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Pointwise": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Outsider": "88b16d032ac8a3b9389097a78bda9b5bebf9bd1fdd5ba60c2ecb6f42dd2843bc"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "5b1fa8bd16f2675a13224c74aad80eae534c1845ee2fca83c24ecdff7838a7b7",
+      "module": "PetersenStability.Pointwise",
+      "object": "94f442ae729a4140faf0eaf610210d6d9f1b0555d023ab58cfe7c04ec7923cba",
+      "ok": true,
+      "output": "'L128.PetersenStability.Plan.part_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.point_fees' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.91897,
+      "source": "e52cd1c8ea1c053d905c921bfce5c6ebbadaf3c7ae3cd96272aeab1d2e5b5ab3",
+      "threads": 1,
+      "utc": "2026-12-12T17:10:01.515642+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Price1": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Activation": "2218edb520b2f049e08a211520f6a675b8158d70d3df78e47fd863505f75f42e"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "a98a96074b4eb60a08d15a581c7182c9f5a4dcbf5c5c5b6dc5e02bbc64ad1009",
+      "module": "PetersenStability.Price1",
+      "object": "f860d183c5e904e929d9a29bf320be65e8a5f7d3cb17dbea1701b78d7ab5e033",
+      "ok": true,
+      "output": "'L128.PetersenStability.price1' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 9.01127,
+      "source": "c31b028cfa1cf219c10c46abc09a062774eb2738a1a04f32782ba9ee7d006511",
+      "threads": 1,
+      "utc": "2026-12-12T17:02:32.629082+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Price2": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Price1": "a98a96074b4eb60a08d15a581c7182c9f5a4dcbf5c5c5b6dc5e02bbc64ad1009"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "16effc94b4ce042575da06a8f7e0babe9491df92ef02cead7be96e5ba9afa8a2",
+      "module": "PetersenStability.Price2",
+      "object": "e3d617e8f4c4e14b8ec78109fac2350aae9c4df8d135c4769aa205fc133d5d20",
+      "ok": true,
+      "output": "'L128.PetersenStability.price2' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 8.96385,
+      "source": "3cbb78699bc9d0aac3163b4995710d55055f197274184bff2b8a69813a573e81",
+      "threads": 1,
+      "utc": "2026-12-12T17:02:43.849843+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Price3": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Price2": "16effc94b4ce042575da06a8f7e0babe9491df92ef02cead7be96e5ba9afa8a2"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "ce1cb47af6f1cffa9bab07ce35e23f8c848ba10b086669934101cd81c6e8414a",
+      "module": "PetersenStability.Price3",
+      "object": "b3481382e9c0829bb1eb6510747584f5ca6e11ff36fcfb67c321d89ec7706543",
+      "ok": true,
+      "output": "'L128.PetersenStability.price3' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 9.02073,
+      "source": "5cd770b16099997dd2ff62c018dd166e99b0bba4da553cee88ef5510839302f6",
+      "threads": 1,
+      "utc": "2026-12-12T17:02:58.034990+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Price4": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Price3": "ce1cb47af6f1cffa9bab07ce35e23f8c848ba10b086669934101cd81c6e8414a"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "8f5b01ff4bb06a17825d4a3a1c80beb5e441c6ed97adf34f98f4a7e8072fac56",
+      "module": "PetersenStability.Price4",
+      "object": "7d9394ec1b45343c038e99ed8b64554d453a6b58fda36b54d7aa52581e1b7371",
+      "ok": true,
+      "output": "'L128.PetersenStability.price4' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 9.12111,
+      "source": "3c99cf724b93219e57ed041f4414a589f2175c9b26df5f25395a83df8acd889a",
+      "threads": 1,
+      "utc": "2026-12-12T17:03:09.831373+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Projective": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Regular": "ee3b2c880a8821a8ccd35b7a08451e8a5b75316bf5106b42c213a9acf162195d"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "dc408c8d9d17e92bef985ebdc0cc23f51575a3d528f297165049aab85626ed11",
+      "module": "PetersenStability.Projective",
+      "object": "8c6ce270599d41f124d94e2ab88be1fc100feae93c1e4670446d2eaa68a3b455",
+      "ok": true,
+      "output": "'L128.PetersenStability.Near.pd_tri' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.corr_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.inner_vol' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.20487,
+      "source": "aae5f4d7ad920c5b0eac1df8f2d0c0a366c3209e498c9cd1e177f6f3aab8da1a",
+      "threads": 1,
+      "utc": "2026-12-12T16:18:36.967580+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Purchase": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Choose": "e1db50c0c0f899cc56f4498a4a724f18949a1c42ee8561ebc1d20fc83b7ed8c7"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "187e90cd4415d5cb75861377fb7322413cfeb93f41fa7275897b58f1e5686dba",
+      "module": "PetersenStability.Purchase",
+      "object": "19a2c7c72470e033651e18cb514220963812a533564e787ae7f7d851c77cdf55",
+      "ok": true,
+      "output": "'L128.PetersenStability.price_at' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Encoding.cross_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Encoding.small_word' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.58938,
+      "source": "8879b412a91a7d93e130b5e0902bd422604b1e69f076eb94bae860ad431774a2",
+      "threads": 1,
+      "utc": "2026-12-12T16:40:28.700801+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Quantile": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Variance": "d0f366291646bf0b37c39da4d1604ced2def3c5c1738c6819cbda9ff6385e9a2"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "e6467e4c99512787c37074d18dccc27af98ba27f1687b6014a26266f9d2644f4",
+      "module": "PetersenStability.Quantile",
+      "object": "6089cc2ecefd8d00e138543cce8df6c2328f79b9ecb84b4dc6bb19667074c3fb",
+      "ok": true,
+      "output": "'L128.PetersenStability.quantile' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.quantile_abs' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.2445,
+      "source": "97c8a66099b0bb632d98da1b95338595bd7b650039f2ae4290e4f814cce1912d",
+      "threads": 1,
+      "utc": "2026-12-12T16:03:02.449705+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Quota": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Hamming": "733c810a62868e90a690cd1e198ace64879dcf2a582737c5d418f0d4474092aa"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "637fe65c83facc55da25b98b89fdf55e5c359b6a2552a37179ce3d3150b33a95",
+      "module": "PetersenStability.Quota",
+      "object": "532817397ea94f1556840b3ee4341242a56ec466b693d54a94316f6e6e550770",
+      "ok": true,
+      "output": "'L128.PetersenStability.Encoding.nearest_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Encoding.quota' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.36854,
+      "source": "c5fa7b7edc3c932ce5ded03f5bab4b41430d04e742de2fd00cd1db0e058e41ca",
+      "threads": 1,
+      "utc": "2026-12-12T16:38:59.572188+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Rates": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Views": "3b445b5f16b0425fe3217558fefa1b6eaf11e8c2c7448bd0e56af6572ff34ce2"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "5076a717c28e87c5544677de4b53d1223aabba5bc543afaeca7546f110a97e44",
+      "module": "PetersenStability.Rates",
+      "object": "d58ffea97175c9fc043d1199f3554bc71b10ec821b78453ebed2328286180413",
+      "ok": true,
+      "output": "PetersenStability/Rates.lean:26:29: warning: 'contradiction' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\nPetersenStability/Rates.lean:26:29: warning: this tactic is never executed\nnote: this linter can be disabled with `set_option linter.unreachableTactic false`\n'L128.PetersenStability.cost_nat' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.law_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.law_edge' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 16.69926,
+      "source": "34dc7a1a8a9c397542995ec1d47cf1ac81cd1c508fb6f565900351baea87977a",
+      "threads": 1,
+      "utc": "2026-12-12T16:58:26.301245+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Recognize": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Debits": "edb33ad757a544c26f44c5c2d20ac00aca878c26508760df80dc48eac332bf62"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "91a26a7f2edddbc16221c90629cc8a93d54fd0f9a39bb9b19fa0c0d71498b18b",
+      "module": "PetersenStability.Recognize",
+      "object": "b58321af0a42e93eb9a415973cc7a13ae3abdd0c1b8c43359db39d7e50eaa6f6",
+      "ok": true,
+      "output": "'L128.PetersenStability.Encoding.proposal_unfilled' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Encoding.seed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.recognize' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.51907,
+      "source": "28ce00a6e2dd32fbd6caa19d3b93836fa44dc33b41609bbad02ccf400bcedded",
+      "threads": 1,
+      "utc": "2026-12-12T16:44:53.389381+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Regular": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Mass": "6e4479d904c037c437201d8ea073b2663b6a7436460bf21d2cfb3f70bfa29e90"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "ee3b2c880a8821a8ccd35b7a08451e8a5b75316bf5106b42c213a9acf162195d",
+      "module": "PetersenStability.Regular",
+      "object": "87174800006a7bf45bbedcbf57df9a5ab3dae90ffa7b81c518d36f8585c68a52",
+      "ok": true,
+      "output": "'L128.PetersenStability.Near.bad' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.anti_ball' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.both_balls' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.9567,
+      "source": "d5a342b409fae71986170c01d1e3af735226aff2f571183c88a6e56179f2d3c0",
+      "threads": 1,
+      "utc": "2026-12-12T16:15:03.963730+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Repair": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.UnitPrice": "515cd789e65bc89228c9347a83da6b448e907d0483cce6fed83ff5ac5485b2f1"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "43b0b7ea53a7c03ccbc535f4243c434a8df29a5aec3f544c124b123b98ce09e6",
+      "module": "PetersenStability.Repair",
+      "object": "76a37c94fa4d32ffbe8b2264a9d323d1d4b5c684a3daceeee7bcdd3638592d43",
+      "ok": true,
+      "output": "'L128.PetersenStability.Plan.true_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.topup_size' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.repaired_total' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.62725,
+      "source": "37e709674d12ca06c3bdcee69ad3114c99491841fa2a6723f6108f02d3efb41c",
+      "threads": 1,
+      "utc": "2026-12-12T17:15:28.183009+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Residue": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Six": "6f28040ade6a14834ef514c90ec16602ee410b9f7148165fd579d8ef2b75286e"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "ad5ddafb1c83faac0abdc45f25c485a4d6bcfc76643695b2103314e9340d609c",
+      "module": "PetersenStability.Residue",
+      "object": "c4410614d630fcd159c60bba4d35d3b91add5de31cd1b65c7bc4fbcbcfae48f2",
+      "ok": true,
+      "output": "'L128.PetersenStability.Centers.residual_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Centers.residual_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.20245,
+      "source": "4158b357b34fa00be4ed60f1bd9a97702471bfc84ae3744937ebad222c03a4a8",
+      "threads": 1,
+      "utc": "2026-12-12T16:31:16.739859+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Rows": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Loss": "d03ff5618368ede25e7e2926217a3e0dd898e13438c04ef8ecf40514a227c492"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "1f5ee7cffb11157754a381a2a510f7fd21778650e4cf3c1a66ad6d4268894561",
+      "module": "PetersenStability.Rows",
+      "object": "27a221f00ba4f0ec513695b3b359b81447d3580696ee9a740c7f146737426812",
+      "ok": true,
+      "output": "'L128.PetersenStability.Near.tiny_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.loss_avg' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.03476,
+      "source": "cc5004fd86750daa6cf32cba841111d5b025a1eb373a2041b960fc6a5eadd054",
+      "threads": 1,
+      "utc": "2026-12-12T16:01:03.426681+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Savings": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Pin": "dffed9ec4c370612bcf2e981a318a9e46b31e033b40063df3a1177b8a6dec931"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "7084fb47a4b65fa485b524058de103e9e1e5b144c0b30679659a72c1c0a56690",
+      "module": "PetersenStability.Savings",
+      "object": "31b8274823139e147b81e5c8bed0c604e3852993e64d6de7c6bf3953fca6b7f6",
+      "ok": true,
+      "output": "'L128.PetersenStability.Bounds.low_d' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Bounds.high_d' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Bounds.large_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Bounds.small_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Bounds.excess' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Bounds.residual' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.74871,
+      "source": "edcd25f7c30fa57126fc00bc74ad883dc0cbcef42674b126084c0c1ede933bd4",
+      "threads": 1,
+      "utc": "2026-12-12T15:57:55.259619+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Seed": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Spectrum": "a306943c407dfd6576082c0a7778bfa5b66a9b0251396be0939d9b92437164bb"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "14186684c420bc67a8fe702b1931f51765cb0acdf0948453c1e162c27dbb1700",
+      "module": "PetersenStability.Seed",
+      "object": "acb5a055abf081b07e2e75a3f5ca66842a3f6917b488cde649d55af45620dd36",
+      "ok": true,
+      "output": "'L128.PetersenStability.vacancy_row' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.vacancy_box' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.debit_rev' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.debit_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.19252,
+      "source": "b8d1285a34ead487d64b601780df2a805a545291e17f85bf9afbbcff4e735a92",
+      "threads": 1,
+      "utc": "2026-12-12T16:43:04.149536+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Side": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Savings": "7084fb47a4b65fa485b524058de103e9e1e5b144c0b30679659a72c1c0a56690"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "7aa8b90d0654da2e8041db204261250d68931c2f23c2056c189fd9cca3ed424d",
+      "module": "PetersenStability.Side",
+      "object": "2ae1e29fff167c438cd336948d57e29d2fa385c81965f55fd26858b8c0294f60",
+      "ok": true,
+      "output": "'L128.PetersenStability.near' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.domain' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 6.42694,
+      "source": "954b57ace6dc5afcea5e4201aa93f8f232281c2e68665be9131b5e83b27308a1",
+      "threads": 1,
+      "utc": "2026-12-12T15:58:58.503149+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Signed": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Motion": "8b33eb6aedc123d54ef54f88a9a9da86e2f7c8a6859e9766870a2d185b3f1f81"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "4d0a175687304a25b8ec81d9a4c1cd316c077daaf014e7927c46cefc8a31b925",
+      "module": "PetersenStability.Signed",
+      "object": "6aab3fcd6bfc37fe80e437be7f3c249ab46bd38396568cc1f7fa41af5233a0c2",
+      "ok": true,
+      "output": "PetersenStability/Signed.lean:17:0: warning: automatically included section variable(s) unused in theorem 'L128.PetersenStability.Near.drift_error':\n  p\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit p in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\n'L128.PetersenStability.Near.cross_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.prod_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.prod_avg' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.93606,
+      "source": "aee165543bd9eb5c98a422460dc402f447486ca2383902fb1271362dde86d0fe",
+      "threads": 1,
+      "utc": "2026-12-12T16:11:30.626310+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Six": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Three": "cf5bc264b1428655b631a5eea20c07eebd54a4b6311a833b04f2ae333642f166"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "6f28040ade6a14834ef514c90ec16602ee410b9f7148165fd579d8ef2b75286e",
+      "module": "PetersenStability.Six",
+      "object": "b8950a20d222acf9cdc5021f4fc9b5bde5ac61f3691e6c9fb22285d73377b053",
+      "ok": true,
+      "output": "'L128.PetersenStability.Centers.zone_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Centers.unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Centers.far' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Centers.rest_far' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.6103,
+      "source": "8694ed79bd5556eb45d465daaade6acfa847cad2bb43685f72972d0dcc162c41",
+      "threads": 1,
+      "utc": "2026-12-12T16:30:24.807833+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Sizes": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Charge": "82231b142530e971c16ec00917e86733a49c11ad47675a156f518048a0b85aa5"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "2a82b9eb6a799ffec186bf12752145bc8bc2b65c49bd1b15b15429cafd6f83d7",
+      "module": "PetersenStability.Sizes",
+      "object": "25c8ddd3949112e2a3bf62bc07d8d1117529d799b4f11f14f1ea32a669ecf8b4",
+      "ok": true,
+      "output": "PetersenStability/Sizes.lean:68:9: warning: unused variable `a`\nnote: this linter can be disabled with `set_option linter.unusedVariables false`\n'L128.PetersenStability.Centers.mass_error' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Centers.gap_total' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.09703,
+      "source": "3d8a8cfe2c85bb35f146163fcd039118f99a704c762f8791f686b96ae0212955",
+      "threads": 1,
+      "utc": "2026-12-12T16:32:56.212579+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Spectrum": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Walsh": "5e3a64973f64537eb0567afc7114a336a4fbe3fbb2cfd8a79f00e3b14a46466c"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "a306943c407dfd6576082c0a7778bfa5b66a9b0251396be0939d9b92437164bb",
+      "module": "PetersenStability.Spectrum",
+      "object": "fc2dbb55535b7eaabceb249517e09999f6269c75c479d896d96dd3fd137cb0b4",
+      "ok": true,
+      "output": "'L128.PetersenStability.Encoding.fourier' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Encoding.noise' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Encoding.heavy_coord' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Encoding.light_hue' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.00654,
+      "source": "61ec7fe36e826327c6c3266e1099678705f9cb4f529e58a0964878f5e32c6033",
+      "threads": 1,
+      "utc": "2026-12-12T16:42:17.480891+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.StarBound": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Missing": "00b40b423b6876494eae6e44563921027fbf8cf69fc085e9ae981efcb736b4ea"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "bba45daa279544117b550e1bcc73d83d015a96e97c5652a08282ea87a3a81ad2",
+      "module": "PetersenStability.StarBound",
+      "object": "61c9e1d453b0dcd203a384dddf74004e491f47b233246b05d1b1a921a51eb910",
+      "ok": true,
+      "output": "'L128.PetersenStability.Plan.cut_below' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.outsider_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.5237,
+      "source": "80583c840df39fe0cb845b52793c441c34e80684762d053e13a1935e19e752b8",
+      "threads": 1,
+      "utc": "2026-12-12T17:14:22.163136+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.StarCut": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Lock": "8e6dae9475264fab8943c01e9d5508df61aa503ecfddf63dff5fdbc034a304f9"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "63189a6e0bf8ab3fb41b5718152263a27fb6ec0163407c37abcc13cd52de74a8",
+      "module": "PetersenStability.StarCut",
+      "object": "4ced3f54299c5efd8bd856ab57edd9b7687a31bc33680976f7c96ee788b42969",
+      "ok": true,
+      "output": "'L128.PetersenStability.Plan.strict_colour' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.stellar' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.62001,
+      "source": "81ba39471757588bcc641bc31a733b84c7df7df884ae6d7f9e3df85f25fe3ae5",
+      "threads": 1,
+      "utc": "2026-12-12T16:56:51.893180+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Stars": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Coupling": "48e053bc502d239316c36474bc247e005c21b7f5043924583fa7fa5aa8136a5c"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "f2779117b52ee9c9c0fb07db4aee50b0f387dc33650d6ddee0a14782a9841f00",
+      "module": "PetersenStability.Stars",
+      "object": "b1234d28e5da2dc84dec0b5996babc7ce967115794c888bf98c967a5cb1d4a67",
+      "ok": true,
+      "output": "'L128.PetersenStability.stars' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.minimum_star' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.independent_types' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 17.71467,
+      "source": "f4b532d1c98e44e0cfa98d12d8ef81070f0d70be5b47a9d88ea68377862a7093",
+      "threads": 1,
+      "utc": "2026-12-12T16:52:32.374394+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Stripe": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Pointwise": "5b1fa8bd16f2675a13224c74aad80eae534c1845ee2fca83c24ecdff7838a7b7"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "58aa3cf7baec9b318c6aa92d5f63a5b4797b1f551d6cfdd2eac2eca82c0f0d63",
+      "module": "PetersenStability.Stripe",
+      "object": "c710309a2c79ab98d81057c214704f83dc20a5703494f2091357953b693c3f45",
+      "ok": true,
+      "output": "'L128.PetersenStability.count_real' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.stripe_weight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.stripe_contact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.stripe_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.29833,
+      "source": "c3f04d372c71acdb793caa06672ae8eeba8f4e13c272730961bbf151eff80693",
+      "threads": 1,
+      "utc": "2026-12-12T17:11:26.350323+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Tariffs": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Tilt": "559460d12bab3ee1dc0c9427f8117e36da5792ba97be6c1c42c40a550f11c300"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "e78402f8696ace6bb6fa1d92fad53f7aad393c57c0ab5609d7e8484782a73e00",
+      "module": "PetersenStability.Tariffs",
+      "object": "6af728cfaee41cdf768268b638cde0ed81985e5821d9ca568d3ebde48b0acff5",
+      "ok": true,
+      "output": "'L128.PetersenStability.Plan.edge_floor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.total_gain' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.paid_outside' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.26709,
+      "source": "921605a1893edef9697a9d7ef7eb6696c4ea05fb7abef2b323574a819fdd136f",
+      "threads": 1,
+      "utc": "2026-12-12T17:08:28.825889+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Three": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Clusters": "ec1304465a7017e90b0960d80c67806fd10cef7d2a99f9b46a1b6582550dc094"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "cf5bc264b1428655b631a5eea20c07eebd54a4b6311a833b04f2ae333642f166",
+      "module": "PetersenStability.Three",
+      "object": "87ae02a60a643bcd11f30c7ee3a0316bde4296b1ffd305384de8a6819aba8da0",
+      "ok": true,
+      "output": "'L128.PetersenStability.Packing.three' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Packing.separated' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.centers' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.53773,
+      "source": "b58acc7aa33dc44e62d2abb25d692fa3bea45c549585854d64338dae8dc6236a",
+      "threads": 1,
+      "utc": "2026-12-12T16:20:55.378592+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Threshold": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Bias": "dc28a62d9232a2ce0dfe02938a6851d45ec09f6da5edf4c03f06478893dcc249"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "617d7783f48bd25009823ab92f09e5587f52ac6445443febbe7c5ca696a0b77f",
+      "module": "PetersenStability.Threshold",
+      "object": "5e8a6370ae9075be3173c0f4b9644e9ec769c6041c51f6440342deddf88084a6",
+      "ok": true,
+      "output": "'L128.PetersenStability.slice_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.best_four' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.03245,
+      "source": "ca2e0d9f887d012584b030b960a36be5facccb7526fd3effdee225e9e8186abf",
+      "threads": 1,
+      "utc": "2026-12-12T16:36:27.370876+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Tight": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Payout": "0b6f664700662d5fab06f51178c5a35424ac4ca5b4bb04f57595e0308e7c3fac"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "c4db8b4a8c25dabee3071b857f191fbbc5a09a3c2992a1ee938463d9a35801bc",
+      "module": "PetersenStability.Tight",
+      "object": "9f5f72408192d6409640f75874ba35d9a5f743a5c866853a971484d2773aef4b",
+      "ok": true,
+      "output": "'L128.PetersenStability.Plan.balanced_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.tight_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.77849,
+      "source": "791a13a887dbde5f5802d41c8642fabfd5badbfaf79ecbdecfabddfc06985216",
+      "threads": 1,
+      "utc": "2026-12-12T17:18:28.083930+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Tilt": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Votes": "e0e2de158bc79030194213c29d2a868a1297c10c1b653cbda413363a7686c423"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "559460d12bab3ee1dc0c9427f8117e36da5792ba97be6c1c42c40a550f11c300",
+      "module": "PetersenStability.Tilt",
+      "object": "a6f82cb5dc04bf95a9934006c3e5ecb68f0d8e0f58c6aeb08107e4b64e8c2d08",
+      "ok": true,
+      "output": "'L128.PetersenStability.Plan.tilt_abs' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.fees_total' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.fees_nn' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.tilt_gain' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.32919,
+      "source": "2d688447115873f20cd4fbf5ad58c8d8c8e9ad1503e5973306dbe64e2c19d0be",
+      "threads": 1,
+      "utc": "2026-12-12T17:04:40.789667+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Tone": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Links": "6b05000a901b7dd551768698b85f7548c212a3c0322862996981526853ca9633"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "24b7c9c59ea29c4894556e6897891a08484dbde345c50b10763b1c1270bb372e",
+      "module": "PetersenStability.Tone",
+      "object": "289ef1e0723593c5c37ae8f2f3fde4e2518f48a1592877a7572d451045a79053",
+      "ok": true,
+      "output": "'L128.PetersenStability.Plan.tint_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.almost_pure' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.39737,
+      "source": "5a61ac2724b2f7d7a42ae6709fb6baa86c4d5ae5b8a120b10a1560fb6338f87b",
+      "threads": 1,
+      "utc": "2026-12-12T16:54:20.578632+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Trial": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.StarBound": "bba45daa279544117b550e1bcc73d83d015a96e97c5652a08282ea87a3a81ad2"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "27f563862b7870a3722f3d74ed2674e4a00bf911580b13053452fbbc244f6837",
+      "module": "PetersenStability.Trial",
+      "object": "a51c4f3cb8fa8c5fc67f0999f2902f7401cf907f280f588cd857d2a8c594578d",
+      "ok": true,
+      "output": "'L128.PetersenStability.part_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.linear_toll' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.overbox' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.18735,
+      "source": "bccf4d34915d2d80068cb50921058304328d940ad6bf7534311ef1546336c396",
+      "threads": 1,
+      "utc": "2026-12-12T17:14:27.356755+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.TrialCost": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Trial": "27f563862b7870a3722f3d74ed2674e4a00bf911580b13053452fbbc244f6837"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "52b4b2049326e1622ad9ca790cc9ebe77b4ed182ad5aeecd6af7dc5f4e5f4ebf",
+      "module": "PetersenStability.TrialCost",
+      "object": "183003c8f80118bb3b518f4b9f2ef64012ab17a7a97eb329d9e16539a34e7f43",
+      "ok": true,
+      "output": "'L128.PetersenStability.Plan.picked_cross' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.trial_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.56393,
+      "source": "24639d1448da1e8b751b2a1487406dc971d8d1a072765fbc59d7787ddfc04e6f",
+      "threads": 1,
+      "utc": "2026-12-12T17:15:06.970765+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Trim": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Concentration": "bf9e8b878d76b0d93fd05c2b382031d2fc5deb967e3d5d4fb6a1d8ceb793bc6b"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "ab24cbe6ee6e9ef3b635b1c4b7c6eb7f7dc4eb77bc5cbf680591cbdd279a6b2a",
+      "module": "PetersenStability.Trim",
+      "object": "1282ee4f45f1421208e7cdb344be4d707c019e507d5d0aa76a14a1d05bedecfa",
+      "ok": true,
+      "output": "'L128.PetersenStability.restore' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.signed_restore' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 6.7238,
+      "source": "6330e298bc153b165f8de77647fc42c22a3d8dad4fd3f108a520061b3d6260f6",
+      "threads": 1,
+      "utc": "2026-12-12T16:06:52.646582+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.UnitPrice": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.TrialCost": "52b4b2049326e1622ad9ca790cc9ebe77b4ed182ad5aeecd6af7dc5f4e5f4ebf"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "515cd789e65bc89228c9347a83da6b448e907d0483cce6fed83ff5ac5485b2f1",
+      "module": "PetersenStability.UnitPrice",
+      "object": "59e5727401eefec812b35296436c0cb507aed321acbd6070257a63411c5fceb9",
+      "ok": true,
+      "output": "'L128.PetersenStability.Plan.hole_payment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.stripe_unit' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.40591,
+      "source": "e00efe54694efc9cbbc4f9d20ab4a0ff941312e6591c4d53cac8b59d66a9605e",
+      "threads": 1,
+      "utc": "2026-12-12T17:15:14.364104+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Variance": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Columns": "a6fc3bdd287ded8ac9d40519a73258f1660bc0275d169ffafc4b8a04f06ef956"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "d0f366291646bf0b37c39da4d1604ced2def3c5c1738c6819cbda9ff6385e9a2",
+      "module": "PetersenStability.Variance",
+      "object": "f55d11cd78c8a3d40c807077af21b0aecf9c3675b6d1aabe372b18d3d1895f1d",
+      "ok": true,
+      "output": "'L128.PetersenStability.Near.variance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.relative_error' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.91274,
+      "source": "64f24597cf6233e52ec391588a136552bdb5c8f8f4884d1e937eb83c7227f16a",
+      "threads": 1,
+      "utc": "2026-12-12T16:02:05.543148+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Views": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.StarCut": "63189a6e0bf8ab3fb41b5718152263a27fb6ec0163407c37abcc13cd52de74a8"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "3b445b5f16b0425fe3217558fefa1b6eaf11e8c2c7448bd0e56af6572ff34ce2",
+      "module": "PetersenStability.Views",
+      "object": "a465d425e232b138fdd23e6a69547dae5e8acfd626281f5bd160b7e3d5dc1d3a",
+      "ok": true,
+      "output": "'L128.PetersenStability.menu' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.field_shape' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.small_shape' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 8.00489,
+      "source": "73971fc4c917a1c098f8ab55fc9c21c14aef660a300c5f3db21650ba4eb7f04c",
+      "threads": 1,
+      "utc": "2026-12-12T16:57:37.537172+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Votes": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.Hinge": "62d28cf740ff655b3d11e4366603c17928ca9af7e15d24ec6363bbf0cf753e17"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "e0e2de158bc79030194213c29d2a868a1297c10c1b653cbda413363a7686c423",
+      "module": "PetersenStability.Votes",
+      "object": "b86da9dc7e10a8d9c3889a01b7a3b8154835d2d97bfae577e7cc13fb49404552",
+      "ok": true,
+      "output": "'L128.PetersenStability.Plan.skew_box' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.skew_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.skew_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Plan.skew_gain' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.05378,
+      "source": "08f05e4a22d1445de07e68481bdba436b9e0a038c4eafda5a2b75302eb431665",
+      "threads": 1,
+      "utc": "2026-12-12T17:04:02.508925+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Walsh": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Identification": "10a23380b3a397eff37a73c79fc4afa1691639fafcfa198abbcc2e6e71e4358b",
+        "PetersenStability.Purchase": "187e90cd4415d5cb75861377fb7322413cfeb93f41fa7275897b58f1e5686dba"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "5e3a64973f64537eb0567afc7114a336a4fbe3fbb2cfd8a79f00e3b14a46466c",
+      "module": "PetersenStability.Walsh",
+      "object": "e0035ffcbdb974b1c6149b3900a6e52369e5679e3262b198cfeef410f8e8eed1",
+      "ok": true,
+      "output": "'L128.PetersenStability.pattern_all' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.marks' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.finite_walsh' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.walsh' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.mark_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.77517,
+      "source": "6182a28c37627804f63c25b2ed1cf0a66625d557cd6ae1c5704ece8200b3575d",
+      "threads": 1,
+      "utc": "2026-12-12T16:41:39.473959+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenStability.Withdrawal": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenStability.ColumnBound": "4b371fd9c6a01222b58d2f4351f9f493226cde09e4880efc8a571efa9ff1809c"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "7d0fa5f2d0bde05dfee1ea0ff8da7d76865c1b3cf1f81d2cb7e056206555fefd",
+      "module": "PetersenStability.Withdrawal",
+      "object": "e8ac754d6d8665e1c4d92d40c3173d4c533a3705ef4df99abdda168aa10112ee",
+      "ok": true,
+      "output": "'L128.PetersenStability.Bounds.wd_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Bounds.wd_charge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenStability.Near.withdrawal_fee' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.56425,
+      "source": "0bb97fb05aca6737acd476cc66d4122cffb5c2f234c8fbf01aa6e50a1950ad4d",
+      "threads": 1,
+      "utc": "2026-12-12T16:04:30.167499+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    }
+  },
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+}

@@ -1,0 +1,135 @@
+{
+  "quota": {
+    "bias": [
+      {
+        "count": 5,
+        "dim": [
+          4
+        ],
+        "minimum": "22/81",
+        "positive": true
+      },
+      {
+        "count": 5,
+        "dim": [
+          4
+        ],
+        "minimum": "11/324",
+        "positive": true
+      },
+      {
+        "count": 5,
+        "dim": [
+          4
+        ],
+        "minimum": "19/324",
+        "positive": true
+      }
+    ],
+    "low-degree": [
+      {
+        "count": 4,
+        "dim": [
+          3
+        ],
+        "minimum": "2341/6912",
+        "positive": true
+      },
+      {
+        "count": 4,
+        "dim": [
+          3
+        ],
+        "minimum": "107/864",
+        "positive": true
+      },
+      {
+        "count": 4,
+        "dim": [
+          3
+        ],
+        "minimum": "127/6912",
+        "positive": true
+      },
+      {
+        "count": 4,
+        "dim": [
+          3
+        ],
+        "minimum": "1/108",
+        "positive": true
+      }
+    ],
+    "middle": [
+      {
+        "count": 144,
+        "dim": [
+          7,
+          5,
+          2
+        ],
+        "minimum": "1072051/50331648",
+        "positive": true
+      }
+    ],
+    "third": [
+      {
+        "count": 4,
+        "dim": [
+          3
+        ],
+        "minimum": "1/144",
+        "positive": true
+      },
+      {
+        "count": 4,
+        "dim": [
+          3
+        ],
+        "minimum": "101/13824",
+        "positive": true
+      }
+    ],
+    "transition": [
+      {
+        "count": 4,
+        "dim": [
+          3
+        ],
+        "minimum": "27527/221184",
+        "positive": true
+      },
+      {
+        "count": 4,
+        "dim": [
+          3
+        ],
+        "minimum": "1885/27648",
+        "positive": true
+      },
+      {
+        "count": 4,
+        "dim": [
+          3
+        ],
+        "minimum": "5533/110592",
+        "positive": true
+      },
+      {
+        "count": 4,
+        "dim": [
+          3
+        ],
+        "minimum": "11813/221184",
+        "positive": true
+      }
+    ]
+  },
+  "two": [
+    "551/100",
+    "4297/100",
+    "12473/300",
+    "769/20",
+    "119/4"
+  ]
+}

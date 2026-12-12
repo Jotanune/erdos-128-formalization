@@ -1,0 +1,2063 @@
+{
+ "scope": "Cutoff 12 December 2026. Finite graphs are simple and triangle-free with nonnegative probability weights unless a different model is specified. E counts each edge once, ρ=2E(w), β is the least energy at mass 1/2. For kernels use the infimum. The unbalanced internal cut cost is i. The height is h=6(yC−∫_X a²−∫_Y ab), where a=d_Y, b=d_X, C is the crossing mass, y is the larger shore mass, x=1−y and K=390625/4272489. Letters inside an individual statement are local. File timestamps establish neither first derivation nor publication. A null obtained_on field records the absence of an independently documented date. A missing prior record means none assigned in this review. A historical bound is classified by its own proof. In particular the current strict result implies every weaker bound in the register without relying on the earlier arguments.",
+ "classes": {
+  "A": "A typed Lean assertion with the specified hypotheses and archived foundational-axiom evidence. Distinguish a clean rebuild from a pre-existing audit.",
+  "B": "A written proof, possibly using published results or rational computation. Formal coverage may be partial.",
+  "C": "A scoped implication with additional inputs, a conditional calculation or a finite certificate whose use needs the stated hypotheses.",
+  "D": "Candidate, unchecked link or historical method awaiting sufficient independent audit. Its statement is a claim for review.",
+  "E": "A refuted strengthening, a discarded approach or an exploratory test. This status does not refute the original problem."
+ },
+ "chronology": [
+  {
+   "doi": "10.5281/zenodo.24823078",
+   "record_created_utc": "2026-12-04T09:54:18.293416+00:00",
+   "version": "1.0.0",
+   "access": "Public metadata, restricted files",
+   "publication_date": "2026-12-04"
+  },
+  {
+   "doi": "10.5281/zenodo.24833292",
+   "record_created_utc": "2026-12-04T13:32:50.554611+00:00",
+   "version": "1.1.0",
+   "access": "Public metadata, restricted files",
+   "publication_date": "2026-12-04"
+  }
+ ],
+ "previous_github": "https://github.com/Jotanune/erdos-128-formalization/tree/c8c8bae64600a4570eacdd2c6cd82734b8b7e3d6",
+ "baselines": {
+  "prior_release_manifest": "b92f714c999f364e86d264e59636a867e2e2cf532d4598a2e449ff96833dba8c",
+  "prior_release_update": "bfc1db78a1b0a14d384dac92d1618004a83c62f0f3cbaa0456d6480772039ea7",
+  "unique_public_file_digests": 22846
+ },
+ "file_audit": {
+  "dependencies_outside_selection": 25279,
+  "document_count": 6681,
+  "hashed": 35458,
+  "mapped_links": 24886,
+  "matching_public_documents": 212,
+  "matching_public_files": 4950,
+  "total_bytes": 821494310,
+  "unique_sha256": 25649
+ },
+ "historic_scope": {
+  "total": 2046,
+  "occurrences": 3319,
+  "unique_verified_source_digests": 909,
+  "cards_with_any_preexisting_article_passage": 197,
+  "cards_with_raw_evidence_in_manifest": 27,
+  "passages_with_pairs": 197,
+  "cycles": 83,
+  "cycles_with_public_passages": 42,
+  "passage_checks": 579,
+  "passage_issues": []
+ },
+ "counts": {
+  "C": 33,
+  "B": 13,
+  "A": 16,
+  "D": 10,
+  "E": 1
+ },
+ "results": {
+  "archive49": {
+   "subject": "Public baseline",
+   "class_at_scope": "C",
+   "statement": "β < 49/2000 − 2^(−7000000) for real probability weights.",
+   "dependencies": "Three unweighted max-cut inputs of Balogh, Clemen and Lidický as stated in the formal interface, weighted reduction and a 99,075-leaf certificate.",
+   "evidence": [
+    {
+     "sha256": "bc4c1f7071c8145b6560fa25a0b5242deda2d1a4fec519358fb432f44957d95a",
+     "last_write_utc": "2026-12-04T08:25:14+00:00",
+     "identical_bytes_in_prior_release": true
+    },
+    {
+     "sha256": "673d84cee62af09ff4b24c1937d7cea316b1a5315bd179d6214003f2f97673ce",
+     "last_write_utc": "2026-12-12T11:15:08+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Archived statement distinguished from the sharper numerical leaf margins.",
+   "lean": "SparseHalfSuite.Cuts.Archive.Historical.Entire.universal is conditional. The archive uses compiled Boolean evaluation in finite checks.",
+   "scientific_scope": "Foundational baseline.",
+   "prior_public_record": "10.5281/zenodo.24823078",
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-04T08:25:14+00:00",
+   "review_date": "2026-12-12"
+  },
+  "archive477": {
+   "subject": "Public baseline",
+   "class_at_scope": "B",
+   "statement": "β < 477/20000 for real probability weights.",
+   "dependencies": "Published written argument, stated combinatorial inputs and rational data for 33 programs.",
+   "evidence": [
+    {
+     "sha256": "7bdea89f55d2d292ee4771ba854eedae8ae969954c800f6f3586f8c7e201cbb8",
+     "last_write_utc": "2026-12-04T13:32:50+00:00",
+     "identical_bytes_in_prior_release": true
+    },
+    {
+     "sha256": "1e37b873d253189b6b66b1cf96912c544966fe64be062981ab001bfab5022cf0",
+     "last_write_utc": "2026-12-04T15:31:10+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Prior computer-assisted claim. The old formal ledger leaves a gap between physical samples and priced rows.",
+   "lean": "The 13,039 row occurrences split into 10,044 square occurrences and 2,995 other occurrences. The archival status covers no complete program from initial graph to contradiction.",
+   "scientific_scope": "Published baseline for comparison.",
+   "prior_public_record": "10.5281/zenodo.24833292",
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-04T13:32:50+00:00",
+   "review_date": "2026-12-12"
+  },
+  "cayley": {
+   "subject": "Public baseline",
+   "class_at_scope": "B",
+   "statement": "For a nonempty central Cayley graph on a group of exponent dividing four, β=(d+λ)/(8n) for uniform weights, with λ the least adjacency eigenvalue.",
+   "dependencies": "Monomial representation theory and an equitable sign vector. The triangle-free bound 15/752 separately uses the unweighted signless bound of Balogh, Clemen, Lidický, Norin and Volec.",
+   "evidence": [
+    {
+     "sha256": "9f50ea2de123c7dfb5d6b6987a163d895ba1e97ac1bafd11dcabfa228e27d150",
+     "last_write_utc": "2026-12-04T08:25:12+00:00",
+     "identical_bytes_in_prior_release": true
+    },
+    {
+     "sha256": "673d84cee62af09ff4b24c1937d7cea316b1a5315bd179d6214003f2f97673ce",
+     "last_write_utc": "2026-12-12T11:15:08+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Rechecked signs and finite examples. See PRIOR_ARTICLES for distinct spectral and combinatorial hypotheses.",
+   "lean": "Written proof or local checks. The universal implication is not established by those checks in Lean.",
+   "scientific_scope": "Structural baseline.",
+   "prior_public_record": "10.5281/zenodo.24823078",
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-04T08:25:12+00:00",
+   "review_date": "2026-12-12"
+  },
+  "rigidity": {
+   "subject": "Public baseline",
+   "class_at_scope": "B",
+   "statement": "At independent mass 2/5, triangle-free kernels with β≥1/50 are exactly the balanced pentagon and Petersen models up to twins.",
+   "dependencies": "Complementary neighbourhood classes, the sharp scalar estimate and the Walsh identity. Separate stability windows use external graphon and local results.",
+   "evidence": [
+    {
+     "sha256": "c2bf5ca436b08cbc7960561b38abb3c109aca75975ba1aeb2c9b4df5abb3d86e",
+     "last_write_utc": "2026-12-04T08:25:12+00:00",
+     "identical_bytes_in_prior_release": true
+    },
+    {
+     "sha256": "673d84cee62af09ff4b24c1937d7cea316b1a5315bd179d6214003f2f97673ce",
+     "last_write_utc": "2026-12-12T11:15:08+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Rechecked the finite transform, equality examples and restrictions in the older statement.",
+   "lean": "Written proof or local checks. The universal implication is not established by those checks in Lean.",
+   "scientific_scope": "Equality classification.",
+   "prior_public_record": "10.5281/zenodo.24823078",
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-04T08:25:12+00:00",
+   "review_date": "2026-12-12"
+  },
+  "inertia": {
+   "subject": "Public baseline",
+   "class_at_scope": "C",
+   "statement": "For a simple finite triangle-free graph with at most three negative adjacency eigenvalues, all weighted halves minima obey β≤1/50.",
+   "dependencies": "Small-support theorem through order eleven and the Schur-complement argument in the original article.",
+   "evidence": [
+    {
+     "sha256": "53a043a9a029fa099f2dbc67db006985f23c091b95e8da40fb144861d5cf3771",
+     "last_write_utc": "2026-12-04T08:25:12+00:00",
+     "identical_bytes_in_prior_release": true
+    },
+    {
+     "sha256": "673d84cee62af09ff4b24c1937d7cea316b1a5315bd179d6214003f2f97673ce",
+     "last_write_utc": "2026-12-12T11:15:08+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Rechecked the compatibility counts 4, 2, 2 and the distinct gluing calculations.",
+   "lean": "Written proof or local checks. The universal implication is not established by those checks in Lean.",
+   "scientific_scope": "Structural reduction.",
+   "prior_public_record": "10.5281/zenodo.24823078",
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-04T08:25:12+00:00",
+   "review_date": "2026-12-12"
+  },
+  "sphere": {
+   "subject": "Public baseline",
+   "class_at_scope": "C",
+   "statement": "If the least signless eigenvalue is at most cn on all unweighted triangle-free graphs, then q_SDP≤c/2 for all probability weights. This gives 15/188 from the published bound and 7/100 using the separate 7/50 preprint.",
+   "dependencies": "Unweighted signless bound. The two numerical inputs have distinct status.",
+   "evidence": [
+    {
+     "sha256": "bc4c1f7071c8145b6560fa25a0b5242deda2d1a4fec519358fb432f44957d95a",
+     "last_write_utc": "2026-12-04T08:25:14+00:00",
+     "identical_bytes_in_prior_release": true
+    },
+    {
+     "sha256": "673d84cee62af09ff4b24c1937d7cea316b1a5315bd179d6214003f2f97673ce",
+     "last_write_utc": "2026-12-12T11:15:08+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "The implication and unconditional numerical inputs are separated here.",
+   "lean": "Archived sharpSphere. The theorem is an implication with an external spectral input.",
+   "scientific_scope": "This concerns the uncentred spherical relaxation.",
+   "prior_public_record": "10.5281/zenodo.24823078",
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-04T08:25:14+00:00",
+   "review_date": "2026-12-12"
+  },
+  "algorithms": {
+   "subject": "Public baseline",
+   "class_at_scope": "B",
+   "statement": "The tested spectral walk and hybrid variants admit explicit finite counterexamples above 1/50. In particular neither expected cost in the 16,384-leaf example is below 806898503/40000000000.",
+   "dependencies": "Original transition rules, exact perturbed instances and finite interval calculations.",
+   "evidence": [
+    {
+     "sha256": "bc4c1f7071c8145b6560fa25a0b5242deda2d1a4fec519358fb432f44957d95a",
+     "last_write_utc": "2026-12-04T08:25:14+00:00",
+     "identical_bytes_in_prior_release": true
+    },
+    {
+     "sha256": "673d84cee62af09ff4b24c1937d7cea316b1a5315bd179d6214003f2f97673ce",
+     "last_write_utc": "2026-12-12T11:15:08+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Method-specific barriers. They do not produce a graph with β>1/50.",
+   "lean": "The archival finite verification includes Lean.ofReduceBool for large evaluations.",
+   "scientific_scope": "Limits of proposed algorithms.",
+   "prior_public_record": "10.5281/zenodo.24823078",
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-04T08:25:14+00:00",
+   "review_date": "2026-12-12"
+  },
+  "low1": {
+   "subject": "Maximum cuts and support restrictions",
+   "class_at_scope": "A",
+   "statement": "β>1/50 implies h>273/5875 for every oriented maximum cut on the positive support. In particular the entire region 0≤h≤K/2 is excluded.",
+   "dependencies": "Local optimality of the cut and weighted completion. No external max-cut estimate.",
+   "evidence": [
+    {
+     "sha256": "6335b312633d40c60de2f1d7ef1616df4c0c4f2d92c4dc4cec03d6e8e77f5bf2",
+     "last_write_utc": "2026-12-12T00:38:34+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "c98f2cdae32f9d03fb65553aa9332dcd6057b183b28660a68c2a48c2f9883258",
+     "last_write_utc": "2026-12-12T00:37:04+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "1100cda2d76fe5915de4fad8bc32b41065e3eb8497855040d95c45196c878a85",
+     "last_write_utc": "2026-12-12T17:28:56+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Clean compilation. The previous numerical threshold had used a cut bound.",
+   "lean": "Formal statement and literal axioms in PAPER_LEAN_MAP. Only standard foundations in the listed declarations.",
+   "scientific_scope": "Removal of an external premise.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T00:38:34+00:00",
+   "review_date": "2026-12-12"
+  },
+  "low2": {
+   "subject": "Maximum cuts and support restrictions",
+   "class_at_scope": "A",
+   "statement": "β>1/50 implies h>201/4000, strengthened to h>1377/25000 when ρ≥1243/5000. Both contrapositive upper endpoints are included.",
+   "dependencies": "The same oriented maximum cut. Positive normalized weights, with zero weights deleted separately.",
+   "evidence": [
+    {
+     "sha256": "0c3716c4dbbddf6220d343d7aba65d4b96c745397101fda3d9ce150b33b0374f",
+     "last_write_utc": "2026-12-12T07:11:38+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "6ebd493377fbf5060071c60b49483cf99af51aa99c7e27513e1f6b6a47f37f6e",
+     "last_write_utc": "2026-12-12T02:33:30+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "1100cda2d76fe5915de4fad8bc32b41065e3eb8497855040d95c45196c878a85",
+     "last_write_utc": "2026-12-12T17:28:56+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Clean compilation and independent arithmetic. The rest of K/2<h≤K is separate.",
+   "lean": "Formal statement and literal axioms in PAPER_LEAN_MAP. Only standard foundations in the listed declarations.",
+   "scientific_scope": "Maximum cuts and support restrictions",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T07:11:38+00:00",
+   "review_date": "2026-12-12"
+  },
+  "low2rest": {
+   "subject": "Maximum cuts and support restrictions",
+   "class_at_scope": "D",
+   "statement": "The older certificate argument for the whole region K/2<h≤K uses a larger collection of interval checks.",
+   "dependencies": "The original hypotheses of each band and the documented height ledger.",
+   "evidence": [
+    {
+     "sha256": "0c3716c4dbbddf6220d343d7aba65d4b96c745397101fda3d9ce150b33b0374f",
+     "last_write_utc": "2026-12-12T07:11:38+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "bc4c1f7071c8145b6560fa25a0b5242deda2d1a4fec519358fb432f44957d95a",
+     "last_write_utc": "2026-12-04T08:25:14+00:00",
+     "identical_bytes_in_prior_release": true
+    }
+   ],
+   "review": "Prior written coverage is distinguished from the new direct formal result. The translation of all remaining bands has not been independently completed.",
+   "lean": "Written proof or local checks. The universal implication is not established by those checks in Lean.",
+   "scientific_scope": "Remaining proof obligations for the archived method.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T07:11:38+00:00",
+   "review_date": "2026-12-12"
+  },
+  "low3": {
+   "subject": "Maximum cuts and support restrictions",
+   "class_at_scope": "C",
+   "statement": "On K<h≤3K/2 with i≤1/25 and maximum degree at most 2/5, under the stated global minimum-support selection, the older table excludes x∈[847/2500,7/20] for ρ∈[3197/10000,39999/100000].",
+   "dependencies": "The full prior selection rule and the relevant coloured certificates.",
+   "evidence": [
+    {
+     "sha256": "d8b7c832df0204b454ef48259f5ad0c31ed2b26c4cc8f34693a481c9db7a4085",
+     "last_write_utc": "2026-12-05T08:35:28+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "9f6f4873c2931bda36165c863136b06661a17bc136e86c863a5e58c8b171ea25",
+     "last_write_utc": "2026-12-03T01:35:30+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Recorded scoped exclusions only. The D1 dashboard and later partial improvements have different domains.",
+   "lean": "Written proof or local checks. The universal implication is not established by those checks in Lean.",
+   "scientific_scope": "Only a strip is at issue.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-05T08:35:28+00:00",
+   "review_date": "2026-12-12"
+  },
+  "low4": {
+   "subject": "Maximum cuts and support restrictions",
+   "class_at_scope": "C",
+   "statement": "Under the original marked maximum-cut hypotheses, 3K/2<h<2K together with either ρ≥71/200 or y≥69/100 implies β≤1/50 according to the archived receipts.",
+   "dependencies": "Distinct coupled order-five and order-six certificates, including the additional degree cap for the imbalance branch.",
+   "evidence": [
+    {
+     "sha256": "7acfbe5b258e75ece45fabebce7cad187eaabb75903082c37013cecc6712c5ac",
+     "last_write_utc": "2026-12-05T08:06:26+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Scope transcription from the earlier permitted archive. A new complete rational replay was outside this review.",
+   "lean": "Written proof or local checks. The universal implication is not established by those checks in Lean.",
+   "scientific_scope": "These two exclusions do not cover the whole open interval.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-05T08:06:26+00:00",
+   "review_date": "2026-12-12"
+  },
+  "subweight": {
+   "subject": "Maximum cuts and support restrictions",
+   "class_at_scope": "A",
+   "statement": "If β>1/50, every subweight H of mass 1/2+t, 0≤t≤1/2, has E(H)>1/50+2t/25+t²/8. Thus ρ>73/400.",
+   "dependencies": "Weighted peeling proof based on the open-math-agents source attributed in the original dossier.",
+   "evidence": [
+    {
+     "sha256": "a56b53034c2b2b3e6096bab4ef36cbf1ddbdd862b2ad9b98b1260cac7f78e5c0",
+     "last_write_utc": "2026-12-12T03:02:10+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "1e727e453092ad1e4ebe118033da47e4abc290c72a96e62965e9a4be0d795e8e",
+     "last_write_utc": "2026-12-12T07:12:50+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Matched the Lean statement and pinned historical source manifest.",
+   "lean": "L128.OMA.Potential.subweight_floor and density_floor. Archived typed build, with standard foundations only.",
+   "scientific_scope": "Independent reusable density constraint.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T03:02:10+00:00",
+   "review_date": "2026-12-12"
+  },
+  "profile-finite": {
+   "subject": "Bipartisation profile, rigidity and kernel statistics",
+   "class_at_scope": "A",
+   "statement": "The finite weighted supremum of β subject to i≤I is (√(1+32I)−1)/8−I for 0≤I≤3/100. Put t=1/2−r. For (√17−1)/8≤r<2/5 the condition i≤(1−r)t/2 implies β<rt/2.",
+   "dependencies": "Trace tangent, forced values on an extremal cut, signed correlations, rational constructions and approximation from within the budget.",
+   "evidence": [
+    {
+     "sha256": "d548454251e373609759e0bce7363dcb23fdb6731192b1abaed6395e1043c484",
+     "last_write_utc": "2026-12-12T01:29:56+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "d91b564f4ce6856fa5a8eb2d76edbe5e1d5f63fd08e2478f1232fd86210da831",
+     "last_write_utc": "2026-12-12T01:36:52+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "050fbb811955b329dcfb35124f0ec0200e731992cd3df2dbbcf6178baa2f2162",
+     "last_write_utc": "2026-12-12T15:39:38+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "1100cda2d76fe5915de4fad8bc32b41065e3eb8497855040d95c45196c878a85",
+     "last_write_utc": "2026-12-12T17:28:56+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Independent discrete optimization of four nontrivial examples and a single edge. The formal theorem handles arbitrary real probability weights.",
+   "lean": "L128.PetersenCurve.finite_profile and finite_extension. Standard foundations only.",
+   "scientific_scope": "Sharp finite profile and strict extension.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T01:29:56+00:00",
+   "review_date": "2026-12-12"
+  },
+  "profile-endpoint": {
+   "subject": "Bipartisation profile, rigidity and kernel statistics",
+   "class_at_scope": "A",
+   "statement": "On every finite simple triangle-free graph with a real probability weight, i≤3/100 and β≥1/50 are equivalent to the support being a blow-up of the Petersen graph with each of the ten classes of mass 1/10. Then i=3/100 and β=1/50.",
+   "dependencies": "Signed correlations, three pairs of orthogonal columns, orientation, parity, a ten-site quotient and the pushforward of halves.",
+   "evidence": [
+    {
+     "sha256": "d548454251e373609759e0bce7363dcb23fdb6731192b1abaed6395e1043c484",
+     "last_write_utc": "2026-12-12T01:29:56+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "d91b564f4ce6856fa5a8eb2d76edbe5e1d5f63fd08e2478f1232fd86210da831",
+     "last_write_utc": "2026-12-12T01:36:52+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "3895dee7e14b2794fcf20aadaac1716b011cd3e78353161d48666d88db504c23",
+     "last_write_utc": "2026-12-12T15:37:32+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "1100cda2d76fe5915de4fad8bc32b41065e3eb8497855040d95c45196c878a85",
+     "last_write_utc": "2026-12-12T17:28:56+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Independent audit of both implications, all incidences and the moment reduction on eight binary words.",
+   "lean": "L128.PetersenCurve.finite_petersen, identification and balanced_values. Standard foundations only.",
+   "scientific_scope": "Equality at the upper endpoint of the finite bipartisation profile.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T01:29:56+00:00",
+   "review_date": "2026-12-12"
+  },
+  "profile": {
+   "subject": "Bipartisation profile, rigidity and kernel statistics",
+   "class_at_scope": "B",
+   "statement": "For triangle-free kernels and separately for finite probability weights, sup{β : i≤I}=(√(1+32I)−1)/8−I when 0≤I≤3/100. At 3/100 only balanced Petersen attains equality.",
+   "dependencies": "Weighted independent completion, common tangent for two cut estimates, examples and equality analysis.",
+   "evidence": [
+    {
+     "sha256": "d548454251e373609759e0bce7363dcb23fdb6731192b1abaed6395e1043c484",
+     "last_write_utc": "2026-12-12T01:29:56+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "d91b564f4ce6856fa5a8eb2d76edbe5e1d5f63fd08e2478f1232fd86210da831",
+     "last_write_utc": "2026-12-12T01:36:52+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "a700a9472c303db0cfab056bb4bc261d071a7ec9493ac8d09fec7a5ca413dc23",
+     "last_write_utc": "2026-12-12T11:05:24+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Reviewed derivation, normalizations and finite examples for the bilingual article.",
+   "lean": "Written proof or local checks. The universal implication is not established by those checks in Lean.",
+   "scientific_scope": "Exact profile up to the Petersen budget.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T01:29:56+00:00",
+   "review_date": "2026-12-12"
+  },
+  "profile-window": {
+   "subject": "Bipartisation profile, rigidity and kernel statistics",
+   "class_at_scope": "A",
+   "statement": "Fix η=2·10⁻¹⁴. On finite simple triangle-free graphs with nonnegative probability weights, i≤3/100+η implies β≤1/50−min(η,d₁/6000), with β=1/50 precisely on the balanced Petersen model on the positive support. For 0≤λ≤1/4, β−λi≤1/50−3λ/100−d₁/6000 if (i≤3/100+η and β≥1/50−η) or just d₁≤10⁻⁸.",
+   "dependencies": "Reconstruction from a minimum cut or a real coupling, sixty trial halves, perturbation of their law and recovery of a balanced coupling. Ordered edit distance includes fractional assignments.",
+   "evidence": [
+    {
+     "sha256": "5cc54ed935096b0c04c9c598eb3a82bb802994838da93f12b5401c8864102d4e",
+     "last_write_utc": "2026-12-12T01:18:32+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "d91b564f4ce6856fa5a8eb2d76edbe5e1d5f63fd08e2478f1232fd86210da831",
+     "last_write_utc": "2026-12-12T01:36:52+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "e49dfc4140e6c66a6afa22d9248e6a5fff9d12fd2bfa24bd9d259f6ea81a2c44",
+     "last_write_utc": "2026-12-12T17:22:46+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "7e6203c3d7e1cae04af95475d1c75e7aef1a9e5a8f0633bc1882f12d4f9bf5da",
+     "last_write_utc": "2026-12-12T17:25:54+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "aeaaa5106a2bb0bc65db8b5c22314ded3839f07ed3edeeddef7a95fb5dac9ddf",
+     "last_write_utc": "2026-12-12T17:28:24+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "1100cda2d76fe5915de4fad8bc32b41065e3eb8497855040d95c45196c878a85",
+     "last_write_utc": "2026-12-12T17:28:56+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Rechecked 158 local modules and independently recovered the 300 activation inequalities and the two exact remainder gaps.",
+   "lean": "L128.PetersenStability.finite_lambda, finite_window, finite_equality. Standard foundations only.",
+   "scientific_scope": "Quantitative rigidity and a two-domain stability inequality.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T01:18:32+00:00",
+   "review_date": "2026-12-12"
+  },
+  "linear": {
+   "subject": "Bipartisation profile, rigidity and kernel statistics",
+   "class_at_scope": "B",
+   "statement": "For general triangle-free kernels, set η=2·10⁻¹⁴. If i≤3/100+η, then β≤1/50−min(η,d₁/6000). For 0≤λ≤1/4 one has β−λi≤1/50−3λ/100−d₁/6000 if additionally β≥1/50−η or whenever d₁≤10⁻⁸ alone.",
+   "dependencies": "Here d₁ is ordered edit distance to balanced Petersen over all couplings. The simultaneous local estimates use the ten-type tolerances in the proof.",
+   "evidence": [
+    {
+     "sha256": "5cc54ed935096b0c04c9c598eb3a82bb802994838da93f12b5401c8864102d4e",
+     "last_write_utc": "2026-12-12T01:18:32+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "d91b564f4ce6856fa5a8eb2d76edbe5e1d5f63fd08e2478f1232fd86210da831",
+     "last_write_utc": "2026-12-12T01:36:52+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "a700a9472c303db0cfab056bb4bc261d071a7ec9493ac8d09fec7a5ca413dc23",
+     "last_write_utc": "2026-12-12T11:05:24+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Checked exact calculations on 1,024 binary assignments, sixty trial halves and boundary arithmetic. The graphon extraction argument is written. The finite simple case is recorded separately.",
+   "lean": "Written proof or local checks. The universal implication is not established by those checks in Lean.",
+   "scientific_scope": "Quantitative rigidity at the endpoint.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T01:18:32+00:00",
+   "review_date": "2026-12-12"
+  },
+  "whole-curve": {
+   "subject": "Bipartisation profile, rigidity and kernel statistics",
+   "class_at_scope": "D",
+   "statement": "Proposed relation i−β≥4(i+β)² for every triangle-free kernel and for every prescribed internal cut cost i≤21/128. Proposed strictness for i>3/100.",
+   "dependencies": "Additional argument above the profile, using the older universal 93/4000 estimate past 5/128.",
+   "evidence": [
+    {
+     "sha256": "273f54e41334fdfef2e6fe693fabcaba2b1770cfd754f6d7190ef5f41330a076",
+     "last_write_utc": "2026-12-12T01:48:24+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "421854db008412b595b2c52c8acb4eac264a7436ebb01880034752bb27815b15",
+     "last_write_utc": "2026-12-12T01:49:16+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "12d6e4d206b6d9841916165393700c82a78f231775591f779a89586edf0522d3",
+     "last_write_utc": "2026-12-12T00:56:28+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "This extension is distinct from the audited profile. Global compatibility of the regimes and the kernel limit require independent review.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Bipartisation profile, rigidity and kernel statistics",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T01:48:24+00:00",
+   "review_date": "2026-12-12"
+  },
+  "regular": {
+   "subject": "Bipartisation profile, rigidity and kernel statistics",
+   "class_at_scope": "D",
+   "statement": "For regular triangle-free kernels of degree 0<r≤2/5 write e=1/r−2, M=t(C₄)/r³, s=(1−M)/e. Proposed 0≤s≤1/2 and 1−es/(1−s)≥(1−3s+4s²−(1−2s)√((1−s)²+4s²))/(2(1−s)).",
+   "dependencies": "Averaged codegrees and a cubic positivity relation.",
+   "evidence": [
+    {
+     "sha256": "fd5df5819b70d33257c959f0be7178fdb57ea2803bc51a945c658de9893c76d0",
+     "last_write_utc": "2026-12-12T05:07:04+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Requires an independent sign check on the whole parameter range and of the regular kernel passage.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Bipartisation profile, rigidity and kernel statistics",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T05:07:04+00:00",
+   "review_date": "2026-12-12"
+  },
+  "finite-paths": {
+   "subject": "Bipartisation profile, rigidity and kernel statistics",
+   "class_at_scope": "A",
+   "statement": "For a finite real symmetric kernel W in [0,1] with WᵢⱼWᵢₖWⱼₖ=0 pointwise and nonnegative probability weights, the penalized strong path and cycle inequalities in the next two entries hold, including both equality criteria.",
+   "dependencies": "Sample with replacement. The finite proof uses the coincidence correction, an exact moment decomposition, Bessel with the centred degree and the classification on the positive support.",
+   "evidence": [
+    {
+     "sha256": "610937b05ece4a8637f9dca2c8f0eba37b85d7e5eefdd0fd4928f7fec2a2e34b",
+     "last_write_utc": "2026-12-12T05:31:22+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "1100cda2d76fe5915de4fad8bc32b41065e3eb8497855040d95c45196c878a85",
+     "last_write_utc": "2026-12-12T17:28:56+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "0a3cc6a59ab97d49a00bcd8fdd7aba33dde9cb70a383e47c65c834fb68b92dae",
+     "last_write_utc": "2026-12-12T15:37:18+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "95a23e9b9753a9b904a1cc577641dbead3391ae3c01833e447226a5123780ec6",
+     "last_write_utc": "2026-12-12T15:37:18+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Independent moment tests and exact polynomial signs. The classification is by strongly regular parameters, without a uniqueness assumption.",
+   "lean": "L128.Paths.Plan.finite_path and finite_band. Standard foundations only.",
+   "scientific_scope": "Finite versions of both theorems with real intensities and zero site masses allowed.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T05:31:22+00:00",
+   "review_date": "2026-12-12"
+  },
+  "paths": {
+   "subject": "Bipartisation profile, rigidity and kernel statistics",
+   "class_at_scope": "B",
+   "statement": "For a symmetric triangle-free kernel W with values in [0,1] and d=W1, D=Wd, r=∫d, x=∫d²>0, y=∫d³, z=∫dD, u=t(C₄), one has z−u+2(x−r²)/25+(y−z)/100<0.15811580413566x.",
+   "dependencies": "Irregular path and four-cycle estimates, with strong homomorphisms and repeated sites allowed.",
+   "evidence": [
+    {
+     "sha256": "610937b05ece4a8637f9dca2c8f0eba37b85d7e5eefdd0fd4928f7fec2a2e34b",
+     "last_write_utc": "2026-12-12T05:31:22+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "fd5df5819b70d33257c959f0be7178fdb57ea2803bc51a945c658de9893c76d0",
+     "last_write_utc": "2026-12-12T05:07:04+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "ab3e61362a5d93b91188be130fd01b795d8ea8d22f79c98abbe7b4c77fa42db2",
+     "last_write_utc": "2026-12-12T12:42:08+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "604ed340377d688c9483d326ee1b09d4d90966c78a0393016730c194ab5fe6f1",
+     "last_write_utc": "2026-12-12T12:36:18+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "0a3cc6a59ab97d49a00bcd8fdd7aba33dde9cb70a383e47c65c834fb68b92dae",
+     "last_write_utc": "2026-12-12T15:37:18+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "95a23e9b9753a9b904a1cc577641dbead3391ae3c01833e447226a5123780ec6",
+     "last_write_utc": "2026-12-12T15:37:18+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Independent recovery of 28 moments by thirteen separating finite weighted examples. Exact strict comparison by polynomial interpolation. This improves the cited 15/94 bound on the strong path expression. No claim of an improved signless Laplacian constant.",
+   "lean": "L128.Paths.Plan.finite_path for finite kernels. The measurable extension is written.",
+   "scientific_scope": "Uniform bound for a penalized strong path density.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T05:31:22+00:00",
+   "review_date": "2026-12-12"
+  },
+  "quadrilaterals": {
+   "subject": "Bipartisation profile, rigidity and kernel statistics",
+   "class_at_scope": "B",
+   "statement": "With the preceding notation, 11/50≤r≤2/5, A=t²+3t+1 and r=A/(t(t+3)²), put F=(1−2r)(t+1)/A. Let K=3(r−21/100)/2, replacing it by max(K,2/25) for r≥1/4. Then z−u+K(x−r²)+(y−z)/100≤Fx and u≥(r−F)x+4K(x−r²)/5≥(r−F)r². Equality in the path estimate or the absolute cycle estimate occurs precisely on uniform blow-ups of strongly regular graphs with parameters (100,22,0,6), (16,5,0,2) or (5,2,0,1).",
+   "dependencies": "The positive root t is unique. The proof uses the compact self-adjoint spectral theorem, collision correction, the moment decomposition and the zero-defect twin classification.",
+   "evidence": [
+    {
+     "sha256": "610937b05ece4a8637f9dca2c8f0eba37b85d7e5eefdd0fd4928f7fec2a2e34b",
+     "last_write_utc": "2026-12-12T05:31:22+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "ab3e61362a5d93b91188be130fd01b795d8ea8d22f79c98abbe7b4c77fa42db2",
+     "last_write_utc": "2026-12-12T12:42:08+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "604ed340377d688c9483d326ee1b09d4d90966c78a0393016730c194ab5fe6f1",
+     "last_write_utc": "2026-12-12T12:36:18+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "0a3cc6a59ab97d49a00bcd8fdd7aba33dde9cb70a383e47c65c834fb68b92dae",
+     "last_write_utc": "2026-12-12T15:37:18+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "95a23e9b9753a9b904a1cc577641dbead3391ae3c01833e447226a5123780ec6",
+     "last_write_utc": "2026-12-12T15:37:18+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Independent scalar and coefficient checks. Regularity at equality is derived. The Clebsch value is already sharp in the cited theorem of Razborov.",
+   "lean": "L128.Paths.Plan.finite_band for finite kernels. For arbitrary graphons the operator and equality arguments are written.",
+   "scientific_scope": "Density curve with sharp points at exactly three densities in this interval.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T05:31:22+00:00",
+   "review_date": "2026-12-12"
+  },
+  "trim": {
+   "subject": "Bipartisation profile, rigidity and kernel statistics",
+   "class_at_scope": "D",
+   "statement": "For an oriented edge in a binary triangle-free kernel, take U to be the union of the two neighbourhoods, C=E(U), δ=mass(U)−1/2≥0, p=d_U. Proposed for 0≤G<D is β≤C−Dδ+δ²/4+(Dδ+G/2−2C)₊+∫_U(D−p)₊(p−G)₊/(D−G).",
+   "dependencies": "Arbitrary prices and common-neighbour identities. Typical oriented edges in the measurable case.",
+   "evidence": [
+    {
+     "sha256": "5412f171c64d09aeb6d24454473d21a3d5f8bcdeb25ab2d6b08892f09b854f1e",
+     "last_write_utc": "2026-12-12T05:58:22+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "8bc854ac0ee00cab21d902ab239cd9fd84c6a21fbe0f142b22c9f3a65110ee0f",
+     "last_write_utc": "2026-12-12T05:59:36+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "The different domains for binary and [0,1] kernels must be retained.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Bipartisation profile, rigidity and kernel statistics",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T05:58:22+00:00",
+   "review_date": "2026-12-12"
+  },
+  "variable-degree": {
+   "subject": "Bipartisation profile, rigidity and kernel statistics",
+   "class_at_scope": "D",
+   "statement": "Using the path notation and 0.2617≤r≤0.315, let D=t²+3t+1, r=D/(t(t+3)²), 0.98≤t≤1.427, F=(1−2r)(t+1)/D. Proposed Fx−z+u−(x−r²)/100>r³(r−0.24)/100+r(β−0.023)/A₁(t).",
+   "dependencies": "A₁ is the explicit function from §5 of the manuscript. The scalar D is local to this formula.",
+   "evidence": [
+    {
+     "sha256": "54a45c7d494aca66b4654413c137dcc69757705a1e563ca149e28a2bc1b5c21b",
+     "last_write_utc": "2026-12-12T06:22:34+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "610937b05ece4a8637f9dca2c8f0eba37b85d7e5eefdd0fd4928f7fec2a2e34b",
+     "last_write_utc": "2026-12-12T05:31:22+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "5412f171c64d09aeb6d24454473d21a3d5f8bcdeb25ab2d6b08892f09b854f1e",
+     "last_write_utc": "2026-12-12T05:58:22+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Pending review of the elimination, signs and cost of repairing nonconstant degrees.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Bipartisation profile, rigidity and kernel statistics",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T06:22:34+00:00",
+   "review_date": "2026-12-12"
+  },
+  "balance-barrier": {
+   "subject": "Bipartisation profile, rigidity and kernel statistics",
+   "class_at_scope": "E",
+   "statement": "The unrestricted inequality 2γ−i≤1/20 is rejected by the recorded family tending to Petersen. Its value is 1/20+t²(1−300t−1620t²) for 0<t≤3/1000, with γ the minimum total cost among balanced cuts.",
+   "dependencies": "The explicit weighted construction and its finite minimizations.",
+   "evidence": [
+    {
+     "sha256": "2f92dbb8d8c1e253c3208a73e06be722ae63b8eb10be5bc74c991e74b5e90416",
+     "last_write_utc": "2026-12-12T06:41:02+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "The negative status applies to the proposed unrestricted strategy. The counterfamily does not disprove the sparse half conjecture.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Bipartisation profile, rigidity and kernel statistics",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T06:41:02+00:00",
+   "review_date": "2026-12-12"
+  },
+  "balance-local": {
+   "subject": "Bipartisation profile, rigidity and kernel statistics",
+   "class_at_scope": "D",
+   "statement": "The guarded local assertion is that for some ε>0, d₁<ε and i≥3/100 imply 2γ−i≤1/20−d₁²/1000.",
+   "dependencies": "Ordered distance as in the linear stability result.",
+   "evidence": [
+    {
+     "sha256": "69ec976c8665cdedc4ce1dc802efea292f9c28b7df6a5ea145486d17881af56b",
+     "last_write_utc": "2026-12-12T06:44:10+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "5cc54ed935096b0c04c9c598eb3a82bb802994838da93f12b5401c8864102d4e",
+     "last_write_utc": "2026-12-12T01:18:32+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Qualitative sequential argument. A radius has not been certified.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Bipartisation profile, rigidity and kernel statistics",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T06:44:10+00:00",
+   "review_date": "2026-12-12"
+  },
+  "clebsch": {
+   "subject": "Bipartisation profile, rigidity and kernel statistics",
+   "class_at_scope": "C",
+   "statement": "For weights on Clebsch assume w_i+w_j≤9/40 for every distinct nonadjacent pair. Conditional on the specified cell cover, β≤1/50−d²/80000 with d² the least squared Euclidean distance to one of the sixteen uniform Petersen vectors.",
+   "dependencies": "Clebsch in the parity-sign model. Depends on the geometric cover and the interpretation of all candidate halves.",
+   "evidence": [
+    {
+     "sha256": "782968b76785985ed5c5b71927f9a97a7468881fe16130e0dd0ed11a163403c1",
+     "last_write_utc": "2026-12-12T07:25:00+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "074840a10bb1449693752289ddd8a03f5c04ab804d0f4a0efe671350b2426ca6",
+     "last_write_utc": "2026-12-12T07:18:56+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "399ec6beb04a5f7067a44957424a3a198cfc14b9936aed9739d03c83e8996fd8",
+     "last_write_utc": "2026-12-12T11:45:16+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Replayed the arithmetic reader, including 32×136=4352 evaluations. The independent physical audit of the full cover is pending. No broader graph theorem is inferred.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Bipartisation profile, rigidity and kernel statistics",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T07:25:00+00:00",
+   "review_date": "2026-12-12"
+  },
+  "Vega": {
+   "subject": "Coloured samples, low density and weighted models",
+   "class_at_scope": "C",
+   "statement": "For a graph admitting a homomorphism to the thirteen-site Vega graph Υ₂⁰⁰ the proposed consequence is β≤1/50 for all weights. The equality model on the support is a balanced complete blow-up of C₅.",
+   "dependencies": "Face certificates credited to DonnieFi in open-math-agents, pull requests 147839 and 261787, plus the crown and equality arguments.",
+   "evidence": [
+    {
+     "sha256": "da3c89a990b17710b21b10777b11a4926604ef6cca999242cecbce1c7f6568ea",
+     "last_write_utc": "2026-12-12T02:59:14+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "ff78e51b015a29ba5abdf916c0221cb1300b219f67af8aa30a4cd9db571935c7",
+     "last_write_utc": "2026-12-12T03:00:08+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "cf6a71321e229554b51dec3c41bb56db3a905d42f39352af5edb76a6a1ae056d",
+     "last_write_utc": "2026-12-12T11:45:22+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Replayed the arithmetic reader over 714 leaves. The five external code inputs were checked for numerical content without compiling the external programs. Keep the claim conditional on their physical coverage.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Coloured samples, low density and weighted models",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T02:59:14+00:00",
+   "review_date": "2026-12-12"
+  },
+  "density": {
+   "subject": "Coloured samples, low density and weighted models",
+   "class_at_scope": "A",
+   "statement": "For triangle-free support and symmetric zero-diagonal intensities in [0,1], β≥b≥1/50 implies ρ>(7751/800)b. For b=1/50 the threshold is 7751/40000. With n≥1 and e(G)≤7751n²/80000 the strict floor-half conclusion holds.",
+   "dependencies": "Selective neighbourhood deletion, cubic continuation, the fixed-mass law, independent edge coins given sampled sites and 48 conditional Gram blocks.",
+   "evidence": [
+    {
+     "sha256": "2b02861bb37867c4abc7bbd86ceabb4a846949ee50c984eb014b9f4d74c8d39b",
+     "last_write_utc": "2026-12-12T03:39:22+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "b89bda2e74b6b228bb0820df5956e48f6ace7bc7b15c49dd3a35ccdae48edc0f",
+     "last_write_utc": "2026-12-12T03:32:34+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "cfe6f780ea990af6e580f73d63041d0a0aec51d6aa0fb1f5714c5636b3f2d7f9",
+     "last_write_utc": "2026-12-12T03:22:24+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "f6d8519eb361c5f88b06c16da86f6c13be9173c73863f01c2d623d679ac6325a",
+     "last_write_utc": "2026-12-12T16:30:50+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "33144c8ec5dfd64e81bc502de4fa492f141bacf8ddeb9727a23cd4f9d6e76fab",
+     "last_write_utc": "2026-12-12T16:18:38+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "f4326621afe2767e6c2c5a9b8b82a4d7b4432d1dc07bda81f579b50b593b9f2e",
+     "last_write_utc": "2026-12-12T16:14:52+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "21eaaf2a9b44ec53160dec3fc919e04fa2b352d704d72bcfe8bf013c429b2d1d",
+     "last_write_utc": "2026-12-12T17:12:20+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "a72d7c33f2ab8c076b98f77029e7d859a025d5e6ad321575c64013df60b16a9f",
+     "last_write_utc": "2026-12-12T17:13:54+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "1cfc2471b6bb47e045384a91444ca475ed0c53c1a6dba38aa6502165d0c0bc9f",
+     "last_write_utc": "2026-12-12T17:22:28+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "5e52270da74eb31660c7b5649c1cce47c6ddb39a5a715c0851ddb5d559bb8d29",
+     "last_write_utc": "2026-12-12T17:10:54+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "5e400cede2af60f22a4dbee05037d1f88d27e2c0cc146237b27a1b2c78813bc6",
+     "last_write_utc": "2026-12-12T17:22:30+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Independent recovery of all 2,289 policies and 5,693 price cells. The maximum of the 410 upward-rounded totals on the finer grid is −419607095666135867247439/10³⁰ at host 402. The original table had a positive sign at the empty graph. The corrected weight was checked directly.",
+   "lean": "L128.Density.intensities, original, physical and ordinary. The analytic input is L128.Tariff.rates_valid. Lean.ofReduceBool is used for finite checks. No external graph assumption remains.",
+   "scientific_scope": "Low-density manuscript.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T03:39:22+00:00",
+   "review_date": "2026-12-12"
+  },
+  "adaptive-selection": {
+   "subject": "Coloured samples, low density and weighted models",
+   "class_at_scope": "B",
+   "statement": "For the two-form adaptive selection on four roots, the resulting inequality holds even if both forms vanish. At a fixed price and choice, an exchangeable eight-position law satisfies all scalar localizations and violates the adaptive inequality.",
+   "dependencies": "A square identity and a quadratic majorant. In the example at R=969/5000 the fixed form has 16 positive Schur pivots and the adaptive quotient is below −26/10⁶.",
+   "evidence": [
+    {
+     "sha256": "cfe6f780ea990af6e580f73d63041d0a0aec51d6aa0fb1f5714c5636b3f2d7f9",
+     "last_write_utc": "2026-12-12T03:22:24+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "3757f5613ce0345c00f2d6e7ed3e4292290c90f75f73f69a1078da56b6ad6357",
+     "last_write_utc": "2026-12-12T16:17:12+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "f6d8519eb361c5f88b06c16da86f6c13be9173c73863f01c2d623d679ac6325a",
+     "last_write_utc": "2026-12-12T16:30:50+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Recomputed the example by reverse Schur elimination and direct differentiation. No graph-realizability claim or separation against all prices.",
+   "lean": "L128.Density.adaptive proves the conditional row inequality. The separate exchangeable example is checked by exact rational arithmetic outside its scope.",
+   "scientific_scope": "Low-density manuscript.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T03:22:24+00:00",
+   "review_date": "2026-12-12"
+  },
+  "union": {
+   "subject": "Coloured samples, low density and weighted models",
+   "class_at_scope": "D",
+   "statement": "Writing U for the maximum mass of a union of two nonadjacent neighbourhoods on the positive support, including equal roots, the proposed criterion is U≤1/2 and 0.31131≤ρ≤0.332 imply β<1/50.",
+   "dependencies": "The stated two-root certificates and their support guards.",
+   "evidence": [
+    {
+     "sha256": "f0a789018c3d900a987e587ace116be49648fafa846696d3994d82175ea2fce0",
+     "last_write_utc": "2026-12-12T04:43:54+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "b9e19944934936d45e3004d35aee972a6f3f773b6fbbb978a1c4371f0283ec15",
+     "last_write_utc": "2026-12-12T05:07:20+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Further audit needed before publication.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Coloured samples, low density and weighted models",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T04:43:54+00:00",
+   "review_date": "2026-12-12"
+  },
+  "three-colours": {
+   "subject": "Coloured samples, low density and weighted models",
+   "class_at_scope": "A",
+   "statement": "For three-colourable triangle-free support, real probability weights and symmetric zero-diagonal intensities in [0,1], β≥b≥1/50 implies ρ>50b·4859/20000.",
+   "dependencies": "One common quantile selector, six-site and five-site tests, exact integer Gram expansions and permutation averaging.",
+   "evidence": [
+    {
+     "sha256": "8327aaa4bfc107a1558290744f2886c030c1386d23e72fe3d9d0c9655823fe24",
+     "last_write_utc": "2026-12-12T07:19:38+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "4730b6fe4979ddc89717944fab64391ad3b32175bf2e86954c61cb96b3ee6ade",
+     "last_write_utc": "2026-12-12T07:14:54+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "a92d431c7fe4f33d9cf106ff43d086383bd661e833d0e72815c6d1d6df3ba1b1",
+     "last_write_utc": "2026-12-12T11:22:48+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "9a6323cd71a942b7c19dd05919200336b507de6ff3c9714b00f712f1f3197512",
+     "last_write_utc": "2026-12-12T11:22:22+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "ce70616564c39c9df9100d0a80f8949e67c36335d9e54787fa3ff5da4d51cc4f",
+     "last_write_utc": "2026-12-12T15:20:16+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "cdd1dd409bcdd375a45a0a9ec8b4caf88a651cd8d91e88508ca0ebc0b0ba0560",
+     "last_write_utc": "2026-12-12T15:04:38+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Independent exact enumeration of 622,995 labelled cases, 307 orbit representatives, and both terminal tables. Earlier work of faddat announced a non-strict 243/2000 edge bound. Its weighted non-strict extension follows by approximation.",
+   "lean": "L128.Colours.intensities, simple and ordinary connect the second witness to the physical graph, with compiled evaluation for 66 matrix products, orbit reductions and 307 terminal signs. The first table is a separate arithmetic check.",
+   "scientific_scope": "Independent strict method up to e(G)/n²=0.121475. No density priority claim.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T07:19:38+00:00",
+   "review_date": "2026-12-12"
+  },
+  "S130": {
+   "subject": "Universal estimates and rational witnesses",
+   "class_at_scope": "C",
+   "statement": "Earlier strict estimate β<117/5000 on finite graphs with probability weights.",
+   "dependencies": "As a consequence of the audited 23/1000 argument. The specific older certificates have their own acceptance conditions.",
+   "evidence": [
+    {
+     "sha256": "09516fa0bf3af8dd11936be0cea1f28d7fe10cd79d992fbf7c3f713f09fb3ec5",
+     "last_write_utc": "2026-12-12T00:23:06+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Recorded as a weaker implication. This review did not rerun every superseded certificate.",
+   "lean": "Written proof or local checks. The universal implication is not established by those checks in Lean.",
+   "scientific_scope": "Chronology of superseded target values.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T00:23:06+00:00",
+   "review_date": "2026-12-12"
+  },
+  "S136": {
+   "subject": "Universal estimates and rational witnesses",
+   "class_at_scope": "C",
+   "statement": "Earlier strict estimate β<233/10000 on finite graphs with probability weights.",
+   "dependencies": "As a consequence of the audited 23/1000 argument. The specific older certificates have their own acceptance conditions.",
+   "evidence": [
+    {
+     "sha256": "56a8061be8b94380e2972915812ffd5ddf3eb57d0c242c3a1efb1dfed4c1ac9c",
+     "last_write_utc": "2026-12-12T00:42:24+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Recorded as a weaker implication. This review did not rerun every superseded certificate.",
+   "lean": "Written proof or local checks. The universal implication is not established by those checks in Lean.",
+   "scientific_scope": "Chronology of superseded target values.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T00:42:24+00:00",
+   "review_date": "2026-12-12"
+  },
+  "S138": {
+   "subject": "Universal estimates and rational witnesses",
+   "class_at_scope": "C",
+   "statement": "Earlier strict estimate β<93/4000 on finite graphs with probability weights.",
+   "dependencies": "As a consequence of the audited 23/1000 argument. The specific older certificates have their own acceptance conditions.",
+   "evidence": [
+    {
+     "sha256": "12d6e4d206b6d9841916165393700c82a78f231775591f779a89586edf0522d3",
+     "last_write_utc": "2026-12-12T00:56:28+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Recorded as a weaker implication. This review did not rerun every superseded certificate.",
+   "lean": "Written proof or local checks. The universal implication is not established by those checks in Lean.",
+   "scientific_scope": "Chronology of superseded target values.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T00:56:28+00:00",
+   "review_date": "2026-12-12"
+  },
+  "S150": {
+   "subject": "Universal estimates and rational witnesses",
+   "class_at_scope": "C",
+   "statement": "Earlier strict estimate β<1453/62500 on finite graphs with probability weights.",
+   "dependencies": "As a consequence of the audited 23/1000 argument. The specific older certificates have their own acceptance conditions.",
+   "evidence": [
+    {
+     "sha256": "5f8d8dd63bea02cc3d1f2ec435be415b4ea4ce1dff28ee2a23cc5372c3cd6bca",
+     "last_write_utc": "2026-12-12T01:48:00+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Recorded as a weaker implication. This review did not rerun every superseded certificate.",
+   "lean": "Written proof or local checks. The universal implication is not established by those checks in Lean.",
+   "scientific_scope": "Chronology of superseded target values.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T01:48:00+00:00",
+   "review_date": "2026-12-12"
+  },
+  "S159": {
+   "subject": "Universal estimates and rational witnesses",
+   "class_at_scope": "C",
+   "statement": "Earlier strict estimate β<11617/500000 on finite graphs with probability weights.",
+   "dependencies": "As a consequence of the audited 23/1000 argument. The specific older certificates have their own acceptance conditions.",
+   "evidence": [
+    {
+     "sha256": "fad2a6f1fe8ef38e193c6934f43f3cf8d5cf97ae52b5aa999e5333fd37f42393",
+     "last_write_utc": "2026-12-12T02:17:30+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Recorded as a weaker implication. This review did not rerun every superseded certificate.",
+   "lean": "Written proof or local checks. The universal implication is not established by those checks in Lean.",
+   "scientific_scope": "Chronology of superseded target values.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T02:17:30+00:00",
+   "review_date": "2026-12-12"
+  },
+  "S170": {
+   "subject": "Universal estimates and rational witnesses",
+   "class_at_scope": "C",
+   "statement": "Earlier strict estimate β<29/1250 on finite graphs with probability weights.",
+   "dependencies": "As a consequence of the audited 23/1000 argument. The specific older certificates have their own acceptance conditions.",
+   "evidence": [
+    {
+     "sha256": "d1e878081d6ee96e604db3b98c1c0b7e4750cdf7131ec215d67df028bb57c57e",
+     "last_write_utc": "2026-12-12T03:32:16+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Recorded as a weaker implication. This review did not rerun every superseded certificate.",
+   "lean": "Written proof or local checks. The universal implication is not established by those checks in Lean.",
+   "scientific_scope": "Chronology of superseded target values.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T03:32:16+00:00",
+   "review_date": "2026-12-12"
+  },
+  "S194": {
+   "subject": "Universal estimates and rational witnesses",
+   "class_at_scope": "C",
+   "statement": "Earlier strict estimate β<463/20000 on finite graphs with probability weights.",
+   "dependencies": "As a consequence of the audited 23/1000 argument. The specific older certificates have their own acceptance conditions.",
+   "evidence": [
+    {
+     "sha256": "9343ddbf8f6ca1497a10f5738937542738c5a666f9412d189c8a44469216d25b",
+     "last_write_utc": "2026-12-12T06:12:34+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Recorded as a weaker implication. This review did not rerun every superseded certificate.",
+   "lean": "Written proof or local checks. The universal implication is not established by those checks in Lean.",
+   "scientific_scope": "Chronology of superseded target values.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T06:12:34+00:00",
+   "review_date": "2026-12-12"
+  },
+  "S198": {
+   "subject": "Universal estimates and rational witnesses",
+   "class_at_scope": "C",
+   "statement": "Earlier strict estimate β<231/10000 on finite graphs with probability weights.",
+   "dependencies": "As a consequence of the audited 23/1000 argument. The specific older certificates have their own acceptance conditions.",
+   "evidence": [
+    {
+     "sha256": "45531f27721c7ae58c8041cc03b041aff760e9d0979ad22da801f76bcd1f69ba",
+     "last_write_utc": "2026-12-12T06:21:22+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Recorded as a weaker implication. This review did not rerun every superseded certificate.",
+   "lean": "Written proof or local checks. The universal implication is not established by those checks in Lean.",
+   "scientific_scope": "Chronology of superseded target values.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T06:21:22+00:00",
+   "review_date": "2026-12-12"
+  },
+  "S207": {
+   "subject": "Universal estimates and rational witnesses",
+   "class_at_scope": "C",
+   "statement": "Earlier strict estimate β<461/20000 on finite graphs with probability weights.",
+   "dependencies": "As a consequence of the audited 23/1000 argument. The specific older certificates have their own acceptance conditions.",
+   "evidence": [
+    {
+     "sha256": "ad39e16f26f5571d61e4991cece4484ecf791d11a8ff36e6e7df587c45d7683c",
+     "last_write_utc": "2026-12-12T07:31:48+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Recorded as a weaker implication. This review did not rerun every superseded certificate.",
+   "lean": "Written proof or local checks. The universal implication is not established by those checks in Lean.",
+   "scientific_scope": "Chronology of superseded target values.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T07:31:48+00:00",
+   "review_date": "2026-12-12"
+  },
+  "S209": {
+   "subject": "Universal estimates and rational witnesses",
+   "class_at_scope": "C",
+   "statement": "Earlier strict estimate β<921/40000 on finite graphs with probability weights.",
+   "dependencies": "As a consequence of the audited 23/1000 argument. The specific older certificates have their own acceptance conditions.",
+   "evidence": [
+    {
+     "sha256": "e78540e0a998e5fb8ab0d94c40a711f3d3e93a06ba95012f9b6cd4b3d84b1211",
+     "last_write_utc": "2026-12-12T07:46:48+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Recorded as a weaker implication. This review did not rerun every superseded certificate.",
+   "lean": "Written proof or local checks. The universal implication is not established by those checks in Lean.",
+   "scientific_scope": "Chronology of superseded target values.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T07:46:48+00:00",
+   "review_date": "2026-12-12"
+  },
+  "S210": {
+   "subject": "Universal estimates and rational witnesses",
+   "class_at_scope": "A",
+   "statement": "β<23/1000 for every finite simple triangle-free graph with a real nonnegative probability weight. For n≥1, there is a set of ⌊n/2⌋ vertices spanning fewer than 23n²/1000 edges. For n=0 the non-strict version holds.",
+   "dependencies": "The six rational programs, joint sampled laws on up to ten positions, physical prices and integer rounding. Both partition estimates are now proved in Lean. There is no external mathematical premise at the terminal declaration.",
+   "evidence": [
+    {
+     "sha256": "cd3fdbb8b1e715570ef3febb2f18dd6052e60a43c9664e2a1be0a67d973ce61c",
+     "last_write_utc": "2026-12-12T07:58:08+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "fa048acc858a91c477b10688529743e2e29769b175e2cfec040dd23afeeedb39",
+     "last_write_utc": "2026-12-12T08:03:44+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "c57ce985c243ff6d5e3993780f7cd0714579a87bba4e7068b87a04b4b89ca9c9",
+     "last_write_utc": "2026-12-12T16:07:50+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "7f27c5b4d57574f7afa3ace5a241d2dd695e67f5d777d67fc01474fe17139e9a",
+     "last_write_utc": "2026-12-12T15:59:04+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "9e4ab7296ff59c4b2f081bc17f8d640a1ef5312203e25dd1958c6d7273be6740",
+     "last_write_utc": "2026-12-12T14:46:54+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "The source, input, object and dependency digests of 2,877 local modules agree with the archived compilation receipts. A clean rebuild and the overall release audit are separate checks.",
+   "lean": "L128.Bound23.original, beta_lt, finite_strict and finite_weak. All four report propext, Classical.choice, Lean.ofReduceBool and Quot.sound. See THRESHOLD_FORMAL for the literal output and scope.",
+   "scientific_scope": "Principal manuscript.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T07:58:08+00:00",
+   "review_date": "2026-12-12"
+  },
+  "S211": {
+   "subject": "Universal estimates and rational witnesses",
+   "class_at_scope": "C",
+   "statement": "At ρ=2783/10000, b=23/1000 the reduced order-eight cone has a relatively open 371-dimensional subset violating the coexistence price.",
+   "dependencies": "3,079 archived prices plus 125 additional directions. The coexistence constraint is omitted.",
+   "evidence": [
+    {
+     "sha256": "9c156795dd5d44ace7aa9c5592113c4cea2845b8f560a84499f9f7f12396beee",
+     "last_write_utc": "2026-12-12T08:05:14+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Finite cone statement under the archived rational certificate. No graph follows.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Universal estimates and rational witnesses",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T08:05:14+00:00",
+   "review_date": "2026-12-12"
+  },
+  "S212": {
+   "subject": "Universal estimates and rational witnesses",
+   "class_at_scope": "C",
+   "statement": "Throughout that cone, if u is the probability of even parity of the four-site edge count and v is the simultaneous probability on two disjoint four-site groups, v−u²>3/2000000.",
+   "dependencies": "3,204 directions, 48 Gram conditions, 38 equalities and the separation certificate.",
+   "evidence": [
+    {
+     "sha256": "ec0a43c365cf7b537eb6d119d8b1207e1b60381f9e61c562accc57f6b8d35d07",
+     "last_write_utc": "2026-12-12T08:33:08+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "9c156795dd5d44ace7aa9c5592113c4cea2845b8f560a84499f9f7f12396beee",
+     "last_write_utc": "2026-12-12T08:05:14+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "A genuine iid graph law has v=u². The exclusion at this density depends on the physical price derivation.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Universal estimates and rational witnesses",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T08:33:08+00:00",
+   "review_date": "2026-12-12"
+  },
+  "S213": {
+   "subject": "Universal estimates and rational witnesses",
+   "class_at_scope": "C",
+   "statement": "β≥229/10000 requires ρ≤98859992593329015439525784992819/300500109161767476885145582480000.",
+   "dependencies": "Dense regime from 3197/10000 to 1/2, plus weighted Mantel.",
+   "evidence": [
+    {
+     "sha256": "3712bdaaad63e04516e3abc9c0f618835a7711c526051b2be8bf18f0c4413eb8",
+     "last_write_utc": "2026-12-12T08:55:38+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Original rational receipt recorded with endpoints retained.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Universal estimates and rational witnesses",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T08:55:38+00:00",
+   "review_date": "2026-12-12"
+  },
+  "S214": {
+   "subject": "Universal estimates and rational witnesses",
+   "class_at_scope": "C",
+   "statement": "At ρ=343/1250, b=229/10000 a positive rational law on 410 eight-site types passes the 48 Gram tests, all disjoint two-group independence identities, 77 guards and 3,124 prices. The section with fixed four-site marginal has relative dimension 351.",
+   "dependencies": "The original finite certificate and specified directions.",
+   "evidence": [
+    {
+     "sha256": "f03dafb5af463928244c5e0563ff8d4f1dddf077af399562add74eb9ddf7a6a1",
+     "last_write_utc": "2026-12-12T08:58:26+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "A barrier for this relaxation only. This law cannot by itself furnish a counterexample.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Universal estimates and rational witnesses",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T08:58:26+00:00",
+   "review_date": "2026-12-12"
+  },
+  "S215": {
+   "subject": "Universal estimates and rational witnesses",
+   "class_at_scope": "C",
+   "statement": "β≥229/10000 requires ρ≥124539533437813000704145667167/500000000000000000000000000000. The separate assumption β≥9/400 requires ρ≥0.230601692728758571637477037900.",
+   "dependencies": "Lower-bound certificates from the inverse reconstruction and their price hypotheses.",
+   "evidence": [
+    {
+     "sha256": "5d61c9843f549c9fc2ce55d2c9b90539ef0b86a1286b75cc3188bd211537dafa",
+     "last_write_utc": "2026-12-12T08:54:44+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Original rational receipt, endpoints retained.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Universal estimates and rational witnesses",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T08:54:44+00:00",
+   "review_date": "2026-12-12"
+  },
+  "S216": {
+   "subject": "Universal estimates and rational witnesses",
+   "class_at_scope": "C",
+   "statement": "The specified eight-site witness extends to a positive nine-site law preserving disjoint independence. No extension preserving even just the 2+7 independence requirements passes all odd Gram tests.",
+   "dependencies": "The same eight-site law must be fixed in the two assertions.",
+   "evidence": [
+    {
+     "sha256": "127e2c0bb766a0a6daddf720d8da8bbe559572fbb51b0f755e0a81837b9492e7",
+     "last_write_utc": "2026-12-12T09:09:30+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "f03dafb5af463928244c5e0563ff8d4f1dddf077af399562add74eb9ddf7a6a1",
+     "last_write_utc": "2026-12-12T08:58:26+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Independent extension and odd positivity are distinct requirements.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Universal estimates and rational witnesses",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T09:09:30+00:00",
+   "review_date": "2026-12-12"
+  },
+  "S217": {
+   "subject": "Universal estimates and rational witnesses",
+   "class_at_scope": "C",
+   "statement": "β<229/10000 at the exact four-site law 10⁹p₄=(181446347,266235504,271588128,83252540,33610422,135458460,28408599).",
+   "dependencies": "Order is empty, one edge, wedge, star, matching, path, cycle, with isolated sites added. A single compatible nine-site extension is used.",
+   "evidence": [
+    {
+     "sha256": "d3616400268f4742beb89013fc63a90c9939de77f96d25f20ff92670ab450be1",
+     "last_write_utc": "2026-12-12T09:25:20+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Fixed marginal only.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Universal estimates and rational witnesses",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T09:25:20+00:00",
+   "review_date": "2026-12-12"
+  },
+  "S218": {
+   "subject": "Universal estimates and rational witnesses",
+   "class_at_scope": "C",
+   "statement": "β<229/10000 at the stated three-coordinate centre.",
+   "dependencies": "Coordinates are ρ, v=3∫d² and z the mean score (0,0,9,6,0,21,40) on the seven types in the order above. Centre (343/1250,113237133/500000000,1731195003/250000000).",
+   "evidence": [
+    {
+     "sha256": "65cfcf07b5b994fcb7fea54002133e7ed33b0c12504e38b9eb82c7603649899b",
+     "last_write_utc": "2026-12-12T09:47:20+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "No fixed four-site distribution is required.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Universal estimates and rational witnesses",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T09:47:20+00:00",
+   "review_date": "2026-12-12"
+  },
+  "S219": {
+   "subject": "Universal estimates and rational witnesses",
+   "class_at_scope": "C",
+   "statement": "β<229/10000 when the offsets r,d,e satisfy |r|≤10⁻⁷, |d|≤10⁻⁶ and |e|≤1/40000 simultaneously.",
+   "dependencies": "Coordinates are ρ, v=3∫d² and z the mean score (0,0,9,6,0,21,40) on the seven types in the order above. Centre (343/1250,113237133/500000000,1731195003/250000000).",
+   "evidence": [
+    {
+     "sha256": "2a9e3a34db5ddd58953a38f8cc2c572ca3601ca79caaee4e55f002d37e91e174",
+     "last_write_utc": "2026-12-12T09:47:54+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "65cfcf07b5b994fcb7fea54002133e7ed33b0c12504e38b9eb82c7603649899b",
+     "last_write_utc": "2026-12-12T09:47:20+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "The two polynomial support inequalities are derived on [249/1000,59/200]. The small box does not cover that density interval.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Universal estimates and rational witnesses",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T09:47:54+00:00",
+   "review_date": "2026-12-12"
+  },
+  "S220": {
+   "subject": "Universal estimates and rational witnesses",
+   "class_at_scope": "C",
+   "statement": "β≥229/10000 requires 124539533437813000704145667167/500000000000000000000000000000≤ρ≤10660985829090144933464498476817/34000000000041905237495175809000.",
+   "dependencies": "The prior interval, 57 prices, 96 Gram rows, 154 guard endpoints and 38 affine links.",
+   "evidence": [
+    {
+     "sha256": "86a3dbb8792068f5dc65c1e38700dc14cef7a2517da89caf1584f4c66619df9a",
+     "last_write_utc": "2026-12-12T09:38:00+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "a04fd61f0b4fe6d6b43604efe4d9e13006447ea0d1041c2f06b1f0e5b8e85af5",
+     "last_write_utc": "2026-12-12T11:31:50+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Independent reconstruction of all 820 rational charges from the archived columns. Validity of the underlying physical rows is a separate premise.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Universal estimates and rational witnesses",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T09:38:00+00:00",
+   "review_date": "2026-12-12"
+  },
+  "S221": {
+   "subject": "Universal estimates and rational witnesses",
+   "class_at_scope": "C",
+   "statement": "β<229/10000 in each closed box |r|≤R, |d−33r/20|≤W, −C≤e−983r/20+47d/20≤D. In units 10⁻⁶ the tuples (R,W,C,D) are (300,120,750,750), (250,120,800,1750), (100,160,760,1000).",
+   "dependencies": "Coordinates are ρ, v=3∫d² and z the mean score (0,0,9,6,0,21,40) on the seven types in the order above. Centre (343/1250,113237133/500000000,1731195003/250000000). Centered offsets are r,d,e.",
+   "evidence": [
+    {
+     "sha256": "f18bf35407123187392cab76b51bc88a4743aaa75042f2e41374db3ffde3b42b",
+     "last_write_utc": "2026-12-12T10:07:58+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "5daf9c6ce993197304161b8835ece6102298c2676a414771bbf17192aebb2844",
+     "last_write_utc": "2026-12-12T09:53:02+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "These are exclusions in three moments, with overlap permitted. They do not prove a universal bound.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Universal estimates and rational witnesses",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T10:07:58+00:00",
+   "review_date": "2026-12-12"
+  },
+  "S222A": {
+   "subject": "Universal estimates and rational witnesses",
+   "class_at_scope": "C",
+   "statement": "For 2,842 policy rows the adjusted charge U−ΔF has nonnegative pairing with ((1−t)²π,2t(1−t)π,t²π), t=(ρ−K)/(H−K) on the stated interval.",
+   "dependencies": "The lower density bank and the pricing normalization of the receipt. Here K=249/1000, H=59/200, β≥229/10000+Δ, 0≤Δ≤1/10000. These symbols are unrelated to cut height.",
+   "evidence": [
+    {
+     "sha256": "66fdf7d3fb92b915f967848b2542327c33fd4035127f7a36cbef585eb38dc9b7",
+     "last_write_utc": "2026-12-12T10:22:38+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Individual policies only.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Universal estimates and rational witnesses",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T10:22:38+00:00",
+   "review_date": "2026-12-12"
+  },
+  "S222TV": {
+   "subject": "Universal estimates and rational witnesses",
+   "class_at_scope": "C",
+   "statement": "The corrected rational nine-site law at ρ=343/1250 and b=459/20000 has 125 odd Gram blocks of total rank 8,074 in dimension 8,112. Its 2+7 identities pass and its 3+6 and 4+5 identities fail.",
+   "dependencies": "The 107 split identities tested, the 77 guards and 3,124 prices on its marginal.",
+   "evidence": [
+    {
+     "sha256": "be537816c4eb4cc5a0f7a74d0f9026d4ede508b716caea5b302a7f1fdeec67ea",
+     "last_write_utc": "2026-12-12T10:32:36+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "e1bfde3dc2124db0cc673bdcb7f1811227a5c8897de3aea1b748c04bc2c3f8ab",
+     "last_write_utc": "2026-12-12T10:26:48+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "A separation example only. Failure of full disjoint independence excludes the claimed law as an iid graph law.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Universal estimates and rational witnesses",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T10:32:36+00:00",
+   "review_date": "2026-12-12"
+  },
+  "S223": {
+   "subject": "Universal estimates and rational witnesses",
+   "class_at_scope": "C",
+   "statement": "The candidate joined interval under β≥229/10000 is 124539533437813000704145667167/500000000000000000000000000000≤ρ≤23791116799517958926966877488671/77333333333326400095988139825000.",
+   "dependencies": "The previous interval and all 40 prices. Geometric blocks, quota tests and the joint price need simultaneous physical justification.",
+   "evidence": [
+    {
+     "sha256": "d2ef3033dd306e8d98613048d0eed2f25987b6823e3533ca46a9a4f7bb1bbf3e",
+     "last_write_utc": "2026-12-12T10:16:42+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "af7d4bd5675342b1e1b5cbbde98b1d72975108afa60b4d81ec0fc1a794a18def",
+     "last_write_utc": "2026-12-12T10:12:08+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "1b982decabaaebe8686746a43ed6e55cd3c89e523526f9187e65d63b34dd3177",
+     "last_write_utc": "2026-12-12T10:16:46+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "8a0c8d82cd428b9c9772de0de50655f4d5bf43c13df8d6ccf0cdbd7836544e5d",
+     "last_write_utc": "2026-12-12T10:20:34+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "a04fd61f0b4fe6d6b43604efe4d9e13006447ea0d1041c2f06b1f0e5b8e85af5",
+     "last_write_utc": "2026-12-12T11:31:50+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Independent recomputation of 820 charges and the joined cap. No completed consolidated manuscript or separate final geometric audit was found. Report only the conditional arithmetic.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Universal estimates and rational witnesses",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T10:16:42+00:00",
+   "review_date": "2026-12-12"
+  },
+  "uniform-law": {
+   "subject": "Methods, obstructions and latest team receipts",
+   "class_at_scope": "A",
+   "statement": "On every finite simple triangle-free graph, let H≥0 be a real vertex weight of total mass M>0. For every 0≤a≤M there is a finite probability law on real subweights 0≤F≤H such that every outcome has mass a, the mean at v equals a Hᵥ/M at every vertex, and the expected unordered energy is at most 8a³/(27M). For the single edge of weights 1/2,1/2 and a=3/4 the constant 8/27 is best possible.",
+   "dependencies": "Uses the two balanced partition estimates of Balogh, Clemen and Lidický, 10 Problems for Partitions of Triangle-free Graphs, DOI 10.1016/j.ejc.2023.103841. Both inputs are now discharged in Lean for this argument.",
+   "evidence": [
+    {
+     "sha256": "2e43d35aef035d75b460a2140153bc80906462cadf8f73f88fea7c3e5722bdbf",
+     "last_write_utc": "2026-12-12T00:15:24+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "4e645d091237c4d3519295e1b31e6afc438ea72b5bead661aafef5f477c82d62",
+     "last_write_utc": "2026-12-12T01:32:54+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "9e4ab7296ff59c4b2f081bc17f8d640a1ef5312203e25dd1958c6d7273be6740",
+     "last_write_utc": "2026-12-12T14:46:54+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "ae1d8ae9a4858846b02529e6c44796d6d19d8a4a0310d6447547723082a3117f",
+     "last_write_utc": "2026-12-12T16:10:00+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Separate geometric and integer audits. The cost bound is in expectation. The extremal edge was noted in the qper74 discussion.",
+   "lean": "L128.Balance.selection and L128.Selection.sharpness. The former uses Lean.ofReduceBool for finite checks, the latter standard foundations only.",
+   "scientific_scope": "Applicable across multiple certificate families.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T00:15:24+00:00",
+   "review_date": "2026-12-12"
+  },
+  "acceleration": {
+   "subject": "Methods, obstructions and latest team receipts",
+   "class_at_scope": "D",
+   "statement": "For 67/250≤ρ≤59/200 the earlier direct estimate was β<230949/10⁷.",
+   "dependencies": "Uniform continuation of an archived square certificate.",
+   "evidence": [
+    {
+     "sha256": "47851fbcb1512231ec034d76e65eca0f0654656a5467585a4f00edaa8cccb46c",
+     "last_write_utc": "2026-12-12T06:54:40+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Superseded by the stricter universal target. No separate acceptance of the original price table.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Methods, obstructions and latest team receipts",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T06:54:40+00:00",
+   "review_date": "2026-12-12"
+  },
+  "cyclic-finite": {
+   "subject": "Methods, obstructions and latest team receipts",
+   "class_at_scope": "A",
+   "statement": "On every finite probability distribution, let X,Y,Z be independent draws. For a real function f invariant under cyclic rotation and a real function h with E[h(x,Y)]=0 at every x, E[f(X,Y,Z)²]+3E[h(X,Y)²]−6E[f(X,Y,Z)h(X,Y)] equals the expected square of f(X,Y,Z)−h(X,Y)−h(Y,Z)−h(Z,X), and is nonnegative.",
+   "dependencies": "Only row centring of h. The same issue arises even if its transpose is not centred.",
+   "evidence": [
+    {
+     "sha256": "25aa141d0af9b4df2b3b25cb9295875e5334732a2eb2ad3824d77e0218edb2e3",
+     "last_write_utc": "2026-12-12T10:11:02+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "35ab16cdd4e09cafc3fc2a26225864c7392ae21292215c6ef7b287147f75f293",
+     "last_write_utc": "2026-12-12T17:30:16+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "db8aa6c1de3cddd8b15f13c16afd35d08cf4e387f0d7289de56f632638ac7bfc",
+     "last_write_utc": "2026-12-12T17:30:58+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "The product h(X,Y)h(Y,Z) vanishes in expectation by first averaging over Z. Cyclic rotation accounts for all mixed products.",
+   "lean": "L128.Helpers.square and centered. The separate helper record gives the exact signatures and reports. Only standard Lean foundations.",
+   "scientific_scope": "A finite directed square.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T10:11:02+00:00",
+   "review_date": "2026-12-12"
+  },
+  "eight-finite": {
+   "subject": "Methods, obstructions and latest team receipts",
+   "class_at_scope": "A",
+   "statement": "For eight independent draws x,y,z,u,v,r,s,t from any finite probability law, write F₁=F(x,y,z,u,v), F₂=F(x,y,z,r,s), H₁=H(x,y,z,u,v), H₂=H(x,y,r,s,t). Then E[F₁F₂+3H₁H₂−6F₁H₂]≥0 under the two pointwise identities below.",
+   "dependencies": "F is invariant under the cyclic rotation of its first three entries. H(x,a,b,c,d)+H(x,b,a,c,d)+H(x,c,a,b,d)+H(x,d,a,b,c)=0, including coincidences.",
+   "evidence": [
+    {
+     "sha256": "25aa141d0af9b4df2b3b25cb9295875e5334732a2eb2ad3824d77e0218edb2e3",
+     "last_write_utc": "2026-12-12T10:11:02+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "35ab16cdd4e09cafc3fc2a26225864c7392ae21292215c6ef7b287147f75f293",
+     "last_write_utc": "2026-12-12T17:30:16+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "db8aa6c1de3cddd8b15f13c16afd35d08cf4e387f0d7289de56f632638ac7bfc",
+     "last_write_utc": "2026-12-12T17:30:58+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "The same distribution applies to all eight positions. The first term ignores the eighth position. Conditional averaging over the other slots gives the preceding square.",
+   "lean": "L128.Helpers.center_from_four, tr_product, eight_square and eight. The separate helper record gives the exact signatures and reports. Only standard Lean foundations.",
+   "scientific_scope": "Finite sampling form of the cyclic lemma.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T10:11:02+00:00",
+   "review_date": "2026-12-12"
+  },
+  "cyclic": {
+   "subject": "Methods, obstructions and latest team receipts",
+   "class_at_scope": "B",
+   "statement": "For iid X,Y,Z and symmetric f with E[h(x,Y)]=0 for every x, E[f(X,Y,Z)²]+3E[h(X,Y)²]−6E[f(X,Y,Z)h(X,Y)]≥0 for real square-integrable functions.",
+   "dependencies": "Cyclic rather than arbitrary orientation. Five-position statistics satisfying the local centring identity reduce the row to eight positions.",
+   "evidence": [
+    {
+     "sha256": "25aa141d0af9b4df2b3b25cb9295875e5334732a2eb2ad3824d77e0218edb2e3",
+     "last_write_utc": "2026-12-12T10:11:02+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Expand the expected square of f(X,Y,Z)−h(X,Y)−h(Y,Z)−h(Z,X). The three cross products between the h terms vanish by conditioning on the first two arguments in cyclic order. Symmetry gives equal mixed terms.",
+   "lean": "Written identity.",
+   "scientific_scope": "A common nine-position square can be evaluated using eight positions after cancellation.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T10:11:02+00:00",
+   "review_date": "2026-12-12"
+  },
+  "eight-law": {
+   "subject": "Methods, obstructions and latest team receipts",
+   "class_at_scope": "B",
+   "statement": "There is a rational exchangeable law with full triangle-free support on eight vertices, edge probability 343/1250 and three-vertex path probability 113237133/500000000, dissociated and passing all common-root tests with k+2m≤8 before expansion, yet without an infinite exchangeable extension. At the same edge density separation persists on a relatively open set of dimension 355. Fixing the whole four-vertex marginal leaves an affine section of dimension 351.",
+   "dependencies": "Incoming witness, exact 48-block test, cyclic inequality for extendible laws and local coordinate argument in the article.",
+   "evidence": [
+    {
+     "sha256": "25aa141d0af9b4df2b3b25cb9295875e5334732a2eb2ad3824d77e0218edb2e3",
+     "last_write_utc": "2026-12-12T10:11:02+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "35ab16cdd4e09cafc3fc2a26225864c7392ae21292215c6ef7b287147f75f293",
+     "last_write_utc": "2026-12-12T17:30:16+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "db8aa6c1de3cddd8b15f13c16afd35d08cf4e387f0d7289de56f632638ac7bfc",
+     "last_write_utc": "2026-12-12T17:30:58+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Two internal reviews of the witness and article have matching article, data and checker digests. The common-root order is counted before cancellation.",
+   "lean": "Only the independent finite-draw identity is formal in the helper record. The determinant and separating sign checks are external exact computations.",
+   "scientific_scope": "A barrier to a family of relaxations. No claim on the actual cost of a physical graph.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T10:11:02+00:00",
+   "review_date": "2026-12-12"
+  },
+  "cyclic-witness": {
+   "subject": "Methods, obstructions and latest team receipts",
+   "class_at_scope": "C",
+   "statement": "The order-eight witness at 343/1250 violates the particular cyclic row, whereas the 2783/10000 witness passes it.",
+   "dependencies": "Coefficient identification and the archived normalized cyclic test.",
+   "evidence": [
+    {
+     "sha256": "25aa141d0af9b4df2b3b25cb9295875e5334732a2eb2ad3824d77e0218edb2e3",
+     "last_write_utc": "2026-12-12T10:11:02+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "080bf8874dd2196d6aeaf2a259a0eaf0576cba1441d6165a9ec8ff43f9e50fa7",
+     "last_write_utc": "2026-12-12T09:46:24+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "f03dafb5af463928244c5e0563ff8d4f1dddf077af399562add74eb9ddf7a6a1",
+     "last_write_utc": "2026-12-12T08:58:26+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "9c156795dd5d44ace7aa9c5592113c4cea2845b8f560a84499f9f7f12396beee",
+     "last_write_utc": "2026-12-12T08:05:14+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "A specific separation rather than a new β bound.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Methods, obstructions and latest team receipts",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T10:11:02+00:00",
+   "review_date": "2026-12-12"
+  },
+  "marked-roots": {
+   "subject": "Methods, obstructions and latest team receipts",
+   "class_at_scope": "D",
+   "statement": "The two rational laws can reportedly be realized in mixtures of finite weighted graphs after conditioning six draws to visit six marked sites of mass 1/55 exactly once, an event of probability 720/55⁶.",
+   "dependencies": "Conditioning on the marked event, distinct component laws, identical event probability.",
+   "evidence": [
+    {
+     "sha256": "21700df98138222f6ff8e2076de51b44ea45ff07a477fee0f71a863cd5a4995f",
+     "last_write_utc": "2026-12-12T10:12:20+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "9c156795dd5d44ace7aa9c5592113c4cea2845b8f560a84499f9f7f12396beee",
+     "last_write_utc": "2026-12-12T08:05:14+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "f03dafb5af463928244c5e0563ff8d4f1dddf077af399562add74eb9ddf7a6a1",
+     "last_write_utc": "2026-12-12T08:58:26+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "This realization would not supply either unconditioned iid law. The constructive mixture still requires independent audit.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Methods, obstructions and latest team receipts",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T10:12:20+00:00",
+   "review_date": "2026-12-12"
+  },
+  "complementary": {
+   "subject": "Methods, obstructions and latest team receipts",
+   "class_at_scope": "A",
+   "statement": "For a finite simple graph, let w=X+Y be a real probability weight with X,Y nonnegative, d=2 mass(X)−1≥0, x=2E(X), y=2E(Y). If every physical half costs at least b and F is a finite random subweight of X of mass d/2 with mean dX/(1+d), write K=(1+d) times the mean of 2E(F). Then 2b(1+d)≤(1−d)x+K and 2b(1+d)≤y+d(ρ−x)+K.",
+   "dependencies": "No triangle restriction or disjointness of supports is needed. The law of F is a nonnegative probability weight.",
+   "evidence": [
+    {
+     "sha256": "608178ccfd2c0c8d02503f8f408c56948eaac24e69718f973f75c399e056c37b",
+     "last_write_utc": "2026-12-12T07:25:02+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "35ab16cdd4e09cafc3fc2a26225864c7392ae21292215c6ef7b287147f75f293",
+     "last_write_utc": "2026-12-12T17:30:16+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "db8aa6c1de3cddd8b15f13c16afd35d08cf4e387f0d7289de56f632638ac7bfc",
+     "last_write_utc": "2026-12-12T17:30:58+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Expand the energies of the two physical halves X−F and Y+F and use the prescribed mean in each cross term.",
+   "lean": "L128.Helpers.complementary. The separate helper record gives the exact signatures and reports. Only standard Lean foundations.",
+   "scientific_scope": "Two inequalities with the same quadratic cost.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T07:25:02+00:00",
+   "review_date": "2026-12-12"
+  },
+  "two-halves": {
+   "subject": "Methods, obstructions and latest team receipts",
+   "class_at_scope": "A",
+   "statement": "For a finite simple graph suppose β≥b>0, X+Y=w with nonnegative X,Y, d=2 mass(X)−1≥0, x=2E(X), y=2E(Y), and X=A₀+A₁ is a sum of two independent subweights. Then d<1, x≥2b(1+d)/(1−d) and 4bd²/(1−d)≤d(x−2b)≤y−2b+(ρ−4b)d.",
+   "dependencies": "Independence is a property of the support of each subweight separately. No triangle restriction is imposed.",
+   "evidence": [
+    {
+     "sha256": "608178ccfd2c0c8d02503f8f408c56948eaac24e69718f973f75c399e056c37b",
+     "last_write_utc": "2026-12-12T07:25:02+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "35ab16cdd4e09cafc3fc2a26225864c7392ae21292215c6ef7b287147f75f293",
+     "last_write_utc": "2026-12-12T17:30:16+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "db8aa6c1de3cddd8b15f13c16afd35d08cf4e387f0d7289de56f632638ac7bfc",
+     "last_write_utc": "2026-12-12T17:30:58+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Each mass aⱼ is below 1/2, hence aⱼ>d/2. Choose j with probability 2aⱼ/(1+d) and set F=dAⱼ/(2aⱼ). Then E(F)=0 and its mean is dX/(1+d). This recovers the preceding inequalities with K=0.",
+   "lean": "L128.Helpers.two_halves. The separate helper record gives the exact signatures and reports. Only standard Lean foundations.",
+   "scientific_scope": "Complementary withdrawal from a bipartite part of the weight.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T07:25:02+00:00",
+   "review_date": "2026-12-12"
+  },
+  "fusion": {
+   "subject": "Methods, obstructions and latest team receipts",
+   "class_at_scope": "D",
+   "statement": "The proposed common quadratic form combines four root sizes at order nine on 59/200≤ρ≤7839/25000 under β≥229/10000 for the half prices.",
+   "dependencies": "Nine iid positions with replacement. Pure Gram and density identities require no half assumption.",
+   "evidence": [
+    {
+     "sha256": "53b91782c1b6b2bd3acd41f7b28a8f38c687a46109527f4d4210dbcc1c413dca",
+     "last_write_utc": "2026-12-12T10:19:40+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "87298762430242b878ad0c9d1e4eb8c70c58a9ab0950dc152378f4e5aa6228cd",
+     "last_write_utc": "2026-12-12T10:06:34+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "A formula alone does not establish a further interval exclusion.",
+   "lean": "No full Lean derivation identified here.",
+   "scientific_scope": "Methods, obstructions and latest team receipts",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T10:19:40+00:00",
+   "review_date": "2026-12-12"
+  },
+  "third": {
+   "subject": "One-third threshold",
+   "class_at_scope": "B",
+   "statement": "If d≥1/3 almost everywhere on a triangle-free kernel, β≤1/50 with equality only at the complete balanced C₅ model up to null sets. The same holds for finite weights on their positive support.",
+   "dependencies": "See the manuscript for the classification theorem used on the strict side, the external independence bound, and the previous rigidity theorem.",
+   "evidence": [
+    {
+     "sha256": "9e2fe151ad8faad845270e1012ce3c2d017791062627f634bb85e7e5a502c220",
+     "last_write_utc": "2026-12-12T12:35:52+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "8f94353a42def002102ab78636381dcc2c55efa7b3f77748b97ab1bc375388c3",
+     "last_write_utc": "2026-12-12T12:35:52+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "01048bebb18970d2cdaded1881f0766e63dfc288d3c5a3bb82586853f672c1ce",
+     "last_write_utc": "2026-12-12T12:35:52+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "53728a957cf44ca9e9be565146e0f7ed337d1add69b48c06e6fc83030c3c1c9b",
+     "last_write_utc": "2026-12-12T17:22:58+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "11d632d60a05b6e1f05287b957d68a0bfc666088f9ffdb8f3f5dc7bf8e930ab7",
+     "last_write_utc": "2026-12-12T17:22:58+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Separate second reading and finite reconstruction. The comparison with Bispo, Mendonça and Mota is with Theorem 1.1 of arXiv:2612.17292v1 under strict minimum degree greater than n/3.",
+   "lean": "See the separate review of the actual formal implications. The full graphon theorem is a written statement.",
+   "scientific_scope": "Endpoint and equality.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T12:35:52+00:00",
+   "review_date": "2026-12-12"
+  },
+  "third-finite-reduction": {
+   "subject": "One-third threshold",
+   "class_at_scope": "A",
+   "statement": "A maximal finite triangle-free graph with a strictly positive probability weight, minimum weighted degree at least 1/3 and β≥1/50 satisfies the four-occurrence property or admits three colours. The former property requires that every list of 3m vertices has a vertex adjacent to more than m positions, counted with repetition, for m=1,2,3,4.",
+   "dependencies": "The four-occurrence split, exact twelve-site catalogue, loss analysis, cyclic count and positive-weight transfer.",
+   "evidence": [
+    {
+     "sha256": "11d632d60a05b6e1f05287b957d68a0bfc666088f9ffdb8f3f5dc7bf8e930ab7",
+     "last_write_utc": "2026-12-12T17:22:58+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "Rechecked the finite cyclic count with coincident images and both branches of the ordered-array inequalities.",
+   "lean": "SparseHalfSuite.Graphon.Third.finite_reduction, with weighted_vega and small_hexagon. The prior even-order input is now proved. Standard foundations only.",
+   "scientific_scope": "Finite endpoint reduction.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T17:22:58+00:00",
+   "review_date": "2026-12-12"
+  },
+  "third-finite-strict": {
+   "subject": "One-third threshold",
+   "class_at_scope": "C",
+   "statement": "In finite triangle-free graphs with nonnegative probability weights and degrees strictly above 1/3 at every site of positive mass, β≤1/50, under the stated unweighted classification of maximal graphs satisfying the four-occurrence property.",
+   "dependencies": "The explicit Finite.StrongBT hypothesis identifies the graph as a blow-up of an Andrásfai or Vega template with specified optional deletions.",
+   "evidence": [
+    {
+     "sha256": "11d632d60a05b6e1f05287b957d68a0bfc666088f9ffdb8f3f5dc7bf8e930ab7",
+     "last_write_utc": "2026-12-12T17:22:58+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "The reduction restricts to the positive support before maximal extension.",
+   "lean": "SparseHalfSuite.Graphon.Third.Finite.strict_degree. The classification is a typed mathematical premise.",
+   "scientific_scope": "Scope of the strict-degree formal proof.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T17:22:58+00:00",
+   "review_date": "2026-12-12"
+  },
+  "third-window": {
+   "subject": "One-third threshold",
+   "class_at_scope": "B",
+   "statement": "There exists η>0 such that ∫(1/3−d)₊≤η implies β≤1/50 on triangle-free kernels and finite real weights.",
+   "dependencies": "The endpoint and rigidity, graphon compactness, finite model enumeration and the cited pentagon neighbourhood theorem.",
+   "evidence": [
+    {
+     "sha256": "9e2fe151ad8faad845270e1012ce3c2d017791062627f634bb85e7e5a502c220",
+     "last_write_utc": "2026-12-12T12:35:52+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "df947fdb4295eb46d404d58ecbbcd7c2620de752b98a0f9289a5815a33dcea42",
+     "last_write_utc": "2026-12-12T11:40:40+00:00",
+     "identical_bytes_in_prior_release": false
+    },
+    {
+     "sha256": "11d632d60a05b6e1f05287b957d68a0bfc666088f9ffdb8f3f5dc7bf8e930ab7",
+     "last_write_utc": "2026-12-12T17:22:58+00:00",
+     "identical_bytes_in_prior_release": false
+    }
+   ],
+   "review": "No explicit positive radius is asserted. The independent enumeration checks 41 and 73 tetrahedral leaves and their 1,140 polarizations.",
+   "lean": "Written proof or local checks. The universal implication is not established by those checks in Lean.",
+   "scientific_scope": "A qualitative degree-deficit window.",
+   "prior_public_record": null,
+   "obtained_on": null,
+   "last_write_utc_first_source": "2026-12-12T12:35:52+00:00",
+   "review_date": "2026-12-12"
+  }
+ }
+}

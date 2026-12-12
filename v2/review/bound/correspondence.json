@@ -1,0 +1,572 @@
+{
+  "formal_counts": [
+    3237,
+    3080,
+    52,
+    1780,
+    1456,
+    1346,
+    10951
+  ],
+  "formal_table": {
+    "Chambers.Native": [
+      0,
+      0,
+      23,
+      0,
+      0,
+      0,
+      23
+    ],
+    "Chambers.Result": [
+      0,
+      154,
+      6,
+      0,
+      0,
+      0,
+      160
+    ],
+    "Cubic.Main": [
+      0,
+      0,
+      0,
+      320,
+      0,
+      80,
+      400
+    ],
+    "Fork.Frames": [
+      390,
+      0,
+      1,
+      12,
+      12,
+      0,
+      415
+    ],
+    "Marginal.Leaves": [
+      0,
+      0,
+      3,
+      4,
+      0,
+      0,
+      7
+    ],
+    "Marginal.Main": [
+      0,
+      3,
+      2,
+      2,
+      2,
+      0,
+      9
+    ],
+    "Operator.Main": [
+      1170,
+      1170,
+      0,
+      185,
+      185,
+      210,
+      2920
+    ],
+    "Price.Direct": [
+      1672,
+      1672,
+      0,
+      1002,
+      1002,
+      1056,
+      6404
+    ],
+    "Projection.Range": [
+      5,
+      81,
+      17,
+      13,
+      13,
+      0,
+      129
+    ],
+    "Ramp.Main": [
+      0,
+      0,
+      0,
+      242,
+      242,
+      0,
+      484
+    ]
+  },
+  "independent_lanes_sha256": "99821ba0d35956101f1c7596c1002d2a96f9453906021511703338c235e4f5ca",
+  "literal_output_final": "L128.Bound23.original.{u} {V : Type u} [Fintype V] (G : SimpleGraph V) (w : V → ℝ)\n  (tf : ∀ (a b c : V), G.Adj a b → G.Adj b c → ¬G.Adj c a) (hn : ∀ (v : V), 0 ≤ w v) (hm : ∑ v, w v = 1) :\n  ∃ f,\n    (∀ (v : V), 0 ≤ f v ∧ f v ≤ w v) ∧ ∑ v, f v = 1 / 2 ∧ (∑ i, ∑ j, if G.Adj i j then f i * f j else 0) / 2 < 23 / 1000\nL128.Bound23.beta_lt.{u} {V : Type u} [Fintype V] {G : SimpleGraph V} {w : V → ℝ} (tf : Erdos128.TriangleFree G)\n  (hw : Erdos128.Normalized w) : L128.Bound23.beta G w < 23 / 1000\nL128.Bound23.finite_strict {W : Type} [Fintype W] (H : SimpleGraph W) (tf : Erdos128.TriangleFree H)\n  (hn : 0 < Fintype.card W) :\n  ∃ S, S.card = Fintype.card W / 2 ∧ 1000 * (SimpleGraph.induce (↑S) H).edgeSet.ncard < 23 * Fintype.card W ^ 2\nL128.Bound23.finite_weak {W : Type} [Fintype W] (H : SimpleGraph W) (tf : Erdos128.TriangleFree H) :\n  ∃ S, S.card = Fintype.card W / 2 ∧ 1000 * (SimpleGraph.induce (↑S) H).edgeSet.ncard ≤ 23 * Fintype.card W ^ 2\n'L128.Bound23.paid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Bound23.program_bound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Bound23.weighted' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Bound23.beta_lt' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Bound23.original' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Bound23.finite_strict' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Bound23.finite_weak' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+  "modules": {
+    "Accord.Main": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "02c78d0494612a37851a37003c2e95d004f99159cad53162d3611c2a00e3ed77",
+      "module": "Accord.Main",
+      "object": "d5be6396cb93b407aa3741324b6cee670a16ee56d520475f0dc6159db04b8853",
+      "print_axioms": [
+        "'L128.Bound23.Lanes.support_inventory' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'L128.Bound23.Lanes.support_counts' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'L128.Bound23.Lanes.support_charge' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "seconds": 6.84767,
+      "source": "dfad5fce92642d2eeb0c7db8f5dbe03a6e7a84e918eab02bb6ca4a037bde5f67",
+      "threads": 1,
+      "utc": "2026-12-12T12:10:57.063752+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Balance.Main": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "cb9bb97eebcb58e8d5b4be901d22d9a7f802fa3bd2ed05f296d52ca72f7abc32",
+      "module": "Balance.Main",
+      "object": "ade9aebf4b8fd5f78434d24741ce4d14dd93ddd62cc2028487530871e8a72a90",
+      "print_axioms": [
+        "'L128.Balance.two' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'L128.Balance.three' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'L128.Balance.partitions' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+      ],
+      "seconds": 4.50119,
+      "source": "bede5cfabc3b7bc46e6e3105bcc10a3a6584d6b8fec70bb2b0a000dfa7f96e07",
+      "threads": 1,
+      "utc": "2026-12-12T14:46:22.248928+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Balance.Selection": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "b222d73d321073896864add63001a1df463049f1d40bbc9942b983873bc7fb75",
+      "module": "Balance.Selection",
+      "object": "ad511ddee1f432b1c51a56fc0d4497418fb394941f27d6c8f574b7212f9f607f",
+      "print_axioms": [
+        "'L128.Balance.selection' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'L128.Balance.linear_selection' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'L128.Balance.cut_selection' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+      ],
+      "seconds": 5.55515,
+      "source": "c380ead992debb2d7c854907887ad015e06a6ac00adea89a5212d11a06d2d2ce",
+      "threads": 1,
+      "utc": "2026-12-12T14:46:48.437383+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Bound23.Census": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "c6f33bc4590358f4679a06640f93a380732dff58940a2bd59566af545e78889c",
+      "module": "Bound23.Census",
+      "object": "da87f004d8510aa9383ada4b6becd7bf578a4f2c4860e4cb9c996be275e671f8",
+      "print_axioms": [
+        "'L128.Bound23.Price.once' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "seconds": 10.57306,
+      "source": "c26fff48b371c246d2abee973c81be20a2bf44de4423eebef07b7cd192cfd6dd",
+      "threads": 1,
+      "utc": "2026-12-12T14:28:18.062306+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Bound23.Final": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "13bbc8e60367ba24f99987d9988010c26972a6f342967ce50eed41ecb4573fb6",
+      "module": "Bound23.Final",
+      "object": "4a07076f1f762d55ed3e16f51209dbb6917e440ab605384a3c7e9497831d88d1",
+      "print_axioms": [
+        "'L128.Bound23.paid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'L128.Bound23.program_bound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'L128.Bound23.weighted' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'L128.Bound23.beta_lt' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'L128.Bound23.original' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'L128.Bound23.finite_strict' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'L128.Bound23.finite_weak' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+      ],
+      "seconds": 33.24576,
+      "source": "f022db0d057c387ee36094addf13059bcc0e06537a067229a7ca286de6646618",
+      "threads": 1,
+      "utc": "2026-12-12T16:06:33.688862+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Bound23.Minimum": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "f208d20099097ac464fcfbb72525bd38a327376b96413f49108ee06b45379646",
+      "module": "Bound23.Minimum",
+      "object": "ec2df0ded90f7678eec5950b17fabc7eed1c5839d412525a2ded6d9c3abb4c7c",
+      "print_axioms": [
+        "'L128.Bound23.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'L128.Bound23.strict_iff' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "seconds": 3.16166,
+      "source": "d51441c4d35a3b34cc7aac8d9139a8699e68b68ab908bee50d0d011b442eb477",
+      "threads": 1,
+      "utc": "2026-12-12T14:11:30.794815+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Bound23.Programs": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "31ff095415e4bf44a6e6efffd4c1c16debffd6ae22a78efa68a1a01451e9fb3c",
+      "module": "Bound23.Programs",
+      "object": "18409275baa51fc0a15c10b617463076f4d34a1a8a0eb150dac8091112c79319",
+      "print_axioms": [
+        "'L128.Bound23.one_program' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'L128.Bound23.low_program' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'L128.Bound23.high_program' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+      ],
+      "seconds": 22.59159,
+      "source": "b05b00c97de11dff2b211bbe115d740ae5b78ccad843a40d107967fb31944cdc",
+      "threads": 1,
+      "utc": "2026-12-12T14:15:08.400062+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Bound23.Six": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "8a1fae0a76f8fe646549e42be64902f6c20a458516570145ea7dce50783c1005",
+      "module": "Bound23.Six",
+      "object": "47298ff493e9c25895efe6d3906ab30ec99641d0a57d2c76557d8a2af5e460c7",
+      "print_axioms": [
+        "'L128.Bound23.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'L128.Bound23.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'L128.Bound23.all_certified' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'L128.Bound23.six_separators' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'L128.Bound23.integer_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "seconds": 3.63461,
+      "source": "26666588c814f8b9a62768183d2eaec68d20681248b0de877e249e3c43495fe8",
+      "threads": 1,
+      "utc": "2026-12-12T10:55:45.027681+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Bound23.SumAll": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "9e3888587a41d53b634db1a760ee39ec3be5b16d2a97144085280b7dac2a6d72",
+      "module": "Bound23.SumAll",
+      "object": "5b58cc288755d725d83bff71651ca2a921b3e0d032521dfb2f3369e83ad72c66",
+      "print_axioms": [
+        "'L128.Bound23.Lanes.count_exact' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'L128.Bound23.Lanes.reconciled' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'L128.Bound23.Lanes.signed_sum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'L128.Bound23.Lanes.one_failed_sum' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "seconds": 11.24083,
+      "source": "903cbdda094ed9e241935111f03e00ac590d490132f13c01f295869fdb266b3c",
+      "threads": 1,
+      "utc": "2026-12-12T11:37:11.478244+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Chambers.Native": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "6e32af247463d891ea869099af3b1a65af91e8c075a7f410800afcbf5dd5ef37",
+      "module": "Chambers.Native",
+      "object": "58a6d75940457dfc97f005a56744ad7e17e6f0bf0636e95ab270521a36ac8b83",
+      "print_axioms": [
+        "'L128.Bound23.Price.Restrict.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'L128.Bound23.Price.Restrict.prices' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'L128.Bound23.Price.Restrict.lengths' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "seconds": 28.9892,
+      "source": "88ed86a2fe7fc1918b113b48e5d58ec46cb4fd9320f32704fdaec946aea7fd02",
+      "threads": 1,
+      "utc": "2026-12-12T13:40:38.607982+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Chambers.Result": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "33de13b3cff52befb69a9167688910ef4a3beacaeea8653d4485862fcb751a04",
+      "module": "Chambers.Result",
+      "object": "049176d8c187cfb8323dc873b8523c99ca2afd1596a5e18c1d35a3f5aa9de52a",
+      "print_axioms": [
+        "'L128.Bound23.Price.Chambers.prices' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'L128.Bound23.Price.Chambers.lengths' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "seconds": 14.65494,
+      "source": "193d440fa2a2c523b73404c1c087663fff653111cd53d018a194566b78c3db70",
+      "threads": 1,
+      "utc": "2026-12-12T13:39:57.846740+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Cubic.Main": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "43a22e9eebfe8d78520dd2b765d9f59de8c7abe088b0696bf4d47999514a343b",
+      "module": "Cubic.Main",
+      "object": "d74598f53a3f33c967bb98025882df4293dd8b946279adfab2fa69d15d10fba8",
+      "print_axioms": [
+        "'L128.Bound23.Cubic.Data.prices' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'L128.Bound23.Cubic.Data.lengths' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "seconds": 18.53251,
+      "source": "676cfc748fa63fed883621dcc4a93805e75cea9ad381696f9ceee312125ebf54",
+      "threads": 1,
+      "utc": "2026-12-12T13:58:54.392762+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Even.Result": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "78b90869f1a6d7f851eeb2b3f659ce8037d2dcf5617451c012a953efc8ed8934",
+      "module": "Even.Result",
+      "object": "ad58e0ec2f9ba29bbd34ac9292395dfc859dfd028ea61b27ec5a1db123e0cbf8",
+      "print_axioms": [
+        "'L128.Bound23.Lanes.gram_prices' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+      ],
+      "seconds": 6.4895,
+      "source": "e3f73e166a2862713e3d9de0829c1459e31459e87ada5197a44bc2afe7ab522e",
+      "threads": 1,
+      "utc": "2026-12-12T12:36:43.363274+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Fork.Frames": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "f780defca7094e7eb459ba655483a41830d75def915a9bc6b0bb36c37df686c0",
+      "module": "Fork.Frames",
+      "object": "2e28b608e449660ce31f20e0e887d76f3f183c4d91aa7b568b3d52cf9df0b38f",
+      "print_axioms": [
+        "'L128.Bound23.Price.Fork.lengths' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "seconds": 12.49669,
+      "source": "1f87d52016c0e606ffe10f31a5691ce189a631df9eba87986dc6ab9fe193d47d",
+      "threads": 1,
+      "utc": "2026-12-12T13:22:10.582605+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Marginal.Leaves": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "ef866e4ca7cb1e5c6a48fab1ea7fa4927f69500bff8ff2d44339773ef8cdee91",
+      "module": "Marginal.Leaves",
+      "object": "b44a81f7733fea6d7c13a1876fb7a9344206b4463843699f88d3638b035792e7",
+      "print_axioms": [
+        "'L128.Bound23.Price.Left.located' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'L128.Bound23.Price.Left.prices' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'L128.Bound23.Price.Left.lengths' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "seconds": 19.60068,
+      "source": "2c4fdb722f07cc4ee9685ba97ef8c78e61af118bab1bf204b1aa6b012caee4c8",
+      "threads": 1,
+      "utc": "2026-12-12T13:06:39.521993+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Marginal.Main": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "72e3ce912de9823a40bd46223816b2dd9fe316f2666313b54cca68dcb7ac2605",
+      "module": "Marginal.Main",
+      "object": "e181794728d7c7095c40fdfaec0af5fe46faf5b7743973b254ce74ea0b3746e8",
+      "print_axioms": [
+        "'L128.Bound23.Price.Trio.signed_counts' depends on axioms: [Lean.ofReduceBool]",
+        "'L128.Bound23.Price.Trio.located' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'L128.Bound23.Price.Trio.prices' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'L128.Bound23.Price.Trio.lengths' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "seconds": 21.51134,
+      "source": "fb3fc84eef74794cd9d099905663b0d8fd60354a9b2a7c80de3b8e60b44360bd",
+      "threads": 1,
+      "utc": "2026-12-12T13:02:33.558446+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "OMA.Sparse": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "9ea06463658d652d19f0ecdd5090ce4f1cbaf6917d1d3629d833cb408078ec56",
+      "module": "OMA.Sparse",
+      "object": "cf4c97a54fdaf0da75e53f9ee8cf74b7b287f03d6c1c627770766706a93ba94c",
+      "print_axioms": [
+        "'L128.OMA.sparse_case' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "seconds": 10.47259,
+      "source": "309ec9cf174e701450fb10a47a6fa3fe0e03dcf23f66bda6264cfdda169506dd",
+      "threads": 1,
+      "utc": "2026-12-12T10:45:41.768790+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Operator.Main": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "b7eb239a56f0522fbb2bfc41cefd25cc3bb32d26fc8cbb1b9a74aa7186695d00",
+      "module": "Operator.Main",
+      "object": "e2e1703307cf06daaeb2e98fdc2cd5b16ae9105f3f93b56eee50b1d4ae45cf2d",
+      "print_axioms": [
+        "'L128.Bound23.Operator.Data.prices' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'L128.Bound23.Operator.Data.lengths' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "seconds": 14.89112,
+      "source": "b70e9f795fad30b939ed55836648d18faddbfcf38b26357f966d17abc60c7618",
+      "threads": 1,
+      "utc": "2026-12-12T14:07:58.357181+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Price.Direct": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "445f125335dc269d4c961aed3ca671c3b7423dea240f07a99cc9bfbbb984be09",
+      "module": "Price.Direct",
+      "object": "49c470ced2d31b366fe343252a0c043292f1869e2d51f445ae9998b9b1cfc3cf",
+      "print_axioms": [
+        "'L128.Bound23.Price.Direct.prices' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'L128.Bound23.Price.Direct.lengths' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "seconds": 13.04608,
+      "source": "a8d7b0ad9b7805742129a5dff7da09924d203b4c71cfe5b3cf31afdfe1969498",
+      "threads": 1,
+      "utc": "2026-12-12T12:56:41.341015+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Projection.Range": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "dc930d0d12f72ecab2c7cf92c4b81edb9e168293799a0e03896b4cdef246e078",
+      "module": "Projection.Range",
+      "object": "555c8c24beea2c41418f31e6d6d0b0b244ffb73b480fe756441fd874ffea51a2",
+      "print_axioms": [
+        "'L128.Bound23.Price.Projection.lengths' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'L128.Bound23.Price.Projection.fixed_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "seconds": 18.68904,
+      "source": "619bacdbacdd445914f659c450ea1955c915e6615bd64238119ac67e6f27c889",
+      "threads": 1,
+      "utc": "2026-12-12T13:42:32.046387+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Ramp.Main": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "a3122b078371ca62e661e4578e2ff3cf87372bf3bd317604f1c7f2a0d1576cbc",
+      "module": "Ramp.Main",
+      "object": "c57ef7da68710c1b52ad9760c58f09a016a400da6d022dfd16071b2851283938",
+      "print_axioms": [
+        "'L128.Bound23.Ramp.Data.prices' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+        "'L128.Bound23.Ramp.Data.lengths' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "seconds": 13.79947,
+      "source": "57f4427eaccf2330c26cdde791edee3c38f4953791470119329acceb4fbb06fd",
+      "threads": 1,
+      "utc": "2026-12-12T13:24:31.152733+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Universal.Finite": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "58d14d57984ce92cb9c57223061cb4b3e730fa1e83e78edae5b6236e5f82dbc5",
+      "module": "Universal.Finite",
+      "object": "69657dccaeb124c8ec269e132ecb33e2557b8ef5e8c04ae9a11ceb94b622ff54",
+      "print_axioms": [
+        "'L128.Round.finite_strict' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'L128.Round.finite_target' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'L128.Round.finite_razborov' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "seconds": 7.03096,
+      "source": "dbbd00c01e4a513ab3a186ad4558fd6a8b74828febe915915ba9362f111c777d",
+      "threads": 1,
+      "utc": "2026-12-12T10:45:57.810403+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Universal.Integral": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "4c2a4ae5c37b67e8044109d5bcc4a6e6cb1c6a0a1cbf83b48bdba0c4d39ead64",
+      "module": "Universal.Integral",
+      "object": "0b8ecbe076a4526532abc00f6c36efde1c93b18e8c21418252e0a3b00bd55b40",
+      "print_axioms": [
+        "'L128.Round.extract' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "seconds": 6.02745,
+      "source": "add4d3e886d993111b51dd6c7ee1cdcd28923c25b48ecc2193bd43a6ddfcb8f9",
+      "threads": 1,
+      "utc": "2026-12-12T10:45:50.558272+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    }
+  },
+  "paper_sha256": "cc0cbbcfd74e19c622f4ced71cdcdb0cb2cade9141f7c4c1d15793a6bc8dea1e"
+}

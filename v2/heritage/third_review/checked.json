@@ -1,0 +1,58 @@
+{
+  "sha256": {
+    "occurrence-tables.json": "59cdf006777f61e449fc4815903a396c2f89ac2c3b962d7baa5e5476ec3edbb0",
+    "half-tetrahedra.json": "1db1525514fc618afe48151ec8ac97a7285799a4949739f4449285af7eaf14c9",
+    "second-patterns.json": "29a3c83b994314478752a80ebb540a388aaa672e277b8fa6cac0d442ad309be0"
+  },
+  "alternative_census": {
+    "1": 1,
+    "2": 11,
+    "3": 3,
+    "4": 5,
+    "5": 2,
+    "6": 4,
+    "7": 2,
+    "8": 5,
+    "9": 6,
+    "10": 3,
+    "11": 3,
+    "12": 1
+  },
+  "proper_intersection_tests": 2876,
+  "reductions": {
+    "first_excluded": 24,
+    "second_exclusive": 8,
+    "residual_cases": 4,
+    "hexagonal_cases": 4,
+    "printed_two_zone_map": true
+  },
+  "vertex_counts": {
+    "0": 4,
+    "5": 3,
+    "9": 4,
+    "13": 4,
+    "27": 2,
+    "45": 4,
+    "54": 2
+  },
+  "mask9": {
+    "leaves": 41,
+    "normalized_volume": "1",
+    "polar_checks": 410,
+    "maximum": "23/1152"
+  },
+  "mask13": {
+    "leaves": 73,
+    "normalized_volume": "1",
+    "polar_checks": 730,
+    "maximum": "23/1152"
+  },
+  "linear_models_checked": [
+    0,
+    5,
+    27,
+    45,
+    54
+  ],
+  "bernstein_points": 10
+}

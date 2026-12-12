@@ -1,0 +1,3865 @@
+{
+  "closure": {
+    "Balance.Gram.Positive": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "4b0cda4e3c3f73cb07e778e75e35454c4faa0ff9e292a482e24984f753340a2d",
+      "source": "7dd174ac2be6627c3ed8e4020a1a938a9681956c92330c30825123e9e2bed109"
+    },
+    "Bound23.Lanes": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "6f4c505221b1b972b84b47d56149089e506428bf75d8daa084d77424680bd4cf",
+      "source": "49cfa527229a485d8b56cb812fa519b4133b6e7fdf1436f0c634b25b78132a64"
+    },
+    "Bound23.Minimum": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "f208d20099097ac464fcfbb72525bd38a327376b96413f49108ee06b45379646",
+      "source": "d51441c4d35a3b34cc7aac8d9139a8699e68b68ab908bee50d0d011b442eb477"
+    },
+    "Bound23.Rounding": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "0bcca3cd5d83c91c61a8c6d789fd4e778e9264c01cdd953a8449b0ec75ed9e01",
+      "source": "7573d8b35c50ed5d0ee1f38ae5616fe4d38b815973a5725685aaafdcf7183756"
+    },
+    "Bound23.Sums": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "d79ad66e0c028b8495432ab30e3bd675d83ecc407fe097ce4401316489392429",
+      "source": "9eadbb8f12fdcc6a4f7c41ccd2e59aaeb3aa34fc0b299d03a2ae0c5f16383554"
+    },
+    "Bound23.TermReader": {
+      "axioms": [],
+      "key": "35d42487bb79454596bc43116d9d7c0f7a2a9cfeb2ecc0a0514d796e71d46257",
+      "source": "23831f23d985d196e12873e92b372ed5bed7da80d05ebf482a0590fdf5e04ca9"
+    },
+    "Colours.Atlas": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "403d59e90777a4b49cf69194d17cc13207261647a5ebbadc1321ae3146083d0a",
+      "source": "2a9513a12d487bff8b606fffe37f66ee9bcccbd313d3e9cc6f4f6b21330edfea"
+    },
+    "Colours.Axis": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "bf42b88254c2c9e3491e99c9b3c7c7707e4c969899b0c00f403741e77cdf9aa6",
+      "source": "427b9bef99babf935cbf48e6008639dbc41c91c0233c373d7ebdaf1c909fad66"
+    },
+    "Colours.Bands": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5451b926fb14ed55daaee9d7019abd7c82393ffdc6bde12b76a905b1e4378a4d",
+      "source": "f8a7285562fe590a637744c0b901c170886a40b99fc9b126dddf3c6aa3726932"
+    },
+    "Colours.Benefit": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "0ab2166451cadb2e24d5580465844af48acb93a21d77733efaf5d96f275ffa23",
+      "source": "0ebe0c5d5d062b5be8278003f1dd71534680e91d18e3c1a0c324690782324981"
+    },
+    "Colours.Centre": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5c280a0fae851622e5918e58ab86b9bc5f2cf947f0b93fd893b4cd69f17a0725",
+      "source": "c05fb8db2a949d0b52b9942ade1cecca1a4cff97b0c8d7b5f529556e4a7a3d32"
+    },
+    "Colours.Choices": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "598e1da43778ed690370d0a095a72c026ae40ec9ff1e05ef27c090f54dc607e3",
+      "source": "647d0a2729d41bfbc268b562d9a4b4afc0dfe3d4cb48712642919d544c168426"
+    },
+    "Colours.Class": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "0f63963d194d7f545f562c3533b99100e0a8702a8a58c4244fd1c1611dbc681f",
+      "source": "98e9d1ca8e51665afc276536899747ff34f688638c8b964c36c7f6c4ccc74e86"
+    },
+    "Colours.Coins": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "1afde2384dfa7173125a37e9009d3d6393347c31ec65edfda7833b439dacedb0",
+      "source": "a6fbe22165fcdc6c6d0661f22c758a93f223e4b67aaf0de6de93b40f581ac149"
+    },
+    "Colours.Complete": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "3ebc6b2f891ed8b30d22705eada2ec8d73fdf9892825150600c37f6546447b3f",
+      "source": "eca206209be21f3848a174c3507dead678868eefc50e63dfd2ccacbcbe262111"
+    },
+    "Colours.Dossier": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "b6a728adb2cb39bba83cce01881fc45df2c0498c3e8412e02e05e81e55a119b2",
+      "source": "74506f435a1fa481766c8a6f84859657533dc694a2eea449273b1b5103d6472a"
+    },
+    "Colours.Envelope": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "d838328ff925d448bdc7f142629fd0d1a0e389de4733cc448f9dcd6821c46298",
+      "source": "238606e8e3e4ab645e81da86c4dc8259285f77f2addb58e8349d926cde62dba3"
+    },
+    "Colours.Exchange": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "6585ea51d33c0e51ef21a2a75ccf008a9f6e825a33421755fdebbe30a945d7a8",
+      "source": "96620431ca1e6909f0a00865841bf2b408648c322310e3edb7b51efa52a62a13"
+    },
+    "Colours.Factor": {
+      "axioms": [
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "82377d34268605198d21d06b4cfdfdad25b4d415781689a2a9763fca6c681ddb",
+      "source": "0a631a5443d4ff6b8de9af4363a0abf47c8c95ebac6f9ef7b226a082b311ab2f"
+    },
+    "Colours.Files": {
+      "axioms": [],
+      "key": "4b1ff95585801b2f6875dd4e223e6e70d27cf27ae041a0759018736085b72a3e",
+      "source": "6163a2402bc665251dc22c9dad03ba19ea5184e18d66e4300fd31e060cfb052f"
+    },
+    "Colours.Gram": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "28055536867c721feb8ef010d414e5aa4d5c7a47a6fa4e27c348137cce4cac1c",
+      "source": "bc108cbb73017d2adc63f280031cd5cfd144c0e7b1b39d649e80e1f82803f8ba"
+    },
+    "Colours.Graph": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "ae37550f0115a72f2389724a373c4902610dba75888fce87aa6b3b99409a60b8",
+      "source": "aa8f49321dfb640570bf753dc9ad13d67f8193c96187ae85795e0b1eca3cf888"
+    },
+    "Colours.Group": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "f639884b1ceddd65584c7d6d5e2465fb23922dedc024e7509339a648b10dc84a",
+      "source": "fa99dc0b414b5f1907be784514379db2468b0742ea18f99b684783b8eedced34"
+    },
+    "Colours.Intensity": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "695f8044d3734a5dda484693741437ec31df6267e932f6b0b1d5e5671c7f2738",
+      "source": "2151eec02d433151c18f4ac513b037647825eec2b340487496e729073af26305"
+    },
+    "Colours.Ledger": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "fff7f6891a0cff5440bb431eede2a2e42efce598d1e9d3adb581b79bba528e0f",
+      "source": "49c7e2dfcad9ade914622062d321b3d02f7aa536ae1843bdba727b611d493ced"
+    },
+    "Colours.LoadOrbit": {
+      "axioms": [],
+      "key": "651e18e0d607e68f776e62a8693e71d673c6f08fb5553c4fe4b0de78f5773c19",
+      "source": "a7c28eae1fa1d97964f58f5c540caa4b4bfa0148bbcb9f3aedf130780d5c6a56"
+    },
+    "Colours.Main": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "ad302e76aa509f5f601ef36bc8befde3f92980ce77a52f668f585c9b89d17ad6",
+      "source": "6c969866ce642eceb40c9d09b01ad8e78be36e0b719d5d0869fbba4158b7789a"
+    },
+    "Colours.Marks": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "d74df776747fdfbea65df842d6822b5ec9194b975497f51324169fbb4c35f66b",
+      "source": "683ad7cf3d3426ccc62e640a099b4bcd027d84e007b97ace4e9bbc3acf4059e1"
+    },
+    "Colours.Maximum": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "4c22b6f4145dc42f7ab145dcd5da26bc4c09f16da7587580ea3b25d99ed547d0",
+      "source": "e6be8dc3847842baca9da882782e862115a0c40b70ed981a950a83772dffbcd1"
+    },
+    "Colours.Orders": {
+      "axioms": [
+        "propext"
+      ],
+      "key": "0418f5cbf717ff496c9a75cf40b9ac70b26a939d308f57b92d22d8b991170f58",
+      "source": "9a80e8b6e8dbd6e3b8bd908d96765379a08035d6272bb87d5bf469f8df80cb2f"
+    },
+    "Colours.Paint": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "bbf124bcb5efaf7963a7cdc3816b82ddc4f18a796d834699a14cd2b597597391",
+      "source": "72418ddb024571b2f0b23c368e519cdb9d815a3b570cd6714a477b729cf81404"
+    },
+    "Colours.Part000": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "7aca7f79d2ad326d0493fd76356e316a5525d53a52a17b6316ff3b903651ab28",
+      "source": "f3b40be9995089577a487191c0b741f15658117a8eb1991029fd76331d1dd572"
+    },
+    "Colours.Part006": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "130a6272e06fadc3477f70725dcbf36202b298ba24682b0769fd96599d1c45ec",
+      "source": "ff7b15050e94d6af8f3472df0c4d7edae228046abf473a52242a76837beb24fb"
+    },
+    "Colours.Part012": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "108f7e43e0645d84f5d7ebc87c5ce2c6daf63cb22d7a7ea6968ad37edcd60392",
+      "source": "b80dadbb2a6f5ec301db4b179a33db849adea29c01c4396e4fe8c44ae8a60e37"
+    },
+    "Colours.Part018": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "56d24b3a6b2cec87e2bc4954b79a6fa7b7dc6f843c42c65d141958bcad697356",
+      "source": "43fea4fe743ad10dd2e90497305513caca5dd7dbd8d15286aa4623877e5ff901"
+    },
+    "Colours.Part024": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "0d41f76e8d589bc88c80e9803552c383691cd299ca186ac6210ec8814dd5bcb3",
+      "source": "a628e234bbdc1d3851f044b34c46a22739394e35cbf5b1ae1cb0a75cc1345dea"
+    },
+    "Colours.Part030": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "33ae21c49a64ac6367d4376d138a691cc2700f9aadaad1b610b5c1999bb3061b",
+      "source": "1528cfdc7dd7969a6838cc6219171cf4080d95a37d395be6cbacbb445afb9c9c"
+    },
+    "Colours.Part036": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "7f64353870cef276a0729d1334337da000c60b5e52b9330472223cdeb532e796",
+      "source": "8d1b336301589ce61a636c932bc4c0e4e2807f781379288a005a12e7b72e4c6e"
+    },
+    "Colours.Part042": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "466f3eb76f169975ad38b84be96da13c08d9e70774381d5ff5d3cc2e65670c88",
+      "source": "40a5942fff5ee6342632f98c02de649d7ddc12a340357b8afe0dacd3819739ed"
+    },
+    "Colours.Part048": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "f4888bbd52e6f92ffd58eba729b0521af67e1fc25962c7a9669433d73526ec54",
+      "source": "924105f9ece217d1702dd69d01a515b21ce2aa3e871dbd7fe930a71bfefff716"
+    },
+    "Colours.Part054": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "fd420f768d1d4872d10acc2b6ec7ad4ae206e8f4f74197f96397ebfd30d3ad3a",
+      "source": "f4f1d26e17a5ce1370ebbdac5baf65df214ec84d70fa5ef3918bdfa9eca2b81c"
+    },
+    "Colours.Part060": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "9f5c2fc94c05323bae98ed1ca807ab66ec3fef545c03fcda32ccabf93c2232a3",
+      "source": "b64fb20e4cde2d95e3025fbc874185513aa6b2d190f23d5a925eda2de210ec2b"
+    },
+    "Colours.Part066": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "2945b76a134defd638792b786bced19d6df5997f484f51a8418db8eb9aea70ea",
+      "source": "dfe34830081c67541df4ef3d721d823ef55a940c83de624c29ddfdf0884459e2"
+    },
+    "Colours.Part072": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "08c43becc806b8d5ed3caa3b59871dfbe081bd93d310a35878617921ee1076a7",
+      "source": "65d81816675ad45765489868102ebad474285644d82570ac1a34293b302ac241"
+    },
+    "Colours.Part078": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "c497ddfdb0da49dbeb635a001822f9a576375e1b1adcbde6cef14f5519bee163",
+      "source": "35d632620af0c5bed44b07d45cfd252029bd9dd7d2841c39b7e389d361876954"
+    },
+    "Colours.Part084": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5e511b1316a6ac5710ef15d3058b2937ffbdee8787dc8d5654cb9c133cdf3964",
+      "source": "a3860cbcf7ae81a2b70957c39f5f69b44e2106b28590fc9b5d418a50fdd2739d"
+    },
+    "Colours.Part090": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "71d5b0c61c1b8912f02ffc06339a3e764693280a0cca4641c484a005cac1ea15",
+      "source": "1657131a2e9946efc54719bbff352ca3066319d822a0bc2a7c1d99ae32138e9d"
+    },
+    "Colours.Part096": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "77082f0fb878ddc8d7c7a53bd10b9832d857a40cc3740995c7876138db33b4bf",
+      "source": "e6eade5b706814cdebd7068d1ac4905489d75542da61aeccb467b400af4b973c"
+    },
+    "Colours.Part102": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "416d602d6f010a196103e45ee14a3dd41ae38836832492139e8dd406757811d7",
+      "source": "a142242fb111e724e3365f3eb70a81cfa3eb9172eb825823a689b278cf074713"
+    },
+    "Colours.Part108": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "0886730b4a21a0365a1cf78322621a09be447f8cc6b44b55578fae9df8455932",
+      "source": "d11a5d7e35f47110daf6d6f54dcaf7c8d8fdab7d383b2f9810b6b35e704aa460"
+    },
+    "Colours.Part114": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "9080dc4d4f76b1b1c3d1c7e68d89ec19829b63c82313ff18e0d81202f37a026f",
+      "source": "29f3ec37ea7e42ceef598fbcac9623ca59ab8f8e0451b2415f32c69231d83111"
+    },
+    "Colours.Part120": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "adac7bf1e0aa5c5723e413817590f43d8ba17c3c2708aa1182bef7aee92981cd",
+      "source": "f628ad5a083ff514b1ad4a8b31c30717fb4fef8497a0ff02a033b4d8997321c6"
+    },
+    "Colours.Part126": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "33a8788a4e7a320f0b787edbd4c436d4f97a521db2f88e708aec78a7a4f6a684",
+      "source": "6adc7f74036f293b4664c4ec5783a85a7a21b49d83e5d224a6b7e7db9e6db6e8"
+    },
+    "Colours.Part132": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "6ae6308bcb99031919159ddc09ec6299093454c8687856977d6a1e7053bbc1a1",
+      "source": "46ebd70793336b711c9ac88f92282ce28d47be6afe4c07587eb91b7d58fa13a4"
+    },
+    "Colours.Part138": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "e56eeb862d9a9714ca1e78b9b38b74c8105a40843c9919989521be915f12b639",
+      "source": "9be917a302c1da1b2396e190eb1f38ec126b4ca8b68b335003e3c3dfd3781299"
+    },
+    "Colours.Part144": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "0ab3cd0a877d716b265f1c0ab2fa634ec6fac9ae13c4946c4b5e44a9e077e1f0",
+      "source": "d8c2656d1a6cc4f46f143a0664b67b67a434f6b80b679d4ac4bf9d68d9d16a05"
+    },
+    "Colours.Part150": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "0aa114a025e84b1a83e38d9746d50c51eb1c770b1432a871d8676bbf8187a37a",
+      "source": "bf0299d1b8df17a96bac391e37d2834b4bcdb78bb56c3301edd4b9efef6492fa"
+    },
+    "Colours.Part156": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "88e876c4871bbacb510cc3623896310ffe94e573712c6f63e05aebccdb1824d8",
+      "source": "9ce1479bb6b2f8822224f1447912451bd2b5de07baab8c6c920167febb20b876"
+    },
+    "Colours.Part162": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "ce70e17759f276314b118ddb9f0d461427e475bc9e9141300af6881d3ff6939a",
+      "source": "71e7f1721f4e559d246c779206d57a7cc2b8a19e5874f2d43c0e0d847e598227"
+    },
+    "Colours.Part168": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "8a326ddcb3912e80b7d950fbf98a7cc3975e110acccf6391af1bc21cb68a5fa2",
+      "source": "d40934ddee58bc653b81566a1b28aae6c535e489f447755b555795857b6017fd"
+    },
+    "Colours.Part174": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "246516fe2d861f04b57dea150d76f642ece519ff9d7c7b2c3f7111e744663b08",
+      "source": "3f7390f98fe716555ba3d23a35953aa5b7b2cc41e661b1a1c9577783f9743f76"
+    },
+    "Colours.Part180": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "52caa1e8d04884c50d16822e92325a67e67cdaffb7a1d753b79742670e3cd883",
+      "source": "759bb9c47f542aac5a9704b5001c68a3b8a6d0fb6a4f06d77d15f29cd2190a08"
+    },
+    "Colours.Part186": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "529cb9a43ec249d2c95e08a08037ffac708801cb0386728c880aefb358e18909",
+      "source": "8b7f23eb709038c293c1e802d1451244e9a3400e6f9ac5cd3d02211ba77023d2"
+    },
+    "Colours.Part192": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "0bc770748e1483c1ddc64c55a2e490e520733610cb2e91d153698a4f7c8083b8",
+      "source": "cc65c40dcf1aa60e04fbd7082abd9ae8011646108488a25352c57314b54069f9"
+    },
+    "Colours.Part198": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "684b82ff792bf88ee0b6709843c7b8a09f3f5cb5ac40d8d842d936952514345c",
+      "source": "47dc6153dc2a9d2f8256d9842803ab5e2e7b44bcc18c37f36dd4ac0d50d44313"
+    },
+    "Colours.Part204": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "fc118a0cb28008f906da92ce55c5deaf6015878b8b964f8c922b28b3a13e4162",
+      "source": "ad39c91b0bfa3de67f76f204630ea7d8fc169acbd9856c59102d2d0d2af386eb"
+    },
+    "Colours.Part210": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "43c6386cf0335b4d0b0c03c46ef9701ca5d4a1dde3297884c1feb230f640f409",
+      "source": "926345e04c6f06aed0bac0207ae047a64b3ed6e881cdb697e7e3b8d80ff180b7"
+    },
+    "Colours.Part216": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "2b227e94507ca6931ea97154b4e46ed0298121b68240d056e934834ac5e69334",
+      "source": "e02ccf82283ce9e4f3085f85c1e12c31a98e5a6659a15836f20a660a2c8997cc"
+    },
+    "Colours.Part222": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "c57cdb733fc6f0a16a7e6b84bb960803bc80558ea499f7eb2e98fd6756b0024c",
+      "source": "611175aef91083d8ed0ae865b7cedfd8e576cb0d22569a8bf5cc26297f9720fb"
+    },
+    "Colours.Part228": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "0218f0e21eb2b833ae115a0d290b4dd490588519425aff2820a90030598cdd43",
+      "source": "3d13b4019bd96cf9069a11a78e233605714dfb3b1573724fbc7cb2872066402f"
+    },
+    "Colours.Part234": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "3f9cfc5acbed854cec41c36971849a767a8a22201bde75bc2136d71fd25f2bc0",
+      "source": "d4766c96d0db855dd0fd2def8fa4c1abea1ff9e8c7566aac099ea691a60c55c5"
+    },
+    "Colours.Part240": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "f12ef01b73d2b675bccc420a621e6b69e1611e8f4142f31d13abb082bc463579",
+      "source": "47d82aa52da81c7d32e855d8884d5f814aea098176e5c4b1fdf124555da72b27"
+    },
+    "Colours.Part246": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "81b165e26233af35b4ea6402c2afebb023553d6d53dd77bb78358a4ddfa1cb6c",
+      "source": "52eb4f1701d5ba20b99a870d7c1b181aaba59b7a1f8249ec4168d3968e92c229"
+    },
+    "Colours.Part252": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "a176891dde07cee0edbe92e9859e16dc39386f424abd06da0f6e06c98e515b08",
+      "source": "d3d427c88480ac4198afc2620cb60a43ad5400acaf7fa11a7af28fb8e4ed5584"
+    },
+    "Colours.Part258": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "72bc706d5981d584f75a878208905360eb940edc404a76b66158eebf45884c7f",
+      "source": "51685cf33bf480f9893b29cba691af6609ca5e6b5b62b077c8c5d95eab89b934"
+    },
+    "Colours.Part264": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "bed6dfd6c6dd0c9e264d84ee3947b68ad64f683181c67b8ede58224bd34a11c1",
+      "source": "df711a65462f25ecae892745d58fd9886f05067d65389e1ddd233cd9bc13a5e4"
+    },
+    "Colours.Part270": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "3d8ab937ca35688f22a860722ab1ca15abd69c0a86bcc713b0b1b8dfc18b5250",
+      "source": "84cf672edadb4f031e6685fe44ef4b7f5e1bbc961ce5b854d5f3c581970c3650"
+    },
+    "Colours.Part276": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "db7e26f9426aaa057b9d806e1b3e19e88ffef55faa6c038e66a650202fa647ce",
+      "source": "2d9e3113cb05c6685eed3dbc6e30a4dfe4a0d6dc6d0018b19fd11de911778cd5"
+    },
+    "Colours.Part282": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "019cfe8de6fb1dae898e51fc4748fe44506cc81eca02a21a04ebee9122109dc9",
+      "source": "2a293482fbf076886f95d169ec0e0e3bfb706967891ac210fed2e31568baf597"
+    },
+    "Colours.Part288": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "b651a894cb81da318c0bff7c504887f7e74dd705b88dc1d90ad00fba4baedcbf",
+      "source": "3c314e7030d9a7b44ab64642e0af57638b3a84b628112414eaed900aabde0bd8"
+    },
+    "Colours.Part294": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5c330151eca4b2f855fc0938938da8b0418b67664002771ff1d03202fb432bc0",
+      "source": "36bcaf2a94dbdd07dc0f74b116b4e19c2791d19be5f116cceddcccc43724a4f9"
+    },
+    "Colours.Part300": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "2140e8ffcdf3945e43aa45c472a38e417b4919c70b8e20eb3c6ac601f2af9fd4",
+      "source": "b79843a6bf36e6e18d7cbf1f2eb9590567c77da60b8eeb244d38c21784c43ef4"
+    },
+    "Colours.Part306": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5513d5c828244bd82153a522d087a85f011365c2d059220878eb86d69de55b6f",
+      "source": "99574488ff3896bf1fcbbe8cf88c81ed664155ee07debbde59f56e19f4dc2cdf"
+    },
+    "Colours.Physical": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "e95e9de0d02db09f788cbba2d0de024c001f6f1a60eeb5a12b8ef6f8697d163b",
+      "source": "f42e32a6e6f797addca645f2077c9f76b33c242fb01fc423589de54130539fb3"
+    },
+    "Colours.Pivot": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "3ff8775489ebeb4e35d291999566650e0721999b3230ced1a86491a2731fa471",
+      "source": "210f8e49449931a2c59e688c16ba4fa7d798e05d77f735a52d08821defab62dd"
+    },
+    "Colours.Prefix": {
+      "axioms": [
+        "propext"
+      ],
+      "key": "b522bd1abc7abfaa75a379abebe7d4ece8b57c215de7ba459fd72f0049ee5545",
+      "source": "819a6c4230f67b06b721044b6916bebbf08fea3c8f6193c687150682f74d1df6"
+    },
+    "Colours.Price": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "2f1fde7218014c12779e710ac5733f77efb1b381f20bdd8bda97e4234bcc0e7b",
+      "source": "5cd200dca486a8e9c596506a9629f94ea99ea07c2a4544b5c14b8d964c7118c6"
+    },
+    "Colours.Quantile": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "04374f33acc22408758af34f45c5a7ff14c2f13f3520b81ba68fe682072f5173",
+      "source": "1013b9d80711dece8045d8ab158f0fee0569306910d60c45ef4b618cd31d1699"
+    },
+    "Colours.Quota": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "8f77dfeaafac268659223c5c80bc05032dd5197beee514976f45194352e0e22b",
+      "source": "ee25f6e5174d3968d52775f893a2e5a06705ba054a1f402a39feaad348f9ae91"
+    },
+    "Colours.Reader": {
+      "axioms": [],
+      "key": "c23703406c49665077f9595d8740efcbe431f13b4331173480c51a0c0a6ed065",
+      "source": "5cd27c6e11657db95698c9576bb7b653db63556344e3e78ed6850b12b90ce297"
+    },
+    "Colours.Reduce": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "ad3ee26f35001633b09a40773c852a791fe53fdfeb69d38fc4e9e128c86bcfd4",
+      "source": "4316656b66862417df2e0cda026a1708a77faef455ff7e85d9675530020be629"
+    },
+    "Colours.Reorder": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699",
+      "source": "3ff19136838680294aafb9dc223c798a58af1c476f378d241afb5a2fc1532638"
+    },
+    "Colours.Sample": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "f0f9a4fd1d5045696b29aab9c76b913090ccdc6abe07283949e9b6da19f1e373",
+      "source": "bb2312a7fa11a9cab59705e22499fc8f2745635ec902bfd9b94e8d5443d69ad7"
+    },
+    "Colours.Scalars": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "f451c30ea553ab9f73413b37c7b83810457befdf24a657315343416da54a70fd",
+      "source": "243a7b104cc98698710a56c9f37e8d905e67755d48de32373a7a02bec7a4a923"
+    },
+    "Colours.Selector": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "710c8fbe567b592851d4d65d1c61fe1819d8dbf5f2d8a6ad276c229811d6f4f1",
+      "source": "4947751ecbb0143ad2d04e6ec1bcb4199dc231e489a5292d80d50317fb2dd948"
+    },
+    "Colours.Separation": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "9ffd311fb0b08eb33e5f0268853aace2919d5fe279734ef8d18b1af9f0ca75ab",
+      "source": "4f4e5d1c048ea8817dbefe73d9f4ea014a8e9cb83226a9b739b20fe8b2658481"
+    },
+    "Colours.Spread": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "f8e7cdcfd5fcd94258ef976bea3c463e65aa7d9f53c7717503fa421d16e13a92",
+      "source": "45bd8a300c7747510eeb79abd44e2b1b1116d1a8dc5bd8696a0d9f8ced16ddd1"
+    },
+    "Colours.Squares": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "35f04b6ccbc6180c945147f91ef613378aea3dc14bff3ae57244ea364250e7cc",
+      "source": "c33a78e3a8319e5126726a1b906c53fc7d36cad6a215f5cbfd8004687faeb7f6"
+    },
+    "Colours.Swaps": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "9e3a115dea15e9204e69452ab7647fa93313d1d3048f856b0f961fb384ed988b",
+      "source": "efdf2023694b0db75d408707b0fc30aa14225eacbef8485a18f5388bb5e07283"
+    },
+    "Colours.Symmetry": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "e2bd769c5a8bb823d681ca9f751aed584ed14572c811e1bbd7780e96780bc481",
+      "source": "b6c43eecbcd0d7a4af3b66b3cf37a8e493145500f91b4cb554d22dfbd99db86e"
+    },
+    "Colours.Threshold": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "ca24f8130a06ff876c44255fcf35f7061b5d5d4eeb785b8eca1cc9e7b5174048",
+      "source": "0c94c8bd9ccef391a1061382dfa89fcd756c26109ca0b707307dbe2d4e98433c"
+    },
+    "Colours.Windows": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "8f630413594c215f27d0009cd0ddc79046a710b5cb7d7f7517de6d5efd4b6d18",
+      "source": "79666cd380d33dcb0f8f845b2def6b07f14f2a27a1a500a84fb067e8d201daad"
+    },
+    "Colours.WingMeans": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "d984184f699a587430b1ed694f15714535b209595e67619579f5e51709b01bfb",
+      "source": "1c45e4f8ec652b24e60ad77aa0205dc3c8dc62639e67a549d61ded03bafcb883"
+    },
+    "Colours.Wings": {
+      "axioms": [],
+      "key": "79d3ad603d85a1f61339a46c62928b95d90a34c0bab744ee1548e65a314f06dc",
+      "source": "7c2ae5f4b2e03050873b63063774c6a8d200bda81513f6066ec6be72403d8898"
+    },
+    "Erdos128.BCLTransfer": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "f63996775fe53cbaff8dfcdd8398dc11bcf15c886492706fb5ae330015e3c7b8",
+      "source": "125fa59ae06c6a9ab1b5ed8d3d8cbf2127c122311a60caa8fea0a57b7253b0c9"
+    },
+    "Erdos128.BCLWeightedTransfer": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "71825c8b50ec85f790bf7543fe2c18dd6f1fe426463f8c32409c0b78a5a4be83",
+      "source": "a231259e1747b61f7d8d876fe71e0048a8b4616a954ec4f870122e47018afcff"
+    },
+    "Erdos128.BoundaryGuard": {
+      "axioms": [],
+      "key": "bdf4f9b27da53de69d3f6f0dd5fa9d564ae8584a5e9ff477699d1687c3ba2305",
+      "source": "bcd309a8b32595d9b5511b4c502da42ed41bd8003ad582ac67d3f5f478bc2108"
+    },
+    "Erdos128.CutHalves": {
+      "axioms": [],
+      "key": "7cf12f5ae024cdcdb98e5914089497b5b57993d9cfc413350577759f6db99a21",
+      "source": "5a2d0e352f66fbd605a536d92ca0e54ab68ff1ec4603ed57fe73b12f159f207a"
+    },
+    "Erdos128.Definitions": {
+      "axioms": [],
+      "key": "45e0dff1f12fe6d66b1c6eb77bb99b01890f36d8b39e9a459ddceb40ccf27fc8",
+      "source": "43f3750bd8390431d178d9c014b40d1da347ae529c0a91899d821017dec554dc"
+    },
+    "Erdos128.DeletedCutCompletion": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "c542cf1f7fa6d0fd628be73121c84773d7993194b71e90fe5cffe939f043cb65",
+      "source": "4901ab9c4ceaf150317dbf1ed3330cd89a64698f4860b821f2813ece4d8dd288"
+    },
+    "Erdos128.GramFactor": {
+      "axioms": [],
+      "key": "03e16cea3a96e07dc9c0db1d70d0cc3f4b6744edc54f9c72c0f24990d7d6ae6b",
+      "source": "58a62122e2f5895a9aba55512e8c87ce7be31aecfcf8256d72e9da6fc10f5ccd"
+    },
+    "Erdos128.GraphMoment": {
+      "axioms": [],
+      "key": "e026c3183315a16bd49ddc949e069ca89a1bbf03df993a3e61fc3337675c65d0",
+      "source": "84df76e493a4f23e47b4b6160e984519606721817aaa34c1d158c112d2b71ca7"
+    },
+    "Erdos128.IndependentCompletion": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "28c708e6ab5685307d7fdd7338b192126e809a12a2d9fe68ee68e853096f23fa",
+      "source": "d7102f9a4e2186aec7633d37760d16fcaa4a8aa333aa89cd7a15a46aaa07963f"
+    },
+    "Erdos128.MixedMoment": {
+      "axioms": [],
+      "key": "7a60e94ac699acbdef4aa2b1c3c5a23f2ffbe8a7875ff31c4432f6edecbe58b8",
+      "source": "ddc8f1ad36c8a5595e1004ee9780ab9dc21b93ce51302f36cc4eaaa6098ff9cd"
+    },
+    "Erdos128.NormalizedMoment": {
+      "axioms": [],
+      "key": "f2f15bedcfcf60a17558bd6286041e334d8d7f4c0b01c23680ee66566db0a632",
+      "source": "5a467eb3df84df7541b6e747b9a0e6c21c006f13541a7d4a7054a3e1c3174cfc"
+    },
+    "Erdos128.OriginalDomain": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "a934151966c89b2214ecb3b319d6d71df995bdf9abccd7dffbea72e45a91e279",
+      "source": "9c6fe5415020afed9cd2b6a8d1c8c1806be602ef0de9e4f95cb616827a434481"
+    },
+    "Erdos128.OriginalMoment": {
+      "axioms": [],
+      "key": "2ae3f9d77998b32ded4433901f6e43a38d4ceed9ca4e9ee21795b016197d055f",
+      "source": "088e1436d807410f81d7ba64eb0f7550c5ab8ed638d32e498a86b7ca9e6e2542"
+    },
+    "Erdos128.OuterReduction": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "6be0cded38688e66e0dd5fe96643a189e8a4f5ede70bf81e8cc0627fca4e6e4a",
+      "source": "86519e8a02a28bd2e533c1bfd1fdbabfce185963737a1d1dc7caa1606cac46a4"
+    },
+    "Erdos128.PhysicalDuality": {
+      "axioms": [],
+      "key": "476e67b2a2715f3c73be7aca6bd65e0d42d4ca6a4e34e4c82b65d9c802a91451",
+      "source": "53e9886ca93712d57a1b02744f9380599d812cbc8871122eb253955f695d569f"
+    },
+    "Erdos128.PureProfiles": {
+      "axioms": [],
+      "key": "ea1299587635bf8ee32140f4075dbed454231759da2b040697bd295a59ca7479",
+      "source": "0aa48d33a5d6bf221e1d3d5ca3db3ee734e4cfc7ba622fec65994b0f2f9d7285"
+    },
+    "Erdos128.UniformPurity": {
+      "axioms": [],
+      "key": "c56350cf230098dd830cdf4c231de6e4ca1e62df1360baec58850e4ca0de48db",
+      "source": "3fa894ff2bfeb61b881a061c3cae86af201bc769804f83325e8005004eecafab"
+    },
+    "Erdos128.WeightedMantel": {
+      "axioms": [],
+      "key": "08d402228399ba0ad9c40eb855325e98df007a56af0ee2f38dc4bd8cbb00bcb9",
+      "source": "3e2193c6a655c161abe88a0d4a301803a845978900ea12c8560a27e8866be0a3"
+    },
+    "Even.Binary": {
+      "axioms": [],
+      "key": "9bd14a20cd607beb8d014da868705e420ee867d19a840ed0dfe7d9832727137c",
+      "source": "d900dafe75c2552a4ebc3e7d81d112b7c5da0b3fcf665f00ea3c8a176eb984fd"
+    },
+    "Even.Deck": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "a0d68ed3ce29f5caf11d82d17a6e0126dd6bd1477f97d46d4609205e500de240",
+      "source": "5c17784e30de0f79be5c31e10920bf50a7eee5cf32fb1a933efa449467557a28"
+    },
+    "Even.Sample": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "f207802170f8867dc4df3b3e3698c3b95c85fa283256fdce6d87764be7ec4164",
+      "source": "21644dd00a5b81f2eaaa2e7a0b3dfd63628bb3037df5fb8688e89e75bf36ab57"
+    },
+    "Even.Tables": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "df0141001d1d31c8abe2dcf1bffb187e463670ced29dbeb075e04b624297ea65",
+      "source": "6cf0adea17222d401a66806264faeabbe6ae8a937b0e81323abf08cd31ab8ed6"
+    },
+    "Even.Word": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "50fe341503841bfbab71abc8f2ae45a8945e6c468147d96aa9c146c5dc09e991",
+      "source": "dc405e2d522fdfa91a2db9ff09b5eeacd80beac671589543033e2e97b7406eaf"
+    },
+    "HostData.Plain0": {
+      "axioms": [],
+      "key": "b04d6f70e12e56fd4375f3707523a9611921298a75b7f8f6301878d005a91fbd",
+      "source": "6d2294a871b24d289d277f2ed7dd1a9bdd5739f150cfd7ae1b5aa30daa1cb7c4"
+    },
+    "HostData.Plain1": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "c2f55e5fc870782b1cb5586cbfd27b3d1bed23bde18f09f475090af08337437f",
+      "source": "eab5fffaa26f56bc77e77814313b95c8ac9b13d31c820e5808c8b59d9cc886b2"
+    },
+    "HostData.Plain2": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "65e6f2cb7e3a54471d512d6b74aa732d4da46154be59f74ecde08fc7a3731da9",
+      "source": "6e30030c03a884337c23710fb9aeabed5c14cd424040a2740b60ff714d1eb9eb"
+    },
+    "HostData.Plain3": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "0c36f55cb8d8e619f66a7e18dd1c23b73596ac428f52601e2406d5d042190651",
+      "source": "1c87736d518cad6b9bfa0a169a570e61f0cbf6ef1cb7ae8144fcf2e305d3942f"
+    },
+    "HostData.Plain4": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "39502d0fe00327ee376a91dac838f7c011618312eef11349194622f718d4a1d8",
+      "source": "56352bc0f282c72ade05d763a0dc02472668a3e237b1c360e551508c3ff2a655"
+    },
+    "HostData.Plain5": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "681280a2a67682da69244c8f4fe4c42108ef7eb3b04be26a39b2e2ef3d9f0769",
+      "source": "10c8328dd9ff15a4ea32cc47a67adce574d2d7081fac192debe72e2cfcae2fd8"
+    },
+    "HostData.Plain6": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "7ac56075b55f94e447d7b79ca4baccda294a4f631157ff028b5dd5e3ad6ed0ae",
+      "source": "7ee05eec5a3518999756c27c6263879b3138f75e603c047f6b00d29c10ba5c22"
+    },
+    "OMA.Sparse": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "9ea06463658d652d19f0ecdd5090ce4f1cbaf6917d1d3629d833cb408078ec56",
+      "source": "309ec9cf174e701450fb10a47a6fa3fe0e03dcf23f66bda6264cfdda169506dd"
+    },
+    "Region.Cut": {
+      "axioms": [],
+      "key": "0fd406597e2fce2c286224e18bc71a3cd9e0de4864c2d9fd2d0806dff91a2750",
+      "source": "07f3b6b3c1ac9e94dc137c2b371abf2f6b4b94a90a9da13f90570228fcf26830"
+    },
+    "Region.Cycles": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "bc4266b8dff830b91f56b0fea3f6eca0b3eaed6861e7136291fcd1e9ad108838",
+      "source": "60656f72c411d0a82f5cadd2767d658f25ed47b0c0fd733032a810f499c74f86"
+    },
+    "Region.Pair440": {
+      "axioms": [],
+      "key": "7966ef98174ef42bcea418e747f1b301bef58bb72e63de2dbbf7116330eecde8",
+      "source": "8173772c12d459d44ac2341710a2d3011ba905cd5b38c9b501d1e287df5f618f"
+    },
+    "Region.R609Cert": {
+      "axioms": [],
+      "key": "fc76bf16f3ef0a2dafaa0b3e256167d56467bf27fe136b9bd4ad5477c1b8134e",
+      "source": "1f3e41154a5273180861ab04af9dc62a9f1ed97ea323f0cd382d84f26c903a1f"
+    },
+    "Region.R609Scalar": {
+      "axioms": [],
+      "key": "387ab466cf1102263d12456d8452efa21f8df45eed58224032c44fe29ed47466",
+      "source": "5d67841cea1feec4b7a9c24a6d789d47488e75ff989879ddea100dabc50cb168"
+    },
+    "Region.RazDensity": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "eb966287cda7b7d163c2a809a6f803c6101b48c85f55c56af125e69835c2a503",
+      "source": "b38682311d88df4de270371e3c386c1cd10ff8f2d98cd98a6f85dc190296bce9"
+    },
+    "Region.RazHalves": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "302d1253e4b982f690c7b55616f15aa89f6ecef59e5bc083a1a2b2e50f3bedc0",
+      "source": "c0da2329fbfd2a547b70de7aab8dc37a059f8bd69d3cc5b1b7aeb7e907599294"
+    },
+    "Region.RazPolynomial": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "c636f5cbcc3ab791cb4fd10f3e9866a05155c379e7b33755447688e8b417f27f",
+      "source": "00224abeca969a2d571109ea2e5453b55ca9ee90a232c8f5a4fb810568f0e520"
+    },
+    "Region.RazScalar": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "70d0d2aebff5fa896266a368570830d821b6c4f8d44a5096f75f83197d91ffed",
+      "source": "570ee4a12f49dcff6b62e9046ea465495001f1da4f6a4320424b4876bf024bf9"
+    },
+    "Region.Surplus": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "80c3ac4850c31e7c3cc7367144c31dd13b6ab4a6dfc9d62f3a9f45431b8d292c",
+      "source": "c3ec2ce6d8bb1eab3e465f31eceb8d4bd5e087927f027f518fd0e80374ca47bd"
+    },
+    "Selection.Columns": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "3060e40fd34d13acacd82451e472a605ced86565de86e4e0a0f0ab104c1c35ba",
+      "source": "9a36f58ce5a3cfc0b7eb70017cb768707ef1718b12204df1c23182c50f0ff824"
+    },
+    "Selection.Input": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "47488c8cfcc875496d23c9abcad551d58b9012fc75bf34511a2029ab573dd9fb",
+      "source": "0b5eaa65c34e19a619fd552d6b94becec92a7f6c46cf45ebb570b80df595d83d"
+    },
+    "Selection.Transfer": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "970b9bafb8d7b71f2754c994da9e1b833742e66c77c95f5a4aa5f71fc2857fdb",
+      "source": "5a9c955149841bc56b4181eaaebae4964591016ea1579946ddbd1de549a6fce3"
+    },
+    "Universal.Centered": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "a597898de7a28441c57639b57d4677529ed6fb114712e548008768ffc7325e67",
+      "source": "4235c98ddfd8d033c2fedbeab87335c1567cb52c944e136329732f8d5465358a"
+    },
+    "Universal.Deletion": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "ff247e0686a297c38fb517e470f69d3d9a208632e4fc257bc6c437186b27b836",
+      "source": "651473730535b4e3dde52ff68e0db9a556abb2692bfae0e50ff2b30c0343afea"
+    },
+    "Universal.Density": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "b3c34968557390d88e418f22f8aa5f0e4dd4f0e5b905dcfa3646e9473e5b9291",
+      "source": "5f248d0966b0cae88303b6d1bec5ac1207d4b38133a4b2018d69ba0e9c7dfac8"
+    },
+    "Universal.Finite": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "58d14d57984ce92cb9c57223061cb4b3e730fa1e83e78edae5b6236e5f82dbc5",
+      "source": "dbbd00c01e4a513ab3a186ad4558fd6a8b74828febe915915ba9362f111c777d"
+    },
+    "Universal.Integral": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "4c2a4ae5c37b67e8044109d5bcc4a6e6cb1c6a0a1cbf83b48bdba0c4d39ead64",
+      "source": "add4d3e886d993111b51dd6c7ee1cdcd28923c25b48ecc2193bd43a6ddfcb8f9"
+    },
+    "Universal.Moments": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "63f1faa43b6af6b6050099c4126cadf4dc92d2ab640004ff9be1c2079240adbd",
+      "source": "1fd700f2f3b4989347f3bc6a54799150ce44b536947ba1daec9cca2822725ce2"
+    },
+    "Universal.Round": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5e4bbc49202c0e21d9b9e5b5493970e4362e8956b241efbfe08186b8df607260",
+      "source": "4ee53cdb4399f34c7dd512c07a661ac953c56b22ea672d6b5d2b111ad322b9fa"
+    },
+    "Universal.Sampling": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5f6833769ddcd50d5d1f7b859ba55c45cd78c4c8bee87673c9300d907bc225c3",
+      "source": "cd077ac53183d5dfd6d24744923b6f8d04e5be0eba0eb7369a2ba1af2a369a7c"
+    },
+    "Verify.Bernstein": {
+      "axioms": [],
+      "key": "faf10c6eeb0d586b31cdb42399768cc65861248b2b44f7185baa72fb55c0b50e",
+      "source": "9bee174ee64760dbe9afea0b95f083b38551a8d4eeed3620b422b4aecf8358ed"
+    },
+    "Verify.Ceiling": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "9967c651400e5cda11696c2d9ca154cd21a15bd06e895e265c81083d17909f38",
+      "source": "5a356d0eda34c26b64c2b263e8db298bced398d9bcc2b11f9489e05def321bfe"
+    },
+    "Verify.Chart": {
+      "axioms": [],
+      "key": "b508f0a043a9da0fcb7251e498b1ae41a49e13290e20f6e923448ea8ac9f530e",
+      "source": "c27c5ad387e7d0d047d584ea52223236b0e0555d482a12214e1155b4a31a3541"
+    },
+    "Verify.Cover": {
+      "axioms": [],
+      "key": "29cfa8729146e278a8e5c21f2fee3b02a6d58d28555bdea9c4b6f37d127df5fb",
+      "source": "c4beab3fd36fb7aa1d0c2e1af26d2b09a39679c9caba17ce2d6edaa2d29b826c"
+    },
+    "Verify.Exchange": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "3c7b542e6c52d750e8490056f13f17d2af9be04e9f594ad709e5f510dff56f74",
+      "source": "e3c09eaafdeeb9d7b54328069c4a27926f025a986f1bf8ff2ecf3a90bf1f84e1"
+    },
+    "Verify.Extension": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "95a34fbdbe87683ff700fd32c4ca924d588825e9e23fd175b28c41bbd33cfa7c",
+      "source": "b0c95dae89197094db4b2b0b45fd64e1dab917f54d3e687d748b254b0ffeb15b"
+    },
+    "Verify.Fiber": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "cda9eeeba35e2834b82ff04064f5d31ec0c3457af4504af42d609e294b4f96f9",
+      "source": "bd820218196abc61dc3d657d7adb4e62342c6e0956e3d433a69268bbcc4c1533"
+    },
+    "Verify.Flags": {
+      "axioms": [],
+      "key": "a4f22097802e8ed8294c886026d691e5d4f3ccb73183f0beb0a14051f4518cfb",
+      "source": "1545350b6c2a45687aa5dbb55ab78ed8db3407b61ed88f3b6c3c3872ed814cd9"
+    },
+    "Verify.Host": {
+      "axioms": [],
+      "key": "90e85f6e2096b417513f7a6722b4f879cc0449f93313755f860c0c351171b8a1",
+      "source": "6aa4f4ad343574de6bffbe551ed1db69d4070990e5f6bf484aa48ca1911c175a"
+    },
+    "Verify.Permutations": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "978ac9a7f6f33264d54f01e51d2277c39b1773aa1ad5d9e35bfd8395e7e41110",
+      "source": "0b990053a3f2f20ffda1fde6a2dc97786473acacd6160cd4cf5ca47dac99abe7"
+    },
+    "Verify.Pushforward": {
+      "axioms": [],
+      "key": "194cbac3e9e9ef7f78d8a9ff594ec9345351c6097c8204302b02f729f0f6fa99",
+      "source": "302b1082af788bec04d2bda7eb0e9e3fa2fcb000df9814ed892b6c7641052b01"
+    },
+    "Verify.ReadFiber": {
+      "axioms": [],
+      "key": "ffdcda49808502a7426da5380106fd20bd9c2b26f972a7f3d47736390de72fbe",
+      "source": "cf8f2deab2ba519d7c0f18a47eec8f1fd05bf92b1aaec34fc7be5adfae6f29a6"
+    },
+    "Verify.Residual": {
+      "axioms": [],
+      "key": "018bf68856daa3007b758fe0005ec7156fd4fe2d21e9b94d3874097577f903fa",
+      "source": "f629d74280043e336a38000ea6646a35b31a55b97769607050288fe20bf0931b"
+    },
+    "Verify.Split": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "9b57d0816a1e1c539d3881e1e2acba0fd9528cfa2bc823e0108eee1f16dbde03",
+      "source": "aa2e8f5d2a1820e5ce4f9890c3a00b27900e9eaacf5bde36d506b2415182a577"
+    }
+  },
+  "compiled_modules": [
+    "Colours.Factor",
+    "Colours.Part000",
+    "Colours.Part006",
+    "Colours.Part012",
+    "Colours.Part018",
+    "Colours.Part024",
+    "Colours.Part030",
+    "Colours.Part036",
+    "Colours.Part042",
+    "Colours.Part048",
+    "Colours.Part054",
+    "Colours.Part060",
+    "Colours.Part066",
+    "Colours.Part072",
+    "Colours.Part078",
+    "Colours.Part084",
+    "Colours.Part090",
+    "Colours.Part096",
+    "Colours.Part102",
+    "Colours.Part108",
+    "Colours.Part114",
+    "Colours.Part120",
+    "Colours.Part126",
+    "Colours.Part132",
+    "Colours.Part138",
+    "Colours.Part144",
+    "Colours.Part150",
+    "Colours.Part156",
+    "Colours.Part162",
+    "Colours.Part168",
+    "Colours.Part174",
+    "Colours.Part180",
+    "Colours.Part186",
+    "Colours.Part192",
+    "Colours.Part198",
+    "Colours.Part204",
+    "Colours.Part210",
+    "Colours.Part216",
+    "Colours.Part222",
+    "Colours.Part228",
+    "Colours.Part234",
+    "Colours.Part240",
+    "Colours.Part246",
+    "Colours.Part252",
+    "Colours.Part258",
+    "Colours.Part264",
+    "Colours.Part270",
+    "Colours.Part276",
+    "Colours.Part282",
+    "Colours.Part288",
+    "Colours.Part294",
+    "Colours.Part300",
+    "Colours.Part306",
+    "Colours.Reorder"
+  ],
+  "receipts": {
+    "Colours.Atlas": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Maximum": "4c22b6f4145dc42f7ab145dcd5da26bc4c09f16da7587580ea3b25d99ed547d0",
+        "Colours.Paint": "bbf124bcb5efaf7963a7cdc3816b82ddc4f18a796d834699a14cd2b597597391"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "403d59e90777a4b49cf69194d17cc13207261647a5ebbadc1321ae3146083d0a",
+      "module": "Colours.Atlas",
+      "object": "6a9b4c2de8f5fcd2ef9c4266183d85fef15add3e0c341dfb295b2b308a12d6af",
+      "ok": true,
+      "output": "'L128.Colours.accepts_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.covered_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.accept_signs' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.append_ready' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.ready_complete' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.16246,
+      "source": "2a9513a12d487bff8b606fffe37f66ee9bcccbd313d3e9cc6f4f6b21330edfea",
+      "threads": 1,
+      "utc": "2026-12-12T14:53:36.208415+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Axis": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Prefix": "b522bd1abc7abfaa75a379abebe7d4ece8b57c215de7ba459fd72f0049ee5545"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "bf42b88254c2c9e3491e99c9b3c7c7707e4c969899b0c00f403741e77cdf9aa6",
+      "module": "Colours.Axis",
+      "object": "43544154790666b4dcb0a7a0d24c2c82f1fde7cad7cbf00f7e28b4c78a2c2b6d",
+      "ok": true,
+      "output": "'L128.Colours.axis_earns' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.1327,
+      "source": "427b9bef99babf935cbf48e6008639dbc41c91c0233c373d7ebdaf1c909fad66",
+      "threads": 1,
+      "utc": "2026-12-12T14:34:16.707846+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Bands": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Prefix": "b522bd1abc7abfaa75a379abebe7d4ece8b57c215de7ba459fd72f0049ee5545",
+        "Colours.Windows": "8f630413594c215f27d0009cd0ddc79046a710b5cb7d7f7517de6d5efd4b6d18"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "5451b926fb14ed55daaee9d7019abd7c82393ffdc6bde12b76a905b1e4378a4d",
+      "module": "Colours.Bands",
+      "object": "911c13f63cc9c53b3b1dac7d15183cac97714bee7d006696ff796551422b74d3",
+      "ok": true,
+      "output": "'L128.Colours.sideG_earns' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.sizeG_earns' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.sideV_earns' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.sizeV_earns' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.94157,
+      "source": "f8a7285562fe590a637744c0b901c170886a40b99fc9b126dddf3c6aa3726932",
+      "threads": 1,
+      "utc": "2026-12-12T14:33:42.677347+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Benefit": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Selector": "710c8fbe567b592851d4d65d1c61fe1819d8dbf5f2d8a6ad276c229811d6f4f1"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "0ab2166451cadb2e24d5580465844af48acb93a21d77733efaf5d96f275ffa23",
+      "module": "Colours.Benefit",
+      "object": "6c963ff51263c83de72b909ff004b79aa5cfcb3fa0bf775cbb82a5c1b9997cbf",
+      "ok": true,
+      "output": "'L128.Colours.profile_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.smooth_profit' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.35491,
+      "source": "0ebe0c5d5d062b5be8278003f1dd71534680e91d18e3c1a0c324690782324981",
+      "threads": 1,
+      "utc": "2026-12-12T14:37:37.648760+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Centre": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Spread": "f8e7cdcfd5fcd94258ef976bea3c463e65aa7d9f53c7717503fa421d16e13a92",
+        "Colours.Threshold": "ca24f8130a06ff876c44255fcf35f7061b5d5d4eeb785b8eca1cc9e7b5174048"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "5c280a0fae851622e5918e58ab86b9bc5f2cf947f0b93fd893b4cd69f17a0725",
+      "module": "Colours.Centre",
+      "object": "edb1b6c52ba48d6fb754924c06eb16c530466319d0905c011ceef566cd5c56ee",
+      "ok": true,
+      "output": "'L128.Colours.root_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.profile' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.Profile.relabel' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.0576,
+      "source": "c05fb8db2a949d0b52b9942ade1cecca1a4cff97b0c8d7b5f529556e4a7a3d32",
+      "threads": 1,
+      "utc": "2026-12-12T14:15:54.384882+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Choices": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Swaps": "9e3a115dea15e9204e69452ab7647fa93313d1d3048f856b0f961fb384ed988b"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "598e1da43778ed690370d0a095a72c026ae40ec9ff1e05ef27c090f54dc607e3",
+      "module": "Colours.Choices",
+      "object": "9fd4f62faff0060ae48fbf57d422af27bdb526ff3c0783d3c70bb98cd02630ba",
+      "ok": true,
+      "output": "'L128.Colours.selectE_earns' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.selectJ_earns' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.selectToward_earns' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.85335,
+      "source": "647d0a2729d41bfbc268b562d9a4b4afc0dfe3d4cb48712642919d544c168426",
+      "threads": 1,
+      "utc": "2026-12-12T14:39:28.927953+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Class": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Intensity": "695f8044d3734a5dda484693741437ec31df6267e932f6b0b1d5e5671c7f2738"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "0f63963d194d7f545f562c3533b99100e0a8702a8a58c4244fd1c1611dbc681f",
+      "module": "Colours.Class",
+      "object": "97c86859f48d517adc577c5941d409237d924e8a392a7ccaeab45c13a4a674d0",
+      "ok": true,
+      "output": "'L128.Colours.independent_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.D_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.Suite.mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.Suite.rho_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.16365,
+      "source": "98e9d1ca8e51665afc276536899747ff34f688638c8b964c36c7f6c4ccc74e86",
+      "threads": 1,
+      "utc": "2026-12-12T14:09:20.238963+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Coins": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Intensity": "695f8044d3734a5dda484693741437ec31df6267e932f6b0b1d5e5671c7f2738"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "1afde2384dfa7173125a37e9009d3d6393347c31ec65edfda7833b439dacedb0",
+      "module": "Colours.Coins",
+      "object": "b92c5e391b33f99c7cf3bc267579923a6f8e1a4e7bbec9c91af528130b980b7b",
+      "ok": true,
+      "output": "Colours/Coins.lean:90:38: warning: 'ring' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\nColours/Coins.lean:90:38: warning: this tactic is never executed\nnote: this linter can be disabled with `set_option linter.unreachableTactic false`\n'L128.Colours.single_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.double_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.exists_coins' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.25532,
+      "source": "a6fbe22165fcdc6c6d0661f22c758a93f223e4b67aaf0de6de93b40f581ac149",
+      "threads": 1,
+      "utc": "2026-12-12T14:19:59.454156+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Complete": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Part000": "7aca7f79d2ad326d0493fd76356e316a5525d53a52a17b6316ff3b903651ab28",
+        "Colours.Part006": "130a6272e06fadc3477f70725dcbf36202b298ba24682b0769fd96599d1c45ec",
+        "Colours.Part012": "108f7e43e0645d84f5d7ebc87c5ce2c6daf63cb22d7a7ea6968ad37edcd60392",
+        "Colours.Part018": "56d24b3a6b2cec87e2bc4954b79a6fa7b7dc6f843c42c65d141958bcad697356",
+        "Colours.Part024": "0d41f76e8d589bc88c80e9803552c383691cd299ca186ac6210ec8814dd5bcb3",
+        "Colours.Part030": "33ae21c49a64ac6367d4376d138a691cc2700f9aadaad1b610b5c1999bb3061b",
+        "Colours.Part036": "7f64353870cef276a0729d1334337da000c60b5e52b9330472223cdeb532e796",
+        "Colours.Part042": "466f3eb76f169975ad38b84be96da13c08d9e70774381d5ff5d3cc2e65670c88",
+        "Colours.Part048": "f4888bbd52e6f92ffd58eba729b0521af67e1fc25962c7a9669433d73526ec54",
+        "Colours.Part054": "fd420f768d1d4872d10acc2b6ec7ad4ae206e8f4f74197f96397ebfd30d3ad3a",
+        "Colours.Part060": "9f5c2fc94c05323bae98ed1ca807ab66ec3fef545c03fcda32ccabf93c2232a3",
+        "Colours.Part066": "2945b76a134defd638792b786bced19d6df5997f484f51a8418db8eb9aea70ea",
+        "Colours.Part072": "08c43becc806b8d5ed3caa3b59871dfbe081bd93d310a35878617921ee1076a7",
+        "Colours.Part078": "c497ddfdb0da49dbeb635a001822f9a576375e1b1adcbde6cef14f5519bee163",
+        "Colours.Part084": "5e511b1316a6ac5710ef15d3058b2937ffbdee8787dc8d5654cb9c133cdf3964",
+        "Colours.Part090": "71d5b0c61c1b8912f02ffc06339a3e764693280a0cca4641c484a005cac1ea15",
+        "Colours.Part096": "77082f0fb878ddc8d7c7a53bd10b9832d857a40cc3740995c7876138db33b4bf",
+        "Colours.Part102": "416d602d6f010a196103e45ee14a3dd41ae38836832492139e8dd406757811d7",
+        "Colours.Part108": "0886730b4a21a0365a1cf78322621a09be447f8cc6b44b55578fae9df8455932",
+        "Colours.Part114": "9080dc4d4f76b1b1c3d1c7e68d89ec19829b63c82313ff18e0d81202f37a026f",
+        "Colours.Part120": "adac7bf1e0aa5c5723e413817590f43d8ba17c3c2708aa1182bef7aee92981cd",
+        "Colours.Part126": "33a8788a4e7a320f0b787edbd4c436d4f97a521db2f88e708aec78a7a4f6a684",
+        "Colours.Part132": "6ae6308bcb99031919159ddc09ec6299093454c8687856977d6a1e7053bbc1a1",
+        "Colours.Part138": "e56eeb862d9a9714ca1e78b9b38b74c8105a40843c9919989521be915f12b639",
+        "Colours.Part144": "0ab3cd0a877d716b265f1c0ab2fa634ec6fac9ae13c4946c4b5e44a9e077e1f0",
+        "Colours.Part150": "0aa114a025e84b1a83e38d9746d50c51eb1c770b1432a871d8676bbf8187a37a",
+        "Colours.Part156": "88e876c4871bbacb510cc3623896310ffe94e573712c6f63e05aebccdb1824d8",
+        "Colours.Part162": "ce70e17759f276314b118ddb9f0d461427e475bc9e9141300af6881d3ff6939a",
+        "Colours.Part168": "8a326ddcb3912e80b7d950fbf98a7cc3975e110acccf6391af1bc21cb68a5fa2",
+        "Colours.Part174": "246516fe2d861f04b57dea150d76f642ece519ff9d7c7b2c3f7111e744663b08",
+        "Colours.Part180": "52caa1e8d04884c50d16822e92325a67e67cdaffb7a1d753b79742670e3cd883",
+        "Colours.Part186": "529cb9a43ec249d2c95e08a08037ffac708801cb0386728c880aefb358e18909",
+        "Colours.Part192": "0bc770748e1483c1ddc64c55a2e490e520733610cb2e91d153698a4f7c8083b8",
+        "Colours.Part198": "684b82ff792bf88ee0b6709843c7b8a09f3f5cb5ac40d8d842d936952514345c",
+        "Colours.Part204": "fc118a0cb28008f906da92ce55c5deaf6015878b8b964f8c922b28b3a13e4162",
+        "Colours.Part210": "43c6386cf0335b4d0b0c03c46ef9701ca5d4a1dde3297884c1feb230f640f409",
+        "Colours.Part216": "2b227e94507ca6931ea97154b4e46ed0298121b68240d056e934834ac5e69334",
+        "Colours.Part222": "c57cdb733fc6f0a16a7e6b84bb960803bc80558ea499f7eb2e98fd6756b0024c",
+        "Colours.Part228": "0218f0e21eb2b833ae115a0d290b4dd490588519425aff2820a90030598cdd43",
+        "Colours.Part234": "3f9cfc5acbed854cec41c36971849a767a8a22201bde75bc2136d71fd25f2bc0",
+        "Colours.Part240": "f12ef01b73d2b675bccc420a621e6b69e1611e8f4142f31d13abb082bc463579",
+        "Colours.Part246": "81b165e26233af35b4ea6402c2afebb023553d6d53dd77bb78358a4ddfa1cb6c",
+        "Colours.Part252": "a176891dde07cee0edbe92e9859e16dc39386f424abd06da0f6e06c98e515b08",
+        "Colours.Part258": "72bc706d5981d584f75a878208905360eb940edc404a76b66158eebf45884c7f",
+        "Colours.Part264": "bed6dfd6c6dd0c9e264d84ee3947b68ad64f683181c67b8ede58224bd34a11c1",
+        "Colours.Part270": "3d8ab937ca35688f22a860722ab1ca15abd69c0a86bcc713b0b1b8dfc18b5250",
+        "Colours.Part276": "db7e26f9426aaa057b9d806e1b3e19e88ffef55faa6c038e66a650202fa647ce",
+        "Colours.Part282": "019cfe8de6fb1dae898e51fc4748fe44506cc81eca02a21a04ebee9122109dc9",
+        "Colours.Part288": "b651a894cb81da318c0bff7c504887f7e74dd705b88dc1d90ad00fba4baedcbf",
+        "Colours.Part294": "5c330151eca4b2f855fc0938938da8b0418b67664002771ff1d03202fb432bc0",
+        "Colours.Part300": "2140e8ffcdf3945e43aa45c472a38e417b4919c70b8e20eb3c6ac601f2af9fd4",
+        "Colours.Part306": "5513d5c828244bd82153a522d087a85f011365c2d059220878eb86d69de55b6f"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "3ebc6b2f891ed8b30d22705eada2ec8d73fdf9892825150600c37f6546447b3f",
+      "module": "Colours.Complete",
+      "object": "db0b19eb6177583eb74599cec26df5724809b4cd4dd590afca813c44f9b1b391",
+      "ok": true,
+      "output": "'L128.Colours.Data.terminal' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 3.67027,
+      "source": "eca206209be21f3848a174c3507dead678868eefc50e63dfd2ccacbcbe262111",
+      "threads": 1,
+      "utc": "2026-12-12T15:20:03.320998+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Dossier": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Axis": "bf42b88254c2c9e3491e99c9b3c7c7707e4c969899b0c00f403741e77cdf9aa6",
+        "Colours.Bands": "5451b926fb14ed55daaee9d7019abd7c82393ffdc6bde12b76a905b1e4378a4d",
+        "Colours.Gram": "28055536867c721feb8ef010d414e5aa4d5c7a47a6fa4e27c348137cce4cac1c",
+        "Colours.Scalars": "f451c30ea553ab9f73413b37c7b83810457befdf24a657315343416da54a70fd"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "b6a728adb2cb39bba83cce01881fc45df2c0498c3e8412e02e05e81e55a119b2",
+      "module": "Colours.Dossier",
+      "object": "0110aed046b0195205524829ab1898988e0f18525d9f9879f9a70e35f6f65e34",
+      "ok": true,
+      "output": "'L128.Colours.Dossier.positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.41276,
+      "source": "74506f435a1fa481766c8a6f84859657533dc694a2eea449273b1b5103d6472a",
+      "threads": 1,
+      "utc": "2026-12-12T14:43:21.101938+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Envelope": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Class": "0f63963d194d7f545f562c3533b99100e0a8702a8a58c4244fd1c1611dbc681f"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "d838328ff925d448bdc7f142629fd0d1a0e389de4733cc448f9dcd6821c46298",
+      "module": "Colours.Envelope",
+      "object": "b3c40fd6dbb11410136dd3cb64adfb6b53091721c69a48139870a15cbe314108",
+      "ok": true,
+      "output": "'L128.Colours.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.class_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 8.36479,
+      "source": "238606e8e3e4ab645e81da86c4dc8259285f77f2addb58e8349d926cde62dba3",
+      "threads": 1,
+      "utc": "2026-12-12T14:12:00.021260+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Exchange": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Class": "0f63963d194d7f545f562c3533b99100e0a8702a8a58c4244fd1c1611dbc681f"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "6585ea51d33c0e51ef21a2a75ccf008a9f6e825a33421755fdebbe30a945d7a8",
+      "module": "Colours.Exchange",
+      "object": "24d507701d173cf89c7e9eba54ae3060c08db22c94f64ad4dcf00a4d656e00cd",
+      "ok": true,
+      "output": "'L128.Colours.pair_slack' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 6.24619,
+      "source": "96620431ca1e6909f0a00865841bf2b408648c322310e3edb7b51efa52a62a13",
+      "threads": 1,
+      "utc": "2026-12-12T14:10:15.341336+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Factor": {
+      "axioms": [
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Files": "4b1ff95585801b2f6875dd4e223e6e70d27cf27ae041a0759018736085b72a3e"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "82377d34268605198d21d06b4cfdfdad25b4d415781689a2a9763fca6c681ddb",
+      "module": "Colours.Factor",
+      "object": "d9d5df6b8c65365b84198b838a490b1b3fa2341c10f1a8966fc55c0054067366",
+      "ok": true,
+      "output": "'L128.Colours.Data.admissible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 3.54093,
+      "source": "0a631a5443d4ff6b8de9af4363a0abf47c8c95ebac6f9ef7b226a082b311ab2f",
+      "threads": 1,
+      "utc": "2026-12-12T14:46:00.962125+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Files": {
+      "axioms": [],
+      "dependencies": {
+        "Colours.Reader": "c23703406c49665077f9595d8740efcbe431f13b4331173480c51a0c0a6ed065"
+      },
+      "exit": 0,
+      "inputs": {
+        "data/colours/E.bin": "f372b5c62604b539145745f3d4d2b27a82586dbe59e3b969450a0cf5c8a8cd79",
+        "data/colours/J.bin": "26401a1f5e270e84d9070826f76cb7fd76a68b4b238abc23a180277481e10238",
+        "data/colours/R.bin": "74e49e283511a43164f01da41a46fcb01f572a8526970afb348006485582ad7b",
+        "data/colours/SZG.bin": "48c584dcac95d4b21d7ab786345a14745b86bf3c4baa64f7d45311ebd8c6fb0b",
+        "data/colours/SZV.bin": "851127672a9deccca673e02d761b6cd508d281023813a290eeae47e9412b31b9",
+        "data/colours/V.bin": "4bc5f056376f5189a8782d1d145acdef9fe1f0d6a14bc55aa3e1adb75b2e687b",
+        "data/colours/block00.bin": "3c0364b1bb3cba9208f894cdf1a379efcce4bb4c8374347a3a75c69f65db0684",
+        "data/colours/block01.bin": "ca2db233617ce476dbf1cc95b501350dc0a21bd49a78f5ad025266509dbdc4bb",
+        "data/colours/block02.bin": "c87fcfa8f4cc5336d40e7e8d39b736d11f43231297cca103f3d205ebf4ab41e2",
+        "data/colours/block03.bin": "3debb386338a8ffadda0e9452f0c020b4a0b04b69e6a722b2e0b329925d300d7",
+        "data/colours/block04.bin": "f4b62739e0a01762ec1a8d563cc5ae68431fc91afd8c5cdfd53c42dcce9e48f9",
+        "data/colours/block05.bin": "2b62b379cbc40efd5700c960feb9c0f854d6a1bc806a8eb044c30b4a19fe745f",
+        "data/colours/block06.bin": "fc3eab0fb27747c85df85e60550eb7ba63f2dbc190ca14cb0e6a73d5a26d9645",
+        "data/colours/block07.bin": "13130331f7ecf812da456fe754f607066fa263911bb253dbd989ad4aa05e134e",
+        "data/colours/block08.bin": "d1819e395e9e9700f5200c1679c21677a049539f590d1a82bf709b7252c296da",
+        "data/colours/block09.bin": "559b416417a370a093c5837a701bc257f940145c189a1c113abc25c965b77e66",
+        "data/colours/block10.bin": "910624b04d9ee00ae4663c9a0b1d3904a5b6c5eb2a97b7d45ae9146334451171",
+        "data/colours/block11.bin": "0f8dfac48a8e1529827dcc5c1b470d990bdf0cd2a4a9b73075c5e11300327ee4",
+        "data/colours/block12.bin": "b7b8dba8e3c1d376499295806b5bd674c2b202ffcadca137d8690a8b8f51c59d",
+        "data/colours/block13.bin": "c77d5a16f38976a1c4b2f15412ae7998c2642257f5adfb275ef97c3ca32e63ec",
+        "data/colours/block14.bin": "633f0a2b4eaee837f863aa80369fc3e070b93310d9eed69976da9d4f61914f1c",
+        "data/colours/block15.bin": "5685850d60142a605aecac0e0aa2ff4ac34322ea1c848a33c87ec19ad1bd8fa7",
+        "data/colours/block16.bin": "89f9ea52faf499c6c328475a34fdce6dd814c7b35191b8cea16fa49d9ce66157",
+        "data/colours/block17.bin": "67d6697b410f8949de2bdfcb154998f88d60dc88b3cc0f62725b4f089ceab056",
+        "data/colours/block18.bin": "0df9a0b439ac8207ca6c0149e22cd501da4a9ca9f03b6c563705f11add8a75b2",
+        "data/colours/block19.bin": "42dd22f0949e8ff2569a279c738e9220be1b46db5e0bb3a543f0afa04b580d20",
+        "data/colours/block20.bin": "80fe3957bc6fdb10b5edf29652bc0e938a219d2d3e6f17e0c72c3949cf33dc76",
+        "data/colours/block21.bin": "fa8fe1bfe0a64e816263f90c71d7c7a09d00859bf845e8a4b7766025796988e1",
+        "data/colours/block22.bin": "c8e6e1326575279ba050df3aefa0c33ca8f8c14f753855974e76d3c8811827f4",
+        "data/colours/block23.bin": "881b66f97735ad24d93eb25b5d1c5f65fd141b7db5d97262a4c38474fba8eecb",
+        "data/colours/block24.bin": "9d79c1dc7e62de6c9063bfd13cade268925a66e8defdf77cad6c6b9f45277f9e",
+        "data/colours/block25.bin": "faa420c68dcd10072c08da9a9f06b3f6f3e44228a89aa481cb2632e4b5696bf1",
+        "data/colours/block26.bin": "5a3021cba6b255b57b17425a29d73537dfd5e31ebbd4be0557020b1334224ba1",
+        "data/colours/block27.bin": "f582b96cd1d593577de566965e40e21761fba196107b78a5e61b76e02b316a9f",
+        "data/colours/block28.bin": "408996825c1caa6ab94fa2cda3bca0dae5163052a7a4376e7af24a0cd2accdbb",
+        "data/colours/block29.bin": "16994c8fc72d622653ebf64e4f3c90c20a1bc22a30c89c11d750a8cd9d92d26f",
+        "data/colours/block30.bin": "38180e61c1ae3e33a9a1c30836bdd96f5e55cea31fe3badafb61af27ea63d629",
+        "data/colours/block31.bin": "201cdf368ca08c2a1dead60b4184c3e912a197628d95b67429fa8b38339b93aa",
+        "data/colours/block32.bin": "359fb78f94bab27c6731c5ab16ef0ee5bcb63747e41062ed5b6ccac8c9a3b4f0",
+        "data/colours/block33.bin": "1214414bb57a37cae921be7d539fa8e7a603e3f0f1d8130a1b2a9c1ba1b8170e",
+        "data/colours/block34.bin": "8ddbe4a5d5991c787b565b204e5daf19613e53189316bdafff3b1de50c7848d1",
+        "data/colours/block35.bin": "c0a5dfa0eb5425043c6a4b53202aaad176ce13c91abc94fd40d6eb64f3e35831",
+        "data/colours/block36.bin": "aa0dc6a5ccd6389225cc6eeaedf699b68778d73d17c2fb748553061f6ed54ba3",
+        "data/colours/block37.bin": "2434e657875f2bc7df1bed635082b5c057c6a55f977ec651fb0c0087106da891",
+        "data/colours/block38.bin": "d15a01b177fdebfb2f4678dad73eebb2b33bb5da32260ab7859e830197a3b3e6",
+        "data/colours/block39.bin": "e1b82bb4a732d11758676f41814921409adccfce9a9019e1b97c5dd3a2710288",
+        "data/colours/block40.bin": "63e56b5d50bc40913590d9fe35f22e3f946d7efb55c23924917bf78bb01583d2",
+        "data/colours/block41.bin": "4cf76e22a9c981093ea50471a68c12c97149b8ca0271c152889a36638eb70c8c",
+        "data/colours/block42.bin": "9baf2632fd7eab50a9eb316b2bf23854380c737bebacb62009b114622df024a4",
+        "data/colours/block43.bin": "cf931da481b2b8e55c092b581102534ff4a8ab55b43b4e2ca16d4a6c6480dfd6",
+        "data/colours/block44.bin": "cdaefe9fbf3a8fefe0a45a0bf0e27ea92090524ad134c9b0622f97fc5913a993",
+        "data/colours/block45.bin": "0e3f6cda058973bca6572b0b2a47e8de55d748c339af6c8257fd9534e1bb7719",
+        "data/colours/block46.bin": "00769499e8688987d85440113a001816ca58920fb212b22b829632763587f475",
+        "data/colours/block47.bin": "2e63f88753b3cee6ed73f17aefa71fabb374c1febee4fbd5c209d5a23c747b7c",
+        "data/colours/block48.bin": "f453bfcd062608d3d0dc9039fc32b7ca88683f7fc9490cf045e1e61afab257bd",
+        "data/colours/block49.bin": "880d98775f9a6fd5cf25e3738c04d83c3c1a220cc539265d7cc37e6cdeffc464",
+        "data/colours/block50.bin": "3b018f239e3ba666ef7dd4df6c93a0201f6f53bfde4848955021a78644c86a5d",
+        "data/colours/block51.bin": "50c72f42d2e7dce9643f280dad4d739bac4cdd0badd09e02730647fcad16291e",
+        "data/colours/block52.bin": "ecf4ff0fc84c6c242226239daa8dbd008f8d1ef5c0714aa70e251778c1a0425b",
+        "data/colours/block53.bin": "635f007d99b6ccc56362a0efc929ab178bcdab33b5d400b20fc8b864e19d8ad5",
+        "data/colours/block54.bin": "054bd33bb5474e18162cd462352633fa15f3c2abb94a81efc89da9f534defe16",
+        "data/colours/block55.bin": "4beda3f7ab1e33bcf6add04439fec275849d18d6c42deb5808d0a70b0237042f",
+        "data/colours/block56.bin": "40d71299700994e160d601e60e9e8d6186ff49b2f2bb456e17b01ef9a6cf839f",
+        "data/colours/block57.bin": "e056138948ad4d5ab50ed890e0f5f58fe9e437ac7397fdaface2466bb4e1b016",
+        "data/colours/block58.bin": "f3fa8a5bf1db1cf39e54da390e85e8ab755be1ab21e84f1b7b77109b78f65ea5",
+        "data/colours/block59.bin": "a38ee855531e5b3dd46aee610a9645b691ffc0c25c91e4564f67d9cda8ce3990",
+        "data/colours/block60.bin": "fc916052cd44f06b3ea8c574f1d0966290d34a35914a0c22abb64313b872568a",
+        "data/colours/block61.bin": "3088a1b30c17bbf7f2177f5c380644fb8517df7da65a73ce637272ae86acd409",
+        "data/colours/block62.bin": "24731bcb736f28287ad90ca385590adae02b933e0115df5f1909365f05fbf10e",
+        "data/colours/block63.bin": "49ef1ff779c8fdc248945ba0f2682e1ee0ea33599035f4d721896a43acfde03c",
+        "data/colours/block64.bin": "c5aca149612941a385c31b831af5c644489e5e0ab7383522a0dd4ad907476b47",
+        "data/colours/block65.bin": "3c7e50313cae2728f83a2cc78fd8377e2731995589ff6b0ea4eb9d044733a921",
+        "data/colours/deg.bin": "8fcf1fddc3a81535ec82193fa43fa50a11b961b9c801e53353612875ca1404a5",
+        "data/colours/pairs.bin": "211e1a299609de9fb6c993de503f7684858f59de775b9e5ad1f7508ccea759e2",
+        "data/colours/sideG.bin": "82939ec1379ba2cf0e65fa563353073238e1c541c8f45be11b70a0d40e5a4eab",
+        "data/colours/sideV.bin": "c14f1ea84b9cec263d48200f8c99e63432b54a3056c86054b19413e761853f7e",
+        "data/colours/size.bin": "ce6e6bc0274cd70b7c422b9fdf483c5321cc6457cd150c27a8a6f298896c209d",
+        "data/colours/slope.bin": "112e5916dc1f741f9b18ac417714e3b41480df7b45effaf148c2b79cdce09853",
+        "data/colours/toward.bin": "b619172f5a3027252ca8ab40617d6b3e95f895426af8f3acaed73858d8f11275",
+        "data/colours/windowG.bin": "a86171790cc09d06024ddf67ef00ac138377bd054b139a932d37a5b1f3ff9578",
+        "data/colours/windowV.bin": "0d123ff1ac796b310dd8ae08b25ff79177966ae9e9b8579e16fa44c3cbbe98b1"
+      },
+      "key": "4b1ff95585801b2f6875dd4e223e6e70d27cf27ae041a0759018736085b72a3e",
+      "module": "Colours.Files",
+      "object": "e9d478eade4d870da09244e36ca05d3b615c76b532de8b4dc4fda34e9abd338d",
+      "ok": true,
+      "output": "",
+      "seconds": 3.64058,
+      "source": "6163a2402bc665251dc22c9dad03ba19ea5184e18d66e4300fd31e060cfb052f",
+      "threads": 1,
+      "utc": "2026-12-12T14:44:56.517863+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Gram": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.WingMeans": "d984184f699a587430b1ed694f15714535b209595e67619579f5e51709b01bfb"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "28055536867c721feb8ef010d414e5aa4d5c7a47a6fa4e27c348137cce4cac1c",
+      "module": "Colours.Gram",
+      "object": "5ae24da4b6e989fe07f697bc4df623366936b54b945a979272c7a1eab0b6f82a",
+      "ok": true,
+      "output": "'L128.Colours.gram03' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.gram22' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.gram41' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.gram12' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.gram31' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.reserve_earns' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.92214,
+      "source": "bc108cbb73017d2adc63f280031cd5cfd144c0e7b1b39d649e80e1f82803f8ba",
+      "threads": 1,
+      "utc": "2026-12-12T14:42:45.705061+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Graph": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Physical": "e95e9de0d02db09f788cbba2d0de024c001f6f1a60eeb5a12b8ef6f8697d163b",
+        "Universal.Finite": "58d14d57984ce92cb9c57223061cb4b3e730fa1e83e78edae5b6236e5f82dbc5"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "ae37550f0115a72f2389724a373c4902610dba75888fce87aa6b3b99409a60b8",
+      "module": "Colours.Graph",
+      "object": "a7c88786e08b12279f49f8d71cdf01f494801acd1b0ee914815de012eae2d06b",
+      "ok": true,
+      "output": "'L128.Colours.adjacency_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.graph_case' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.discrete_case' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.37405,
+      "source": "aa8f49321dfb640570bf753dc9ad13d67f8193c96187ae85795e0b1eca3cf888",
+      "threads": 1,
+      "utc": "2026-12-12T14:58:19.091612+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Group": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Separation": "9ffd311fb0b08eb33e5f0268853aace2919d5fe279734ef8d18b1af9f0ca75ab"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "f639884b1ceddd65584c7d6d5e2465fb23922dedc024e7509339a648b10dc84a",
+      "module": "Colours.Group",
+      "object": "4d5aef80f59ee7bc53870e172ea172d30a7ff8c5e0fc89bfb2100b3e9effcb39",
+      "ok": true,
+      "output": "'L128.Colours.group_pay' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.Due.pay_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 2.86088,
+      "source": "fa99dc0b414b5f1907be784514379db2468b0742ea18f99b684783b8eedced34",
+      "threads": 1,
+      "utc": "2026-12-12T14:50:56.503093+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Intensity": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Erdos128.IndependentCompletion": "28c708e6ab5685307d7fdd7338b192126e809a12a2d9fe68ee68e853096f23fa",
+        "Verify.Split": "9b57d0816a1e1c539d3881e1e2acba0fd9528cfa2bc823e0108eee1f16dbde03"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "695f8044d3734a5dda484693741437ec31df6267e932f6b0b1d5e5671c7f2738",
+      "module": "Colours.Intensity",
+      "object": "582b302a66ceac8e4356903e437092744ae3d9022c37c196a773ebdc1bd7aed3",
+      "ok": true,
+      "output": "'L128.Colours.J_sym' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.E_add' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.E_support' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.E_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.0646,
+      "source": "2151eec02d433151c18f4ac513b037647825eec2b340487496e729073af26305",
+      "threads": 1,
+      "utc": "2026-12-12T14:08:15.123505+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Ledger": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Centre": "5c280a0fae851622e5918e58ab86b9bc5f2cf947f0b93fd893b4cd69f17a0725",
+        "Colours.Symmetry": "e2bd769c5a8bb823d681ca9f751aed584ed14572c811e1bbd7780e96780bc481"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "fff7f6891a0cff5440bb431eede2a2e42efce598d1e9d3adb581b79bba528e0f",
+      "module": "Colours.Ledger",
+      "object": "f2799478d1c4722d056eaf4046eeb947f9a7ce90f18cbd6224db67a5e96418ea",
+      "ok": true,
+      "output": "'L128.Colours.pay_plain' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.Setting.relabel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.draws' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.26233,
+      "source": "49c7e2dfcad9ade914622062d321b3d02f7aa536ae1843bdba727b611d493ced",
+      "threads": 1,
+      "utc": "2026-12-12T14:23:11.884478+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.LoadOrbit": {
+      "axioms": [],
+      "dependencies": {
+        "Colours.Atlas": "403d59e90777a4b49cf69194d17cc13207261647a5ebbadc1321ae3146083d0a",
+        "Even.Binary": "9bd14a20cd607beb8d014da868705e420ee867d19a840ed0dfe7d9832727137c"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "651e18e0d607e68f776e62a8693e71d673c6f08fb5553c4fe4b0de78f5773c19",
+      "module": "Colours.LoadOrbit",
+      "object": "4b8c726725be6aec196e13b1c2bf6a8a9d38e83e7c31766d340720114e166073",
+      "ok": true,
+      "output": "",
+      "seconds": 2.93968,
+      "source": "a7c28eae1fa1d97964f58f5c540caa4b4bfa0148bbcb9f3aedf130780d5c6a56",
+      "threads": 1,
+      "utc": "2026-12-12T14:53:39.221315+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Main": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Complete": "3ebc6b2f891ed8b30d22705eada2ec8d73fdf9892825150600c37f6546447b3f",
+        "Colours.Graph": "ae37550f0115a72f2389724a373c4902610dba75888fce87aa6b3b99409a60b8"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "ad302e76aa509f5f601ef36bc8befde3f92980ce77a52f668f585c9b89d17ad6",
+      "module": "Colours.Main",
+      "object": "2b788b6097486c5134d94e670cb85e81f0789ebcc898f6d0e05e2d587bf10090",
+      "ok": true,
+      "output": "L128.Colours.weighted.{u} {V : Type u} [Fintype V] {G : SimpleGraph V} {A : V \u2192 V \u2192 \u211d} {w : V \u2192 \u211d} {\u03c7 : V \u2192 Fin 3}\n  (h : L128.Colours.Scene G w A) (c : L128.Colours.Proper G \u03c7) {b : \u211d} (hb : 1 / 50 \u2264 b)\n  (high : b \u2264 L128.Colours.beta A w) : 50 * b * (4859 / 20000) < L128.Colours.rho A w\nL128.Colours.intensities.{u} {V : Type u} [Fintype V] {A : V \u2192 V \u2192 \u211d} {w : V \u2192 \u211d} {\u03c7 : V \u2192 Fin 3}\n  (hw : Erdos128.Normalized w) (hs : \u2200 (i j : V), A i j = A j i) (lo : \u2200 (i j : V), 0 \u2264 A i j)\n  (hi : \u2200 (i j : V), A i j \u2264 1) (tf : \u2200 (i j k : V), A i j \u2260 0 \u2192 A j k \u2260 0 \u2192 A k i = 0)\n  (c : \u2200 (i j : V), A i j \u2260 0 \u2192 \u03c7 i \u2260 \u03c7 j) {b : \u211d} (hb : 1 / 50 \u2264 b) (high : b \u2264 L128.Colours.beta A w) :\n  50 * b * (4859 / 20000) < L128.Colours.rho A w\nL128.Colours.physical.{u} {V : Type u} [Fintype V] {G : SimpleGraph V} {A : V \u2192 V \u2192 \u211d} {w : V \u2192 \u211d} {\u03c7 : V \u2192 Fin 3}\n  (h : L128.Colours.Scene G w A) (c : L128.Colours.Proper G \u03c7) (hr : L128.Colours.rho A w \u2264 4859 / 20000) :\n  \u2203 f, Erdos128.PhysicalHalf w f \u2227 L128.Colours.E A f < 1 / 50\nL128.Colours.simple.{u} {V : Type u} [Fintype V] {G : SimpleGraph V} {w : V \u2192 \u211d} {\u03c7 : V \u2192 Fin 3}\n  (tf : Erdos128.TriangleFree G) (hw : Erdos128.Normalized w) (c : L128.Colours.Proper G \u03c7)\n  (hr : 2 * Erdos128.energy G w \u2264 4859 / 20000) : \u2203 f, Erdos128.PhysicalHalf w f \u2227 Erdos128.energy G f < 1 / 50\nL128.Colours.ordinary {W : Type} [Fintype W] {H : SimpleGraph W} {colour : W \u2192 Fin 3} (tf : Erdos128.TriangleFree H)\n  (c : L128.Colours.Proper H colour) (hn : 0 < Fintype.card W)\n  (he : 40000 * H.edgeSet.ncard \u2264 4859 * Fintype.card W ^ 2) :\n  \u2203 D, D.card = Fintype.card W / 2 \u2227 50 * (SimpleGraph.induce (\u2191D) H).edgeSet.ncard < Fintype.card W ^ 2\n'L128.Colours.weighted' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Colours.intensities' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Colours.physical' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Colours.simple' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Colours.ordinary' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 4.28897,
+      "source": "6c969866ce642eceb40c9d09b01ad8e78be36e0b719d5d0869fbba4158b7789a",
+      "threads": 1,
+      "utc": "2026-12-12T15:20:10.748300+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Marks": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reduce": "ad3ee26f35001633b09a40773c852a791fe53fdfeb69d38fc4e9e128c86bcfd4"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "d74df776747fdfbea65df842d6822b5ec9194b975497f51324169fbb4c35f66b",
+      "module": "Colours.Marks",
+      "object": "1189ab2d7000d3883b8350fd3c7f2e299a31ecdbb3195206d9717570d59e17d1",
+      "ok": true,
+      "output": "'L128.Colours.sample_part' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.Coins.toss_both' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.edge_real' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 2.99253,
+      "source": "683ad7cf3d3426ccc62e640a099b4bcd027d84e007b97ace4e9bbc3acf4059e1",
+      "threads": 1,
+      "utc": "2026-12-12T14:29:12.462576+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Maximum": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Group": "f639884b1ceddd65584c7d6d5e2465fb23922dedc024e7509339a648b10dc84a"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "4c22b6f4145dc42f7ab145dcd5da26bc4c09f16da7587580ea3b25d99ed547d0",
+      "module": "Colours.Maximum",
+      "object": "41bb9136bf60153bb5252684d26c7bcb87acb6e51668d61a6a5c5201e106ea98",
+      "ok": true,
+      "output": "'L128.Colours.collect_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.testView_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 2.93171,
+      "source": "e6be8dc3847842baca9da882782e862115a0c40b70ed981a950a83772dffbcd1",
+      "threads": 1,
+      "utc": "2026-12-12T14:51:19.161447+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Orders": {
+      "axioms": [
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.LoadOrbit": "651e18e0d607e68f776e62a8693e71d673c6f08fb5553c4fe4b0de78f5773c19"
+      },
+      "exit": 0,
+      "inputs": {
+        "data/colours/assign.bin": "f919f235d94b9fb2cf626f3672f269ba1c3824dc43491696b693bcff0fe9e84c"
+      },
+      "key": "0418f5cbf717ff496c9a75cf40b9ac70b26a939d308f57b92d22d8b991170f58",
+      "module": "Colours.Orders",
+      "object": "c8288962d0c1046b0203c187ce83d7cd30d0e411cb24fc6e03ea8731462f26d8",
+      "ok": true,
+      "output": "'L128.Colours.Data.all_orders' depends on axioms: [propext]\n'L128.Colours.Data.all_names' depends on axioms: [propext]\n",
+      "seconds": 5.1727,
+      "source": "9a80e8b6e8dbd6e3b8bd908d96765379a08035d6272bb87d5bf469f8df80cb2f",
+      "threads": 1,
+      "utc": "2026-12-12T14:53:44.413359+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Paint": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Group": "f639884b1ceddd65584c7d6d5e2465fb23922dedc024e7509339a648b10dc84a",
+        "HostData.Plain6": "7ac56075b55f94e447d7b79ca4baccda294a4f631157ff028b5dd5e3ad6ed0ae"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "bbf124bcb5efaf7963a7cdc3816b82ddc4f18a796d834699a14cd2b597597391",
+      "module": "Colours.Paint",
+      "object": "74b1b1cf15a59b43b763b1f6992bbf2a717d934654f3aff71714871061871d11",
+      "ok": true,
+      "output": "'L128.Colours.paint_exists' depends on axioms: [propext, Quot.sound]\n'L128.Colours.paint_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 2.79352,
+      "source": "72418ddb024571b2f0b23c368e519cdb9d815a3b570cd6714a477b729cf81404",
+      "threads": 1,
+      "utc": "2026-12-12T14:52:15.510632+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part000": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "7aca7f79d2ad326d0493fd76356e316a5525d53a52a17b6316ff3b903651ab28",
+      "module": "Colours.Part000",
+      "object": "e70fbe8bcdef1f1931d9445938344b5e79fcd05b55e42a7b4bef166825045ed9",
+      "ok": true,
+      "output": "'L128.Colours.Data.row0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 20.81534,
+      "source": "f3b40be9995089577a487191c0b741f15658117a8eb1991029fd76331d1dd572",
+      "threads": 1,
+      "utc": "2026-12-12T14:59:55.909683+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part006": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "130a6272e06fadc3477f70725dcbf36202b298ba24682b0769fd96599d1c45ec",
+      "module": "Colours.Part006",
+      "object": "8066d7f8846cb5da354e8414ef8a69e4eebfecfe92fa6a90bf5b7ffc75c033d2",
+      "ok": true,
+      "output": "'L128.Colours.Data.row6' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 19.55073,
+      "source": "ff7b15050e94d6af8f3472df0c4d7edae228046abf473a52242a76837beb24fb",
+      "threads": 1,
+      "utc": "2026-12-12T15:00:29.092574+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part012": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "108f7e43e0645d84f5d7ebc87c5ce2c6daf63cb22d7a7ea6968ad37edcd60392",
+      "module": "Colours.Part012",
+      "object": "fa33b64b84b5feb41cf9567eda69db5d4aa6cd274bfe96e33ee155f032d9f5c7",
+      "ok": true,
+      "output": "'L128.Colours.Data.row12' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 18.26336,
+      "source": "b80dadbb2a6f5ec301db4b179a33db849adea29c01c4396e4fe8c44ae8a60e37",
+      "threads": 1,
+      "utc": "2026-12-12T15:00:50.095167+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part018": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "56d24b3a6b2cec87e2bc4954b79a6fa7b7dc6f843c42c65d141958bcad697356",
+      "module": "Colours.Part018",
+      "object": "404b8a7399c51af581705ce8ad2a8df6ee35d8395fca6a0159aa9f8877e7048c",
+      "ok": true,
+      "output": "'L128.Colours.Data.row18' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 19.25104,
+      "source": "43fea4fe743ad10dd2e90497305513caca5dd7dbd8d15286aa4623877e5ff901",
+      "threads": 1,
+      "utc": "2026-12-12T15:01:09.358938+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part024": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "0d41f76e8d589bc88c80e9803552c383691cd299ca186ac6210ec8814dd5bcb3",
+      "module": "Colours.Part024",
+      "object": "fc0d8458612018bee2715774c42b38211db6e2da95e53580e49a8a8829bab351",
+      "ok": true,
+      "output": "'L128.Colours.Data.row24' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 18.41124,
+      "source": "a628e234bbdc1d3851f044b34c46a22739394e35cbf5b1ae1cb0a75cc1345dea",
+      "threads": 1,
+      "utc": "2026-12-12T15:01:30.714662+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part030": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "33ae21c49a64ac6367d4376d138a691cc2700f9aadaad1b610b5c1999bb3061b",
+      "module": "Colours.Part030",
+      "object": "89da122084ac588c5af3edf6445bc29a87f8e2cb7f8f7999bb7ae1ba83a0cdcc",
+      "ok": true,
+      "output": "'L128.Colours.Data.row30' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 18.58943,
+      "source": "1528cfdc7dd7969a6838cc6219171cf4080d95a37d395be6cbacbb445afb9c9c",
+      "threads": 1,
+      "utc": "2026-12-12T15:01:49.314203+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part036": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "7f64353870cef276a0729d1334337da000c60b5e52b9330472223cdeb532e796",
+      "module": "Colours.Part036",
+      "object": "5f25e25a34416e51beef5345cf65e3855a7bdd12f029832c05616702e9c2cb29",
+      "ok": true,
+      "output": "'L128.Colours.Data.row36' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 19.93461,
+      "source": "8d1b336301589ce61a636c932bc4c0e4e2807f781379288a005a12e7b72e4c6e",
+      "threads": 1,
+      "utc": "2026-12-12T15:02:12.195800+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part042": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "466f3eb76f169975ad38b84be96da13c08d9e70774381d5ff5d3cc2e65670c88",
+      "module": "Colours.Part042",
+      "object": "adb04639f528507e34dc9bdfafa3f37bc9513423b832575e0c956f8e1509a967",
+      "ok": true,
+      "output": "'L128.Colours.Data.row42' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 19.45087,
+      "source": "40a5942fff5ee6342632f98c02de649d7ddc12a340357b8afe0dacd3819739ed",
+      "threads": 1,
+      "utc": "2026-12-12T15:02:31.659301+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part048": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "f4888bbd52e6f92ffd58eba729b0521af67e1fc25962c7a9669433d73526ec54",
+      "module": "Colours.Part048",
+      "object": "c9c1ba333fe7d8476126b3402b2a070f258901159a159432e94396c65542999f",
+      "ok": true,
+      "output": "'L128.Colours.Data.row48' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 19.42616,
+      "source": "924105f9ece217d1702dd69d01a515b21ce2aa3e871dbd7fe930a71bfefff716",
+      "threads": 1,
+      "utc": "2026-12-12T15:02:54.038403+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part054": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "fd420f768d1d4872d10acc2b6ec7ad4ae206e8f4f74197f96397ebfd30d3ad3a",
+      "module": "Colours.Part054",
+      "object": "c33369e540f998f57eba6f06dabe744c38b473db813c9aead6b77c14672b94e2",
+      "ok": true,
+      "output": "'L128.Colours.Data.row54' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 19.91539,
+      "source": "f4f1d26e17a5ce1370ebbdac5baf65df214ec84d70fa5ef3918bdfa9eca2b81c",
+      "threads": 1,
+      "utc": "2026-12-12T15:03:16.897469+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part060": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "9f5c2fc94c05323bae98ed1ca807ab66ec3fef545c03fcda32ccabf93c2232a3",
+      "module": "Colours.Part060",
+      "object": "fc1fadfa1c233de178e932fffe6cee57f4d13c20b0ea04f150bb21cc4deb412e",
+      "ok": true,
+      "output": "'L128.Colours.Data.row60' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 18.91942,
+      "source": "b64fb20e4cde2d95e3025fbc874185513aa6b2d190f23d5a925eda2de210ec2b",
+      "threads": 1,
+      "utc": "2026-12-12T15:03:35.828772+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part066": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "2945b76a134defd638792b786bced19d6df5997f484f51a8418db8eb9aea70ea",
+      "module": "Colours.Part066",
+      "object": "17ea8d6a45ada13ae3b1a3410051f526ac63881858a2017372edadce782acdac",
+      "ok": true,
+      "output": "'L128.Colours.Data.row66' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 21.42129,
+      "source": "dfe34830081c67541df4ef3d721d823ef55a940c83de624c29ddfdf0884459e2",
+      "threads": 1,
+      "utc": "2026-12-12T15:04:00.205808+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part072": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "08c43becc806b8d5ed3caa3b59871dfbe081bd93d310a35878617921ee1076a7",
+      "module": "Colours.Part072",
+      "object": "a4acaa5d44cdd4ca719dee9dede832eaac09613aa370bb3a38d2db7cece3d9af",
+      "ok": true,
+      "output": "'L128.Colours.Data.row72' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 19.52341,
+      "source": "65d81816675ad45765489868102ebad474285644d82570ac1a34293b302ac241",
+      "threads": 1,
+      "utc": "2026-12-12T15:04:22.382367+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part078": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "c497ddfdb0da49dbeb635a001822f9a576375e1b1adcbde6cef14f5519bee163",
+      "module": "Colours.Part078",
+      "object": "fc689ed3d0d928516536f6d9c76bf12765766e5634416ad3f71fbe004152b592",
+      "ok": true,
+      "output": "'L128.Colours.Data.row78' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 19.66253,
+      "source": "35d632620af0c5bed44b07d45cfd252029bd9dd7d2841c39b7e389d361876954",
+      "threads": 1,
+      "utc": "2026-12-12T15:05:04.268286+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part084": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "5e511b1316a6ac5710ef15d3058b2937ffbdee8787dc8d5654cb9c133cdf3964",
+      "module": "Colours.Part084",
+      "object": "51972714fb781a8517b14f204f65c6511e8efff691eb16e909b6b81df9cf51dc",
+      "ok": true,
+      "output": "'L128.Colours.Data.row84' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 19.82546,
+      "source": "a3860cbcf7ae81a2b70957c39f5f69b44e2106b28590fc9b5d418a50fdd2739d",
+      "threads": 1,
+      "utc": "2026-12-12T15:05:24.107689+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part090": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "71d5b0c61c1b8912f02ffc06339a3e764693280a0cca4641c484a005cac1ea15",
+      "module": "Colours.Part090",
+      "object": "667d059df38a8c01c084cea538890e2f3c59cbdffafbdea977d8426495f3c786",
+      "ok": true,
+      "output": "'L128.Colours.Data.row90' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 20.14541,
+      "source": "1657131a2e9946efc54719bbff352ca3066319d822a0bc2a7c1d99ae32138e9d",
+      "threads": 1,
+      "utc": "2026-12-12T15:05:47.197754+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part096": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "77082f0fb878ddc8d7c7a53bd10b9832d857a40cc3740995c7876138db33b4bf",
+      "module": "Colours.Part096",
+      "object": "dcbeb4a8573580d2767c1856a95b96abe363ba81deef9d2fedb961b483517840",
+      "ok": true,
+      "output": "'L128.Colours.Data.row96' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 20.3786,
+      "source": "e6eade5b706814cdebd7068d1ac4905489d75542da61aeccb467b400af4b973c",
+      "threads": 1,
+      "utc": "2026-12-12T15:06:10.344423+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part102": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "416d602d6f010a196103e45ee14a3dd41ae38836832492139e8dd406757811d7",
+      "module": "Colours.Part102",
+      "object": "67b0957e863eba8873e05f73d621222aaa3d4903a0b4fdd47fd29b52ff1edbc1",
+      "ok": true,
+      "output": "'L128.Colours.Data.row102' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 22.47317,
+      "source": "a142242fb111e724e3365f3eb70a81cfa3eb9172eb825823a689b278cf074713",
+      "threads": 1,
+      "utc": "2026-12-12T15:06:32.832559+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part108": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "0886730b4a21a0365a1cf78322621a09be447f8cc6b44b55578fae9df8455932",
+      "module": "Colours.Part108",
+      "object": "6d766446a3290d32413268b462cdb60828050f11642bda09ffcb360b402f0ccd",
+      "ok": true,
+      "output": "'L128.Colours.Data.row108' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 19.71787,
+      "source": "d11a5d7e35f47110daf6d6f54dcaf7c8d8fdab7d383b2f9810b6b35e704aa460",
+      "threads": 1,
+      "utc": "2026-12-12T15:06:54.906757+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part114": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "9080dc4d4f76b1b1c3d1c7e68d89ec19829b63c82313ff18e0d81202f37a026f",
+      "module": "Colours.Part114",
+      "object": "d0ff6d9c3350fd638cb2d5021c185b891ff9d51c5c6958748cc33c4570ee331e",
+      "ok": true,
+      "output": "'L128.Colours.Data.row114' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 18.91694,
+      "source": "29f3ec37ea7e42ceef598fbcac9623ca59ab8f8e0451b2415f32c69231d83111",
+      "threads": 1,
+      "utc": "2026-12-12T15:07:16.768762+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part120": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "adac7bf1e0aa5c5723e413817590f43d8ba17c3c2708aa1182bef7aee92981cd",
+      "module": "Colours.Part120",
+      "object": "1520a8e0d8edd77cd669ce2d829a192dafd7d7eb8c17fc11a6b916a0c0db395d",
+      "ok": true,
+      "output": "'L128.Colours.Data.row120' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 20.47271,
+      "source": "f628ad5a083ff514b1ad4a8b31c30717fb4fef8497a0ff02a033b4d8997321c6",
+      "threads": 1,
+      "utc": "2026-12-12T15:07:37.255489+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part126": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "33a8788a4e7a320f0b787edbd4c436d4f97a521db2f88e708aec78a7a4f6a684",
+      "module": "Colours.Part126",
+      "object": "b20494c788885a49760967d021fcab234a4e0f880bee81c2f5e64bcd54ba48b6",
+      "ok": true,
+      "output": "'L128.Colours.Data.row126' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 20.21027,
+      "source": "6adc7f74036f293b4664c4ec5783a85a7a21b49d83e5d224a6b7e7db9e6db6e8",
+      "threads": 1,
+      "utc": "2026-12-12T15:08:00.410004+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part132": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "6ae6308bcb99031919159ddc09ec6299093454c8687856977d6a1e7053bbc1a1",
+      "module": "Colours.Part132",
+      "object": "5dce495333838072c41225eacfbb79dce99a997162bfbf3de49c2b49aa8ff144",
+      "ok": true,
+      "output": "'L128.Colours.Data.row132' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 18.29363,
+      "source": "46ebd70793336b711c9ac88f92282ce28d47be6afe4c07587eb91b7d58fa13a4",
+      "threads": 1,
+      "utc": "2026-12-12T15:08:18.716882+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part138": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "e56eeb862d9a9714ca1e78b9b38b74c8105a40843c9919989521be915f12b639",
+      "module": "Colours.Part138",
+      "object": "73f1e996ff61beebb62ea801a681ba2a74d944b58e2e416bbccfe1c6bdbb60f5",
+      "ok": true,
+      "output": "'L128.Colours.Data.row138' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 19.73578,
+      "source": "9be917a302c1da1b2396e190eb1f38ec126b4ca8b68b335003e3c3dfd3781299",
+      "threads": 1,
+      "utc": "2026-12-12T15:08:41.400704+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part144": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "0ab3cd0a877d716b265f1c0ab2fa634ec6fac9ae13c4946c4b5e44a9e077e1f0",
+      "module": "Colours.Part144",
+      "object": "28ca719f3a77dcee08f845c62c3e89f97ca49e511cad9df874078cf3038988a3",
+      "ok": true,
+      "output": "'L128.Colours.Data.row144' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 20.12069,
+      "source": "d8c2656d1a6cc4f46f143a0664b67b67a434f6b80b679d4ac4bf9d68d9d16a05",
+      "threads": 1,
+      "utc": "2026-12-12T15:09:04.473196+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part150": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "0aa114a025e84b1a83e38d9746d50c51eb1c770b1432a871d8676bbf8187a37a",
+      "module": "Colours.Part150",
+      "object": "4f845b43338ea7bc836024780ce67c1d58c656fe2ce63bbe7cc945c11c9d530b",
+      "ok": true,
+      "output": "'L128.Colours.Data.row150' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 20.53079,
+      "source": "bf0299d1b8df17a96bac391e37d2834b4bcdb78bb56c3301edd4b9efef6492fa",
+      "threads": 1,
+      "utc": "2026-12-12T15:09:25.016662+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part156": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "88e876c4871bbacb510cc3623896310ffe94e573712c6f63e05aebccdb1824d8",
+      "module": "Colours.Part156",
+      "object": "a7488abcf12950abc0bc3e5df0dd93c6c1ef94cd643bac9aa16e69001bc8665f",
+      "ok": true,
+      "output": "'L128.Colours.Data.row156' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 18.69161,
+      "source": "9ce1479bb6b2f8822224f1447912451bd2b5de07baab8c6c920167febb20b876",
+      "threads": 1,
+      "utc": "2026-12-12T15:09:46.655737+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part162": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "ce70e17759f276314b118ddb9f0d461427e475bc9e9141300af6881d3ff6939a",
+      "module": "Colours.Part162",
+      "object": "44cc5910caaaed2e9e1bc53c3ed6befc97704a0a50e4adb4c0c8c13b185f7893",
+      "ok": true,
+      "output": "'L128.Colours.Data.row162' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 19.01612,
+      "source": "71e7f1721f4e559d246c779206d57a7cc2b8a19e5874f2d43c0e0d847e598227",
+      "threads": 1,
+      "utc": "2026-12-12T15:10:05.683603+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part168": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "8a326ddcb3912e80b7d950fbf98a7cc3975e110acccf6391af1bc21cb68a5fa2",
+      "module": "Colours.Part168",
+      "object": "ddfbb9ace6e8bf942245673fa6b7a9934766c569e27547f7b44ab3dab42a0a85",
+      "ok": true,
+      "output": "'L128.Colours.Data.row168' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 18.62402,
+      "source": "d40934ddee58bc653b81566a1b28aae6c535e489f447755b555795857b6017fd",
+      "threads": 1,
+      "utc": "2026-12-12T15:10:27.243929+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part174": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "246516fe2d861f04b57dea150d76f642ece519ff9d7c7b2c3f7111e744663b08",
+      "module": "Colours.Part174",
+      "object": "88f0c9110238e83ab1547bc73847fd1b8a1886ecd51dc6c967e711fb57833e7f",
+      "ok": true,
+      "output": "'L128.Colours.Data.row174' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 18.79244,
+      "source": "3f7390f98fe716555ba3d23a35953aa5b7b2cc41e661b1a1c9577783f9743f76",
+      "threads": 1,
+      "utc": "2026-12-12T15:12:03.286893+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part180": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "52caa1e8d04884c50d16822e92325a67e67cdaffb7a1d753b79742670e3cd883",
+      "module": "Colours.Part180",
+      "object": "9d795c040cfecbd4e1b799cc3ff55a49aacc296e389e8a37b421c99fee4cd41b",
+      "ok": true,
+      "output": "'L128.Colours.Data.row180' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 18.7037,
+      "source": "759bb9c47f542aac5a9704b5001c68a3b8a6d0fb6a4f06d77d15f29cd2190a08",
+      "threads": 1,
+      "utc": "2026-12-12T15:12:26.322367+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part186": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "529cb9a43ec249d2c95e08a08037ffac708801cb0386728c880aefb358e18909",
+      "module": "Colours.Part186",
+      "object": "f1792cea961a07b28d3e8a629371e0d5c70e9b87b9a0b3963ef3cf63452dbbf3",
+      "ok": true,
+      "output": "'L128.Colours.Data.row186' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 18.74177,
+      "source": "8b7f23eb709038c293c1e802d1451244e9a3400e6f9ac5cd3d02211ba77023d2",
+      "threads": 1,
+      "utc": "2026-12-12T15:12:48.020448+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part192": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "0bc770748e1483c1ddc64c55a2e490e520733610cb2e91d153698a4f7c8083b8",
+      "module": "Colours.Part192",
+      "object": "cc28f65b8b402f058602b6e0d48da5bf53c64a943ddb4f19a527edfafa3b4692",
+      "ok": true,
+      "output": "'L128.Colours.Data.row192' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 18.16308,
+      "source": "cc65c40dcf1aa60e04fbd7082abd9ae8011646108488a25352c57314b54069f9",
+      "threads": 1,
+      "utc": "2026-12-12T15:13:06.193404+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part198": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "684b82ff792bf88ee0b6709843c7b8a09f3f5cb5ac40d8d842d936952514345c",
+      "module": "Colours.Part198",
+      "object": "e91ec575bf5a2777b74fddd6749727322b6406aac2503d18537d24253ba52d2e",
+      "ok": true,
+      "output": "'L128.Colours.Data.row198' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 18.78557,
+      "source": "47dc6153dc2a9d2f8256d9842803ab5e2e7b44bcc18c37f36dd4ac0d50d44313",
+      "threads": 1,
+      "utc": "2026-12-12T15:13:27.923165+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part204": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "fc118a0cb28008f906da92ce55c5deaf6015878b8b964f8c922b28b3a13e4162",
+      "module": "Colours.Part204",
+      "object": "90c2fe1ca6ebfe33227689147a9051bf3dbbdff31864c8625b36affc4aa6b5ce",
+      "ok": true,
+      "output": "'L128.Colours.Data.row204' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 19.68651,
+      "source": "ad39c91b0bfa3de67f76f204630ea7d8fc169acbd9856c59102d2d0d2af386eb",
+      "threads": 1,
+      "utc": "2026-12-12T15:13:47.622524+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part210": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "43c6386cf0335b4d0b0c03c46ef9701ca5d4a1dde3297884c1feb230f640f409",
+      "module": "Colours.Part210",
+      "object": "8a9e8afe345017e959e7d5dc1af5c01704cf371b5869576a469ee77d30eafba8",
+      "ok": true,
+      "output": "'L128.Colours.Data.row210' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 18.90247,
+      "source": "926345e04c6f06aed0bac0207ae047a64b3ed6e881cdb697e7e3b8d80ff180b7",
+      "threads": 1,
+      "utc": "2026-12-12T15:14:06.536563+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part216": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "2b227e94507ca6931ea97154b4e46ed0298121b68240d056e934834ac5e69334",
+      "module": "Colours.Part216",
+      "object": "719b5af62073ab8282c0e1e806c3dea78293eee6f4fb535ccccd3f65db0a7a0c",
+      "ok": true,
+      "output": "'L128.Colours.Data.row216' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 19.15316,
+      "source": "e02ccf82283ce9e4f3085f85c1e12c31a98e5a6659a15836f20a660a2c8997cc",
+      "threads": 1,
+      "utc": "2026-12-12T15:14:30.021131+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part222": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "c57cdb733fc6f0a16a7e6b84bb960803bc80558ea499f7eb2e98fd6756b0024c",
+      "module": "Colours.Part222",
+      "object": "7d6759f4ee5f5433a289a149a2959df9c2a1f49ba12fcd6e4502f11333b99b62",
+      "ok": true,
+      "output": "'L128.Colours.Data.row222' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 20.29531,
+      "source": "611175aef91083d8ed0ae865b7cedfd8e576cb0d22569a8bf5cc26297f9720fb",
+      "threads": 1,
+      "utc": "2026-12-12T15:14:53.265018+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part228": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "0218f0e21eb2b833ae115a0d290b4dd490588519425aff2820a90030598cdd43",
+      "module": "Colours.Part228",
+      "object": "ab0a4cd3f434ff0012e160719b22ec044f0a20ebbe33654da04ab219187a4650",
+      "ok": true,
+      "output": "'L128.Colours.Data.row228' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 21.14829,
+      "source": "3d13b4019bd96cf9069a11a78e233605714dfb3b1573724fbc7cb2872066402f",
+      "threads": 1,
+      "utc": "2026-12-12T15:15:14.424269+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part234": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "3f9cfc5acbed854cec41c36971849a767a8a22201bde75bc2136d71fd25f2bc0",
+      "module": "Colours.Part234",
+      "object": "1126ab2c195db54fbbc78c49241eb84caf60ef3ab3f1384930249bbec66d12b7",
+      "ok": true,
+      "output": "'L128.Colours.Data.row234' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 19.68736,
+      "source": "d4766c96d0db855dd0fd2def8fa4c1abea1ff9e8c7566aac099ea691a60c55c5",
+      "threads": 1,
+      "utc": "2026-12-12T15:15:37.058191+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part240": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "f12ef01b73d2b675bccc420a621e6b69e1611e8f4142f31d13abb082bc463579",
+      "module": "Colours.Part240",
+      "object": "3368f28d247c41104146f03487d4690002fc77a50f18ed7cdf97a684419dbdf0",
+      "ok": true,
+      "output": "'L128.Colours.Data.row240' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 19.09126,
+      "source": "47d82aa52da81c7d32e855d8884d5f814aea098176e5c4b1fdf124555da72b27",
+      "threads": 1,
+      "utc": "2026-12-12T15:15:56.161404+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part246": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "81b165e26233af35b4ea6402c2afebb023553d6d53dd77bb78358a4ddfa1cb6c",
+      "module": "Colours.Part246",
+      "object": "39b027ab7c1ed198f2f73efa3dd279ce1c0d88e116bb25b926e65c0f5e417604",
+      "ok": true,
+      "output": "'L128.Colours.Data.row246' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 18.40792,
+      "source": "52eb4f1701d5ba20b99a870d7c1b181aaba59b7a1f8249ec4168d3968e92c229",
+      "threads": 1,
+      "utc": "2026-12-12T15:16:17.516326+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part252": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "a176891dde07cee0edbe92e9859e16dc39386f424abd06da0f6e06c98e515b08",
+      "module": "Colours.Part252",
+      "object": "479db54ff4727d741e7aaef3aa6f94e1d0b01ad66d82d7e8df05922a642e885b",
+      "ok": true,
+      "output": "'L128.Colours.Data.row252' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 17.96098,
+      "source": "d3d427c88480ac4198afc2620cb60a43ad5400acaf7fa11a7af28fb8e4ed5584",
+      "threads": 1,
+      "utc": "2026-12-12T15:16:38.412932+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part258": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "72bc706d5981d584f75a878208905360eb940edc404a76b66158eebf45884c7f",
+      "module": "Colours.Part258",
+      "object": "6555c7abfba3e0696ab643a1c0bc7d0172271a0b3e5af4bc078e0e6e9f69ccb9",
+      "ok": true,
+      "output": "'L128.Colours.Data.row258' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 19.59195,
+      "source": "51685cf33bf480f9893b29cba691af6609ca5e6b5b62b077c8c5d95eab89b934",
+      "threads": 1,
+      "utc": "2026-12-12T15:16:58.013781+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part264": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "bed6dfd6c6dd0c9e264d84ee3947b68ad64f683181c67b8ede58224bd34a11c1",
+      "module": "Colours.Part264",
+      "object": "16214a0324425a45a22e99d0a461db914a240d3bb9c38d681c85c3c2c5a4e9ee",
+      "ok": true,
+      "output": "'L128.Colours.Data.row264' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 19.28012,
+      "source": "df711a65462f25ecae892745d58fd9886f05067d65389e1ddd233cd9bc13a5e4",
+      "threads": 1,
+      "utc": "2026-12-12T15:17:20.255739+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part270": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "3d8ab937ca35688f22a860722ab1ca15abd69c0a86bcc713b0b1b8dfc18b5250",
+      "module": "Colours.Part270",
+      "object": "e5c51f1220d096ff08afc67242c24bff51e3c913814263343d93caa6246696a7",
+      "ok": true,
+      "output": "'L128.Colours.Data.row270' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 19.36843,
+      "source": "84cf672edadb4f031e6685fe44ef4b7f5e1bbc961ce5b854d5f3c581970c3650",
+      "threads": 1,
+      "utc": "2026-12-12T15:17:39.635484+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part276": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "db7e26f9426aaa057b9d806e1b3e19e88ffef55faa6c038e66a650202fa647ce",
+      "module": "Colours.Part276",
+      "object": "15ce0c4c67abbab58b48153ac7cb9129c8aeb728d05ac500bbea5a6b7e03daff",
+      "ok": true,
+      "output": "'L128.Colours.Data.row276' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 19.70345,
+      "source": "2d9e3113cb05c6685eed3dbc6e30a4dfe4a0d6dc6d0018b19fd11de911778cd5",
+      "threads": 1,
+      "utc": "2026-12-12T15:18:02.286005+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part282": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "019cfe8de6fb1dae898e51fc4748fe44506cc81eca02a21a04ebee9122109dc9",
+      "module": "Colours.Part282",
+      "object": "c4d477491ebf658ea1409e107e33d71969542661fb0bdc638d7a23f00923d8ec",
+      "ok": true,
+      "output": "'L128.Colours.Data.row282' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 21.10856,
+      "source": "2a293482fbf076886f95d169ec0e0e3bfb706967891ac210fed2e31568baf597",
+      "threads": 1,
+      "utc": "2026-12-12T15:18:26.341280+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part288": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "b651a894cb81da318c0bff7c504887f7e74dd705b88dc1d90ad00fba4baedcbf",
+      "module": "Colours.Part288",
+      "object": "edc45e6371638b6c435d17dcb215268fa89d8d14eba732940ecffabb8627aacc",
+      "ok": true,
+      "output": "'L128.Colours.Data.row288' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 20.06391,
+      "source": "3c314e7030d9a7b44ab64642e0af57638b3a84b628112414eaed900aabde0bd8",
+      "threads": 1,
+      "utc": "2026-12-12T15:18:46.418952+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part294": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "5c330151eca4b2f855fc0938938da8b0418b67664002771ff1d03202fb432bc0",
+      "module": "Colours.Part294",
+      "object": "ed15bda33a06849e433d911ba9cceba5a2552aa99a93f95e675ad345bf478ecf",
+      "ok": true,
+      "output": "'L128.Colours.Data.row294' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 19.73811,
+      "source": "36bcaf2a94dbdd07dc0f74b116b4e19c2791d19be5f116cceddcccc43724a4f9",
+      "threads": 1,
+      "utc": "2026-12-12T15:19:09.102819+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part300": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "2140e8ffcdf3945e43aa45c472a38e417b4919c70b8e20eb3c6ac601f2af9fd4",
+      "module": "Colours.Part300",
+      "object": "f8c2e9ab42359cd1b2dc19529acd24ee9e3fd562c438bf73e141a9cbe0864858",
+      "ok": true,
+      "output": "'L128.Colours.Data.row300' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 19.20151,
+      "source": "b79843a6bf36e6e18d7cbf1f2eb9590567c77da60b8eeb244d38c21784c43ef4",
+      "threads": 1,
+      "utc": "2026-12-12T15:19:28.318813+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Part306": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "5513d5c828244bd82153a522d087a85f011365c2d059220878eb86d69de55b6f",
+      "module": "Colours.Part306",
+      "object": "8e756cd109ff8f4c59ea0fca28fb01a483ed7667885378ae7bf33361d2c0fb4b",
+      "ok": true,
+      "output": "'L128.Colours.Data.row306' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+      "seconds": 5.83533,
+      "source": "99574488ff3896bf1fcbbe8cf88c81ed664155ee07debbde59f56e19f4dc2cdf",
+      "threads": 1,
+      "utc": "2026-12-12T15:19:37.105184+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Physical": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Bound23.Minimum": "f208d20099097ac464fcfbb72525bd38a327376b96413f49108ee06b45379646",
+        "Colours.Separation": "9ffd311fb0b08eb33e5f0268853aace2919d5fe279734ef8d18b1af9f0ca75ab"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "e95e9de0d02db09f788cbba2d0de024c001f6f1a60eeb5a12b8ef6f8697d163b",
+      "module": "Colours.Physical",
+      "object": "a8c1833f8a64b88590a36069574d6bddc81a1d8bc7583220ab0c42696184bfd4",
+      "ok": true,
+      "output": "'L128.Colours.attained' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.49704,
+      "source": "f42e32a6e6f797addca645f2077c9f76b33c242fb01fc423589de54130539fb3",
+      "threads": 1,
+      "utc": "2026-12-12T14:57:24.118411+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Pivot": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Choices": "598e1da43778ed690370d0a095a72c026ae40ec9ff1e05ef27c090f54dc607e3",
+        "Colours.Quota": "8f77dfeaafac268659223c5c80bc05032dd5197beee514976f45194352e0e22b"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "3ff8775489ebeb4e35d291999566650e0721999b3230ced1a86491a2731fa471",
+      "module": "Colours.Pivot",
+      "object": "dde2a1cd9f3653c1dda617a446cefb72db047fbee785383c1667a7c8e36209ab",
+      "ok": true,
+      "output": "'L128.Colours.selectV_earns' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 2.7456,
+      "source": "210f8e49449931a2c59e688c16ba4fa7d798e05d77f735a52d08821defab62dd",
+      "threads": 1,
+      "utc": "2026-12-12T14:39:34.849230+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Prefix": {
+      "axioms": [
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Marks": "d74df776747fdfbea65df842d6822b5ec9194b975497f51324169fbb4c35f66b"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "b522bd1abc7abfaa75a379abebe7d4ece8b57c215de7ba459fd72f0049ee5545",
+      "module": "Colours.Prefix",
+      "object": "a6c26f9ea3b02491e48f564859e345ceeefe867eba27a82f0e4bd3a32252247f",
+      "ok": true,
+      "output": "'L128.Colours.fixed_5' depends on axioms: [propext]\n",
+      "seconds": 3.05293,
+      "source": "819a6c4230f67b06b721044b6916bebbf08fea3c8f6193c687150682f74d1df6",
+      "threads": 1,
+      "utc": "2026-12-12T14:32:08.610944+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Price": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Quantile": "04374f33acc22408758af34f45c5a7ff14c2f13f3520b81ba68fe682072f5173"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "2f1fde7218014c12779e710ac5733f77efb1b381f20bdd8bda97e4234bcc0e7b",
+      "module": "Colours.Price",
+      "object": "d5ed67e93439bb0a9353fa954a6d8785bee9cb7e1af40f31b8ed7aa97d436f31",
+      "ok": true,
+      "output": "'L128.Colours.cost_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.price_increase' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.can_complete' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.deficient' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.37555,
+      "source": "5cd200dca486a8e9c596506a9629f94ea99ea07c2a4544b5c14b8d964c7118c6",
+      "threads": 1,
+      "utc": "2026-12-12T14:14:14.977073+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Quantile": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Intensity": "695f8044d3734a5dda484693741437ec31df6267e932f6b0b1d5e5671c7f2738"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "04374f33acc22408758af34f45c5a7ff14c2f13f3520b81ba68fe682072f5173",
+      "module": "Colours.Quantile",
+      "object": "4f9b3d9eafdfaa242a99c94e9a57c31693b111da6080462493236779bc3ade21",
+      "ok": true,
+      "output": "'L128.Colours.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.quantile' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.38582,
+      "source": "1013b9d80711dece8045d8ab158f0fee0569306910d60c45ef4b618cd31d1699",
+      "threads": 1,
+      "utc": "2026-12-12T14:13:31.747235+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Quota": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Benefit": "0ab2166451cadb2e24d5580465844af48acb93a21d77733efaf5d96f275ffa23"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "8f77dfeaafac268659223c5c80bc05032dd5197beee514976f45194352e0e22b",
+      "module": "Colours.Quota",
+      "object": "37ff875ea97d1f5ca350e1c7236b0180962e6cd2d0f22d75e77ce216c92ed380",
+      "ok": true,
+      "output": "'L128.Colours.quant_pay' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.quant_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.13282,
+      "source": "ee25f6e5174d3968d52775f893a2e5a06705ba054a1f402a39feaad348f9ae91",
+      "threads": 1,
+      "utc": "2026-12-12T14:39:32.089747+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Reader": {
+      "axioms": [],
+      "dependencies": {
+        "Colours.Dossier": "b6a728adb2cb39bba83cce01881fc45df2c0498c3e8412e02e05e81e55a119b2",
+        "Even.Binary": "9bd14a20cd607beb8d014da868705e420ee867d19a840ed0dfe7d9832727137c"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "c23703406c49665077f9595d8740efcbe431f13b4331173480c51a0c0a6ed065",
+      "module": "Colours.Reader",
+      "object": "be3f5832e8d593eba2dafc3d45f07c38b0a6b7da675adaee46169d9eb94e716a",
+      "ok": true,
+      "output": "",
+      "seconds": 2.60825,
+      "source": "5cd27c6e11657db95698c9576bb7b653db63556344e3e78ed6850b12b90ce297",
+      "threads": 1,
+      "utc": "2026-12-12T14:44:15.061649+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Reduce": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Ledger": "fff7f6891a0cff5440bb431eede2a2e42efce598d1e9d3adb581b79bba528e0f"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "ad3ee26f35001633b09a40773c852a791fe53fdfeb69d38fc4e9e128c86bcfd4",
+      "module": "Colours.Reduce",
+      "object": "548f862c786f2e2a9d7c8714c4698848d59a5c21c4a5e909a22760cc13b666fc",
+      "ok": true,
+      "output": "'L128.Colours.after2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.afterJ' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.15602,
+      "source": "4316656b66862417df2e0cda026a1708a77faef455ff7e85d9675530020be629",
+      "threads": 1,
+      "utc": "2026-12-12T14:24:04.747096+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Reorder": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Factor": "82377d34268605198d21d06b4cfdfdad25b4d415781689a2a9763fca6c681ddb",
+        "Colours.Orders": "0418f5cbf717ff496c9a75cf40b9ac70b26a939d308f57b92d22d8b991170f58",
+        "Colours.Physical": "e95e9de0d02db09f788cbba2d0de024c001f6f1a60eeb5a12b8ef6f8697d163b"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699",
+      "module": "Colours.Reorder",
+      "object": "bc084d8ba62c9b61d1e21b7eb167d8e35dba1b137478419b83d0b20946bf012f",
+      "ok": true,
+      "output": "'L128.Colours.Data.confirm' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.Data.orbit_check' depends on axioms: [propext, Lean.ofReduceBool]\n",
+      "seconds": 7.75795,
+      "source": "3ff19136838680294aafb9dc223c798a58af1c476f378d241afb5a2fc1532638",
+      "threads": 1,
+      "utc": "2026-12-12T14:59:08.922669+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Sample": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Coins": "1afde2384dfa7173125a37e9009d3d6393347c31ec65edfda7833b439dacedb0"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "f0f9a4fd1d5045696b29aab9c76b913090ccdc6abe07283949e9b6da19f1e373",
+      "module": "Colours.Sample",
+      "object": "fbbdf10afe294bac869a71a06823506a0d745ff381cd682091291589986399a5",
+      "ok": true,
+      "output": "Colours/Sample.lean:38:0: warning: automatically included section variable(s) unused in theorem 'L128.Colours.Coins.toss_mean':\n  [Fintype V]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype V] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\nColours/Sample.lean:43:0: warning: automatically included section variable(s) unused in theorem 'L128.Colours.Coins.toss_pair':\n  [Fintype V]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype V] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\nColours/Sample.lean:85:0: warning: automatically included section variable(s) unused in theorem 'L128.Colours.valid':\n  [Fintype V]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype V] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\n'L128.Colours.Coins.toss_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.Coins.toss_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.13058,
+      "source": "bb2312a7fa11a9cab59705e22499fc8f2745635ec902bfd9b94e8d5443d69ad7",
+      "threads": 1,
+      "utc": "2026-12-12T14:20:45.564569+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Scalars": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Prefix": "b522bd1abc7abfaa75a379abebe7d4ece8b57c215de7ba459fd72f0049ee5545"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "f451c30ea553ab9f73413b37c7b83810457befdf24a657315343416da54a70fd",
+      "module": "Colours.Scalars",
+      "object": "b1e0dcf86c49fb4c58fb275f99ade066cc6d66b8e9ef8b01345df38683ac76ec",
+      "ok": true,
+      "output": "'L128.Colours.large_earns' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.thin_earns' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.tangent_earns' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.pair_earns' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.78146,
+      "source": "243a7b104cc98698710a56c9f37e8d905e67755d48de32373a7a02bec7a4a923",
+      "threads": 1,
+      "utc": "2026-12-12T14:32:55.760211+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Selector": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Prefix": "b522bd1abc7abfaa75a379abebe7d4ece8b57c215de7ba459fd72f0049ee5545"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "710c8fbe567b592851d4d65d1c61fe1819d8dbf5f2d8a6ad276c229811d6f4f1",
+      "module": "Colours.Selector",
+      "object": "0da2e11d54307bdbacbef0c846ab38d5bcc1cb311f689113bc434136e0e2e3ca",
+      "ok": true,
+      "output": "Colours/Selector.lean:29:0: warning: automatically included section variable(s) unused in theorem 'L128.Colours.smooth_range':\n  [Fintype V]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype V] in theorem ...\nnote: this linter can be disabled with `set_option linter.unusedSectionVars false`\n'L128.Colours.smooth_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.variation_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.trade_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.62339,
+      "source": "4947751ecbb0143ad2d04e6ec1bcb4199dc231e489a5292d80d50317fb2dd948",
+      "threads": 1,
+      "utc": "2026-12-12T14:34:54.351832+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Separation": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Dossier": "b6a728adb2cb39bba83cce01881fc45df2c0498c3e8412e02e05e81e55a119b2"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "9ffd311fb0b08eb33e5f0268853aace2919d5fe279734ef8d18b1af9f0ca75ab",
+      "module": "Colours.Separation",
+      "object": "850a762748160c972970817d94ab116cd0fb8e95dcf873b3c3c8182dabfffd20",
+      "ok": true,
+      "output": "'L128.Colours.paid_expense' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.transfer_defeat' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.00838,
+      "source": "4f4e5d1c048ea8817dbefe73d9f4ea014a8e9cb83226a9b739b20fe8b2658481",
+      "threads": 1,
+      "utc": "2026-12-12T14:50:07.756608+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Spread": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Envelope": "d838328ff925d448bdc7f142629fd0d1a0e389de4733cc448f9dcd6821c46298",
+        "Colours.Exchange": "6585ea51d33c0e51ef21a2a75ccf008a9f6e825a33421755fdebbe30a945d7a8"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "f8e7cdcfd5fcd94258ef976bea3c463e65aa7d9f53c7717503fa421d16e13a92",
+      "module": "Colours.Spread",
+      "object": "9cc376197f3f0cbc174a7374961614e47dcca0895b43eeb72e47a82a3e6abc18",
+      "ok": true,
+      "output": "'L128.Colours.spread' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.trade' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.1958,
+      "source": "45bd8a300c7747510eeb79abd44e2b1b1116d1a8dc5bd8696a0d9f8ced16ddd1",
+      "threads": 1,
+      "utc": "2026-12-12T14:12:19.972137+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Squares": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Balance.Gram.Positive": "4b0cda4e3c3f73cb07e778e75e35454c4faa0ff9e292a482e24984f753340a2d",
+        "Colours.Pivot": "3ff8775489ebeb4e35d291999566650e0721999b3230ced1a86491a2731fa471"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "35f04b6ccbc6180c945147f91ef613378aea3dc14bff3ae57244ea364250e7cc",
+      "module": "Colours.Squares",
+      "object": "8187f257745fdf2d9a3b5e5032544d38308fdc0e6a7153525a1c3bd5a84fa671",
+      "ok": true,
+      "output": "'L128.Colours.square_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.square_triple' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.64781,
+      "source": "c33a78e3a8319e5126726a1b906c53fc7d36cad6a215f5cbfd8004687faeb7f6",
+      "threads": 1,
+      "utc": "2026-12-12T14:41:30.334068+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Swaps": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Selector": "710c8fbe567b592851d4d65d1c61fe1819d8dbf5f2d8a6ad276c229811d6f4f1"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "9e3a115dea15e9204e69452ab7647fa93313d1d3048f856b0f961fb384ed988b",
+      "module": "Colours.Swaps",
+      "object": "561beda56482b315814a063d8ea32d99212fbce53f7133c3fd128c8210c36465",
+      "ok": true,
+      "output": "'L128.Colours.swap_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.swap_affine' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.49046,
+      "source": "efdf2023694b0db75d408707b0fc30aa14225eacbef8485a18f5388bb5e07283",
+      "threads": 1,
+      "utc": "2026-12-12T14:35:40.179695+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Symmetry": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Sample": "f0f9a4fd1d5045696b29aab9c76b913090ccdc6abe07283949e9b6da19f1e373"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "e2bd769c5a8bb823d681ca9f751aed584ed14572c811e1bbd7780e96780bc481",
+      "module": "Colours.Symmetry",
+      "object": "b925e98cf829c610fc24adeda8974821e03b4287e980d36210a48835437eaada",
+      "ok": true,
+      "output": "'L128.Colours.view_reorder' depends on axioms: [propext, Quot.sound]\n'L128.Colours.reorder_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 2.78218,
+      "source": "b6c43eecbcd0d7a4af3b66b3cf37a8e493145500f91b4cb554d22dfbd99db86e",
+      "threads": 1,
+      "utc": "2026-12-12T14:21:22.180559+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Threshold": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Price": "2f1fde7218014c12779e710ac5733f77efb1b381f20bdd8bda97e4234bcc0e7b"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "ca24f8130a06ff876c44255fcf35f7061b5d5d4eeb785b8eca1cc9e7b5174048",
+      "module": "Colours.Threshold",
+      "object": "39d8967a1f186cc1a1bbf733d035528074342474a2fc3417edf69b42d9f5aeab",
+      "ok": true,
+      "output": "'L128.Colours.slope_range' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.slope_reserve' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.1198,
+      "source": "0c94c8bd9ccef391a1061382dfa89fcd756c26109ca0b707307dbe2d4e98433c",
+      "threads": 1,
+      "utc": "2026-12-12T14:14:59.479199+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Windows": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Marks": "d74df776747fdfbea65df842d6822b5ec9194b975497f51324169fbb4c35f66b"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "8f630413594c215f27d0009cd0ddc79046a710b5cb7d7f7517de6d5efd4b6d18",
+      "module": "Colours.Windows",
+      "object": "498e193604bb766d42e5cd4021775b14a78b37e7c9de4099c3f355e1df25daf7",
+      "ok": true,
+      "output": "'L128.Colours.Panel.earns' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.Band.earns' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.93841,
+      "source": "79666cd380d33dcb0f8f845b2def6b07f14f2a27a1a500a84fb067e8d201daad",
+      "threads": 1,
+      "utc": "2026-12-12T14:32:15.489867+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.WingMeans": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Colours.Wings": "79d3ad603d85a1f61339a46c62928b95d90a34c0bab744ee1548e65a314f06dc"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "d984184f699a587430b1ed694f15714535b209595e67619579f5e51709b01bfb",
+      "module": "Colours.WingMeans",
+      "object": "f0fd62b6fbac6d18ea2e4c29946bd17572acc40aa7d4611fe0bcae308611b343",
+      "ok": true,
+      "output": "'L128.Colours.nonneg03' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.nonneg22' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.nonneg41' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.nonneg12' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Colours.nonneg31' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.77023,
+      "source": "1c45e4f8ec652b24e60ad77aa0205dc3c8dc62639e67a549d61ded03bafcb883",
+      "threads": 1,
+      "utc": "2026-12-12T14:42:41.771022+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Colours.Wings": {
+      "axioms": [],
+      "dependencies": {
+        "Colours.Squares": "35f04b6ccbc6180c945147f91ef613378aea3dc14bff3ae57244ea364250e7cc"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "79d3ad603d85a1f61339a46c62928b95d90a34c0bab744ee1548e65a314f06dc",
+      "module": "Colours.Wings",
+      "object": "bdc357893e0f2cc3607e9c5e0e853701563b1e7a06633934b5ccb7deb376fa66",
+      "ok": true,
+      "output": "",
+      "seconds": 2.94002,
+      "source": "7c2ae5f4b2e03050873b63063774c6a8d200bda81513f6066ec6be72403d8898",
+      "threads": 1,
+      "utc": "2026-12-12T14:41:33.287333+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    }
+  },
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+}

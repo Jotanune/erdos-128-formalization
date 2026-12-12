@@ -1,0 +1,92 @@
+{
+  "A": {
+    "charges": {
+      "cells": 7350,
+      "host_totals": 11382,
+      "occurrences": 7170660,
+      "tables": 6
+    },
+    "geometry": {
+      "assignments": 1195110,
+      "automorphisms": 1,
+      "free_per_block": 4,
+      "keys": 35,
+      "order": 9,
+      "represented": 1225,
+      "roots": 1,
+      "transports": 35
+    }
+  },
+  "B": {
+    "charges": {
+      "cells": 252498,
+      "host_totals": 11382,
+      "occurrences": 19121760,
+      "tables": 6
+    },
+    "geometry": {
+      "assignments": 3186960,
+      "automorphisms": 10,
+      "free_per_block": 3,
+      "keys": 603,
+      "order": 9,
+      "represented": 42083,
+      "roots": 3,
+      "transports": 2438
+    }
+  },
+  "C": {
+    "charges": {
+      "cells": 4891821,
+      "host_totals": 62601,
+      "occurrences": 47326356,
+      "tables": 33
+    },
+    "geometry": {
+      "assignments": 1434132,
+      "automorphisms": 216,
+      "free_per_block": 2,
+      "keys": 3175,
+      "order": 9,
+      "represented": 148237,
+      "roots": 5,
+      "transports": 95934
+    }
+  },
+  "D": {
+    "charges": {
+      "cells": 2813256,
+      "host_totals": 68292,
+      "occurrences": 4917024,
+      "tables": 36
+    },
+    "geometry": {
+      "assignments": 136584,
+      "automorphisms": 7559,
+      "free_per_block": 1,
+      "keys": 4098,
+      "order": 9,
+      "represented": 78146,
+      "roots": 7,
+      "transports": 434543
+    }
+  },
+  "E": {
+    "charges": {
+      "cells": 2899160,
+      "host_totals": 48688,
+      "occurrences": 4381920,
+      "tables": 4
+    },
+    "geometry": {
+      "assignments": 1095480,
+      "automorphisms": 57411,
+      "free_per_block": 1,
+      "keys": 23310,
+      "order": 10,
+      "represented": 724790,
+      "roots": 8,
+      "transports": 4892629
+    }
+  }
+}

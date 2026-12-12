@@ -1,0 +1,25 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+% \MRhref is called by the amsart/book/proc definition of \MR.
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{1}
+
+\bibitem{BCLNV}
+J{\'o}zsef Balogh, Felix~Christian Clemen, Bernard Lidick{\'y}, Sergey Norin, and Jan Volec, \emph{The spectrum of triangle-free graphs}, SIAM Journal on Discrete Mathematics \textbf{37} (2023), no.~2, 1173--1179, \url{https://doi.org/10.1137/22M150767X}; arXiv:2204.00093v4 (9 September 2026).
+
+\bibitem{CCZ}
+Dongxiu Cai, Zhengbo Chen, and Xiao-Dong Zhang, \emph{A sharp bound for the least signless {Laplacian} eigenvalue of triangle-free graphs}, 2026, Preprint, \url{https://arxiv.org/abs/2610.14503v1}.
+
+\bibitem{Kri}
+Michael Krivelevich, \emph{On the edge distribution in triangle-free graphs}, Journal of Combinatorial Theory, Series B \textbf{63} (1995), 245--260, \url{https://www.math.tau.ac.il/~krivelev/3.pdf}.
+
+\bibitem{Razborov}
+Alexander Razborov, \emph{More about sparse halves in triangle-free graphs}, Sbornik: Mathematics \textbf{213} (2022), no.~1, 109--128, \url{https://doi.org/10.1070/SM9615}; arXiv:2104.09406v2.
+
+\bibitem{Sarid}
+Amir Sarid, \emph{Sparse halves in triangle-free graphs: a bound of 131/5000}, 2026, Public manuscript dated 4 August 2026, \url{https://github.com/aimir/erdos-128-sparse-halves}.
+
+\end{thebibliography}

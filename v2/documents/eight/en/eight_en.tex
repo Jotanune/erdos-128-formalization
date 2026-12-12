@@ -1,0 +1,276 @@
+\pdfoutput=1
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\documentclass[11pt,reqno]{amsart}
+\usepackage[letterpaper,hmargin=1.38in,vmargin=1.0in,includeheadfoot]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,booktabs,url}
+\urlstyle{same}
+\raggedbottom
+\usepackage[hidelinks,bookmarksopen=false]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[1]
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\half}{\tfrac12}
+\newcommand{\ep}{\varepsilon}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\ang}[2]{\langle #1,#2\rangle}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\cst}{\frac{16}{27}}
+\newcommand{\leanname}[1]{\texttt{\small #1}}
+\author{Javier N\'u\~nez Gallego-Albertos}
+% \address{}
+% \email{}
+% I have independently checked the mathematical statements, proofs and certificates in this paper.
+\date{}
+\subjclass[2020]{05C80, 05C35, 60G09}
+\title[A cyclic square on eight vertices]{A cyclic square separating dissociated triangle-free graph laws on eight vertices}
+\keywords{Exchangeable random graph, dissociation, extendibility, flag algebra, sum of squares}
+\newcommand{\aut}{\operatorname{Aut}}
+\newcommand{\card}[1]{\lvert #1\rvert}
+\newcommand{\mfr}{\mathcal F}
+\newcommand{\law}{\mathcal L}
+\newcommand{\B}{\mathcal B}
+\begin{document}
+\begin{abstract}
+We give a rational exchangeable law with full support on triangle-free graphs of order eight. Induced graphs on disjoint sets of vertices are independent. Every flag square with a common ordered root set and at most eight positions before expansion has nonnegative expectation. Nevertheless the law has no infinite exchangeable extension. Our separating functional is obtained by comparing a statistic on three roots with three directed statistics on pairs of these roots. In the square, the products requiring nine positions vanish by a centring identity, leaving a linear inequality on eight vertices. We verify a strict negative value by integer arithmetic. The separation persists on a relatively open set of dimension $355$ at fixed edge density. Fixing the entire four-vertex marginal gives an affine section of dimension $351$, on which we give explicit radii in two coordinate systems. The proof includes all multiplicities and a certificate for the exact ranks of the $48$ matrices used in the flag tests.
+\end{abstract}
+\maketitle
+
+\section{A finite extension problem}
+\label{s:intro}
+
+Suppose that we know the distribution of an induced graph on eight labelled vertices. Could it be a marginal of an infinite exchangeable random graph? A necessary condition is positivity of certain matrices indexed by partially labelled graphs. For an extremal infinite law we also have independence on disjoint sets of vertices. These tests arise naturally when one bounds a graph parameter by retaining a small number of sampled vertices and discarding the underlying graph.
+
+We use \emph{exchangeable} for invariance under permutations of the labels and \emph{dissociated} for independence of the induced subgraphs on any two disjoint label sets. Edges between the sets do not enter either event. The relations between exchangeability, graph limits and positivity are developed in \cite{DJ,LS,LSpositive}. Lauritzen, Rinaldo and Sadeghi \cite[Section 5]{LRS} study the finite dissociated model in subgraph coordinates and already exhibit the obstruction to extension for dissociated distributions. The extra issue here is whether the obstruction can persist on the triangle-free face after imposing a whole order of flag tests. For the algebra and symmetries of these tests see \cite{Raz,RST}.
+
+In a recent working paper on Petersen inducibility, Eriksson \cite{Eriksson} gives a rational order-eight obstruction for graphs with no induced bull or house and explains how to pass from even to odd numbers of roots. We use the same reduction in Section~\ref{s:squares}. Here we impose full dissociation as well, so already the matrix with no roots is required to have rank one. The separating functional will couple different root sets.
+
+A \emph{common-root test} chooses $k$ ordered roots with prescribed induced graph and two disjoint groups of $m$ other positions each. Evaluate the same real function of the induced graph on the roots and one group, once for each group. Multiply the two values and the indicator of the prescribed root graph. The test asks that the expectation be nonnegative. At order eight we require $k+2m\le8$ in this construction, before doing any algebraic simplification. A linear combination of functions on fewer private positions is allowed by ignoring unused positions. The case $m=0$ is automatic.
+
+\begin{theorem}\label{t:main}
+There is a rational exchangeable law $p$ on eight vertices, positive on every labelled triangle-free graph and zero elsewhere, with
+\begin{equation}\label{e:marginal}
+ \Prob_p(12\in E)=\frac{343}{1250},\qquad
+ \Prob_p(G[\{1,2,3\}]\simeq P_3)=\frac{113237133}{500000000}.
+\end{equation}
+It is dissociated and passes every common-root test at order eight. It admits no infinite exchangeable extension, even if the extension is allowed to be a mixture.
+\end{theorem}
+
+We first derive a linear inequality for every extendible law. Sections~\ref{s:law} and~\ref{s:squares} construct and verify the example. Section~\ref{s:local} shows that the separation also holds near it. The question arose in bounding the edge cost of a half of a triangle-free graph by sampling. The theorem concerns the relaxation itself. It gives no lower bound for the cost attained by an actual graph.
+
+\section{A cancellation around a directed triangle}
+\label{s:cyclic}
+
+Let $F(x,y,z;u,v)$ and $H(x,y;u,v,w)$ be real functions of the induced pattern on their five arguments. We write the positions in the order used to read that pattern. Assume that $F$ is invariant under separate permutations of its first three and its last two arguments. Let $H$ be symmetric in its last three arguments and satisfy, pointwise,
+\begin{equation}\label{e:center}
+ \sum_{j=1}^4 H(x,a_j;(a_i)_{i\ne j})=0.
+\end{equation}
+The first argument stays fixed. There is no symmetry assumption on the two arguments preceding the semicolon in $H$. For a graph on the ordered positions $x,y,z,u,v,r,s,t$ put
+\begin{equation}\label{e:form}
+\begin{aligned}
+ \mathcal C={}&F(x,y,z;u,v)F(x,y,z;r,s)\\
+ &+3H(x,y;z,u,v)H(x,y;r,s,t)\\
+ &-6F(x,y,z;u,v)H(x,y;r,s,t).
+\end{aligned}
+\end{equation}
+
+\begin{lemma}\label{l:cyclic}
+The expectation of $\mathcal C$ is nonnegative for independent draws from any probability distribution on the vertices of any finite simple graph, and for the eight-vertex marginal of any infinite exchangeable random graph.
+\end{lemma}
+\begin{proof}
+In the finite experiment use independent draws $X,Y,Z,U,V,R,S,T$, allowing equal images. The sampled graph has no edge between equal images. With additional independent arguments averaged out, write
+\[
+ f(x,y,z)=\E F(x,y,z;U,V),\qquad h(x,y)=\E H(x,y;R,S,T).
+\]
+For fixed $x$, the four summands of \eqref{e:center} have equal mean, whence $\E_Y h(x,Y)=0$. Thus $\E h(X,Y)h(Y,Z)=0$ by first averaging over $Z$. The same argument applies after each cyclic rotation. Symmetry of $f$ identifies the three mixed terms. It follows that
+\begin{equation}\label{e:cancel}
+\begin{aligned}
+ &\E\big(f(X,Y,Z)-h(X,Y)-h(Y,Z)-h(Z,X)\big)^2\\
+ &\quad=\E f(X,Y,Z)^2+3\E h(X,Y)^2-6\E f(X,Y,Z)h(X,Y)\\
+ &\quad=\E\mathcal C .
+\end{aligned}
+\end{equation}
+In the last equality each factor uses fresh private draws. The three terms need seven, eight and eight positions respectively. The discarded products of two consecutive directed pairs would each have used nine. Replacing $h(Y,Z)$ by $h(Z,Y)$ could leave a nonzero product.
+
+Now restrict an infinite exchangeable graph to its first $n\ge8$ vertices. Conditional on this finite graph, sample eight times uniformly with replacement. The conditional expectation of $\mathcal C$ is nonnegative by the first part. The probability of a collision is at most $28/n$. Conditioning only on the absence of collisions gives the required marginal by exchangeability. The expectation differs from that under the marginal by at most $56\|\mathcal C\|_\infty/n$. Let $n$ tend to infinity.
+\end{proof}
+
+This last argument also proves necessity of the common-root tests. Before taking a limit, condition on the root images. The two private groups then give the square of a conditional mean, multiplied by a nonnegative indicator. In particular these arguments cover any graphon sample, in which latent variables are independent and edges are drawn independently given the variables. One can first generate an infinite array of edge indicators and then restrict it. This avoids treating edges between shared roots as if they were drawn afresh for each factor.
+
+\begin{remark}\label{r:root}
+One may also expose two or four common positions before applying the identity. With $r$ exposed positions let $m=3-r/2$. Give $H$ a private group of size $m$ and $F$ a group of size $m-1$. Replace \eqref{e:center} by the sum over the $m+1$ possible choices of the second argument. All functions may read the incidences to the exposed positions. After conditioning on their images in the finite experiment the proof is unchanged. The three counts become $r+3+2(m-1)$, $r+2+2m$ and $r+3+(m-1)+m$. Each is at most eight.
+\end{remark}
+
+\section{The distribution and the separating row}
+\label{s:law}
+We specify integers for the example in the ancillary file \texttt{anc/eight.json}. Only its first three arrays, indexed by the keys \texttt{x}, \texttt{F} and \texttt{H}, are inputs to the construction. The fourth, \texttt{cost}, can be discarded and recomputed. We describe the indexing and all finite checks, so that a reader can implement them independently of the supplied code.
+
+\subsection{Coordinates}
+Encode a simple graph as a nonnegative integer by taking its adjacency bits on pairs $i<j$ in lexicographic order, \emph{least} significant bit first. For an unlabelled graph order the vertices by increasing degree and, within each degree, lexicographically by the sorted list of neighbour degrees. Minimize the integer over all remaining ties. This is a complete invariant. Enumerate triangle-free types by adjoining a new vertex whose neighbours form an independent set and whose degree is maximal in the resulting graph. Retain one copy per invariant. Deleting a maximum-degree vertex proves exhaustiveness. The counts from order zero to eight are
+\[
+ 1,\ 1,\ 2,\ 3,\ 7,\ 14,\ 38,\ 107,\ 410.
+\]
+
+In increasing order of the last $410$ keys let $x_J$ be the integer in \texttt{x} indexed by type $J$, and $N=\sum_J x_J$. Choose $J$ with probability $p_J=x_J/N$ and then apply a uniform permutation of its eight vertices. This is the law $p$. Each labelled copy of $J$ has probability $p_J|\aut J|/8!$. The gcd of the entries is one and $2^{60}\min_J x_J>N>0$.
+
+\subsection{Independence}
+For $k=2,3,4$ let $C_{UV}$ be the sum over $J$ of $x_J$ times the number of $k$-subsets $S$ inducing $U$ with complement inducing $V$. Put $D_k=N\binom8k$ and let $r,c$ denote the row and column sums. The three arrays have sizes $2\times38$, $3\times14$ and $7\times7$. The integer tests are
+\begin{equation}\label{e:prod}
+ \sum_{U,V} C_{UV}=D_k,\qquad
+ D_k C_{UV}=r_U c_V\qquad(\forall U,V).
+\end{equation}
+The row sums for the single edge and the three-vertex path, divided by $D_2$ and $D_3$ respectively, give \eqref{e:marginal}. Conditional on the two types, the two labellings are jointly uniform on the product of their orbits. Indeed the law is invariant under the direct product of the permutation groups of the two sets. Thus \eqref{e:prod} also proves independence of labelled patterns. For smaller disjoint sets, enlarge them to a partition and then forget the extra vertices. A set of size at most one has a deterministic induced graph.
+
+\subsection{Functions on five positions}
+For a flag keep the first $k$ positions fixed. Sort the remaining positions by the tuple of their incidences to the ordered roots and then by total degree. Again take the smallest integer over ties. Sort the resulting distinct integers increasingly. The $388$ labelled triangle-free graphs on five vertices give $218$ keys for $k=3$ and $91$ for $k=2$. In these orders read $F$ and $H$ respectively. Extend both by zero on graphs containing a triangle.
+
+For each of the $388$ words, evaluating $F$ under all $3!\,2!$ changes of order gives one value. The sum in \eqref{e:center} is zero for each word. These are small checks with integers of at most twelve decimal digits in absolute value. For instance, the first two entries of $F$ are $80395074014$ and $27857640047$, whereas those of $H$ are $0$ and $-67342142235$. On the word with a single edge incident to the first position, the centring equation reduces to
+\[
+ -67342142235+3\cdot22447380745=0 .
+\]
+There are $57$ orbits for the symmetry of $F$. For $H$ the $35$ orbits with the first site fixed give $35$ equations with nonempty disjoint supports, leaving $56$ degrees of freedom. Thus varying these two functions gives a quadratic form in $113$ variables, linear in the graph law.
+
+\subsection{Sign}
+Average \eqref{e:form} over the $8!$ orders of $J$ and multiply by $3360$. The resulting integer $c_J$ is obtained as follows. In the first sum choose an unordered triple and an ordered pair of disjoint unordered pairs in its complement. In the second choose two ordered roots and an ordered partition of the remaining six vertices into two triples. In the third also choose which member of the second triple completes the three roots for $F$, the other two serving as its private pair. The first triple of the partition is private to $H$. There are respectively
+\[
+ \binom83\binom52\binom32=1680,\qquad 8\cdot7\binom63=1120,
+ \qquad 3\cdot1120=3360.
+\]
+If $A_J,B_J,M_J$ are the unweighted sums of $FF,HH,FH$ in this order, the calculation gives
+\[
+ c_J=2A_J+9B_J-6M_J,\qquad
+ \E_p\mathcal C=\frac{\sum_J x_Jc_J}{3360N}.
+\]
+The entries agree with \texttt{cost}. With $C=\max_J|c_J|=164629819036825890290594240$, integer comparisons give
+\begin{equation}\label{e:sign}
+ -23NC < 10^8\sum_J x_J c_J < -22NC .
+\end{equation}
+Lemma~\ref{l:cyclic} therefore excludes any infinite exchangeable extension.
+
+\section{The common-root matrices}
+\label{s:squares}
+
+We verify all the tests in one finite calculation. When $k$ is even take $m=(8-k)/2$. Smaller groups may ignore vertices. For odd $k$ we have $k+1+2m\le8$ for every admissible $m$. Declare an unused position to be one more root and sum the unnormalized tests over all refinements of the root pattern, ignoring this extra root in the function. It therefore suffices to treat $k=0,2,4,6$.
+
+\subsection{Multiplicity}
+Fix one labelled representative $T$ of a root type. The other labellings give simultaneous permutations of the same matrix. Within each private group one may replace a function by its average over the $m!$ internal permutations. Indeed the joint law is invariant under the two permutation actions separately, so averaging the product gives the product of the two averages. Index rows and columns by the resulting orbits, or flags. A flag records the neighbourhood in the roots of each private position and the graph inside the private group, up to simultaneous reordering of the private positions. Both copies use the same ordering of the roots.
+
+Set $D=8!N$. Start an integer matrix $M_T$ at zero. For each host $J$, each injection of the ordered roots inducing $T$ and each $m$-subset of the remaining vertices, read the two flags on this subset and its complement among the private vertices. Add $(m!)^2 x_J$ at their ordered pair. This counts every permutation contributing to the given labelled type once. In particular
+\[
+ \sum_T\frac{k!}{|\aut T|}\,\boldsymbol 1^\top M_T\boldsymbol 1=D
+ \qquad(k=0,2,4,6).
+\]
+The unnormalized probability matrix is $M_T/D$. Its entries are strictly positive. Any two flags on the same roots can be joined with no edges between private groups, and the resulting graph remains triangle-free. This also proves that the flags encountered in the count exhaust the index set.
+
+\subsection{Forced null directions}
+With no roots the matrix is the outer product of its marginal with itself, by the $4+4$ calculation. For two roots and a private triple $P$, write $e_{ij}$ for the indicator of the edge $ij$ and $s_\ell$ for the incidence mask of $\ell$ on the roots. For each possible mask $s$ take the vector on flags
+\[
+ \sum_{\{i,j\}\subset P}(1250e_{ij}-343)
+  \ind_{\{s_\ell=s\}},\qquad \{\ell\}=P\setminus\{i,j\}.
+\]
+Each summand is orthogonal to the other flag with the prescribed root event by the $2+6$ product. There are four masks for nonadjacent roots and three for adjacent roots. In both blocks add the vector
+\[
+ 500000000\,\ind_{\{G[P]\simeq P_3\}}-113237133 ,
+\]
+now using $3+5$. For four roots take the edge contrast $1250e_{ij}-343$ on the only private pair. This uses $2+6$ again. For six roots we do not remove any direction.
+
+The checks multiply each matrix by the indicated vectors and perform elimination on the vectors, retaining a pivot coordinate at each step. The vectors in each block are independent. Off the pivot coordinates the coordinate vectors span a complement to the exhibited null space. For the rank-one block one coordinate suffices. The resulting dimensions are
+\[
+\begin{array}{c|rrrr|r}
+ k&0&2&4&6&\Sigma\\ \hline
+\text{blocks}&1&2&7&38&48\\
+\text{orders}&7&91&608&984&1690\\
+\text{nullities}&6&9&7&0&22\\
+\text{ranks}&1&82&601&984&1668
+\end{array}
+\]
+
+\subsection{Strict positivity on the complement}
+\begin{lemma}\label{l:schur}
+Each of the selected principal submatrices $A$ of $M_T/D$ satisfies $A\succ 2^{-60}I$.
+\end{lemma}
+\begin{proof}
+For a block of order $n$ after selection, initialize the symmetric integer matrix
+\[
+ B=\lfloor 2^{192}A\rfloor-(n+2^{132})I .
+\]
+Floors are entrywise. Then $2^{192}(A-2^{-60}I)\succeq B$ since a symmetric matrix with entries bounded in absolute value by one has quadratic form bounded by $\|v\|_1^2\le n\|v\|_2^2$. Write the current matrix as
+\[
+ \begin{pmatrix}d&z^\top\\z&C'\end{pmatrix}
+ \qquad\longmapsto\qquad
+ B_{\rm next}=C'-\lfloor zz^\top/d\rfloor-rI,\quad r=\dim C'.
+\]
+Require $d>0$ before each division. The Schur complement dominates $B_{\rm next}$ by the same norm estimate, also for negative entries of $zz^\top$. With the natural order of the flag keys described below, all $1668$ pivots are positive. Backward induction proves the assertion. For reproducibility a private ordering is encoded by the tuple of root masks (the first root gives the low bit) followed by the internal adjacency integer. Minimize this tuple over private orders and sort the keys increasingly. For the two-root contrasts take masks in increasing order and the path contrast last. Each pivot of the null vectors is the first nonzero remaining coordinate.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{t:main}]
+Section~\ref{s:law} gives the claimed distribution, dissociation and failure of extension. The null vectors and Lemma~\ref{l:schur} give nonnegativity on the entire space and show that the listed ranks are exact. The reduction at the start of this section handles all admissible root and group sizes.
+\end{proof}
+
+\section{An open set of obstructions}
+\label{s:local}
+For a fixed graph $F$ with at most eight vertices, let $t_F$ be the probability that all its edges occur on prescribed distinct labels. Extra edges are allowed. Isolated vertices have no effect. We use $p$ for the vector of unlabelled probabilities. Within each type the law is uniform. In the following statement $\delta p$ denotes a variation of this vector and $\delta t$ a variation of the free connected coordinates.
+
+\begin{theorem}\label{t:local}
+Among dissociated exchangeable laws supported on triangle-free graphs of order eight, at the edge density of Theorem~\ref{t:main}, there is a relatively open set of dimension $355$ passing all common-root tests and violating \eqref{e:form} in expectation. With the whole marginal on four vertices fixed at the example, the equations of dissociation in signed probability coordinates define an affine space of dimension $351$. Within it both properties and positive masses persist for
+\begin{equation}\label{e:radius}
+ \|\delta p\|_1<2^{-60},
+\qquad\text{in particular if}\qquad
+ \|\delta t\|_1<\frac{2^{-60}}{82575360}.
+\end{equation}
+\end{theorem}
+\begin{proof}
+First work with labelled graphs on a fixed set of eight positions, adjoining isolates as necessary. If $q_B$ denotes the probability of precisely the graph $B$, then
+\begin{equation}\label{e:mobius}
+ t_F=\sum_{B\supseteq F}q_B,\qquad
+ q_B=\sum_{F\supseteq B}(-1)^{e(F)-e(B)}t_F.
+\end{equation}
+Here $e$ counts edges. The second formula follows by summing $(-1)^{|S|}$ over the subsets of a difference of edge sets. A pattern with a triangle has moment zero. The change of coordinates commutes with relabelling and so is invertible on invariant vectors. Dissociation gives $t_F=\prod_D t_D$ for the nontrivial connected components $D$ of $F$, with repetitions. Conversely these equations imply independence on disjoint label sets, first for events prescribing edges and then, by \eqref{e:mobius} on each set, for induced graphs. Hence the connected moments are polynomial coordinates with a linear inverse on the image. This is the component description in \cite{LRS} restricted to the triangle-free face.
+
+For orders $2$ through $8$ the numbers of connected triangle-free types in the catalogue are
+\[
+ 1,\ 1,\ 3,\ 6,\ 19,\ 59,\ 267.
+\]
+One of the $356$ coordinates is the edge density. In a neighbourhood of the example, the probabilities remain positive and the principal submatrices of Lemma~\ref{l:schur} remain positive definite. The null vectors remain forced, using the new marginal means in the contrasts. The zero-root matrix remains an outer product. For the other blocks independence of the null vectors on their pivot coordinates persists by continuity of a nonzero minor. This gives positivity on the whole space. The separating inequality stays strict by continuity. This proves the first assertion.
+
+The four-vertex marginal fixes exactly the first five connected coordinates. There is room for at most one component of order greater than four. Hence every product in the remaining $351$ coordinates is affine. The forced kernels are now fixed. Each host's contribution per unit of mass to a normalized block is nonnegative entrywise, with sum at most one. A perturbation changes the block in operator norm by at most $\|\delta p\|_1$, by the triangle inequality and the elementary bound by the sum of absolute entries. By Lemma~\ref{l:schur}, all selected minors stay positive definite throughout the first ball of \eqref{e:radius}. The lower bound on $p_J$ and \eqref{e:sign} preserve full support and strict separation there.
+
+Finally vary the connected coordinate of a type $D$ of order $n\ge5$ at unit speed. To differentiate the inverse in \eqref{e:mobius}, choose a copy of $D$ on $n$ labels. A contributing $F$ has no edges from these labels to their complement. On them the derivative is the signed vector of its $2^{e(D)}$ subgraphs, including isolated vertices. On the remaining at most three positions the inverse gives the fixed marginal distribution, of norm one. Summing over the placements of $D$ and grouping labelled probabilities by type gives the column bound
+\[
+ \left\|\frac{\partial p}{\partial t_D}\right\|_1
+ \le \frac{8!\, 2^{e(D)}}{(8-n)!\,|\aut D|}.
+\]
+Counting automorphisms by permutations preserving degrees and then checking the edges gives maxima of the right-hand side equal to $107520$, $645120$, $10321920$ and $82575360$ in order. At $n=8$ every contribution to a given output type has the same sign, determined by the two edge counts. The last maximum is attained even after grouping. The maximum absolute column sum is the induced $\ell^1$ norm, giving the second radius.
+\end{proof}
+
+\section{Verification and scope}
+\label{s:scope}
+The integer arrays suffice to check the construction. In the directory containing the source, with Python 3.11 or later, run
+\begin{verbatim}
+python -I -S -B anc/check_eight.py
+python -I -S -B anc/check_norm.py
+\end{verbatim}
+The first program regenerates the catalogue, the three product tables, the $410$ entries of the separating form and all common-root matrices. It checks every centring equation, kernel and pivot by integer arithmetic. The second computes the four orbit maxima of Theorem~\ref{t:local}. The numbers of the example were found with the aid of numerical optimization. Neither calculation uses a solver. A separate internal check summed over all $8!$ orders per host and tested positive definiteness by exact integer congruences followed by strict diagonal dominance. The number of orders is important even when a host has automorphisms.
+
+In the accompanying Lean 4.21.0 sources, within \leanname{L128.Helpers}, the declarations \leanname{tr\_product}, \leanname{eight\_square} and \leanname{eight} give the expansion, identity and inequality of Lemma~\ref{l:cyclic} for finite independent draws. They allow arbitrary functions of five arguments satisfying the pointwise identities, including at coincidences. Their proofs use only standard foundations. The passage to an infinite exchangeable law and the local coordinate argument are given here in ordinary mathematical form. The numerical separation and the matrix checks above are exact finite computations. Computational and AI assistance was used in the search, preparation of the verifiers and exposition.
+
+The distinction between the two square constructions lies in when positions are counted. The functional \eqref{e:form} is itself the expectation of a square after cancellation in the sampling model. It separates a law that passes the indicated tests when positions are counted before cancellation. It remains to determine which further linear inequalities on eight-vertex laws can be obtained by eliminating larger overlaps in the same way, and whether the full family of cyclic tests suffices for any natural extension problem.
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

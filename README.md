@@ -1,68 +1,56 @@
-![Erdős Problem 128 — sparse halves](docs/images/research-banner.svg)
-
 # Sparse halves in triangle-free graphs
 
-**Javier Núñez Gallego-Albertos** · [Español](README.es.md) · [Zenodo](https://doi.org/10.5281/zenodo.24833292) · [Reproduction](REPRODUCING.md)
+**Javier Núñez Gallego-Albertos** · [Español](README.es.md) · [Research archive](https://doi.org/10.5281/zenodo.25121164) · [Download v2.0.0](https://github.com/Jotanune/erdos-128-formalization/releases/tag/v2.0.0)
 
-The current computer-assisted universal bound is
+**Every triangle-free graph on $n>0$ vertices has $\lfloor n/2\rfloor$ vertices spanning fewer than $23n^2/1000$ edges.** The proof works with real vertex weights, including zero weights. [Erdős Problem #128](https://www.erdosproblems.com/128) asks for at most $n^2/50$. That question remains open.
 
-$$\boxed{\beta(G,w)<\frac{477}{20000}=0.02385.}$$
+[Read the proof](v2/documents/bound/en/bound_en.pdf) · [Inspect the Lean theorem](v2/formal/src/Bound23/Final.lean) · [Check the computations](REPRODUCING.md) · [Review the assumptions](VERIFICATION.md) · [Formal evidence](v2/COMPUTATION.md)
 
-The conjectured **1/50 remains open**. The result applies to finite simple triangle-free graphs with nonnegative real weights summing to one. Each edge is counted once; a physical half has total mass 1/2 and lies between zero and those weights.
+## Why the number 1/50?
 
-**Read the new proof:** [English PDF](current_release/papers/en/bound_477_20000_en.pdf) · [Spanish PDF](current_release/papers/es/bound_477_20000_es.pdf) · [exact certificates](current_release/HYBRID_ERIKSSON_GLOBAL/ENTREGA_489/cases_477d20000/FREEZE.json) · [physical premises](current_release/HYBRID_ERIKSSON_GLOBAL/ENTREGA_489/DEPENDENCIAS_477.md).
+Give five independent sets mass $1/5$ each and join successive sets around a pentagon. Number the sets cyclically from 1 to 5. Take sets 1 and 3 and half of set 4. Their total mass is $1/2$ and only the edges from 3 to 4 contribute to the cost, which is $1/50$. This is optimal on that example. The conjecture asks whether every triangle-free graph admits a half at least as sparse.
 
-## The result and the evidence
+More precisely, let $G$ be a finite simple triangle-free graph, with $w_v\ge 0$ and $\sum_v w_v=1$. Count each edge once. This archive proves
 
-| Layer | Current scope |
-|---|---|
-| Written computer-assisted proof | 32 closed density intervals, 33 rational programs and 13,530 strictly negative host prices on 410 triangle-free types |
-| New release check | All 189 immutable certificate files, exact signs, positive multipliers, density boundaries, both complementary cases and the concrete Lean tables |
-| Lean for the new bound | 33 sign modules compiled in Lean 4.21.0; source/object identities and literal axiom logs checked; **the full physical graph-to-row connection remains unfinished** |
-| Earlier formal result | Fully assembled universal forest for 49/2000 − 2⁻⁷⁰⁰⁰⁰⁰⁰, using explicit published cut inputs; a later archived corollary improves the margin to 2⁻⁴⁰ |
-| External validation | No claim of peer review or independent specialist validation of this research |
+$$
+\beta(G,w)=\min_{\substack{0\le f_v\le w_v \\ \sum_v f_v=1/2}}
+\sum_{\{u,v\}\in E(G)}f_u f_v < \frac{23}{1000}.
+$$
 
-The new check authenticates archived independent counting receipts; it is not a new from-scratch replay of every physical-family coefficient. The first local replay attempt met the timeout; a subsequent fresh replay compiled all 33 modules and their conjunction successfully within 60 seconds each, with standard axioms only. [Fresh compiler receipts](lean_bound_477_20000/verification/fresh-compilation.json). [Verification scopes](VERIFICATION.md) describe what each command actually establishes.
+The floor in the finite result comes from rounding a physical half. For the empty graph the weak inequality holds. There is no divisibility assumption.
 
-The new result implies the former 489/20000 frontier mathematically. The dated four-paper suite retains its historical 16-origin/3,208-leaf status; this note supersedes that status without altering its frozen evidence. Smaller exploratory thresholds in working files are not accepted universal results. [Current results register](current_release/CURRENT_RESULTS.md).
+## How to read the proof
 
-## Papers and proof material
+Suppose every half costs at least $23/1000$. Choose a small sample by drawing vertices independently **with replacement**, record its edges and use the neighbourhoods of the sample to build tentative halves. The cost of reaching mass $1/2$ is the main difficulty. A [fixed-mass selection theorem](v2/documents/fixed_mass/en/fixed_mass_en.pdf) allows a part of the graph to be held in reserve, with prescribed marginals. The resulting inequalities and conditional squares give a lower estimate for a single quantity. An exact computation gives a strictly smaller upper estimate on each of six closed density intervals.
 
-The four original articles, their eight PDFs, sources and four arXiv submission packages are preserved byte-for-byte. The bilingual bound note is the current supplement to all four. Their structural, Cayley, spectral and barrier results retain the hypotheses stated in the articles.
+The two estimates use **the same 13,008 summands**. Lean derives the restrictions on actual samples, converts them to coefficients and proves the contradiction. The [formal entry point](v2/formal/src/Bound23/Final.lean) takes the graph, absence of triangles and the probability weights. The partition estimates used in the written argument, due to [Balogh, Clemen and Lidický](https://doi.org/10.1016/j.ejc.2023.103841), are [proved in the archive](v2/formal/src/Balance/Main.lean). Large finite calculations use compiled evaluation in Lean 4.21.0. This adds compiler trust, recorded by `Lean.ofReduceBool`. See the [literal axiom reports](v2/reference/print-axioms.txt) and the [independent internal arithmetic review](v2/review/public/REVIEW.md).
 
-| Article | English | Español | Scope of the dated article |
-|---|---|---|---|
-| Sparse halves: cuts, spectrum, SDP and formal barriers | [PDF](main_paper/en/main_en.pdf) · [LaTeX](main_paper/en/main_en.tex) | [PDF](main_paper/es/main_es.pdf) · [LaTeX](main_paper/es/main_es.tex) | General four-paper synthesis; read with the new bound note |
-| Central Cayley graphs | [PDF](companions/companion_01_cayley/en/cayley_en.pdf) · [LaTeX](companions/companion_01_cayley/en/cayley_en.tex) | [PDF](companions/companion_01_cayley/es/cayley_es.pdf) · [LaTeX](companions/companion_01_cayley/es/cayley_es.tex) | Exact spectral bisection and arithmetic obstructions |
-| Rigidity and stability | [PDF](companions/companion_02_rigidity/en/rigidity_en.pdf) · [LaTeX](companions/companion_02_rigidity/en/rigidity_en.tex) | [PDF](companions/companion_02_rigidity/es/rigidity_es.pdf) · [LaTeX](companions/companion_02_rigidity/es/rigidity_es.tex) | Equality models, local stability and measurable structure |
-| Inertia and minimal counterexamples | [PDF](companions/companion_03_inertia_structure/en/inertia_en.pdf) · [LaTeX](companions/companion_03_inertia_structure/en/inertia_en.tex) | [PDF](companions/companion_03_inertia_structure/es/inertia_es.pdf) · [LaTeX](companions/companion_03_inertia_structure/es/inertia_es.tex) | Spectral inertia, balance, small supports and gluing |
+## Nine papers
 
-## Reproduce the checks
+Each title opens the English PDF. The Spanish editions have the same mathematical numbering. The [article index](v2/ARTICLES.md) links the sources, submission packages, formal statements and internal reports.
 
-```sh
-git clone https://github.com/Jotanune/erdos-128-formalization.git
-cd erdos-128-formalization
-export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
-python3 current_release/tools/verify_current_bound.py --report current-check.json
-python3 tools/verify_publication.py
-```
+| Paper | Main result | Spanish |
+|---|---|---|
+| [Sparse halves below 23/1000](v2/documents/bound/en/bound_en.pdf) | The strict weighted and finite bounds above | [ES](v2/documents/bound/es/bound_es.pdf) |
+| [Selections with prescribed marginals](v2/documents/fixed_mass/en/fixed_mass_en.pdf) | Sharp expected cost $8h^3/(27M)$ at mass $h$ in total mass $M$ | [ES](v2/documents/fixed_mass/es/fixed_mass_es.pdf) |
+| [The one-third threshold](v2/documents/third/en/third_en.pdf) | The $1/50$ bound under a sufficiently small mean degree deficit, with rigidity at minimum degree $1/3$ | [ES](v2/documents/third/es/third_es.pdf) |
+| [The bipartisation profile](v2/documents/petersen_profile/en/petersen_profile_en.pdf) | A sharp curve through internal cost $3/100$ and linear stability at the Petersen graph | [ES](v2/documents/petersen_profile/es/petersen_profile_es.pdf) |
+| [Maximum cuts and neighbourhood moments](v2/documents/cut_height/en/cut_height_en.pdf) | Third-order sufficient conditions for $1/50$ | [ES](v2/documents/cut_height/es/cut_height_es.pdf) |
+| [Three colours](v2/documents/three_colours/en/three_colours_en.pdf) | Strict $1/50$ for three-colourable graphs with at most $4859n^2/40000$ edges | [ES](v2/documents/three_colours/es/three_colours_es.pdf) |
+| [Strong paths and quadrilaterals](v2/documents/paths/en/paths_en.pdf) | A bound on induced path extension and equality in a density-dependent quadrilateral inequality | [ES](v2/documents/paths/es/paths_es.pdf) |
+| [Low density](v2/documents/density/en/density_en.pdf) | Strict $1/50$ for triangle-free graphs with at most $7751n^2/80000$ edges, with a weighted version for fractional edges | [ES](v2/documents/density/es/density_es.pdf) |
+| [A cyclic square on eight vertices](v2/documents/eight/en/eight_en.pdf) | A dissociated, exchangeable triangle-free law passes the common-root tests through order eight but admits no infinite exchangeable extension | [ES](v2/documents/eight/es/eight_es.pdf) |
 
-The first mathematical check uses Python's standard library and starts no solver. The second authenticates the selected distribution and the earlier complete formal suite's archived acceptance receipts; it does not re-elaborate Lean. [REPRODUCING.md](REPRODUCING.md) gives the pinned Lean/Mathlib environment, fresh-proof commands, exact regional replays and document reconstruction instructions. Historical research scripts may contain local paths, solver commands or obsolete thread settings: the supported release entry points are identified explicitly.
+Some results concern general graphons. Their measure-theoretic and stability arguments have a different formal scope from the finite results. The [verification guide](VERIFICATION.md) describes the distinction paper by paper.
 
-The earlier suite comprises **2,537 research modules**, including 94 historical modules, and **7,329 new formal declarations**. Declarations include definitions, data and supporting lemmas; they are not 7,329 independent original mathematical theorems. Those counts describe the earlier frozen suite, not a fully formalized proof of the new bound. The new research archive is inventoried separately.
+## Checking and citing this version
 
-## Attribution and trust
+A checkout at `v2.0.0` contains all nine papers and the Lean sources. Run `python3 -I -S -B v2/tools/verify.py` with Python 3.12 to check the source inventory and recorded evidence. Download the three [supplemental assets](DISTRIBUTION.md) for the numerical data, exact readers and compilation receipts. [Reproduction instructions](REPRODUCING.md) cover a fresh Lean build, proof-dependency audit and PDF regeneration. Verification does not require an optimiser.
 
-[Full credits and primary references](ACKNOWLEDGMENTS.md) · [Lean 4.21.0 sign-checking project](lean_bound_477_20000/README.md)
+Cite **Javier Núñez Gallego-Albertos**, the relevant paper title, version 2.0.0 and [doi:10.5281/zenodo.25121164](https://doi.org/10.5281/zenodo.25121164). [BibTeX](v2/articles.bib) · [Citation metadata](CITATION.cff) · [Prior versions](PUBLICATION_STATUS.md) · [Changes](v2/CHANGELOG.md)
 
-The new argument reuses and extends [Lluis Eriksson's MIT matching-intersection construction and exact counter](https://github.com/lluiseriksson/erdos128-matching-intersection), pinned at `b4e09ef25b7f0998e0ae1c01c39f795f07902fdb`. Its MIT notice is retained. [Related work](RELATED_WORK.md) distinguishes published results, author-issued claims and model screening. Balogh–Clemen–Lidický cut estimates are explicit external inputs where invoked; published BCLNV spectral consequences remain distinct from CCZ preprint consequences and external rounding laws.
+These are research preprints. Computational and AI assistance was used in mathematical exploration, writing proof code, preparing the manuscripts and internal review. The checks reported here were carried out within the project. No external peer review or priority claim is implied. Several formal declarations can contribute to one mathematical result.
 
-Computational and AI-assisted tools contributed to certificate exploration, code, formal proof development and exposition. They do not replace the verification scopes above. Standard Lean foundations and uses of compiled finite evaluation are listed in the formal receipts. No new license has been assigned to the author's original work; [third-party notices](THIRD_PARTY_NOTICES.md) preserve the applicable dependency terms.
+[Related work](RELATED_WORK.md) · [Attribution](ACKNOWLEDGMENTS.md) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Historical register](v2/heritage/INVENTORY.md)
 
-## Versions, access and open questions
-
-- [New Zenodo version](https://doi.org/10.5281/zenodo.24833292): bound note, exact certificates, sources and manifests.
-- [Earlier Zenodo version](https://doi.org/10.5281/zenodo.24823078): unchanged 2.38 GB scientific capsule, SHA-256 `ccfe843e4683fb265c745950a84e3d5ba70925451b00a38fd8b2218a8089d088`.
-- [GitHub releases](https://github.com/Jotanune/erdos-128-formalization/releases): versioned source and document artifacts. The repository is now **public** at the author's request. Zenodo file-access restrictions remain in place; the proof notes and source certificates are publicly available here.
-
-The conjectural value 1/50, the complete Lean bridge for the new physical rows, and independent specialist validation remain outstanding. Historical experiments and discarded methods are retained as research records, not promoted to proved theorems. Use [CITATION.cff](CITATION.cff) for attribution and [DISTRIBUTION.md](DISTRIBUTION.md) for inventories, integrity and the division between Git sources, release assets and the intact local capsule.
+The earlier four-paper collection, spectral and structural work, and the previous $477/20000$ release retain their historical scope. Work towards $229/10000$ remains partial. No licence has been added to the author's original work.

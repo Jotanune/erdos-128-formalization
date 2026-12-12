@@ -1,0 +1,1293 @@
+{
+  "closure": {
+    "Bound23.Minimum": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "f208d20099097ac464fcfbb72525bd38a327376b96413f49108ee06b45379646",
+      "source": "d51441c4d35a3b34cc7aac8d9139a8699e68b68ab908bee50d0d011b442eb477"
+    },
+    "Erdos128.BCLTransfer": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "f63996775fe53cbaff8dfcdd8398dc11bcf15c886492706fb5ae330015e3c7b8",
+      "source": "125fa59ae06c6a9ab1b5ed8d3d8cbf2127c122311a60caa8fea0a57b7253b0c9"
+    },
+    "Erdos128.BCLWeightedTransfer": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "71825c8b50ec85f790bf7543fe2c18dd6f1fe426463f8c32409c0b78a5a4be83",
+      "source": "a231259e1747b61f7d8d876fe71e0048a8b4616a954ec4f870122e47018afcff"
+    },
+    "Erdos128.BoundaryGuard": {
+      "axioms": [],
+      "key": "bdf4f9b27da53de69d3f6f0dd5fa9d564ae8584a5e9ff477699d1687c3ba2305",
+      "source": "bcd309a8b32595d9b5511b4c502da42ed41bd8003ad582ac67d3f5f478bc2108"
+    },
+    "Erdos128.CutHalves": {
+      "axioms": [],
+      "key": "7cf12f5ae024cdcdb98e5914089497b5b57993d9cfc413350577759f6db99a21",
+      "source": "5a2d0e352f66fbd605a536d92ca0e54ab68ff1ec4603ed57fe73b12f159f207a"
+    },
+    "Erdos128.Definitions": {
+      "axioms": [],
+      "key": "45e0dff1f12fe6d66b1c6eb77bb99b01890f36d8b39e9a459ddceb40ccf27fc8",
+      "source": "43f3750bd8390431d178d9c014b40d1da347ae529c0a91899d821017dec554dc"
+    },
+    "Erdos128.DegreeLaw": {
+      "axioms": [],
+      "key": "f8ec4931a478428b2166ad8ea95e8eb984536c91863fd44a2c0e81f24563e560",
+      "source": "5b813430a3ed588fca4cf12feca02e652f5dab32b1fb5baa95e558de07151282"
+    },
+    "Erdos128.DeletedCutCompletion": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "c542cf1f7fa6d0fd628be73121c84773d7993194b71e90fe5cffe939f043cb65",
+      "source": "4901ab9c4ceaf150317dbf1ed3330cd89a64698f4860b821f2813ece4d8dd288"
+    },
+    "Erdos128.EdgeVariance": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "322e0be3fe02567db845567176ae01608ad0149a1cb4d7fd16d29d7811d5a0b2",
+      "source": "7e00a68e402e7ff609d3d8257f4fad3261cea754e407ab0c4895a3f02b68e392"
+    },
+    "Erdos128.GramFactor": {
+      "axioms": [],
+      "key": "03e16cea3a96e07dc9c0db1d70d0cc3f4b6744edc54f9c72c0f24990d7d6ae6b",
+      "source": "58a62122e2f5895a9aba55512e8c87ce7be31aecfcf8256d72e9da6fc10f5ccd"
+    },
+    "Erdos128.GraphMoment": {
+      "axioms": [],
+      "key": "e026c3183315a16bd49ddc949e069ca89a1bbf03df993a3e61fc3337675c65d0",
+      "source": "84df76e493a4f23e47b4b6160e984519606721817aaa34c1d158c112d2b71ca7"
+    },
+    "Erdos128.IndependentCompletion": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "28c708e6ab5685307d7fdd7338b192126e809a12a2d9fe68ee68e853096f23fa",
+      "source": "d7102f9a4e2186aec7633d37760d16fcaa4a8aa333aa89cd7a15a46aaa07963f"
+    },
+    "Erdos128.MixedMoment": {
+      "axioms": [],
+      "key": "7a60e94ac699acbdef4aa2b1c3c5a23f2ffbe8a7875ff31c4432f6edecbe58b8",
+      "source": "ddc8f1ad36c8a5595e1004ee9780ab9dc21b93ce51302f36cc4eaaa6098ff9cd"
+    },
+    "Erdos128.NormalizedMoment": {
+      "axioms": [],
+      "key": "f2f15bedcfcf60a17558bd6286041e334d8d7f4c0b01c23680ee66566db0a632",
+      "source": "5a467eb3df84df7541b6e747b9a0e6c21c006f13541a7d4a7054a3e1c3174cfc"
+    },
+    "Erdos128.OriginalDomain": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "a934151966c89b2214ecb3b319d6d71df995bdf9abccd7dffbea72e45a91e279",
+      "source": "9c6fe5415020afed9cd2b6a8d1c8c1806be602ef0de9e4f95cb616827a434481"
+    },
+    "Erdos128.OriginalMoment": {
+      "axioms": [],
+      "key": "2ae3f9d77998b32ded4433901f6e43a38d4ceed9ca4e9ee21795b016197d055f",
+      "source": "088e1436d807410f81d7ba64eb0f7550c5ab8ed638d32e498a86b7ca9e6e2542"
+    },
+    "Erdos128.OuterReduction": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "6be0cded38688e66e0dd5fe96643a189e8a4f5ede70bf81e8cc0627fca4e6e4a",
+      "source": "86519e8a02a28bd2e533c1bfd1fdbabfce185963737a1d1dc7caa1606cac46a4"
+    },
+    "Erdos128.PhysicalDuality": {
+      "axioms": [],
+      "key": "476e67b2a2715f3c73be7aca6bd65e0d42d4ca6a4e34e4c82b65d9c802a91451",
+      "source": "53e9886ca93712d57a1b02744f9380599d812cbc8871122eb253955f695d569f"
+    },
+    "Erdos128.PureProfiles": {
+      "axioms": [],
+      "key": "ea1299587635bf8ee32140f4075dbed454231759da2b040697bd295a59ca7479",
+      "source": "0aa48d33a5d6bf221e1d3d5ca3db3ee734e4cfc7ba622fec65994b0f2f9d7285"
+    },
+    "Erdos128.UniformPurity": {
+      "axioms": [],
+      "key": "c56350cf230098dd830cdf4c231de6e4ca1e62df1360baec58850e4ca0de48db",
+      "source": "3fa894ff2bfeb61b881a061c3cae86af201bc769804f83325e8005004eecafab"
+    },
+    "Erdos128.WeightedMantel": {
+      "axioms": [],
+      "key": "08d402228399ba0ad9c40eb855325e98df007a56af0ee2f38dc4bd8cbb00bcb9",
+      "source": "3e2193c6a655c161abe88a0d4a301803a845978900ea12c8560a27e8866be0a3"
+    },
+    "PetersenCurve.Base": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "2fe8bde653c776d24d18d24ede199ea35bda7276674eb6fcf5157ae425e61eb5",
+      "source": "e0b20346d0194959d452572a2a39b331aedd598edbf17e371043e548d284b5d1"
+    },
+    "PetersenCurve.Basket": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "9c6783f7ef099fc760aad0dfdef60b50b227f17d14856d9ff3d87626aea94d92",
+      "source": "1394742e980ea5824d7cd7c5157f5901fcb854c4563fd5b3f7b6768878b0f778"
+    },
+    "PetersenCurve.Correlation": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "c4dc0df34ca54b8d043c5e7f771401b518dfe8931a4f553e1199c08b06b7f42f",
+      "source": "85d7d0c86ec740cf25bfd8b561280dd59d518c4d96a994a3e5ba579fa41ede26"
+    },
+    "PetersenCurve.Endpoint": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "670ae189669af0b9042c09ca06e150e40e62e87dc679e68093342ea240885737",
+      "source": "bc4031d11594024d7b9d01c6d99c7ab8eebb97b08237916a5dfe9bee1c03421a"
+    },
+    "PetersenCurve.Energy": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "51a65406203bbb2a18033b99d50916e5411dee2405e5b9fa645fb1dcbb20793b",
+      "source": "cdbba9143436edc314868a39fd3436e80ee0cea2680c158b45bad27c388784e7"
+    },
+    "PetersenCurve.Examples": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5cf1360e6be7bbc33747e28e1356dc54575ee8a8a57572ddff1e7221ae453a13",
+      "source": "8bd9153f0b310d7eeee0b5d5424ff8bf5cf2917f5f8266bb82aaf357fe663975"
+    },
+    "PetersenCurve.Force": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "cb999691ba2913459c5f9d11f4c3254168d109a0718429b90574b02440912a2b",
+      "source": "b8542527735b7e71fb1ae53fc77fb85fe49bdcfb3a36568035ca47aa2c2c6367"
+    },
+    "PetersenCurve.Frame": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "466359c4dfc2f1b764f47b6403b103cc4194daf08f312800b8519b2aff697d5c",
+      "source": "753aaec38415c7469de066cb39c4cedbd4d44891150a3c9c543466543f1aa0e2"
+    },
+    "PetersenCurve.Graph": {
+      "axioms": [
+        "propext"
+      ],
+      "key": "c03d91c3b099695fa61a588b4f793b1de7909ba5bdfa6bacfb30245f92c14167",
+      "source": "427dd4ad60f412e4d1fcb42f77ef2ff3e2f792448f2eb86aa15f24bac8b57265"
+    },
+    "PetersenCurve.Identification": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "10a23380b3a397eff37a73c79fc4afa1691639fafcfa198abbcc2e6e71e4358b",
+      "source": "d1c37eae57cdb2278b1a272e82864815a1358d2f5b32ec1b6c03b61350b305f4"
+    },
+    "PetersenCurve.Incidence": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "1a13d6eabc0f4b722f197ca1581da30eb5b0abe68493dbcd55faaced6212c9df",
+      "source": "a98c06cc3369ae30cc1f7299f3fff4e504aa7a9e3a5682abe5941c4142c38c7e"
+    },
+    "PetersenCurve.LargeLabels": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5e06c2f7a588f57d4fa44fd4f5a3ff9a572305d049b0bfa641ba7260658ea054",
+      "source": "fcb74d5db3c3ab0d7d5dc59e950554dabec4bfba15706ddf53655fd8da35d5ac"
+    },
+    "PetersenCurve.Market": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "ab76a18cb29b8a68616ea93f01757b14224d254d172853634e90e1308475f2e3",
+      "source": "b2a3deb1cad982918a634dc3b77c486ac9509d12e85553b2ad4d72591dd18506"
+    },
+    "PetersenCurve.Mean": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "b0895cacd4a577a076632f81a9fc9051bc0a624d59d99523f43bd05a423b224e",
+      "source": "a3164a930d911860aec7a7ef189b26a253bc887401b0e572f0106018a1668488"
+    },
+    "PetersenCurve.Normalize": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "01ae52b1eaf6929b769a28f0cc51d3823d47849eaadf2a0e31dae155cefb4d85",
+      "source": "c97e938715e0485461cfcdf084c6bba2a60377c300f7a537c106e9aed0c17dd5"
+    },
+    "PetersenCurve.Optimal": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "8a6e4ee548b268639c9206977403bb0044fbf1d1fbb1707fd9699337d6a73711",
+      "source": "080750e56daf3e2f7bb0288ebc10fbd3b11fa8d7622b178efe299f1496bc8089"
+    },
+    "PetersenCurve.Orientation": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "73ae7675c33cd431fef0557d583df694a2f770370dbcc71c085e559417cc7497",
+      "source": "b8e815187449d3b758bfbb69253102c61fd9312ce60c3e58e9a11b30ed0be1a0"
+    },
+    "PetersenCurve.Parity": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "7586b12a18ceb69b5448f05ab00a3f87d930bf35991d007ed06fbf93648a9f23",
+      "source": "46217dddf954011d577db413c75edc53a6667bf96398c1634a8003e1cb984ae7"
+    },
+    "PetersenCurve.Pole": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "7b13ee507088a9582fba860f5377a90100654063dde8f976e2943b724d8a9a91",
+      "source": "36f51d1f6f616508ee2e5d6097571e4926d8d0147f27804e64a38387a0da5158"
+    },
+    "PetersenCurve.Push": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "f86d5dd73d50331155824fdd390a14cf4c7d77b67e559125e6e849893c614f00",
+      "source": "149ce964ce083a6e63cdb50c36ffc3c42c7b7d703a0de8a17d6dca9319f9e302"
+    },
+    "PetersenCurve.Quotient": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "454f2fad5d38e946a17bc653ea3969cb6788c050401eca4081adbf9c1bdca741",
+      "source": "7aec344cfa39a2e49d7ff4b64f5eb8492215a788cdadeb62ec847e32dc7884d7"
+    },
+    "PetersenCurve.Raw": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "061b874b426f370bf86cc50e1c5fd4f207f74f6e8309aa66e143d331f3679cef",
+      "source": "b6c2e383325b0e373c0e96816ba1c16d80d441f861d638e4f561738bdee6b3b9"
+    },
+    "PetersenCurve.Ring": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "e1b14e90ea38f55574d1942998a95b06caf6c14eec46031ede2fe2687dee535d",
+      "source": "a6df7ec436c1f56194e7198ea5bac0fcd1ac2481234a626375606b2756f0f8a9"
+    },
+    "PetersenCurve.Signs": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "03e13f819ea68564e6bc9f69c456ffc25091c5765c2e6a9dda0aa2ff6beccae4",
+      "source": "677a4f200c9529eb84177b230575a6933d5bb0e1b7f02ecf04b9d4d798ed32bd"
+    },
+    "PetersenCurve.Squeeze": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "bde9675dd65e3dcb90ba4c6f17f3b87ac739336f84c5c44aef5e6f547b20bdef",
+      "source": "a25e1a2e36c94faee814b13f95979376ee3517902e890adb5ed4ccb2c4b7f41e"
+    },
+    "PetersenCurve.Swap": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5986c857c0e673a902e5a531beace6776b18d27745b653cdd30cfd33a0a05b02",
+      "source": "5c7d65fbfd33b0756386c5b0bda0a83f48c4ef97d54f72379272d6d13a2397e2"
+    },
+    "PetersenCurve.Tangent": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "fb111c285847d7afc01b36bfe325789d17d6835f0039cf6cc31ed927b64ccb0a",
+      "source": "eb69990afa235b174da70aad4a3e255910d044b04e7a9423fe73df8d09e7aabd"
+    },
+    "PetersenCurve.Tight": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "702cb0580ea4f3ef2ae481cd7329aa309a3575bba4871865e096597d0f569252",
+      "source": "545828d58e3899e183619d2020e3dbf8f056d3b4ed72fa328d24e5c9009d1622"
+    },
+    "PetersenCurve.Trace": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "ebbfa673201eb8feafac1282bbb1eb7159445b09df5bea7689265f4857e1ae7f",
+      "source": "9af08ca9af29401df79784585b5de7e3efae356c9eeaef320607288b9cf3f9d1"
+    },
+    "PetersenCurve.Upper": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "91191887f6b6cb503928b74efbbe55b4c79001c59fc042423177469de5428193",
+      "source": "6c6af5903b14a70c2d61a9956d049b7acb36f9b4b89bbf9748beceeec1e24f89"
+    },
+    "PetersenCurve.Word": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "24b8b2df54862cdca2c5993b22ba10adfb372dcca6ff6addf329f1ea99d02a79",
+      "source": "7fd6d7f13a17bc3a63ac8d344b78585783879b94050d78e6861283429aff9f14"
+    },
+    "PetersenCurve.WordLabels": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "d646d1ea5ae5980e04befd99aa3c939e7e3feff859c44a3e65ddae93eadc9a51",
+      "source": "f6c2d1e594006946997ed76179baacf030ceafed9553a9e7931e2bf894586a3e"
+    },
+    "Selection.Basis": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "db6b80ebc6035a08a26aa3480df3ca4de397eace5302c705829be1dfa2e35b5f",
+      "source": "6f6d5018b8ec59076047fcb1129552191f94e600cdd6076998dd40bdbbc8874f"
+    },
+    "Selection.Columns": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "3060e40fd34d13acacd82451e472a605ced86565de86e4e0a0f0ab104c1c35ba",
+      "source": "9a36f58ce5a3cfc0b7eb70017cb768707ef1718b12204df1c23182c50f0ff824"
+    },
+    "Selection.Cut": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5de182f4d5dd0c09bfcd5022a8b0b48f3868e82c9beeb01dae5b82373c1c4263",
+      "source": "5e72d76d4dc8eb52ee8262ceec62f582eb3b3f0735edec0577b068e394a02609"
+    },
+    "Selection.Input": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "47488c8cfcc875496d23c9abcad551d58b9012fc75bf34511a2029ab573dd9fb",
+      "source": "0b5eaa65c34e19a619fd552d6b94becec92a7f6c46cf45ebb570b80df595d83d"
+    },
+    "Selection.Laws": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5260b5a28065a10148e3e74b7b20f1b1965e2c3569752a2d9815dcd03c1657fa",
+      "source": "2a94ccc883c1c0fa7ff85c579d8aef010beeb198f2896da4862b486ec36c21d1"
+    },
+    "Selection.Transfer": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "970b9bafb8d7b71f2754c994da9e1b833742e66c77c95f5a4aa5f71fc2857fdb",
+      "source": "5a9c955149841bc56b4181eaaebae4964591016ea1579946ddbd1de549a6fce3"
+    },
+    "Universal.Centered": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "a597898de7a28441c57639b57d4677529ed6fb114712e548008768ffc7325e67",
+      "source": "4235c98ddfd8d033c2fedbeab87335c1567cb52c944e136329732f8d5465358a"
+    },
+    "Universal.Deletion": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "ff247e0686a297c38fb517e470f69d3d9a208632e4fc257bc6c437186b27b836",
+      "source": "651473730535b4e3dde52ff68e0db9a556abb2692bfae0e50ff2b30c0343afea"
+    },
+    "Universal.Density": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "b3c34968557390d88e418f22f8aa5f0e4dd4f0e5b905dcfa3646e9473e5b9291",
+      "source": "5f248d0966b0cae88303b6d1bec5ac1207d4b38133a4b2018d69ba0e9c7dfac8"
+    },
+    "Universal.Filling": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "98e886968f98392413329672a6000ec9d45398f5525f448645a99e90d331331c",
+      "source": "bc1a2b11a25fb918655f51a0099f72f1d7bf7e10eefd7e4c3583d0d5af6735db"
+    },
+    "Universal.Moments": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "63f1faa43b6af6b6050099c4126cadf4dc92d2ab640004ff9be1c2079240adbd",
+      "source": "1fd700f2f3b4989347f3bc6a54799150ce44b536947ba1daec9cca2822725ce2"
+    },
+    "Universal.Quota": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5bb010028c331567a3550cb3f741eacc8c171922ab8013c4c9d862087f3a2dee",
+      "source": "7d0e6c7c777f97c2a98991516dc602807a7e74a24fd99a7219d44800faf84302"
+    },
+    "Universal.Sampling": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5f6833769ddcd50d5d1f7b859ba55c45cd78c4c8bee87673c9300d907bc225c3",
+      "source": "cd077ac53183d5dfd6d24744923b6f8d04e5be0eba0eb7369a2ba1af2a369a7c"
+    },
+    "Universal.SignedHalf": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "4b24784e4aadaa9c4a58d66a5229d5cec92af01e3b38669823e306e68a268eb8",
+      "source": "02074584d65b4630903b1496b23212ff2b29859612741c9a1bedb51e069888fc"
+    },
+    "Universal.SmallQuota": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "80576cba1f872cd31c50e2375bf1d856173b974db99f423b9797a705182d0229",
+      "source": "f6fb3e812a6893662beae0ee4b2d3e635af37f103dae470bca4a93e00a1e22f6"
+    },
+    "Verify.Bernstein": {
+      "axioms": [],
+      "key": "faf10c6eeb0d586b31cdb42399768cc65861248b2b44f7185baa72fb55c0b50e",
+      "source": "9bee174ee64760dbe9afea0b95f083b38551a8d4eeed3620b422b4aecf8358ed"
+    },
+    "Verify.Cover": {
+      "axioms": [],
+      "key": "29cfa8729146e278a8e5c21f2fee3b02a6d58d28555bdea9c4b6f37d127df5fb",
+      "source": "c4beab3fd36fb7aa1d0c2e1af26d2b09a39679c9caba17ce2d6edaa2d29b826c"
+    },
+    "Verify.Flags": {
+      "axioms": [],
+      "key": "a4f22097802e8ed8294c886026d691e5d4f3ccb73183f0beb0a14051f4518cfb",
+      "source": "1545350b6c2a45687aa5dbb55ab78ed8db3407b61ed88f3b6c3c3872ed814cd9"
+    }
+  },
+  "compiled_modules": [],
+  "receipts": {
+    "PetersenCurve.Base": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Bound23.Minimum": "f208d20099097ac464fcfbb72525bd38a327376b96413f49108ee06b45379646",
+        "Erdos128.DeletedCutCompletion": "c542cf1f7fa6d0fd628be73121c84773d7993194b71e90fe5cffe939f043cb65",
+        "Erdos128.OuterReduction": "6be0cded38688e66e0dd5fe96643a189e8a4f5ede70bf81e8cc0627fca4e6e4a",
+        "Mathlib.Data.Real.Sqrt": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+        "Selection.Cut": "5de182f4d5dd0c09bfcd5022a8b0b48f3868e82c9beeb01dae5b82373c1c4263"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "2fe8bde653c776d24d18d24ede199ea35bda7276674eb6fcf5157ae425e61eb5",
+      "module": "PetersenCurve.Base",
+      "object": "cc8f2d31a8d112c3dde5fd66f1cbf85b76743d2f6d2be782118bc7be5337ba0d",
+      "ok": true,
+      "output": "'L128.PetersenCurve.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenCurve.lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenCurve.fill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenCurve.scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.60483,
+      "source": "e0b20346d0194959d452572a2a39b331aedd598edbf17e371043e548d284b5d1",
+      "threads": 1,
+      "utc": "2026-12-12T14:47:50.404032+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Basket": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Frame": "466359c4dfc2f1b764f47b6403b103cc4194daf08f312800b8519b2aff697d5c"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "9c6783f7ef099fc760aad0dfdef60b50b227f17d14856d9ff3d87626aea94d92",
+      "module": "PetersenCurve.Basket",
+      "object": "2661ad3179518124e06dc2c7e1b3fdd709316ae16acc32c764f890a154e8eca2",
+      "ok": true,
+      "output": "'L128.PetersenCurve.Tight.shop_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenCurve.Tight.shop_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.18146,
+      "source": "1394742e980ea5824d7cd7c5157f5901fcb854c4563fd5b3f7b6768878b0f778",
+      "threads": 1,
+      "utc": "2026-12-12T15:28:03.237991+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Correlation": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Signs": "03e13f819ea68564e6bc9f69c456ffc25091c5765c2e6a9dda0aa2ff6beccae4"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "c4dc0df34ca54b8d043c5e7f771401b518dfe8931a4f553e1199c08b06b7f42f",
+      "module": "PetersenCurve.Correlation",
+      "object": "fc18ec47c61c0ab7d82b60c528661a516dee0409b052cb244301d829245167f0",
+      "ok": true,
+      "output": "'L128.PetersenCurve.Tight.dot_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenCurve.finite_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.76285,
+      "source": "85d7d0c86ec740cf25bfd8b561280dd59d518c4d96a994a3e5ba579fa41ede26",
+      "threads": 1,
+      "utc": "2026-12-12T15:02:10.075429+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Endpoint": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Optimal": "8a6e4ee548b268639c9206977403bb0044fbf1d1fbb1707fd9699337d6a73711",
+        "PetersenCurve.Push": "f86d5dd73d50331155824fdd390a14cf4c7d77b67e559125e6e849893c614f00"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "670ae189669af0b9042c09ca06e150e40e62e87dc679e68093342ea240885737",
+      "module": "PetersenCurve.Endpoint",
+      "object": "c22e0811365e5fa5bf8efe45661013161fcdc4b3d55b3de05613bab261bf0730",
+      "ok": true,
+      "output": "L128.PetersenCurve.finite_endpoint.{u_1} {V : Type u_1} [Fintype V] {G : SimpleGraph V} {w : V \u2192 \u211d}\n  (tf : Erdos128.TriangleFree G) (hw : Erdos128.Normalized w) :\n  L128.PetersenCurve.cut G w \u2264 3 / 100 \u2227 1 / 50 \u2264 L128.Bound23.beta G w \u2194 L128.PetersenCurve.IsPetersen G w\n'L128.PetersenCurve.finite_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenCurve.balanced_values' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.68431,
+      "source": "bc4031d11594024d7b9d01c6d99c7ab8eebb97b08237916a5dfe9bee1c03421a",
+      "threads": 1,
+      "utc": "2026-12-12T15:33:23.307910+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Energy": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Graph": "c03d91c3b099695fa61a588b4f793b1de7909ba5bdfa6bacfb30245f92c14167"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "51a65406203bbb2a18033b99d50916e5411dee2405e5b9fa645fb1dcbb20793b",
+      "module": "PetersenCurve.Energy",
+      "object": "e5b6010b43786c9efc7f36d720c16cd6c98b7ec1bdb4b70df499136e5e124c7b",
+      "ok": true,
+      "output": "'L128.PetersenCurve.Examples.total' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.69133,
+      "source": "cdbba9143436edc314868a39fd3436e80ee0cea2680c158b45bad27c388784e7",
+      "threads": 1,
+      "utc": "2026-12-12T14:52:49.625837+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Examples": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Normalize": "01ae52b1eaf6929b769a28f0cc51d3823d47849eaadf2a0e31dae155cefb4d85"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "5cf1360e6be7bbc33747e28e1356dc54575ee8a8a57572ddff1e7221ae453a13",
+      "module": "PetersenCurve.Examples",
+      "object": "45e5eab63712e8e3c5c95fc3df77fc83c19f738b60c5d98738b4a2af5d44e8d6",
+      "ok": true,
+      "output": "'L128.PetersenCurve.Examples.rational' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.14995,
+      "source": "8bd9153f0b310d7eeee0b5d5424ff8bf5cf2917f5f8266bb82aaf357fe663975",
+      "threads": 1,
+      "utc": "2026-12-12T14:54:17.061922+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Force": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Squeeze": "bde9675dd65e3dcb90ba4c6f17f3b87ac739336f84c5c44aef5e6f547b20bdef"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "cb999691ba2913459c5f9d11f4c3254168d109a0718429b90574b02440912a2b",
+      "module": "PetersenCurve.Force",
+      "object": "b699527ea7850cfea2ea4279e7c82dd01bff74e2c22769387c372d29f39fd44d",
+      "ok": true,
+      "output": "'L128.PetersenCurve.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenCurve.extension_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.42552,
+      "source": "b8542527735b7e71fb1ae53fc77fb85fe49bdcfb3a36568035ca47aa2c2c6367",
+      "threads": 1,
+      "utc": "2026-12-12T14:49:29.758005+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Frame": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Pole": "7b13ee507088a9582fba860f5377a90100654063dde8f976e2943b724d8a9a91"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "466359c4dfc2f1b764f47b6403b103cc4194daf08f312800b8519b2aff697d5c",
+      "module": "PetersenCurve.Frame",
+      "object": "22b59778da4a23696d3b2d6b7c000fde43dbc9497bfb3322d0279c0560583c38",
+      "ok": true,
+      "output": "'L128.PetersenCurve.Tight.frame' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenCurve.Tight.covering' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.42581,
+      "source": "753aaec38415c7469de066cb39c4cedbd4d44891150a3c9c543466543f1aa0e2",
+      "threads": 1,
+      "utc": "2026-12-12T15:24:36.562298+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Graph": {
+      "axioms": [
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Ring": "e1b14e90ea38f55574d1942998a95b06caf6c14eec46031ede2fe2687dee535d"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "c03d91c3b099695fa61a588b4f793b1de7909ba5bdfa6bacfb30245f92c14167",
+      "module": "PetersenCurve.Graph",
+      "object": "760c84c6903773853bd5076bf71aa8c80c3c0d132fa09e750ec0992545ace901",
+      "ok": true,
+      "output": "'L128.PetersenCurve.Examples.no_three' depends on axioms: [propext]\n",
+      "seconds": 2.92359,
+      "source": "427dd4ad60f412e4d1fcb42f77ef2ff3e2f792448f2eb86aa15f24bac8b57265",
+      "threads": 1,
+      "utc": "2026-12-12T14:52:32.777635+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Identification": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Endpoint": "670ae189669af0b9042c09ca06e150e40e62e87dc679e68093342ea240885737"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "10a23380b3a397eff37a73c79fc4afa1691639fafcfa198abbcc2e6e71e4358b",
+      "module": "PetersenCurve.Identification",
+      "object": "031ea66edc62854a76c5f723835eeed52509d5e53461b3d3819cffb33e451af7",
+      "ok": true,
+      "output": "L128.PetersenCurve.finite_petersen.{u_1} {V : Type u_1} [Fintype V] {G : SimpleGraph V} {w : V \u2192 \u211d}\n  (tf : Erdos128.TriangleFree G) (hw : Erdos128.Normalized w) :\n  L128.PetersenCurve.cut G w \u2264 3 / 100 \u2227 1 / 50 \u2264 L128.Bound23.beta G w \u2194\n    \u2203 \u03c0,\n      (\u2200 (a : L128.PetersenCurve.Name), (\u2211 i, if \u03c0 i = a then w i else 0) = 1 / 10) \u2227\n        \u2200 (i j : V),\n          0 < w i \u2192\n            0 < w j \u2192\n              (G.Adj i j \u2194\n                L128.PetersenCurve.separate (L128.PetersenCurve.label (\u03c0 i)) (L128.PetersenCurve.label (\u03c0 j)))\n'L128.PetersenCurve.identification' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenCurve.finite_petersen' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.48408,
+      "source": "d1c37eae57cdb2278b1a272e82864815a1358d2f5b32ec1b6c03b61350b305f4",
+      "threads": 1,
+      "utc": "2026-12-12T15:34:33.232721+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Incidence": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.LargeLabels": "5e06c2f7a588f57d4fa44fd4f5a3ff9a572305d049b0bfa641ba7260658ea054"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "1a13d6eabc0f4b722f197ca1581da30eb5b0abe68493dbcd55faaced6212c9df",
+      "module": "PetersenCurve.Incidence",
+      "object": "19795fca2ab894f5acefea1ee2115a04cbbbe4e6872ffbd9c063fd93e6f9542d",
+      "ok": true,
+      "output": "'L128.PetersenCurve.Tight.small_large' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenCurve.Tight.large_large' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.25034,
+      "source": "a98c06cc3369ae30cc1f7299f3fff4e504aa7a9e3a5682abe5941c4142c38c7e",
+      "threads": 1,
+      "utc": "2026-12-12T15:31:23.507073+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.LargeLabels": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Graph": "c03d91c3b099695fa61a588b4f793b1de7909ba5bdfa6bacfb30245f92c14167",
+        "PetersenCurve.WordLabels": "d646d1ea5ae5980e04befd99aa3c939e7e3feff859c44a3e65ddae93eadc9a51"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "5e06c2f7a588f57d4fa44fd4f5a3ff9a572305d049b0bfa641ba7260658ea054",
+      "module": "PetersenCurve.LargeLabels",
+      "object": "25e4e82132a13d6b93e08704c32aeea2d01bd69b4af2c91af172d55bc8d71b18",
+      "ok": true,
+      "output": "'L128.PetersenCurve.Tight.places' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.09226,
+      "source": "fcb74d5db3c3ab0d7d5dc59e950554dabec4bfba15706ddf53655fd8da35d5ac",
+      "threads": 1,
+      "utc": "2026-12-12T15:30:55.854265+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Market": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Base": "2fe8bde653c776d24d18d24ede199ea35bda7276674eb6fcf5157ae425e61eb5"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "ab76a18cb29b8a68616ea93f01757b14224d254d172853634e90e1308475f2e3",
+      "module": "PetersenCurve.Market",
+      "object": "febf06cca1d9ad44a1a2708756769f7a32f31362bb914b849aa09cd3613b9893",
+      "ok": true,
+      "output": "'L128.PetersenCurve.order_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.30086,
+      "source": "b2a3deb1cad982918a634dc3b77c486ac9509d12e85553b2ad4d72591dd18506",
+      "threads": 1,
+      "utc": "2026-12-12T14:49:59.812799+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Mean": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Tangent": "fb111c285847d7afc01b36bfe325789d17d6835f0039cf6cc31ed927b64ccb0a"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "b0895cacd4a577a076632f81a9fc9051bc0a624d59d99523f43bd05a423b224e",
+      "module": "PetersenCurve.Mean",
+      "object": "60cb61bb54775ec3b5be3ca5248187021878672ad4a1eca619c5ae0b157529b8",
+      "ok": true,
+      "output": "'L128.PetersenCurve.mean_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenCurve.domain' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.77881,
+      "source": "a3164a930d911860aec7a7ef189b26a253bc887401b0e572f0106018a1668488",
+      "threads": 1,
+      "utc": "2026-12-12T14:48:55.616912+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Normalize": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Raw": "061b874b426f370bf86cc50e1c5fd4f207f74f6e8309aa66e143d331f3679cef",
+        "PetersenCurve.Upper": "91191887f6b6cb503928b74efbbe55b4c79001c59fc042423177469de5428193"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "01ae52b1eaf6929b769a28f0cc51d3823d47849eaadf2a0e31dae155cefb4d85",
+      "module": "PetersenCurve.Normalize",
+      "object": "a0e3c62f75f93b7e84ab1ee1c83cc2a37a0c66b6124e2c4b331d99835fd95267",
+      "ok": true,
+      "output": "'L128.PetersenCurve.Examples.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.30384,
+      "source": "c97e938715e0485461cfcdf084c6bba2a60377c300f7a537c106e9aed0c17dd5",
+      "threads": 1,
+      "utc": "2026-12-12T14:53:58.840845+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Optimal": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Examples": "5cf1360e6be7bbc33747e28e1356dc54575ee8a8a57572ddff1e7221ae453a13"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "8a6e4ee548b268639c9206977403bb0044fbf1d1fbb1707fd9699337d6a73711",
+      "module": "PetersenCurve.Optimal",
+      "object": "8b2dc07e6f1cc982df0cab30c40f54b852aa26cc6ceee67db36c690f61a0b4ec",
+      "ok": true,
+      "output": "L128.PetersenCurve.finite_profile {I : \u211d} (hl : 0 \u2264 I) (hu : I \u2264 3 / 100) :\n  sSup (L128.PetersenCurve.costs I) = (\u221a(1 + 32 * I) - 1) / 8 - I\n'L128.PetersenCurve.approach' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenCurve.finite_profile' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.72313,
+      "source": "080750e56daf3e2f7bb0288ebc10fbd3b11fa8d7622b178efe299f1496bc8089",
+      "threads": 1,
+      "utc": "2026-12-12T14:54:23.728421+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Orientation": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Basket": "9c6783f7ef099fc760aad0dfdef60b50b227f17d14856d9ff3d87626aea94d92"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "73ae7675c33cd431fef0557d583df694a2f770370dbcc71c085e559417cc7497",
+      "module": "PetersenCurve.Orientation",
+      "object": "055e32512841b66dcb2001f30b42f45987ac8ce66563f837744787ae798fd36a",
+      "ok": true,
+      "output": "'L128.PetersenCurve.Tight.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.44204,
+      "source": "b8e815187449d3b758bfbb69253102c61fd9312ce60c3e58e9a11b30ed0be1a0",
+      "threads": 1,
+      "utc": "2026-12-12T15:28:51.241867+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Parity": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Orientation": "73ae7675c33cd431fef0557d583df694a2f770370dbcc71c085e559417cc7497"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "7586b12a18ceb69b5448f05ab00a3f87d930bf35991d007ed06fbf93648a9f23",
+      "module": "PetersenCurve.Parity",
+      "object": "304368593af4d7e5dca91b695d22b3d3bc86e50d52e3ddc1cc62744e8eb2b708",
+      "ok": true,
+      "output": "'L128.PetersenCurve.Tight.parity' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.60267,
+      "source": "46217dddf954011d577db413c75edc53a6667bf96398c1634a8003e1cb984ae7",
+      "threads": 1,
+      "utc": "2026-12-12T15:29:24.204320+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Pole": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Correlation": "c4dc0df34ca54b8d043c5e7f771401b518dfe8931a4f553e1199c08b06b7f42f"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "7b13ee507088a9582fba860f5377a90100654063dde8f976e2943b724d8a9a91",
+      "module": "PetersenCurve.Pole",
+      "object": "6c77f23c915747832993d9e6d8624d0f8fc1f48cda2f8be8a6ae2f14fab23bdf",
+      "ok": true,
+      "output": "'L128.PetersenCurve.Tight.linked' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenCurve.Tight.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.28569,
+      "source": "36f51d1f6f616508ee2e5d6097571e4926d8d0147f27804e64a38387a0da5158",
+      "threads": 1,
+      "utc": "2026-12-12T15:24:33.129622+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Push": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Quotient": "454f2fad5d38e946a17bc653ea3969cb6788c050401eca4081adbf9c1bdca741"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "f86d5dd73d50331155824fdd390a14cf4c7d77b67e559125e6e849893c614f00",
+      "module": "PetersenCurve.Push",
+      "object": "0ad55c371f3df9235d0c86cc4856effa5272d8fd1580669d4c8cf6cc86c3f029",
+      "ok": true,
+      "output": "'L128.PetersenCurve.push_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenCurve.push_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.2614,
+      "source": "149ce964ce083a6e63cdb50c36ffc3c42c7b7d703a0de8a17d6dca9319f9e302",
+      "threads": 1,
+      "utc": "2026-12-12T15:32:54.935548+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Quotient": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Incidence": "1a13d6eabc0f4b722f197ca1581da30eb5b0abe68493dbcd55faaced6212c9df"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "454f2fad5d38e946a17bc653ea3969cb6788c050401eca4081adbf9c1bdca741",
+      "module": "PetersenCurve.Quotient",
+      "object": "f3b8bdf6a3719cef9c899c78fa2d3bac949d1cf74b796c3b57278ef73b52ebf6",
+      "ok": true,
+      "output": "'L128.PetersenCurve.Tight.isPetersen' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.34104,
+      "source": "7aec344cfa39a2e49d7ff4b64f5eb8492215a788cdadeb62ec847e32dc7884d7",
+      "threads": 1,
+      "utc": "2026-12-12T15:31:57.511041+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Raw": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Energy": "51a65406203bbb2a18033b99d50916e5411dee2405e5b9fa645fb1dcbb20793b"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "061b874b426f370bf86cc50e1c5fd4f207f74f6e8309aa66e143d331f3679cef",
+      "module": "PetersenCurve.Raw",
+      "object": "32754ba60e4311bc80911921e8fef7c841b7e1beecb6b8d271d433779796454f",
+      "ok": true,
+      "output": "'L128.PetersenCurve.Examples.lower_raw' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.87852,
+      "source": "b6c2e383325b0e373c0e96816ba1c16d80d441f861d638e4f561738bdee6b3b9",
+      "threads": 1,
+      "utc": "2026-12-12T14:53:43.402146+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Ring": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Word": "24b8b2df54862cdca2c5993b22ba10adfb372dcca6ff6addf329f1ea99d02a79"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "e1b14e90ea38f55574d1942998a95b06caf6c14eec46031ede2fe2687dee535d",
+      "module": "PetersenCurve.Ring",
+      "object": "460a79494c263828236c6d085be3e6dc4b935c7b7af0c24805e273dd45e669b5",
+      "ok": true,
+      "output": "'L128.PetersenCurve.Examples.link_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.8333,
+      "source": "a6df7ec436c1f56194e7198ea5bac0fcd1ac2481234a626375606b2756f0f8a9",
+      "threads": 1,
+      "utc": "2026-12-12T14:52:29.849025+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Signs": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Tight": "702cb0580ea4f3ef2ae481cd7329aa309a3575bba4871865e096597d0f569252"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "03e13f819ea68564e6bc9f69c456ffc25091c5765c2e6a9dda0aa2ff6beccae4",
+      "module": "PetersenCurve.Signs",
+      "object": "2c1dda0b3df688c5f2dbd9a97cfdfe588b3791035563e2acc245143dd0d9e7bc",
+      "ok": true,
+      "output": "PetersenCurve/Signs.lean:84:4: warning: try 'simp' instead of 'simpa'\nnote: this linter can be disabled with `set_option linter.unnecessarySimpa false`\n'L128.PetersenCurve.signed_floor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenCurve.Tight.signed_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.46944,
+      "source": "677a4f200c9529eb84177b230575a6933d5bb0e1b7f02ecf04b9d4d798ed32bd",
+      "threads": 1,
+      "utc": "2026-12-12T15:01:08.978120+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Squeeze": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Mean": "b0895cacd4a577a076632f81a9fc9051bc0a624d59d99523f43bd05a423b224e"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "bde9675dd65e3dcb90ba4c6f17f3b87ac739336f84c5c44aef5e6f547b20bdef",
+      "module": "PetersenCurve.Squeeze",
+      "object": "46705b9f0e1c0f652ceb179e670833f47687b23722a0e9d6d46e4efb47c693e7",
+      "ok": true,
+      "output": "'L128.PetersenCurve.squeeze' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 8.3425,
+      "source": "a25e1a2e36c94faee814b13f95979376ee3517902e890adb5ed4ccb2c4b7f41e",
+      "threads": 1,
+      "utc": "2026-12-12T14:49:24.326585+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Swap": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Upper": "91191887f6b6cb503928b74efbbe55b4c79001c59fc042423177469de5428193"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "5986c857c0e673a902e5a531beace6776b18d27745b653cdd30cfd33a0a05b02",
+      "module": "PetersenCurve.Swap",
+      "object": "d20ddfba2dc4d2d6bbcf59f4c69eb3625bbe13cf7d25a7192df79e79236caba1",
+      "ok": true,
+      "output": "'L128.PetersenCurve.first_order' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenCurve.buy_constant' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.77335,
+      "source": "5c7d65fbfd33b0756386c5b0bda0a83f48c4ef97d54f72379272d6d13a2397e2",
+      "threads": 1,
+      "utc": "2026-12-12T14:59:07.265332+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Tangent": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Trace": "ebbfa673201eb8feafac1282bbb1eb7159445b09df5bea7689265f4857e1ae7f"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "fb111c285847d7afc01b36bfe325789d17d6835f0039cf6cc31ed927b64ccb0a",
+      "module": "PetersenCurve.Tangent",
+      "object": "052fd4cc48bbfcb0550de1610f55cd78c29f4672555eee566f8756a15d21e251",
+      "ok": true,
+      "output": "'L128.PetersenCurve.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 7.1748,
+      "source": "eb69990afa235b174da70aad4a3e255910d044b04e7a9423fe73df8d09e7aabd",
+      "threads": 1,
+      "utc": "2026-12-12T14:48:49.832848+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Tight": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Swap": "5986c857c0e673a902e5a531beace6776b18d27745b653cdd30cfd33a0a05b02"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "702cb0580ea4f3ef2ae481cd7329aa309a3575bba4871865e096597d0f569252",
+      "module": "PetersenCurve.Tight",
+      "object": "06d80226bdfe8bf781742efd667fd367387db9299631edb5f195b47b534b3588",
+      "ok": true,
+      "output": "'L128.PetersenCurve.tight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenCurve.Tight.split' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenCurve.Tight.y_deg' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 7.77095,
+      "source": "545828d58e3899e183619d2020e3dbf8f056d3b4ed72fa328d24e5c9009d1622",
+      "threads": 1,
+      "utc": "2026-12-12T15:00:16.084317+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Trace": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Base": "2fe8bde653c776d24d18d24ede199ea35bda7276674eb6fcf5157ae425e61eb5"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "ebbfa673201eb8feafac1282bbb1eb7159445b09df5bea7689265f4857e1ae7f",
+      "module": "PetersenCurve.Trace",
+      "object": "ede1b4b2032f1b15fabc7b1a475372c3f7add4e312b18f4d796de0d489880a46",
+      "ok": true,
+      "output": "'L128.PetersenCurve.offers' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.15612,
+      "source": "9af08ca9af29401df79784585b5de7e3efae356c9eeaef320607288b9cf3f9d1",
+      "threads": 1,
+      "utc": "2026-12-12T14:47:58.501588+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Upper": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Force": "cb999691ba2913459c5f9d11f4c3254168d109a0718429b90574b02440912a2b"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "91191887f6b6cb503928b74efbbe55b4c79001c59fc042423177469de5428193",
+      "module": "PetersenCurve.Upper",
+      "object": "1a1da645deb003b89265121681a7f770015ba35dfa923e303ed72061784f3aba",
+      "ok": true,
+      "output": "'L128.PetersenCurve.upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenCurve.half' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.PetersenCurve.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 7.06236,
+      "source": "6c6af5903b14a70c2d61a9956d049b7acb36f9b4b89bbf9748beceeec1e24f89",
+      "threads": 1,
+      "utc": "2026-12-12T14:53:53.528675+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.Word": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Mathlib.Algebra.BigOperators.Fin": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+        "Mathlib.Data.Fintype.Sum": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+        "PetersenCurve.Market": "ab76a18cb29b8a68616ea93f01757b14224d254d172853634e90e1308475f2e3"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "24b8b2df54862cdca2c5993b22ba10adfb372dcca6ff6addf329f1ea99d02a79",
+      "module": "PetersenCurve.Word",
+      "object": "28800c36a488081e78c5b83d63f8ee8b8c42ad1c95d77d8e97649c567a909706",
+      "ok": true,
+      "output": "'L128.PetersenCurve.Examples.tariffs' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 15.40343,
+      "source": "7fd6d7f13a17bc3a63ac8d344b78585783879b94050d78e6861283429aff9f14",
+      "threads": 1,
+      "utc": "2026-12-12T14:51:31.313187+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "PetersenCurve.WordLabels": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "PetersenCurve.Parity": "7586b12a18ceb69b5448f05ab00a3f87d930bf35991d007ed06fbf93648a9f23",
+        "PetersenCurve.Word": "24b8b2df54862cdca2c5993b22ba10adfb372dcca6ff6addf329f1ea99d02a79"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "d646d1ea5ae5980e04befd99aa3c939e7e3feff859c44a3e65ddae93eadc9a51",
+      "module": "PetersenCurve.WordLabels",
+      "object": "01395da4dc352acfd92f372933d8558c2b6569bda02dc22476958fe5e7bf0494",
+      "ok": true,
+      "output": "'L128.PetersenCurve.Tight.words' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.8912,
+      "source": "f6c2d1e594006946997ed76179baacf030ceafed9553a9e7931e2bf894586a3e",
+      "threads": 1,
+      "utc": "2026-12-12T15:30:24.629667+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    }
+  },
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+}

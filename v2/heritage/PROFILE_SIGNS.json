@@ -1,0 +1,72 @@
+{
+  "scalar_scope": "L128.Curve.profile_partitions",
+  "input_table_sha256": "6f6f7eddd48161865e59486b0000357803534d91ae83a3b7b6a550e14a650627",
+  "intervals": [
+    {
+      "interval": [
+        "1/5",
+        "1/4"
+      ],
+      "pieces": 6
+    },
+    {
+      "interval": [
+        "1/4",
+        "3/10"
+      ],
+      "pieces": 6
+    },
+    {
+      "interval": [
+        "3/10",
+        "7/20"
+      ],
+      "pieces": 9
+    },
+    {
+      "interval": [
+        "7/20",
+        "2/5"
+      ],
+      "pieces": 10
+    },
+    {
+      "interval": [
+        "2/5",
+        "3/5"
+      ],
+      "pieces": 15
+    },
+    {
+      "interval": [
+        "3/5",
+        "7/10"
+      ],
+      "pieces": 12
+    },
+    {
+      "interval": [
+        "7/10",
+        "1"
+      ],
+      "pieces": 17
+    }
+  ],
+  "extra_splits": [
+    [
+      "7/10",
+      "35497/44665"
+    ],
+    [
+      "26705/35732",
+      "35497/44665"
+    ]
+  ],
+  "partial_removals": 7,
+  "complete_removals": 75,
+  "light_comparisons": 26,
+  "minimum_full": "6228164271264833/1782099755592500000000",
+  "minimum_partial": "861/7812500",
+  "minimum_light": "0",
+  "bernstein_sha256": "15494e84dcfcbe340e623a556f3c88b74b6dacec57954866f5878b7a656683bb"
+}

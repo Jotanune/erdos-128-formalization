@@ -1,0 +1,286 @@
+{
+  "cache": {
+    "cache/base.sqfs": "1ed39c3c659060893bbdee7d0c7a736d01534e37a3a32dfe94b6db5bc16b1fab",
+    "cache/graph.json": "ddde7f36223e67857c6abb957202b9ddb82443d8d5930a7815913592774774de",
+    "cache/graph.sqfs": "8900622daa2bfb76c22f6158a87ee6093aec8e1e76d9640579941cb627b761d4",
+    "cache/measure.json": "3b3fd2c0ca96db0edbb310fb18af04d20bef9ca30de8673f9457730f1429f250",
+    "cache/measure.sqfs": "be5047ab4ffa3f496130c7a83331680d615135d373ad565b538ea3a969479013",
+    "cache/separability.json": "10e5616c416a9917d0a7d5db89353deedf4937463691d3d61e1f3a389dffa8a2",
+    "cache/separability.sqfs": "0897e1b66d7ec75dfeb981660fec60190eddb734043d4c3997c4f5e9cd4df8de"
+  },
+  "lean": "4.21.0",
+  "licenses": {
+    "licenses/Batteries/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "licenses/Cli/LICENSE": "f7e95706807e931782b6efd9a9d2789508a52423ad67b56ee7e5e324362d4aac",
+    "licenses/Lean/LICENSE": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e",
+    "licenses/Lean/LICENSES": "7a26b58fa2b7867bf6b19ef7555b8ccfa4fd8ec737f0d64da3bd1d06e14f5e18",
+    "licenses/LeanSearchClient/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "licenses/Mathlib/LICENSE": "e03ba41d7fab20700769fe4118bab50d800cb74f990353a05d2f5fff1c228363",
+    "licenses/Qq/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "licenses/aesop/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "licenses/importGraph/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "licenses/plausible/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "licenses/proofwidgets/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "licenses/provenance.json": "2b2fb316be1b80256e6c3e94f436d6ef06cfe8ec8cd504556166028e2cbb8359"
+  },
+  "manifest": "d4499bd09ec3c1c54f3083dee37838c93e64b82cba1283899c57204f9676e659",
+  "modules": {
+    "Mathlib.Algebra.BigOperators.Field": {
+      "blob": "9859dc84dbdb556ef670790a8f5780091ba60366",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Algebra.Field.Defs",
+        "Mathlib.Data.Finset.Density"
+      ],
+      "olean_sha256": "cf6d54b41ce5f4e7f1eccecec9838a2d8b3928cdd3e8c708e7b228c5a80625ae",
+      "origin": "extra",
+      "source_sha256": "cba48597abf559d92dc68a24495b22993126189cdfdcc15c184eeb2dab1ca9cf",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/308445d7985027f538e281e18df29ca16ede2ba3/Mathlib/Algebra/BigOperators/Field.lean",
+      "working_copy_sha256": "d1065f6af47d3c72c5dafbc5828328fc8d8d17996c124a6ed1670792a37bdaca"
+    },
+    "Mathlib.Combinatorics.SimpleGraph.Basic": {
+      "blob": "ecd4d958664116b8911eeb82812b34cba5ca614a",
+      "imports": [
+        "Mathlib.Combinatorics.SimpleGraph.Init",
+        "Mathlib.Data.Finite.Prod",
+        "Mathlib.Data.Rel",
+        "Mathlib.Data.Set.Finite.Basic",
+        "Mathlib.Data.Sym.Sym2"
+      ],
+      "olean_sha256": "af2cbd133b1534d000edcfb5b53ae150936d93774b894a09009b4057cbc56808",
+      "origin": "graph",
+      "source_sha256": "4ae488e00352ce30d561946b10766a64c833dcc37974a2990b3069df18ddc5dc",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/308445d7985027f538e281e18df29ca16ede2ba3/Mathlib/Combinatorics/SimpleGraph/Basic.lean",
+      "working_copy_sha256": "5f2361c079109102a8812cff557c8bb68fda111682c9f6cbb1a250e2ed405756"
+    },
+    "Mathlib.Combinatorics.SimpleGraph.Dart": {
+      "blob": "9945964687de2c97f6574b21307ab17fc7be1ed4",
+      "imports": [
+        "Mathlib.Combinatorics.SimpleGraph.Basic",
+        "Mathlib.Data.Fintype.Sigma"
+      ],
+      "olean_sha256": "90185c8c3dde608923420829fdd4f5373acd8fcc69ff2a1e626fbf952be92f77",
+      "origin": "extra",
+      "source_sha256": "43745f1bd9d5c4c81ecf963b7646a904b94b63285b067fb7a9a7d8270a13feb5",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/308445d7985027f538e281e18df29ca16ede2ba3/Mathlib/Combinatorics/SimpleGraph/Dart.lean",
+      "working_copy_sha256": "fce6e1e41eca3accc503e63d50ea580f9f393d12864de0357cd774b2e81193b9"
+    },
+    "Mathlib.Combinatorics.SimpleGraph.DegreeSum": {
+      "blob": "ee49bf351d5dfb114b34783bac6b25d99c974fa0",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Combinatorics.SimpleGraph.Dart",
+        "Mathlib.Combinatorics.SimpleGraph.Finite",
+        "Mathlib.Data.ZMod.Basic"
+      ],
+      "olean_sha256": "bcd789087d68113071f076aeac1f6f8486e39e3458c59f2b4f42d553d4b1e474",
+      "origin": "extra",
+      "source_sha256": "2aa9a310c824cf6070f5a2e117d56586923aabcc297331a8e292bdb138674aba",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/308445d7985027f538e281e18df29ca16ede2ba3/Mathlib/Combinatorics/SimpleGraph/DegreeSum.lean",
+      "working_copy_sha256": "fb9e488a890ec08bb30fcfe62d6cb097dd50ac7f9b1f78d1cd912d8b70f2a50e"
+    },
+    "Mathlib.Combinatorics.SimpleGraph.Finite": {
+      "blob": "676ed4be6a12d090ee077caa3a9f8994556de992",
+      "imports": [
+        "Mathlib.Combinatorics.SimpleGraph.Maps",
+        "Mathlib.Data.Finset.Max",
+        "Mathlib.Data.Sym.Card"
+      ],
+      "olean_sha256": "083e44f02f9f712020f5889602689597fc72b7ce230d138bfb4e551c210fdf8c",
+      "origin": "extra",
+      "source_sha256": "eca25d279bc18f46506a7d7c7687948b3c2f08480395a48a728d016c7f7514db",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/308445d7985027f538e281e18df29ca16ede2ba3/Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+      "working_copy_sha256": "e916be91a594f14c7e40fe6d364d0add947cd40925453a35d1f28761d6c58c59"
+    },
+    "Mathlib.Combinatorics.SimpleGraph.Init": {
+      "blob": "349009999ed4357731f0ca9b242d326668df225b",
+      "imports": [
+        "Mathlib.Init",
+        "Aesop"
+      ],
+      "olean_sha256": "e73f6e48e1cb5bbbec48ce37b210c0eb4071b37d489749b662a090c3c339205a",
+      "origin": "graph",
+      "source_sha256": "a5b72d768373db5d0674e4b959759abe63aabdfb311966f82fc375460c24a3e1",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/308445d7985027f538e281e18df29ca16ede2ba3/Mathlib/Combinatorics/SimpleGraph/Init.lean",
+      "working_copy_sha256": "6d711710f510718caf2ddef838786577fe89ce99d9692548c5158ff63a34d2cf"
+    },
+    "Mathlib.Combinatorics.SimpleGraph.Maps": {
+      "blob": "e5da7eb65b9c3a491b4841049fae0373bf67f997",
+      "imports": [
+        "Mathlib.Combinatorics.SimpleGraph.Dart",
+        "Mathlib.Data.FunLike.Fintype",
+        "Mathlib.Logic.Embedding.Set"
+      ],
+      "olean_sha256": "3343d5290250b2f2aa0f862bf04aa8659e7ef59b903db0f282c6582a0e0b4012",
+      "origin": "extra",
+      "source_sha256": "0a5c84c425270d24ce22b17c700fabeee6469641b5d53135502ef856c8c6e74a",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/308445d7985027f538e281e18df29ca16ede2ba3/Mathlib/Combinatorics/SimpleGraph/Maps.lean",
+      "working_copy_sha256": "1c870a4905d7c0ede9d8a25b30d37f84c944306d6caa6b7d812efbc745f2d82d"
+    },
+    "Mathlib.Data.Finset.Sym": {
+      "blob": "892d2d176ac87375d0e68e86cedd6e45811011ca",
+      "imports": [
+        "Mathlib.Data.Finset.Lattice.Fold",
+        "Mathlib.Data.Fintype.Vector",
+        "Mathlib.Data.Multiset.Sym"
+      ],
+      "olean_sha256": "fbe0cb5475e2087e210205a6a2b06e98e89f8f789b283dc4a934819f92a395c1",
+      "origin": "extra",
+      "source_sha256": "c224434f79e7d2e7a95f8d246cdc434a3c381520acb7c2f2248f26dd7d1f8211",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/308445d7985027f538e281e18df29ca16ede2ba3/Mathlib/Data/Finset/Sym.lean",
+      "working_copy_sha256": "63f46f88fcd90a769d97ee38c9c49fe74b40f4701517f9c4732d68eafc8f7dfb"
+    },
+    "Mathlib.Data.Fintype.Perm": {
+      "blob": "3bc12de4e80242b2f4ec12743038cbbd26781d85",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Group.List.Defs",
+        "Mathlib.Algebra.Group.End",
+        "Mathlib.Algebra.Group.Nat.Defs",
+        "Mathlib.Data.Fintype.EquivFin",
+        "Mathlib.Data.Nat.Factorial.Basic"
+      ],
+      "olean_sha256": "3df5b600aa5026da4f33b0551903380fe09768bc956e9a19051e627b10eb949e",
+      "origin": "extra",
+      "source_sha256": "d0b0681eec5897dac82fbd9692777435e0d08114977e0d6d5018c86efb8b3734",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/308445d7985027f538e281e18df29ca16ede2ba3/Mathlib/Data/Fintype/Perm.lean",
+      "working_copy_sha256": "4ba1c8108f7143d8f02ac6515acd963905a6797a6312481fde30fe93471a99b0"
+    },
+    "Mathlib.Data.FunLike.Fintype": {
+      "blob": "679865a0f04b90fd1f7434949efe27f5fa154ca1",
+      "imports": [
+        "Mathlib.Data.Fintype.Basic",
+        "Mathlib.Data.FunLike.Basic",
+        "Mathlib.Data.Finite.Prod"
+      ],
+      "olean_sha256": "8879f6e5ed8149fbccb0e4a58ff0f21195b6c988653880773dc4354ad926b0f4",
+      "origin": "extra",
+      "source_sha256": "faff36fd800d8c01cee599e5962267f6318c3190dd5e00c297fbe9481496e96a",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/308445d7985027f538e281e18df29ca16ede2ba3/Mathlib/Data/FunLike/Fintype.lean",
+      "working_copy_sha256": "dae1f3dd9d3e0dbc98b5a4bc6fb038d23b00ba00e3dfa0d494cce3eb8111c89e"
+    },
+    "Mathlib.Data.List.GetD": {
+      "blob": "b2e36d9a206d4b86189e179de37e0888a80fc984",
+      "imports": [
+        "Mathlib.Data.List.Defs",
+        "Mathlib.Data.Option.Basic",
+        "Mathlib.Util.AssertExists"
+      ],
+      "olean_sha256": "717fe3e612b7871145106132a787fc9499995dfe25f2a34335b94d467c06a66a",
+      "origin": "extra",
+      "source_sha256": "e6238d2bd2451fa8bc4b69637a1703b6d4187ddbed371aaf09605e8c4a4314c6",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/308445d7985027f538e281e18df29ca16ede2ba3/Mathlib/Data/List/GetD.lean",
+      "working_copy_sha256": "8c4caf6ee0c57fe3a4ae46b0798e0b595bd7ce3adaaad71869956ad6714b759a"
+    },
+    "Mathlib.Data.List.Sym": {
+      "blob": "d0728d9a376c66fbb131e8d0dd0eeaef53aea804",
+      "imports": [
+        "Mathlib.Data.Nat.Choose.Basic",
+        "Mathlib.Data.Sym.Sym2"
+      ],
+      "olean_sha256": "b0e89eae959983e790e88ab42995683758ed11d30d33274032b6e8a0b7576076",
+      "origin": "extra",
+      "source_sha256": "90b50aad5533898a590023a1e46e8b977fbf4693a0a02420750b5027a4f12712",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/308445d7985027f538e281e18df29ca16ede2ba3/Mathlib/Data/List/Sym.lean",
+      "working_copy_sha256": "b0ebf21e14a17dbeac9c66f0eed1ff3a4f8a9184c13b1c0a03586e99a97e72f5"
+    },
+    "Mathlib.Data.Multiset.Sym": {
+      "blob": "2208aa4696ac2420b2b551381ace318934563d32",
+      "imports": [
+        "Mathlib.Data.List.Sym"
+      ],
+      "olean_sha256": "d37390e59c7b156d89a711849ed71310caf239591e7f371b8215838c990c4ce6",
+      "origin": "extra",
+      "source_sha256": "98c413053c9cc4994429ec838da5cec1479febada00f34def62bfdd067645e95",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/308445d7985027f538e281e18df29ca16ede2ba3/Mathlib/Data/Multiset/Sym.lean",
+      "working_copy_sha256": "95744245181be38a3c416b1d47dc6b8528a93406c82f18628e0e8e14734295fc"
+    },
+    "Mathlib.Data.Nat.Bitwise": {
+      "blob": "f75fb0d89b86897c08cfa025f9393d27c002c35b",
+      "imports": [
+        "Mathlib.Algebra.Group.Nat.Even",
+        "Mathlib.Algebra.NeZero",
+        "Mathlib.Algebra.Ring.Nat",
+        "Mathlib.Data.List.GetD",
+        "Mathlib.Data.Nat.Bits",
+        "Mathlib.Order.Basic",
+        "Mathlib.Tactic.AdaptationNote",
+        "Mathlib.Tactic.Common"
+      ],
+      "olean_sha256": "3dfe591995255a7f2ddc10392b9e7db04cc5cdffcb7e513ba6e74f908d947b9b",
+      "origin": "extra",
+      "source_sha256": "42edd7eb3e326c36ed5aadd2182282332fd9a172e605de6b868d64f82fcaa4e5",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/308445d7985027f538e281e18df29ca16ede2ba3/Mathlib/Data/Nat/Bitwise.lean",
+      "working_copy_sha256": "2b54a1bca0c304ce946a86bb98215b4d4c0c22e3df01811431e4a41e956a3544"
+    },
+    "Mathlib.Data.Rel": {
+      "blob": "317c2509aaf237f2ebbc8144a826dcbb4efd7916",
+      "imports": [
+        "Mathlib.Data.Set.BooleanAlgebra",
+        "Mathlib.Tactic.AdaptationNote"
+      ],
+      "olean_sha256": "72d509f189aec0ff98bdec2864398cec4dc7e1e8e66fd3a47b321888238b3ce9",
+      "origin": "extra",
+      "source_sha256": "e615833feef2f0ae59f4f563b931cbee40f8902d98e1fbd6660c483440dc8154",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/308445d7985027f538e281e18df29ca16ede2ba3/Mathlib/Data/Rel.lean",
+      "working_copy_sha256": "3dc282fc1238a44fedccad9275ccea5715529323cf929698e028e3bb217f88be"
+    },
+    "Mathlib.Data.Sym.Card": {
+      "blob": "983e299b3eb549e7ae600e231e98a258df7e4390",
+      "imports": [
+        "Mathlib.Data.Finset.Sym",
+        "Mathlib.Data.Fintype.Sum",
+        "Mathlib.Data.Fintype.Prod",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic"
+      ],
+      "olean_sha256": "11acf0d24d9a2d70926adfaf8ad7665a52d4389402ac67007fb77252007128b7",
+      "origin": "extra",
+      "source_sha256": "1a7213e055ec27dcfb04b3c159bc9a1c57779e5f48a99afe27e3af60732ffda1",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/308445d7985027f538e281e18df29ca16ede2ba3/Mathlib/Data/Sym/Card.lean",
+      "working_copy_sha256": "f13a83766143f5c66f050491abd33e40ab14d44064d8ee93a9eb89a48b2882f6"
+    },
+    "Mathlib.Data.Sym.Sym2": {
+      "blob": "a01018a379b4cd7a861ece7c4616feb97cc62c65",
+      "imports": [
+        "Mathlib.Algebra.Group.Action.Pi",
+        "Mathlib.Data.Finset.Prod",
+        "Mathlib.Data.SetLike.Basic",
+        "Mathlib.Data.Sym.Basic",
+        "Mathlib.Data.Sym.Sym2.Init"
+      ],
+      "olean_sha256": "0f8116e148b0ae98e31a8105877d231c53847b883d5cd773c30134f0ddc326a1",
+      "origin": "graph",
+      "source_sha256": "1241d2eb56b37f2bcd8fac57c98b1877182ba5b4fe348c8dd9ace043a75314eb",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/308445d7985027f538e281e18df29ca16ede2ba3/Mathlib/Data/Sym/Sym2.lean",
+      "working_copy_sha256": "c755cf47785c504776f7540fb2e7646b2fb89262640c088f23a266af25e82129"
+    },
+    "Mathlib.Data.Sym.Sym2.Init": {
+      "blob": "9c7fdd617d01774fc9f59279bee3f6fe53c25a49",
+      "imports": [
+        "Mathlib.Init",
+        "Aesop"
+      ],
+      "olean_sha256": "712603b9d85f8e3f5a1363b5b0e988a88a57d750b98d8ccbe3ac108727ef6562",
+      "origin": "graph",
+      "source_sha256": "a4792a5c08bd1a4291e12a9e13c0d00e823645e6874a5653c2c83dfbc3a688ec",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/308445d7985027f538e281e18df29ca16ede2ba3/Mathlib/Data/Sym/Sym2/Init.lean",
+      "working_copy_sha256": "f8323031cceb8b15f2bba8da618bef7c9a4955cf8c53443909b2016bddc24904"
+    }
+  },
+  "revision": "308445d7985027f538e281e18df29ca16ede2ba3",
+  "toolchain": {
+    "toolchain/bin/lean": "cbf5fd536e142ef1beaccf33f788fd8a7f3f29fb214e75c11319a8d8677b4b2b",
+    "toolchain/lib/lean/Init.olean": "986cb78b8abe89c1eb21703cc912053875d2d18bc3e8a8249140c7f808505172",
+    "toolchain/lib/lean/Init.olean.private": "35efff84b813fcd9040f1bf050195b03c9b314289978f5bd2dc587e761750ad2",
+    "toolchain/lib/lean/Init.olean.server": "6826242e63d7cda9f4db6e0e2eb1706c717600104d63dedb53ad658a8a4c40a6",
+    "toolchain/lib/lean/Lake.olean": "c3d9cbaac95fd83c0e2e2a3b471b7521d4870832c87c522053e6bb6ef34cd3df",
+    "toolchain/lib/lean/LakeMain.olean": "3dfc12c9e6aecf7cef92e17f7421eae1929f7bb5f85e59917f0245ca0f50e396",
+    "toolchain/lib/lean/Lean.olean": "34aafa1c71f5f8050964b9e84cd67a39ffdfc4546142c1342fee8d0e52910357",
+    "toolchain/lib/lean/Std.olean": "8da2be9af99b8b309c6c43620b5ee6a890d68415e979ba90c1fc3dcd75bb1823",
+    "toolchain/lib/lean/libInit_shared.so": "6ce912e300ad305bb38a362404544602e2229d072b78d75b1dd71c637e453c2c",
+    "toolchain/lib/lean/libleanshared.so": "355e47c672a8e871c0fb3b7d997a2f83fe883313efe7fc2b4e65664543db3d7b",
+    "toolchain/lib/lean/libleanshared_1.so": "6ce912e300ad305bb38a362404544602e2229d072b78d75b1dd71c637e453c2c",
+    "toolchain/lib/libc++.so.1": "01c84717dba7b0aa4c5e3178c54773ab1ff426b77e017f46ec234d53348e8e4b",
+    "toolchain/lib/libc++abi.so.1": "bc75090fb7acfe6c1bae1ac6ce253b56dbe7f3e35edf86f68d22b015be5b9aa5",
+    "toolchain/lib/libunwind.so.1": "6da6855629308793b261c3a08258951079d21cf6bbd07eab28286a2f944025e6"
+  }
+}

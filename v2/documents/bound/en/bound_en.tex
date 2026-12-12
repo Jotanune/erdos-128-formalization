@@ -1,0 +1,936 @@
+\pdfoutput=1
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\documentclass[11pt,reqno]{amsart}
+\usepackage[letterpaper,hmargin=1.38in,vmargin=1.0in,includeheadfoot]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,booktabs,url}
+\urlstyle{same}
+\raggedbottom
+\usepackage[hidelinks,bookmarksopen=false]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[1]
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\half}{\tfrac12}
+\newcommand{\ep}{\varepsilon}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\ang}[2]{\langle #1,#2\rangle}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\cst}{\frac{16}{27}}
+\newcommand{\leanname}[1]{\texttt{\small #1}}
+\author{Javier N\'u\~nez Gallego-Albertos}
+% \address{}
+% \email{}
+% I have independently checked the mathematical statements, proofs and certificates in this paper.
+\date{}
+\newcommand{\law}{\pi}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\pair}[2]{\langle #1,#2\rangle}
+\newcommand{\T}{^{\mathsf T}}
+\newcommand{\Div}{\mathbin{/}}
+\subjclass[2020]{05C35, 05C69, 90C22, 68V20}
+\title[Sparse halves below 0.023]{Sparse halves in triangle-free graphs below $23/1000$}
+\keywords{Erd\H{o}s problem 128, induced subgraph, flag algebra, weighted graph, semidefinite programming, rational certificate}
+\begin{document}
+\begin{abstract}
+In every finite triangle-free graph with a probability weight on its vertices there is a subweight of mass exactly one half whose edge cost is strictly less than $23/1000$, counting edges once. In particular every such graph of positive order $n$ has $\lfloor n/2\rfloor$ vertices spanning fewer than $23n^2/1000$ edges. We prove the result by contradiction, working throughout with the given weight. Lower bounds on the cost of subweights on both sides of mass one half control the error of choosing vertices according to their incidences with a small sample. A proportional selection lemma gives sharper bounds when part of the sample is held in reserve. We combine these inequalities with conditional squares and deletion identities. On the interval of edge densities from $0.2617$ to $0.295$ the compatibility of four types of conditional squares with a single distribution on nine positions enters through one joint inequality. Six finite certificates cover the full density range. The proof is formalized in Lean, including the two balanced partition inputs and the passage from physical graphs to integer arrays. Some finite calculations use compiled evaluation. We also provide rational readers independent of Lean. The conjectured bound $1/50$ remains open.
+\end{abstract}
+\maketitle
+
+\section{A bound for every weighting}
+
+A blow-up of a pentagon into five equal independent sets shows why the constant in the sparse half problem should be $1/50$. With mass $1/5$ in each class one can take two nonadjacent classes and half of a third one at cost $1/50$. Conversely, moving weight between two partially filled classes is a concave operation on the cost. At a minimum one may fill two classes and half of a third, and this costs at least $1/50$. Erd\H{o}s and Rousseau asked whether every triangle-free graph admits a half as sparse as this example \cite{problem}.
+
+Let $G=(V,E)$ be finite, simple and triangle-free, with adjacency matrix $A$. For $w\in\R_{\ge0}^V$ of total mass $|w|=\sum_{v\in V}w_v=1$, put
+\begin{equation}\label{eq:not}
+ E(f)=\sum_{\{i,j\}\in E}f_i f_j,\quad e(f,g)=f\T A g,\quad
+ p(f)=e(f,f)=2E(f),\quad \rho=p(w).
+\end{equation}
+Thus $P_0=E(w)=\rho/2$. We call $0\le f\le w$ a subweight and call it a physical half if $|f|=1/2$. Write $\beta(G,w)$ for the least $E(f)$ of a physical half. This minimum exists by compactness, since $w/2$ is feasible. A vertex of weight zero can be left in the graph, including as the centre of a neighbourhood.
+
+\begin{theorem}\label{th:main}
+For every $G,w$ as above,
+\[
+                        \beta(G,w)<\frac{23}{1000}.
+\]
+\end{theorem}
+
+\begin{corollary}\label{cor:integer}
+Every triangle-free graph on $n\ge1$ vertices contains a set of $\lfloor n/2\rfloor$ vertices spanning fewer than $23n^2/1000$ edges.
+\end{corollary}
+\begin{proof}
+Give each vertex mass $1/n$. At any two partial coordinates $i,j$ transfer $t$ from $i$ to $j$ over the whole feasible interval. The coefficient of $t^2$ in $E$ is $-A_{ij}\le0$. An endpoint does not increase the cost and reduces the number of partial coordinates. Iterate and discard the last partial coordinate, if any. This leaves exactly $\lfloor n/2\rfloor$ full coordinates. Multiply by $n^2$.
+\end{proof}
+
+Krivelevich \cite{kri} obtained $1/36$ and Razborov \cite{raz} obtained $27/1024$. Keevash and Sudakov \cite{ks} proved the conjectured bound in two density ranges. Among more recent public manuscripts and software records, Sonny \cite{sonny}, Eriksson \cite{eriksson}, Garman \cite{garman} and qper74 \cite{qper} report, respectively, $253/10000$, $31/1250$, $241/10000$ and $239/10000$ in the finite problem. Wiseman \cite{wiseman} reports a formal proof of $1/39$. The earlier archive \cite{old} gave $477/20000$ by a different collection of certificates. These comparisons use unordered edge counts divided by $n^2$. The results have different verification histories. None of the numerical bounds just listed is used as a premise here.
+
+The method belongs to the flag algebra approach of Razborov \cite{flag}. In particular we use conditional squares, integer factors and induced samples, as in several of the works above. The proportional selection question in \cite{cutprofiles} is especially relevant. Its solution with best constant \cite{selection} uses two balanced partition theorems of Balogh, Clemen and Lidick\'y \cite{BCL}. Our use of samples differs from testing each rule separately. We keep track of the density in the cost of correcting the mass, allow the two possible signs of the mass error to share one polynomial majorant and impose compatibility of different root sizes with a common distribution. The last condition is proved by lifting from eight positions to nine and projecting back. More elaborate projections also use ten positions. No choice of a maximizing weight is needed.
+
+\subsection*{Nature of the proof}
+This is a computer-assisted proof. We give the physical inequalities and the rules converting them into finite arrays. The input data and exact readers are part of the proof \cite{certificates}. No numerical solver is required for verification. Section~\ref{sec:scope} describes the correspondence with the Lean proof and its reliance on compiled evaluation. Computational and AI-assisted tools were used for the search, code, mathematical development, exposition and internal checks. These checks do not constitute external peer review.
+
+\section{The form of the contradiction}\label{sec:setup}
+
+Fix the graph and its weight, put $b=23/1000$, and suppose for the rest of the proof that
+\begin{equation}\label{eq:ce}
+  p(f)\ge 2b\qquad (0\le f\le w,\quad |f|=1/2).
+\end{equation}
+Testing $w/2$ gives $\rho\ge 8b=23/125$. For any subweight $P$ of mass $M$, let $d_P=AP$. On an edge $ij$, $d_P(i)+d_P(j)\le M$ since the neighbourhoods are disjoint. Thus
+\[
+        p(P)^2\le M\sum_i P_i d_P(i)^2\le M^2 p(P)/2 .
+\]
+In particular $p(P)\le M^2/2$ and $\rho\le1/2$. We use the following endpoints, in increasing order,
+\begin{equation}\label{eq:edge}
+ (\eta_0,\ldots,\eta_6)=
+ \left(\frac{23}{125},\frac{2617}{10000},\frac{59}{200},
+ \frac{157107}{500000},\frac{15763}{50000},\frac{3197}{10000},\frac12\right).
+\end{equation}
+
+Let $\law_n$ be the law of the unlabelled graph on $n$ positions obtained by drawing vertices independently from $w$ with replacement. Distinct positions may give the same vertex. The graph on positions is simple and triangle-free. For a closed interval $[l,h]$ containing $\rho$, put
+\begin{equation}\label{eq:weights}
+ t=\frac{\rho-l}{h-l},\qquad B_j=\binom mj (1-t)^{m-j}t^j,\qquad
+ X_j=B_j\law_8,\qquad 0\le j\le m.
+\end{equation}
+Here $m=1$ or $2$ and $l<h$. There are 410 types on eight positions. The $X_j$ are nonnegative measures of joint mass one. An array $P=(P_{ji})$ has value
+\[
+                         [P]=\sum_{j=0}^m\pair{P_j}{X_j}.
+\]
+We seek arrays of nonnegative value under \eqref{eq:ce}. An individual node $j$ may have negative value. In particular one may clear denominators by a common positive multiple across all nodes. Normalizing the nodes separately could change the sign.
+
+\begin{lemma}\label{lem:separate}
+Suppose that $U$ is an array of upper bounds for the entries of a sum of the following arrays in degree $m$ on $[l,h]$. Take arrays with nonnegative value times nonnegative scalars, arrays of value zero times arbitrary scalars, and the same objective $a\,e_i/28$ at every node, where $e_i$ counts edges of type $i$. If $[L,H]\subseteq[l,h]$ and
+\begin{equation}\label{eq:sep}
+           \max_{j,i} U_{ji}<\min\{a L,a H\},
+\end{equation}
+then $\rho\notin[L,H]$.
+\end{lemma}
+\begin{proof}
+Each of the 28 pairs is an edge with probability $\rho$. Thus if $\rho\in[L,H]$, we have $a\rho\le[U]\le\max U_{ji}<a\rho$, a contradiction.
+\end{proof}
+
+Table~\ref{tab:schema} lays out the six applications. The interval in the second column is the one used for the polynomial coefficients. Only the interval in the third column has to be excluded. In particular there is no extrapolation in the first or the fourth row.
+\begin{table}[htbp]\centering
+\caption{The six intervals. The last four columns count the non-objective summands.}\label{tab:schema}
+\small
+\begin{tabular}{@{}cccccrrrr@{}}
+\toprule
+& Support & Exclusion & $m$ & $a$ & Rules & Gram & Signs & Links\\
+\midrule
+ A&$[\eta_0,\eta_2]$&$[\eta_0,\eta_1]$&2&$-1$&3237&144&231&76\\
+ B&$[\eta_1,\eta_2]$&$[\eta_1,\eta_2]$&2&0&3080&144&231&76\\
+ C&$[\eta_2,\eta_3]$&$[\eta_2,\eta_3]$&1&0&52&96&154&38\\
+ D&$[\eta_2,\eta_4]$&$[\eta_3,\eta_4]$&1&1&1780&96&154&38\\
+ E&$[\eta_2,\eta_5]$&$[\eta_4,\eta_5]$&1&1&1456&96&154&38\\
+ F&$[\eta_5,\eta_6]$&$[\eta_5,\eta_6]$&1&0&1346&96&154&38\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The proof will construct the entries of these sums from graph inequalities. Section~\ref{sec:hosts} deals with the last three columns and gives the sampling convention used for all the rules. Sections~\ref{sec:curves}--\ref{sec:reserve} establish the estimates on actual subweights. Section~\ref{sec:lifts} adds the constraints of higher order and Section~\ref{sec:sum} verifies \eqref{eq:sep}.
+
+\section{From samples to coefficients}\label{sec:hosts}
+
+We first give a counting convention that avoids any assumption about the number of positive vertices. Let $\mathcal H_n$ contain one representative of each isomorphism class of triangle-free graphs on $n$ positions. Its elements will be called hosts. For a function $F$ of a labelled sample, define
+\begin{equation}\label{eq:perm}
+    \overline F(H)=\frac{1}{n!}\sum_{\sigma\in\mathfrak S_n}F(H^\sigma),
+    \qquad A_{ij}(H^\sigma)=A_{\sigma i,\sigma j}(H).
+\end{equation}
+
+\begin{lemma}\label{lem:sample}
+The expectation of $F$ equals $\pair{\overline F}{\law_n}$. If a prescription conditional on $r$ ordered roots is a polynomial in conditional means of functions on disjoint groups of further positions, its expectation, multiplied by an event on the roots, has this form whenever each monomial uses at most $n-r$ further positions.
+\end{lemma}
+\begin{proof}
+Permuting the positions leaves the sampling law invariant. Averaging $F$ over the permutations before taking expectations proves the first assertion. For the second, condition on the actual root tuple. Use fresh positions for each factor of a product, including repeated factors, and ignore the unused positions. Independence gives the desired product. Sum over the roots, with the event as a multiplier. This works unchanged when several sampled vertices coincide or an event has probability zero.
+\end{proof}
+
+For clarity, one can regenerate the catalogues as follows. Begin with the empty graph. For every representative on $n-1$ positions add a last vertex with any independent neighbourhood, including the empty one. Keep one copy of each resulting isomorphism class. Canonicalization can be done by minimizing the upper-triangle bit string over all relabellings, or by first sorting by any isomorphism invariant and trying all orders within ties. Deleting a vertex proves completeness inductively. If a maximum-degree test is used on the last vertex, delete a maximum-degree vertex in this argument. The counts for $n=0,\ldots,10$ are
+\[
+          1,\ 1,\ 2,\ 3,\ 7,\ 14,\ 38,\ 107,\ 410,\ 1897,\ 12172 .
+\]
+In comparing two enumerations the isomorphism must be applied to the indices of the entries as well. In particular a zero-based host number by itself has no invariant meaning.
+
+\subsection{Conditional squares}
+Suppose $n=r+2k$. Condition on the ordered roots and a fixed identification of their type. Let $B,C$ be the two disjoint groups of $k$ new positions. A flag records the edges inside one group and its incidences with the roots. Edges between the groups are ignored. If $f$ takes a real value on each flag, then
+\[
+   \E[f(B)f(C)\mid\text{roots}]=\E[f(B)\mid\text{roots}]^2 .
+\]
+One may impose the root type by its indicator. If there are several identifications, average the products using the same identification on both sides. A block with integer rows $v_s$ represents $\sum_s v_s(B)v_s(C)$ times a positive scale. The full contraction at order eight divides the sum over permutations by $8!\,10^{20}$. For $r=0,2,4,6$ one gets respectively $1,2,7,38$ root types, giving 48 blocks per node. A convenient check when grouping terms is that exchanging two different flags counts both orders, whereas a diagonal product is counted once for a fixed ordered split. Each distinct labelling of a host has $|\Aut H|$ preimages in \eqref{eq:perm}.
+
+\subsection{Guarding the density interval}
+For $T\in\mathcal H_6$ let $M_T(H)$ count the pairs of positions of $H\in\mathcal H_8$ whose deletion leaves $T$, and $D_T(H)$ those such pairs which are edges. Then
+\begin{equation}\label{eq:delete}
+       \pair{M_T}{\law_8}=28\law_6(T),\qquad
+       \pair{D_T}{\law_8}=28\rho\,\law_6(T).
+\end{equation}
+Indeed the deleted positions are independent of the remaining six. Thus $D_T-lM_T$ and $hM_T-D_T$ give 76 nonnegative expectations separately at each node. A further one is $(\rho-l)(h-\rho)$. In it substitute $e_i/28$ for $\rho$ and
+\[
+ \frac{e_i(e_i-1)-\sum_v d_i(v)(d_i(v)-1)}{420}
+\]
+for $\rho^2$, with $d_i$ the ordinary degrees in host $i$. The numerator counts ordered disjoint edges and $420=28\cdot15$. The substitutions hold in expectation only.
+
+Finally for $j<m$ there is an exact signed link
+\begin{equation}\label{eq:link}
+ (m-j)\pair{D_T-lM_T}{X_j}+(j+1)\pair{D_T-hM_T}{X_{j+1}}=0.
+\end{equation}
+This follows from $(m-j)tB_j=(j+1)(1-t)B_{j+1}$. The equality holds at both endpoints without dividing by any of the weights. This gives $38m$ freely signed rows.
+
+\subsection{An example on three edges}
+Number the roots from 0 to 5 and prescribe exactly the edges $05,14,23$. The signature of a vertex is the subset of roots adjacent to it. Let $U$ be the restriction of $w$ to the union of the three exact signatures $\{0,1\},\{2,4\},\{3,5\}$. The two remaining positions, required to lie in $U$, give conditional expectation $|U|^2-2p(U)\ge0$ for the indicator of this requirement times $1-2A_{67}$. Here $A_{67}$ refers to positions. For each host run over its six-subsets inducing a matching, the $3!\,2^3$ assignments to the roots and both orders of the remaining pair. The signed counts are $12,24,-12$ at hosts $40,106,262$ of the supplied order and zero elsewhere. Hence
+\begin{equation}\label{eq:trio}
+               \law_8(40)+2\law_8(106)-\law_8(262)\ge0 .
+\end{equation}
+This also illustrates the distinction between an inequality valid at every node and one valid only after summing the nodes.
+
+\section{The cost on either side of one half}\label{sec:curves}
+
+The following estimates explain how a decision with a mass error can carry information about an exact half. First we need a selection result with a pointwise marginal.
+
+\begin{lemma}[{\cite[Theorem 1.1]{selection}}]\label{lem:quota}
+For a weight $U$ of mass $M>0$ and $0\le h\le M$ there is a finitely supported random $0\le F\le U$ of mass $h$ in every outcome, with
+\begin{equation}\label{eq:quota}
+            \E F=(h/M)U,\qquad \E p(F)\le\cst h^3/M .
+\end{equation}
+\end{lemma}
+
+We include the derivation in Appendix~\ref{sec:selection}. In the notation \eqref{eq:not} the constant on the right is for twice the edge cost.
+
+Write $D,I$ for complementary heavy and light subweights, so $D+I=w$, $|D|=(1+u)/2$, $|I|=(1-u)/2$, $0\le u\le1$. They may have common support. Set
+\[
+          g_D=p(D)-2b-4bu,\qquad g_I=p(I)-2b+(\rho-4b)u.
+\]
+\begin{proposition}\label{prop:profiles}
+Under \eqref{eq:ce}, with $g=\min\{u^2,1/25\}$,
+\begin{align}
+  p(D)&\ge 2b(1+u)^2/(1-g),\label{eq:base}\\
+  g_D&\ge u^2\max\{21/250,4b/(1+u/7)\},\label{eq:heavy}\\
+  g_I&\ge u^2\max\{59/1000,4b/(1+11u/10)\},\label{eq:light}\\
+  g_I-(117/2000)u^2&\ge u\big(g_D-(21/250)u^2\big)/(1+u).\label{eq:left}
+\end{align}
+If $\rho\ge59/200$, then $g_I\ge(37/500)u^2$ as well.
+\end{proposition}
+
+\subsection{Deleting an independent neighbourhood}
+The case $u=0$ follows directly from \eqref{eq:ce}. For $u>0$ write $M=(1+u)/2$, $\mu=D/M$, $s=1/(1+u)$, $q=1-s$, $m_0=E(\mu)$ and $r=2m_0$. Scaling $D$ to a half and applying the weighted Mantel inequality gives $8b\le r\le1/2$. Let $B$ be the least energy $E$ at mass $s$ in $\mu$ and set $\xi=1-B/(m_0s^2)$. We have $M^2 B\ge b$.
+
+Choose a vertex with law $\mu$. Denote its degree by $a$ and the weighted sum of degrees on its neighbourhood by $J$, in the units of $\mu$. Then $\E a=r$ and $\E J=\E a^2$, by exchanging two summations. If $a\le q$, remove the entire neighbourhood and scale the rest to mass $s$. If $a\ge q$, omit a fraction $q/a$ of the neighbourhood. Independence gives
+\[
+ B\le\begin{cases}
+  (m_0-J)s^2/(1-a)^2 & a\le q,\\
+  m_0-qJ/a & a\ge q.
+ \end{cases}
+\]
+If $\xi<g$, the second case gives $J-ra\le m_0 a(\xi s^2-q^2)/q<0$. In the first,
+\[
+           J-ra\le m_0\big(\xi(1-a)^2-a^2\big)<(a-r)^2 .
+\]
+For the strict sign put $z=a/(1-a)$ and minimize the quadratic
+\[
+ \frac{a^2+(a-r)^2/m_0}{(1-a)^2}
+ = z^2+\frac{((1-r)z-r)^2}{m_0}
+ \ge \frac{r^2}{(1-r)^2+r/2}
+ \ge\frac{1058}{23683}>\frac1{25}.
+\]
+The strict inequality in both cases contradicts $\E(J-ra)=\E(a-r)^2$. Hence $\xi\ge g$ and $b\le M^2m_0s^2(1-g)$, proving \eqref{eq:base}. In particular, if $u\le1/5$, then $g_D\ge4bu^2/(1-u)$.
+
+\subsection{First contact and seven improvements}
+Write $T_c(u)=2b+4bu+cu^2$. We first show $p(D)>T_c(u)$ for $u>0$ with $c=2/25$. Otherwise take a failure of least mass. This is legitimate by compactness on $0\le D\le w$, $|D|\ge3/5$, since the preceding estimate gives strict inequality up to $u=1/5$. At this first failure $p(D)=T_c(u)$ by continuous proportional reduction.
+
+Now use the units of $D$ for $a,J$, keeping the law $D/M$ for the vertex. Thus $\E a=p(D)/M=:y$, $\E J=\E a^2$. Put $A_0=4b+2cu$, $B_0=4b+cu$. Removing a neighbourhood of mass $a\le u/2$ gives $2J\le T_c(u)-T_c(u-2a)$, also true when $a=0$. Removing only $u/2$ when $a\ge u/2$ gives $uJ/a\le T_c(u)-2b$. Hence
+\[
+   J\le A_0a-2ca^2\quad (a\le u/2),\qquad
+   J\le B_0a\quad (a\ge u/2).
+\]
+In the first range $a^2-J-A_0(a-y)$ is at least
+\[
+ (1+2c)\left(a-\frac{A_0}{1+2c}\right)^2+
+ \frac{A_0\big[2(1+2c)T_c(u)-(1+u)A_0\big]}{(1+2c)(1+u)} .
+\]
+The bracket is $4c^2(u-241/320)^2+799/4000000$. In the second range the lower bound is
+\[
+ \left(a-\frac{A_0+B_0}{2}\right)^2
+            + A_0(y-B_0)-\frac{(A_0-B_0)^2}{4}>0
+\]
+since $y-B_0=((4b-c)u+cu^2)/(1+u)\ge cu^2/2$ and $A_0>c$. The expectation should be zero. This proves the claimed starting estimate.
+
+\begin{lemma}\label{lem:improve}
+Let $f(v)$ be a lower bound for $p$ at mass $(1+v)/2$ for $0\le v\le1$. For $u>0$ and $T=T_c(u)$, it suffices for $p(D)\ge T$ that $0<\lambda<M/2$ and
+\begin{align}
+ M\big((u-v)^2/2-\lambda(u-v)+f(v)-T\big)+2\lambda T&\ge0
+     && (0\le v\le u),\label{eq:full}\\
+ 4\lambda T-M(\lambda+4b+cu)^2&\ge0.\label{eq:part}
+\end{align}
+\end{lemma}
+\begin{proof}
+Suppose $p=p(D)<T$. If $a\le u/2$, removing the neighbourhood gives $2J\le p-f(u-2a)$. Take $v=u-2a$ in \eqref{eq:full}. Replacing $T$ in both places by $p$ increases the left side strictly since $2\lambda<M$. This side is now a lower bound on $2M(a^2-J-\lambda(a-p/M))$. When $a\ge u/2$, partial removal gives
+\[
+      a^2-J-\lambda(a-p/M)\ge
+             a^2-a\big(\lambda+(p-2b)/u\big)+\lambda p/M>0.
+\]
+Here the coefficient of $p$ is negative and at $p=T$ the discriminant is nonpositive by \eqref{eq:part}. Both cases contradict the zero expectation.
+\end{proof}
+
+Start with $f(v)=T_j(v)$ on each piece, using $j=4b/(1-i/20)$ on $[i/20,(i+1)/20]$ for $i=0,1,2,3$ and $j=2/25$ above $1/5$. Apply Lemma~\ref{lem:improve} in the order of the table, taking $\lambda=e+du$. Replace the coefficient on the indicated interval by $c$ after each step.
+\begin{center}
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+$1000u$ & $10^4c$ & $10^4e$ & $10^4d$\\
+\midrule
+$[200,250]$&1120&24&5640\\
+$[250,300]$&1010&988&1840\\
+$[300,350]$&930&1172&1140\\
+$[350,400]$&900&1215&980\\
+$[400,600]$&878&1005&1475\\
+$[600,700]$&855&$-114$&3340\\
+$[700,1000]$&840&1477&1067\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Here and below a scalar polynomial check on a closed interval can be performed as follows. Change coordinates affinely to $x\in[0,1]$. For $\sum_{j=0}^n a_j x^j$ the degree $n$ Bernstein coefficients are
+\begin{equation}\label{eq:bern}
+                 c_i=\sum_{j=0}^i a_j\binom ij\big/\binom nj .
+\end{equation}
+Expand $x^j(x+1-x)^{n-j}$ to verify the identity. Nonnegative coefficients suffice, since the basis functions are nonnegative and sum to one. For \eqref{eq:full} minimize the left side in $v$ on each old piece by projecting $(u-\lambda-4b)/(1+2j)$ onto that closed piece, allowing even $v>u$. Split the $u$-interval where the projection changes formula. Each resulting polynomial and \eqref{eq:part} have degree at most three. If a coefficient is negative, bisect the interval and retest. Only the interval $[7/10,35497/44665]$ for the old piece $[2/5,3/5]$ in the last step needs bisection, followed by bisection of its right half. Substitution of the table gives nonnegative cubic coefficients in all 75 full and seven partial deletion tests. The bounds on $\lambda$ are affine. All eleven final pieces have $j\ge21/250$ and $j(1+u/7)\ge4b$, proving \eqref{eq:heavy}.
+
+\subsection{The lighter part}
+Add to $I$ a selection of mass $u/2$ from $D$, first by Lemma~\ref{lem:quota} and then deterministically at the same marginal $uD/(1+u)$. The expected cross term in $p$ is $u(\rho-p(I)-p(D))/(1+u)$. With $\gamma=4/27$ this gives
+\begin{equation}\label{eq:two}
+  p(I)\ge 2b(1+u)-u\rho+
+   \max\{u p(D)-\gamma u^3,\ u p(D)/(1+u)\}.
+\end{equation}
+If $p(D)=T_j(u)+W$ with $W\ge0$, then
+\begin{equation}\label{eq:spare}
+ g_I\ge\max\left\{u^2(4b+(j-\gamma)u)+uW,\
+       u^2\frac{2b+ju}{1+u}+\frac{uW}{1+u}\right\}.
+\end{equation}
+Use the first expression up to $1/2$ and the second thereafter. After clearing the positive denominators, \eqref{eq:bern} on the eleven pieces with an additional break at $1/2$ proves \eqref{eq:light}. With $j=21/250$, the same comparison against $117/2000$ and $uW\ge uW/(1+u)$ proves \eqref{eq:left}.
+
+For $\rho\ge59/200$ take $j=2/25$. If $u\le13/50$, then $4b+(j-\gamma)u\ge37/500+19/67500$. Otherwise $2b+(4b-59/200)u+(37/500)u^2$ is negative, by convexity and the endpoint values $-1111/625000,-83/1000$. Use $p(I)\ge0$. This completes the proof of Proposition~\ref{prop:profiles}.
+
+\begin{corollary}\label{cor:alpha}
+Every independent subweight has mass less than $1/2$. When $\rho\le3197/10000$ its mass is less than $2/5$, and every weighted degree is less than $2/5$.
+\end{corollary}
+\begin{proof}
+The first assertion follows by scaling to a half. For the second, a larger or equal mass would give an independent $I$ of mass $2/5$. With $u=1/5$, the deterministic term of \eqref{eq:two} and $p(D)\ge2b(1+u)^2$ give $p(I)\ge 2b+(4b-\rho)/5\ge23/50000>0$. Apply this to neighbourhoods as well.
+\end{proof}
+
+\section{Rooted rules with a mass error}\label{sec:rules}
+
+Fix four or six ordered roots of a prescribed type. Let $z_i$ be the mass of signature $i$. These are the independent subsets of the root graph, ordered by bit mask with the first root in the least significant bit. For coefficients $x_i\in[-1,1]$ let $P$ take fraction $(1+x_i)/2$ on signature $i$. Throughout this section put
+\[
+      d=2|P|-1=x\T z,\quad p=p(P),\quad u=|d|,\quad d_-=\max\{0,-d\}.
+\]
+In particular $\sum z_i=1$. The root event will always multiply the final expression. We show how to form a polynomial in observables whose sign is controlled at the actual density, even when the sign of $d$ is unavailable to the polynomial.
+
+\subsection{Retention and interpolation}
+Let $Z\le P$ be an independent part, usually the restriction to the neighbours of a marked root. Write $a=|Z|$, $m_0=1-2a>0$, $V=P-Z$ and $v=p(V)$. If $d\ge0$, retain all of $Z$ and put $r=m_0/(m_0+d)$. Since $Z+rV$ is a half,
+\begin{equation}\label{eq:keep}
+ 2b\le rp-r(1-r)v,\qquad
+ p-2b\ge\frac{2bd}{m_0}+\frac{dv}{m_0+d}.
+\end{equation}
+In particular $p-2b\ge Ld$ for $L=2b(2a_0-m_0 a_0^2)$ and any real $a_0$, since $(1-m_0a_0)^2\ge0$. Without a mark use $L=4b+c_H d$, where $c_H$ is a valid heavy coefficient in Proposition~\ref{prop:profiles} or any smaller number.
+
+Let $c_L$ be a corresponding light coefficient, so that $p-2b\ge(\rho-4b)d+c_L d^2$ for $d\le0$. For a test density $s$ write
+\[
+   D_s=s-4b,\quad Y_s=D_s-L+c_Ld,\quad
+   R_s=p-2b-(D_s+L)d/2-c_L d^2/2 .
+\]
+The two bounds amount to
+\begin{equation}\label{eq:hinge}
+                   R_s+\tfrac12 Y_s |d|\ge(s-\rho)d_- .
+\end{equation}
+Indeed the left side reduces to $p-2b-Ld$ on the heavy side, and to $p-2b-D_sd-c_Ld^2$ on the light side. No sign condition on $Y_s$ is used. For each $\lambda>0$ the scalar polynomial
+\[
+ F_s=R_s+\frac{Y_s^2/\lambda+\lambda d^2}{4}
+    =p-2b-D_sd-c_Ld^2+\frac{(Y_s+\lambda d)^2}{4\lambda}
+\]
+majorizes the left side. For the matrix version choose a vector $q$ and symmetric $X,V_0$ and skew-symmetric $J$ satisfying
+\begin{equation}\label{eq:psd}
+     \begin{pmatrix}X&-qq\T+J\\-qq\T-J&V_0\end{pmatrix}\succeq0.
+\end{equation}
+Evaluate at $(Y_s z,|d|z)$. With $W=(q\T z)^2$ the polynomial
+\begin{equation}\label{eq:matrix}
+          F_s=W R_s+\tfrac14 z\T(Y_s^2X+d^2V_0)z
+                      \ge(s-\rho)d_- W .
+\end{equation}
+For the scalar version take $W=1$. These formulas require at most four free positions in the matrix case and two in the scalar case. For example $a$ and $d$ each use one position, and $p$ uses the edge between two positions times their two selected fractions.
+
+\begin{lemma}\label{lem:transport}
+Suppose $F_s\ge(s-\rho)B$ at the specified anchors, with the same $B$ throughout. On $[l,h]$ the pair $(F_l,F_h)$ has nonnegative value in degree one. In degree two put $s=(cl+ah)/(a+c)$ for $a,c>0$. The triple
+\begin{equation}\label{eq:polar}
+                  \big(2aF_l,(a+c)F_s,2cF_h\big)
+\end{equation}
+has nonnegative value. If $F_s$ is quadratic in $s$ with leading coefficient $K$ and the same auxiliary choices throughout, one may replace the values in the pair by $F_s+(s-\xi)(\rho-s)K$ for any common $\xi$.
+\end{lemma}
+\begin{proof}
+In degree one use $(1-t)l+th=\rho$. In degree two use
+\[
+ a(1-t)^2(l-\rho)+(a+c)t(1-t)(s-\rho)+ct^2(h-\rho)=0 .
+\]
+In the last assertion the correction makes the polynomial affine and leaves its value at $\rho$ unchanged. To represent the term $\rho K$, take a fresh edge independent of the positions used in $K$.
+\end{proof}
+
+A pair $(X,Y)$ gives triples $(2X,Y,0)$ and $(0,X,2Y)$ by multiplying its value by $2(1-t)$ and $2t$. If an interval is shortened, substitute the old affine coordinate in terms of the new one and re-expand in the Bernstein basis. For B a rule from $[\eta_0,\eta_2]$ uses the old coordinate $(7+3t)/10$. For D a pair from $[\eta_2,\eta_5]$ uses $1013t/1235$. These operations preserve the polynomial, including the terms with signed coefficients. A separately valid row may also be placed at any one node with zeros elsewhere.
+
+\subsection{A scalar test for signed coefficients}
+Some rules instead use
+\[
+                   F_s=p-Kd+Ad^2+k|d|-c,\qquad k\ge0 .
+\]
+To check $F_s\ge(s-\rho)d_-$ write $d=\epsilon u$, $\epsilon\in\{1,-1\}$, $M=2b-c$, $D=4b+k-\epsilon K-s\ind_{\epsilon=-1}$. It suffices to add to $M+Du+Au^2$ a lower bound for $g_D$ or $g_I$ according to the sign. Here the subscripts refer to the heavy and light parts. For $0\le u\le1/5$, \eqref{eq:base} and \eqref{eq:spare} allow
+\[
+                  4bu^2/(1-u)-\ind_{\epsilon=-1}\,3u^3/16 .
+\]
+Indeed $3/16\ge4/27$. For $u\ge1/5$ one can take, respectively,
+\begin{align*}
+ &2bu^2+b(1+u)^2/12,\\
+ &\max\{4bu^2+bu(1+u)^2/12+(2b-3/16)u^3,\
+                   2bu^2+bu(1+u)/12\}.
+\end{align*}
+These are \eqref{eq:base} and the two completions \eqref{eq:two}, with the weaker cubic constant. In the light case one may use the first term up to $33/100$ and the second afterwards. Alternatively use \eqref{eq:heavy}--\eqref{eq:light}, the improved coefficient $37/500$ on its stated domain, or $p\ge0$. After clearing positive denominators the tests are univariate polynomial comparisons by \eqref{eq:bern}, subdividing and checking both children if needed. When $k>0$ multiply by $W$ and replace $k|d|W$ by $k z\T(X+d^2V_0)z/2$ using \eqref{eq:psd} at $(z,|d|z)$. The right side becomes $(s-\rho)d_-W$. Thus one can mix the two tests in Lemma~\ref{lem:transport} provided the field, its multiplier and the root event are the same.
+
+\subsection{Cubic terms}
+In four roots put $Q=q\T z$, $V=v\T z$. Use either $T=2b(2QV-m_0V^2)$ with a mark, or $T=(4b+c_Hd)Q^2$ without one. By \eqref{eq:keep} and $(Q-m_0V)^2\ge0$ we have $Q^2(p-2b)\ge dT$ on the heavy side. Set
+\[
+   Y_s=(s-4b+c_Ld)Q^2,\quad A_s=Q^2(p-2b)-d(Y_s+T)/2,\quad C_s=Y_s-T .
+\]
+As in \eqref{eq:hinge}, $A_s+|d|C_s/2\ge(s-\rho)d_-Q^2$ even at $Q=0$. Let $\sigma_s$ be affine in $s$ and $d$, and
+\[
+         \zeta_s=((z_i z_j)_{i\le j},(\sigma_s z_i)_i),\qquad
+         R_s=C_s-z\T N U\zeta_s .
+\]
+For any rational matrices of compatible sizes the inequality $|d R_s|/2\le e_s$ permits
+\begin{equation}\label{eq:cubic}
+       A_s+\tfrac14\big(d^2\norm{N\T z}^2+\norm{U\zeta_s}^2\big)+e_s
+                           \ge(s-\rho)d_- Q^2
+\end{equation}
+by expanding $\norm{|d|N\T z-U\zeta_s}^2$. At the original anchors $l,h$ take $\sigma_s=(2s-l-h)/(h-l)$. Homogenize the terms independent of $\sigma_s$ to degree three in $z$ with $\sum z_i=1$, the coefficient of $\sigma_s$ to degree two, and collect equal monomials. Half the sum of the two maximum absolute coefficients bounds the error throughout the interval, since the distinct monomials of either degree sum to at most one. For F use the density correction in Lemma~\ref{lem:transport} with $\xi=l$. At $s=l$ the correction vanishes and $\sigma_l=-1$. Thus this endpoint alone is valid also for $\rho\le l$, which explains its separate uses in D and C.
+
+A second use in D changes $\sigma_s$ and the curvatures. In the original factorization replace $s$ by $s+\{c_L-(1-\delta)c_H-13b/6+(1-\delta)7b/3\}d$, where $\delta$ is one for a mark and zero otherwise. The coefficient $C_s$ then has precisely the new expression. No restriction on $|\sigma_s|$ follows. At each new endpoint expand $R_s=\sum r_{ijk}(s)z_i z_j z_k$ in ordered triples, dividing each combined coefficient by its number of distinct orders. Take
+\[
+       e_s=\tfrac12\Big(\sum_i |x_i|z_i\Big)\sum_{ijk}|r_{ijk}(s)|z_i z_j z_k .
+\]
+Interpolate the errors linearly. This bounds the absolute residual at every interior point since $R_s$ is affine in $s$. Apply the same density correction to the squared norm, using its actual quadratic coefficient. All terms fit into four free positions, including a separate edge for the correction. The constants for these uses are $(c_H,c_L)=(7b/3,13b/6)$ originally and $(2/25,37/500)$ for the transported terms.
+
+\section{Eliminating a choice of sign}\label{sec:major}
+
+Four roots leave four free positions. This permits fourth-degree inequalities in the masses, with a cost or a cross term counting as degree two. A difficulty is that the sign of a conditional mean such as $d$ cannot be read from a single sample. We give two ways to remove that sign before taking expectations.
+
+\begin{lemma}\label{lem:hide}
+Let $f$ be a vector of observables. Suppose that $f\T A_+ f\ge0$ on one branch and $f\T A_-f\ge0$ on the other, and that these branches cover the feasible points. If $Q-A_\pm$ are positive semidefinite, then $f\T Qf\ge0$. More generally suppose $f\T Ef=0$ on the feasible set, $\Delta=A_+-A_-+E$ and $T\pm\Delta\succeq0$. Then $f\T(A_++A_-+T)f\ge0$.
+\end{lemma}
+\begin{proof}
+In the first case subtract the form of the applicable branch. In the second subtract twice that form. The remainder is the form of $T-\Delta$ or $T+\Delta$, up to a multiple of the vanishing form.
+\end{proof}
+
+\subsection{Quadratic forms in pair observables}
+For 114 rules used in A let $a,m_0,v$ be as in \eqref{eq:keep}, $z=(1,d,q,a)$ with $q$ the mean of a second field, and set
+\[
+  f=((z_i z_j)_{i\le j},p,p(w-P),\rho,v).
+\]
+In the branch $d\ge0$, with $X,Y$ arbitrary linear forms in $z$ and $c$ a scalar, a nonnegative form is
+\begin{align*}
+ &\big(p-2b-2bd/m_0-dv/(m_0+d)\big)X^2\\
+ &\hspace{9mm}+2bdm_0(Y+X/m_0)^2+dv(m_0+d)(c+X/(m_0+d))^2.
+\end{align*}
+The denominators cancel on expansion. Add squares in $z$ multiplied by $d$ or by $p-2b-4bd-7bd^2/3$. In the branch $d\le0$ put $h=\eta_2$, $B=(h-\rho)(-d)$ and $g=p-2b+(4b-h)d-13bd^2/6$. We have $g\ge B\ge0$ by \eqref{eq:light}, so we may use the sum of $(g-B)zz\T$ padded by zeros and $B(z,1)(z,1)\T$, as well as $-dzz\T$.
+
+The positive semidefinite multipliers on these blocks are verified by integer elimination with positive pivots. A trace against such a multiplier is a sum of evaluations of the form. Collect the result as two matrices on $f$. Among the 55 unordered products of its first ten coordinates there are 35 monomials, giving 20 relations. The second test of Lemma~\ref{lem:hide} uses their linear combinations for $E$. No positivity of the resulting matrix on arbitrary formal vectors is required.
+
+\subsection{Two orientations of a marked selection}
+A second set of rules uses three templates on four roots. The path with edges $03,12,23$ has signatures $0,1,2,3,4,5,8,10$. For the star with edges $03,13,23$ the list is $0,\ldots,8$, and for the two edges $13,23$ with an isolated root it is $0,\ldots,9$. Let $P$ denote either the specified selection or its complement, with $d=2|P|-1$ and $A_0=p(P)-2b$. The sign of $d$ is known once the branch and the orientation are fixed. To reserve enough mass, note that an independent weight of mass $(1-y)/2$ would give, by \eqref{eq:two},
+\[
+                      2b-(h-4b)y+2b y^2\le0\qquad(\rho\le h).
+\]
+For $h=\eta_2$ and $\eta_5$ this polynomial is decreasing on $[0,1]$ and is positive at $1-2\alpha$, with $\alpha=191/500$ and $79/200$, respectively. Its values are $10219/15625000$ and $529/2500000$. Thus independent mass is less than $\alpha$. Sets of pairwise intersecting signatures, with self-intersection required, are independent.
+
+On the heavy side remove mass $d/2$ from $V\le P$. On the light side add $-d/2$ from $V\le w-P$. In either case it suffices that $r=2|V|\ge |d|$. This follows when the omitted capacity in the heavier part is at most $1/2$. We may set aside one independent part or take fractions $1,1/(2\alpha)-1$ of two disjoint independent parts. More generally the certificate bounds the unused fraction on signature $i$ by $a_*+\sum_{j\in i}a_j$ with nonnegative coefficients and $a_*+\alpha\sum_j a_j\le1/2$. Integrate this inequality and use the degree bound just proved.
+
+Applying Lemma~\ref{lem:quota} and multiplying by $r$ gives
+\begin{equation}\label{eq:stock}
+                  r A_0-2d\,e(P,V)+\gamma |d|^3\ge0 .
+\end{equation}
+Here and below $\gamma=4/27$ unless otherwise specified. The cubic term can be dropped for an independent reserve. Proportional filling gives $p(rP-dV)-2br^2\ge0$. If $r=0$, both statements follow from $d=0$. Other terms are the scaling bound $A_0\ge4bd+2bd^2$ for $d\ge0$, the light bound $A_0\ge(\rho-4b)d+2bd^2$ for $d\le0$, and \eqref{eq:keep} with or without the last term, after clearing denominators. Each is multiplied only by a nonnegative factor, such as a signature mass, the signed imbalance with its known sign, or $\alpha$ minus a neighbourhood mass.
+
+Two reserves $U\le P$, $V\le w-P$ can be used in a single rule. Put
+\[
+ r=2|U|,\quad v=2|V|,\quad H=2e(P,U)-\gamma d^2,\quad L=2e(P,V)+\gamma d^2.
+\]
+Set $R=r-\sigma d$, $S=v+\tau d$ with $\sigma,\tau\ge0$. On the heavy side
+\[
+           RS A_0-d S(H-\sigma A_0)= S(r A_0-dH)\ge0
+\]
+since $S\ge0$. On the light side
+\[
+           RS A_0-d R(L+\tau A_0)= R(v A_0-dL)\ge0
+\]
+since $R\ge0$. The product $RS$ need not be nonnegative. Terms proportional to $(dS)(\lambda R)-(dR)(\lambda S)$ for any linear form $\lambda$ vanish. The two factorizations are kept when forming matrices.
+
+In this construction the vector is the law $\xi$ of an unordered pair of signatures and its edge bit, with the bit one allowed only for disjoint signatures. In the order just given, the dimensions are $57,67,81$. For coefficient lists $u,v$, evaluate a product of the corresponding masses at a pair $i,j$ by $(u_i v_j+u_jv_i)/2$, and a cross term by the same number times the bit. Polarize the product of two such vectors by the average of their two outer products. This gives matrices $A_\pm$ after summing the weighted terms in each branch. For supplied factors $J,H$ form
+\[
+   R=JJ\T-HH\T-A_++A_-,\quad
+   \delta=\max_i\sum_j|R_{ij}|,\quad Q=A_-+JJ\T+\delta I.
+\]
+The differences $Q-A_-$ and $Q-A_+$ are positive semidefinite. For the latter use $HH\T+\delta I+R$ and $2|x_i x_j|\le x_i^2+x_j^2$. Lemma~\ref{lem:hide} proves nonnegativity before averaging the four free positions. This verifies 16 policies used at three nodes in A and six used at two nodes in D and E. One of the latter is also used in C.
+
+\section{A variable quota between two subweights}\label{sec:chambers}
+
+The rules in this section choose two weights $P,U$ by fractions of signatures of four roots. Check pointwise that $0\le P\le P+U\le w$. Split $P$ into $Z$ and $P-Z$ by membership in a marked neighbourhood. In these rules both parts are independent, as checked by intersection of the signatures in each part. Put
+\[
+ h_0=1/2-|P|,\quad m_0=|U|,\quad a=|Z|,\quad
+ p=p(P),\quad j=e(P,U),\quad k=p(U).
+\]
+There are three closed cases. When $h_0\le0$, both $P$ and $P+U$ are heavy. When $h_0\ge m_0$, both are light. In between, $P$ is light and $P+U$ heavy. In this last case take $\theta\in[0,1]$ with $\theta m_0=h_0$. Testing the half $P+\theta U$ gives
+\begin{equation}\label{eq:crossing}
+                 p+2\theta j+\theta^2 k-2b\ge0 .
+\end{equation}
+Two further inequalities used in C are
+\begin{align}
+ p+2\theta j-2b+\cst\theta h_0^2&\ge0,\label{eq:crossin}\\
+ p+2\theta j-2b+(2\theta-1)k+\cst(1-\theta)(m_0-h_0)^2&\ge0.\label{eq:crossout}
+\end{align}
+For \eqref{eq:crossin} take a selection in $U$ of mass $h_0$ by Lemma~\ref{lem:quota}. For \eqref{eq:crossout} take the complement in $U$ of a selection of mass $m_0-h_0$. Its expected cost in the units of $p$ is $(2\theta-1)k$ plus the cost of the omitted weight. Both selections have mean $\theta U$. When $m_0=0$ in this middle case, $h_0=0$, $j=k=0$ and all three bounds hold for every $\theta$. When $m_0=0\ne h_0$ one of the outer cases applies.
+
+\subsection{The factors}
+Here is the full prescription for generating the polynomial inequalities. Use the mass vector $z=(1,h_0,m_0,a)$ with an optional extra coordinate $q$ of absolute value at most one, given by a field on the signatures. For the original interval $[l,h]$ let $\tau=(\rho-l)/(h-l)$ and form
+\[
+                f=((z_i z_j)_{i\le j},(\tau z_i)_i,p,j,k).
+\]
+In each case use squares of linear forms in $f$. In the middle case one may append $\theta f$ for the entries without $m_0$ and also use $\theta(1-\theta)$ times squares in $f$. The following scalars can multiply squares in $z$,
+\[
+       p,\ j,\ k,\quad |P|^2/2-p,\quad m_0^2/2-k,\quad
+                |P|m_0-j,\quad\tau(1-\tau).
+\]
+The signs follow from capacities and the weighted Mantel inequality. Use the sign factors $-h_0$, or $h_0,m_0-h_0$, or $h_0-m_0$ in their respective cases, each times any of $1,m_0,a,1-2a,|P|,1-|P|-m_0$ and a square in $z$.
+
+For $V=P$ or $P+U$ put $d=2|V|-1$ and $F=p(V)-2b$. At a heavy endpoint use $F-4bd-2bd^2\ge0$ and, for $a_0=|Z|,|P-Z|$,
+\[
+            \begin{pmatrix}F&-2bd\\-2bd&2bd(1-2a_0)\end{pmatrix}\succeq0 .
+\]
+This is \eqref{eq:keep} and includes $d=0$. At a light endpoint use $F-(\rho-4b)d-2bd^2\ge0$ by \eqref{eq:two}. Multiply scalar inequalities, including \eqref{eq:crossing} when applicable, by squares in $z$. For the matrix use its tensor product with $zz\T$. These constructions give $20,26,16$ blocks in the three cases for B. Every row of a supplied factor contributes once to the quadratic form, including all rows in the crossing test. For C use also \eqref{eq:crossin} and \eqref{eq:crossout} with their indicated squares.
+
+\subsection{A common polynomial}
+Expand each sum, replacing every $\theta m_0$ by $h_0$ and padding lower degrees with the constant mass one. The resulting monomials have at most four free positions and degree at most two in $\theta$. We now remove $\theta$ and the case distinction.
+
+\begin{lemma}\label{lem:envelope}
+For a monomial $W$ free of $\theta$, let $a_*,a^*$ be the least and greatest of its three coefficients, including zeros for absent terms. If $W\ge0$, use $a^*W$. In general, if $|W|\le W^*$, use
+\[
+               (a_*+a^*)W/2+(a^*-a_*)W^*/2.
+\]
+For $c\theta^i W$ with $i>0$ use $\max(0,c)W$ when $W\ge0$ and $|c|W^*$ otherwise. The sum of the replacements is nonnegative.
+\end{lemma}
+\begin{proof}
+In the applicable case the first formula bounds the corresponding coefficient times $W$ by the triangle inequality about the midpoint. The second uses $0\le\theta^i\le1$ in the middle case and bounds zero outside it. Thus the sum majorizes the nonnegative polynomial for the applicable case.
+\end{proof}
+
+Only $h_0,q$ can be negative among the visible variables. To form $W^*$ replace one factor of each having odd exponent by $1/2,1$, respectively. For terms with $\tau^2$ the other factors use at most two positions. Write $J$ for a fresh edge bit. The endpoint entries for $\tau^2$ are $0,(J-l)/(h-l)$, which recover $\tau^2$ in expectation after weighting by $1-\tau,\tau$. Likewise $(2\tau-1)^2$ is represented by $1,1+4(J-h)/(h-l)$. Single powers use their endpoint values. Interval restriction may now be performed as in Lemma~\ref{lem:transport}.
+
+In B the four roots induce a path for 132 rules and a cycle for 22, on 20 different choices of $(P,U)$ in all. The three possible placements of a pair $(X,Y)$ are $(2X,Y,0)$, $(0,X,2Y)$ and their sum. There are six more rules in C, all on the path. For example, each host gives $8\cdot7\cdot6\cdot5=1680$ ordered choices of roots and $24$ orders of the free positions. Grouping by root subsets gives two identifications for each path and eight for each cycle. This is just a faster evaluation of \eqref{eq:perm}.
+
+\section{A density-dependent gain on a reserve}\label{sec:reserve}
+
+A uniform cubic estimate need not improve on proportional scaling if the available weight already spans few edges. The following variant measures the improvement relative to that scaling.
+
+\begin{theorem}\label{th:gain}
+Let $U\ge0$ have mass $M>0$ in a triangle-free graph, $r=p(U)/M^2$, $0\le q\le1$ and $v=q(1-q)$. There exists a finite law on $0\le F\le U$ with $|F|=qM$, $\E F=qU$, and
+\begin{equation}\label{eq:discount}
+         \E p(F)\le M^2\big(q^2 r-G(q,r)\big),\qquad
+                   G(q,r)=\frac{v^2r^2}{4v+r}.
+\end{equation}
+The quotient is taken as zero when the denominator vanishes.
+\end{theorem}
+
+\begin{proof}
+Induct on the number of positive sites, simultaneously for all $q$. If $vr=0$ take $F=qU$. Complementation preserves the gain, by expansion and the marginal condition. Thus for the induction step it suffices to treat $0<q\le1/2$ and $r>0$.
+
+Maximize $|X|^2 G(q,p(X)/|X|^2)$ over $0\le X\le U$. The extension by zero at the origin is continuous since $p(X)\le |X|^2/2$, and the maximum is positive. We construct a selection on such an $X$ directly. Adding $q(U-X)$ then preserves the absolute gain in expectation, so this suffices. Normalize $X$ to mass one, writing $r$ for its own density. At a positive site of degree $a$, the derivative before normalization, in the direction of increasing weight there, is $2|X|(G+(a-r)G_r)$. Decreasing the weight cannot improve the maximum. As $G_r=v^2r(8v+r)/(4v+r)^2>0$,
+\begin{equation}\label{eq:site}
+                    a\ge r-G/G_r=4vr/(8v+r).
+\end{equation}
+
+Let $a_i$ be the degrees in $X$ and $D_i=\sum_{j\sim i}X_j a_j$. We have $\sum_i X_i D_i=\sum_i X_i a_i^2\ge r^2=r\sum_i X_i a_i$. Choose a positive site with $D_i\ge ra_i$ and put $a=a_i$, $D=D_i$. Its neighbourhood is independent, so $2D\le r$ and $0<a\le1/2$. Denote the neighbourhood and its complement by $A,B$ respectively. Put
+\[
+ d=1-a,\quad x=a/d,\quad t=(2D-ar)/d,\quad
+      xr\le t\le r,\qquad r'=(r-2D)/d^2=(r-t)/d.
+\]
+In $A$ take a random fraction $f$ with $\E f=q$. In $B$ use induction at the fraction $y=(q-af)/d=q-x(f-q)$ conditional on $f$. We will always have $0\le f,y\le1$. The positive support in $B$ is strictly smaller. Both marginals are correct since $\E y=q$. Before the gain in $B$ the expected cost is $\E(2fyD+y^2(r-2D))$. Expanding about $q$ gives a total gain at least
+\begin{equation}\label{eq:var}
+                 \operatorname{Var}(f)xt+d^2\E G(y,r').
+\end{equation}
+
+If $a\le q$, use $f=1$ with probability $q$ and $f=0$ otherwise. This is feasible because $a\le q\le d$. Put $s=1-x^2$. Then $\E[y(1-y)]=sv$ and $r'\le sr$ since $t\ge xr$. Convexity of $z^2 r'^2/(4z+r')$ for $z\ge0$ gives
+\[
+               d^2\E G(y,r')\ge s v^2(r-t)^2/(4v+r).
+\]
+Indeed apply Jensen's inequality, bound $4sv+r'$ from above by $s(4v+r)$ and use $dr'=r-t$. If $s=0$ or $r'=0$ the inequality is immediate. By \eqref{eq:site}, $x(4+r/v)\ge4r(4v+r)/(8v+r)\ge2r$. Hence \eqref{eq:var} is at least $v^2\{2rt+s(r-t)^2\}/(4v+r)$, which suffices since $t^2\ge x^2(r-t)^2$.
+
+If $q<a$, take $(f,y)=(q/a,0)$ with probability $a$ and $(0,q/d)$ with probability $d$. Then $\operatorname{Var}(f)x=q^2$. Set $z=1-q$, $Z=1-q/d=z-qx$ and $R=r-t$. Expression \eqref{eq:var} becomes $q^2(t+Z^2R^2/(4qZ+R))$. It suffices to prove $J(Z,R)\le J(z,r)$, where
+\[
+       J(z,r)=r-\frac{z^2r^2}{4qz+r}
+              =(1-z^2)r+\frac{4qz^3r}{4qz+r}.
+\]
+The last summand is nondecreasing in both arguments. For the other use $R\le(1-x)r$ to obtain $(1-Z^2)R\le q(1-x^2)(2-q(1+x))r\le(1-z^2)r$. This proves the theorem.
+\end{proof}
+
+\subsection{Using the same reserve on both sides}
+In the rest of this section $\rho\le\eta_5$, so the degree bound $\alpha=2/5$ is available. As before let $D,I$ denote the heavy and light parts. Mark $Z\le D$ in a neighbourhood. Write
+\[
+ \begin{gathered}
+  U=D-Z,\quad m=1-2|Z|>1/5,\quad B=2|U|=m+u,\\
+  V=p(U),\quad C=e(I,U),\quad A_D=p(D)-2b,\quad A_I=p(I)-2b .
+ \end{gathered}
+\]
+Retain $Z$ and use Theorem~\ref{th:gain} with fraction $m/B$ in $U$. The expected cost in units of $p$ is at most
+\[
+    \frac mB\left(p(D)-\frac{uV}{B}\right)
+                 -\frac{u^2m^2V^2}{B^4(um+V)}.
+\]
+Adding a fraction $u/B$ of $U$ to $I$ instead gives the same gain. Consequently, with the gain and $\delta$ set to zero if $uV=0$,
+\begin{align}
+ A_D&\ge\frac{2bu}{m}+\frac{uV}{B}(1+\delta),\qquad
+       \delta=\frac{umV}{B^2(um+V)},\label{eq:delta}\\
+ A_I+2uC/B+u^2V/B^2&\ge u^2m^2V^2/(B^4(um+V)).\label{eq:deltaI}
+\end{align}
+In particular, if $T$ is either $mB A_D-2buB-muV$ or $B^2 A_I+2uBC+u^2 V$, completing a square gives, for any real $f,c$,
+\[
+                     Tf^2-2umVcf+B^2(um+V)c^2\ge0 .
+\]
+
+A further form, for $(a_0,c_0)=(1,7)$ or $(15/8,1)$ and real $f,h,c,\ell$, is
+\begin{equation}\label{eq:retained}
+ \begin{split}
+ A_D f^2+2buh(mh-2f)+uVc(Bc-2f-2\ell)
+                        +(a_0 uB+c_0 V)\ell^2\ge0.
+ \end{split}
+\end{equation}
+First complete the square in $h$ and apply \eqref{eq:delta}. Completing the square in $f$ now leaves the coefficient $uVB\delta/(1+\delta)$ for $c^2$. For $uV>0$ put $t=u/B$, $v=V/B^2$. Then
+\[
+ \frac{uVB\delta}{1+\delta}
+  =\frac{B^4(tv)^2}{t+(t+1/(1-t))v}
+  \ge \frac{u^2V^2}{a_0 uB+c_0 V}.
+\]
+Indeed $1/(1-t)=1+u/m\le6$, hence $t+1/(1-t)\le7$ and $t+1/(1-t)\le1+7t$. Also $v\le1/8$ by Mantel. These give the two respective denominator comparisons. The remaining square in $c,\ell$ proves \eqref{eq:retained}. For $uV=0$ the cross term vanishes.
+
+Lemma~\ref{lem:quota} applied in $U$ with mass $u/2$ gives a second pair of forms. Subtract the selection from $D$ or add it to $I$. Since $2e(D,U)=p(D)+V$, in both rows of the following display we have $BT\ge uJ$,
+\[
+\begin{array}{c|cc}
+     & T & J\\ \hline
+ D&A_D+\gamma u^2&p(D)+V+\gamma um\\
+ I&A_I+\alpha u+\gamma u^2&\alpha B-2C+\gamma um .
+\end{array}
+\]
+Since $2C\le2e(w,U)\le\alpha B$, both $J$ are nonnegative. Thus
+\[
+ Tf^2+uJc(Bc-2f)=(T-uJ/B)f^2+(uJ/B)(Bc-f)^2\ge0 .
+\]
+The same argument works with $\gamma=3/16$ in both columns.
+
+\subsection{Other factors and their projection}
+For $W=g_D-(21/250)u^2$ the factor $(g_I-(117/2000)u^2)f^2+uWc((1+u)c-2f)$ is nonnegative by \eqref{eq:left} and the square $(f-(1+u)c)^2$. When $g\ge4bu^2/(1+ku)$ in \eqref{eq:heavy} or \eqref{eq:light}, put $c_1=4b/(1+k)$ and $c_2=4b-c_1$. Then
+\begin{align*}
+ &(g-c_1u^2)f^2+c_2(1-u)h((1+ku)h-2uf)\\
+ &\quad=\left(g-\frac{4bu^2}{1+ku}\right)f^2+
+       \frac{c_2(1-u)}{1+ku}\big(uf-(1+ku)h\big)^2\ge0 .
+\end{align*}
+The larger denominators $k=11/12$ for the heavy and $k=21/10$ or $9/5$ for the light part are allowed, as are the weaker constants $57/1000$ in \eqref{eq:light} and $111/2000$ in \eqref{eq:left}.
+
+For completeness, here are the elementary signs needed when the formula records two complementary fields $P_j$ with independent marks $Z_j$, $j=0,1$. Use $U_j=P_j-Z_j$, $a_j=|Z_j|$, $B_j=2|U_j|$, $p_j=p(P_j)$, $v_j=p(U_j)$, $C_j=e(P_{1-j},U_j)$ and $F=\rho-p_0-p_1$. For $M=|P_j|$ the following quantities may multiply squares,
+\[
+\begin{gathered}
+ F,\quad M^2/2-p_j,\quad p_j,\quad \alpha M-p_j-F/2,\quad \alpha-a_j,\\
+ v_j,\quad p_j-v_j,\quad B_j^2/8-v_j,\quad a_jB_j-p_j+v_j,\quad C_j,\quad F-2C_j,\\
+ \alpha B_j-p_j-v_j-2C_j,\qquad
+             2\alpha a_j-p_j+v_j-F+2C_j .
+\end{gathered}
+\]
+Indeed $p_j-v_j=2e(Z_j,U_j)$, $F-2C_j=2e(Z_j,P_{1-j})$ and the last two expressions are twice the integrated degree bounds on $U_j,Z_j$. The others follow from positivity, capacities and Mantel.
+
+The one-position vector is either the law of the signatures or the vector of $1,|P_0|$, a field mean in $[0,1]$ and $a_0,a_1$. The two-position vector consists of unordered products, products with $\tau$ or $2\tau-1$, and the costs above. Use ordinary squares in this vector and the preceding forms with linear arguments in the one-position vector. Sign factors multiply squares with nonnegative linear coefficients in signature masses, or with any coordinate in $[0,1]$ or its complement. Expand in the two possible orientations and apply Lemma~\ref{lem:envelope}, replacing occurrences of $2\tau-1$ by one in the absolute majorant. Project the squares of the density coordinates as in Section~\ref{sec:chambers}. This accounts for 50 placements from 34 rules in B and ten further rules in C. The orientation is fixed before each selection. There is no requirement that different bounds be realized by the same random half.
+
+\section{Projections from nine and ten positions}\label{sec:lifts}
+
+The eight-position inequalities so far do not require us to keep track of a distribution on larger hosts. We next use the existence of such a distribution. It must come from the same weighted graph, so that different deletions have compatible marginals. The proof uses the higher order law to derive a small number of extra inequalities on $\law_8$.
+
+\subsection{One common law of nine positions}
+Let $D$ delete one of nine positions uniformly, $R$ one of eight, and $F$ two of nine uniformly with the additional factor given by the edge bit of the deleted pair. These are linear maps on unlabelled laws and the star denotes their transposes. In particular $F$ divides by all 36 pairs, including nonedges. Independence gives
+\begin{equation}\label{eq:margins}
+             D\law_9=\law_8,\qquad R\law_8=\law_7,\qquad
+                          F\law_9=\rho\law_7.
+\end{equation}
+
+\begin{proposition}\label{prop:odd}
+Fix a degree $m$ and an interval as in \eqref{eq:weights}. Let $a_j$ be real vectors on $\mathcal H_8$, $d_0,\ldots,d_{m-1}$ real vectors on $\mathcal H_7$ and $d_{-1}=d_m=0$. Define
+\[
+          U_j=(m-j)d_j+jd_{j-1},\qquad
+          V_j=l(m-j)d_j+hjd_{j-1}.
+\]
+Suppose $C_j$ is a sum of symmetrized conditional squares on nine positions and, coordinatewise,
+\begin{equation}\label{eq:oddres}
+                      D^*a_j+F^*U_j-C_j\ge0 .
+\end{equation}
+Then $P_j=a_j+R^*V_j$ satisfies $[P]\ge0$.
+\end{proposition}
+\begin{proof}
+Integrate \eqref{eq:oddres} in $\law_9$ and use \eqref{eq:margins}. Separately for each $j$ this gives
+\begin{equation}\label{eq:physical}
+                     \pair{a_j+\rho R^*U_j}{\law_8}\ge0 .
+\end{equation}
+Multiply by $B_j$ and sum. In the coefficient of $d_j$ use
+\[
+         (m-j)(\rho-l)B_j+(j+1)(\rho-h)B_{j+1}=0 .
+\]
+This replaces $\rho U_j$ by $V_j$ in the sum. There is no separate sign assertion after this replacement.
+\end{proof}
+
+For the joint row in B take $m=2$, $[l,h]=[\eta_1,\eta_2]$. Here $a_j$ has length 410 and $d_j$ length 107. The numbers of squares with $1,3,5,7$ roots are $34,610,1494,105$, totalling 2243. All use the same nine-position law. For the 1897 hosts the three minima in \eqref{eq:oddres}, in units of $1/9!$, are
+\[
+                         321120,\qquad161280,\qquad212096 .
+\]
+Use $\lceil10^{-9}(a_j+R^*V_j)\rceil$ componentwise. This only increases the value. In computing $R^*$ all eight deletions count with their repetitions.
+
+To check the symmetry factors one can also start with two flags and insert all choices of cross edges giving triangle-free hosts. For $r$ roots inducing type $T$, and two flags with $u,v$ distinct labellings of their free positions relative to ordered roots, the multiplicity per resulting labelled pattern, grouped over relabellings, is
+\[
+                   \frac{r!}{|\Aut T|}\,uv\,|\Aut H| .
+\]
+There are $r!/|\Aut T|$ root labellings, the two free groups can be labelled independently and each labelling of the resulting $H$ occurs $|\Aut H|$ times. When summing over unordered pairs of different flags include the second order too. The reverse count in the supplement checks 15176 residuals and 17220 output coordinates across fourteen placements.
+
+Two specializations explain the other structural rows. With five roots and two free pairs, functions invariant under root automorphisms require just $\binom95\cdot3=378$ choices per host. For a row $a$, compare $42\sum_{v\in H}a(H-v)$ with the sum of the 378 conditional products. The factor is $378/9$. This proves separate inequalities when the residues are nonnegative. Together with \eqref{eq:trio} these may be placed at individual nodes. Second, \eqref{eq:physical} gives affine functions of $\rho$ before using the endpoints. For degree two their slopes have the form $(2u,u+v,2v)$ and therefore have zero second difference. Multiply the three functions by nonnegative polynomials of degree at most two with vector of quadratic coefficients proportional to $(1,-2,1)$. The cubic terms cancel. With $z=1-t$ the four simultaneous choices in B are
+\[
+  (z^2,2tz,t^2),\quad (t^2,2tz,z^2),\quad
+  (tz,2t^2,tz),\quad (tz,2(t-1/2)^2,tz).
+\]
+The other six choices use $z$ or $t$ on just one function. In degree one evaluate each available affine function at the desired endpoints. This explains why one can reuse a residual proved before the density substitution even where the previously substituted array has no justified sign.
+
+\subsection{Five projections with variable fields}
+In C five additional pairs are obtained on $[l,h]=[\eta_2,\eta_5]$ before restriction to $[\eta_2,\eta_3]$. Here $t=(\rho-l)/(h-l)$. Seven roots leave two positions. A rule has two fields $x_0,x_1$ in $[-1,1]$ and two positive weights $u,v$. Set
+\[
+ U=(1-t)u+tv,\qquad X_i=(1-t)u x_{0i}+tv x_{1i}.
+\]
+Buy fraction $(U+X_i)/(2U)$ on signature $i$. Let $a$ be the purchased mass in a marked neighbourhood, $d=2|P|-1$, $D=Ud$. For $0\le\eta,\tau\le1$ and real $r$, put $\chi=21/250$, $\xi=59/1000$, $k=(1-\eta)\chi$ and
+\begin{align*}
+ F&=4b(1-\eta)U+2b\eta U(2r-r^2(1-2a)),\\
+ J&=(1-t)u(l-4b)+tv(h-4b)
+       +(h-l)(u-v)_+\big[(1-t)\tau^2+t(1-\tau)^2\big],\\
+ Q&=F-J+(k-\xi)D .
+\end{align*}
+The difference $J-U(\rho-4b)$ equals $(h-l)((v-u)_+t(1-t)+(u-v)_+(t-\tau)^2)$, hence is nonnegative. For $z>0$ the two expressions
+\begin{align*}
+ &U^2(p(P)-2b)-FD-kD^2+(zD+Q)^2/(4z),\\
+ &U^2(p(P)-2b)-JD-\xi D^2+(zD-Q)^2/(4z)
+\end{align*}
+are equal. The first is nonnegative if $D\ge0$ by \eqref{eq:heavy} and \eqref{eq:keep}, and the second if $D\le0$ by \eqref{eq:light}. Since $D,Ua,F,J,Q$ are affine in $t$, each rule gives a quadratic on nine positions. There are 1491 occurrences of these purchases. Another 102 occurrences use five roots, a path and one additional position. Apply Section~\ref{sec:chambers} with both additional quota inequalities, for $20,28,16$ blocks. A pair $(A,C)$ can be multiplied by $2(a(1-t)+ct)$ for $a,c\ge0$, producing the triple $(2aA,cA+aC,2cC)$.
+
+The inner sums also use conditional squares on five and seven roots with affine factor rows, squares multiplied by $2t(1-t)$, and signed multiples of the deletion identities \eqref{eq:margins}. More explicitly, for an event $R$ on seven positions and its product $E$ with the remaining edge, use $2((1-t)g_0+tg_1)((1-t)(lR-E)+t(hR-E))$, of expectation zero. Round each contribution upward in units of $10^{-24}$ to obtain the inner triple $M$. For each of the five proposed outer pairs $a_0,a_1$ and each nine-position host $H$, let
+\[
+ \begin{gathered}
+    x=\sum_{v\in H}a_0(H-v),\quad y=\sum_{v\in H}a_1(H-v),\\
+    (A,B,C)=(2x-18M_0,\ x+y-18M_1,\ 2y-18M_2).
+ \end{gathered}
+\]
+The 9485 tests give $A,C\ge0$ and either $B\ge0$ or $B^2\le AC$. Thus $A(1-t)^2+2Bt(1-t)+Ct^2\ge0$ throughout. Its expectation is 18 times the excess of the outer pair over the inner sum. Finally replace $t$ by $739/950$ times the coordinate of the shorter interval, equivalently replace $(a_0,a_1)$ by $(950a_0,211a_0+739a_1)$ up to a common positive scale.
+
+\subsection{Two projections from ten positions}
+One construction supplies two rows in B and another one row in C. For a host $H$ of order ten, delete a uniformly chosen pair. Write $T$ for the remaining eight-position type and $\epsilon$ for the edge bit of the deleted pair. For vectors $v,u$ on $\mathcal H_8$ define
+\begin{equation}\label{eq:ten}
+             M_H=80640\sum_{\{i,j\}\subset V(H)}(v_T+\epsilon u_T).
+\end{equation}
+Then $\pair{M}{\law_{10}}/10!=\pair{v+\rho u}{\law_8}$ since $10!=45\cdot80640$. Each of the 547740 deletions is counted.
+
+Against \eqref{eq:ten} charge conditional squares with eight, six and four roots, and rooted decisions on eight roots. For these decisions use \eqref{eq:hinge} with $L$ a convex combination of the marked tangent and $4b+(21/250)d$, $c_L=59/1000$ and $s$ fixed at the original upper density $h$. Then $(s-\rho)d_-\ge0$ and the scalar square following \eqref{eq:hinge} gives the required sign. In B this uses 193 decisions and $h=\eta_2$, in C there are 248 and $h=\eta_5$. Round their positive multiples upward before aggregating. Only the two positions outside the eight roots are required for each decision.
+
+To detail the count in C, let $O$ be an orbit of unordered pairs of signatures under the automorphism group of $T$, at fixed bit. Write $c=1$ for equal signatures and $c=2$ otherwise. If $m$ deletions in $H$ have these data, then
+\[
+                    2|\Aut T|\,m=|\Aut H|\,|O|\,c.
+\]
+The left side counts a deletion with an ordering and an identification of its complement. The right chooses the oriented signatures and an isomorphism of the reconstructed graph to $H$. This permits averaging over the orbit even for a distinguished root. For six and four roots the functions used are invariant under root automorphisms and internal permutations of the groups. There are $210\cdot3$ and $210\cdot10$ choices of root subset and split, giving multipliers $5760,1728$ on the $10!$ scale. If $Q$ is the decision sum and $G_k$ the corresponding Gram sums in this convention, C has
+\[
+          \min_H\{M_H-G_{8,H}-Q_H-5760G_{6,H}-1728G_{4,H}\}=635904 .
+\]
+The corresponding minimum for B is $1825920$. Thus both affine laws have strictly positive expectation. Use the resulting affine function at the two desired endpoints, and in B form both quadratic placements. Restricting the affine function in C does not authorize changing the bound $h$ in the decisions themselves. In fact changing it to $\eta_3$ while keeping the other data gives 4183 negative residuals. This is a useful test of which operation the reader performs.
+
+\section{Integer verification and conclusion of the proof}\label{sec:sum}
+
+We specify how to check the assembly without repeating any numerical search. The six programs have been described by their intervals in Table~\ref{tab:schema}. To make their inputs identifiable, Table~\ref{tab:recipes} counts each use of a rule separately, including different placements of the same polynomial. The order of the rows of a sum is immaterial.
+\begin{table}[htbp]\centering
+\caption{Decomposition of the 10951 rule occurrences.}\label{tab:recipes}
+\small
+\begin{tabular}{@{}cl@{}}
+\toprule
+& Construction\\
+\midrule
+A & $1672$ triples, $2\cdot585$ pairs, $3(114+16)$ branch forms, $5$ projections\\
+B & $1672$ triples, $2\cdot585$ pairs, $154$ quotas, $50$ reserves,\\
+  & $18$ fixed placements, $13$ affine or constant, $2$ from ten, $1$ joint\\
+C & $29$ basic, $6$ quotas, $10$ reserves, $1+5$ from nine, $1$ from ten\\
+D & $1456$ transported or re-evaluated, $164$ left-end uses, $160$ cubic\\
+E & $1002+185$ basic, $12$ path, $242$ two-branch, $15$ structural\\
+F & $1056+210$ basic and matrix, $80$ cubic\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+In C the 29 basic rows comprise four scalar retention tests, 17 matrix tests, two signed rules, one path rule, three left-end uses and two placements of \eqref{eq:trio}. The single odd projection uses Proposition~\ref{prop:odd} first on $[\eta_2,314471/10^6]$, then contracts its affine pair to $[\eta_2,\eta_3]$. In D the 164 uses come from two scalar and 80 cubic rules at both nodes. In B, \eqref{eq:trio} and five separate five-root projections give the 18 fixed placements. All assertions about widths and signs refer to the same $b$.
+
+The computation in \cite{certificates} is a finite part of the proof. The following description also specifies an independent implementation. For each host and node generate each rule using \eqref{eq:perm}, imposing its root event and the entries of the prescribed field. Form products on disjoint positions, preserving the grouping of polarized terms when specified. For the projected rules first test the coordinatewise residuals on the larger catalogue. Clear positive denominators and remove the positive gcd of a whole rule to get an integral vector $v$. An integer multiplier $g$ on a rule or support inequality contributes $g v/(10^{14}\norm v_\infty)$, with the maximum taken across all nodes. The Gram divisors are $8!\,10^{20}$ and the signed links have scalar units $10^{-18}$, with the deletion and interval factors from \eqref{eq:delete} and \eqref{eq:link}. Include the objective of Lemma~\ref{lem:separate}. The archive provides both the generating data and a second representation of every summand as a primitive vector times a signed rational number.
+
+With $N=10^{30}$, for each cell initialize $U_{ji}=0$ and for each summand $nv/d$, $d>0$, add
+\begin{equation}\label{eq:ceil}
+                 \left\lceil Nn v_{ji}/d\right\rceil
+                  =-\left\lfloor -Nn v_{ji}/d\right\rfloor .
+\end{equation}
+Round the entire Gram block after summing its squares. Use \eqref{eq:ceil} also for negative entries. There are $10951+672+1078+304+3=13008$ contributions, including 23660 squares grouped into 672 blocks. The 14 nodes give $14\cdot410=5740$ cells.
+
+\begin{proposition}\label{prop:arith}
+In the integer arrays from \eqref{eq:ceil} the maxima are given in Table~\ref{tab:maxima}.
+\end{proposition}
+\begin{table}[htbp]\centering
+\caption{Maxima before division by $N$. The objective is included.}\label{tab:maxima}
+\small
+\begin{tabular}{@{}crl@{}}
+\toprule
+ & $\max_{j,i} U_{ji}$ & $\min\{a L,a H\}$\\
+\midrule
+ A&$-261705068812992203249755495335$&$-\eta_1$\\
+ B&$-49369467845148332737073$&$0$\\
+ C&$-271726434755294356785217490$&$0$\\
+ D&$314213079257579011610081552396$&$\eta_3$\\
+ E&$315257738707983171784390358710$&$\eta_4$\\
+ F&$-8318074213990244907076596973$&$0$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}
+The finite calculation uses the readers and integer arrays in \cite{certificates}. Extract the certificate archive and run \texttt{python -I -S -B verify.py} in the extracted directory with CPython 3.12 and assertions enabled. This regenerates the contractions and tests all signs, with 31 steps and three supplemental checks. The independent integer replay in the supplement reads the vectors at offset $410j+i$, starting at zero. It checks all divisors, adds \eqref{eq:ceil} in each cell and compares the six resulting arrays entry by entry with the regenerated upper tables. Taking their maxima gives Table~\ref{tab:maxima}. As a check the three node maxima in B are
+\[
+  \begin{gathered}
+  -86445673365649509822173,\quad -49369467845148332737073,\\
+                       -58106500541799331586211 .
+  \end{gathered}
+\]
+The integer replay is also implemented in Lean as described below.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:main}]
+Under \eqref{eq:ce}, $\eta_0\le\rho\le\eta_6$. Choose a closed interval in the third column of Table~\ref{tab:schema} containing that density. The sampling identities and the inequalities of Sections~\ref{sec:hosts}--\ref{sec:lifts} give nonnegative value to the sum apart from its objective. Equation~\eqref{eq:ceil} only increases it, so $a\rho\le[U/N]$. But each entry of the second column of Table~\ref{tab:maxima}, divided by $N$, is strictly smaller than the corresponding entry in the last column. Lemma~\ref{lem:separate} gives a contradiction. Both endpoints of every interval were included. In particular we have contradicted the non-strict assumption at $b$ itself.
+\end{proof}
+
+\section{Formal scope and open questions}\label{sec:scope}
+The formalization uses Lean 4.21.0 with the matching Mathlib release. In the namespace \path{L128.Bound23}, \path{original} starts with a finite simple graph, absence of triangles and a nonnegative real weight of sum one. It constructs a feasible half and gives the strict inequality directly for half the ordered sum. The theorem \path{minimum} proves attainment and \path{beta_lt} states the result for the minimum. The corollary \path{finite_strict} uses the rounding argument of Corollary~\ref{cor:integer}, with the induced-edge count adapted from \cite{newman}. The weak inequality \path{finite_weak} also covers order zero.
+
+The distinction between an array and its interpretation matters here. For the upper estimate, \path{Lanes.reconciled} verifies the individual ceilings and their summed values at all $5740$ coordinates. For the lower estimate, \path{Lanes.support_charge} treats the objective, signs and links together. The theorem \path{Lanes.gram_prices} identifies the $672$ Gram contributions with conditional squares. The theorem \path{paid} checks the remaining $10\,951$ applications using the actual induced sample. The two computations use the very same list of $13\,008$ terms. For instance, a change to the slope on restricting a ten-position rule could preserve the signs of a proposed upper table while invalidating the lower estimate.
+
+Table~\ref{tab:formal} groups the applications by proof, whereas Table~\ref{tab:recipes} groups them by construction. A repeated rule is counted with its multiplicity in both tables. In particular, of the $320$ cubic applications in D, half come from the left-end construction.
+\begin{table}[htbp]
+\centering\small
+\caption{Occurrences of the ten disjoint checks for individual rules.}
+\label{tab:formal}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Rule & A&B&C&D&E&F&Total\\
+\midrule
+Direct &1672&1672&0&1002&1002&1056&6404\\
+Paired operator &1170&1170&0&185&185&210&2920\\
+Two branches &0&0&0&242&242&0&484\\
+Three edges &0&3&2&2&2&0&9\\
+Left endpoint &0&0&3&4&0&0&7\\
+Cubic &0&0&0&320&0&80&400\\
+Variable quota &0&154&6&0&0&0&160\\
+Restriction &0&0&23&0&0&0&23\\
+Sign elimination &390&0&1&12&12&0&415\\
+Projection &5&81&17&13&13&0&129\\
+\midrule
+Total &3237&3080&52&1780&1456&1346&10951\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Finally, \path{program_bound} combines the estimates on a given interval and \path{weighted} uses the closed cover. Neither needs a hypothesis about the signs, validity of a row, equality of a price, or feasibility of a relaxation. The two partition inputs used in the written argument are discharged by \path{L128.Balance.partitions}, proved as in the appendices of \cite{selection}. For the analytic implications we use the standard foundations of Lean. In the final theorems the printed list is \path{propext}, \path{Classical.choice}, \path{Lean.ofReduceBool}, \path{Quot.sound}. The third entry records reliance on the compiler for finite calculations. These include permutation and extension tables, matrix products and the recovery of coefficients from physical rules. The accompanying proof graph identifies each such evaluation. The independent rational readers provide a second way to examine the finite calculations.
+
+The smallest integer separation is $49369467845148332737073$. This margin concerns \eqref{eq:sep} and cannot be subtracted from $b$. Changing $b$ affects the physical tests and the array coefficients. In particular the proof does not give $229/10000$, and the constant $1/50$ remains open. A natural question is which of the common-law conditions can be expressed using lower order observables without loss. A second question is whether a quantitative restriction on the near-extremizers of Theorem~\ref{th:gain} can improve the efficiency of the reserve argument.
+
+\appendix
+\section{Proportional selection}\label{sec:selection}
+
+We give a shortened proof of Lemma~\ref{lem:quota} from \cite{selection}, using $p=2E$ throughout. We recall the precise partition statements, proved also in the appendices of \cite{selection}. Theorems 1.1 and 1.6 of Balogh, Clemen and Lidick\'y \cite{BCL} give, for $j=2,3$ and every sufficiently large multiple $N$ of $j$, an equitable $j$-partition of a triangle-free graph on $N$ vertices with sum of internal edge counts at most $N^2/(4j^2)$. Consequently in mass $L$ one can select $L/j$ with mean equal to $1/j$ of the original weight and expected $p$ at most $L^2/(2j^3)$. For rational normalized weights take $N$ large and divisible by the denominators. Replace a site of normalized weight $a$ by $Na$ independent twins and join the fibres completely over edges. Project the equal classes by counting their vertices in each fibre and multiplying by $L/N$. The projected vectors sum to the original weight. Choose one uniformly. For real weights take a converging subsequence of the $j$ projected vectors along rational approximations. All constraints are closed. This is the only use of the two partition statements.
+
+For $h=0$ take zero. While the remaining mass is at least $2h$ and some neighbourhood contains mass $h$, remove an independent part of mass $h$ from it. Check all centres, including those of residual weight zero. Select one removed part or the whole remainder with probability proportional to mass. In the latter case use units of $h$ and write $w$ for the remaining weight of mass $k\ge1$. It suffices to select mass one with mean $w/k$ and
+\begin{equation}\label{eq:unit}
+                         k\,\E p(F)\le C:=16/27.
+\end{equation}
+Indeed only the remainder contributes cost, with factor $(kh/M)h^2$. The marginals add even at split sites.
+
+\subsection*{Mass between one and two}
+Normalize here to mass one, put $z=1/k$, $v=1-z$, $m=E(w)$ in these units and let $A$ be a maximum-mass neighbourhood of mass $a$, with complement $B$ of mass $r$. We want $\E p(F)/z^3\le C$ at mass $z$. If $a\ge z$, with probability $v$ take $z$ in $A$, otherwise take all $B$ and complete in $A$, always proportionally within a part. This gives the marginal $zw$. For $r>0$ the two ends of an edge in $B$ miss in total at least $a$ in $A$, so $aE(B)\le r(ar-e(A,B))$ by summation. Hence
+\[
+ \E p(F)=2z\big(E(B)+(z-r)e(A,B)/a\big)
+           \le 2zr(z-r)+zr(2r-z)_+/2 .
+\]
+Divide by $z^3$ and maximize the two quadratics in $r/z$ to obtain $9/16$. For $r=0$ there is no cost.
+
+For $a\le z$ omit mass $v$ by thinning a random half. The mean omitted cost in units of $p$ is at most $v^2/4$, and complementation adds $2(2z-1)m$. For $a<v$ use $m\le v/2$. For $v\le a\le z$ a second option omits $v$ in $A$ or $B$ with probabilities $a,r$, at mean cost $2v^2E(B)/r$ when $v>0$. Now $m+E(B)\le ra$ by the degree bound, so $E(B)/r\le1-r-m/r\le1-2\sqrt m$. Take the better rule. Its upper bound increases weakly up to $m=49/256$ and is convex in $\sqrt m$ thereafter. Thus it suffices to bound the following quantities by $C$,
+\[
+ \begin{gathered}
+ P_1=k(k-1)(2-k)+k(k-1)^2/4,\qquad
+ P_2=49k^2(2-k)/128+k(k-1)^2/4,\\
+                      k^2(2-k)/2=C-(3k-4)^2(3k+2)/54 .
+ \end{gathered}
+\]
+For $v=0$ use Mantel directly.
+
+\subsection*{Mass between two and three}
+Return to mass $k$. The removal procedure gives degrees $d_i\le1$. Write $s=\sum w_i d_i/k$. Up to $k=7/3$ thinning a half gives $k\,\E p(F)\le k/4$. For larger $k\le3$ add to a random third a fraction $(3-k)/(2k)$ of its complement. Expansion using the marginal gives
+\[
+ k\,\E p(F)\le T(k,s)=(1-(k-1)^2/4)s+k(k-1)^2/24 .
+\]
+Put $s_0=k/3-1/24$. It is enough to check $T(k,s_0)$ on $[7/3,11/4]$ and $T(k,1)$ on $[11/4,3]$, except for $7/3\le k\le11/4$ and $s\ge s_0$.
+
+In the remaining case maximize $D+a/3$ over neighbourhoods of mass $a$ and incident edge weight $D$. Averaging with law $w/k$ gives $a\ge D\ge D_0=s^2+(s-a)/3$, hence $a\ge a_0=(3s^2+s)/4$. Let $r=(1-a)/(k-a)$ and take the neighbourhood with fraction $r$ of the outside as $F_1$. With probability $1/k$ use $F_1$. Otherwise in the remaining mass $k-1$ omit $k-2$ by thinning a half. This gives mean $w/k$. Since $p(w-F_1)=(1-r)^2(ks-2D)$, the bound for $k\,\E p(F)$ is
+\[
+    U(D)=2rD+\big(r^2+(3-k)(1-r)^2\big)(ks-2D)+(k-1)(k-2)^2/4 .
+\]
+The coefficient of $D$ is negative since $a_0>9/16\ge(k-2)^2$ by $s\ge53/72$. Use $U(D_0)$.
+
+\subsection*{Mass at least three}
+Take $\mu=w/k$ and the kernel $B(i,j)=kA_{ij}$ acting with respect to $\mu$. All integrals and inner products below use $\mu$. Thus $B1=d$, $\int d=s$. If $s\le C$ take $F=\mu$. Otherwise set
+\[
+  \delta=d-s,\qquad g_i=(k-d_i)/(k-s),\qquad \lambda=2/\max\{3,5-3s\}.
+\]
+Choose $i$ with law $g\mu$ and take $F_j=\mu_j[1+\lambda((B(i,j)-d_i)/g_i-\delta_j)]$. The row inside the parentheses has mean zero separately in $j$ and in $i$, with their respective laws, giving both constraints. The bracket lies in $[0,k]$ because
+\[
+ \frac{d_i}{g_i}+\delta_j\le\frac{k-s}{k-1}+1-s,\quad
+ \frac{k-d_i}{g_i}-\delta_j\le k,\quad
+ \lambda\le\min\left(\frac{k-1}{2k-1-ks},\frac{k-1}k\right).
+\]
+Write $V=\int\delta^2$, $W=\int\delta^2/(k-d)$, $H=\ang{\delta}{B\delta}$ and $U=\ang{d\delta/(k-d)}{B\delta}$. Since the quadratic form of $B(i,\cdot)$ is zero by triangle-freeness, expansion about the mean gives $k\,\E p(F)=s+\lambda^2 T$ with
+\[
+ T=-s\int d^2/g-2\ang{d/g}{B\delta}-H
+   =-s^3-s\left(k^2 W/(k-s)+2V\right)-3H-2U .
+\]
+Here $d/g=d+d\delta/(k-d)$ and division gives $\int d^2/g=s^2+k^2W/(k-s)$. Cauchy's inequality gives $(Bf)^2\le d B(f^2)$, so $B$ is a contraction. Thus $|U|\le V/(k-1)$ and $-H\le V$. Also $\ang{1-d}{B(1-d)}\ge0$ gives $-H\le s(1-s)^2-2(1-s)V$. With $W\ge V/k$ it follows that
+\[
+ T\le -s^3+(1-3s)V+3\min\{V,s(1-s)^2-2(1-s)V\}.
+\]
+The slopes $4-3s$ and $3s-5$ have opposite signs. The maximum is at $V_*=s(1-s)^2/(3-2s)$. The final upper bound is $P_3=s+\lambda^2(-s^3+(4-3s)V_*)$.
+
+\subsection*{Scalar checks}
+Apply \eqref{eq:bern} to $C$ minus each bound. In degree three on the four quarters of $[1,2]$ the global minima of the coefficients for $P_1,P_2$ are $1/108$ and $5533/110592$. For $T(k,s_0)$ and $T(k,1)$ on the two stated intervals the minima are $1/144,101/13824$. For $(k-a)^2(C-U(D_0))$ substitute $k=(28+5x)/12$, $s=s_0+(1-s_0)y$, $a=a_0+(1-a_0)z$ on the unit cube. The degree in each variable is at most $(7,5,2)$ respectively, by expansion. Applying \eqref{eq:bern} successively gives minimum $1072051/50331648$. For $(3-2s)\max(3,5-3s)^2(C-P_3)$ in degree four split at $C,2/3,5/6,1$. The minima are $22/81,11/324,19/324$. This verifies all 199 signs and finishes the proof of Lemma~\ref{lem:quota}.
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

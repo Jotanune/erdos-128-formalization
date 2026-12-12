@@ -1,0 +1,248 @@
+{
+  "review_date": "2026-12-12",
+  "review": "Revised formal coverage cross-checked against the independent reviews",
+  "PAPER_LEAN_MAP.json": "1100cda2d76fe5915de4fad8bc32b41065e3eb8497855040d95c45196c878a85",
+  "matching_Lean_declarations": 62,
+  "sources_and_object_hashes_match": true,
+  "papers": {
+    "petersen_profile": {
+      "languages": {
+        "en": {
+          "pages": 17,
+          "displayed_equations_and_tables": 77,
+          "minimum_ink_to_page_edge_at_105dpi_in_pixels": 105,
+          "sha256": {
+            "petersen_profile_en.tex": "32fb28275881c0104e6a11ba48195c0455a2fa6c31ac104565d90f0195fbe18e",
+            "petersen_profile_en.bbl": "bcd0eb62d2da6fc9329681e609ce55fd8da0a309c24c4889e2a7bb526efe0809",
+            "references.bib": "74c5cb3d3a110b279d08793b9b36448b0975d06b50651e096e248e5aeb03533d",
+            "petersen_profile_en.pdf": "aa2c1cea581f9a544ccee96d44080a45dcc24d3a139ebe23bcf50507b9ddcc45",
+            "petersen_profile_en_arxiv.tar.gz": "ee42df301fc806c64b8274bb517a46a2cd5e2b71cb686e7e52a0c0b71c226f6e"
+          }
+        },
+        "es": {
+          "pages": 18,
+          "displayed_equations_and_tables": 77,
+          "minimum_ink_to_page_edge_at_105dpi_in_pixels": 105,
+          "sha256": {
+            "petersen_profile_es.tex": "0580aa24d2f80494b1a82fc57986a492c6c9e398cd54bd68bfe09423a7d88962",
+            "petersen_profile_es.bbl": "bcd0eb62d2da6fc9329681e609ce55fd8da0a309c24c4889e2a7bb526efe0809",
+            "references.bib": "74c5cb3d3a110b279d08793b9b36448b0975d06b50651e096e248e5aeb03533d",
+            "petersen_profile_es.pdf": "d1a66f7ca73eda064f143b3bc45065d7f50f6c6b5580536fe4230753044bd6ba",
+            "petersen_profile_es_arxiv.tar.gz": "8d96e6b67aa8c40b0f71fcd25769df9a689a780377096a942f9258eb2574a705"
+          }
+        }
+      },
+      "matching_labels_and_numbers": [
+        [
+          "e:a",
+          "9.2"
+        ],
+        [
+          "e:budgets",
+          "6.2"
+        ],
+        [
+          "e:chain",
+          "3.3"
+        ],
+        [
+          "e:column",
+          "9.5"
+        ],
+        [
+          "e:curve",
+          "1.1"
+        ],
+        [
+          "e:degree",
+          "9.6"
+        ],
+        [
+          "e:factor",
+          "3.4"
+        ],
+        [
+          "e:gamma",
+          "10.1"
+        ],
+        [
+          "e:lambda",
+          "1.3"
+        ],
+        [
+          "e:law",
+          "7.1"
+        ],
+        [
+          "e:local",
+          "6.1"
+        ],
+        [
+          "e:normal",
+          "7.2"
+        ],
+        [
+          "e:perturb",
+          "7.3"
+        ],
+        [
+          "e:point",
+          "8.1"
+        ],
+        [
+          "e:quantile",
+          "9.4"
+        ],
+        [
+          "e:remove",
+          "2.1"
+        ],
+        [
+          "e:small",
+          "9.1"
+        ],
+        [
+          "e:tangent",
+          "3.1"
+        ],
+        [
+          "e:variance",
+          "9.3"
+        ],
+        [
+          "e:window",
+          "1.2"
+        ],
+        [
+          "e:withdraw",
+          "3.2"
+        ],
+        [
+          "l:star",
+          "6.2"
+        ],
+        [
+          "l:tangent",
+          "3.1"
+        ],
+        [
+          "lem:completion",
+          "2.1"
+        ],
+        [
+          "p:forced",
+          "3.2"
+        ],
+        [
+          "p:local",
+          "6.1"
+        ],
+        [
+          "t:extension",
+          "1.2"
+        ],
+        [
+          "t:profile",
+          "1.1"
+        ],
+        [
+          "t:window",
+          "1.3"
+        ]
+      ],
+      "matches_displayed_mathematics_after_header_translation": true,
+      "clean_rebuild_matches_recorded_by_typesetter": true
+    }
+  },
+  "Petersen_related": {
+    "Erdos128.independent_completion": "'Erdos128.independent_completion' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "Erdos128.deleted_cut_completion": "'Erdos128.deleted_cut_completion' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "L128.PetersenCurve.finite_profile": "'L128.PetersenCurve.finite_profile' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "L128.PetersenCurve.Examples.rational": "'L128.PetersenCurve.Examples.rational' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "L128.PetersenCurve.finite_endpoint": "'L128.PetersenCurve.finite_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "L128.PetersenCurve.balanced_values": "'L128.PetersenCurve.balanced_values' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "L128.PetersenCurve.identification": "'L128.PetersenCurve.identification' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "L128.PetersenCurve.finite_petersen": "'L128.PetersenCurve.finite_petersen' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "SparseHalfSuite.FiniteCheck.Petersen.exact_half": "'SparseHalfSuite.FiniteCheck.Petersen.exact_half' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "L128.PetersenCurve.upper": "'L128.PetersenCurve.upper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "L128.PetersenCurve.extension_upper": "'L128.PetersenCurve.extension_upper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "L128.PetersenCurve.rigidity": "'L128.PetersenCurve.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "L128.PetersenCurve.tight": "'L128.PetersenCurve.tight' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "L128.PetersenCurve.Tight.dot_cap": "'L128.PetersenCurve.Tight.dot_cap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "L128.PetersenCurve.finite_extension": "'L128.PetersenCurve.finite_extension' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "L128.PetersenCurve.tangent": "'L128.PetersenCurve.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "L128.PetersenStability.finite_lambda": "'L128.PetersenStability.finite_lambda' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "L128.PetersenStability.finite_window": "'L128.PetersenStability.finite_window' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "L128.PetersenStability.finite_equality": "'L128.PetersenStability.finite_equality' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "formal_review": "572bb77dc2c788156b627906433e461d81bdbda0a9ea7c665464dea8f31f5ceb",
+  "formal_ledger": "3895dee7e14b2794fcf20aadaac1716b011cd3e78353161d48666d88db504c23",
+  "initial_review": "04195e782b1c220bc973609acaa0041da5a44b8171cbd9f9da67550d374eb6c8",
+  "profile_report": "a237e2c401a21eda30bb3b65427778f2248a78074f307e7d332410c54294ca9f",
+  "profile_reports_ledger": "40466c59ee8accb4ab59c87a7e8845fd22ae1ef309886d96fde37f51ed6263fe",
+  "stability_proof": "a150217bc807c46d9e815e4d22e4cccfbf5ff4e16cd51180470eed468bc00f17",
+  "stability_ledger": "63f71d05eb608b97e7972e164f19ca91f40191e3e5372962fa212bb80c8e5f38",
+  "matching_axiom_prints": 249,
+  "verify_profile_stability.py": "d18b533c64244f2c197390df5a76f3044e40deb87718c30c0bb00ada8d74e5e0",
+  "finite_data": {
+    "subsets": 1024,
+    "maximal_independent": 15,
+    "oriented_minima": 10,
+    "admissible_halves": 60,
+    "checks": 300,
+    "strict_or_normal_activations": 9360,
+    "least_edge_price": "1/12",
+    "margins": [
+      [
+        "general",
+        "0",
+        50
+      ],
+      [
+        "general",
+        "187/1200",
+        30
+      ],
+      [
+        "general",
+        "189/400",
+        5
+      ],
+      [
+        "general",
+        "3/800",
+        20
+      ],
+      [
+        "general",
+        "37/200",
+        20
+      ],
+      [
+        "general",
+        "39/400",
+        5
+      ],
+      [
+        "general",
+        "87/200",
+        20
+      ],
+      [
+        "neighbour",
+        "0",
+        150
+      ]
+    ],
+    "arithmetic_gaps": [
+      "919/48000000",
+      "3301/6000000"
+    ]
+  },
+  "entry": "0a26073ad861d8fd181afc635cdd1f1cbcedcdd79e4f45a28887ead3a0422b33",
+  "additional_sources": 87,
+  "transitive_sources": 158,
+  "PETERSEN_STABILITY.json": "e49dfc4140e6c66a6afa22d9248e6a5fff9d12fd2bfa24bd9d259f6ea81a2c44",
+  "PETERSEN_STABILITY.md": "aeaaa5106a2bb0bc65db8b5c22314ded3839f07ed3edeeddef7a95fb5dac9ddf",
+  "PETERSEN_STABILITY_CHECK.json": "7e6203c3d7e1cae04af95475d1c75e7aef1a9e5a8f0633bc1882f12d4f9bf5da"
+}

@@ -1,0 +1,31 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+% \MRhref is called by the amsart/book/proc definition of \MR.
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{1}
+
+\bibitem{DJ}
+Persi Diaconis and Svante Janson, \emph{Graph limits and exchangeable random graphs}, 2007, \href{https://arxiv.org/abs/0712.2749}{arXiv:0712.2749}.
+
+\bibitem{Eriksson}
+Lluis Eriksson, \emph{An exact-rational dual barrier for order-8 flag algebras on the {Petersen} inducibility conjectures}, 2026, Working paper, 9 December, \href{https://airr.science/papers/ARR-2026-69CM1MJ5NF87CAZG/}{AIRR ARR-2026-69CM1MJ5NF87CAZG}, v1.
+
+\bibitem{LRS}
+Steffen Lauritzen, Alessandro Rinaldo, and Kayvan Sadeghi, \emph{On exchangeability in network models}, Journal of Algebraic Statistics \textbf{10} (2019), no.~1, 85--114, \url{https://doi.org/10.18409/jas.v10i1.73}, \href{https://arxiv.org/abs/1709.03885}{arXiv:1709.03885}.
+
+\bibitem{LS}
+L{\'a}szl{\'o} Lov{\'a}sz and Bal{\'a}zs Szegedy, \emph{Limits of dense graph sequences}, Journal of Combinatorial Theory, Series B \textbf{96} (2006), no.~6, 933--957, \url{https://doi.org/10.1016/j.jctb.2006.05.002}.
+
+\bibitem{LSpositive}
+\bysame, \emph{Random graphons and a weak {P}ositivstellensatz for graphs}, Journal of Graph Theory \textbf{70} (2012), no.~2, 214--225, \url{https://doi.org/10.1002/jgt.20611}.
+
+\bibitem{RST}
+Annie Raymond, Mohit Singh, and Rekha~R. Thomas, \emph{Symmetry in {T}ur{\'a}n sums of squares polynomials from flag algebras}, Algebraic Combinatorics \textbf{1} (2018), no.~2, 249--274, \url{https://doi.org/10.5802/alco.5}.
+
+\bibitem{Raz}
+Alexander~A. Razborov, \emph{Flag algebras}, Journal of Symbolic Logic \textbf{72} (2007), no.~4, 1239--1282, \url{https://doi.org/10.2178/jsl/1203350785}.
+
+\end{thebibliography}

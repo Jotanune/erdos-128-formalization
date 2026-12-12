@@ -1,0 +1,1184 @@
+\pdfoutput=1
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs,url}
+\urlstyle{same}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks
+\raggedbottom
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\G}{\Gamma}
+\newcommand{\D}{D}
+\newcommand{\de}{\Delta_-}
+\newcommand{\TF}{\mathcal{T}}
+\newcommand{\Ch}{\mathcal{H}}
+\newcommand{\ess}{\operatorname{ess}}
+\newcommand{\cut}{\square}
+\newcommand{\Lone}{L^1}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\cD}{\mathcal D}
+\numberwithin{equation}{section}
+\author{Javier N\'u\~nez Gallego-Albertos}
+% \address{}
+% \email{}
+\date{}
+\subjclass[2020]{05C35, 05C15, 05C63, 05C85}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\title[Sparse halves at the one-third threshold]{Sparse halves at the one-third degree threshold and a mean deficit condition}
+\keywords{Triangle-free graph, sparse half, minimum degree, graphon, stability}
+\begin{document}
+\begin{abstract}
+Let $W$ be a triangle-free graphon. We prove that if almost every degree is at least one third, then some half has edge mass at most $1/50$, with equality in the minimum only for the balanced pentagon. In fact the same upper bound holds whenever the integral of the positive part of $1/3-d_W$ is sufficiently small. The latter condition gives a uniform result for finite graphs with arbitrary real vertex weights. Two phenomena at the endpoint require separate arguments. Directed cycles in a three-colouring give rise to six classes of twins. We bound the cost of returning from a circular representation to these classes by summing the errors along a single sequence of intervals. Failure of the strong Brandt--Thomassé condition produces a regular graph on six or twelve occurrences. The exceptional configurations reduce to a Chvátal graph or to a six-cycle with one varying pair of opposite classes. We give exact finite checks for this reduction and distinguish them from the measure-theoretic arguments.
+\end{abstract}
+\maketitle
+
+\section{The boundary case}\label{intro}
+
+Erd\H{o}s asked whether every triangle-free graph on $n$ vertices has
+$\lfloor n/2\rfloor$ vertices spanning at most $n^2/50$ edges \cite{Erdos}.
+Balanced blow-ups of the pentagon show why the constant cannot be lowered.
+Bispo, Mendonça and Mota \cite[Theorem~1.1]{BMM} have proved the assertion for
+minimum degree \emph{greater} than $n/3$. We study the endpoint, where the
+neighbourhood count used in the structural reduction can be an equality.
+
+Let $G=(V,E)$ be finite, simple and triangle-free. For $w_v\ge0$ with
+$\sum_v w_v=1$ put $d_v=\sum_{u\sim v}w_u$. We count an edge once,
+so $E(f)=\sum_{uv\in E}f_u f_v$ and $P_0=E(w)=\rho/2$, where $\rho$ is
+the ordered edge density. A physical half satisfies $0\le f_v\le w_v$
+and $\sum_v f_v=1/2$. Write $\beta(G,w)$ for the minimum of $E(f)$ over
+these halves. Zero weights may be discarded. Set
+\[
+ D=1/3,\qquad \tau=1/50,\qquad
+ \de(G,w)=\sum_v w_v(D-d_v)_+.
+\]
+We work also with a symmetric measurable kernel $W\colon[0,1]^2\to[0,1]$
+of triangle density zero, using Lebesgue measure. Its degree function is
+$d_W(x)=\int W(x,y)\,\dd y$. Put $\de(W)=\int(D-d_W)_+$ and
+\begin{equation}\label{mass}
+ E_W(h)=\tfrac12\iint W(x,y)h(x)h(y)\,\dd x\,\dd y,\qquad
+ \beta(W)=\min_{0\le h\le1,\ \int h=1/2} E_W(h).
+\end{equation}
+For a step graphon with parts of masses $w_v$ and values given by $G$,
+integrating $h$ on the parts gives exactly the preceding finite problem.
+
+\begin{theorem}\label{degree}
+If $d_W\ge D$ almost everywhere, then $\beta(W)\le\tau$.
+Equality holds precisely for the complete balanced blow-up of $C_5$,
+up to null sets and measure-preserving changes of variables.
+\end{theorem}
+\begin{theorem}\label{window}
+There is an absolute $\eta>0$ such that $\de(W)\le\eta$ implies
+$\beta(W)\le\tau$.
+\end{theorem}
+\begin{cor}\label{finite}
+Both assertions hold for arbitrary real vertex weights of total mass one.
+In the degree assertion it suffices to check positive-weight vertices.
+In particular, for uniform weights, if
+$\sum_v(n/3-\deg v)_+\le \eta n^2$, some $\lfloor n/2\rfloor$ vertices
+span at most $n^2/50$ edges.
+\end{cor}
+\begin{proof}
+For the last assertion choose a minimizing half with as few partial
+coordinates as possible. Along a transfer between two partial coordinates
+the energy is affine or concave. An endpoint therefore also minimizes it,
+a contradiction. Discarding the possible single partial coordinate gives
+the required set.
+\end{proof}
+
+A public discussion posted by faddat \cite{ThirdDiscussion} announced the endpoint and a
+one-sided minimum-degree window for three-colourable graphs. It also
+describes a numerical width $10^{-8}$ for even order with average
+degree at most $(1/3+1/1000)n$. The same discussion contains
+six-cycle decompositions and a Chvátal reduction for the second
+twelve-position graph \cite{TraceDiscussion}. We record the overlap
+as public claims. Neither theorem uses these comments as a proof.
+Theorem~\ref{window} allows arbitrary colourability and an average of
+the individual shortfalls.
+
+The proof separates three roles of the degree assumption. It forces a
+rigid structure on cycles of a three-colouring, controls the mass of
+the peripheral classes of a Vega graph, and makes a failed common-neighbour
+test an exact covering. The first point leads to an interval argument in
+Section~\ref{tri}. For the second, Section~\ref{vega} adapts the border
+selections of \cite{BMM} to non-strict degrees and obtains strict savings.
+For the third we use the strong Brandt--Thomassé theorem of Łuczak, Polcyn
+and Reiher \cite{StrongBT}. Li and Li \cite[Section~2]{LiLi} study the
+same endpoint in their work on four-colourability. We know of no way to
+deduce the bound on $\beta$ from four-colourability alone. Sections~\ref{routes}--\ref{chv}
+retain the incidences of the exceptional configurations and their weights.
+The last step uses the local pentagon theorem of Norin and Yepremyan \cite{NY}.
+
+The hypothesis in Theorem~\ref{window} allows vertices of very small
+degree on a set of small mass. A lower bound on the mean degree alone
+would give a different problem. We obtain no numerical value of $\eta$,
+and do not settle the question in \cite[Section~6]{BMM} for arbitrary
+graphs homomorphic to a Vega graph.
+
+Computational tools and AI assistance were used in reconstructing the
+case analysis, preparing verification code and drafting the exposition.
+Section~\ref{proofstatus} specifies which parts have been checked in Lean.
+% I independently reviewed and verified all mathematical statements, formal proofs and rational certificates in this paper.
+
+\section{Cut limits and a maximal extension}\label{prep}
+
+Write $\alpha(W)$ for the largest measure of a measurable set $A$
+with $W=0$ almost everywhere on $A^2$. Both this maximum and the
+minimum in \eqref{mass} exist. The integral operator of $W$ is
+Hilbert--Schmidt. Its quadratic form is weakly continuous on bounded
+subsets of $L^2$. We can therefore take weak limits in the feasible
+set of \eqref{mass}. For independent sets take the positive support of
+a weak limit of their indicators. It is independent by nonnegativity
+and its measure is at least the limiting mass.
+
+We use the cut norm $\|K\|_\cut=\sup_{A,B}|\int_{A\times B}K|$.
+The layer representation of $h$ and the formula
+$\de(W)=\sup_A\int_A(D-d_W)$ give
+\begin{equation}\label{lipschitz}
+  2|\beta(U)-\beta(W)|\le\|U-W\|_\cut,\qquad
+  |\de(U)-\de(W)|\le\|U-W\|_\cut .
+\end{equation}
+The parameters are unchanged under measure-preserving pullback, by
+conditional expectation on the fibres. For $\alpha$ use the positive
+support again. The same weak-limit argument after alignment shows
+$\limsup\alpha(W_n)\le\alpha(W)$ in cut distance. We use compactness,
+continuity of fixed subgraph densities and almost sure cut convergence
+of random samples in the form given in \cite{Lovasz}.
+
+If $\alpha\ge1/2$ then $\beta=0$. On $2/5\le\alpha\le1/2$ the
+completion inequality of Razborov \cite[Theorem~3.6]{Razborov} gives
+\[
+  \beta\le \alpha(1/2-\alpha)/2\le\tau .
+\]
+Indeed, in an independent and identically distributed sample from $W$
+with independent conditional edges, a largest independent set of $W$
+is represented with asymptotic frequency $\alpha$. Together with
+upper semicontinuity this gives convergence of the independence ratios.
+Apply the finite result for ratios at least $3/8$ and take limits.
+The gap between a set of $\lfloor n/2\rfloor$ points and a physical
+half costs at most $1/(2n)$ after normalization. Equality requires
+$\alpha=2/5$. By the equality theorem in \cite[Theorem~1.1]{Rigidity},
+the only models at this independence ratio are the balanced pentagon
+and the balanced Petersen graph. The latter has degree $3/10$.
+The balanced pentagon attains $\tau$ by the endpoint reduction of
+Corollary~\ref{finite} applied to its five masses.
+
+It remains to show that \emph{strict} inequality holds if
+$\alpha<2/5$ and $d_W\ge D$. We may enlarge $W$ first to its binary
+support, then to a maximal triangle-free binary kernel $U$, modulo null
+sets. Both changes preserve the hypotheses and can only increase
+$\beta$. For existence, in any chain choose an increasing sequence with
+integrals approaching the supremum. Its union is triangle-free by
+monotone convergence and dominates every element modulo null sets.
+Apply Zorn's lemma.
+
+\begin{lemma}\label{sat}
+Almost every nonedge of $U$ has a common neighbourhood of positive
+measure. Almost surely the graph on a countable independent sample
+from $U$ is maximal triangle-free.
+\end{lemma}
+\begin{proof}
+Almost all neighbourhoods are independent. Since degrees are at least
+$D$, countably many randomly chosen neighbourhoods cover almost every
+point. They yield a countable independent partition. By refining it
+with dyadic intervals we can separate almost every pair into two
+disjoint independent cells. If uncovered nonedges had positive measure
+we could add a positive measure of them between two such cells,
+symmetrically. A triangle with one new edge has density zero by the
+common-neighbour condition, and one with two new edges would use an old
+edge inside a cell. This contradicts maximality. For each sampled
+nonedge the remaining sample almost surely meets its common
+neighbourhood. Take the countable intersection.
+\end{proof}
+
+We record two conventions for using this sample. Rows are considered
+in $\Lone$, where the row map is measurable by rectangular approximation.
+Two points with the same row are called twins. Almost surely every
+pair of sampled points with distinct rows is distinguished by a third
+sampled point. Also, for each fixed finite tuple of distinct sample
+indices, all positive-measure cells determined by adjacency to the tuple
+are visited, and null cells are avoided by the remaining sample.
+Both statements hold simultaneously for all tuples. A constant
+incidence asserted between two cells in the sample holds almost
+everywhere between the corresponding measurable cells, by conditioning
+on the tuple and testing disjoint pairs of fresh indices. We use this
+principle also for any fixed finite configuration. Its appearance on
+distinct sample indices entails positive probability for the specified
+incidences, even when the indices are chosen after seeing the sample.
+
+\section{Three colours and a circular argument}\label{tri}
+
+\begin{prop}\label{stricttri}
+Suppose a triangle-free binary kernel is measurably three-colourable,
+$d\ge D$ almost everywhere and $\alpha<2/5$. Then $\beta<\tau$.
+\end{prop}
+\begin{proof}
+Orient each edge from colour $i$ to $i+1$ modulo three. If the colour
+masses are $a_i$ and $b$ denotes outdegree, disjointness of the
+neighbourhoods in the third colour gives, along $u\to v$,
+\begin{equation}\label{orient}
+ b(v)-b(u)\le a_{i+2}-d(u)\le a_{i+2}-D .
+\end{equation}
+On a directed cycle the right hand sides sum to zero. Every degree on
+it is $D$ and the neighbourhoods of consecutive vertices in the third
+colour are complementary.
+
+\smallskip\noindent\emph{The cyclic components.}
+Consider any cycle $A_j B_j C_j A_{j+1}$, with indices modulo $k$,
+in the countable sample. Put $M_{ij}=[A_i\sim B_j]$. Complementarity
+gives
+\[
+ [B_i\sim C_j]=M_{ij}=1-M_{j+1,i},\qquad
+ [C_j\sim A_i]=1-M_{ij}.
+\]
+Thus $M_{ij}=M_{i+1,j+1}$. The relation $M$ is reflexive and transitive,
+since $M_{ij}=M_{j\ell}=1$ excludes $C_\ell\sim A_i$.
+Its differences form a subgroup of $\Z/k\Z$. The map $r\mapsto-1-r$
+interchanges this subgroup and its complement. Hence $k$ is even and
+the subgroup consists of the even residues.
+
+Fixing the predecessor and successor of a cycle vertex, almost every
+substitute in its colour adjacent to both has its row contained in the
+original row. Indeed each of the two inclusions in the other colours
+follows from triangle-freeness and the complementary neighbourhoods
+of one cycle edge. Equality of rows follows from the degree bound.
+This applies also to vertices of the same parity in the same colour.
+For almost every tuple realizing the cycle each set of substitutes has
+positive measure, by Fubini applied with one position free. Consequently
+all six types are positive twin classes. The two opposite types in a
+colour are distinct, since a neighbouring class distinguishes them.
+These assertions hold simultaneously for all cycles in the sample.
+
+Outside these six classes, a point of colour $A$ sees exactly one end
+of each of $B_0C_0$ and $B_1C_1$. Seeing a $B$ and a $C$ would make it
+a substitute, so it sees an opposite pair. The same holds cyclically.
+All its edges to this block have one direction. No point receiving
+edges from the block can send an edge to a point sending edges to the
+block, since they would see the same pair. Thus cycles cannot leave
+and return. The blocks are equal or disjoint, and countable because
+their classes have positive measure. Subtracting the degrees of opposite
+types, their signed mass differences satisfy
+$\delta_B-\delta_C=\delta_A+\delta_C=\delta_B-\delta_A=0$.
+In particular each opposite pair splits equally.
+
+\smallskip\noindent\emph{Large blocks.}
+Assume $\beta\ge\tau$. We claim that every block, with pair masses
+$a\le b\le c$ and $s=a+b+c$, satisfies
+\begin{equation}\label{small}
+ s\le 2/5,\qquad b+c<D .
+\end{equation}
+An alternating triple is independent, so $s<4/5$. Denote the three
+pair masses in arbitrary order by $i,j,k$, with $j\le k$.
+The exterior set $T_i$ seeing the first pair is independent and has
+mass $D-(j+k)/2$. Taking $T_b$ with the pair of mass $c$ shows
+$c-a<2/15$. If $j+k\ge D$, take $T_i$, the entire pair $k$ and mass
+$1/6-(k-j)/2$ from $j$. Otherwise, when $s>2/5$, take $T_i$ and both
+pairs $j,k$, then $1/6-(j+k)/2$ from $i$. The costs are respectively
+\[
+ B(j,k)=k[1-3(k-j)]/12,\qquad C(j,k)=(D-j)(D-k)/2.
+\]
+Indeed in the first case each added point sees $k/2$, and in the second
+the cost is $jk/2$ plus $D$ times the last mass.
+
+For $b+c<D$ and $s>2/5$, we have $C(b,c)\le(1-s)^2/18<\tau$.
+For $b+c\ge D>a+c$, use $2c<D+2/15$ and $B(b,c)\le c/12<\tau$.
+If $a+c\ge D$ and $c\le6/25$ then $B(a,c)\le c/12\le\tau$,
+with equality only when $a=b=c=6/25$. For $c>6/25$ and $s\le18/25$,
+$3c-s\le2(c-a)\le9c(c-a)$ gives $B(a,c)\le s/36\le\tau$,
+and simultaneous equality is impossible.
+
+It remains to consider $18/25\le s<4/5$. Take an alternating triple
+and a half of the normalized exterior, of cost at most $1/36$ by
+Krivelevich \cite{Kri} and sampling. With $t=1-s$ the cost is at most
+$t^2/36+ct/4$. This is strictly sufficient for $c<q=2/(25t)-t/9$.
+Otherwise $12B(a,c)\le c(1+3s/2-9c/2)$, decreasing for $c\ge q>1/4$.
+For completeness, $5000t^2[6/25-q(1+3s/2-9q/2)]$ is
+\[
+ 144-1000t+1400t^2+12500t^3/9-5000t^4/9 .
+\]
+Its degree-four Bernstein coefficients on the two intervals cut at
+$6/25$ in $[1/5,7/25]$ are, in order,
+\[
+\begin{gathered}
+ (92/9,329/45,124/25,398/125,1248/625),\\
+ (1248/625,506/625,132/625,1211/5625,1564/1875).
+\end{gathered}
+\]
+They are positive, proving \eqref{small}.
+
+\smallskip\noindent\emph{An ordered sample.}
+Take the first $n$ sample points with equal weights. Discard incomplete
+blocks and remove the excess in each opposite pair of a complete block
+to equalize the two counts. This costs $o(1)$ mass almost surely.
+Indeed the counts on any finite initial list converge to the corresponding
+masses and the remaining list has arbitrarily small limiting mass.
+After renormalization the block masses converge in $\ell^1$.
+The cut limit is unchanged, since the edits affect $o(n)$ vertices.
+By Hoeffding's inequality conditional on each root, the union bound
+over $n$ roots with error $n^{-1/4}$ is summable. Hence all retained
+block degrees are $D+o(1)$ uniformly.
+
+The strong components are the complete sampled blocks and singletons.
+Order them topologically and insert every forward edge compatible
+with the cyclic order of colours. A triangle would be a directed cycle.
+No edge incident to a block was missing, by the exterior pair rule.
+Write $S$ for the total block mass in the limit. The full edge mass $u$
+after insertion satisfies
+\begin{equation}\label{edge}
+  u\le [DS+\alpha(1-S)]/2+o(1),
+\end{equation}
+since neighbourhoods are independent and insertion cannot increase
+the independence ratio.
+
+\smallskip\noindent\emph{The half intervals.}
+Give the components disjoint rank intervals in $(0,D)$ in this order.
+Spread the mass of colour $i$ of each component uniformly along its
+interval translated by $iD$ on the unit circle. Call this measure $\mu$.
+Join points at short circular distance greater than $D$ to obtain $H$.
+Between components this agrees with the completed sample. Inside a
+block, between colours of masses $a_i,a_{i+1}$, the region of adjacency
+is the triangle of increasing ranks. Its edge mass is $a_i a_{i+1}/2$,
+as for the two complete pairs of the physical matching. Thus $H$ has
+the same $u$.
+
+Every arc of length $D$ has mass at most $\alpha+o(1)$. When its ends
+meet two intervals of one block, the two selected fractions $1-x,x$
+can be replaced by the heavier whole colour to obtain an independent
+set of at least the same mass. Exterior incidences are constant on
+each colour of a block. All other arcs of this length give independent
+sets directly. A consecutive half therefore has length in $(D,2D)$.
+The forward arc between the centres of consecutive colour intervals
+of a block has mass $D+o(1)$, exactly the empirical degree in the
+third colour. An arc joining arbitrary points of these two intervals
+has mass at most $D+(a_i+a_{i+1})/2+o(1)<1/2$. This is uniform by
+\eqref{small} and summability of block masses. Hence a half starting
+inside the first interval contains the entire second and misses the
+third, by applying the same bound to its complement.
+
+Transfer a half to the sample by using its selected fraction uniformly
+on each colour of each component. For a suffix starting at relative
+position $x$ the charge changes from $a_i a_{i+1}(1-x)^2/2$ to
+$a_i a_{i+1}(1-x)/2$. The loss is $a_i a_{i+1}x(1-x)/2$.
+A prefix ending at position $x$ of the next colour incurs the same
+loss. No other charges change.
+
+\smallskip\noindent\emph{A sum over one walk.}
+Lift $\mu$ periodically to the line. Let $z_j$ be the first endpoint
+of a half starting at $\xi_j$ and set $\xi_{j+1}=z_j-D$. These steps
+have lengths in $(0,D)$. Write $I_j=[\xi_j,\xi_{j+1})$, $m_j=\mu(I_j)$
+and $L(x)=\mu([x,x+D])$. Counting forward from the first endpoint of
+each edge gives
+\[
+ E_H(\ind_{[\xi_j,z_j]})=m_j/2-m_j^2/2-\int_{I_j} L\,\dd\mu,
+ \qquad \int_{\rm circle} L\,\dd\mu=1/2-u.
+\]
+The square comes from integrating the earlier mass in $I_j$ under a
+nonatomic measure. Nonedges have a unique short orientation almost
+everywhere.
+
+In $N$ steps making $k$ full turns we have $\sum m_j=k+O(1)$.
+A start inside a colour interval forces the next start past it.
+The previous half ended at the same relative position in the next
+colour. Thus the two losses together cost at most $a_i a_{i+1}/4$
+per visit, with at most $k+2$ visits per interval. Summing the losses
+gives $kP+O(1)$ as an upper bound, where
+\[
+ P=\tfrac14\sum_{\rm blocks}(ab+bc+ca)\le\tfrac1{12}\sum_{\rm blocks}s^2.
+\]
+Each transferred half bounds the sample minimum from above.
+Summing, using periodicity and Cauchy's inequality with
+$\bar m=N^{-1}\sum m_j$, bounds that minimum by
+$(u+P)\bar m-\bar m^2/2+O(1/N)\le (u+P)^2/2+O(1/N)$.
+First let $N$ tend to infinity and then $n$. By \eqref{edge},
+\[
+  \beta\le\tfrac12\left(\tfrac12[DS+\alpha(1-S)]
+                          +\tfrac1{12}\sum s^2\right)^2<\tau .
+\]
+Indeed $\sum s^2\le2S/5$. Equality in the final estimate would require
+$S=1$ and every positive block mass equal to $2/5$, which cannot sum
+to one. This proves the proposition.
+\end{proof}
+
+\smallskip\noindent\emph{The finite calculation.}
+We record the finite version of the last estimate used in our formal
+verification. Take three rows of nonnegative masses in a common finite
+order, of combined mass one. Write $A,B,C$ for any cyclic listing,
+$|A|=\sum_j A_j$, and put
+\[
+  T(A,B)=\sum_{j<k} A_j B_k+\tfrac12\sum_j A_j B_j .
+\]
+When a row is thinned, the same fraction is taken throughout a colour
+of each block. Thus the cost of the three rows is
+$u=T(A,B)+T(B,C)+T(C,A)$. Suppose every row has mass at most $2/5$,
+$u+P\le1/5$ with $P=\tfrac14\sum_j(A_jB_j+B_jC_j+C_jA_j)$, and
+$|A_{\ge j}|+|B_{\le j}|<1/2$ whenever $A_jB_j>0$, cyclically.
+These are hypotheses about the ordered array. The earlier argument
+explains the limiting estimates for the sample.
+
+A prefix $p$ consists of ones followed by zeros, with at most one
+intermediate fraction. Write $Ap$ for coordinatewise multiplication.
+Define
+\[
+\begin{gathered}
+ L_{AB}(p)=\tfrac12\sum_j A_jB_jp_j(1-p_j),\qquad
+ P_{AB}(p)=\tfrac14\sum_{p_j>0} A_jB_j,\\
+ F_{AB}(p)=|A|\,|Ap|-|Ap|^2/2+T(Bp,Ap)-3|Ap|/10-P_{AB}(p).
+\end{gathered}
+\]
+Since $T(A,B)+T(B,A)=|A|\,|B|$, the cyclic sum of $F_{AB}(\ind)$
+is $1/5-u-P\ge0$. Choose offsets with
+$o_B-o_A\le F_{AB}(\ind)$ cyclically, by taking equality twice.
+Choose $A,p$ within $\epsilon>0$ of the infimum of
+$o_A+F_{AB}(p)+L_{AB}(p)$ over the three starts and their prefixes.
+This expression is bounded below even though $P_{AB}$ has jumps.
+
+Start with $A'=A-Ap$. If possible finish the half with $Bq$ for a
+prefix $q$. Then $2L_{AB}(q)\le P_{AB}(q)-P_{AB}(p)$. Indeed at
+a rank with $A_jB_j>0$, $p_j>0$ and $q_j<1$ the whole selected mass
+would be at most $|A_{\ge j}|+|B_{\le j}|<1/2$. Put $m=|Aq|-|Ap|$.
+Expanding the two triangular sums gives
+\[
+\begin{aligned}
+ T(A',Bq)={}&m/5-m^2/2+F_{AB}(p)-F_{AB}(q)\\
+ &+P_{AB}(p)-P_{AB}(q)+L_{AB}(p)+L_{AB}(q)\\
+ &-T(B-Bq,Ap).
+\end{aligned}
+\]
+If $B$ does not suffice, take it all and finish with $Cq$. Now let
+$m=|A'|+|Bq|$. Bounding $T(Cq,A')$ by $|Cq|\,|A'|$ gives the upper
+bound
+\[
+\begin{aligned}
+ m/5-m^2/2&+F_{AB}(p)-F_{AB}(\ind)-F_{BC}(q)\\
+ &+P_{AB}(p)-P_{AB}(\ind)-P_{BC}(q)+L_{AB}(p)+L_{BC}(q)
+\end{aligned}
+\]
+for the cost. Both expansions use
+$T(A-Ap,Bp)=T(B-Bp,Ap)=L_{AB}(p)$, since only the diagonal
+can contribute. In the first case compare the chosen value of the
+potential with its value at $A,q$. In the second compare with $B,q$
+and use $2L_{BC}(q)\le P_{BC}(q)$. In both cases the cost is at most
+$m/5-m^2/2+\epsilon\le\tau+\epsilon$.
+
+\section{Completing a border at non-strict degrees}\label{vega}
+
+Write $\G_i$ for the graph on $\Z/(3i-1)\Z$ with differences
+$i,\ldots,2i-1$. We shall use the theorem of Bedenknecht, Mota,
+Reiher and Schacht \cite[Theorem~1.2]{BMRS} that a graph homomorphic
+to some $\G_i$ has a sparse half. This holds for real weights and
+for kernels whose finite samples have such a homomorphism, by sampling
+and \eqref{lipschitz}. In particular it holds when the cyclic orientation
+of a three-colouring has no directed cycles in any finite sample.
+For a topological ordering of $n$ vertices send the vertex of colour
+$j$ at position $h$ to $ji+h$ with $i=n+1$. Every directed edge has
+allowed difference, including a step from colour two to colour zero.
+
+Here is a direct proof of the even-order case of the cited result,
+to specify the finite input used below. Complete all edges allowed
+by the homomorphism, and write $H$ for the resulting graph on
+$n=2m>0$ vertices. It is triangle-free. If a degree is at least
+$2n/5$, the neighbourhood is independent and the completion inequality
+of Section~\ref{prep} applies. An optimal fractional half of an
+even-order uniform graph can be made integral without increasing
+its cost, by transferring mass between two partial coordinates until
+one reaches an endpoint. The cost on such a segment is concave.
+
+Otherwise, sort the images as $a_0\le\cdots\le a_{n-1}$ in
+$\{0,\ldots,3i-2\}$, breaking ties arbitrarily, and extend by
+$a_{j+n}=a_j+3i-1$. Put
+$L_j=\#\{k:j\le k<j+n,\ a_k<a_j+i\}$.
+Each vertex counts itself, and each distinct nonadjacent pair is
+counted in exactly one direction, even for coincident images. Hence
+\[
+ q=\frac1n\sum_{j=0}^{n-1} L_j
+   =\frac{n+1}{2}-\frac{e(H)}n>\frac{3n}{10}+\frac12.
+\]
+Start at an index $r$ minimizing the partial sum of $L_j-q$ before
+$r$ in one period. Every prefix from $r$ has nonnegative sum by
+periodicity. In the next $m$ positions only an initial segment,
+of length $d$ say, satisfies $a_j+i\le a_{r+m-1}$. A vertex in it
+has at most $r+m-j-L_j$ forward neighbours in the half, and later
+vertices have none. If $d=0$ the cost is zero. Otherwise the number
+of edges is at most
+\[
+ dm-\tfrac12d(d-1)-dq < nd/5-d^2/2\le n^2/50 .
+\]
+This proof suffices also for the weighted application by taking
+even samples of increasing size.
+
+Consider a core split into three independent borders of masses
+$R,B,G$, indexed by $r,b,g$. Each pair of borders has positive
+edge mass. Add six independent classes of positive masses
+$X_j,Y_j$ for $j=r,b,g$, called poles. Each sees the whole border
+of its colour. Join $X_j$ to $Y_k$ for $j\ne k$.
+Two further classes of masses $x,y$ see respectively all $X$ and
+all $Y$ poles, and see one another. We allow a missing centre,
+and take $x>0$ after interchanging the sides if necessary. There are
+no further edges. We use a class symbol also for its mass.
+Assume $d\ge D$, and suppose the normalized core has a half of
+cost at most $\tau$.
+
+\begin{lemma}\label{border}
+Write $b_t$ for the mass of border $t$, $C=R+B+G$, $z=x+y$,
+$p_j=d(X_j)-D$, $q_j=d(Y_j)-D$ and $s_j=p_j+q_j$.
+For different $t,j,k$ put $S=s_j+s_k$. Each of the following
+conditions implies $\beta<\tau$.
+\begin{align}
+ & b_t\ge1/10,\quad S<1/15,\quad X_j\ge X_k,\quad Y_j\ge Y_k,
+      \label{ordered}\\
+ & b_t\ge5/48,\quad S\le1/18,\label{any}\\
+ & \max(R,B,G)\le5/48. \label{tiny}
+\end{align}
+In particular $z\le1/18$ suffices.
+\end{lemma}
+\begin{proof}
+We give the weighted form of the two selections of
+\cite[Section~4]{BMM}, keeping track of strictness. Put
+$L=\sum X_j+y$, $M=\sum Y_j+x$. These are independent sides.
+The six pole degrees give
+\begin{equation}\label{pole}
+ z=\sum s_j,\quad X_j=b_j+L-D-q_j,\quad Y_j=b_j+M-D-p_j .
+\end{equation}
+Since $L\ge D$ and $C+2M+x\ge1$ by summing the three $X$ degrees,
+$C\le D+z$. If both centres are present then also $M\ge D$ and $C\le D$.
+
+Keep border $t$ in full. Among the four poles of colours $j,k$ the
+two complete bipartite components have orders
+$D-b_t-q_j-p_k$ and $D-b_t-q_k-p_j$. Their sum is
+$c=2D-2b_t-S$, and their difference in absolute value is at most $S$.
+An edge between the other two borders has disjoint neighbourhoods in
+the core and these four poles, whence $C+c\ge2D$. Thus
+$2b_t+S\le C\le D+z$, and the required mass
+$m=1/2-b_t$ satisfies $0<m\le c+z$.
+
+For $m<c$ scale the four poles by $m/c$. For $m\ge c$ take them in
+full and add $m-c$ from the centres. In the latter case each component
+is enlarged by the same mass, adding the chosen portion of $y$ on the
+$X$ side and that of $x$ on the $Y$ side. Only the centre edge may
+be counted twice. The sum of the two orders is now $h=m$ in the first
+case and $h=2m-c=D+S$ in the second. Their difference is still bounded
+by $S$. The sum of the two products of side masses is at most
+$(h^2+S^2)/8$. Under the ordering in \eqref{ordered}, larger $X$ is
+paired with smaller $Y$, so exchanging the partners cannot decrease
+the sum. Its double is at most the product of the total side masses,
+at most $h^2/4$. These bounds are strictly sufficient in
+\eqref{any} since $h\le\max(19/48,7/18)$, and in \eqref{ordered}
+unless $m<c$ and $m=2/5$. In this last case the endpoints of a pole
+edge are both partial. A nonzero transfer in one direction strictly
+decreases the energy by strict concavity.
+
+For \eqref{tiny} take the larger independent side, say $L$, trimming
+if it has mass at least $1/2$. Otherwise $m=1/2-L\le C/2$.
+Scale a core half to mass $m$. Each unit added sees at most
+$5/48+L-D=13/48-m$ in the chosen side by \eqref{pole}. Thus the cost
+is at most
+\[
+  m(13/48-m)+2m^2/25\le4225/211968<\tau .
+\]
+The last assertion follows from \eqref{pole}, \eqref{any} and
+\eqref{tiny}.
+\end{proof}
+
+A Vega graph of index $i\ge2$ has the preceding form. Its core is
+$\G_i$, with borders $r_0,\ldots,r_{i-1}$, $b_0,\ldots,b_{i-1}$,
+$g_0,\ldots,g_{i-2}$ in cyclic order. The edges are
+$r_j b_k$ for $j\le k$, $b_k g_\ell$ for $k\le\ell$, and
+$g_\ell r_j$ for $\ell<j$. Either or both of $y,r_0$ may be deleted.
+All retained classes have positive mass. In \cite{StrongBT}
+the optional core deletion is at $2i-1$. The reflection
+$j\mapsto2i-1-j\bmod(3i-1)$ interchanges the first two borders
+and their poles and takes the deleted vertex to $r_0$.
+
+\begin{prop}\label{strictvega}
+Every Vega graph with positive weights on all retained classes
+and degrees at least $D$ has $\beta<\tau$.
+\end{prop}
+\begin{proof}
+We detail the endpoint changes to \cite[Section~5]{BMM}.
+For a core vertex $v$ of colour $j$ the mass missed in the other two
+borders is $b_j-s_j-(d(v)-D)$ by \eqref{pole}. Applying this to
+$b_{i-1}$ gives $B\ge G+s_b$, and then
+$X_b\ge X_g$, $Y_b\ge Y_g$. The same comparisons hold with red
+instead of blue when $r_0$ is present.
+
+For $0\le h\le i-2$ the neighbourhoods of $r_{h+1},b_{h+1},g_h$
+count every noncentre once except $r_{h+1}$, counted twice.
+Replacing $b_{h+1}$ by $b_h$ repeats $g_h$ instead. Hence each of
+$r_{h+1},g_h$ has mass at least $z$. If $i\ge3$ we may assume
+$z>1/18$, so $R,B,G\ge 2z>1/10$. Then $6z\le C\le D+z$ gives
+$z\le1/15$. Apply \eqref{ordered} to red unless $s_b+s_g=1/15$.
+Equality forces $i=3$, $R=B=G=2z$, $s_b=0$ and $s_g=z$.
+But $g_1$ misses $r_1$ of mass at least $z$ and also $b_2$ of
+positive mass, contradicting $G-s_g=z$.
+
+Suppose $i=2$ and $r_0$ present. If $z<1/15$ use \eqref{tiny} or
+complete the larger of red and blue by \eqref{ordered}. Otherwise put
+$Q=r_0+b_1$, using masses, so $s_g\le G-Q$. By reflection take
+$s_r\ge s_b$. Then $2R\ge z+G+Q$ and $2(s_b+s_g)\le z+G-Q$.
+It suffices that
+\begin{equation}\label{index2}
+ z+G+Q\ge1/5,\qquad z+G-Q<2/15 .
+\end{equation}
+On thirteen vertices the permutation
+$(x\, b_1\, y\, r_0)(X_g\,r_1\,Y_g\,b_0)(X_r\,X_b\,Y_b\,Y_r)$
+is an automorphism. Choose $z\le Q$ and reduce again if $z<1/15$.
+Now $1/15\le z\le Q\le G\le1/9$, proving \eqref{index2}.
+
+This permutation identifies the two twelve-vertex graphs. Work with
+$y$ absent. The involution
+$(x\,Y_g)(X_g\,g_0)(Y_r\,b_0)(Y_b\,r_1)$
+allows $x+G\le Y_g+X_g$, with $x,Y_g\ge1/15$ after the previous
+reductions. In the presentation with $r_0$ absent, the borders have
+masses $X_g,x+Y_g,G$ and the centres have total mass $Q$. Hence
+$x+G\le1/6$. Try \eqref{any} on the new blue border. Failure implies
+\[
+ Q>1/18,\qquad X_g+G>x+Y_g+1/18
+\]
+by $2b_t+S\le C$. Thus $x+G-Q<1/9$. If the first inequality in
+\eqref{index2} fails, $G+Q<2/15\le x+Y_g$, whence $Q<1/15$
+and $X_g>Q+1/18>1/9$. Complete the new red border by
+\eqref{ordered}.
+
+On eleven vertices use the pentagon
+$(u_0,\ldots,u_4)=(X_r,Y_b,X_g,g_0,r_1)$, shadows
+$(w_0,\ldots,w_4)=(b_1,x,b_0,Y_r,Y_g)$ and apex $a=X_b$.
+Each $w_j$ sees $u_{j-1},u_{j+1},a$ modulo five.
+By rotation every shadow may be the centre, so assume all $w_j>1/18$.
+Rotate to make $u_2\ge1/10$ if possible, otherwise minimize $w_2$.
+With centre $w_2$ the blue border has mass $w_1+w_3>1/9$ and blue
+poles $a,u_2$. Unless \eqref{any} applies, their combined slack is
+less than $w_2-1/18$. The complement $U_0$ of their two neighbourhoods
+is the union of $a,u_2,u_0,u_4$. By inclusion-exclusion,
+\[
+ 1/2-|U_0|<w_2+1/9-w_1-w_3<w_2 .
+\]
+If $u_2\ge1/10$, present it as the red border. Together with its
+four complementary poles this is $U_0\cup w_2$, of mass
+$2D-u_2-S>1/2$, so $S<1/15$ and \eqref{ordered} applies.
+Otherwise the five pentagon degrees sum to $2(1-a)$, so $a\le1/6$
+and $|U_0|<1/2$. The missing mass is less than $1/9-w_2<1/18$.
+Fill from $w_2$. Only the pairs $u_0u_4$ and $aw_2$ cost anything,
+giving less than $1/100+1/108<\tau$.
+\end{proof}
+
+\section{The common-neighbour test and its exceptions}\label{routes}
+
+Take the maximal extension $U$ of Section~\ref{prep} with
+$\alpha(U)<2/5$ and $d_U\ge D$, and fix a typical countable sample $F$.
+If $F$ is three-colourable, so is $U$ measurably. Indeed align the
+finite sample graphs with $U$ in cut norm and pass to simultaneous
+weak $L^2$ limits of the three colour indicators. Their sum is one and
+their positive supports are independent by compactness of the operator
+of $U$. Assign each point to the first support containing it.
+
+The condition $\cD_4$ of \cite{StrongBT} asks that for each $1\le m\le4$
+and every list of $3m$ vertices, with repetitions allowed, some vertex
+see at least $m+1$ positions. We first dispense with the case where
+$F$ satisfies this condition.
+
+\begin{lemma}\label{largeA}
+If $F$ contains $\G_k$ for unbounded $k$, then $U$ is measurably
+three-colourable.
+\end{lemma}
+\begin{proof}
+Fix one such copy, with $n=3k-1$. Almost every point $v$ sees an
+independent set $P(v)$ of the copy, lying in an interval of $k$
+consecutive positions. Indeed from any member the extreme distances
+to left and right are at most $k-1$, and so is their sum, since
+otherwise the two extremes are adjacent. Choose the first possible
+interval for each trace, including the empty trace. Then
+$g(v)=k-|P(v)|\ge0$ and $\int g\le k-nD=1/3$.
+
+Rotate uniformly a partition of the positions into arcs of sizes
+$k,k,k-1$. Colour $v$ by the arc containing the start of its interval.
+For almost every edge $vw$ the traces are disjoint, so the two
+intervals intersect in at most $g(v)+g(w)$ positions.
+If the cyclic distance between their starts is $d$, the probability
+of a common colour is at most $3(k-d)_+/n$, three times the
+intersection size divided by $n$. The expected monochromatic edge
+mass is at most $3\int g\,d_U/n\le1/n$. Weak limits of the resulting
+colourings now give the assertion.
+\end{proof}
+
+If the indices are bounded then so are the Vega indices, since even
+after deleting $r_0$ the core contains $\G_{i-1}$. The strong
+Brandt--Thomassé theorem \cite[Theorem~1.3 and the proof of
+Theorem~5.9]{StrongBT} applies to a countable maximal triangle-free
+graph satisfying $\cD_4$ with these bounded indices. Indeed the only
+finiteness requirement in the structural proof is the final choice
+of a largest such subgraph, as observed there. Hence $F$ is a blow-up
+of a finite Andrásfai or Vega graph. The row law of $U$ has finite
+support, since sampled distinct rows are distinguished and the number
+of sample twin classes is bounded. All positive classes are sampled
+and give the same quotient as in $F$. Its incidences are constant
+almost everywhere by symmetry and Fubini. The Andrásfai case admits
+three colours. Propositions~\ref{stricttri} and \ref{strictvega}
+therefore give strict inequality.
+
+\begin{lemma}\label{occurrence}
+Failure of $\cD_4$ gives either a six-cycle or a triangle-free
+four-regular graph on twelve positions. Each position represents
+a positive twin class of degree $D$. Almost every point sees
+exactly two or four positions, respectively.
+\end{lemma}
+\begin{proof}
+Let $(v_j)_{j=1}^{3m}$ be a list witnessing failure. Testing against
+the rest of the sample gives $\sum_j U(v_j,\cdot)\le m$ almost
+everywhere. Integrating forces equality
+almost everywhere and $d_U(v_j)=D$ for each $j$. For any one of the
+distinct indices of the list, of multiplicity $r$, its row multiplied
+by $r$ is consequently prescribed in $\Lone$ by the others. Conditioning
+on those others, a prescribed row of zero fibre mass has probability
+zero. This argument works simultaneously for the countably many lists.
+Thus every root belongs to a positive twin class. Between such classes
+edges are constant almost everywhere and each class is independent.
+Testing the covering identity on each of them shows that the graph
+on positions is $m$-regular. Its degree sum $3m^2$ is even, so $m=2$
+or $4$. A component needs at least $2m$ vertices by considering
+the disjoint neighbourhoods of an edge. This gives connectedness
+and proves the assertion.
+\end{proof}
+
+For a fixed occurrence graph, label each point by its \emph{trace},
+the independent set of positions it sees. Adjacency requires disjoint
+traces. Call the graph on the independent $m$-sets with this rule $K$.
+We work in $F$ and use the simultaneous sampling properties of
+Section~\ref{prep}. The trace of a root is its neighbourhood in the
+occurrence graph. A useful exclusion is the following. If trace $P$
+omits position $i$, differs from the trace of $i$, and no trace is
+disjoint from $P\cup N(i)$, then $P$ cannot occur. Otherwise its point
+and the root would contradict maximality. If just one trace is
+disjoint from that union, it must occur as their common neighbour.
+
+We give precise details of the small enumerations so that they can
+be repeated without a graph catalogue. We use the numbering of
+\cite{RegularTables} as specified by the adjacency lists in
+\path{anc/occurrence-tables.json}. Start with twelve zero rows.
+At row $i$ complete the degree to four among later vertices of degree
+below four having no earlier common neighbour with $i$. Within each
+class of equal earlier rows take an initial segment, since their
+permutations fix the previous decisions. Fill symmetrically and recurse.
+This yields $319$ terminal arrays. Testing bijections by extending
+partial isomorphisms gives twelve distinct graphs, with multiplicities
+\[
+ 3,\ 18,\ 9,\ 33,\ 4,\ 33,\ 12,\ 90,\ 45,\ 24,\ 42,\ 6.
+\]
+For nine of them the file gives a three-colouring of $K$. Its check is
+that any two traces of one colour intersect. Entry 11 is the Chvátal
+graph $\Ch$, handled in Section~\ref{chv}. In entry 1 the exclusion
+above removes $24$ out of $33$ traces. The positions
+$(0,1,6,10,8,3)$ form a six-cycle and each surviving trace meets it
+twice. This reduces entry 1 to the case of Section~\ref{hex}.
+
+\begin{lemma}\label{opposed}
+Let a class $Z$ be associated with two pairs of classes $(P_i,Q_i)$,
+$i=1,2$. Suppose a common neighbour of $z\in Z$ and a point of either
+member of a pair can only be in the other member. If the rows on $Z$
+into each union $P_i\cup Q_i$ vary, there are $z,z'\in Z$ and an edge
+in each pair for which $z,z'$ see precisely opposite ends.
+\end{lemma}
+\begin{proof}
+Two nonconstant maps on a set differ simultaneously on some two
+points. Otherwise a pair distinguished by the first has equal second
+values, and every third point has that same value by comparison with
+one of them. Choose $z,z'$ in this way. In each union take a point
+seen by just one. Maximality supplies a common neighbour with the
+other, necessarily in the opposite member of the pair. Triangle-freeness
+forbids the remaining incidence.
+\end{proof}
+
+\smallskip\noindent\emph{Entry 2.}
+Index its $25$ traces lexicographically from zero. The roots have
+labels $(9,0,0,5,6,9,14,15,21,21,22,22)$. Positions 3 and 7
+force a common neighbour of label 20. Consider the eight pairs
+\[
+ (1,11),(2,10),(3,13),(4,12),(7,24),(8,23),(16,19),(17,18).
+\]
+If one such edge occurs, its ends together with a point of label 20
+and nine roots give $\Ch$. The eight embeddings are listed in
+\path{anc/second-patterns.json}. Indeed neither end can see label 20,
+and incidences with roots are prescribed by the traces. Conversely
+each end label of each listed pair forces a neighbour of the partner
+label by the unique common-neighbour test above. If there is no such
+edge, we are left in the order
+\[
+ (0,9,21,22,\ 5,15,\ 6,14,\ 20).
+\]
+If either central pair $(5,15)$ or $(6,14)$ has no edges, the respective
+colour strings $010122021$ and $011002221$ work. Otherwise every
+point of each central pair has a neighbour of label 20, by testing with the root
+of the opposite label. Both row maps of label 20 to these pairs
+vary, since the ends of an edge cannot have a common neighbour.
+The possible common-neighbour labels with 20 are the opposite
+members. Apply Lemma~\ref{opposed}. The four selected ends and the
+two points of label 20, together with roots of the first four labels
+and the roots of labels $5,15$, give $\Ch$ in all four orientations.
+For clarity, these last two roots are adjacent to both selected points
+of label 20, hence are distinct from the varying ends. The four
+adjacency matrices and bijections are in the same file.
+
+\section{An exactly covered hexagon}\label{hex}
+
+Let the positions of the six-cycle be $0,\ldots,5$. Its nine
+independent pairs yield classes
+\[
+ A_i\ \text{of trace }\{i-1,i+1\}\quad(i\bmod 6),\qquad
+ B_i\ \text{of trace }\{i,i+3\}\quad(i\bmod3).
+\]
+The only possible edges join consecutive or opposite $A$ classes,
+$B_i$ to $A_i,A_{i+3}$, or two distinct $B$ classes.
+Consecutive $A$ classes are completely joined, since no trace allows
+a common neighbour. Each $A_i$ contains the positive twin class of
+root $i$, seeing all $B_i$ and none of $A_{i+3}$. Opposite roots
+force a common neighbour of type $B_i$, so all these classes are
+positive. Denote $|B_i|=b_i$, $b=\sum b_i$. The six root degrees give
+\begin{equation}\label{hexmass}
+ |A_i|=|A_{i+3}|=a_i=b_i+1/6-b/2 .
+\end{equation}
+Indeed, subtracting opposite equations first makes the three signed
+differences zero, and $a_j+a_k=D-b_i$ for distinct $i,j,k$.
+
+Call $i$ active if $A_i A_{i+3}$ has positive edge mass.
+If none is active, give $A_i$ colour $i$ modulo three and $B_i$
+colour $i+1$. For an active $i$ every point of the pair in the
+sample has a neighbour in $B_i$ by testing with the opposite root. Hence the rows
+of $B_i$ into this pair vary. If they also vary into $B_j\cup B_k$,
+Lemma~\ref{opposed} applies by inspection of the nine traces. Its
+two edges, the two distinguishing points and the six roots give
+$\Ch$. Indeed the six endpoints outside the roots have only their
+two selected edges and the four distinguishing incidences, and the
+root incidences are prescribed. The four choices are checked in
+\path{anc/check.py}. Henceforth suppose that for each active $i$ the
+rows of $B_i$ on the other $B$ classes coincide almost everywhere.
+
+For active $i$, the two ends of an opposite edge have disjoint
+neighbourhoods contained in the union of the $A$ classes and $B_i$,
+missing at least the two root twin classes of that pair. Consequently
+\begin{equation}\label{outerbound}
+ b-b_i<D .
+\end{equation}
+Also $B_i$ has positive edge mass to each other $B_j$.
+Otherwise degrees on $B_i,B_j$ are at most $2a_i+b_k,2a_j+b_k$,
+forcing $b_i=b_j$ by \eqref{hexmass}. Both bounds are then attained,
+so $B_i$ sees its full pair, contrary to activity.
+For an inactive index its $B$ class sees the full pair by maximality,
+since the only possible common neighbour would use an opposite edge.
+
+\begin{lemma}\label{loss}
+For an active index write $(X,Y,Z)=(A_i,A_{i+3},B_i)$ with
+masses $(a,a,r)$. Let $e$ be the mass missed by $Z$ in the other two
+$B$ classes. Then $2e\le r$. When $e>0$, the normalized triple has
+a half of cost at most $\tau$. If $2e=r>0$, the points incident with
+the $XY$ edges form a complete bipartite graph with sides of mass
+$r/2$. They see complementary fixed halves of $Z$ and all remaining
+points of $X\cup Y$ see the whole of $Z$.
+\end{lemma}
+\begin{proof}
+The degrees within the triple are bounded below on its three parts by
+$r,r,2a-r+e$, respectively, by \eqref{hexmass}. For almost every
+edge $xy$ the two sets $S_x=N_Z(x),S_y=N_Z(y)$ have positive mass
+by maximality against the opposite root classes. They are disjoint.
+Almost every point of $S_x$ misses $N_Y(x)$, hence $|N_Y(x)|\le r-e$.
+Thus $|S_x|\ge e$ and similarly $|S_y|\ge e$.
+
+In the equality case both sets have mass $r/2$. Almost every point of
+$S_x$ misses exactly $N_Y(x)$, of mass $r/2$, and sees almost all
+of $X$. The analogous statement holds for $S_y$. For one typical edge
+these two sets partition $Z$ and neither half sees the whole opposite
+part. Thus the halves are determined by $X,Y$ alone and are the same
+for almost all edges. Fubini gives these rows for almost all endpoints
+of positive opposite degree. Between the two sets of such endpoints
+a nonedge could have no common neighbour, so almost every pair is
+adjacent by Lemma~\ref{sat}. The two degrees within this biclique
+are $r/2$, proving the mass assertion. The other points see all of
+$Z$ by the degree bound.
+
+When $e>0$ orient the triple $X\to Y\to Z\to X$.
+On a part of mass $m$ put $\phi=$ outdegree within the triple plus $m$.
+By the disjointness argument of \eqref{orient}, along each outgoing
+edge the drop is at least the internal degree minus $2a+r-2m$.
+It is nonnegative, and at least $e$ on $Z$. Every finite sample is
+therefore acyclic almost surely. Apply the ordering argument of
+Section~\ref{vega}.
+\end{proof}
+
+All three indices cannot be active, since the identical rows and the
+positive incidences would make all three $B$ pairs complete.
+Suppose 0 and 1 are active. Put $(r,u,v)=(b_0,b_1,b_2)$.
+The pair $B_0B_1$ is complete. Almost every point of $B_2$ sees
+exactly one of those two classes in full, by triangle-freeness and
+maximality. Let the two positive masses be $p,q$, respectively.
+Their degrees $2a_2+r=D+v-u$ and $2a_2+u=D+v-r$ give $v\ge r,u$.
+Lemma~\ref{loss} in the two active triples gives
+\[
+ v=p+q\le(r+u)/2\le v .
+\]
+Thus $r=u=v$ and $p=q=v/2$. In each active triple retain in order
+the half of $Z$ seeing all of $X$, the two biclique sides in $X,Y$,
+and the half of $Z$ seeing all of $Y$. Append $A_2,A_5$ and the two
+parts of $B_2$ in order $p,q$. These twelve classes induce $\Ch$.
+Their images in the numbering of Section~\ref{routes} are
+$(7,1,5,11,4,0,2,8,3,6,10,9)$.
+
+There is also a shorter way to obtain just the copy of $\Ch$.
+For each active pair select one opposite edge. Choose a neighbour
+in the corresponding $B_i$ for each of its ends. These neighbours
+are necessarily distinct and each misses the other end. In $B_2$
+take one neighbour of each of the two active $B$ classes, and in
+$A_2,A_5$ take the roots. Uniformity of the two active hub rows
+determines every remaining incidence and gives the same twelve
+labels. Thus the witness does not require the numerical equality
+case of Lemma~\ref{loss}.
+
+Suppose finally that only 0 is active. Split $B_1,B_2$ into the
+neighbours $B_1^+,B_2^+$ of $B_0$ and the remaining parts of masses
+$x,y$. Among $B_1,B_2$ all edges except $B_1^+B_2^+$ are present,
+since only $B_0$ can supply a common neighbour. The six classes
+\[
+ A_1,\ A_2,\ B_2^+,\ A_5,\ A_4,\ B_1^+
+\]
+form a cycle whose opposite pairs see respectively just
+$A_0,A_3,B_0$ of the core triple. The remaining two classes are
+adjacent and see opposite alternating triples of this cycle.
+If $z=x+y=0$, colour the core by parts and each pole pair by
+the next colour. Otherwise Lemma~\ref{loss} gives $z=e\le r/2$
+and a sparse normalized core half. All three pairs in the core
+have positive edge mass. For $r\le7/75$ we have $z\le7/150<1/18$,
+so Lemma~\ref{border} applies.
+
+For larger $r$, put $d=|u-v|$. A nonempty class of mass $x$ has
+degree $D+u-r$, and similarly $D+v-r$ for $y$. Thus $\max(u,v)\ge r$.
+Now $u+v<D$ by \eqref{outerbound}, so $r<D$, $b<2D$ and $d\ge2r-D$.
+Start with $B_0$ and the two pairs of masses $2a_1,2a_2$.
+If $r\ge D/2$ take all three and add $r-D/2$ from $A_0$, possible
+since $b<2D$. The cost is at most
+\[
+  2a_1a_2+D(r-D/2)=(r^2-d^2)/2\le D^2/6<\tau .
+\]
+If $r<D/2$, take $B_0$ and the heavier pair, trimming at zero cost
+if already sufficient. Otherwise fill from the other pair.
+The matching between the two pairs costs
+\[
+  (D-r+d)(D/2-d)/2\le(1-3r)/36<\tau ,
+\]
+where the product decreases with $d\ge0$. This exhausts the hexagon
+case except for the copies of $\Ch$.
+
+\section{The Chvátal calculation}\label{chv}
+
+\begin{prop}\label{chbound}
+If $d_U\ge D$ and the binary triangle-free kernel $U$ contains the
+edges of $\Ch$ with positive sampling probability, then
+$\beta(U)\le23/1152<\tau$.
+\end{prop}
+\begin{proof}
+The independence number of $\Ch$ is four. Thus every point sees at
+most four of twelve typical positions forming such a copy, almost
+everywhere. Integrating gives saturation and positive twin classes
+exactly as in Lemma~\ref{occurrence}. In particular the twelve
+neighbourhood traces are present. No additional edge of the copy
+is possible, since each root already sees four positions.
+
+There are twenty independent four-sets, numbered lexicographically
+from zero. The twelve neighbourhood traces will be called canonical.
+Form the disjointness graph as before. Let $S$ consist of the positive
+traces, $A$ be the adjacency matrix restricted to $S$ and $w$ their
+masses. Then
+\begin{equation}\label{poly}
+ w>0,\quad \sum w_i=1,\quad Aw\ge D\ind .
+\end{equation}
+In fact the complete disjointness graph only adds edges. For any
+feasible vector of half masses $f$, using a constant fraction on each
+class costs at most $f^\top Af/2$. This step needs no assumption that
+the completed graph is triangle-free.
+
+Here are the details of the exact calculation. Encode $S$ by the
+eight bits for the noncanonical traces, least significant bit first
+in increasing order. For $233$ of the $256$ choices the tables supply
+a probability vector $z$ with $Az\le D\ind$ and some strict coordinate.
+This contradicts $D\le z^\top Aw=w^\top Az<D$. The other $23$
+choices map by verified permutations to the following representatives.
+\[
+ \begin{array}{c|rrrrrrr}
+ \text{mask}&0&5&9&13&27&45&54\\
+ \text{vertices of the closed polytope}&4&3&4&4&2&4&2
+ \end{array}
+\]
+The closed polytope means \eqref{poly} with zero coordinates allowed.
+Each trace is disjoint from exactly four canonical traces. Summing
+the twelve corresponding inequalities forces equality on all of them.
+Except for masks 9 and 13, a positive probability vector $z$ with
+$Az=D\ind$ forces every inequality of $Aw\ge D\ind$ to be tight.
+After elimination at most four free coordinates remain. In dimension
+$d$ intersect every choice of $d$ independent bounding hyperplanes
+and keep the feasible points. This includes every vertex and gives
+the counts in the table.
+
+We detail the half selections, with coordinates in increasing trace
+order unless indicated otherwise. For mask 0 reorder by original root.
+Put $l=1/6$. The masses and a half are
+\[
+\begin{aligned}
+ w&=(s,l-s,s,l-t,t,l-s,t,l-t,l-t,l-s,s,t),\\
+ f&=(0,l-s,t,l-t,t,0,0,0,l-t,0,s,0).
+\end{aligned}
+\]
+The square $0\le s,t\le l$ folds to $0\le t\le s\le l/2$ by the
+two reflections and interchange of the coordinates, all induced by
+automorphisms. Here $f$ is feasible and costs
+$(s+t)(l-t)\le(l/2+t)(l-t)\le1/64$.
+For masks 27 and 54 take the full entries on
+$\{0,1,2,4,5,10,12,14\}$ and $\{0,1,2,3,4,11,13,15\}$ respectively.
+The two costs on the indicated segments are $1/64-(w_2-1/24)^2$,
+as verified at the ends and the midpoint.
+
+For mask 45 write a set of indices for the vector equal to $1/6$
+there and zero elsewhere. In barycentric coordinates $q_i$ relative
+to the four rows of the first column, use the same coefficients on
+either of the two remaining columns.
+\[
+\begin{array}{c|c|c}
+ w& f^{(1)}& f^{(2)}\\\hline
+ 0,5,7,9,13,15&0,1,5&0,13,15\\
+ 2,4,7,9,13,15&1,2,4&2,13,15\\
+ 1,3,6,11,12,14&3,12,14&1,3,11\\
+ 1,3,8,10,12,14&3,12,14&1,3,8
+\end{array}
+\]
+By symmetry take $p=q_0+q_1\le1/2$, $q_1\le q_0$ and $q_3\le q_2$.
+The first profile needs $p\le1-p$ at coordinate 1. All other
+capacity checks are immediate at the rows. The costs multiplied by
+$36$ are $1-p$ and $q_1p+2p(1-p)+q_3(1-p)$. Use the first if
+$p\ge7/24$ and otherwise the second, bounded by $1/2+p-p^2$.
+The resulting cost is at most $17/864$. Mask 5 embeds into this
+polytope by extending with zeros, as checked on its three vertices.
+
+For masks 9 and 13 use \path{anc/half-tetrahedra.json}. Bisecting an
+edge of a tetrahedron gives two children by replacing either endpoint
+by the midpoint. The children cover the parent including their common
+face, by comparing the two barycentric coordinates. There are $41$
+and $73$ terminal tetrahedra respectively. At each terminal tetrahedron
+with corners $w^0,\ldots,w^3$ the file supplies halves $f^i\le w^i$.
+The ten tests
+\begin{equation}\label{polar}
+ (f^i)^\top A f^j/2\le23/1152\qquad (0\le i\le j\le3)
+\end{equation}
+hold at each leaf. Interpolating the profiles preserves both quota
+and capacities. Their cost is an average of \eqref{polar}, with
+ordered weights $q_iq_j$ for barycentric coordinates $q$. This
+proves the proposition.
+\end{proof}
+
+\section{Equality, stability and verification}\label{proofstatus}
+
+\begin{proof}[Proof of Theorem~\ref{degree}]
+Section~\ref{prep} settles $\alpha\ge2/5$, including equality.
+Otherwise pass to the maximal extension. If the countable sample
+satisfies $\cD_4$, Section~\ref{routes} gives strict inequality.
+If it fails, Lemma~\ref{occurrence} and the reduction in that section
+give a three-colouring, an exactly covered hexagon, or the Chvátal
+graph with positive sampling probability. Section~\ref{hex} reduces
+the hexagon to the other two cases or gives a strict bound directly.
+Propositions~\ref{stricttri} and \ref{chbound} finish the proof,
+since deleting edges and lowering kernel values cannot increase the
+minimum.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{window}]
+Write $P$ for the balanced pentagon graphon. We first claim there
+is a cut neighbourhood of $P$ throughout which the desired bound
+holds for triangle-free kernels. Use the local statement in
+\cite[Theorems~4.8 and 5.5, proof of Theorem~1.2]{NY}. It gives
+$\epsilon>0$ such that a triangle-free graph on $n$ vertices with
+five parts of sizes within $\epsilon n$ of $n/5$, differing from the
+corresponding complete pentagon by at most $\epsilon n^2$ edge
+edits, has a sparse half.
+
+After alignment, cut distance less than $\epsilon/50$ gives
+$\int |W-P|<\epsilon/2$, since $W-P$ has constant sign on each
+of the $25$ rectangles. In an independent sample, retain the
+pentagon label of each point. The part proportions tend to $1/5$
+and the number of differing unordered pairs divided by $n^2$
+tends to $\tfrac12\int |W-P|$. For instance the variance tends to
+zero by independence of disjoint pairs, which suffices along a
+subsequence. Thus the finite theorem applies. By cut convergence,
+\eqref{lipschitz} and the vanishing rounding error, $\beta(W)\le\tau$.
+
+Outside this neighbourhood the compact set of triangle-free graphons
+with $\beta\ge\tau$, up to cut distance zero, has strictly positive
+minimum deficit by Theorem~\ref{degree} and \eqref{lipschitz}, unless
+it is empty. Half this minimum is an admissible $\eta$. In the empty
+case any positive $\eta$ works.
+\end{proof}
+
+The same compactness argument gives a stability formulation. If
+$\de(W_n)\to0$ and $\liminf\beta(W_n)\ge\tau$, then the cut distances
+to $P$ tend to zero. The rectangle argument also gives convergence
+in $\Lone$ after alignment. This does not classify equality at a
+fixed nonzero deficit.
+
+\smallskip\noindent\emph{Verification and scope.}
+The standalone verifier \path{anc/check.py} uses integer and rational
+arithmetic. It reconstructs the twelve graphs, checks the trace
+colourings, exceptional embeddings and small Vega symmetries, and
+recomputes the closed polytopes and all $1\,140$ tests in \eqref{polar}.
+The argument that these finite checks suffice is given above.
+
+In Lean~4.21.0 the discrete circular count in Section~\ref{vega}
+gives \texttt{Arc.ordinary}. With the transfer to real weights it
+discharges the Andrásfai input in \texttt{weighted\_vega}, the
+formal proof of Proposition~\ref{strictvega}. The declaration
+\texttt{structural\_split} starts from an exactly covered list in a
+maximal triangle-free graph and includes a proof of completeness
+of the twelve-vertex catalogue by kernel reduction. The last case
+of Section~\ref{hex}, a single active opposite pair with
+$0<e\le7/150$, is settled for finite graphs by \texttt{small\_hexagon}.
+Consequently \texttt{finite\_reduction} shows that a maximal
+triangle-free graph with positive weights, degree floor $D$ and
+$\beta\ge\tau$ either satisfies $\cD_4$ or admits three colours.
+
+In the finite case we isolate the classification
+\cite[Theorem~1.2]{StrongBT} as the explicit premise
+\texttt{Finite.StrongBT}. It refers only to the unweighted graph.
+Under this premise, \texttt{Finite.strict\_degree} proves
+$\beta\le\tau$ for real probability weights when $d_v>D$ on the
+support. Indeed any list of $3m$ vertices has mean number of contacts
+greater than $m$ against the vertex law, so $\cD_4$ holds after
+maximal extension. At $d_v\ge D$, \texttt{Finite.to\_three} reduces
+a violation to a maximal three-colourable graph on the positive
+support. In Section~\ref{tri}, the quartic and the scalar estimates for
+large blocks are verified. The finite prefix argument is
+\texttt{Sweep.consecutive}, from the stated array hypotheses.
+Passing from the cyclic components to these data remains a written
+argument.
+
+For kernels, \texttt{chvatal\_positive} proves the bound of
+Proposition~\ref{chbound} from the degree floor and positive probability
+of sampling the required edges. The large-independence equality argument
+uses finite cut approximation. Under this premise, cut compactness and
+the local pentagon theorem for even finite graphs,
+\texttt{reduced\_obstruction} shows that failure of
+Theorem~\ref{window} would give a kernel at the degree threshold
+with $\alpha<2/5$, $\beta\ge\tau$ and zero probability of such a copy.
+The cited declarations use standard Lean foundations, with the
+external mathematical premises indicated above. No compiled
+evaluation occurs in their axiom lists. For graphons the maximal
+extension, the passage through a countable sample, the circular
+limit and the identification of the small-loss core remain written
+proofs. Neither main theorem has been formalized in full.
+A numerical lower bound for the admissible deficit would require
+effective control away from the pentagon as well as a local radius.
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

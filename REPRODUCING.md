@@ -1,83 +1,110 @@
-> Publication update: the GitHub repository is now **public**. Earlier snapshot statements about a private repository describe the historical access state. Zenodo files remain restricted. [Lean sign-checking kit](lean_bound_477_20000/README.md) · [credits](ACKNOWLEDGMENTS.md).
+# Reproducing edition 2.0.0
 
-# Reproducing the current update (v1.1.0)
+All commands below start at the top level of the versioned source tree. They use **CPython 3.12** with assertions enabled and only the standard library. The reference build used x86-64 Linux, Lean 4.21.0, Mathlib v4.21.0 and TeX Live 2026. Fetch the files first. The proof build and the numerical checks themselves work offline. Read the [trust and scope guide](VERIFICATION.md) before interpreting a successful run.
 
-Run `python3 current_release/tools/verify_current_bound.py --report current-check.json` with OMP/OPENBLAS/MKL threads set to 1. This authenticates the frozen 477/20000 instance and checks exact table signs and the exhaustive closed cover. See [the update guide](current_release/README.md) for the distinction between archived physical-family replay, new table checks and incomplete full Lean semantics. The new package SHA-256 is e991541ad0c5a9fb0d8cf1c243d8b8ef4cfd1237117e8968ba4de908c749d3cf. It contains no dependency cache and no solver is needed by its release checker.
+The [asset list](DISTRIBUTION.md) distinguishes a source archive, three numerical supplements, the reusable runtime and the printable papers. A digest check, a rational replay, a Lean build and a dependency audit answer different questions.
 
-For a fresh build of all 33 sign modules and their conjunction, follow the [Lean 4.21.0 sign-checking instructions](lean_bound_477_20000/README.md). The initial local attempt timed out; the later sign-only build completed successfully, as shown in the [fresh compilation receipts](lean_bound_477_20000/verification/fresh-compilation.json). This verifies the 13,530 certificate signs, not the full graph-to-row formalization or a fresh reconstruction of every physical coefficient.
+## 1. Obtain the source tree
 
-The instructions below refer specifically to the earlier fully formalized v1.0.0 suite. Checking that suite does not complete the new 477/20000 physical bridge.
+Use a fresh directory. On Linux, with Git and curl installed, one option is
 
-# Reproducing the scientific release
-
-The repository preserves the relative paths of the final scientific capsule. Original mathematical sources, certificates, paper files and compilation receipts are byte-identical. Publication documentation and the selective distribution verifier are new; they do not replace the original mathematical verifiers.
-
-## 1. Obtain and check the sources
-
-The repository is public. On Linux, macOS or Windows with Git and Python 3.11 or newer:
-
-```sh
-git clone https://github.com/Jotanune/erdos-128-formalization.git
-cd erdos-128-formalization
-git checkout v1.0.0
-python3 tools/verify_publication.py
-```
-
-The last command checks the distributed source hashes against both the publication manifest and the unchanged scientific inventory. It checks all 2,537 research source/receipt pairs, the recorded compilation and axiom evidence, eight PDFs, four submission archives and the finite control annex. It **does not** re-elaborate Lean proofs or replace that step with a hash check.
-
-## 2. Obtain the single pinned reproduction support archive
-
-The support contains comparison `.olean` objects, pinned Lean/Mathlib dependency layers, the exact typesetting environment and independent reconstruction metadata. No temporary research workspaces are included. These files are excluded from Git history.
-
-```sh
-gh release download v1.0.0 --repo Jotanune/erdos-128-formalization --pattern erdos128-reproduction-support.tar.gz
-python3 tools/install_support.py erdos128-reproduction-support.tar.gz
-python3 tools/verify_publication.py --with-support
-```
-
-The installer authenticates the archive before extraction, restricts every path to the recorded support inventory, rejects links and refuses to overwrite different bytes. It restores the original executable modes. The full scientific capsule is not required for the three mathematical/documentary reconstruction actions below. Its private historical catalogue is intentionally not in this GitHub distribution.
-
-## 3. Fresh Lean reconstruction
-
-Use **Linux x86_64**, including WSL2. Requirements: Python 3.11+, `squashfs-tools`, and Ubuntu GCC **13.3.0-6ubuntu2~24.04.1** for bit-identical native relinking. With another GCC, `--archived-native` explicitly selects the pinned native libraries and changes that part of the trust/reproduction path. The default unprivileged mode needs no mount permission. Allow several GB of disk space for unpacked dependencies and fresh proof objects.
-
-```sh
+~~~sh
+set -eu
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
-python3 tools/portable_lean_replay.py lean --work replay-work-independent
-```
+git clone --branch v2.0.0 --depth 1 https://github.com/Jotanune/erdos-128-formalization.git halves
+cd halves
+python3 -I -S -B v2/tools/verify.py
+~~~
 
-This is the original reconstruction program. It topologically elaborates all research sources, with `-j 1` and a 60-second timeout per module, using pinned dependency caches and newly rebuilt research imports. The released research `.olean` files are **comparison targets only**. Native finite-check owners are re-emitted and relinked from their Lean sources. It compares rebuilt objects and literal axiom output with the original receipts and writes resumable per-module journals. Successful previous jobs are reused only after their source/runtime/import closure is rechecked. To begin with one theorem module and all its imports:
+Alternatively, extract `erdos128-v2-sources.tar.gz` into an empty directory and change to that directory. It contains the files needed for this edition, including the licence texts and the runtime installer. The Git tag also preserves the older research collections. Use the same version throughout and preserve line endings.
 
-```sh
-python3 tools/portable_lean_replay.py lean Main_ForestArchiveEntire --work replay-work-first
-```
+The first check verifies the recorded source hashes, dependency keys, formal reports, article files, submission packages and the one-third finite tables. It does not compile Lean.
 
-If the example name changes in a future release, obtain the exact theorem-module names from `SCIENTIFIC_MANIFEST.json` under `modules`; all module names in v1.0.0 are fixed. To request a genuinely cold full run, choose a new `replay-work-*` directory. Do not copy reference objects into its import directory.
+## 2. Restore the numerical inputs
 
-Lean is **4.21.0**, compiler commit **6741444a63ee**. Mathlib is **308445d7985027f538e281e18df29ca16ede2ba3**; all subsidiary revisions are in `runtime/lake-manifest.json` and the scientific inventory. No newer compiler or Mathlib objects are substituted. Dependency sources can be independently obtained from their official repositories at those commits; a normal Lake cache download must use exactly that revision. The supplied support avoids downloads and Mathlib recompilation, and contains only one copy of each pinned layer.
+The three files may be obtained from [Zenodo](https://doi.org/10.5281/zenodo.25121164) or the [GitHub release](https://github.com/Jotanune/erdos-128-formalization/releases/tag/v2.0.0). The following commands fetch only the files needed to extend a checkout. For an independent check compare `SHA256SUMS` with the second distribution channel.
 
-## 4. Exact regional replay
+~~~sh
+mkdir -p ../assets
+base=https://github.com/Jotanune/erdos-128-formalization/releases/download
+for item in SHA256SUMS erdos128-v2-data.tar.gz erdos128-v2-records.tar.gz erdos128-v2-exact.zip
+do
+  curl -fL --retry 4 "$base/v2.0.0/$item" -o "../assets/$item"
+done
+(cd ../assets && sha256sum --check --ignore-missing SHA256SUMS)
+python3 -I -S -B v2/tools/verify.py --install ../assets --full --crosswalk
+~~~
 
-```sh
-python3 tools/portable_lean_replay.py regional --work replay-work-regional
-```
+The installer checks the length and digest of each archive, accepts only the listed regular members and refuses to replace different local contents. For later runs use `--full --crosswalk` without `--install`. The full check reads both recorded dependency graphs, walks from every principal theorem and compares their reachable axioms, compiled calls and literal reports. The graphs are extracted anew from proof objects in step 5.
 
-This re-executes the five original rational auditors from their original relative source layout, checks all 118 pinned inputs and compares the recorded mathematical output (excluding elapsed time). It does not launch a solver or initiate a search. The 17 coloured duals, exact feature/Gram data, original box inclusions and their generated Lean instances are retained under `primary/repo/`, `audit/build/` and `proofs/suite/`.
+The crosswalk decodes the Lean input words and compares the six exact ledgers entry by entry with the extracted physical terms. The expected report has **13,626,760** cell contributions, **5,740** summed coordinates and a positive minimum margin. [Reference output](v2/crosswalk.json)
 
-## 5. Rebuild all eight papers and four arXiv submissions
+## 3. Reproduce the rational argument
 
-```sh
-python3 tools/portable_lean_replay.py papers --work replay-work-typesetting
-```
+~~~sh
+python3 -I -S -B v2/tools/rational.py --out ../arithmetic
+~~~
 
-This uses the pinned TeX distribution from support. It runs PDFLaTeX, BibTeX and the necessary further PDFLaTeX passes from fresh directories, checks bibliographies, references, numbering and overfull boxes, and compares all eight PDF bytes. Each English `arxiv_*_en_source.tar.gz` is separately extracted and compiled from its `.bbl`, without a `.bib` or local supplementary files.
+The output directory must be new. The command authenticates and unpacks the inner certificate archive, runs all 31 readers and three additional checks, and verifies that the input hashes have not changed. Expect `PASS exact certificate replay for beta < 23/1000` in `../arithmetic/replay.txt`. A Python check of the integer arrays cannot by itself justify a physical inequality. The [written proof](v2/documents/bound/en/bound_en.pdf) and the [formal derivation](v2/formal/src/Bound23/Final.lean) provide that justification.
 
-The archived producer PDF-text checks use Python 3.12.14 and pypdf 6.10.0; a different PDF extractor can change historical text hashes without changing the PDF.
+For the inverse arithmetic audit, follow [the additional instructions](v2/review/public/supplement/README.md) with the absolute path to `../arithmetic/inputs` as `ROOT`. They include a fresh export from the original readers, deletion checks, recovery of nine-position terms and deliberately invalid inputs. Use independent fresh output directories for those commands.
 
-For ordinary reading or typesetting, a local TeX installation can instead compile each released `.tex` with its adjacent `.bbl` and figures. Byte-identical PDF reproduction requires the supplied pinned environment.
+## 4. Install the pinned environment
 
-## Original strict gate and historical catalogue
+The [unchanged support file](https://github.com/Jotanune/erdos-128-formalization/releases/download/v1.0.0/erdos128-reproduction-support.tar.gz) is shared with version 1.0.0. Download it once. It is not necessary to rebuild Mathlib. The installer checks the archive against the old publication manifest and restores the original file modes.
 
-The original producer command was `python verify_suite.py --check-report --require-complete`. Its exact verifier, formal manifest, strict receipt and log are retained under `audit/`, bound by `SCIENTIFIC_MANIFEST.json`. That producer command also interrogates a private historical document catalogue and local research-checkout locations; it is **not the standalone GitHub entry point**. `tools/portable_lean_replay.py check` likewise checks the entire original capsule, including those private historical files, and is reserved for that complete capsule.
+~~~sh
+base=https://github.com/Jotanune/erdos-128-formalization/releases/download
+curl -fL --retry 4 "$base/v1.0.0/erdos128-reproduction-support.tar.gz" \
+  -o ../assets/erdos128-reproduction-support.tar.gz
+python3 -I -S -B tools/install_support.py ../assets/erdos128-reproduction-support.tar.gz
+~~~
 
-The standalone GitHub entry points above explicitly check the selected distribution, reconstruct the full formal library, replay regional certificates and rebuild papers. They do not pretend that omitted private catalogue documents were redistributed. The complete original archive retains its original strict acceptance evidence. The publication verification report distinguishes those archived results from commands rerun for this GitHub delivery.
+The reference Lean runtime uses read-only SquashFS images and a read-only overlay. The extra objects for this edition and the exact revisions are [identified here](v2/formal/support/extensions.json). The script creates a private mount namespace. Use a disposable Linux VM with `unshare`, loop devices, SquashFS and OverlayFS available and with permission to mount in that namespace. The reference layout uses paths without spaces or colons. Review the software before running it. No network connection or package manager is required after installation.
+
+An alternative is to supply `LEAN_EXE`, `LEAN_SYSROOT` and `MATHLIB_PATH` yourself and append `--local-libraries` to **each** build and audit command. The first is the absolute Lean binary, the second is its prefix, and the third is a colon-separated Lean search path for the same compiled upstream libraries, with no project objects. Set `LD_LIBRARY_PATH` if needed. This mode skips validation of the local distribution. Use Lean release commit `6741444a63ee` and Mathlib commit `308445d7985027f538e281e18df29ca16ede2ba3`, including the [pinned packages](runtime/lake-manifest.json). Different builds may give different object bytes. A mismatch fails the reference comparison.
+
+## 5. Rebuild and audit both Lean projects
+
+Choose an empty output directory outside the sources. The drivers use one Lean thread and a 59-second limit per compilation. Work is divided into batches. **Status 75** is a checkpoint. Only that status should be retried automatically. A timeout, error or disagreement needs investigation. The following shell routine preserves a failure and resumes completed batches.
+
+~~~sh
+run_proofs() {
+  while :; do
+    if python3 -I -S -B v2/tools/rebuild.py --out ../lean-output "$@"; then
+      break
+    else
+      status=$?
+      if [ "$status" -ne 75 ]; then return "$status"; fi
+    fi
+  done
+}
+run_proofs
+run_proofs --audit
+run_proofs --third
+run_proofs --hex
+run_proofs --third --audit
+~~~
+
+The first project contains the weighted universal theorem and formal results from seven companion papers. The paper on the one-third threshold has a separate graph. First build the 601 modules including the earlier graphon results, then the 35 modules in `hex_extension` with `--hex`. The last command audits the two sets together. Both projects write into the chosen output tree. No project `.olean` is supplied. Allow several hours for a complete serial run. The ordinary commands compare every object with the reference digest. The audit commands load these objects, traverse types and proof terms and compare names, literal axiom output and the expanded graph digest. The graphon proof boundary is detailed in [the base report](v2/third/verification/SCOPE.md) and [the supplement](v2/hex_extension/verification/SCOPE.md).
+
+## 6. Rebuild the papers
+
+~~~sh
+export TEX_BIN="$PWD/runtime/tex/bin/x86_64-linux"
+python3 -I -S -B v2/tools/papers.py --out ../retypeset v2/documents/*
+for book in bound fixed_mass third petersen_profile cut_height three_colours paths density eight
+do
+  for lang in en es
+  do
+    cmp "v2/documents/$book/$lang/${book}_${lang}.pdf" \
+        "../retypeset/$book/$lang/${book}_${lang}.pdf"
+  done
+done
+~~~
+
+The script runs pdfLaTeX, BibTeX and two more pdfLaTeX passes. It separately extracts the source archive, typesets it without a bibliography database and compares the PDF, auxiliary labels and bibliography. It checks bilingual numbering, citations, margins and author names. The clock used for reproducible typesetting is fixed, and is not evidence of publication time.
+
+## Previous versions
+
+Use a separate checkout at [v1.1.1](https://github.com/Jotanune/erdos-128-formalization/tree/v1.1.1) or [v1.0.0](https://github.com/Jotanune/erdos-128-formalization/tree/v1.0.0) and follow that version's instructions. The old manifests retain their original scope. The new distribution is indexed by [`v2/MANIFEST.json`](v2/MANIFEST.json).

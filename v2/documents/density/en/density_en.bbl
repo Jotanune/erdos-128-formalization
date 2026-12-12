@@ -1,0 +1,49 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+% \MRhref is called by the amsart/book/proc definition of \MR.
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{10}
+
+\bibitem{Amin}
+{AminAhantab}, \emph{Checked partial results for {Erd\H{o}s} 128}, Public proof notes and Lean sources, Open Math Agents fork, 2026, \href{https://github.com/AminAhantab/open-math-agents/tree/14eeb3d9cbaceb15c89fe8cf99b06b4c628d368b/research/erdos128}{Revision \texttt{14eeb3d}}.
+
+\bibitem{BCL}
+J{\'o}zsef Balogh, Felix~Christian Clemen, and Bernard Lidick{\'y}, \emph{10 problems for partitions of triangle-free graphs}, European Journal of Combinatorics \textbf{121} (2024), 103841, \url{https://doi.org/10.1016/j.ejc.2023.103841}, \href{https://arxiv.org/abs/2203.15764v1}{arXiv:2203.15764v1}.
+
+\bibitem{Con}
+{connoranderson}, \emph{A two-piece potential for sparse halves at low density}, Open Math Agents, pull request 36667, 28 November, 2026, \href{https://github.com/lefttosolve2/open-math-agents/pull/36667}{Public contribution on GitHub}.
+
+\bibitem{Seven}
+{faddat}, \emph{Seven-position certificates for the low-density case}, Comments labelled \textup{OAI Astra}, Open Math Agents, pull request 244605, 10 December, 2026, \href{https://github.com/lefttosolve2/open-math-agents/pull/244605\#issuecomment-7577567259}{Comment 7577567259}, \href{https://github.com/lefttosolve2/open-math-agents/pull/244605\#issuecomment-7578945638}{comment 7578945638}, \href{https://gist.github.com/faddat/8256c3dcacd1210084ac951da0371392/99877601c9c1b56176f9f31790bf4040c3323eed}{certificates}.
+
+\bibitem{Six}
+\bysame, \emph{A sparse-half bound for six-colourable graphs}, Comment labelled \textup{OAI Astra}, Open Math Agents, pull request 244605, 10 December, 2026, \href{https://github.com/lefttosolve2/open-math-agents/pull/244605\#issuecomment-7580041530}{Comment 7580041530}.
+
+\bibitem{ISK}
+{iskamag}, \emph{Low-minimum-degree reduction for the sparse-half problem}, Open Math Agents, pull request 10355, 27 November, 2026, \href{https://github.com/lefttosolve2/open-math-agents/pull/10355}{Public contribution on GitHub}.
+
+\bibitem{KS}
+Peter Keevash and Benny Sudakov, \emph{Sparse halves in triangle-free graphs}, Journal of Combinatorial Theory, Series B \textbf{96} (2006), no.~4, 614--620, \url{https://doi.org/10.1016/j.jctb.2005.11.003}.
+
+\bibitem{Kri}
+Michael Krivelevich, \emph{On the edge distribution in triangle-free graphs}, Journal of Combinatorial Theory, Series B \textbf{63} (1995), 245--260, \url{https://www.math.tau.ac.il/~krivelev/3.pdf}.
+
+\bibitem{NY}
+Sergey Norin and Liana Yepremyan, \emph{Sparse halves in dense triangle-free graphs}, Journal of Combinatorial Theory, Series B \textbf{115} (2015), 1--25, \url{https://doi.org/10.1016/j.jctb.2015.04.006}.
+
+\bibitem{Selection}
+Javier N{\'u}{\~n}ez Gallego-Albertos, \emph{Sparse selections of fixed mass with prescribed marginals in triangle-free graphs}, Companion manuscript, Theorem 1.1, 2026.
+
+\bibitem{cutprofiles}
+{qper74}, \emph{Filling a cut by independent sets and bounding the variance of the other shore}, Public proof notes, 1 December, revision \texttt{dc4c689}, 2026, \href{https://github.com/qper74/erdos-128-sparse-halves/blob/dc4c689fb9a9efa390d7d7d37356c3515521cbc4/problems/erdos-128/cut_profiles.md\#L57-L88}{\texttt{cut\_profiles.md}, 57--88}.
+
+\bibitem{Razborov}
+Alexander Razborov, \emph{More about sparse halves in triangle-free graphs}, Sbornik: Mathematics \textbf{213} (2022), no.~1, 109--128, \url{https://doi.org/10.1070/SM9615}; arXiv:2104.09406v2.
+
+\bibitem{Flag}
+Alexander~A. Razborov, \emph{Flag algebras}, The Journal of Symbolic Logic \textbf{72} (2007), no.~4, 1239--1282, \url{https://doi.org/10.2178/jsl/1203350785}.
+
+\end{thebibliography}

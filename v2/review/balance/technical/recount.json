@@ -1,0 +1,26 @@
+{
+  "historical_column_max_abs_errors": [
+    "1/70000000000000000",
+    "19/210000000000000000",
+    "1/42000000000000000",
+    "13/210000000000000000",
+    "1/65625000000000000"
+  ],
+  "hosts": 107,
+  "largest": 30161297271600,
+  "nonzero_by_column": [
+    7,
+    7,
+    106,
+    97,
+    67
+  ],
+  "omitted_partner_factor_detected_on": 7,
+  "sha256": {
+    "Balance/Cuts/Data.lean": "db98ea787a27c1fa6b782af13ab8bb5da78bf3b1dca3e66896fbf2ded8298b63",
+    "HostData/Plain7.lean": "d05299408e82f88202d2e0f2320912f2c93c74711bae8992d0987912b83ddae7",
+    "data/balance/inputs.json": "547d0088feb4674168149a5f837d9f2caf319df96e559d12fe25e02b02db0be5"
+  },
+  "smallest": -47032705759680,
+  "theorem_scale": 30240000000
+}

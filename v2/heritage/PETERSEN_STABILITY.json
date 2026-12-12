@@ -1,0 +1,684 @@
+{
+  "axiom_reports": {
+    "PetersenStability.Activation": [
+      "'L128.PetersenStability.price0' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Assignment": [
+      "'L128.PetersenStability.Plan.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.only_edges' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.partition' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Bias": [
+      "'L128.PetersenStability.Near.total_bias' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Centers.codes' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Blur": [
+      "'L128.PetersenStability.Centers.blur_total' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Centers.representative' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Budget": [
+      "'L128.PetersenStability.Plan.err_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.hole_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.team_independent' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.family_cost' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Charge": [
+      "'L128.PetersenStability.Centers.missed_total' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Centers.across_total' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Choose": [
+      "'L128.PetersenStability.Centers.pick_range' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Centers.pick_size' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Centers.pick_cost' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Clusters": [
+      "'L128.PetersenStability.Packing.intra' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Packing.surplus' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Packing.extra' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.ColumnBound": [
+      "'L128.PetersenStability.Near.column_local' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.column_rows' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.column_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Columns": [
+      "'L128.PetersenStability.fubini' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.col_cap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.residual_price' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Concentration": [
+      "'L128.PetersenStability.concentration' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Contact": [
+      "'L128.PetersenStability.residual_sum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.lost_avg' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.ContactRows": [
+      "'L128.PetersenStability.degree_compare' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.lost_contact' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.gained_contact' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.tint_degree' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Coupling": [
+      "'L128.PetersenStability.couple_extend' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.clip_total' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.distance' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Cover": [
+      "'L128.PetersenStability.both' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.flip_sum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Centers.covered' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Centers.charge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Centers.plus_charge' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Debits": [
+      "'L128.PetersenStability.Encoding.single_missing' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Encoding.sum_missing' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Encoding.proposal_debt' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Degree": [
+      "'L128.PetersenStability.Near.excess_local' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.excess_rows' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.degree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Distance": [
+      "'L128.PetersenStability.Near.tri' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.inv' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.corr_eq' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Encoding": [
+      "'L128.PetersenStability.plus_shadow' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.minus_shadow' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Centers.encode' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Expansion": [
+      "'L128.PetersenStability.edge_quad' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.stripe_energy' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.stripe_above' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.stripe_below' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Gamma": [
+      "'L128.PetersenStability.Near.gamma_unscaled' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.gamma_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Hamming": [
+      "'L128.PetersenStability.ham_zero' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.ham_ceil' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.ham1' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.ham2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Hinge": [
+      "'L128.PetersenStability.price_test' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.due_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.penalty_le' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.offshore' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Labels": [
+      "'L128.PetersenStability.p_edges' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.label_sum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.debt_split' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Links": [
+      "'L128.PetersenStability.edge_flip' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.links_cap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.vacancy_same' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Lock": [
+      "'L128.PetersenStability.Plan.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.imbalance' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Loss": [
+      "'L128.PetersenStability.loss_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.residual_offers' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.upper_loss' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Main": [
+      "'L128.PetersenStability.finite_lambda' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.finite_window' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.finite_equality' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Majority": [
+      "'L128.PetersenStability.relaxed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.minority' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.majority_star' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Mass": [
+      "'L128.PetersenStability.vol_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.vol_exists' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.av_pair' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.av_box' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Mean": [
+      "'L128.PetersenStability.Near.trace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.trace_error' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Metric": [
+      "'L128.PetersenStability.ten_total' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.edit_box' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.dOne_nn' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.seed_close' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Missing": [
+      "'L128.PetersenStability.Plan.debts' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.refund' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Monotone": [
+      "'L128.PetersenStability.debt_extra' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.edit_extra' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.cut_product' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Motion": [
+      "'L128.PetersenStability.rotated_price' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.balance_y' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.turn_cap' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Move": [
+      "'L128.PetersenStability.Plan.moved' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.left_le' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.delta_cap' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Multi": [
+      "'L128.PetersenStability.cube' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.exact_cost' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.corner' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Neighbours": [
+      "'L128.PetersenStability.neighbours' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.debit_row' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.debt_rows' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Offers": [
+      "'L128.PetersenStability.Near.buy' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.remove' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.trace_vol' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Outsider": [
+      "'L128.PetersenStability.Plan.call_set' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.shortened_below' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.minimum_reward' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Packing": [
+      "'L128.PetersenStability.Near.packing' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Packing.volumes' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Packing.keeps' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Parameters": [
+      "'L128.PetersenStability.Bounds.signed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Bounds.expand' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Payment": [
+      "'L128.PetersenStability.Plan.overcharge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.paid_trial' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.average_trial' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Payout": [
+      "'L128.PetersenStability.price_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.earnings' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.unpenalized' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.penalized' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.interval' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Physical": [
+      "'L128.PetersenStability.Plan.trial_absent' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.repaired_half' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Pin": [
+      "'L128.PetersenStability.Bounds.left' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Bounds.right' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Bounds.e_small' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Bounds.slopes' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Pointwise": [
+      "'L128.PetersenStability.Plan.part_limit' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.point_fees' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Price1": [
+      "'L128.PetersenStability.price1' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Price2": [
+      "'L128.PetersenStability.price2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Price3": [
+      "'L128.PetersenStability.price3' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Price4": [
+      "'L128.PetersenStability.price4' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Projective": [
+      "'L128.PetersenStability.Near.pd_tri' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.corr_cap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.inner_vol' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Purchase": [
+      "'L128.PetersenStability.price_at' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Encoding.cross_price' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Encoding.small_word' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Quantile": [
+      "'L128.PetersenStability.quantile' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.quantile_abs' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Quota": [
+      "'L128.PetersenStability.Encoding.nearest_cap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Encoding.quota' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Rates": [
+      "'L128.PetersenStability.cost_nat' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.law_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.law_edge' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Recognize": [
+      "'L128.PetersenStability.Encoding.proposal_unfilled' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Encoding.seed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.recognize' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Regular": [
+      "'L128.PetersenStability.Near.bad' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.anti_ball' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.both_balls' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Repair": [
+      "'L128.PetersenStability.Plan.true_price' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.topup_size' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.repaired_total' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Residue": [
+      "'L128.PetersenStability.Centers.residual_mass' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Centers.residual_cost' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Rows": [
+      "'L128.PetersenStability.Near.tiny_mass' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.loss_avg' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Savings": [
+      "'L128.PetersenStability.Bounds.low_d' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Bounds.high_d' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Bounds.large_cost' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Bounds.small_cost' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Bounds.excess' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Bounds.residual' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Seed": [
+      "'L128.PetersenStability.vacancy_row' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.vacancy_box' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.debit_rev' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.debit_le' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Side": [
+      "'L128.PetersenStability.near' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.domain' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Signed": [
+      "'L128.PetersenStability.Near.cross_price' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.prod_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.prod_avg' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Six": [
+      "'L128.PetersenStability.Centers.zone_lower' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Centers.unique' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Centers.far' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Centers.rest_far' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Sizes": [
+      "'L128.PetersenStability.Centers.mass_error' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Centers.gap_total' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Spectrum": [
+      "'L128.PetersenStability.Encoding.fourier' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Encoding.noise' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Encoding.heavy_coord' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Encoding.light_hue' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.StarBound": [
+      "'L128.PetersenStability.Plan.cut_below' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.outsider_price' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.StarCut": [
+      "'L128.PetersenStability.Plan.strict_colour' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.stellar' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Stars": [
+      "'L128.PetersenStability.stars' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.minimum_star' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.independent_types' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Stripe": [
+      "'L128.PetersenStability.count_real' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.stripe_weight' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.stripe_contact' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.stripe_count' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Tariffs": [
+      "'L128.PetersenStability.Plan.edge_floor' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.total_gain' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.paid_outside' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Three": [
+      "'L128.PetersenStability.Packing.three' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Packing.separated' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.centers' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Threshold": [
+      "'L128.PetersenStability.slice_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.best_four' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Tight": [
+      "'L128.PetersenStability.Plan.balanced_cut' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.tight_law' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Tilt": [
+      "'L128.PetersenStability.Plan.tilt_abs' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.fees_total' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.fees_nn' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.tilt_gain' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Tone": [
+      "'L128.PetersenStability.Plan.tint_cost' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.almost_pure' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Trial": [
+      "'L128.PetersenStability.part_half' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.linear_toll' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.overbox' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.TrialCost": [
+      "'L128.PetersenStability.Plan.picked_cross' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.trial_cost' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Trim": [
+      "'L128.PetersenStability.restore' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.signed_restore' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.UnitPrice": [
+      "'L128.PetersenStability.Plan.hole_payment' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.stripe_unit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Variance": [
+      "'L128.PetersenStability.Near.variance' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.relative_error' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Views": [
+      "'L128.PetersenStability.menu' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.field_shape' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.small_shape' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Votes": [
+      "'L128.PetersenStability.Plan.skew_box' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.skew_zero' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.skew_sum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Plan.skew_gain' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Walsh": [
+      "'L128.PetersenStability.pattern_all' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.marks' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.finite_walsh' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.walsh' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.mark_sum' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenStability.Withdrawal": [
+      "'L128.PetersenStability.Bounds.wd_cap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Bounds.wd_charge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenStability.Near.withdrawal_fee' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "compiled_checks": {},
+  "dependencies": {
+    "Bound23.Minimum": "f208d20099097ac464fcfbb72525bd38a327376b96413f49108ee06b45379646",
+    "Erdos128.BCLTransfer": "f63996775fe53cbaff8dfcdd8398dc11bcf15c886492706fb5ae330015e3c7b8",
+    "Erdos128.BCLWeightedTransfer": "71825c8b50ec85f790bf7543fe2c18dd6f1fe426463f8c32409c0b78a5a4be83",
+    "Erdos128.BoundaryGuard": "bdf4f9b27da53de69d3f6f0dd5fa9d564ae8584a5e9ff477699d1687c3ba2305",
+    "Erdos128.CutHalves": "7cf12f5ae024cdcdb98e5914089497b5b57993d9cfc413350577759f6db99a21",
+    "Erdos128.Definitions": "45e0dff1f12fe6d66b1c6eb77bb99b01890f36d8b39e9a459ddceb40ccf27fc8",
+    "Erdos128.DegreeLaw": "f8ec4931a478428b2166ad8ea95e8eb984536c91863fd44a2c0e81f24563e560",
+    "Erdos128.DeletedCutCompletion": "c542cf1f7fa6d0fd628be73121c84773d7993194b71e90fe5cffe939f043cb65",
+    "Erdos128.EdgeVariance": "322e0be3fe02567db845567176ae01608ad0149a1cb4d7fd16d29d7811d5a0b2",
+    "Erdos128.GramFactor": "03e16cea3a96e07dc9c0db1d70d0cc3f4b6744edc54f9c72c0f24990d7d6ae6b",
+    "Erdos128.GraphMoment": "e026c3183315a16bd49ddc949e069ca89a1bbf03df993a3e61fc3337675c65d0",
+    "Erdos128.IndependentCompletion": "28c708e6ab5685307d7fdd7338b192126e809a12a2d9fe68ee68e853096f23fa",
+    "Erdos128.MixedMoment": "7a60e94ac699acbdef4aa2b1c3c5a23f2ffbe8a7875ff31c4432f6edecbe58b8",
+    "Erdos128.NormalizedMoment": "f2f15bedcfcf60a17558bd6286041e334d8d7f4c0b01c23680ee66566db0a632",
+    "Erdos128.OriginalDomain": "a934151966c89b2214ecb3b319d6d71df995bdf9abccd7dffbea72e45a91e279",
+    "Erdos128.OriginalMoment": "2ae3f9d77998b32ded4433901f6e43a38d4ceed9ca4e9ee21795b016197d055f",
+    "Erdos128.OuterReduction": "6be0cded38688e66e0dd5fe96643a189e8a4f5ede70bf81e8cc0627fca4e6e4a",
+    "Erdos128.PhysicalDuality": "476e67b2a2715f3c73be7aca6bd65e0d42d4ca6a4e34e4c82b65d9c802a91451",
+    "Erdos128.PureProfiles": "ea1299587635bf8ee32140f4075dbed454231759da2b040697bd295a59ca7479",
+    "Erdos128.UniformPurity": "c56350cf230098dd830cdf4c231de6e4ca1e62df1360baec58850e4ca0de48db",
+    "Erdos128.WeightedMantel": "08d402228399ba0ad9c40eb855325e98df007a56af0ee2f38dc4bd8cbb00bcb9",
+    "PetersenCurve.Base": "2fe8bde653c776d24d18d24ede199ea35bda7276674eb6fcf5157ae425e61eb5",
+    "PetersenCurve.Basket": "9c6783f7ef099fc760aad0dfdef60b50b227f17d14856d9ff3d87626aea94d92",
+    "PetersenCurve.Correlation": "c4dc0df34ca54b8d043c5e7f771401b518dfe8931a4f553e1199c08b06b7f42f",
+    "PetersenCurve.Endpoint": "670ae189669af0b9042c09ca06e150e40e62e87dc679e68093342ea240885737",
+    "PetersenCurve.Energy": "51a65406203bbb2a18033b99d50916e5411dee2405e5b9fa645fb1dcbb20793b",
+    "PetersenCurve.Examples": "5cf1360e6be7bbc33747e28e1356dc54575ee8a8a57572ddff1e7221ae453a13",
+    "PetersenCurve.Force": "cb999691ba2913459c5f9d11f4c3254168d109a0718429b90574b02440912a2b",
+    "PetersenCurve.Frame": "466359c4dfc2f1b764f47b6403b103cc4194daf08f312800b8519b2aff697d5c",
+    "PetersenCurve.Graph": "c03d91c3b099695fa61a588b4f793b1de7909ba5bdfa6bacfb30245f92c14167",
+    "PetersenCurve.Identification": "10a23380b3a397eff37a73c79fc4afa1691639fafcfa198abbcc2e6e71e4358b",
+    "PetersenCurve.Incidence": "1a13d6eabc0f4b722f197ca1581da30eb5b0abe68493dbcd55faaced6212c9df",
+    "PetersenCurve.LargeLabels": "5e06c2f7a588f57d4fa44fd4f5a3ff9a572305d049b0bfa641ba7260658ea054",
+    "PetersenCurve.Market": "ab76a18cb29b8a68616ea93f01757b14224d254d172853634e90e1308475f2e3",
+    "PetersenCurve.Mean": "b0895cacd4a577a076632f81a9fc9051bc0a624d59d99523f43bd05a423b224e",
+    "PetersenCurve.Normalize": "01ae52b1eaf6929b769a28f0cc51d3823d47849eaadf2a0e31dae155cefb4d85",
+    "PetersenCurve.Optimal": "8a6e4ee548b268639c9206977403bb0044fbf1d1fbb1707fd9699337d6a73711",
+    "PetersenCurve.Orientation": "73ae7675c33cd431fef0557d583df694a2f770370dbcc71c085e559417cc7497",
+    "PetersenCurve.Parity": "7586b12a18ceb69b5448f05ab00a3f87d930bf35991d007ed06fbf93648a9f23",
+    "PetersenCurve.Pole": "7b13ee507088a9582fba860f5377a90100654063dde8f976e2943b724d8a9a91",
+    "PetersenCurve.Push": "f86d5dd73d50331155824fdd390a14cf4c7d77b67e559125e6e849893c614f00",
+    "PetersenCurve.Quotient": "454f2fad5d38e946a17bc653ea3969cb6788c050401eca4081adbf9c1bdca741",
+    "PetersenCurve.Raw": "061b874b426f370bf86cc50e1c5fd4f207f74f6e8309aa66e143d331f3679cef",
+    "PetersenCurve.Ring": "e1b14e90ea38f55574d1942998a95b06caf6c14eec46031ede2fe2687dee535d",
+    "PetersenCurve.Signs": "03e13f819ea68564e6bc9f69c456ffc25091c5765c2e6a9dda0aa2ff6beccae4",
+    "PetersenCurve.Squeeze": "bde9675dd65e3dcb90ba4c6f17f3b87ac739336f84c5c44aef5e6f547b20bdef",
+    "PetersenCurve.Swap": "5986c857c0e673a902e5a531beace6776b18d27745b653cdd30cfd33a0a05b02",
+    "PetersenCurve.Tangent": "fb111c285847d7afc01b36bfe325789d17d6835f0039cf6cc31ed927b64ccb0a",
+    "PetersenCurve.Tight": "702cb0580ea4f3ef2ae481cd7329aa309a3575bba4871865e096597d0f569252",
+    "PetersenCurve.Trace": "ebbfa673201eb8feafac1282bbb1eb7159445b09df5bea7689265f4857e1ae7f",
+    "PetersenCurve.Upper": "91191887f6b6cb503928b74efbbe55b4c79001c59fc042423177469de5428193",
+    "PetersenCurve.Word": "24b8b2df54862cdca2c5993b22ba10adfb372dcca6ff6addf329f1ea99d02a79",
+    "PetersenCurve.WordLabels": "d646d1ea5ae5980e04befd99aa3c939e7e3feff859c44a3e65ddae93eadc9a51",
+    "PetersenStability.Activation": "2218edb520b2f049e08a211520f6a675b8158d70d3df78e47fd863505f75f42e",
+    "PetersenStability.Assignment": "4ac366ea931cce00442595df5a5c19b81edf575d4e13b7a8ead72c9173125496",
+    "PetersenStability.Bias": "dc28a62d9232a2ce0dfe02938a6851d45ec09f6da5edf4c03f06478893dcc249",
+    "PetersenStability.Blur": "3a3ec0e8bf21d6d9509071be6ad0f840c1a52188e80931df46d9f6b4f4d4740b",
+    "PetersenStability.Budget": "c726fe8b0c56d9fe408610c33c3092da09cd86529c2aabaa06d97467032bf8f3",
+    "PetersenStability.Charge": "82231b142530e971c16ec00917e86733a49c11ad47675a156f518048a0b85aa5",
+    "PetersenStability.Choose": "e1db50c0c0f899cc56f4498a4a724f18949a1c42ee8561ebc1d20fc83b7ed8c7",
+    "PetersenStability.Clusters": "ec1304465a7017e90b0960d80c67806fd10cef7d2a99f9b46a1b6582550dc094",
+    "PetersenStability.ColumnBound": "4b371fd9c6a01222b58d2f4351f9f493226cde09e4880efc8a571efa9ff1809c",
+    "PetersenStability.Columns": "a6fc3bdd287ded8ac9d40519a73258f1660bc0275d169ffafc4b8a04f06ef956",
+    "PetersenStability.Concentration": "bf9e8b878d76b0d93fd05c2b382031d2fc5deb967e3d5d4fb6a1d8ceb793bc6b",
+    "PetersenStability.Contact": "8337c4b5836622c1b5c5ed608a752b6c138d455d43f3f73ff3becf9fe4c05e84",
+    "PetersenStability.ContactRows": "6cc386bf65a2cdbb632f3a2ca04fe72eca8eac2c504474651ed2faa9b023cb83",
+    "PetersenStability.Coupling": "48e053bc502d239316c36474bc247e005c21b7f5043924583fa7fa5aa8136a5c",
+    "PetersenStability.Cover": "8990583213ffa9f78e6c6a47b6dd9f284be5902900219818846f79261b9e9d72",
+    "PetersenStability.Debits": "edb33ad757a544c26f44c5c2d20ac00aca878c26508760df80dc48eac332bf62",
+    "PetersenStability.Degree": "7a387050adc3780d32ac982b70a8077d3bc526b4bd3b2a496f604d1a9afbf4dd",
+    "PetersenStability.Distance": "67258e6f759bf0b7b5ac2387d65e45a7eb0cb54c31d477f1b45751a6c0340593",
+    "PetersenStability.Encoding": "2eca56d418ae99701738f7c559329d4234c6f29fd6586f24df36d5621267cacb",
+    "PetersenStability.Expansion": "164ccea6f36d6645dbc2d989291590a602632fbf55d1e6941bd2d28f79a80b7f",
+    "PetersenStability.Gamma": "d7efe4d9e21695b89761a0a4c4b95d2d85c1b68d15c79f02fe235ae18f1fbb45",
+    "PetersenStability.Hamming": "733c810a62868e90a690cd1e198ace64879dcf2a582737c5d418f0d4474092aa",
+    "PetersenStability.Hinge": "62d28cf740ff655b3d11e4366603c17928ca9af7e15d24ec6363bbf0cf753e17",
+    "PetersenStability.Labels": "022a9c125f99db476ca8f3239d87c9dd317b3a6ccf5eededcf593370d4d7badb",
+    "PetersenStability.Links": "6b05000a901b7dd551768698b85f7548c212a3c0322862996981526853ca9633",
+    "PetersenStability.Lock": "8e6dae9475264fab8943c01e9d5508df61aa503ecfddf63dff5fdbc034a304f9",
+    "PetersenStability.Loss": "d03ff5618368ede25e7e2926217a3e0dd898e13438c04ef8ecf40514a227c492",
+    "PetersenStability.Main": "0a26073ad861d8fd181afc635cdd1f1cbcedcdd79e4f45a28887ead3a0422b33",
+    "PetersenStability.Majority": "73ef9618fcd7db696f8e1ba6df4c81608d608d611722aa2879b213332b8775fd",
+    "PetersenStability.Mass": "6e4479d904c037c437201d8ea073b2663b6a7436460bf21d2cfb3f70bfa29e90",
+    "PetersenStability.Mean": "341ea5eb9aeb6c05c2528a5705704b09b0cc1c7721ade6bc354a422c858f9810",
+    "PetersenStability.Metric": "776f8a0cb73d8a9e93f8a53fb9cbb8140d09ac1d7ebe84c772a80a9cbb34bfa5",
+    "PetersenStability.Missing": "00b40b423b6876494eae6e44563921027fbf8cf69fc085e9ae981efcb736b4ea",
+    "PetersenStability.Monotone": "00f9c1033968cc4d40ec5e28df61d8f2ad7251afc58dbcadfef355bb31063140",
+    "PetersenStability.Motion": "8b33eb6aedc123d54ef54f88a9a9da86e2f7c8a6859e9766870a2d185b3f1f81",
+    "PetersenStability.Move": "d20313e3e1282abef111bb330e38e5d96a849418ae4e4ee7aa843f63a10ef914",
+    "PetersenStability.Multi": "6f78f838be43a13839c0cf96d23d71803dcd96c387edb7b8968789c0151382d4",
+    "PetersenStability.Neighbours": "f385ba7924749c0e577e34f9b2e46c46c3c36d2a5119686959d7e5876867ee92",
+    "PetersenStability.Offers": "c0e038b3305a1959c53755db60a8ef35ed8629509f0cbaf564c726d366e79e3f",
+    "PetersenStability.Outsider": "88b16d032ac8a3b9389097a78bda9b5bebf9bd1fdd5ba60c2ecb6f42dd2843bc",
+    "PetersenStability.Packing": "860d90a1be09d17c85611531ad599906a92ab31ca3901e1dcd954ab70558b6b7",
+    "PetersenStability.Parameters": "2a65fdfc284eb04434c8039a579996d11e7d91b0be6de1437d48d8dfa6773035",
+    "PetersenStability.Payment": "61191f49b8883abbdd6aba98ee7920220a09b00a4552e3710c4b552079bbb7f1",
+    "PetersenStability.Payout": "0b6f664700662d5fab06f51178c5a35424ac4ca5b4bb04f57595e0308e7c3fac",
+    "PetersenStability.Physical": "94fdc800150f9ed61b9d922a6d84d9845d89c9d9b6877230c9391b2e2b1f52ff",
+    "PetersenStability.Pin": "dffed9ec4c370612bcf2e981a318a9e46b31e033b40063df3a1177b8a6dec931",
+    "PetersenStability.Pointwise": "5b1fa8bd16f2675a13224c74aad80eae534c1845ee2fca83c24ecdff7838a7b7",
+    "PetersenStability.Price1": "a98a96074b4eb60a08d15a581c7182c9f5a4dcbf5c5c5b6dc5e02bbc64ad1009",
+    "PetersenStability.Price2": "16effc94b4ce042575da06a8f7e0babe9491df92ef02cead7be96e5ba9afa8a2",
+    "PetersenStability.Price3": "ce1cb47af6f1cffa9bab07ce35e23f8c848ba10b086669934101cd81c6e8414a",
+    "PetersenStability.Price4": "8f5b01ff4bb06a17825d4a3a1c80beb5e441c6ed97adf34f98f4a7e8072fac56",
+    "PetersenStability.Projective": "dc408c8d9d17e92bef985ebdc0cc23f51575a3d528f297165049aab85626ed11",
+    "PetersenStability.Purchase": "187e90cd4415d5cb75861377fb7322413cfeb93f41fa7275897b58f1e5686dba",
+    "PetersenStability.Quantile": "e6467e4c99512787c37074d18dccc27af98ba27f1687b6014a26266f9d2644f4",
+    "PetersenStability.Quota": "637fe65c83facc55da25b98b89fdf55e5c359b6a2552a37179ce3d3150b33a95",
+    "PetersenStability.Rates": "5076a717c28e87c5544677de4b53d1223aabba5bc543afaeca7546f110a97e44",
+    "PetersenStability.Recognize": "91a26a7f2edddbc16221c90629cc8a93d54fd0f9a39bb9b19fa0c0d71498b18b",
+    "PetersenStability.Regular": "ee3b2c880a8821a8ccd35b7a08451e8a5b75316bf5106b42c213a9acf162195d",
+    "PetersenStability.Repair": "43b0b7ea53a7c03ccbc535f4243c434a8df29a5aec3f544c124b123b98ce09e6",
+    "PetersenStability.Residue": "ad5ddafb1c83faac0abdc45f25c485a4d6bcfc76643695b2103314e9340d609c",
+    "PetersenStability.Rows": "1f5ee7cffb11157754a381a2a510f7fd21778650e4cf3c1a66ad6d4268894561",
+    "PetersenStability.Savings": "7084fb47a4b65fa485b524058de103e9e1e5b144c0b30679659a72c1c0a56690",
+    "PetersenStability.Seed": "14186684c420bc67a8fe702b1931f51765cb0acdf0948453c1e162c27dbb1700",
+    "PetersenStability.Side": "7aa8b90d0654da2e8041db204261250d68931c2f23c2056c189fd9cca3ed424d",
+    "PetersenStability.Signed": "4d0a175687304a25b8ec81d9a4c1cd316c077daaf014e7927c46cefc8a31b925",
+    "PetersenStability.Six": "6f28040ade6a14834ef514c90ec16602ee410b9f7148165fd579d8ef2b75286e",
+    "PetersenStability.Sizes": "2a82b9eb6a799ffec186bf12752145bc8bc2b65c49bd1b15b15429cafd6f83d7",
+    "PetersenStability.Spectrum": "a306943c407dfd6576082c0a7778bfa5b66a9b0251396be0939d9b92437164bb",
+    "PetersenStability.StarBound": "bba45daa279544117b550e1bcc73d83d015a96e97c5652a08282ea87a3a81ad2",
+    "PetersenStability.StarCut": "63189a6e0bf8ab3fb41b5718152263a27fb6ec0163407c37abcc13cd52de74a8",
+    "PetersenStability.Stars": "f2779117b52ee9c9c0fb07db4aee50b0f387dc33650d6ddee0a14782a9841f00",
+    "PetersenStability.Stripe": "58aa3cf7baec9b318c6aa92d5f63a5b4797b1f551d6cfdd2eac2eca82c0f0d63",
+    "PetersenStability.Tariffs": "e78402f8696ace6bb6fa1d92fad53f7aad393c57c0ab5609d7e8484782a73e00",
+    "PetersenStability.Three": "cf5bc264b1428655b631a5eea20c07eebd54a4b6311a833b04f2ae333642f166",
+    "PetersenStability.Threshold": "617d7783f48bd25009823ab92f09e5587f52ac6445443febbe7c5ca696a0b77f",
+    "PetersenStability.Tight": "c4db8b4a8c25dabee3071b857f191fbbc5a09a3c2992a1ee938463d9a35801bc",
+    "PetersenStability.Tilt": "559460d12bab3ee1dc0c9427f8117e36da5792ba97be6c1c42c40a550f11c300",
+    "PetersenStability.Tone": "24b7c9c59ea29c4894556e6897891a08484dbde345c50b10763b1c1270bb372e",
+    "PetersenStability.Trial": "27f563862b7870a3722f3d74ed2674e4a00bf911580b13053452fbbc244f6837",
+    "PetersenStability.TrialCost": "52b4b2049326e1622ad9ca790cc9ebe77b4ed182ad5aeecd6af7dc5f4e5f4ebf",
+    "PetersenStability.Trim": "ab24cbe6ee6e9ef3b635b1c4b7c6eb7f7dc4eb77bc5cbf680591cbdd279a6b2a",
+    "PetersenStability.UnitPrice": "515cd789e65bc89228c9347a83da6b448e907d0483cce6fed83ff5ac5485b2f1",
+    "PetersenStability.Variance": "d0f366291646bf0b37c39da4d1604ced2def3c5c1738c6819cbda9ff6385e9a2",
+    "PetersenStability.Views": "3b445b5f16b0425fe3217558fefa1b6eaf11e8c2c7448bd0e56af6572ff34ce2",
+    "PetersenStability.Votes": "e0e2de158bc79030194213c29d2a868a1297c10c1b653cbda413363a7686c423",
+    "PetersenStability.Walsh": "5e3a64973f64537eb0567afc7114a336a4fbe3fbb2cfd8a79f00e3b14a46466c",
+    "PetersenStability.Withdrawal": "7d0fa5f2d0bde05dfee1ea0ff8da7d76865c1b3cf1f81d2cb7e056206555fefd",
+    "Selection.Basis": "db6b80ebc6035a08a26aa3480df3ca4de397eace5302c705829be1dfa2e35b5f",
+    "Selection.Columns": "3060e40fd34d13acacd82451e472a605ced86565de86e4e0a0f0ab104c1c35ba",
+    "Selection.Cut": "5de182f4d5dd0c09bfcd5022a8b0b48f3868e82c9beeb01dae5b82373c1c4263",
+    "Selection.Input": "47488c8cfcc875496d23c9abcad551d58b9012fc75bf34511a2029ab573dd9fb",
+    "Selection.Laws": "5260b5a28065a10148e3e74b7b20f1b1965e2c3569752a2d9815dcd03c1657fa",
+    "Selection.Transfer": "970b9bafb8d7b71f2754c994da9e1b833742e66c77c95f5a4aa5f71fc2857fdb",
+    "Universal.Centered": "a597898de7a28441c57639b57d4677529ed6fb114712e548008768ffc7325e67",
+    "Universal.Deletion": "ff247e0686a297c38fb517e470f69d3d9a208632e4fc257bc6c437186b27b836",
+    "Universal.Density": "b3c34968557390d88e418f22f8aa5f0e4dd4f0e5b905dcfa3646e9473e5b9291",
+    "Universal.Filling": "98e886968f98392413329672a6000ec9d45398f5525f448645a99e90d331331c",
+    "Universal.Moments": "63f1faa43b6af6b6050099c4126cadf4dc92d2ab640004ff9be1c2079240adbd",
+    "Universal.Quota": "5bb010028c331567a3550cb3f741eacc8c171922ab8013c4c9d862087f3a2dee",
+    "Universal.Sampling": "5f6833769ddcd50d5d1f7b859ba55c45cd78c4c8bee87673c9300d907bc225c3",
+    "Universal.SignedHalf": "4b24784e4aadaa9c4a58d66a5229d5cec92af01e3b38669823e306e68a268eb8",
+    "Universal.SmallQuota": "80576cba1f872cd31c50e2375bf1d856173b974db99f423b9797a705182d0229",
+    "Verify.Bernstein": "faf10c6eeb0d586b31cdb42399768cc65861248b2b44f7185baa72fb55c0b50e",
+    "Verify.Cover": "29cfa8729146e278a8e5c21f2fee3b02a6d58d28555bdea9c4b6f37d127df5fb",
+    "Verify.Flags": "a4f22097802e8ed8294c886026d691e5d4f3ccb73183f0beb0a14051f4518cfb"
+  },
+  "modules": 158,
+  "numerical_data": {},
+  "other_modules_containing_native_decide": [],
+  "roots": {
+    "PetersenStability.Main": "0a26073ad861d8fd181afc635cdd1f1cbcedcdd79e4f45a28887ead3a0422b33"
+  },
+  "sources": {
+    "PetersenStability.Activation": "e26df2712c82f25f216bfaa5b52fa0ac4bc1ab9b6e99a442addef8879f8c0a83",
+    "PetersenStability.Assignment": "c8ae43afae46b267c16575ba43299635a69898a7931eef0e43cf19a244ca1fcc",
+    "PetersenStability.Bias": "3440a990b7838c6e3964d46d020297c24e0877f11a43b7c14feb3a767f28c990",
+    "PetersenStability.Blur": "8255449a41bd6530ad5f538da89f06b6a3ce7eb88346f3cc6ecfde8a4d7c70ee",
+    "PetersenStability.Budget": "7c7bd6afa45a64fdfbda7c90d772f0a7d6b0c04520aa102dcb2e6432e7c652f7",
+    "PetersenStability.Charge": "befea1f6cd99dc4fefe618632891bc404f65356cbfce745485107ed807f1170c",
+    "PetersenStability.Choose": "c5e349545295c5186ca092b908338d26b2f4ccfd65240c71d3b6770047e6b78e",
+    "PetersenStability.Clusters": "05f7363660037abdcf4c3e3efc6e39c6e04c5e9664d72a749255d27f40ed3837",
+    "PetersenStability.ColumnBound": "151b1b7a23182092c61128606108a1f6fad0731ea650c0a735d4ee63550162d9",
+    "PetersenStability.Columns": "affe26f60c5f19d41a378e58913e03f3e3790b3c8c71c41e2fe4ae0189ef8a83",
+    "PetersenStability.Concentration": "b9bc0e6cfc63a8ca881e2bce0255348b4bd423540cb78060a14ed9ac0c560654",
+    "PetersenStability.Contact": "705d0532bffbb7de561e9c10dcb81bd66b3d66083f14044af6ffa1162bf52856",
+    "PetersenStability.ContactRows": "6f7f3fdce8d20cb0aa7b86a790889dcee3aa50af8966b05fe10cf0f40373e8f9",
+    "PetersenStability.Coupling": "ef60a4adf5149ecf68b94171ca8f78fd69867e5f7465b3dec6b1c363d59159d0",
+    "PetersenStability.Cover": "85b71d1181d60b922d16055b541c48019946ecc7e335537a4206613830eb8bba",
+    "PetersenStability.Debits": "3c38b8728a4bdf386030dbacaf454f25f0423b6f3b2659157e97cb1f78dd6e56",
+    "PetersenStability.Degree": "6ce015ccd2eb19ed8d741ce8907b164fb8fdadb6ded876dfde46b5ff65dbab65",
+    "PetersenStability.Distance": "dbc1803132b4be82b9d0cddd6825e4f52d0784f0a8e2ab6a792b3ac582d42eee",
+    "PetersenStability.Encoding": "713c1fb54138ab2784a76b4639fd9275094f9b09c85c12e96e28a17f8574c4e5",
+    "PetersenStability.Expansion": "9be883f08bb6dfcce3abc9f740601b893ef4042f3745069ab6dd1b1631d1bb09",
+    "PetersenStability.Gamma": "272e6214da807980808a8bbb0dcb1ebc658761e80f9a37b7bc0b1956ad41fb7b",
+    "PetersenStability.Hamming": "20a18ea42703a96075983b2bfcfaaa5b50c05a613f551a02288fd83bbc0c48a4",
+    "PetersenStability.Hinge": "2272e0005e83f7dbb9236092b11b0af9565949931de721a9eda5c90326dc721b",
+    "PetersenStability.Labels": "893bcc217d2cb24132f4e991862eac2cdfa8b490b3ff6a81ec6fb3e1e191da83",
+    "PetersenStability.Links": "6b1dea5d82c81e1822481ac1658883fa6854fa7a47feedc1275d0966e9a510ef",
+    "PetersenStability.Lock": "521f8cdadc4ca47221a4a4c8400f99c157eda3631a2b73ed57b9cd3413506971",
+    "PetersenStability.Loss": "03c54845156411f7983722260e0b9459ba6b840574ccd083fae5926763f77984",
+    "PetersenStability.Main": "9e3293f114f2005e16e540d4947c3c68adf67bcad537d801dcf90b73c98a525a",
+    "PetersenStability.Majority": "1b9570dca385b64418ec8212267a5f9bd29dcbd63ecb9000515b3302fa9a1df4",
+    "PetersenStability.Mass": "e58f95fc0c68cee41d2835cbc8e045e3728ad367e015c4f207821ec3c4486030",
+    "PetersenStability.Mean": "8383f8c179e44b3d1c0500e60652950347bb0c74bf8ff87326a1edc0e305fbc7",
+    "PetersenStability.Metric": "6a621f22573796e094392cae92079b0697a2abd4987c14ad1adfad2a3017504a",
+    "PetersenStability.Missing": "bd78d519e9e83d86eb26e24e8d884f53098c1842d363b254aff71a76de9cfc7a",
+    "PetersenStability.Monotone": "cf528fc7a2af601a8988221e41ecb1978b58f8b2322a705dc18c999105fbbc10",
+    "PetersenStability.Motion": "4556ace06bcae51a78c858f4cfd78dc67bf0941d5c54a797e6b32d10d9ad3a1f",
+    "PetersenStability.Move": "1aeb17b09e864d683eaaafe3ebeb2d2535ecc6beae69233a2398b1982ffd3e76",
+    "PetersenStability.Multi": "9aec0827aaebf78864c335d21acc79907a138f677e3d545c50f9dd30f6cbb3e6",
+    "PetersenStability.Neighbours": "4309a0a91cf08ba8eb3d607a74700a34a741b6fe1c5cd7f2823ce34128ab991e",
+    "PetersenStability.Offers": "777bf6ca628bd6b9a54a38a2eac58b8b5a1b113a7c8342c887bb4f6c99b99719",
+    "PetersenStability.Outsider": "f1cf186b15f99a3e738af04145592945b05cea18a3e40781fb169b46f4cd9890",
+    "PetersenStability.Packing": "c89184f212ba4957450c6ef93ebb4d83d1ae40d0c3ae7b83272414e6cb2126b9",
+    "PetersenStability.Parameters": "b70df0ffb7cf98bc4b291ac715f09ba1359378db0399281a91a75ded0d3d54a3",
+    "PetersenStability.Payment": "f96e3fd8466eac119c3863cb2c30b19fbf1c35a464b8627c684faee0395b4368",
+    "PetersenStability.Payout": "68d0c2a901a7b642b1e424f4c817817872658aeebc63c9c6347f6e15c04a7dbe",
+    "PetersenStability.Physical": "1f09e9ef6cd16cc592c44ddff37a2007b1654485c73a378c93c13516690f2e2f",
+    "PetersenStability.Pin": "42f3770867e0203c13d8ca9b0774100c4dac4a20a302548de59cb81757566d23",
+    "PetersenStability.Pointwise": "e52cd1c8ea1c053d905c921bfce5c6ebbadaf3c7ae3cd96272aeab1d2e5b5ab3",
+    "PetersenStability.Price1": "c31b028cfa1cf219c10c46abc09a062774eb2738a1a04f32782ba9ee7d006511",
+    "PetersenStability.Price2": "3cbb78699bc9d0aac3163b4995710d55055f197274184bff2b8a69813a573e81",
+    "PetersenStability.Price3": "5cd770b16099997dd2ff62c018dd166e99b0bba4da553cee88ef5510839302f6",
+    "PetersenStability.Price4": "3c99cf724b93219e57ed041f4414a589f2175c9b26df5f25395a83df8acd889a",
+    "PetersenStability.Projective": "aae5f4d7ad920c5b0eac1df8f2d0c0a366c3209e498c9cd1e177f6f3aab8da1a",
+    "PetersenStability.Purchase": "8879b412a91a7d93e130b5e0902bd422604b1e69f076eb94bae860ad431774a2",
+    "PetersenStability.Quantile": "97c8a66099b0bb632d98da1b95338595bd7b650039f2ae4290e4f814cce1912d",
+    "PetersenStability.Quota": "c5fa7b7edc3c932ce5ded03f5bab4b41430d04e742de2fd00cd1db0e058e41ca",
+    "PetersenStability.Rates": "34dc7a1a8a9c397542995ec1d47cf1ac81cd1c508fb6f565900351baea87977a",
+    "PetersenStability.Recognize": "28ce00a6e2dd32fbd6caa19d3b93836fa44dc33b41609bbad02ccf400bcedded",
+    "PetersenStability.Regular": "d5a342b409fae71986170c01d1e3af735226aff2f571183c88a6e56179f2d3c0",
+    "PetersenStability.Repair": "37e709674d12ca06c3bdcee69ad3114c99491841fa2a6723f6108f02d3efb41c",
+    "PetersenStability.Residue": "4158b357b34fa00be4ed60f1bd9a97702471bfc84ae3744937ebad222c03a4a8",
+    "PetersenStability.Rows": "cc5004fd86750daa6cf32cba841111d5b025a1eb373a2041b960fc6a5eadd054",
+    "PetersenStability.Savings": "edcd25f7c30fa57126fc00bc74ad883dc0cbcef42674b126084c0c1ede933bd4",
+    "PetersenStability.Seed": "b8d1285a34ead487d64b601780df2a805a545291e17f85bf9afbbcff4e735a92",
+    "PetersenStability.Side": "954b57ace6dc5afcea5e4201aa93f8f232281c2e68665be9131b5e83b27308a1",
+    "PetersenStability.Signed": "aee165543bd9eb5c98a422460dc402f447486ca2383902fb1271362dde86d0fe",
+    "PetersenStability.Six": "8694ed79bd5556eb45d465daaade6acfa847cad2bb43685f72972d0dcc162c41",
+    "PetersenStability.Sizes": "3d8a8cfe2c85bb35f146163fcd039118f99a704c762f8791f686b96ae0212955",
+    "PetersenStability.Spectrum": "61ec7fe36e826327c6c3266e1099678705f9cb4f529e58a0964878f5e32c6033",
+    "PetersenStability.StarBound": "80583c840df39fe0cb845b52793c441c34e80684762d053e13a1935e19e752b8",
+    "PetersenStability.StarCut": "81ba39471757588bcc641bc31a733b84c7df7df884ae6d7f9e3df85f25fe3ae5",
+    "PetersenStability.Stars": "f4b532d1c98e44e0cfa98d12d8ef81070f0d70be5b47a9d88ea68377862a7093",
+    "PetersenStability.Stripe": "c3f04d372c71acdb793caa06672ae8eeba8f4e13c272730961bbf151eff80693",
+    "PetersenStability.Tariffs": "921605a1893edef9697a9d7ef7eb6696c4ea05fb7abef2b323574a819fdd136f",
+    "PetersenStability.Three": "b58acc7aa33dc44e62d2abb25d692fa3bea45c549585854d64338dae8dc6236a",
+    "PetersenStability.Threshold": "ca2e0d9f887d012584b030b960a36be5facccb7526fd3effdee225e9e8186abf",
+    "PetersenStability.Tight": "791a13a887dbde5f5802d41c8642fabfd5badbfaf79ecbdecfabddfc06985216",
+    "PetersenStability.Tilt": "2d688447115873f20cd4fbf5ad58c8d8c8e9ad1503e5973306dbe64e2c19d0be",
+    "PetersenStability.Tone": "5a61ac2724b2f7d7a42ae6709fb6baa86c4d5ae5b8a120b10a1560fb6338f87b",
+    "PetersenStability.Trial": "bccf4d34915d2d80068cb50921058304328d940ad6bf7534311ef1546336c396",
+    "PetersenStability.TrialCost": "24639d1448da1e8b751b2a1487406dc971d8d1a072765fbc59d7787ddfc04e6f",
+    "PetersenStability.Trim": "6330e298bc153b165f8de77647fc42c22a3d8dad4fd3f108a520061b3d6260f6",
+    "PetersenStability.UnitPrice": "e00efe54694efc9cbbc4f9d20ab4a0ff941312e6591c4d53cac8b59d66a9605e",
+    "PetersenStability.Variance": "64f24597cf6233e52ec391588a136552bdb5c8f8f4884d1e937eb83c7227f16a",
+    "PetersenStability.Views": "73971fc4c917a1c098f8ab55fc9c21c14aef660a300c5f3db21650ba4eb7f04c",
+    "PetersenStability.Votes": "08f05e4a22d1445de07e68481bdba436b9e0a038c4eafda5a2b75302eb431665",
+    "PetersenStability.Walsh": "6182a28c37627804f63c25b2ed1cf0a66625d557cd6ae1c5704ece8200b3575d",
+    "PetersenStability.Withdrawal": "0bb97fb05aca6737acd476cc66d4122cffb5c2f234c8fbf01aa6e50a1950ad4d"
+  },
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+}

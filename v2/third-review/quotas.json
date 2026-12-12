@@ -1,0 +1,26 @@
+{
+  "envelopes": {
+    "bilinear_terms": 33203,
+    "chambers": 678,
+    "distinct_tickets": 226,
+    "factor_rows": 86281,
+    "five_root_profiles": 66,
+    "five_root_uses": 102,
+    "paired_blocks": 1356,
+    "witness_monomials": 72421
+  },
+  "prices": {
+    "affine_restrictions": 23,
+    "four_root_prices": 160,
+    "matching_positions_by_pattern": {
+      "50531340": 247872,
+      "84542472": 205440
+    },
+    "nonzero_price_cells": 134532,
+    "price_cells": 194340,
+    "restriction_cells": 18860,
+    "template_positions": 16531200
+  },
+  "sha256_ticket_evidence_pairs": "0e7e4acdc9811858e5bb3dd0b40087651a4a34892529a118c0f14f0077423cba",
+  "status": "PASS"
+}

@@ -1,0 +1,499 @@
+{
+  "Curve.Cap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Curve.Profiles": "e54a8a1b737fd914ff5f75e57ff7ff74ba7b4acc4928462684536df75113fbba",
+      "Universal.Retention": "aa3a2aa785e2c176bf1515b44fa4fca95f66c6d73413c71dc438718195823366"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "5027dac6238c89fb97966ccf47177941e143e5624aa516fb5b07cf357dd41e01",
+    "module": "Curve.Cap",
+    "object": "4c2c23eb080ab261faf61f295a86a2e3d90829e1e776ee0023e75026be7ab11f",
+    "ok": true,
+    "output": "'L128.Curve.independent_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Curve.degree_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Curve.integrated_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 3.60073,
+    "source": "ee841a5ee7942b971a419eaa1ae5a87b032a1d2b5f6ab76605631044b3e4d61c",
+    "threads": 1,
+    "utc": "2026-12-12T12:25:19.516299+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Curve.Chain": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Curve.Slices": "0ace2a1747c63baa115943b66d610242c9ce88e7072567c0f9baeaf53443ead8"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "850684533d68a04948c94dd70b34bb6437c76f174151f88e22756d9940d413d0",
+    "module": "Curve.Chain",
+    "object": "4465893f13f062fdb284e6bfb010678caffe32a94e8290af7fb0b59dad529edc",
+    "ok": true,
+    "output": "'L128.Curve.start_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Curve.chain_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 3.95344,
+    "source": "cbaf804da4f58fb2e36259ac3ec510642e9f0e5c1f56489fc29aa4133e1849c5",
+    "threads": 1,
+    "utc": "2026-12-12T12:21:40.976537+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Curve.Combine": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Curve.Laws": "e45a83e100e35d6eb59af1f1f76f5b23244f79ed3717da607e8d96ab1accd68a",
+      "Curve.SecondChoice": "000daa1ae55c5b8ac86e82edbf140c99450a047282e85f44d99bd81e785e65e0"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "8340fed0eb23c98aeeda14cdbbbbe30dd271133841b8d305d7095cd400062edf",
+    "module": "Curve.Combine",
+    "object": "66b4bea07a20ff2d3c00be37ddbec433088d275d1b2b0c044c46383afa4f33cd",
+    "ok": true,
+    "output": "'L128.Curve.Reserve.Geometry.conclude' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 3.42942,
+    "source": "c4801ab5da80f121d747c887813e5972d4fee3f53af1af7e9623627c9812229f",
+    "threads": 1,
+    "utc": "2026-12-12T12:35:10.786006+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Curve.Cubic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Verify.Bernstein": "faf10c6eeb0d586b31cdb42399768cc65861248b2b44f7185baa72fb55c0b50e"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "e61bcc4b029dd756d13abb1324cf03e227e2e7461262796f61ce3857b0e8b715",
+    "module": "Curve.Cubic",
+    "object": "39fb364eb189fec1032383cdb84e87450ed2b360863f7a38aa5ddd24352344c5",
+    "ok": true,
+    "output": "'L128.Curve.Cubic.bernstein' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 3.25765,
+    "source": "6dfcfc47f7b27481b5e24d5ec49a9335922ab0abf36ad22ed89ed0008f2fa89e",
+    "threads": 1,
+    "utc": "2026-12-12T12:19:11.460140+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Curve.Discount": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Universal.Sampling": "5f6833769ddcd50d5d1f7b859ba55c45cd78c4c8bee87673c9300d907bc225c3"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "f5dc44bdb23aeb089e72d841ccb9841346e59a7be6e09b10de0bc9693398b2cb",
+    "module": "Curve.Discount",
+    "object": "98cef11bbaa8948ab736ef65650d55fcd4584d94e19150053419d55686509582",
+    "ok": true,
+    "output": "'L128.Curve.Reserve.supporting' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Curve.Reserve.site_algebra' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 3.71668,
+    "source": "e3620fd03bc94dfa81c7df538bc2d1de630468f5efe096e7d99a3d9c161d42fd",
+    "threads": 1,
+    "utc": "2026-12-12T12:27:01.401029+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Curve.FirstChoice": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Curve.Frame": "573ac0781b58f7cedb70fb0ab05debe8c08c20f3a88840d7edeef1b248a62429"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "2499fe297b205a5b034266edf8d72dbffaced83f345e07c84b5d45564f0269fc",
+    "module": "Curve.FirstChoice",
+    "object": "8b0ce2a67f0d886324c759c91729d75cda5c00b7e108c743e9a65a236efe4287",
+    "ok": true,
+    "output": "'L128.Curve.Reserve.Frame.first' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 4.7267,
+    "source": "8ad1ed18de95db4d56f228e7ee99d7be7c6c1421cf36392d912b5fda3362cd8b",
+    "threads": 1,
+    "utc": "2026-12-12T12:33:42.819026+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Curve.Frame": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Curve.Maximise": "031cc5a9fd62af5916d107a6f09bf212d9505514aeff978aafacad00aa7d825c",
+      "OMA.Peel": "d8d613f99a7ae99e7a3029fa58bc6693ba5619ca454cd28fdf24c65bfc43f1e2"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "573ac0781b58f7cedb70fb0ab05debe8c08c20f3a88840d7edeef1b248a62429",
+    "module": "Curve.Frame",
+    "object": "3bb41b5df189a74bc3a3a22b187652b5f57d93d4310f9f1a2b96bc0f9265230b",
+    "ok": true,
+    "output": "'L128.Curve.Reserve.Frame.fromRoot' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Curve.Reserve.Frame.bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Curve.Reserve.choose_site' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 4.91579,
+    "source": "4836bcb02e9bcb051d47ea570919ee56873ccdee671cc36da19e7fdce10f48d0",
+    "threads": 1,
+    "utc": "2026-12-12T12:30:19.567042+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Curve.Gain": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Curve.Combine": "8340fed0eb23c98aeeda14cdbbbbe30dd271133841b8d305d7095cd400062edf"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "66ff0fc8a32190fa944b042d3ef0259e890f64304aa25cf288494aa8e154173e",
+    "module": "Curve.Gain",
+    "object": "79116feaa7080de2c558818a9d7fd80d5296a98cbc4bc2d992ebd6c8cb35bcbe",
+    "ok": true,
+    "output": "'L128.Curve.Reserve.normalized_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Curve.Reserve.gain' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 4.1454,
+    "source": "a314269b2806a9ed780339a69ef76481f154efe1d6a51f44ee5736a9453da5da",
+    "threads": 1,
+    "utc": "2026-12-12T12:36:12.420702+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Curve.Improve": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Universal.S160": "0343f2d2194c204deed25016a18f3b98098902a267053b8baa47272a99034f25"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "66dae8fe770dd485dcc5deba4f721ad8879962c3c597b728c060adae13440708",
+    "module": "Curve.Improve",
+    "object": "e7519e3590e4c52e155ad4985ffdcd2d782b1abaf8339c66b5214ed03b724ae9",
+    "ok": true,
+    "output": "'L128.Curve.small_start' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Curve.base_start' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Curve.improve' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 5.87409,
+    "source": "bdf403416ab86d11b211406d66d2c3c61d4668152ff00927686a8b1f80819200",
+    "threads": 1,
+    "utc": "2026-12-12T12:18:26.294726+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Curve.Laws": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Curve.Discount": "f5dc44bdb23aeb089e72d841ccb9841346e59a7be6e09b10de0bc9693398b2cb",
+      "Mathlib.Data.Fintype.Sum": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "e45a83e100e35d6eb59af1f1f76f5b23244f79ed3717da607e8d96ab1accd68a",
+    "module": "Curve.Laws",
+    "object": "1e8cc36bae0172c119f1b12ec9528dd4068322ef2c30a94be3a2d6539afc4573",
+    "ok": true,
+    "output": "'L128.Curve.Reserve.Lottery.mix' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Curve.Reserve.Basic.extend' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 3.47941,
+    "source": "93de84c7e6523fde8e02c52941f652ef286b99300d7692b36aee47dd21672d2b",
+    "threads": 1,
+    "utc": "2026-12-12T12:29:13.217553+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Curve.LightTest": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Curve.Witnesses": "90644e401f71cb31dcce93d38990eae1f9b7d39cbc0ddf4a67a5680d65cb9894"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "40ecdf527d1aa70c7f8caa542df7dc54e981604718ad54a1dfb1724564567834",
+    "module": "Curve.LightTest",
+    "object": "30f2f6f54eb874ce5833002b9e2c4e851878e44d60f91fa47160854a6a19a7a2",
+    "ok": true,
+    "output": "'L128.Curve.Piece.fees_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 4.36491,
+    "source": "ce7e5d93c4350ee407177ab9b1e88975bbedd9c9c970808075a4eaafe4d0451f",
+    "threads": 1,
+    "utc": "2026-12-12T12:23:15.415883+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Curve.Main": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Curve.Taxes": "e8bfba21f11603898dfd3df95e8693d7b8a042578f1ee2e44b40fd38bac4520d",
+      "Selection.Main": "c67cf04186bf73dbc8f1c15313a6939e0a717abfcbb2ec6727736d5626b24d7a"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "a0ad7584f882b662ced00ab3ea6bd4dcdcff77c8325a88ef26e55daf4822af0c",
+    "module": "Curve.Main",
+    "object": "7336c7c701164c5763af8df6507a34238b07d8f1deb0b09adb55294fb549019c",
+    "ok": true,
+    "output": "'L128.Curve.selected' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Curve.profile_partitions' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Curve.Reserve.Scope.quota_partitions' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 4.07384,
+    "source": "9fd106cc58d4d6fce16e6a8e55f61575aecf43759aef448d8dd35b6abbb571e0",
+    "threads": 1,
+    "utc": "2026-12-12T12:43:29.528498+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Curve.Mark": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Curve.Cap": "5027dac6238c89fb97966ccf47177941e143e5624aa516fb5b07cf357dd41e01",
+      "Curve.Gain": "66ff0fc8a32190fa944b042d3ef0259e890f64304aa25cf288494aa8e154173e",
+      "Erdos128.WeightedMantel": "08d402228399ba0ad9c40eb855325e98df007a56af0ee2f38dc4bd8cbb00bcb9"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "c8ae012034ef66d136331a9e17e70f0d547e56570bd73191a71e532e5bfb305c",
+    "module": "Curve.Mark",
+    "object": "8153b32e5a86bf8d31c74c60514b5d987b818b1e126ea017008b36f3c1c27f20",
+    "ok": true,
+    "output": "'L128.Curve.Reserve.Scope.signs' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 4.84415,
+    "source": "5f8ac91650fa553550dbab88986c8093b1267f0f3147982f85562b9f70c6e6fe",
+    "threads": 1,
+    "utc": "2026-12-12T12:37:40.187413+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Curve.Maximise": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Curve.Discount": "f5dc44bdb23aeb089e72d841ccb9841346e59a7be6e09b10de0bc9693398b2cb",
+      "Erdos128.BCLWeightedTransfer": "71825c8b50ec85f790bf7543fe2c18dd6f1fe426463f8c32409c0b78a5a4be83",
+      "Erdos128.EdgeVariance": "322e0be3fe02567db845567176ae01608ad0149a1cb4d7fd16d29d7811d5a0b2",
+      "Erdos128.IndependentCompletion": "28c708e6ab5685307d7fdd7338b192126e809a12a2d9fe68ee68e853096f23fa",
+      "Mathlib.Analysis.Convex.Topology": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "031cc5a9fd62af5916d107a6f09bf212d9505514aeff978aafacad00aa7d825c",
+    "module": "Curve.Maximise",
+    "object": "6652da2fb9220d3be1d7e9e823609dfd82c1bf6bd872c73ee8e550e8fd03eb20",
+    "ok": true,
+    "output": "'L128.Curve.Reserve.sublaw' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 3.78828,
+    "source": "b159c76783d5aa9a27f1a09ef46a713ca4448ac88a1ed674e175b42b2cdcfbd4",
+    "threads": 1,
+    "utc": "2026-12-12T12:28:09.923005+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Curve.Profiles": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Curve.LightTest": "40ecdf527d1aa70c7f8caa542df7dc54e981604718ad54a1dfb1724564567834"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "e54a8a1b737fd914ff5f75e57ff7ff74ba7b4acc4928462684536df75113fbba",
+    "module": "Curve.Profiles",
+    "object": "662a9cd4e080eac7c453bd328a49cbba7964304bfdec49f6d72a8b8b663369a6",
+    "ok": true,
+    "output": "'L128.Curve.heavy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Curve.light_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Curve.profiles' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 8.2716,
+    "source": "56509525ac9129ed92ceb342778606f1a0b94ad7772f13c4ef57eeb56c047f61",
+    "threads": 1,
+    "utc": "2026-12-12T12:24:23.259909+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Curve.SecondChoice": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Curve.FirstChoice": "2499fe297b205a5b034266edf8d72dbffaced83f345e07c84b5d45564f0269fc"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "000daa1ae55c5b8ac86e82edbf140c99450a047282e85f44d99bd81e785e65e0",
+    "module": "Curve.SecondChoice",
+    "object": "00ead55dfcf3b6869da33e3a1bcefde1b248227e16e92d04178300e76c1fe5c6",
+    "ok": true,
+    "output": "'L128.Curve.Reserve.Frame.second' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 4.30561,
+    "source": "f04ed159a72ff493d155ce3fd8c23a1cd68fe5fa5e82bc0b33f38d89bc75d42b",
+    "threads": 1,
+    "utc": "2026-12-12T12:34:36.284987+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Curve.Slices": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Curve.Cubic": "e61bcc4b029dd756d13abb1324cf03e227e2e7461262796f61ce3857b0e8b715",
+      "Curve.Improve": "66dae8fe770dd485dcc5deba4f721ad8879962c3c597b728c060adae13440708",
+      "Verify.Cover": "29cfa8729146e278a8e5c21f2fee3b02a6d58d28555bdea9c4b6f37d127df5fb"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "0ace2a1747c63baa115943b66d610242c9ce88e7072567c0f9baeaf53443ead8",
+    "module": "Curve.Slices",
+    "object": "c360d5428429b78e7cf2bee29eaa682fe6969d80498ad025ecc5d556122f1f71",
+    "ok": true,
+    "output": "'L128.Curve.Slice.sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Curve.Step.sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 5.31896,
+    "source": "b8194460dc6c461df01575f035b1faa79056449d74ef718e70ef684682912b34",
+    "threads": 1,
+    "utc": "2026-12-12T12:20:35.350503+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Curve.Spend": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Curve.Mark": "c8ae012034ef66d136331a9e17e70f0d547e56570bd73191a71e532e5bfb305c"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "37b9173a553e13ad8f087d5a4d9acb08323d4f9a1eca845a8451ecb418939bc6",
+    "module": "Curve.Spend",
+    "object": "6f3be1fa46ee3c5a8a1887e52a8c920eac6a3873c79e4692cdd1b5155414e774",
+    "ok": true,
+    "output": "Curve/Spend.lean:63:15: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nCurve/Spend.lean:63:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nCurve/Spend.lean:67:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'L128.Curve.Reserve.Scope.savings' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Curve.Reserve.Scope.lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 7.05379,
+    "source": "e66e498e7238d65aff970ef86997589c42d7e8776f9967be74461ba136b7f362",
+    "threads": 1,
+    "utc": "2026-12-12T12:39:16.553439+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Curve.Squares": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Curve.Spend": "37b9173a553e13ad8f087d5a4d9acb08323d4f9a1eca845a8451ecb418939bc6"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "58ec9ca2af11f7efb67e51890011e16aa0c9a70a2db5241c24753a19c3c4315b",
+    "module": "Curve.Squares",
+    "object": "698a6d5ea1580ccb1fb6d066799bd37e4da7c38879b0e4c18191aa44721f8302",
+    "ok": true,
+    "output": "'L128.Curve.Reserve.basic_schur' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Curve.Reserve.retain_strong' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 5.21008,
+    "source": "ce0b8466e87cbc4dbd6887f1ec0191c8c60f84c1613a400e1d0bca2463694d4d",
+    "threads": 1,
+    "utc": "2026-12-12T12:40:11.658892+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Curve.Taxes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Curve.UseReserve": "ae8493b75cff8cb208e344969a5fa9964f25e78727135ae40a691bce6106e70d"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "e8bfba21f11603898dfd3df95e8693d7b8a042578f1ee2e44b40fd38bac4520d",
+    "module": "Curve.Taxes",
+    "object": "f12f76e19d7e5c07ce1b9f254c41e6928d724e558ff4a51bee52d6840e7e1a66",
+    "ok": true,
+    "output": "'L128.Curve.Reserve.heavy_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Curve.Reserve.light_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Curve.Reserve.left_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 5.10196,
+    "source": "8ea8c3faccdefda413abaae4b616693a4d782817d9e0624c1173f4486259e42d",
+    "threads": 1,
+    "utc": "2026-12-12T12:42:13.523257+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Curve.UseReserve": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Curve.Squares": "58ec9ca2af11f7efb67e51890011e16aa0c9a70a2db5241c24753a19c3c4315b"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "ae8493b75cff8cb208e344969a5fa9964f25e78727135ae40a691bce6106e70d",
+    "module": "Curve.UseReserve",
+    "object": "fd6b40f5ef62854b0f2357e577e32740176292006562c595fe417f96c4d550ad",
+    "ok": true,
+    "output": "'L128.Curve.Reserve.Scope.schur' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Curve.Reserve.Scope.retained' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Curve.Reserve.Scope.quota_forms' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 5.98645,
+    "source": "e93f6c4fdf81a4e2c9f42e7154a70fc3125b26b8d73a1b92b43e646f225b35f6",
+    "threads": 1,
+    "utc": "2026-12-12T12:41:24.125287+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Curve.Witnesses": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Curve.Chain": "850684533d68a04948c94dd70b34bb6437c76f174151f88e22756d9940d413d0"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "90644e401f71cb31dcce93d38990eae1f9b7d39cbc0ddf4a67a5680d65cb9894",
+    "module": "Curve.Witnesses",
+    "object": "5cacf86e853a5cdb029b80bcc5b1926cadd3606d212fc4cb2929c4b4c3bf5f97",
+    "ok": true,
+    "output": "'L128.Curve.certificate_size' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Curve.stages_ok' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Curve.pieces_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 9.8738,
+    "source": "c3dc48f0ad79683d90a3c9aa47f0df168973edf31f59a6672cd41edb49e0a2f4",
+    "threads": 1,
+    "utc": "2026-12-12T12:22:20.488253+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  }
+}

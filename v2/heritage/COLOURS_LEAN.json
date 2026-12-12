@@ -1,0 +1,776 @@
+{
+  "axiom_reports": {
+    "Colours.Atlas": [
+      "'L128.Colours.accepts_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.covered_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.accept_signs' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.append_ready' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.ready_complete' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Axis": [
+      "'L128.Colours.axis_earns' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Bands": [
+      "'L128.Colours.sideG_earns' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.sizeG_earns' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.sideV_earns' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.sizeV_earns' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Benefit": [
+      "'L128.Colours.profile_scale' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.smooth_profit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Centre": [
+      "'L128.Colours.root_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.profile' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.Profile.relabel' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Choices": [
+      "'L128.Colours.selectE_earns' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.selectJ_earns' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.selectToward_earns' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Class": [
+      "'L128.Colours.independent_cap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.D_cap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.Suite.mass' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.Suite.rho_eq' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Coins": [
+      "'L128.Colours.single_mean' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.double_mean' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.exists_coins' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Complete": [
+      "'L128.Colours.Data.terminal' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Dossier": [
+      "'L128.Colours.Dossier.positive' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Envelope": [
+      "'L128.Colours.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.class_interval' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Exchange": [
+      "'L128.Colours.pair_slack' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Factor": [
+      "'L128.Colours.Data.admissible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Gram": [
+      "'L128.Colours.gram03' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.gram22' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.gram41' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.gram12' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.gram31' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.reserve_earns' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Graph": [
+      "'L128.Colours.adjacency_energy' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.graph_case' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.discrete_case' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Group": [
+      "'L128.Colours.group_pay' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.Due.pay_le' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Intensity": [
+      "'L128.Colours.J_sym' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.E_add' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.E_support' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.E_zero' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Ledger": [
+      "'L128.Colours.pay_plain' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.Setting.relabel' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.draws' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Main": [
+      "'L128.Colours.weighted' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "'L128.Colours.intensities' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "'L128.Colours.physical' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "'L128.Colours.simple' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "'L128.Colours.ordinary' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Marks": [
+      "'L128.Colours.sample_part' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.Coins.toss_both' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.edge_real' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Maximum": [
+      "'L128.Colours.collect_exact' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.testView_sound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Orders": [
+      "'L128.Colours.Data.all_orders' depends on axioms: [propext]",
+      "'L128.Colours.Data.all_names' depends on axioms: [propext]"
+    ],
+    "Colours.Paint": [
+      "'L128.Colours.paint_exists' depends on axioms: [propext, Quot.sound]",
+      "'L128.Colours.paint_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Part000": [
+      "'L128.Colours.Data.row0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part006": [
+      "'L128.Colours.Data.row6' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part012": [
+      "'L128.Colours.Data.row12' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part018": [
+      "'L128.Colours.Data.row18' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part024": [
+      "'L128.Colours.Data.row24' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part030": [
+      "'L128.Colours.Data.row30' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part036": [
+      "'L128.Colours.Data.row36' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part042": [
+      "'L128.Colours.Data.row42' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part048": [
+      "'L128.Colours.Data.row48' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part054": [
+      "'L128.Colours.Data.row54' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part060": [
+      "'L128.Colours.Data.row60' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part066": [
+      "'L128.Colours.Data.row66' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part072": [
+      "'L128.Colours.Data.row72' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part078": [
+      "'L128.Colours.Data.row78' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part084": [
+      "'L128.Colours.Data.row84' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part090": [
+      "'L128.Colours.Data.row90' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part096": [
+      "'L128.Colours.Data.row96' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part102": [
+      "'L128.Colours.Data.row102' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part108": [
+      "'L128.Colours.Data.row108' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part114": [
+      "'L128.Colours.Data.row114' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part120": [
+      "'L128.Colours.Data.row120' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part126": [
+      "'L128.Colours.Data.row126' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part132": [
+      "'L128.Colours.Data.row132' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part138": [
+      "'L128.Colours.Data.row138' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part144": [
+      "'L128.Colours.Data.row144' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part150": [
+      "'L128.Colours.Data.row150' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part156": [
+      "'L128.Colours.Data.row156' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part162": [
+      "'L128.Colours.Data.row162' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part168": [
+      "'L128.Colours.Data.row168' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part174": [
+      "'L128.Colours.Data.row174' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part180": [
+      "'L128.Colours.Data.row180' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part186": [
+      "'L128.Colours.Data.row186' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part192": [
+      "'L128.Colours.Data.row192' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part198": [
+      "'L128.Colours.Data.row198' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part204": [
+      "'L128.Colours.Data.row204' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part210": [
+      "'L128.Colours.Data.row210' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part216": [
+      "'L128.Colours.Data.row216' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part222": [
+      "'L128.Colours.Data.row222' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part228": [
+      "'L128.Colours.Data.row228' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part234": [
+      "'L128.Colours.Data.row234' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part240": [
+      "'L128.Colours.Data.row240' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part246": [
+      "'L128.Colours.Data.row246' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part252": [
+      "'L128.Colours.Data.row252' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part258": [
+      "'L128.Colours.Data.row258' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part264": [
+      "'L128.Colours.Data.row264' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part270": [
+      "'L128.Colours.Data.row270' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part276": [
+      "'L128.Colours.Data.row276' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part282": [
+      "'L128.Colours.Data.row282' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part288": [
+      "'L128.Colours.Data.row288' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part294": [
+      "'L128.Colours.Data.row294' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part300": [
+      "'L128.Colours.Data.row300' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Part306": [
+      "'L128.Colours.Data.row306' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Colours.Physical": [
+      "'L128.Colours.attained' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Pivot": [
+      "'L128.Colours.selectV_earns' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Prefix": [
+      "'L128.Colours.fixed_5' depends on axioms: [propext]"
+    ],
+    "Colours.Price": [
+      "'L128.Colours.cost_half' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.price_increase' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.can_complete' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.deficient' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Quantile": [
+      "'L128.Colours.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.quantile' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Quota": [
+      "'L128.Colours.quant_pay' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.quant_mean' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Reduce": [
+      "'L128.Colours.after2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.afterJ' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Reorder": [
+      "'L128.Colours.Data.confirm' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.Data.orbit_check' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Colours.Sample": [
+      "'L128.Colours.Coins.toss_mean' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.Coins.toss_pair' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.valid' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Scalars": [
+      "'L128.Colours.large_earns' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.thin_earns' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.tangent_earns' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.pair_earns' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Selector": [
+      "'L128.Colours.smooth_mean' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.variation_zero' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.trade_scale' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Separation": [
+      "'L128.Colours.paid_expense' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.transfer_defeat' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Spread": [
+      "'L128.Colours.spread' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.trade' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Squares": [
+      "'L128.Colours.square_pair' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.square_triple' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Swaps": [
+      "'L128.Colours.swap_mean' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.swap_affine' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Symmetry": [
+      "'L128.Colours.view_reorder' depends on axioms: [propext, Quot.sound]",
+      "'L128.Colours.reorder_mean' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Threshold": [
+      "'L128.Colours.slope_range' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.slope_reserve' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.Windows": [
+      "'L128.Colours.Panel.earns' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.Band.earns' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Colours.WingMeans": [
+      "'L128.Colours.nonneg03' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.nonneg22' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.nonneg41' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.nonneg12' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Colours.nonneg31' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "compiled_checks": {
+    "Colours.Factor": 1,
+    "Colours.Part000": 1,
+    "Colours.Part006": 1,
+    "Colours.Part012": 1,
+    "Colours.Part018": 1,
+    "Colours.Part024": 1,
+    "Colours.Part030": 1,
+    "Colours.Part036": 1,
+    "Colours.Part042": 1,
+    "Colours.Part048": 1,
+    "Colours.Part054": 1,
+    "Colours.Part060": 1,
+    "Colours.Part066": 1,
+    "Colours.Part072": 1,
+    "Colours.Part078": 1,
+    "Colours.Part084": 1,
+    "Colours.Part090": 1,
+    "Colours.Part096": 1,
+    "Colours.Part102": 1,
+    "Colours.Part108": 1,
+    "Colours.Part114": 1,
+    "Colours.Part120": 1,
+    "Colours.Part126": 1,
+    "Colours.Part132": 1,
+    "Colours.Part138": 1,
+    "Colours.Part144": 1,
+    "Colours.Part150": 1,
+    "Colours.Part156": 1,
+    "Colours.Part162": 1,
+    "Colours.Part168": 1,
+    "Colours.Part174": 1,
+    "Colours.Part180": 1,
+    "Colours.Part186": 1,
+    "Colours.Part192": 1,
+    "Colours.Part198": 1,
+    "Colours.Part204": 1,
+    "Colours.Part210": 1,
+    "Colours.Part216": 1,
+    "Colours.Part222": 1,
+    "Colours.Part228": 1,
+    "Colours.Part234": 1,
+    "Colours.Part240": 1,
+    "Colours.Part246": 1,
+    "Colours.Part252": 1,
+    "Colours.Part258": 1,
+    "Colours.Part264": 1,
+    "Colours.Part270": 1,
+    "Colours.Part276": 1,
+    "Colours.Part282": 1,
+    "Colours.Part288": 1,
+    "Colours.Part294": 1,
+    "Colours.Part300": 1,
+    "Colours.Part306": 1,
+    "Colours.Reorder": 1
+  },
+  "dependencies": {
+    "Balance.Gram.Positive": "4b0cda4e3c3f73cb07e778e75e35454c4faa0ff9e292a482e24984f753340a2d",
+    "Bound23.Lanes": "6f4c505221b1b972b84b47d56149089e506428bf75d8daa084d77424680bd4cf",
+    "Bound23.Minimum": "f208d20099097ac464fcfbb72525bd38a327376b96413f49108ee06b45379646",
+    "Bound23.Rounding": "0bcca3cd5d83c91c61a8c6d789fd4e778e9264c01cdd953a8449b0ec75ed9e01",
+    "Bound23.Sums": "d79ad66e0c028b8495432ab30e3bd675d83ecc407fe097ce4401316489392429",
+    "Bound23.TermReader": "35d42487bb79454596bc43116d9d7c0f7a2a9cfeb2ecc0a0514d796e71d46257",
+    "Colours.Atlas": "403d59e90777a4b49cf69194d17cc13207261647a5ebbadc1321ae3146083d0a",
+    "Colours.Axis": "bf42b88254c2c9e3491e99c9b3c7c7707e4c969899b0c00f403741e77cdf9aa6",
+    "Colours.Bands": "5451b926fb14ed55daaee9d7019abd7c82393ffdc6bde12b76a905b1e4378a4d",
+    "Colours.Benefit": "0ab2166451cadb2e24d5580465844af48acb93a21d77733efaf5d96f275ffa23",
+    "Colours.Centre": "5c280a0fae851622e5918e58ab86b9bc5f2cf947f0b93fd893b4cd69f17a0725",
+    "Colours.Choices": "598e1da43778ed690370d0a095a72c026ae40ec9ff1e05ef27c090f54dc607e3",
+    "Colours.Class": "0f63963d194d7f545f562c3533b99100e0a8702a8a58c4244fd1c1611dbc681f",
+    "Colours.Coins": "1afde2384dfa7173125a37e9009d3d6393347c31ec65edfda7833b439dacedb0",
+    "Colours.Complete": "3ebc6b2f891ed8b30d22705eada2ec8d73fdf9892825150600c37f6546447b3f",
+    "Colours.Dossier": "b6a728adb2cb39bba83cce01881fc45df2c0498c3e8412e02e05e81e55a119b2",
+    "Colours.Envelope": "d838328ff925d448bdc7f142629fd0d1a0e389de4733cc448f9dcd6821c46298",
+    "Colours.Exchange": "6585ea51d33c0e51ef21a2a75ccf008a9f6e825a33421755fdebbe30a945d7a8",
+    "Colours.Factor": "82377d34268605198d21d06b4cfdfdad25b4d415781689a2a9763fca6c681ddb",
+    "Colours.Files": "4b1ff95585801b2f6875dd4e223e6e70d27cf27ae041a0759018736085b72a3e",
+    "Colours.Gram": "28055536867c721feb8ef010d414e5aa4d5c7a47a6fa4e27c348137cce4cac1c",
+    "Colours.Graph": "ae37550f0115a72f2389724a373c4902610dba75888fce87aa6b3b99409a60b8",
+    "Colours.Group": "f639884b1ceddd65584c7d6d5e2465fb23922dedc024e7509339a648b10dc84a",
+    "Colours.Intensity": "695f8044d3734a5dda484693741437ec31df6267e932f6b0b1d5e5671c7f2738",
+    "Colours.Ledger": "fff7f6891a0cff5440bb431eede2a2e42efce598d1e9d3adb581b79bba528e0f",
+    "Colours.LoadOrbit": "651e18e0d607e68f776e62a8693e71d673c6f08fb5553c4fe4b0de78f5773c19",
+    "Colours.Main": "ad302e76aa509f5f601ef36bc8befde3f92980ce77a52f668f585c9b89d17ad6",
+    "Colours.Marks": "d74df776747fdfbea65df842d6822b5ec9194b975497f51324169fbb4c35f66b",
+    "Colours.Maximum": "4c22b6f4145dc42f7ab145dcd5da26bc4c09f16da7587580ea3b25d99ed547d0",
+    "Colours.Orders": "0418f5cbf717ff496c9a75cf40b9ac70b26a939d308f57b92d22d8b991170f58",
+    "Colours.Paint": "bbf124bcb5efaf7963a7cdc3816b82ddc4f18a796d834699a14cd2b597597391",
+    "Colours.Part000": "7aca7f79d2ad326d0493fd76356e316a5525d53a52a17b6316ff3b903651ab28",
+    "Colours.Part006": "130a6272e06fadc3477f70725dcbf36202b298ba24682b0769fd96599d1c45ec",
+    "Colours.Part012": "108f7e43e0645d84f5d7ebc87c5ce2c6daf63cb22d7a7ea6968ad37edcd60392",
+    "Colours.Part018": "56d24b3a6b2cec87e2bc4954b79a6fa7b7dc6f843c42c65d141958bcad697356",
+    "Colours.Part024": "0d41f76e8d589bc88c80e9803552c383691cd299ca186ac6210ec8814dd5bcb3",
+    "Colours.Part030": "33ae21c49a64ac6367d4376d138a691cc2700f9aadaad1b610b5c1999bb3061b",
+    "Colours.Part036": "7f64353870cef276a0729d1334337da000c60b5e52b9330472223cdeb532e796",
+    "Colours.Part042": "466f3eb76f169975ad38b84be96da13c08d9e70774381d5ff5d3cc2e65670c88",
+    "Colours.Part048": "f4888bbd52e6f92ffd58eba729b0521af67e1fc25962c7a9669433d73526ec54",
+    "Colours.Part054": "fd420f768d1d4872d10acc2b6ec7ad4ae206e8f4f74197f96397ebfd30d3ad3a",
+    "Colours.Part060": "9f5c2fc94c05323bae98ed1ca807ab66ec3fef545c03fcda32ccabf93c2232a3",
+    "Colours.Part066": "2945b76a134defd638792b786bced19d6df5997f484f51a8418db8eb9aea70ea",
+    "Colours.Part072": "08c43becc806b8d5ed3caa3b59871dfbe081bd93d310a35878617921ee1076a7",
+    "Colours.Part078": "c497ddfdb0da49dbeb635a001822f9a576375e1b1adcbde6cef14f5519bee163",
+    "Colours.Part084": "5e511b1316a6ac5710ef15d3058b2937ffbdee8787dc8d5654cb9c133cdf3964",
+    "Colours.Part090": "71d5b0c61c1b8912f02ffc06339a3e764693280a0cca4641c484a005cac1ea15",
+    "Colours.Part096": "77082f0fb878ddc8d7c7a53bd10b9832d857a40cc3740995c7876138db33b4bf",
+    "Colours.Part102": "416d602d6f010a196103e45ee14a3dd41ae38836832492139e8dd406757811d7",
+    "Colours.Part108": "0886730b4a21a0365a1cf78322621a09be447f8cc6b44b55578fae9df8455932",
+    "Colours.Part114": "9080dc4d4f76b1b1c3d1c7e68d89ec19829b63c82313ff18e0d81202f37a026f",
+    "Colours.Part120": "adac7bf1e0aa5c5723e413817590f43d8ba17c3c2708aa1182bef7aee92981cd",
+    "Colours.Part126": "33a8788a4e7a320f0b787edbd4c436d4f97a521db2f88e708aec78a7a4f6a684",
+    "Colours.Part132": "6ae6308bcb99031919159ddc09ec6299093454c8687856977d6a1e7053bbc1a1",
+    "Colours.Part138": "e56eeb862d9a9714ca1e78b9b38b74c8105a40843c9919989521be915f12b639",
+    "Colours.Part144": "0ab3cd0a877d716b265f1c0ab2fa634ec6fac9ae13c4946c4b5e44a9e077e1f0",
+    "Colours.Part150": "0aa114a025e84b1a83e38d9746d50c51eb1c770b1432a871d8676bbf8187a37a",
+    "Colours.Part156": "88e876c4871bbacb510cc3623896310ffe94e573712c6f63e05aebccdb1824d8",
+    "Colours.Part162": "ce70e17759f276314b118ddb9f0d461427e475bc9e9141300af6881d3ff6939a",
+    "Colours.Part168": "8a326ddcb3912e80b7d950fbf98a7cc3975e110acccf6391af1bc21cb68a5fa2",
+    "Colours.Part174": "246516fe2d861f04b57dea150d76f642ece519ff9d7c7b2c3f7111e744663b08",
+    "Colours.Part180": "52caa1e8d04884c50d16822e92325a67e67cdaffb7a1d753b79742670e3cd883",
+    "Colours.Part186": "529cb9a43ec249d2c95e08a08037ffac708801cb0386728c880aefb358e18909",
+    "Colours.Part192": "0bc770748e1483c1ddc64c55a2e490e520733610cb2e91d153698a4f7c8083b8",
+    "Colours.Part198": "684b82ff792bf88ee0b6709843c7b8a09f3f5cb5ac40d8d842d936952514345c",
+    "Colours.Part204": "fc118a0cb28008f906da92ce55c5deaf6015878b8b964f8c922b28b3a13e4162",
+    "Colours.Part210": "43c6386cf0335b4d0b0c03c46ef9701ca5d4a1dde3297884c1feb230f640f409",
+    "Colours.Part216": "2b227e94507ca6931ea97154b4e46ed0298121b68240d056e934834ac5e69334",
+    "Colours.Part222": "c57cdb733fc6f0a16a7e6b84bb960803bc80558ea499f7eb2e98fd6756b0024c",
+    "Colours.Part228": "0218f0e21eb2b833ae115a0d290b4dd490588519425aff2820a90030598cdd43",
+    "Colours.Part234": "3f9cfc5acbed854cec41c36971849a767a8a22201bde75bc2136d71fd25f2bc0",
+    "Colours.Part240": "f12ef01b73d2b675bccc420a621e6b69e1611e8f4142f31d13abb082bc463579",
+    "Colours.Part246": "81b165e26233af35b4ea6402c2afebb023553d6d53dd77bb78358a4ddfa1cb6c",
+    "Colours.Part252": "a176891dde07cee0edbe92e9859e16dc39386f424abd06da0f6e06c98e515b08",
+    "Colours.Part258": "72bc706d5981d584f75a878208905360eb940edc404a76b66158eebf45884c7f",
+    "Colours.Part264": "bed6dfd6c6dd0c9e264d84ee3947b68ad64f683181c67b8ede58224bd34a11c1",
+    "Colours.Part270": "3d8ab937ca35688f22a860722ab1ca15abd69c0a86bcc713b0b1b8dfc18b5250",
+    "Colours.Part276": "db7e26f9426aaa057b9d806e1b3e19e88ffef55faa6c038e66a650202fa647ce",
+    "Colours.Part282": "019cfe8de6fb1dae898e51fc4748fe44506cc81eca02a21a04ebee9122109dc9",
+    "Colours.Part288": "b651a894cb81da318c0bff7c504887f7e74dd705b88dc1d90ad00fba4baedcbf",
+    "Colours.Part294": "5c330151eca4b2f855fc0938938da8b0418b67664002771ff1d03202fb432bc0",
+    "Colours.Part300": "2140e8ffcdf3945e43aa45c472a38e417b4919c70b8e20eb3c6ac601f2af9fd4",
+    "Colours.Part306": "5513d5c828244bd82153a522d087a85f011365c2d059220878eb86d69de55b6f",
+    "Colours.Physical": "e95e9de0d02db09f788cbba2d0de024c001f6f1a60eeb5a12b8ef6f8697d163b",
+    "Colours.Pivot": "3ff8775489ebeb4e35d291999566650e0721999b3230ced1a86491a2731fa471",
+    "Colours.Prefix": "b522bd1abc7abfaa75a379abebe7d4ece8b57c215de7ba459fd72f0049ee5545",
+    "Colours.Price": "2f1fde7218014c12779e710ac5733f77efb1b381f20bdd8bda97e4234bcc0e7b",
+    "Colours.Quantile": "04374f33acc22408758af34f45c5a7ff14c2f13f3520b81ba68fe682072f5173",
+    "Colours.Quota": "8f77dfeaafac268659223c5c80bc05032dd5197beee514976f45194352e0e22b",
+    "Colours.Reader": "c23703406c49665077f9595d8740efcbe431f13b4331173480c51a0c0a6ed065",
+    "Colours.Reduce": "ad3ee26f35001633b09a40773c852a791fe53fdfeb69d38fc4e9e128c86bcfd4",
+    "Colours.Reorder": "a04af2c0bd7344fba8109c423dcafd6f00e72cd6561b7fa7f76b7d0e6bc23699",
+    "Colours.Sample": "f0f9a4fd1d5045696b29aab9c76b913090ccdc6abe07283949e9b6da19f1e373",
+    "Colours.Scalars": "f451c30ea553ab9f73413b37c7b83810457befdf24a657315343416da54a70fd",
+    "Colours.Selector": "710c8fbe567b592851d4d65d1c61fe1819d8dbf5f2d8a6ad276c229811d6f4f1",
+    "Colours.Separation": "9ffd311fb0b08eb33e5f0268853aace2919d5fe279734ef8d18b1af9f0ca75ab",
+    "Colours.Spread": "f8e7cdcfd5fcd94258ef976bea3c463e65aa7d9f53c7717503fa421d16e13a92",
+    "Colours.Squares": "35f04b6ccbc6180c945147f91ef613378aea3dc14bff3ae57244ea364250e7cc",
+    "Colours.Swaps": "9e3a115dea15e9204e69452ab7647fa93313d1d3048f856b0f961fb384ed988b",
+    "Colours.Symmetry": "e2bd769c5a8bb823d681ca9f751aed584ed14572c811e1bbd7780e96780bc481",
+    "Colours.Threshold": "ca24f8130a06ff876c44255fcf35f7061b5d5d4eeb785b8eca1cc9e7b5174048",
+    "Colours.Windows": "8f630413594c215f27d0009cd0ddc79046a710b5cb7d7f7517de6d5efd4b6d18",
+    "Colours.WingMeans": "d984184f699a587430b1ed694f15714535b209595e67619579f5e51709b01bfb",
+    "Colours.Wings": "79d3ad603d85a1f61339a46c62928b95d90a34c0bab744ee1548e65a314f06dc",
+    "Erdos128.BCLTransfer": "f63996775fe53cbaff8dfcdd8398dc11bcf15c886492706fb5ae330015e3c7b8",
+    "Erdos128.BCLWeightedTransfer": "71825c8b50ec85f790bf7543fe2c18dd6f1fe426463f8c32409c0b78a5a4be83",
+    "Erdos128.BoundaryGuard": "bdf4f9b27da53de69d3f6f0dd5fa9d564ae8584a5e9ff477699d1687c3ba2305",
+    "Erdos128.CutHalves": "7cf12f5ae024cdcdb98e5914089497b5b57993d9cfc413350577759f6db99a21",
+    "Erdos128.Definitions": "45e0dff1f12fe6d66b1c6eb77bb99b01890f36d8b39e9a459ddceb40ccf27fc8",
+    "Erdos128.DeletedCutCompletion": "c542cf1f7fa6d0fd628be73121c84773d7993194b71e90fe5cffe939f043cb65",
+    "Erdos128.GramFactor": "03e16cea3a96e07dc9c0db1d70d0cc3f4b6744edc54f9c72c0f24990d7d6ae6b",
+    "Erdos128.GraphMoment": "e026c3183315a16bd49ddc949e069ca89a1bbf03df993a3e61fc3337675c65d0",
+    "Erdos128.IndependentCompletion": "28c708e6ab5685307d7fdd7338b192126e809a12a2d9fe68ee68e853096f23fa",
+    "Erdos128.MixedMoment": "7a60e94ac699acbdef4aa2b1c3c5a23f2ffbe8a7875ff31c4432f6edecbe58b8",
+    "Erdos128.NormalizedMoment": "f2f15bedcfcf60a17558bd6286041e334d8d7f4c0b01c23680ee66566db0a632",
+    "Erdos128.OriginalDomain": "a934151966c89b2214ecb3b319d6d71df995bdf9abccd7dffbea72e45a91e279",
+    "Erdos128.OriginalMoment": "2ae3f9d77998b32ded4433901f6e43a38d4ceed9ca4e9ee21795b016197d055f",
+    "Erdos128.OuterReduction": "6be0cded38688e66e0dd5fe96643a189e8a4f5ede70bf81e8cc0627fca4e6e4a",
+    "Erdos128.PhysicalDuality": "476e67b2a2715f3c73be7aca6bd65e0d42d4ca6a4e34e4c82b65d9c802a91451",
+    "Erdos128.PureProfiles": "ea1299587635bf8ee32140f4075dbed454231759da2b040697bd295a59ca7479",
+    "Erdos128.UniformPurity": "c56350cf230098dd830cdf4c231de6e4ca1e62df1360baec58850e4ca0de48db",
+    "Erdos128.WeightedMantel": "08d402228399ba0ad9c40eb855325e98df007a56af0ee2f38dc4bd8cbb00bcb9",
+    "Even.Binary": "9bd14a20cd607beb8d014da868705e420ee867d19a840ed0dfe7d9832727137c",
+    "Even.Deck": "a0d68ed3ce29f5caf11d82d17a6e0126dd6bd1477f97d46d4609205e500de240",
+    "Even.Sample": "f207802170f8867dc4df3b3e3698c3b95c85fa283256fdce6d87764be7ec4164",
+    "Even.Tables": "df0141001d1d31c8abe2dcf1bffb187e463670ced29dbeb075e04b624297ea65",
+    "Even.Word": "50fe341503841bfbab71abc8f2ae45a8945e6c468147d96aa9c146c5dc09e991",
+    "HostData.Plain0": "b04d6f70e12e56fd4375f3707523a9611921298a75b7f8f6301878d005a91fbd",
+    "HostData.Plain1": "c2f55e5fc870782b1cb5586cbfd27b3d1bed23bde18f09f475090af08337437f",
+    "HostData.Plain2": "65e6f2cb7e3a54471d512d6b74aa732d4da46154be59f74ecde08fc7a3731da9",
+    "HostData.Plain3": "0c36f55cb8d8e619f66a7e18dd1c23b73596ac428f52601e2406d5d042190651",
+    "HostData.Plain4": "39502d0fe00327ee376a91dac838f7c011618312eef11349194622f718d4a1d8",
+    "HostData.Plain5": "681280a2a67682da69244c8f4fe4c42108ef7eb3b04be26a39b2e2ef3d9f0769",
+    "HostData.Plain6": "7ac56075b55f94e447d7b79ca4baccda294a4f631157ff028b5dd5e3ad6ed0ae",
+    "OMA.Sparse": "9ea06463658d652d19f0ecdd5090ce4f1cbaf6917d1d3629d833cb408078ec56",
+    "Region.Cut": "0fd406597e2fce2c286224e18bc71a3cd9e0de4864c2d9fd2d0806dff91a2750",
+    "Region.Cycles": "bc4266b8dff830b91f56b0fea3f6eca0b3eaed6861e7136291fcd1e9ad108838",
+    "Region.Pair440": "7966ef98174ef42bcea418e747f1b301bef58bb72e63de2dbbf7116330eecde8",
+    "Region.R609Cert": "fc76bf16f3ef0a2dafaa0b3e256167d56467bf27fe136b9bd4ad5477c1b8134e",
+    "Region.R609Scalar": "387ab466cf1102263d12456d8452efa21f8df45eed58224032c44fe29ed47466",
+    "Region.RazDensity": "eb966287cda7b7d163c2a809a6f803c6101b48c85f55c56af125e69835c2a503",
+    "Region.RazHalves": "302d1253e4b982f690c7b55616f15aa89f6ecef59e5bc083a1a2b2e50f3bedc0",
+    "Region.RazPolynomial": "c636f5cbcc3ab791cb4fd10f3e9866a05155c379e7b33755447688e8b417f27f",
+    "Region.RazScalar": "70d0d2aebff5fa896266a368570830d821b6c4f8d44a5096f75f83197d91ffed",
+    "Region.Surplus": "80c3ac4850c31e7c3cc7367144c31dd13b6ab4a6dfc9d62f3a9f45431b8d292c",
+    "Selection.Columns": "3060e40fd34d13acacd82451e472a605ced86565de86e4e0a0f0ab104c1c35ba",
+    "Selection.Input": "47488c8cfcc875496d23c9abcad551d58b9012fc75bf34511a2029ab573dd9fb",
+    "Selection.Transfer": "970b9bafb8d7b71f2754c994da9e1b833742e66c77c95f5a4aa5f71fc2857fdb",
+    "Universal.Centered": "a597898de7a28441c57639b57d4677529ed6fb114712e548008768ffc7325e67",
+    "Universal.Deletion": "ff247e0686a297c38fb517e470f69d3d9a208632e4fc257bc6c437186b27b836",
+    "Universal.Density": "b3c34968557390d88e418f22f8aa5f0e4dd4f0e5b905dcfa3646e9473e5b9291",
+    "Universal.Finite": "58d14d57984ce92cb9c57223061cb4b3e730fa1e83e78edae5b6236e5f82dbc5",
+    "Universal.Integral": "4c2a4ae5c37b67e8044109d5bcc4a6e6cb1c6a0a1cbf83b48bdba0c4d39ead64",
+    "Universal.Moments": "63f1faa43b6af6b6050099c4126cadf4dc92d2ab640004ff9be1c2079240adbd",
+    "Universal.Round": "5e4bbc49202c0e21d9b9e5b5493970e4362e8956b241efbfe08186b8df607260",
+    "Universal.Sampling": "5f6833769ddcd50d5d1f7b859ba55c45cd78c4c8bee87673c9300d907bc225c3",
+    "Verify.Bernstein": "faf10c6eeb0d586b31cdb42399768cc65861248b2b44f7185baa72fb55c0b50e",
+    "Verify.Ceiling": "9967c651400e5cda11696c2d9ca154cd21a15bd06e895e265c81083d17909f38",
+    "Verify.Chart": "b508f0a043a9da0fcb7251e498b1ae41a49e13290e20f6e923448ea8ac9f530e",
+    "Verify.Cover": "29cfa8729146e278a8e5c21f2fee3b02a6d58d28555bdea9c4b6f37d127df5fb",
+    "Verify.Exchange": "3c7b542e6c52d750e8490056f13f17d2af9be04e9f594ad709e5f510dff56f74",
+    "Verify.Extension": "95a34fbdbe87683ff700fd32c4ca924d588825e9e23fd175b28c41bbd33cfa7c",
+    "Verify.Fiber": "cda9eeeba35e2834b82ff04064f5d31ec0c3457af4504af42d609e294b4f96f9",
+    "Verify.Flags": "a4f22097802e8ed8294c886026d691e5d4f3ccb73183f0beb0a14051f4518cfb",
+    "Verify.Host": "90e85f6e2096b417513f7a6722b4f879cc0449f93313755f860c0c351171b8a1",
+    "Verify.Permutations": "978ac9a7f6f33264d54f01e51d2277c39b1773aa1ad5d9e35bfd8395e7e41110",
+    "Verify.Pushforward": "194cbac3e9e9ef7f78d8a9ff594ec9345351c6097c8204302b02f729f0f6fa99",
+    "Verify.ReadFiber": "ffdcda49808502a7426da5380106fd20bd9c2b26f972a7f3d47736390de72fbe",
+    "Verify.Residual": "018bf68856daa3007b758fe0005ec7156fd4fe2d21e9b94d3874097577f903fa",
+    "Verify.Split": "9b57d0816a1e1c539d3881e1e2acba0fd9528cfa2bc823e0108eee1f16dbde03"
+  },
+  "modules": 170,
+  "numerical_data": {
+    "data/colours/E.bin": "f372b5c62604b539145745f3d4d2b27a82586dbe59e3b969450a0cf5c8a8cd79",
+    "data/colours/J.bin": "26401a1f5e270e84d9070826f76cb7fd76a68b4b238abc23a180277481e10238",
+    "data/colours/R.bin": "74e49e283511a43164f01da41a46fcb01f572a8526970afb348006485582ad7b",
+    "data/colours/SZG.bin": "48c584dcac95d4b21d7ab786345a14745b86bf3c4baa64f7d45311ebd8c6fb0b",
+    "data/colours/SZV.bin": "851127672a9deccca673e02d761b6cd508d281023813a290eeae47e9412b31b9",
+    "data/colours/V.bin": "4bc5f056376f5189a8782d1d145acdef9fe1f0d6a14bc55aa3e1adb75b2e687b",
+    "data/colours/assign.bin": "f919f235d94b9fb2cf626f3672f269ba1c3824dc43491696b693bcff0fe9e84c",
+    "data/colours/block00.bin": "3c0364b1bb3cba9208f894cdf1a379efcce4bb4c8374347a3a75c69f65db0684",
+    "data/colours/block01.bin": "ca2db233617ce476dbf1cc95b501350dc0a21bd49a78f5ad025266509dbdc4bb",
+    "data/colours/block02.bin": "c87fcfa8f4cc5336d40e7e8d39b736d11f43231297cca103f3d205ebf4ab41e2",
+    "data/colours/block03.bin": "3debb386338a8ffadda0e9452f0c020b4a0b04b69e6a722b2e0b329925d300d7",
+    "data/colours/block04.bin": "f4b62739e0a01762ec1a8d563cc5ae68431fc91afd8c5cdfd53c42dcce9e48f9",
+    "data/colours/block05.bin": "2b62b379cbc40efd5700c960feb9c0f854d6a1bc806a8eb044c30b4a19fe745f",
+    "data/colours/block06.bin": "fc3eab0fb27747c85df85e60550eb7ba63f2dbc190ca14cb0e6a73d5a26d9645",
+    "data/colours/block07.bin": "13130331f7ecf812da456fe754f607066fa263911bb253dbd989ad4aa05e134e",
+    "data/colours/block08.bin": "d1819e395e9e9700f5200c1679c21677a049539f590d1a82bf709b7252c296da",
+    "data/colours/block09.bin": "559b416417a370a093c5837a701bc257f940145c189a1c113abc25c965b77e66",
+    "data/colours/block10.bin": "910624b04d9ee00ae4663c9a0b1d3904a5b6c5eb2a97b7d45ae9146334451171",
+    "data/colours/block11.bin": "0f8dfac48a8e1529827dcc5c1b470d990bdf0cd2a4a9b73075c5e11300327ee4",
+    "data/colours/block12.bin": "b7b8dba8e3c1d376499295806b5bd674c2b202ffcadca137d8690a8b8f51c59d",
+    "data/colours/block13.bin": "c77d5a16f38976a1c4b2f15412ae7998c2642257f5adfb275ef97c3ca32e63ec",
+    "data/colours/block14.bin": "633f0a2b4eaee837f863aa80369fc3e070b93310d9eed69976da9d4f61914f1c",
+    "data/colours/block15.bin": "5685850d60142a605aecac0e0aa2ff4ac34322ea1c848a33c87ec19ad1bd8fa7",
+    "data/colours/block16.bin": "89f9ea52faf499c6c328475a34fdce6dd814c7b35191b8cea16fa49d9ce66157",
+    "data/colours/block17.bin": "67d6697b410f8949de2bdfcb154998f88d60dc88b3cc0f62725b4f089ceab056",
+    "data/colours/block18.bin": "0df9a0b439ac8207ca6c0149e22cd501da4a9ca9f03b6c563705f11add8a75b2",
+    "data/colours/block19.bin": "42dd22f0949e8ff2569a279c738e9220be1b46db5e0bb3a543f0afa04b580d20",
+    "data/colours/block20.bin": "80fe3957bc6fdb10b5edf29652bc0e938a219d2d3e6f17e0c72c3949cf33dc76",
+    "data/colours/block21.bin": "fa8fe1bfe0a64e816263f90c71d7c7a09d00859bf845e8a4b7766025796988e1",
+    "data/colours/block22.bin": "c8e6e1326575279ba050df3aefa0c33ca8f8c14f753855974e76d3c8811827f4",
+    "data/colours/block23.bin": "881b66f97735ad24d93eb25b5d1c5f65fd141b7db5d97262a4c38474fba8eecb",
+    "data/colours/block24.bin": "9d79c1dc7e62de6c9063bfd13cade268925a66e8defdf77cad6c6b9f45277f9e",
+    "data/colours/block25.bin": "faa420c68dcd10072c08da9a9f06b3f6f3e44228a89aa481cb2632e4b5696bf1",
+    "data/colours/block26.bin": "5a3021cba6b255b57b17425a29d73537dfd5e31ebbd4be0557020b1334224ba1",
+    "data/colours/block27.bin": "f582b96cd1d593577de566965e40e21761fba196107b78a5e61b76e02b316a9f",
+    "data/colours/block28.bin": "408996825c1caa6ab94fa2cda3bca0dae5163052a7a4376e7af24a0cd2accdbb",
+    "data/colours/block29.bin": "16994c8fc72d622653ebf64e4f3c90c20a1bc22a30c89c11d750a8cd9d92d26f",
+    "data/colours/block30.bin": "38180e61c1ae3e33a9a1c30836bdd96f5e55cea31fe3badafb61af27ea63d629",
+    "data/colours/block31.bin": "201cdf368ca08c2a1dead60b4184c3e912a197628d95b67429fa8b38339b93aa",
+    "data/colours/block32.bin": "359fb78f94bab27c6731c5ab16ef0ee5bcb63747e41062ed5b6ccac8c9a3b4f0",
+    "data/colours/block33.bin": "1214414bb57a37cae921be7d539fa8e7a603e3f0f1d8130a1b2a9c1ba1b8170e",
+    "data/colours/block34.bin": "8ddbe4a5d5991c787b565b204e5daf19613e53189316bdafff3b1de50c7848d1",
+    "data/colours/block35.bin": "c0a5dfa0eb5425043c6a4b53202aaad176ce13c91abc94fd40d6eb64f3e35831",
+    "data/colours/block36.bin": "aa0dc6a5ccd6389225cc6eeaedf699b68778d73d17c2fb748553061f6ed54ba3",
+    "data/colours/block37.bin": "2434e657875f2bc7df1bed635082b5c057c6a55f977ec651fb0c0087106da891",
+    "data/colours/block38.bin": "d15a01b177fdebfb2f4678dad73eebb2b33bb5da32260ab7859e830197a3b3e6",
+    "data/colours/block39.bin": "e1b82bb4a732d11758676f41814921409adccfce9a9019e1b97c5dd3a2710288",
+    "data/colours/block40.bin": "63e56b5d50bc40913590d9fe35f22e3f946d7efb55c23924917bf78bb01583d2",
+    "data/colours/block41.bin": "4cf76e22a9c981093ea50471a68c12c97149b8ca0271c152889a36638eb70c8c",
+    "data/colours/block42.bin": "9baf2632fd7eab50a9eb316b2bf23854380c737bebacb62009b114622df024a4",
+    "data/colours/block43.bin": "cf931da481b2b8e55c092b581102534ff4a8ab55b43b4e2ca16d4a6c6480dfd6",
+    "data/colours/block44.bin": "cdaefe9fbf3a8fefe0a45a0bf0e27ea92090524ad134c9b0622f97fc5913a993",
+    "data/colours/block45.bin": "0e3f6cda058973bca6572b0b2a47e8de55d748c339af6c8257fd9534e1bb7719",
+    "data/colours/block46.bin": "00769499e8688987d85440113a001816ca58920fb212b22b829632763587f475",
+    "data/colours/block47.bin": "2e63f88753b3cee6ed73f17aefa71fabb374c1febee4fbd5c209d5a23c747b7c",
+    "data/colours/block48.bin": "f453bfcd062608d3d0dc9039fc32b7ca88683f7fc9490cf045e1e61afab257bd",
+    "data/colours/block49.bin": "880d98775f9a6fd5cf25e3738c04d83c3c1a220cc539265d7cc37e6cdeffc464",
+    "data/colours/block50.bin": "3b018f239e3ba666ef7dd4df6c93a0201f6f53bfde4848955021a78644c86a5d",
+    "data/colours/block51.bin": "50c72f42d2e7dce9643f280dad4d739bac4cdd0badd09e02730647fcad16291e",
+    "data/colours/block52.bin": "ecf4ff0fc84c6c242226239daa8dbd008f8d1ef5c0714aa70e251778c1a0425b",
+    "data/colours/block53.bin": "635f007d99b6ccc56362a0efc929ab178bcdab33b5d400b20fc8b864e19d8ad5",
+    "data/colours/block54.bin": "054bd33bb5474e18162cd462352633fa15f3c2abb94a81efc89da9f534defe16",
+    "data/colours/block55.bin": "4beda3f7ab1e33bcf6add04439fec275849d18d6c42deb5808d0a70b0237042f",
+    "data/colours/block56.bin": "40d71299700994e160d601e60e9e8d6186ff49b2f2bb456e17b01ef9a6cf839f",
+    "data/colours/block57.bin": "e056138948ad4d5ab50ed890e0f5f58fe9e437ac7397fdaface2466bb4e1b016",
+    "data/colours/block58.bin": "f3fa8a5bf1db1cf39e54da390e85e8ab755be1ab21e84f1b7b77109b78f65ea5",
+    "data/colours/block59.bin": "a38ee855531e5b3dd46aee610a9645b691ffc0c25c91e4564f67d9cda8ce3990",
+    "data/colours/block60.bin": "fc916052cd44f06b3ea8c574f1d0966290d34a35914a0c22abb64313b872568a",
+    "data/colours/block61.bin": "3088a1b30c17bbf7f2177f5c380644fb8517df7da65a73ce637272ae86acd409",
+    "data/colours/block62.bin": "24731bcb736f28287ad90ca385590adae02b933e0115df5f1909365f05fbf10e",
+    "data/colours/block63.bin": "49ef1ff779c8fdc248945ba0f2682e1ee0ea33599035f4d721896a43acfde03c",
+    "data/colours/block64.bin": "c5aca149612941a385c31b831af5c644489e5e0ab7383522a0dd4ad907476b47",
+    "data/colours/block65.bin": "3c7e50313cae2728f83a2cc78fd8377e2731995589ff6b0ea4eb9d044733a921",
+    "data/colours/deg.bin": "8fcf1fddc3a81535ec82193fa43fa50a11b961b9c801e53353612875ca1404a5",
+    "data/colours/pairs.bin": "211e1a299609de9fb6c993de503f7684858f59de775b9e5ad1f7508ccea759e2",
+    "data/colours/sideG.bin": "82939ec1379ba2cf0e65fa563353073238e1c541c8f45be11b70a0d40e5a4eab",
+    "data/colours/sideV.bin": "c14f1ea84b9cec263d48200f8c99e63432b54a3056c86054b19413e761853f7e",
+    "data/colours/size.bin": "ce6e6bc0274cd70b7c422b9fdf483c5321cc6457cd150c27a8a6f298896c209d",
+    "data/colours/slope.bin": "112e5916dc1f741f9b18ac417714e3b41480df7b45effaf148c2b79cdce09853",
+    "data/colours/toward.bin": "b619172f5a3027252ca8ab40617d6b3e95f895426af8f3acaed73858d8f11275",
+    "data/colours/windowG.bin": "a86171790cc09d06024ddf67ef00ac138377bd054b139a932d37a5b1f3ff9578",
+    "data/colours/windowV.bin": "0d123ff1ac796b310dd8ae08b25ff79177966ae9e9b8579e16fa44c3cbbe98b1"
+  },
+  "other_modules_containing_native_decide": [],
+  "roots": {
+    "Colours.Main": "ad302e76aa509f5f601ef36bc8befde3f92980ce77a52f668f585c9b89d17ad6"
+  },
+  "sources": {
+    "Colours.Atlas": "2a9513a12d487bff8b606fffe37f66ee9bcccbd313d3e9cc6f4f6b21330edfea",
+    "Colours.Axis": "427b9bef99babf935cbf48e6008639dbc41c91c0233c373d7ebdaf1c909fad66",
+    "Colours.Bands": "f8a7285562fe590a637744c0b901c170886a40b99fc9b126dddf3c6aa3726932",
+    "Colours.Benefit": "0ebe0c5d5d062b5be8278003f1dd71534680e91d18e3c1a0c324690782324981",
+    "Colours.Centre": "c05fb8db2a949d0b52b9942ade1cecca1a4cff97b0c8d7b5f529556e4a7a3d32",
+    "Colours.Choices": "647d0a2729d41bfbc268b562d9a4b4afc0dfe3d4cb48712642919d544c168426",
+    "Colours.Class": "98e9d1ca8e51665afc276536899747ff34f688638c8b964c36c7f6c4ccc74e86",
+    "Colours.Coins": "a6fbe22165fcdc6c6d0661f22c758a93f223e4b67aaf0de6de93b40f581ac149",
+    "Colours.Complete": "eca206209be21f3848a174c3507dead678868eefc50e63dfd2ccacbcbe262111",
+    "Colours.Dossier": "74506f435a1fa481766c8a6f84859657533dc694a2eea449273b1b5103d6472a",
+    "Colours.Envelope": "238606e8e3e4ab645e81da86c4dc8259285f77f2addb58e8349d926cde62dba3",
+    "Colours.Exchange": "96620431ca1e6909f0a00865841bf2b408648c322310e3edb7b51efa52a62a13",
+    "Colours.Factor": "0a631a5443d4ff6b8de9af4363a0abf47c8c95ebac6f9ef7b226a082b311ab2f",
+    "Colours.Files": "6163a2402bc665251dc22c9dad03ba19ea5184e18d66e4300fd31e060cfb052f",
+    "Colours.Gram": "bc108cbb73017d2adc63f280031cd5cfd144c0e7b1b39d649e80e1f82803f8ba",
+    "Colours.Graph": "aa8f49321dfb640570bf753dc9ad13d67f8193c96187ae85795e0b1eca3cf888",
+    "Colours.Group": "fa99dc0b414b5f1907be784514379db2468b0742ea18f99b684783b8eedced34",
+    "Colours.Intensity": "2151eec02d433151c18f4ac513b037647825eec2b340487496e729073af26305",
+    "Colours.Ledger": "49c7e2dfcad9ade914622062d321b3d02f7aa536ae1843bdba727b611d493ced",
+    "Colours.LoadOrbit": "a7c28eae1fa1d97964f58f5c540caa4b4bfa0148bbcb9f3aedf130780d5c6a56",
+    "Colours.Main": "6c969866ce642eceb40c9d09b01ad8e78be36e0b719d5d0869fbba4158b7789a",
+    "Colours.Marks": "683ad7cf3d3426ccc62e640a099b4bcd027d84e007b97ace4e9bbc3acf4059e1",
+    "Colours.Maximum": "e6be8dc3847842baca9da882782e862115a0c40b70ed981a950a83772dffbcd1",
+    "Colours.Orders": "9a80e8b6e8dbd6e3b8bd908d96765379a08035d6272bb87d5bf469f8df80cb2f",
+    "Colours.Paint": "72418ddb024571b2f0b23c368e519cdb9d815a3b570cd6714a477b729cf81404",
+    "Colours.Part000": "f3b40be9995089577a487191c0b741f15658117a8eb1991029fd76331d1dd572",
+    "Colours.Part006": "ff7b15050e94d6af8f3472df0c4d7edae228046abf473a52242a76837beb24fb",
+    "Colours.Part012": "b80dadbb2a6f5ec301db4b179a33db849adea29c01c4396e4fe8c44ae8a60e37",
+    "Colours.Part018": "43fea4fe743ad10dd2e90497305513caca5dd7dbd8d15286aa4623877e5ff901",
+    "Colours.Part024": "a628e234bbdc1d3851f044b34c46a22739394e35cbf5b1ae1cb0a75cc1345dea",
+    "Colours.Part030": "1528cfdc7dd7969a6838cc6219171cf4080d95a37d395be6cbacbb445afb9c9c",
+    "Colours.Part036": "8d1b336301589ce61a636c932bc4c0e4e2807f781379288a005a12e7b72e4c6e",
+    "Colours.Part042": "40a5942fff5ee6342632f98c02de649d7ddc12a340357b8afe0dacd3819739ed",
+    "Colours.Part048": "924105f9ece217d1702dd69d01a515b21ce2aa3e871dbd7fe930a71bfefff716",
+    "Colours.Part054": "f4f1d26e17a5ce1370ebbdac5baf65df214ec84d70fa5ef3918bdfa9eca2b81c",
+    "Colours.Part060": "b64fb20e4cde2d95e3025fbc874185513aa6b2d190f23d5a925eda2de210ec2b",
+    "Colours.Part066": "dfe34830081c67541df4ef3d721d823ef55a940c83de624c29ddfdf0884459e2",
+    "Colours.Part072": "65d81816675ad45765489868102ebad474285644d82570ac1a34293b302ac241",
+    "Colours.Part078": "35d632620af0c5bed44b07d45cfd252029bd9dd7d2841c39b7e389d361876954",
+    "Colours.Part084": "a3860cbcf7ae81a2b70957c39f5f69b44e2106b28590fc9b5d418a50fdd2739d",
+    "Colours.Part090": "1657131a2e9946efc54719bbff352ca3066319d822a0bc2a7c1d99ae32138e9d",
+    "Colours.Part096": "e6eade5b706814cdebd7068d1ac4905489d75542da61aeccb467b400af4b973c",
+    "Colours.Part102": "a142242fb111e724e3365f3eb70a81cfa3eb9172eb825823a689b278cf074713",
+    "Colours.Part108": "d11a5d7e35f47110daf6d6f54dcaf7c8d8fdab7d383b2f9810b6b35e704aa460",
+    "Colours.Part114": "29f3ec37ea7e42ceef598fbcac9623ca59ab8f8e0451b2415f32c69231d83111",
+    "Colours.Part120": "f628ad5a083ff514b1ad4a8b31c30717fb4fef8497a0ff02a033b4d8997321c6",
+    "Colours.Part126": "6adc7f74036f293b4664c4ec5783a85a7a21b49d83e5d224a6b7e7db9e6db6e8",
+    "Colours.Part132": "46ebd70793336b711c9ac88f92282ce28d47be6afe4c07587eb91b7d58fa13a4",
+    "Colours.Part138": "9be917a302c1da1b2396e190eb1f38ec126b4ca8b68b335003e3c3dfd3781299",
+    "Colours.Part144": "d8c2656d1a6cc4f46f143a0664b67b67a434f6b80b679d4ac4bf9d68d9d16a05",
+    "Colours.Part150": "bf0299d1b8df17a96bac391e37d2834b4bcdb78bb56c3301edd4b9efef6492fa",
+    "Colours.Part156": "9ce1479bb6b2f8822224f1447912451bd2b5de07baab8c6c920167febb20b876",
+    "Colours.Part162": "71e7f1721f4e559d246c779206d57a7cc2b8a19e5874f2d43c0e0d847e598227",
+    "Colours.Part168": "d40934ddee58bc653b81566a1b28aae6c535e489f447755b555795857b6017fd",
+    "Colours.Part174": "3f7390f98fe716555ba3d23a35953aa5b7b2cc41e661b1a1c9577783f9743f76",
+    "Colours.Part180": "759bb9c47f542aac5a9704b5001c68a3b8a6d0fb6a4f06d77d15f29cd2190a08",
+    "Colours.Part186": "8b7f23eb709038c293c1e802d1451244e9a3400e6f9ac5cd3d02211ba77023d2",
+    "Colours.Part192": "cc65c40dcf1aa60e04fbd7082abd9ae8011646108488a25352c57314b54069f9",
+    "Colours.Part198": "47dc6153dc2a9d2f8256d9842803ab5e2e7b44bcc18c37f36dd4ac0d50d44313",
+    "Colours.Part204": "ad39c91b0bfa3de67f76f204630ea7d8fc169acbd9856c59102d2d0d2af386eb",
+    "Colours.Part210": "926345e04c6f06aed0bac0207ae047a64b3ed6e881cdb697e7e3b8d80ff180b7",
+    "Colours.Part216": "e02ccf82283ce9e4f3085f85c1e12c31a98e5a6659a15836f20a660a2c8997cc",
+    "Colours.Part222": "611175aef91083d8ed0ae865b7cedfd8e576cb0d22569a8bf5cc26297f9720fb",
+    "Colours.Part228": "3d13b4019bd96cf9069a11a78e233605714dfb3b1573724fbc7cb2872066402f",
+    "Colours.Part234": "d4766c96d0db855dd0fd2def8fa4c1abea1ff9e8c7566aac099ea691a60c55c5",
+    "Colours.Part240": "47d82aa52da81c7d32e855d8884d5f814aea098176e5c4b1fdf124555da72b27",
+    "Colours.Part246": "52eb4f1701d5ba20b99a870d7c1b181aaba59b7a1f8249ec4168d3968e92c229",
+    "Colours.Part252": "d3d427c88480ac4198afc2620cb60a43ad5400acaf7fa11a7af28fb8e4ed5584",
+    "Colours.Part258": "51685cf33bf480f9893b29cba691af6609ca5e6b5b62b077c8c5d95eab89b934",
+    "Colours.Part264": "df711a65462f25ecae892745d58fd9886f05067d65389e1ddd233cd9bc13a5e4",
+    "Colours.Part270": "84cf672edadb4f031e6685fe44ef4b7f5e1bbc961ce5b854d5f3c581970c3650",
+    "Colours.Part276": "2d9e3113cb05c6685eed3dbc6e30a4dfe4a0d6dc6d0018b19fd11de911778cd5",
+    "Colours.Part282": "2a293482fbf076886f95d169ec0e0e3bfb706967891ac210fed2e31568baf597",
+    "Colours.Part288": "3c314e7030d9a7b44ab64642e0af57638b3a84b628112414eaed900aabde0bd8",
+    "Colours.Part294": "36bcaf2a94dbdd07dc0f74b116b4e19c2791d19be5f116cceddcccc43724a4f9",
+    "Colours.Part300": "b79843a6bf36e6e18d7cbf1f2eb9590567c77da60b8eeb244d38c21784c43ef4",
+    "Colours.Part306": "99574488ff3896bf1fcbbe8cf88c81ed664155ee07debbde59f56e19f4dc2cdf",
+    "Colours.Physical": "f42e32a6e6f797addca645f2077c9f76b33c242fb01fc423589de54130539fb3",
+    "Colours.Pivot": "210f8e49449931a2c59e688c16ba4fa7d798e05d77f735a52d08821defab62dd",
+    "Colours.Prefix": "819a6c4230f67b06b721044b6916bebbf08fea3c8f6193c687150682f74d1df6",
+    "Colours.Price": "5cd200dca486a8e9c596506a9629f94ea99ea07c2a4544b5c14b8d964c7118c6",
+    "Colours.Quantile": "1013b9d80711dece8045d8ab158f0fee0569306910d60c45ef4b618cd31d1699",
+    "Colours.Quota": "ee25f6e5174d3968d52775f893a2e5a06705ba054a1f402a39feaad348f9ae91",
+    "Colours.Reader": "5cd27c6e11657db95698c9576bb7b653db63556344e3e78ed6850b12b90ce297",
+    "Colours.Reduce": "4316656b66862417df2e0cda026a1708a77faef455ff7e85d9675530020be629",
+    "Colours.Reorder": "3ff19136838680294aafb9dc223c798a58af1c476f378d241afb5a2fc1532638",
+    "Colours.Sample": "bb2312a7fa11a9cab59705e22499fc8f2745635ec902bfd9b94e8d5443d69ad7",
+    "Colours.Scalars": "243a7b104cc98698710a56c9f37e8d905e67755d48de32373a7a02bec7a4a923",
+    "Colours.Selector": "4947751ecbb0143ad2d04e6ec1bcb4199dc231e489a5292d80d50317fb2dd948",
+    "Colours.Separation": "4f4e5d1c048ea8817dbefe73d9f4ea014a8e9cb83226a9b739b20fe8b2658481",
+    "Colours.Spread": "45bd8a300c7747510eeb79abd44e2b1b1116d1a8dc5bd8696a0d9f8ced16ddd1",
+    "Colours.Squares": "c33a78e3a8319e5126726a1b906c53fc7d36cad6a215f5cbfd8004687faeb7f6",
+    "Colours.Swaps": "efdf2023694b0db75d408707b0fc30aa14225eacbef8485a18f5388bb5e07283",
+    "Colours.Symmetry": "b6c43eecbcd0d7a4af3b66b3cf37a8e493145500f91b4cb554d22dfbd99db86e",
+    "Colours.Threshold": "0c94c8bd9ccef391a1061382dfa89fcd756c26109ca0b707307dbe2d4e98433c",
+    "Colours.Windows": "79666cd380d33dcb0f8f845b2def6b07f14f2a27a1a500a84fb067e8d201daad",
+    "Colours.WingMeans": "1c45e4f8ec652b24e60ad77aa0205dc3c8dc62639e67a549d61ded03bafcb883",
+    "Colours.Wings": "7c2ae5f4b2e03050873b63063774c6a8d200bda81513f6066ec6be72403d8898"
+  },
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+}

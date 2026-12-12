@@ -1,0 +1,162 @@
+{
+  "arithmetic": "ceil(scale * num * v[i] / den), then sum",
+  "census_sha256": "70c3c7f9a089d59c85d15674192eca9fe866a7eca17c49b944a994888630b716",
+  "gram_denominator": 4032000000000000000000000,
+  "link_unit": 1000000000000000000,
+  "programs": [
+    {
+      "a": -1,
+      "calls": 8281,
+      "excluded": [
+        "23/125",
+        "2617/10000"
+      ],
+      "file": "CODEX_NATIVE_RESEARCH/density/S172G/upper.json",
+      "file_bytes": 34208938,
+      "gzip_sha256": "1a26611d9b42d1d2fbf137da2273cd7e772ad060daf3e890f7e9e423e5f07f99",
+      "length": 1230,
+      "lines_sha256": "d852af926f5c918ab4a0f46fb8fa6722b04f0cc9f7dc3653cdb58fa861c44dff",
+      "minimum_gap": 5068812992203249755495335,
+      "nodes": 3,
+      "peak": -261705068812992203249755495335,
+      "pointer": "",
+      "prices": 3237,
+      "program": "A",
+      "rows": 3689,
+      "support": [
+        "23/125",
+        "59/200"
+      ],
+      "table_sha256": "2f6bab07e90588c8c2bfe60ad8f2dbf5972c077f0893c9473e4208abc065b0b5"
+    },
+    {
+      "a": 0,
+      "calls": 9767,
+      "excluded": [
+        "2617/10000",
+        "59/200"
+      ],
+      "file": "CODEX_NATIVE_RESEARCH/density/S210G/upper.json",
+      "file_bytes": 43090165,
+      "gzip_sha256": "26d180e41e1ad239c09cdc1c0a7f6c4f52c524d0772bcba9a7779bcac3533c9d",
+      "length": 1230,
+      "lines_sha256": "1c2e20897a4403729909696d7a0ec16f8d831416f5cb12d40056b93631084adc",
+      "minimum_gap": 49369467845148332737073,
+      "nodes": 3,
+      "peak": -49369467845148332737073,
+      "pointer": "",
+      "prices": 3080,
+      "program": "B",
+      "rows": 3531,
+      "support": [
+        "2617/10000",
+        "59/200"
+      ],
+      "table_sha256": "176e665c61ff598f43f1c308ee12d4b50216249693afd795486e0c2e45f9f5e2"
+    },
+    {
+      "a": 0,
+      "calls": 326,
+      "excluded": [
+        "59/200",
+        "157107/500000"
+      ],
+      "file": "CODEX_NATIVE_RESEARCH/density/S203/upper.json",
+      "file_bytes": 964826,
+      "gzip_sha256": "c20449260b22c83045ac1358f90bbc7532304334523040172da8fbe762a931f5",
+      "length": 820,
+      "lines_sha256": "7967f05d43fc9a493724e6a9209a665d384513dba8aa5d4435ead185bf75f998",
+      "minimum_gap": 271726434755294356785217490,
+      "nodes": 2,
+      "peak": -271726434755294356785217490,
+      "pointer": "",
+      "prices": 52,
+      "program": "C",
+      "rows": 340,
+      "support": [
+        "59/200",
+        "157107/500000"
+      ],
+      "table_sha256": "56a7b7c3d7884149dc518a4fd585de3f7f2c06a8d797c0cc855a8dd131909815"
+    },
+    {
+      "a": 1,
+      "calls": 3888,
+      "excluded": [
+        "157107/500000",
+        "15763/50000"
+      ],
+      "file": "CODEX_NATIVE_RESEARCH/density/S177G/upper.json",
+      "file_bytes": 14304291,
+      "gzip_sha256": "6e4f90ec733e9632d15cb2bef5ecc30e7dc3b754f55e470b46b3f54e23654f9e",
+      "length": 820,
+      "lines_sha256": "a0854d7733e33ec38da6b1cabf63217385dad6128645a78dc51d386e119828e4",
+      "minimum_gap": 920742420988389918447604,
+      "nodes": 2,
+      "peak": 314213079257579011610081552396,
+      "pointer": "",
+      "prices": 1780,
+      "program": "D",
+      "rows": 2069,
+      "support": [
+        "59/200",
+        "15763/50000"
+      ],
+      "table_sha256": "b8eac0d9a6912b35107c1559bc663e494404d18ef618d927d98128ff4f39b143"
+    },
+    {
+      "a": 1,
+      "calls": 3228,
+      "excluded": [
+        "15763/50000",
+        "3197/10000"
+      ],
+      "file": "CODEX_NATIVE_RESEARCH/density/S173R/upper.json",
+      "file_bytes": 10858532,
+      "gzip_sha256": "f938601c49ddffe3f566bf7f25a0be219c4e386f877e78f4823fe8799032a63c",
+      "length": 820,
+      "lines_sha256": "a87dbd131e0bad2cf0d73c806d0c59820a1caab67fd47ff07adef19fbf0bfafc",
+      "minimum_gap": 2261292016828215609641290,
+      "nodes": 2,
+      "peak": 315257738707983171784390358710,
+      "pointer": "",
+      "prices": 1456,
+      "program": "E",
+      "rows": 1745,
+      "support": [
+        "59/200",
+        "3197/10000"
+      ],
+      "table_sha256": "f2cf9bb8091ba3521e70bd7faffdb6b6b130122025826a64db9a97ccba5dce4f"
+    },
+    {
+      "a": 0,
+      "calls": 3018,
+      "excluded": [
+        "3197/10000",
+        "1/2"
+      ],
+      "file": "CODEX_NATIVE_RESEARCH/density/S149/receipt.json",
+      "file_bytes": 9174319,
+      "gzip_sha256": "e069c51029f68cb12122c0602f0dde0a8fdf73b17f2ab2a9e4322d10c64be2fe",
+      "length": 820,
+      "lines_sha256": "78aa6297f6aabbbbac7bdcf269e6a7adf8e48e97733b133d43462e424f64ed0b",
+      "minimum_gap": 8318074213990244907076596973,
+      "nodes": 2,
+      "peak": -8318074213990244907076596973,
+      "pointer": "/regions/0/upper",
+      "prices": 1346,
+      "program": "F",
+      "rows": 1634,
+      "support": [
+        "3197/10000",
+        "1/2"
+      ],
+      "table_sha256": "5a683d020f29d02d3b9508d5cb6ea90b4f928c804ede27bbac89f1d57b9f18d6"
+    }
+  ],
+  "scale": 1000000000000000000000000000000,
+  "schema": 1,
+  "total_rows": 13008,
+  "weight_denominator": 100000000000000
+}

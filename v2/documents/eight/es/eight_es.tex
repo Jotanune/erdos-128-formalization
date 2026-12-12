@@ -1,0 +1,282 @@
+\pdfoutput=1
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\documentclass[11pt,reqno]{amsart}
+\usepackage[letterpaper,hmargin=1.38in,vmargin=1.0in,includeheadfoot]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,booktabs,url}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\urlstyle{same}
+\raggedbottom
+\usepackage[hidelinks,bookmarksopen=false]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[1]
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Teorema}[section]
+\newtheorem{lemma}[theorem]{Lema}
+\newtheorem{corollary}[theorem]{Corolario}
+\newtheorem{proposition}[theorem]{Proposici\'on}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Observaci\'on}
+\renewcommand{\proofname}{Demostraci\'on}
+\renewcommand{\abstractname}{Resumen}
+\renewcommand{\refname}{Referencias}
+\renewcommand{\appendixname}{Ap\'endice}
+\renewcommand{\tablename}{Cuadro}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\half}{\tfrac12}
+\newcommand{\ep}{\varepsilon}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\ang}[2]{\langle #1,#2\rangle}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\cst}{\frac{16}{27}}
+\newcommand{\leanname}[1]{\texttt{\small #1}}
+\author{Javier N\'u\~nez Gallego-Albertos}
+% \address{}
+% \email{}
+% He revisado de forma independiente los enunciados, las demostraciones y los certificados de este artículo.
+\date{}
+\subjclass[2020]{05C80, 05C35, 60G09}
+\title[Un cuadrado cíclico en ocho vértices]{Un cuadrado cíclico que separa leyes disociadas de grafos sin triángulos en ocho vértices}
+\keywords{Grafo aleatorio intercambiable, disociación, extensibilidad, álgebra de banderas, suma de cuadrados}
+\newcommand{\aut}{\operatorname{Aut}}
+\newcommand{\card}[1]{\lvert #1\rvert}
+\newcommand{\mfr}{\mathcal F}
+\newcommand{\law}{\mathcal L}
+\newcommand{\B}{\mathcal B}
+\begin{document}
+\begin{abstract}
+Construimos una ley intercambiable racional que da masa positiva a cada grafo sin triángulos de orden ocho. Los subgrafos inducidos en conjuntos disjuntos de vértices son independientes. Todo cuadrado de banderas con un mismo conjunto ordenado de raíces y a lo sumo ocho posiciones antes de desarrollar el cuadrado tiene esperanza no negativa. Sin embargo, la ley carece de extensión intercambiable infinita. Para separarla comparamos una función de tres raíces con tres funciones de pares orientados de esas mismas raíces. Una identidad de centrado anula en el desarrollo del cuadrado los únicos productos que requerirían nueve posiciones. Resulta así una desigualdad lineal sobre ocho vértices, cuya violación estricta comprobamos con enteros. Al fijar la densidad de aristas, la separación persiste en un abierto relativo de dimensión $355$. Si fijamos toda la marginal de cuatro vértices, obtenemos una sección afín de dimensión $351$ y radios explícitos en dos sistemas de coordenadas. Se detallan las multiplicidades y se certifica el rango exacto de las $48$ matrices de las pruebas con banderas.
+\end{abstract}
+\maketitle
+
+\section{Un problema de extensión finita}
+\label{s:intro}
+
+Conocemos la distribución de un grafo inducido en ocho vértices etiquetados. ¿Puede ser la marginal de un grafo aleatorio intercambiable infinito? Una condición necesaria es la positividad de ciertas matrices indexadas por grafos parcialmente etiquetados. Si la ley infinita es extrema, también hay independencia sobre conjuntos disjuntos de vértices. Ambas condiciones aparecen de forma natural al acotar un parámetro de un grafo a partir de lo que se observa en una muestra pequeña de sus vértices.
+
+Una ley es \emph{intercambiable} si es invariante al permutar las etiquetas. Es \emph{disociada} si los subgrafos que inducen dos conjuntos disjuntos cualesquiera de etiquetas son independientes. Las aristas entre ambos conjuntos quedan fuera de los dos sucesos. Para la relación entre intercambiabilidad, límites de grafos y positividad remitimos a \cite{DJ,LS,LSpositive}. Lauritzen, Rinaldo y Sadeghi \cite[sección 5]{LRS} estudian el modelo disociado finito en coordenadas de subgrafos y ya muestran que la disociación puede ser insuficiente para la extensión. Nos preguntamos si la obstrucción persiste al restringirse a los grafos sin triángulos e imponer además todas las pruebas de banderas de un orden dado. El álgebra y las simetrías de estas pruebas se estudian en \cite{Raz,RST}.
+
+En un trabajo reciente sobre inducibilidad y el grafo de Petersen, Eriksson \cite{Eriksson} presenta una obstrucción racional de orden ocho para grafos sin \emph{bull} ni \emph{house} inducidos y explica cómo pasar de un número par de raíces a uno impar. Usamos la misma reducción en la sección~\ref{s:squares}. Aquí exigimos además disociación completa, de modo que ya la matriz sin raíces ha de tener rango uno. La forma que separa el ejemplo enlazará distintos conjuntos de raíces.
+
+En una \emph{prueba con raíces comunes} se prescriben el grafo inducido en $k$ raíces ordenadas y dos grupos disjuntos de $m$ posiciones adicionales cada uno. Se evalúa dos veces una misma función real del grafo inducido en las raíces y un grupo, una vez con cada grupo. Se multiplican ambos valores por el indicador del grafo prescrito en las raíces. Se exige que la esperanza del producto sea no negativa. En orden ocho pedimos $k+2m\le8$ en esta construcción, antes de cualquier simplificación algebraica. Se admiten combinaciones lineales de funciones que usen menos posiciones privadas, pues basta con ignorar las sobrantes. El caso $m=0$ es inmediato.
+
+\begin{theorem}\label{t:main}
+Existe una ley intercambiable racional $p$ en ocho vértices, positiva en cada grafo etiquetado sin triángulos y nula en los restantes, tal que
+\begin{equation}\label{e:marginal}
+ \Prob_p(12\in E)=\frac{343}{1250},\qquad
+ \Prob_p(G[\{1,2,3\}]\simeq P_3)=\frac{113237133}{500000000}.
+\end{equation}
+La ley es disociada y satisface todas las pruebas con raíces comunes de orden ocho. No admite ninguna extensión intercambiable infinita, incluso si se permiten mezclas.
+\end{theorem}
+
+Empezamos por una desigualdad lineal necesaria para toda ley extensible. En las secciones~\ref{s:law} y~\ref{s:squares} construimos el ejemplo y lo verificamos. La sección~\ref{s:local} extiende la separación a un entorno. La pregunta surgió al acotar por muestreo el coste en aristas de una mitad de un grafo sin triángulos. El teorema se refiere a la relajación y no proporciona una cota inferior del coste alcanzado por un grafo real.
+
+\section{Una cancelación a lo largo de un triángulo orientado}
+\label{s:cyclic}
+
+Sean $F(x,y,z;u,v)$ y $H(x,y;u,v,w)$ funciones reales del patrón inducido por sus cinco argumentos, escritos en el orden de lectura. Supongamos que en $F$ podemos permutar por separado la terna inicial y la pareja final. Pedimos que $H$ sea simétrica en los tres últimos argumentos y que en cada patrón se cumpla
+\begin{equation}\label{e:center}
+ \sum_{j=1}^4 H(x,a_j;(a_i)_{i\ne j})=0.
+\end{equation}
+El primer argumento queda fijo. No suponemos simetría en los dos primeros argumentos de $H$. Dado un grafo en las posiciones ordenadas $x,y,z,u,v,r,s,t$, escribimos
+\begin{equation}\label{e:form}
+\begin{aligned}
+ \mathcal C={}&F(x,y,z;u,v)F(x,y,z;r,s)\\
+ &+3H(x,y;z,u,v)H(x,y;r,s,t)\\
+ &-6F(x,y,z;u,v)H(x,y;r,s,t).
+\end{aligned}
+\end{equation}
+
+\begin{lemma}\label{l:cyclic}
+La esperanza de $\mathcal C$ es no negativa al muestrear de forma independiente los vértices de cualquier grafo simple finito con una distribución arbitraria. También lo es para la marginal de ocho vértices de todo grafo aleatorio intercambiable infinito.
+\end{lemma}
+\begin{proof}
+Sean $X,Y,Z,U,V,R,S,T$ las ocho muestras independientes del experimento finito. Sus imágenes pueden coincidir, en cuyo caso no hay arista entre las posiciones correspondientes. Promediamos los argumentos auxiliares y ponemos
+\[
+ f(x,y,z)=\E F(x,y,z;U,V),\qquad h(x,y)=\E H(x,y;R,S,T).
+\]
+Fijado $x$, los cuatro sumandos de \eqref{e:center} tienen la misma media. Luego $\E_Y h(x,Y)=0$ y, al promediar primero en $Z$, resulta $\E h(X,Y)h(Y,Z)=0$. También se anulan los otros dos productos obtenidos por rotación cíclica. La simetría de $f$ iguala los tres términos mixtos. Por tanto,
+\begin{equation}\label{e:cancel}
+\begin{aligned}
+ &\E\big(f(X,Y,Z)-h(X,Y)-h(Y,Z)-h(Z,X)\big)^2\\
+ &\quad=\E f(X,Y,Z)^2+3\E h(X,Y)^2-6\E f(X,Y,Z)h(X,Y)\\
+ &\quad=\E\mathcal C .
+\end{aligned}
+\end{equation}
+Para la última igualdad se usan muestras privadas independientes en cada factor. Se necesitan siete, ocho y ocho posiciones respectivamente. Cada producto de dos pares orientados consecutivos habría consumido nueve. Si se sustituyera $h(Y,Z)$ por $h(Z,Y)$, el producto podría tener media distinta de cero.
+
+Restrinjamos ahora un grafo intercambiable infinito a sus $n\ge8$ primeros vértices. Dado el grafo finito, tomamos ocho muestras uniformes con reemplazamiento. La primera parte da una esperanza condicional no negativa. La probabilidad de alguna coincidencia es a lo sumo $28/n$. Al condicionar solo a que no haya coincidencias, la intercambiabilidad da exactamente la marginal buscada. Las esperanzas difieren a lo sumo en $56\|\mathcal C\|_\infty/n$ y basta hacer tender $n$ a infinito.
+\end{proof}
+
+El mismo argumento prueba que las pruebas con raíces comunes son necesarias. Antes de pasar al límite, al fijar las imágenes de las raíces se obtiene el cuadrado de una media condicional multiplicado por un indicador. Esto incluye el muestreo de un grafón, en el que las variables latentes son independientes y, dadas estas, las aristas se sortean independientemente. Basta generar primero la matriz infinita de indicadores y restringirla después. Así se evita volver a sortear en cada factor las aristas compartidas por las raíces.
+
+\begin{remark}\label{r:root}
+También podemos fijar de antemano dos o cuatro posiciones comunes. Si son $r$, pongamos $m=3-r/2$ y asignemos a $H$ un grupo privado de tamaño $m$ y a $F$ otro de tamaño $m-1$. En \eqref{e:center} se suma ahora sobre las $m+1$ elecciones posibles del segundo argumento. Las funciones pueden leer las incidencias con las posiciones fijadas. Al condicionar en las imágenes de estas posiciones en el experimento finito, la demostración se mantiene. Los tres recuentos pasan a ser $r+3+2(m-1)$, $r+2+2m$ y $r+3+(m-1)+m$, todos a lo sumo ocho.
+\end{remark}
+
+\section{La distribución y la forma lineal que la separa}
+\label{s:law}
+Los enteros del ejemplo están en el archivo anexo \texttt{anc/eight.json}. La construcción solo usa las tablas de claves \texttt{x}, \texttt{F} y \texttt{H}. La cuarta, de clave \texttt{cost}, puede descartarse y volverse a calcular. Damos la ordenación de los datos y todas las comprobaciones finitas para que puedan repetirse con una implementación independiente.
+
+\subsection{Coordenadas}
+Codificamos cada grafo simple mediante los bits de adyacencia de los pares $i<j$ en orden lexicográfico, empezando por el bit de \emph{menor} peso. Para un grafo sin etiquetar ordenamos los vértices por grado creciente. En caso de empate comparamos lexicográficamente las listas ordenadas de grados de los vecinos. Tomamos el menor entero entre las ordenaciones que resuelven los empates restantes. Este invariante es completo. Para enumerar los tipos sin triángulos añadimos un vértice cuyo conjunto de vecinos sea independiente y cuyo grado sea máximo en el grafo resultante. Guardamos una copia por invariante. La exhaustividad se deduce borrando un vértice de grado máximo. Los números de tipos de orden cero a ocho son
+\[
+ 1,\ 1,\ 2,\ 3,\ 7,\ 14,\ 38,\ 107,\ 410.
+\]
+
+Ordenamos los $410$ tipos de ocho vértices por su clave creciente. Para cada tipo $J$ sea $x_J$ el entero correspondiente en \texttt{x} y pongamos $N=\sum_J x_J$. Elegimos $J$ con probabilidad $p_J=x_J/N$ y permutamos uniformemente sus ocho vértices. Así se define la ley $p$. Cada copia etiquetada de $J$ tiene probabilidad $p_J|\aut J|/8!$. Los enteros son primos entre sí en conjunto y $2^{60}\min_J x_J>N>0$.
+
+\subsection{Independencia}
+Para $k=2,3,4$ calculamos $C_{UV}$ sumando sobre $J$ los productos de $x_J$ por el número de subconjuntos $S$ de tamaño $k$ que inducen $U$ y cuyo complemento induce $V$. Sean $D_k=N\binom8k$ y $r,c$ las sumas por filas y por columnas. Las tres tablas tienen tamaños $2\times38$, $3\times14$ y $7\times7$. Comprobamos con enteros
+\begin{equation}\label{e:prod}
+ \sum_{U,V} C_{UV}=D_k,\qquad
+ D_k C_{UV}=r_U c_V\qquad(\forall U,V).
+\end{equation}
+Las sumas de las filas de la arista y del camino de tres vértices, divididas por $D_2$ y $D_3$ respectivamente, dan \eqref{e:marginal}. Dados los dos tipos, la distribución conjunta de los etiquetados es uniforme en el producto de sus órbitas por la invariancia bajo el producto directo de los dos grupos de permutaciones. Así, \eqref{e:prod} prueba también la independencia de los patrones etiquetados. Para conjuntos disjuntos menores se completa una partición y después se olvidan los vértices añadidos. El grafo inducido en un conjunto de tamaño a lo sumo uno es determinista.
+
+\subsection{Funciones de cinco posiciones}
+Para una bandera dejamos fijas las $k$ primeras posiciones. Ordenamos las restantes según la sucesión de sus incidencias con las raíces ordenadas y, en segundo lugar, por grado total. De nuevo minimizamos el entero entre las ordenaciones que quedan y disponemos en orden creciente los enteros distintos. Los $388$ grafos etiquetados sin triángulos en cinco vértices dan $218$ claves para $k=3$ y $91$ para $k=2$. Así se leen $F$ y $H$, respectivamente. Damos a ambas funciones valor cero en los grafos que contienen un triángulo.
+
+En cada una de las $388$ palabras, las $3!\,2!$ ordenaciones de $F$ dan el mismo valor y la suma de \eqref{e:center} es cero. Bastan aquí enteros de a lo sumo doce cifras en valor absoluto. Por ejemplo, las dos primeras entradas de $F$ son $80395074014$ y $27857640047$, y las de $H$ son $0$ y $-67342142235$. Para el patrón con una única arista incidente con la primera posición, la ecuación de centrado se reduce a
+\[
+ -67342142235+3\cdot22447380745=0 .
+\]
+La simetría de $F$ da $57$ órbitas. Para $H$, las $35$ órbitas que se obtienen dejando fijo el primer sitio dan $35$ ecuaciones con soportes no vacíos y disjuntos. Quedan $56$ grados de libertad. Al variar las dos funciones se obtiene una forma cuadrática de $113$ variables que depende linealmente de la ley del grafo.
+
+\subsection{Signo}
+Promediamos \eqref{e:form} sobre las $8!$ ordenaciones de $J$ y multiplicamos por $3360$. Para obtener el entero resultante $c_J$ elegimos en la primera suma una terna sin ordenar y en su complemento dos parejas disjuntas, distinguiendo la primera de la segunda. En la segunda suma elegimos dos raíces en orden y una partición ordenada de los otros seis vértices en dos ternas. Para la tercera suma elegimos además qué miembro de la segunda terna completa las tres raíces de $F$. Los otros dos forman su pareja privada y la primera terna de la partición es privada de $H$. Los recuentos respectivos son
+\[
+ \binom83\binom52\binom32=1680,\qquad 8\cdot7\binom63=1120,
+ \qquad 3\cdot1120=3360.
+\]
+Si $A_J,B_J,M_J$ son las sumas sin ponderar de $FF,HH,FH$ en ese orden, obtenemos
+\[
+ c_J=2A_J+9B_J-6M_J,\qquad
+ \E_p\mathcal C=\frac{\sum_J x_Jc_J}{3360N}.
+\]
+Las entradas coinciden con la tabla \texttt{cost}. Sea $C=\max_J|c_J|$. Tomando su valor exacto, $164629819036825890290594240$, la comparación de enteros da
+\begin{equation}\label{e:sign}
+ -23NC < 10^8\sum_J x_J c_J < -22NC .
+\end{equation}
+Por el lema~\ref{l:cyclic} queda excluida toda extensión intercambiable infinita.
+
+\section{Matrices con raíces comunes}
+\label{s:squares}
+
+Una sola comprobación finita abarca todas las pruebas. Si $k$ es par tomamos $m=(8-k)/2$. Los grupos menores pueden omitir vértices. Si $k$ es impar, todo $m$ admisible cumple $k+1+2m\le8$. Añadimos como raíz una posición libre y sumamos las pruebas sin normalizar sobre todas las extensiones del patrón de raíces. La función ignora la nueva raíz. Basta, pues, estudiar $k=0,2,4,6$.
+
+\subsection{Multiplicidad}
+Fijemos un representante etiquetado $T$ de cada tipo de raíces. Los demás etiquetados solo permutan simultáneamente las filas y columnas. En cada grupo privado se puede sustituir la función por su promedio sobre las $m!$ permutaciones internas. La ley conjunta es invariante bajo ambas acciones por separado, de modo que el promedio del producto es el producto de los promedios. Indexamos las filas y columnas mediante las órbitas resultantes, o banderas. Una bandera registra los vecinos de cada posición privada en las raíces y el grafo interno del grupo privado, salvo reordenación simultánea de dichas posiciones. Ambas copias conservan la misma ordenación de las raíces.
+
+Sea $D=8!N$. Inicializamos a cero una matriz entera $M_T$. Para cada grafo $J$, cada inyección de las raíces ordenadas que induzca $T$ y cada subconjunto de $m$ vértices de los restantes, leemos las dos banderas sobre ese subconjunto y su complementario entre los vértices privados. En la entrada del par ordenado sumamos $(m!)^2 x_J$. Se cuenta una vez cada permutación que contribuye al tipo etiquetado. En particular,
+\[
+ \sum_T\frac{k!}{|\aut T|}\,\boldsymbol 1^\top M_T\boldsymbol 1=D
+ \qquad(k=0,2,4,6).
+\]
+La matriz de probabilidades sin condicionar es $M_T/D$. Todas sus entradas son positivas. En efecto, dos banderas con las mismas raíces se pueden unir sin aristas entre los grupos privados, sin crear triángulos. Esto prueba también que el recuento agota las banderas posibles.
+
+\subsection{Direcciones nulas forzadas}
+Sin raíces, la matriz es el producto exterior de la marginal consigo misma por el cálculo de $4+4$. Con dos raíces y una terna privada $P$, sean $e_{ij}$ el indicador de la arista $ij$ y $s_\ell$ el conjunto de raíces adyacentes a $\ell$. Para cada conjunto posible $s$ tomamos el vector sobre las banderas
+\[
+ \sum_{\{i,j\}\subset P}(1250e_{ij}-343)
+  \ind_{\{s_\ell=s\}},\qquad \{\ell\}=P\setminus\{i,j\}.
+\]
+Cada sumando es ortogonal a la otra bandera con el suceso prescrito en las raíces por el producto $2+6$. Hay cuatro conjuntos posibles para raíces no adyacentes y tres para raíces adyacentes. En ambos bloques se añade el vector
+\[
+ 500000000\,\ind_{\{G[P]\simeq P_3\}}-113237133 ,
+\]
+ahora por $3+5$. Con cuatro raíces tomamos el contraste $1250e_{ij}-343$ de la única pareja privada y volvemos a usar $2+6$. Con seis raíces no eliminamos ninguna dirección.
+
+Se multiplica cada matriz por los vectores indicados y se aplica eliminación a éstos, eligiendo una coordenada pivote por paso. Los vectores de cada bloque son independientes. Los vectores coordenados ajenos a los pivotes generan un complemento del espacio nulo exhibido. Para el bloque de rango uno basta una coordenada. Las dimensiones resultantes son
+\[
+\begin{array}{c|rrrr|r}
+ k&0&2&4&6&\Sigma\\ \hline
+\text{bloques}&1&2&7&38&48\\
+\text{órdenes}&7&91&608&984&1690\\
+\text{nulidades}&6&9&7&0&22\\
+\text{rangos}&1&82&601&984&1668
+\end{array}
+\]
+
+\subsection{Positividad estricta en el complemento}
+\begin{lemma}\label{l:schur}
+Cada submatriz principal $A$ seleccionada en $M_T/D$ cumple $A\succ 2^{-60}I$.
+\end{lemma}
+\begin{proof}
+Para un bloque de orden $n$ tras la selección se parte de la matriz entera simétrica
+\[
+ B=\lfloor 2^{192}A\rfloor-(n+2^{132})I .
+\]
+Las partes enteras se toman entrada a entrada. Tenemos $2^{192}(A-2^{-60}I)\succeq B$, pues la forma cuadrática de una matriz simétrica con entradas de módulo a lo sumo uno queda acotada en módulo por $\|v\|_1^2\le n\|v\|_2^2$. Escribimos la matriz del paso actual como
+\[
+ \begin{pmatrix}d&z^\top\\z&C'\end{pmatrix}
+ \qquad\longmapsto\qquad
+ B_{\rm next}=C'-\lfloor zz^\top/d\rfloor-rI,\quad r=\dim C'.
+\]
+Antes de dividir se exige $d>0$. Por la misma estimación de norma, el complemento de Schur domina a $B_{\rm next}$, también cuando hay entradas negativas en $zz^\top$. Con la ordenación que precisaremos enseguida los $1668$ pivotes son positivos. Se concluye por inducción en sentido inverso. Para reproducir la elección, se codifica cada orden privado por la sucesión de máscaras de raíces (la primera raíz corresponde al bit de menor peso) seguida del entero de adyacencia interna. Se minimiza esta clave entre los órdenes privados y se ordenan las claves de menor a mayor. Con dos raíces se toman los contrastes por máscaras crecientes y en último lugar el del camino. En la eliminación de los vectores nulos se escoge cada vez la primera coordenada no nula restante.
+\end{proof}
+
+\begin{proof}[Demostración del teorema~\ref{t:main}]
+La sección~\ref{s:law} proporciona la distribución, la disociación y la imposibilidad de extenderla. Los vectores nulos y el lema~\ref{l:schur} prueban la positividad semidefinida en todo el espacio y la exactitud de los rangos indicados. La reducción inicial de esta sección agota los tamaños admisibles de raíces y grupos.
+\end{proof}
+
+\section{Un abierto de obstrucciones}
+\label{s:local}
+Para un grafo fijo $F$ de a lo sumo ocho vértices sea $t_F$ la probabilidad de que todas sus aristas estén presentes en etiquetas distintas prefijadas. Se permiten aristas adicionales. Los vértices aislados no influyen. Denotamos por $p$ el vector de probabilidades de los tipos sin etiquetar, siempre con distribución uniforme dentro de cada tipo. Escribimos $\delta p$ para una variación de este vector y $\delta t$ para una variación de las coordenadas conexas libres.
+
+\begin{theorem}\label{t:local}
+Entre las leyes intercambiables disociadas sobre grafos sin triángulos de orden ocho y con la densidad de aristas del teorema~\ref{t:main}, hay un abierto relativo de dimensión $355$ que satisface todas las pruebas con raíces comunes y da esperanza negativa en \eqref{e:form}. Al fijar toda la marginal de cuatro vértices del ejemplo, las ecuaciones de disociación en coordenadas de probabilidad con signo definen un espacio afín de dimensión $351$. Dentro de él se conservan ambas propiedades y la positividad de las masas si
+\begin{equation}\label{e:radius}
+ \|\delta p\|_1<2^{-60},
+\qquad\text{en particular si}\qquad
+ \|\delta t\|_1<\frac{2^{-60}}{82575360}.
+\end{equation}
+\end{theorem}
+\begin{proof}
+Trabajamos primero con grafos etiquetados sobre ocho posiciones fijas, añadiendo vértices aislados cuando haga falta. Si $q_B$ es la probabilidad de obtener exactamente el grafo $B$, tenemos
+\begin{equation}\label{e:mobius}
+ t_F=\sum_{B\supseteq F}q_B,\qquad
+ q_B=\sum_{F\supseteq B}(-1)^{e(F)-e(B)}t_F.
+\end{equation}
+Aquí $e$ cuenta aristas. La segunda fórmula se obtiene sumando $(-1)^{|S|}$ sobre los subconjuntos de la diferencia de dos conjuntos de aristas. Los momentos de patrones con triángulos son nulos. El cambio de coordenadas conmuta con las permutaciones de etiquetas y, por tanto, es invertible en los vectores invariantes. Por disociación, $t_F=\prod_D t_D$ sobre las componentes conexas no triviales $D$ de $F$, contadas con multiplicidad. Recíprocamente, estas ecuaciones dan la independencia en conjuntos disjuntos, primero para los sucesos que prescriben aristas y luego, por \eqref{e:mobius} en cada conjunto, para los grafos inducidos. Las coordenadas conexas parametrizan así la ley mediante polinomios y se recuperan linealmente en la imagen. Se trata de la descripción por componentes de \cite{LRS} restringida a la cara sin triángulos.
+
+Los números de tipos conexos sin triángulos del catálogo, de orden $2$ a $8$, son
+\[
+ 1,\ 1,\ 3,\ 6,\ 19,\ 59,\ 267.
+\]
+La densidad de aristas fija una de las $356$ coordenadas. En un entorno del ejemplo las probabilidades siguen siendo positivas y las submatrices principales del lema~\ref{l:schur} siguen siendo definidas positivas. La disociación sigue imponiendo los vectores nulos si en los contrastes se usan las nuevas medias marginales. La matriz sin raíces sigue siendo un producto exterior. Para los demás bloques, la independencia de los vectores nulos sobre las coordenadas pivote se conserva por continuidad de un menor no nulo. Se obtiene así positividad en todo el espacio. También por continuidad se mantiene el signo estricto de la separación. Esto prueba la primera afirmación.
+
+La marginal de cuatro vértices fija exactamente las cinco primeras coordenadas conexas. No caben dos componentes de orden mayor que cuatro. Cada producto es, pues, afín en las $351$ coordenadas restantes. Los núcleos forzados son ahora fijos. Por unidad de masa, cada grafo aporta a un bloque normalizado una matriz de entradas no negativas cuya suma es a lo sumo uno. Como la norma de operador se acota por la suma de módulos de las entradas, la variación de cada bloque en esa norma es a lo sumo $\|\delta p\|_1$. Por el lema~\ref{l:schur} los menores seleccionados siguen siendo definidos positivos en la primera bola de \eqref{e:radius}. La cota inferior de $p_J$ y \eqref{e:sign} conservan allí el soporte completo y la separación estricta.
+
+Variemos por último a velocidad unidad la coordenada conexa de un tipo $D$ de orden $n\ge5$. Para derivar la inversa de \eqref{e:mobius} escogemos una copia de $D$ sobre $n$ etiquetas. En todo $F$ que contribuya, estas etiquetas carecen de aristas hacia las restantes. Sobre ellas se obtiene el vector con signo de los $2^{e(D)}$ subgrafos de $D$ que conservan las etiquetas, incluidos los aislados. En las tres posiciones restantes a lo sumo, la inversa da la marginal fija, de norma uno. Al sumar sobre las copias de $D$ y agrupar por tipos resulta la cota por columna
+\[
+ \left\|\frac{\partial p}{\partial t_D}\right\|_1
+ \le \frac{8!\, 2^{e(D)}}{(8-n)!\,|\aut D|}.
+\]
+Contando los automorfismos por permutaciones que conservan los grados y comprobando después las aristas, los máximos del segundo miembro son, por orden, $107520$, $645120$, $10321920$ y $82575360$. Para $n=8$ todas las contribuciones a un mismo tipo de salida tienen el mismo signo, determinado por los dos números de aristas. El último máximo se alcanza incluso después de agrupar. La mayor suma de módulos por columna es la norma inducida en $\ell^1$, de donde se sigue el segundo radio.
+\end{proof}
+
+\section{Verificación y alcance}
+\label{s:scope}
+Las tablas enteras bastan para verificar la construcción. En el directorio de las fuentes, con Python 3.11 o posterior, se ejecutan
+\begin{verbatim}
+python -I -S -B anc/check_eight.py
+python -I -S -B anc/check_norm.py
+\end{verbatim}
+El primer programa reconstruye el catálogo, las tres tablas de productos, las $410$ entradas de la forma separadora y todas las matrices de raíces comunes. Comprueba con enteros cada ecuación de centrado, los núcleos y los pivotes. El segundo calcula los cuatro máximos de órbitas del teorema~\ref{t:local}. Para hallar los números del ejemplo se usó optimización numérica. Ninguno de los dos cálculos de verificación la requiere. Una segunda comprobación interna sumó las $8!$ ordenaciones de cada grafo y probó la positividad definida mediante congruencias enteras exactas seguidas de dominancia diagonal estricta. El número de ordenaciones cuenta también cuando hay automorfismos.
+
+En las fuentes adjuntas de Lean 4.21.0, las declaraciones \leanname{tr\_product}, \leanname{eight\_square} y \leanname{eight} del espacio \leanname{L128.Helpers} dan el desarrollo, la identidad y la desigualdad del lema~\ref{l:cyclic} para muestras independientes en un conjunto finito. Admiten funciones cualesquiera de cinco argumentos que satisfagan las identidades puntuales, también en las coincidencias. Las pruebas solo usan los fundamentos estándar. El paso a una ley intercambiable infinita y el argumento local en coordenadas se demuestran en el texto. La separación numérica y las verificaciones matriciales anteriores son cálculos finitos exactos. Se emplearon herramientas de cálculo y asistencia de inteligencia artificial en la búsqueda, la preparación de verificadores y la redacción.
+
+La diferencia entre las dos construcciones reside en el momento de contar las posiciones. En el modelo de muestreo, la forma \eqref{e:form} tiene por esperanza la de un cuadrado tras la cancelación. Separa una ley que supera las pruebas indicadas cuando las posiciones se cuentan antes de cancelar. Queda por determinar qué otras desigualdades lineales para leyes de ocho vértices se obtienen eliminando solapamientos mayores de este modo y para qué problemas de extensión, si los hay, bastaría la familia completa de pruebas cíclicas.
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

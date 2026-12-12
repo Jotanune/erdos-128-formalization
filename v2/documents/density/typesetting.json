@@ -1,0 +1,512 @@
+{
+  "en": {
+    "pages": 12,
+    "issues": [],
+    "max_width_pt": 0,
+    "structure": [
+      [
+        "table",
+        "1"
+      ]
+    ],
+    "labels": [
+      [
+        "cor:finite",
+        "1.2"
+      ],
+      [
+        "eq:B",
+        "5.1"
+      ],
+      [
+        "eq:adaptive",
+        "5.2"
+      ],
+      [
+        "eq:admissible",
+        "4.4"
+      ],
+      [
+        "eq:atoms",
+        "5.3"
+      ],
+      [
+        "eq:bernstein",
+        "3.3"
+      ],
+      [
+        "eq:charge",
+        "5.4"
+      ],
+      [
+        "eq:contact",
+        "3.2"
+      ],
+      [
+        "eq:contradiction",
+        "1.2"
+      ],
+      [
+        "eq:cubic",
+        "3.1"
+      ],
+      [
+        "eq:heavy",
+        "4.1"
+      ],
+      [
+        "eq:light",
+        "4.2"
+      ],
+      [
+        "eq:maxima",
+        "6.2"
+      ],
+      [
+        "eq:moments",
+        "2.1"
+      ],
+      [
+        "eq:positive",
+        "2.2"
+      ],
+      [
+        "eq:price",
+        "4.5"
+      ],
+      [
+        "eq:quota",
+        "4.3"
+      ],
+      [
+        "eq:receipt",
+        "6.1"
+      ],
+      [
+        "eq:rise",
+        "2.5"
+      ],
+      [
+        "eq:shortmean",
+        "2.4"
+      ],
+      [
+        "eq:shortpoly",
+        "2.6"
+      ],
+      [
+        "eq:tau",
+        "2.3"
+      ],
+      [
+        "eq:threshold",
+        "1.1"
+      ],
+      [
+        "lem:both",
+        "4.1"
+      ],
+      [
+        "lem:cubic",
+        "3.1"
+      ],
+      [
+        "lem:short",
+        "2.1"
+      ],
+      [
+        "prop:adaptive",
+        "5.1"
+      ],
+      [
+        "prop:price",
+        "4.2"
+      ],
+      [
+        "prop:test",
+        "7.1"
+      ],
+      [
+        "sec:adaptive",
+        "5"
+      ],
+      [
+        "sec:certificate",
+        "6"
+      ],
+      [
+        "sec:cubic",
+        "3"
+      ],
+      [
+        "sec:price",
+        "4"
+      ],
+      [
+        "sec:replay",
+        "8"
+      ],
+      [
+        "sec:separation",
+        "7"
+      ],
+      [
+        "sec:short",
+        "2"
+      ],
+      [
+        "tab:profiles",
+        "1"
+      ],
+      [
+        "th:main",
+        "1.1"
+      ]
+    ],
+    "refs": [
+      [
+        "Amin",
+        "1"
+      ],
+      [
+        "BCL",
+        "2"
+      ],
+      [
+        "Con",
+        "3"
+      ],
+      [
+        "Flag",
+        "13"
+      ],
+      [
+        "ISK",
+        "6"
+      ],
+      [
+        "KS",
+        "7"
+      ],
+      [
+        "Kri",
+        "8"
+      ],
+      [
+        "NY",
+        "9"
+      ],
+      [
+        "Razborov",
+        "12"
+      ],
+      [
+        "Selection",
+        "10"
+      ],
+      [
+        "Seven",
+        "4"
+      ],
+      [
+        "Six",
+        "5"
+      ],
+      [
+        "cutprofiles",
+        "11"
+      ]
+    ],
+    "counts": {
+      "theorem": 1,
+      "lemma": 3,
+      "proposition": 0,
+      "prop": 3,
+      "corollary": 0,
+      "cor": 1,
+      "remark": 0,
+      "definition": 0,
+      "example": 0,
+      "equation": 22,
+      "align": 0,
+      "gather": 0,
+      "figure": 0,
+      "table": 1,
+      "proof": 8
+    },
+    "sections": 8,
+    "pdflatex": "pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026)",
+    "bibtex": "BibTeX 0.99e (TeX Live 2026)",
+    "bibtex_warnings": [],
+    "flags": [],
+    "clean_archive_byte_match": true,
+    "inputs": {
+      "anc/check_density.py": "33144c8ec5dfd64e81bc502de4fa492f141bacf8ddeb9727a23cd4f9d6e76fab",
+      "anc/check_forms.py": "f4326621afe2767e6c2c5a9b8b82a4d7b4432d1dc07bda81f579b50b593b9f2e",
+      "anc/check_ordered.py": "21eaaf2a9b44ec53160dec3fc919e04fa2b352d704d72bcfe8bf013c429b2d1d",
+      "anc/density7751.json.gz": "4118a381811a7cce8998cbb812c7b59d4a25dda884f11e2ecdd374d3d3a20567",
+      "anc/separation.json": "3757f5613ce0345c00f2d6e7ed3e4292290c90f75f73f69a1078da56b6ad6357",
+      "density_en.bbl": "b027f686f56ba22fb5a339bde16fa1eccede65170c8094b07683fca154a36b67",
+      "density_en.tex": "25536fd4d1bbb2e8bd28b7c152a85d14e0fd2b790aa6a1fdbb3d34b0ee0da785",
+      "references.bib": "3dc4a36560ffb12dff284d365bbecdc8156862058e993f85e193a0e40e828dce"
+    },
+    "pdf": "1b997ff5a084a9dab36a77c9945b11e62d2beb851153ca6fc89b0ed6010aea1d",
+    "archive": "bb0fe957e0bf2eb02daf89639584f6bdcd3b71f67b42d087e10c0e8540a571f9",
+    "bytes": 428605
+  },
+  "es": {
+    "pages": 13,
+    "issues": [],
+    "max_width_pt": 0,
+    "structure": [
+      [
+        "table",
+        "1"
+      ]
+    ],
+    "labels": [
+      [
+        "cor:finite",
+        "1.2"
+      ],
+      [
+        "eq:B",
+        "5.1"
+      ],
+      [
+        "eq:adaptive",
+        "5.2"
+      ],
+      [
+        "eq:admissible",
+        "4.4"
+      ],
+      [
+        "eq:atoms",
+        "5.3"
+      ],
+      [
+        "eq:bernstein",
+        "3.3"
+      ],
+      [
+        "eq:charge",
+        "5.4"
+      ],
+      [
+        "eq:contact",
+        "3.2"
+      ],
+      [
+        "eq:contradiction",
+        "1.2"
+      ],
+      [
+        "eq:cubic",
+        "3.1"
+      ],
+      [
+        "eq:heavy",
+        "4.1"
+      ],
+      [
+        "eq:light",
+        "4.2"
+      ],
+      [
+        "eq:maxima",
+        "6.2"
+      ],
+      [
+        "eq:moments",
+        "2.1"
+      ],
+      [
+        "eq:positive",
+        "2.2"
+      ],
+      [
+        "eq:price",
+        "4.5"
+      ],
+      [
+        "eq:quota",
+        "4.3"
+      ],
+      [
+        "eq:receipt",
+        "6.1"
+      ],
+      [
+        "eq:rise",
+        "2.5"
+      ],
+      [
+        "eq:shortmean",
+        "2.4"
+      ],
+      [
+        "eq:shortpoly",
+        "2.6"
+      ],
+      [
+        "eq:tau",
+        "2.3"
+      ],
+      [
+        "eq:threshold",
+        "1.1"
+      ],
+      [
+        "lem:both",
+        "4.1"
+      ],
+      [
+        "lem:cubic",
+        "3.1"
+      ],
+      [
+        "lem:short",
+        "2.1"
+      ],
+      [
+        "prop:adaptive",
+        "5.1"
+      ],
+      [
+        "prop:price",
+        "4.2"
+      ],
+      [
+        "prop:test",
+        "7.1"
+      ],
+      [
+        "sec:adaptive",
+        "5"
+      ],
+      [
+        "sec:certificate",
+        "6"
+      ],
+      [
+        "sec:cubic",
+        "3"
+      ],
+      [
+        "sec:price",
+        "4"
+      ],
+      [
+        "sec:replay",
+        "8"
+      ],
+      [
+        "sec:separation",
+        "7"
+      ],
+      [
+        "sec:short",
+        "2"
+      ],
+      [
+        "tab:profiles",
+        "1"
+      ],
+      [
+        "th:main",
+        "1.1"
+      ]
+    ],
+    "refs": [
+      [
+        "Amin",
+        "1"
+      ],
+      [
+        "BCL",
+        "2"
+      ],
+      [
+        "Con",
+        "3"
+      ],
+      [
+        "Flag",
+        "13"
+      ],
+      [
+        "ISK",
+        "6"
+      ],
+      [
+        "KS",
+        "7"
+      ],
+      [
+        "Kri",
+        "8"
+      ],
+      [
+        "NY",
+        "9"
+      ],
+      [
+        "Razborov",
+        "12"
+      ],
+      [
+        "Selection",
+        "10"
+      ],
+      [
+        "Seven",
+        "4"
+      ],
+      [
+        "Six",
+        "5"
+      ],
+      [
+        "cutprofiles",
+        "11"
+      ]
+    ],
+    "counts": {
+      "theorem": 1,
+      "lemma": 3,
+      "proposition": 0,
+      "prop": 3,
+      "corollary": 0,
+      "cor": 1,
+      "remark": 0,
+      "definition": 0,
+      "example": 0,
+      "equation": 22,
+      "align": 0,
+      "gather": 0,
+      "figure": 0,
+      "table": 1,
+      "proof": 8
+    },
+    "sections": 8,
+    "pdflatex": "pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026)",
+    "bibtex": "BibTeX 0.99e (TeX Live 2026)",
+    "bibtex_warnings": [],
+    "flags": [],
+    "clean_archive_byte_match": true,
+    "inputs": {
+      "anc/check_density.py": "33144c8ec5dfd64e81bc502de4fa492f141bacf8ddeb9727a23cd4f9d6e76fab",
+      "anc/check_forms.py": "f4326621afe2767e6c2c5a9b8b82a4d7b4432d1dc07bda81f579b50b593b9f2e",
+      "anc/check_ordered.py": "21eaaf2a9b44ec53160dec3fc919e04fa2b352d704d72bcfe8bf013c429b2d1d",
+      "anc/density7751.json.gz": "4118a381811a7cce8998cbb812c7b59d4a25dda884f11e2ecdd374d3d3a20567",
+      "anc/separation.json": "3757f5613ce0345c00f2d6e7ed3e4292290c90f75f73f69a1078da56b6ad6357",
+      "density_es.bbl": "b027f686f56ba22fb5a339bde16fa1eccede65170c8094b07683fca154a36b67",
+      "density_es.tex": "fc9a1bde6b60c2a017b44c22ec101c557b7113f38f15da9a2e4636a845779b28",
+      "references.bib": "3dc4a36560ffb12dff284d365bbecdc8156862058e993f85e193a0e40e828dce"
+    },
+    "pdf": "5cc33619489dfd01dd1605c623b40348fd11c914ae94d3c3692ffc18f0fd2e99",
+    "archive": "d699e3348d4eb743315779a384bae31cd45823593820ecfb69fb6e9be67b5347",
+    "bytes": 429539
+  }
+}

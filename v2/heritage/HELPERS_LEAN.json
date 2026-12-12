@@ -1,0 +1,88 @@
+{
+  "axiom_reports": {
+    "Helpers.Complement": [
+      "'L128.Helpers.complementary' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Helpers.Cyclic": [
+      "'L128.Helpers.square' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Helpers.centered' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Helpers.center_from_four' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Helpers.Eight": [
+      "'L128.Helpers.tr_product' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Helpers.eight_square' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Helpers.eight' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Helpers.TwoHalves": [
+      "'L128.Helpers.two_halves' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "compiled_checks": {},
+  "dependencies": {
+    "Bound23.Minimum": "f208d20099097ac464fcfbb72525bd38a327376b96413f49108ee06b45379646",
+    "Erdos128.BCLTransfer": "f63996775fe53cbaff8dfcdd8398dc11bcf15c886492706fb5ae330015e3c7b8",
+    "Erdos128.BCLWeightedTransfer": "71825c8b50ec85f790bf7543fe2c18dd6f1fe426463f8c32409c0b78a5a4be83",
+    "Erdos128.BoundaryGuard": "bdf4f9b27da53de69d3f6f0dd5fa9d564ae8584a5e9ff477699d1687c3ba2305",
+    "Erdos128.CutHalves": "7cf12f5ae024cdcdb98e5914089497b5b57993d9cfc413350577759f6db99a21",
+    "Erdos128.Definitions": "45e0dff1f12fe6d66b1c6eb77bb99b01890f36d8b39e9a459ddceb40ccf27fc8",
+    "Erdos128.DegreeLaw": "f8ec4931a478428b2166ad8ea95e8eb984536c91863fd44a2c0e81f24563e560",
+    "Erdos128.DeletedCutCompletion": "c542cf1f7fa6d0fd628be73121c84773d7993194b71e90fe5cffe939f043cb65",
+    "Erdos128.EdgeVariance": "322e0be3fe02567db845567176ae01608ad0149a1cb4d7fd16d29d7811d5a0b2",
+    "Erdos128.GramFactor": "03e16cea3a96e07dc9c0db1d70d0cc3f4b6744edc54f9c72c0f24990d7d6ae6b",
+    "Erdos128.GraphMoment": "e026c3183315a16bd49ddc949e069ca89a1bbf03df993a3e61fc3337675c65d0",
+    "Erdos128.IndependentCompletion": "28c708e6ab5685307d7fdd7338b192126e809a12a2d9fe68ee68e853096f23fa",
+    "Erdos128.MixedMoment": "7a60e94ac699acbdef4aa2b1c3c5a23f2ffbe8a7875ff31c4432f6edecbe58b8",
+    "Erdos128.NormalizedMoment": "f2f15bedcfcf60a17558bd6286041e334d8d7f4c0b01c23680ee66566db0a632",
+    "Erdos128.OriginalDomain": "a934151966c89b2214ecb3b319d6d71df995bdf9abccd7dffbea72e45a91e279",
+    "Erdos128.OriginalMoment": "2ae3f9d77998b32ded4433901f6e43a38d4ceed9ca4e9ee21795b016197d055f",
+    "Erdos128.OuterReduction": "6be0cded38688e66e0dd5fe96643a189e8a4f5ede70bf81e8cc0627fca4e6e4a",
+    "Erdos128.PhysicalDuality": "476e67b2a2715f3c73be7aca6bd65e0d42d4ca6a4e34e4c82b65d9c802a91451",
+    "Erdos128.PureProfiles": "ea1299587635bf8ee32140f4075dbed454231759da2b040697bd295a59ca7479",
+    "Erdos128.UniformPurity": "c56350cf230098dd830cdf4c231de6e4ca1e62df1360baec58850e4ca0de48db",
+    "Erdos128.WeightedMantel": "08d402228399ba0ad9c40eb855325e98df007a56af0ee2f38dc4bd8cbb00bcb9",
+    "Helpers.Complement": "2c4433df7daf05855820d71537c68b08e3c0485510fb44cabe301a6613a416d6",
+    "Helpers.Cyclic": "86b4a7d7a3cad7472304cb30ee7b9a29dd744cc7c81d4aaea70c9a7c9521d895",
+    "Helpers.Eight": "3e4d0286ba115ee6d56e2fb378da5365965bceaf80c76169adada3ed59b52830",
+    "Helpers.TwoHalves": "b64899c8aaf73ff4c09eee5f7bd6230b67ae6d2b32f9c4292f2287f3784c7212",
+    "Paths.Collision": "c271882d7017c3eee101ce84acfb2b086b5e2e437eedb495874e4ca0687034dc",
+    "Paths.Finite": "c42b38449df084ad2f8ed814addb83691325325ce4eef366c51289ea5792930c",
+    "Paths.Mean": "75d10faaf81617ce49258ff43fb1e26ccfd6e8415d82aaef8491ce82bbd69c3c",
+    "Paths.Space": "5f67e8d5ee6aea48bb173555ce410f72fa9a0cb5df21e068747476ecc5f4cc66",
+    "Region.Cut": "0fd406597e2fce2c286224e18bc71a3cd9e0de4864c2d9fd2d0806dff91a2750",
+    "Region.R609Cert": "fc76bf16f3ef0a2dafaa0b3e256167d56467bf27fe136b9bd4ad5477c1b8134e",
+    "Region.R609Scalar": "387ab466cf1102263d12456d8452efa21f8df45eed58224032c44fe29ed47466",
+    "Selection.Columns": "3060e40fd34d13acacd82451e472a605ced86565de86e4e0a0f0ab104c1c35ba",
+    "Selection.Input": "47488c8cfcc875496d23c9abcad551d58b9012fc75bf34511a2029ab573dd9fb",
+    "Selection.Transfer": "970b9bafb8d7b71f2754c994da9e1b833742e66c77c95f5a4aa5f71fc2857fdb",
+    "Universal.Centered": "a597898de7a28441c57639b57d4677529ed6fb114712e548008768ffc7325e67",
+    "Universal.Deletion": "ff247e0686a297c38fb517e470f69d3d9a208632e4fc257bc6c437186b27b836",
+    "Universal.Density": "b3c34968557390d88e418f22f8aa5f0e4dd4f0e5b905dcfa3646e9473e5b9291",
+    "Universal.Filling": "98e886968f98392413329672a6000ec9d45398f5525f448645a99e90d331331c",
+    "Universal.Light": "e3d001332f40ebfc77d953f2c4c5f3e548708e20fa919ef09f231aa8e84fd56e",
+    "Universal.Moments": "63f1faa43b6af6b6050099c4126cadf4dc92d2ab640004ff9be1c2079240adbd",
+    "Universal.Quota": "5bb010028c331567a3550cb3f741eacc8c171922ab8013c4c9d862087f3a2dee",
+    "Universal.Retention": "aa3a2aa785e2c176bf1515b44fa4fca95f66c6d73413c71dc438718195823366",
+    "Universal.Sampling": "5f6833769ddcd50d5d1f7b859ba55c45cd78c4c8bee87673c9300d907bc225c3",
+    "Universal.SignedHalf": "4b24784e4aadaa9c4a58d66a5229d5cec92af01e3b38669823e306e68a268eb8",
+    "Universal.SmallQuota": "80576cba1f872cd31c50e2375bf1d856173b974db99f423b9797a705182d0229",
+    "Verify.Bernstein": "faf10c6eeb0d586b31cdb42399768cc65861248b2b44f7185baa72fb55c0b50e",
+    "Verify.Cover": "29cfa8729146e278a8e5c21f2fee3b02a6d58d28555bdea9c4b6f37d127df5fb",
+    "Verify.Flags": "a4f22097802e8ed8294c886026d691e5d4f3ccb73183f0beb0a14051f4518cfb"
+  },
+  "modules": 49,
+  "numerical_data": {},
+  "other_modules_containing_native_decide": [],
+  "roots": {
+    "Helpers.Complement": "2c4433df7daf05855820d71537c68b08e3c0485510fb44cabe301a6613a416d6",
+    "Helpers.Cyclic": "86b4a7d7a3cad7472304cb30ee7b9a29dd744cc7c81d4aaea70c9a7c9521d895",
+    "Helpers.Eight": "3e4d0286ba115ee6d56e2fb378da5365965bceaf80c76169adada3ed59b52830",
+    "Helpers.TwoHalves": "b64899c8aaf73ff4c09eee5f7bd6230b67ae6d2b32f9c4292f2287f3784c7212"
+  },
+  "sources": {
+    "Helpers.Complement": "9708367beb62b9cf70d49b669965041e98e30cff418bae01c13f2aec48cff2b3",
+    "Helpers.Cyclic": "3f5e7e337239082837fd1222c8db95470d048401c476375d10c321329c33ea26",
+    "Helpers.Eight": "1dd6e36d5744b4fc0ff0df583dc8e37f11a743785e40ad0a9dc92d74375ad8e4",
+    "Helpers.TwoHalves": "30b2ab5499a8b2bb7bd199aa8d5f41d441627c19f8ac361b67530b52617ed1d2"
+  },
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+}

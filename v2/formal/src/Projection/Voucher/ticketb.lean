@@ -1,0 +1,28 @@
+import Projection.Linked.ticketb0
+import Projection.Linked.ticketb1
+import Projection.Linked.ticketb2
+import Projection.ProvedC
+
+namespace L128.Bound23.Price.Projection
+open Erdos128 Host Host.Plain Flags
+open scoped Classical
+noncomputable section
+set_option warningAsError true
+set_option maxHeartbeats 0
+set_option maxRecDepth 262144
+universe u
+variable {V : Type u} {G : SimpleGraph V} {w : V → ℝ}
+
+set_option Elab.async false
+open Universal
+theorem paid_ticketb [Fintype V] (bcl : Selection.Partitions.{u}) (tf : TriangleFree G)
+    (hw : Normalized w) (ce : NoCheapHalf G w (23/1000))
+    (hr : Sale.During (density G w)) :
+    0 ≤ expect tf w level9
+      (fun i=>(panelBlend host_ticketb0 host_ticketb1 host_ticketb2 i).eval (Sale.time (density G w))) :=
+  Schedule.mix_paid (q:=chartC) (p:=ticketb) provedC
+    linked_ticketb0 linked_ticketb1 linked_ticketb2 tf hw level9
+    (Sale.secure bcl tf hw ce hr requests_ticketb)
+end
+end L128.Bound23.Price.Projection
+#print axioms L128.Bound23.Price.Projection.paid_ticketb

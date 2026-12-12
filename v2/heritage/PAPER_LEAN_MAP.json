@@ -1,0 +1,1152 @@
+{
+  "records": {
+    "cut_height": [
+      {
+        "label": "th:height",
+        "status": "A",
+        "claim": "h > 201/4000, and h > 1377/25000 if ρ ≥ 1243/5000, for every oriented maximum cut in a strict counterexample",
+        "declarations": [
+          "L128.primary_floor",
+          "L128.high_floor",
+          "L128.low_height_halves"
+        ],
+        "scope": "Finite positive normalized weights. Zero sites can first be deleted and the half extended by zero. No external maximum-cut bound."
+      },
+      {
+        "label": "eq:paid",
+        "status": "A",
+        "claim": "h > 4973/100000 + (C−2j)/125",
+        "declarations": [
+          "L128.paid_floor"
+        ],
+        "scope": "Same hypotheses as the first assertion. StrictCE means every physical half has cost strictly above 1/50."
+      },
+      {
+        "label": "lem:completion",
+        "status": "A",
+        "claim": "Completion of an independent set of mass from 3/8 to 1/2",
+        "declarations": [
+          "Erdos128.independent_completion"
+        ],
+        "scope": "The polynomial branch of completionPsi used here follows the weighted form of Razborov’s argument."
+      },
+      {
+        "label": "lem:cap",
+        "status": "A",
+        "claim": "Cancellation lemma for an actual maximum cut",
+        "declarations": [
+          "L128.MaxCut.cancel_bound"
+        ],
+        "scope": "The arbitrary constant c and the pointwise upper degree bound are explicit. No strict counterexample hypothesis."
+      },
+      {
+        "label": "lem:internal",
+        "status": "A",
+        "claim": "Pointwise estimate and integrated lower bound using the internal energies",
+        "declarations": [
+          "L128.R609.point",
+          "L128.R609.XX",
+          "L128.MaxCut.internal_lt",
+          "L128.MaxCut.profile"
+        ],
+        "scope": "For the oriented cut, the internal degree bound gives 10j ≤ y. The resulting profile is derived from the graph and its maximum cut."
+      },
+      {
+        "label": "eq:A, eq:P",
+        "status": "A",
+        "claim": "Scalar inequalities in the elimination step",
+        "declarations": [
+          "L128.MaxCut.primary_budget",
+          "L128.Primary.Profile.first",
+          "L128.Primary.Profile.second",
+          "L128.Primary.Profile.general",
+          "L128.Primary.Profile.upper"
+        ],
+        "scope": "Equivalent scalar forms are verified. The Bernstein table in the paper is checked independently in the rational script."
+      },
+      {
+        "label": "prop:surplus",
+        "status": "A",
+        "claim": "Single-vertex switch, strict surplus and the estimate from ordered four-cycles",
+        "declarations": [
+          "L128.MaxCut.atom550",
+          "L128.MaxCut.gap550",
+          "L128.MaxCut.strict_cross",
+          "L128.Cycles.spectral_total"
+        ],
+        "scope": "The single-vertex assertions use positive weights. Interchanging the cut sides gives the second strict inequality. The cycle inequality permits nonnegative weights."
+      },
+      {
+        "label": "app:raz",
+        "status": "A",
+        "claim": "Sparse half when ρ ≤ (33−√161)/116",
+        "declarations": [
+          "L128.sparse_halves"
+        ],
+        "scope": "Formal weighted result with nonnegative weights. The exact numerical coefficient charts are independently reconstructed."
+      }
+    ],
+    "petersen_profile": [
+      {
+        "label": "lem:completion, e:remove",
+        "status": "A/B",
+        "claim": "Independent completion and restoring the deleted cut",
+        "declarations": [
+          "Erdos128.independent_completion",
+          "Erdos128.deleted_cut_completion"
+        ],
+        "scope": "A for finite simple graphs with real probability weights. B for arbitrary triangle-free kernels, by the separate analytic proof on the product space."
+      },
+      {
+        "label": "t:profile",
+        "status": "A/B",
+        "claim": "sup β = (√(1+32I)−1)/8−I for i≤I≤3/100, with equality at the endpoint only for balanced Petersen",
+        "declarations": [
+          "L128.PetersenCurve.finite_profile",
+          "L128.PetersenCurve.Examples.rational",
+          "L128.PetersenCurve.finite_endpoint",
+          "L128.PetersenCurve.balanced_values",
+          "L128.PetersenCurve.identification",
+          "L128.PetersenCurve.finite_petersen",
+          "SparseHalfSuite.FiniteCheck.Petersen.exact_half"
+        ],
+        "scope": "The finite supremum and the rational constructions are formal. The uniform Petersen example is rechecked in the older development. The endpoint classification in both directions is formal for finite probability weights. The extension to graphons is written."
+      },
+      {
+        "label": "t:extension, p:forced",
+        "status": "A/B",
+        "claim": "i≤(1−r)(1/2−r)/2 implies β≤r(1/2−r)/2 for (√17−1)/8≤r≤1/2, strictly below 2/5",
+        "declarations": [
+          "L128.PetersenCurve.upper",
+          "L128.PetersenCurve.extension_upper",
+          "L128.PetersenCurve.rigidity",
+          "L128.PetersenCurve.tight",
+          "L128.PetersenCurve.Tight.dot_cap",
+          "L128.PetersenCurve.finite_extension"
+        ],
+        "scope": "Real weights on finite simple graphs, including zeros. The strict range means r < 2/5. The measurable extension appears separately in the proof."
+      },
+      {
+        "label": "l:tangent",
+        "status": "A/B",
+        "claim": "Common trace tangent for both side and mixed cut cost",
+        "declarations": [
+          "L128.PetersenCurve.tangent"
+        ],
+        "scope": "The cut and trace calculations are formal for finite weighted graphs. The integration over a kernel is written."
+      },
+      {
+        "label": "p:local, l:star",
+        "status": "B",
+        "claim": "Local classes, common stars and the estimate for all 0≤λ≤1/4",
+        "declarations": [],
+        "scope": "The manuscript treats arbitrary kernels. The finite proof uses fractional starting classes. It only needs a star when i≤3/100, since otherwise the estimate at λ=0 is sufficient. The separate script checks the 1,024 binary colourings and sixty trial halves."
+      },
+      {
+        "label": "t:window, e:window, e:lambda",
+        "status": "A/B",
+        "claim": "For η=2·10⁻¹⁴ and i≤3/100+η, β≤1/50−min(η,d₁/6000). Equality at 1/50 is equivalent to the balanced Petersen model. The λ estimate holds on either stipulated domain.",
+        "declarations": [
+          "L128.PetersenStability.finite_lambda",
+          "L128.PetersenStability.finite_window",
+          "L128.PetersenStability.finite_equality"
+        ],
+        "scope": "A for finite simple triangle-free graphs with real probability weights. The λ estimate requires (i≤3/100+η and β≥1/50−η) or just d₁≤10⁻⁸. Ordered edit distance includes fractional couplings. B for arbitrary triangle-free kernels and fractional edge intensities."
+      }
+    ],
+    "three_colours": [
+      {
+        "label": "lem:completion",
+        "status": "A",
+        "claim": "Independent completion for a colour class",
+        "declarations": [
+          "Erdos128.independent_completion",
+          "L128.Colours.independent_cap"
+        ],
+        "scope": "Applied to simple support. The independent set cap for real intensities is then obtained by monotonicity."
+      },
+      {
+        "label": "l:spread, l:quantile",
+        "status": "A",
+        "claim": "Class mass and a common quantile selector under the assumed lower bound on every physical half",
+        "declarations": [
+          "L128.Colours.spread",
+          "L128.Colours.quantile",
+          "L128.Colours.profile"
+        ],
+        "scope": "Finite weights. Includes both choices at a tie, the case of insufficient mass, and relabelling for every permutation of the colours."
+      },
+      {
+        "label": "p:elimination",
+        "status": "A/B",
+        "claim": "Conversion of the six-position and five-position tests into the strict lower bound on density",
+        "declarations": [
+          "L128.Colours.paid_expense",
+          "L128.Colours.collect_exact",
+          "L128.Colours.testView_sound",
+          "L128.Colours.impossible",
+          "L128.Colours.criterion"
+        ],
+        "scope": "The general separate-maxima rule is written. Lean uses one maximum per starting position across deletions at the target threshold. It proves sufficiency from physical expectations."
+      },
+      {
+        "label": "l:finite",
+        "status": "A/B",
+        "claim": "Terminal minima 303533717544320122647/1250000000000000000000 and 75923191985862962907/312500000000000000000",
+        "declarations": [
+          "L128.Colours.Data.admissible",
+          "L128.Colours.Data.terminal"
+        ],
+        "scope": "The exact reader evaluates both tables on 307 classes. Lean checks strict negativity on all classes for the second table using shared maxima and compiled Boolean evaluation. It does not assert the minima as equalities."
+      },
+      {
+        "label": "t:main, c:integer",
+        "status": "A",
+        "claim": "β ≥ b ≥ 1/50 implies ρ > 50b·4859/20000 for three-colourable triangle-free support. The strict half bound applies at most 4859n²/40000 edges.",
+        "declarations": [
+          "L128.Colours.weighted",
+          "L128.Colours.intensities",
+          "L128.Colours.physical",
+          "L128.Colours.simple",
+          "L128.Colours.ordinary"
+        ],
+        "scope": "Full finite implication with real weights and intensities. The discrete conclusion has n>0 and floor rounding. The axiom report records compiled checks of the products, orbits and strict signs."
+      }
+    ],
+    "paths": [
+      {
+        "label": "t:path, e:global",
+        "status": "A/B",
+        "claim": "Strict strong path ratio below 0.15811580413566 with two degree penalties.",
+        "declarations": [
+          "L128.Paths.Plan.finite_path"
+        ],
+        "scope": "Formal for every finite weighted kernel with real intensities, pointwise triangle condition and independent sampling with replacement. The measurable proof is written."
+      },
+      {
+        "label": "t:main, e:path, e:four",
+        "status": "A/B",
+        "claim": "Density-dependent path bound and quadrilateral curve for 11/50 ≤ r ≤ 2/5, and sharp equality cases.",
+        "declarations": [
+          "L128.Paths.Plan.finite_band"
+        ],
+        "scope": "Both equivalences are formal for finite kernels, up to null sites. Bessel with the centred degree replaces the operator calculation. The reduction for measurable kernels is written."
+      },
+      {
+        "label": "l:collision, e:correction",
+        "status": "A",
+        "claim": "Weighted collision inequality and its application to correct the triple calculation.",
+        "declarations": [
+          "L128.Paths.collision",
+          "L128.Paths.correction"
+        ],
+        "scope": "Finite weighted kernels. Zero masses and real intensities are allowed. The integral extension is in the text."
+      },
+      {
+        "label": "l:identity, l:low, c:codegree",
+        "status": "B",
+        "claim": "Weighted polynomial identity, small-density inequality and regular codegree dispersion.",
+        "declarations": [],
+        "scope": "Exact monomial reduction and positivity checks in the attached reader, with an independent alternate reconstruction."
+      },
+      {
+        "label": "e:parameter",
+        "status": "A",
+        "claim": "Upper and lower rational bounds for the scalar envelope, with a specific lower witness.",
+        "declarations": [
+          "L128.Paths.curve_lt",
+          "L128.Paths.witness"
+        ],
+        "scope": "The strict upper bound holds for every positive parameter. The witness concerns the envelope alone."
+      },
+      {
+        "label": "e:cubic, e:spectral",
+        "status": "A",
+        "claim": "Cubic inequality for the variable penalty and scalar implication from the spectral and path bounds.",
+        "declarations": [
+          "L128.Paths.spectral_polynomial",
+          "L128.Paths.spectral_step"
+        ],
+        "scope": "The inequalities for operators are premises of the scalar implication. No spectral theorem is inferred from this step."
+      }
+    ]
+  },
+  "declarations": {
+    "L128.primary_floor": {
+      "module": "Region.Primary",
+      "source_sha256": "6ebd493377fbf5060071c60b49483cf99af51aa99c7e27513e1f6b6a47f37f6e",
+      "olean_sha256": "02cd005f649957cdfe21cc0dffb7c7eaf515c8aded75fa10a89f5d713b251655",
+      "type": "∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V} {w : V → ℝ} {S : Set V},\n  Erdos128.TriangleFree G →\n    Erdos128.PositiveNormalized w →\n      L128.MaxCut G w S → 1 / 2 ≤ Erdos128.setMass w S → L128.StrictCE G w → 201 / 4000 < L128.height G w S",
+      "line": 30,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "clean source build, original declaration register",
+      "print_axioms": "'L128.primary_floor' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "L128.high_floor": {
+      "module": "Region.Primary",
+      "source_sha256": "6ebd493377fbf5060071c60b49483cf99af51aa99c7e27513e1f6b6a47f37f6e",
+      "olean_sha256": "02cd005f649957cdfe21cc0dffb7c7eaf515c8aded75fa10a89f5d713b251655",
+      "type": "∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V} {w : V → ℝ} {S : Set V},\n  Erdos128.TriangleFree G →\n    Erdos128.PositiveNormalized w →\n      L128.MaxCut G w S →\n        1 / 2 ≤ Erdos128.setMass w S →\n          L128.StrictCE G w → 1243 / 5000 ≤ L128.Universal.density G w → 1377 / 25000 < L128.height G w S",
+      "line": 39,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "clean source build, original declaration register",
+      "print_axioms": "'L128.high_floor' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "L128.low_height_halves": {
+      "module": "Region.Primary",
+      "source_sha256": "6ebd493377fbf5060071c60b49483cf99af51aa99c7e27513e1f6b6a47f37f6e",
+      "olean_sha256": "02cd005f649957cdfe21cc0dffb7c7eaf515c8aded75fa10a89f5d713b251655",
+      "type": "∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V} {w : V → ℝ} {S : Set V},\n  Erdos128.TriangleFree G →\n    Erdos128.PositiveNormalized w →\n      L128.MaxCut G w S →\n        1 / 2 ≤ Erdos128.setMass w S →\n          L128.height G w S ≤ 201 / 4000 ∨ 1243 / 5000 ≤ L128.Universal.density G w ∧ L128.height G w S ≤ 1377 / 25000 →\n            Erdos128.HasHalfAtMost G w (1 / 50)",
+      "line": 62,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "clean source build, original declaration register",
+      "print_axioms": "'L128.low_height_halves' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "L128.paid_floor": {
+      "module": "Region.Primary",
+      "source_sha256": "6ebd493377fbf5060071c60b49483cf99af51aa99c7e27513e1f6b6a47f37f6e",
+      "olean_sha256": "02cd005f649957cdfe21cc0dffb7c7eaf515c8aded75fa10a89f5d713b251655",
+      "type": "∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V} {w : V → ℝ} {S : Set V},\n  Erdos128.TriangleFree G →\n    Erdos128.PositiveNormalized w →\n      L128.MaxCut G w S →\n        1 / 2 ≤ Erdos128.setMass w S →\n          L128.StrictCE G w →\n            4973 / 100000 +\n                (Erdos128.interaction G (Erdos128.restricted w Sᶜ) (Erdos128.restricted w S) -\n                    2 * Erdos128.energy G (Erdos128.restricted w S)) /\n                  125 <\n              L128.height G w S",
+      "line": 47,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "clean source build, original declaration register",
+      "print_axioms": "'L128.paid_floor' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Erdos128.independent_completion": {
+      "module": "Erdos128.IndependentCompletion",
+      "source_sha256": "d7102f9a4e2186aec7633d37760d16fcaa4a8aa333aa89cd7a15a46aaa07963f",
+      "olean_sha256": "127b9fbd9150feaa106d4d2a2ea7152fbe7f6abece6dbca878445fda9a573495",
+      "type": "∀ {V : Type u_1} [inst : Fintype V] (G : SimpleGraph V),\n  Erdos128.TriangleFree G →\n    ∀ {w : V → ℝ},\n      Erdos128.Normalized w →\n        ∀ (v : ℝ),\n          1 / 3 ≤ v →\n            ∀ (A0 : Set V),\n              Erdos128.IndependentSet G A0 →\n                v ≤ Erdos128.setMass w A0 →\n                  ∃ f, Erdos128.PhysicalHalf w f ∧ Erdos128.energy G f ≤ Erdos128.completionPsi v",
+      "line": 720,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "clean source build, original declaration register",
+      "print_axioms": "'Erdos128.independent_completion' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "L128.MaxCut.cancel_bound": {
+      "module": "Region.CapCancel",
+      "source_sha256": "ef70bba8e2a7eeee85888e9f73171472963300d0256fc46267ea18da35d76202",
+      "olean_sha256": "279d5563cbc616a1e364747cfc8b921db960cc12862da7014b70ea669ddce342",
+      "type": "∀ {V : Type u} [inst : Fintype V] {G : SimpleGraph V} {w : V → ℝ} {S : Set V},\n  L128.MaxCut G w S →\n    Erdos128.PositiveNormalized w →\n      Erdos128.TriangleFree G →\n        ∀ {δ : ℝ},\n          (∀ (v : V), Erdos128.weightedDegree G w v ≤ δ) →\n            ∀ (c : ℝ),\n              let X := Erdos128.restricted w Sᶜ;\n              let Y := Erdos128.restricted w S;\n              let y := Erdos128.setMass w S;\n              (y - δ) / 2 * Erdos128.interaction G X Y + y * Erdos128.energy G X + 4 * c * Erdos128.energy G Y -\n                  c ^ 2 * y ≤\n                L128.height G w S / 3",
+      "line": 107,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "clean source build, original declaration register",
+      "print_axioms": "'L128.MaxCut.cancel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "L128.R609.point": {
+      "module": "Region.R609",
+      "source_sha256": "801e88ac7c9786a9befa5fbc9e4a6cc6fca9b3ace5655cfe9f0bb090f7894e38",
+      "olean_sha256": "163833773c330cd85a757b5e410a7a3c6582b897f7235f41d15171f36d65f185",
+      "type": "∀ {y j a b U : ℝ},\n  0 ≤ y / 2 - 5 * j →\n    b ≤ a →\n      a + b ≤ 2 / 5 → 0 ≤ b → U ≤ j → U ≤ a / 5 → U ≤ (y - a) / 5 → (y / 2 - 5 * j) * b ≤ a * ((y + 2 / 5) / 2 - a) - U",
+      "line": 62,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "clean source build, original declaration register",
+      "print_axioms": "'L128.R609.point' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "L128.R609.XX": {
+      "module": "Region.R609",
+      "source_sha256": "801e88ac7c9786a9befa5fbc9e4a6cc6fca9b3ace5655cfe9f0bb090f7894e38",
+      "olean_sha256": "163833773c330cd85a757b5e410a7a3c6582b897f7235f41d15171f36d65f185",
+      "type": "∀ {V : Type u} [inst : Fintype V] {G : SimpleGraph V} {w : V → ℝ} {S : Set V},\n  L128.MaxCut G w S →\n    Erdos128.PositiveNormalized w →\n      Erdos128.TriangleFree G →\n        L128.StrictCE G w →\n          0 ≤ Erdos128.setMass w S / 2 - 5 * Erdos128.energy G (Erdos128.restricted w S) →\n            let X := Erdos128.restricted w Sᶜ;\n            let Y := Erdos128.restricted w S;\n            let y := Erdos128.setMass w S;\n            3 * (y - 2 / 5) * Erdos128.interaction G X Y + 6 * (y - 10 * Erdos128.energy G Y) * Erdos128.energy G X ≤\n              L128.height G w S",
+      "line": 78,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "clean source build, original declaration register",
+      "print_axioms": "'L128.R609.XX' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "L128.MaxCut.internal_lt": {
+      "module": "Region.Cut",
+      "source_sha256": "07f3b6b3c1ac9e94dc137c2b371abf2f6b4b94a90a9da13f90570228fcf26830",
+      "olean_sha256": "6a2b59c95761658dab96d3f854d24185639ce8fdbd1578b8af0f7321f1c4c1f5",
+      "type": "∀ {V : Type u} [inst : Fintype V] {G : SimpleGraph V} {w : V → ℝ} {S : Set V},\n  L128.MaxCut G w S →\n    Erdos128.PositiveNormalized w →\n      Erdos128.TriangleFree G →\n        L128.StrictCE G w → ∀ {v : V}, v ∈ S → Erdos128.weightedDegree G (Erdos128.restricted w S) v < 1 / 5",
+      "line": 95,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "clean source build, original declaration register",
+      "print_axioms": "'L128.MaxCut.internal_lt' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "L128.MaxCut.profile": {
+      "module": "Region.Primary",
+      "source_sha256": "6ebd493377fbf5060071c60b49483cf99af51aa99c7e27513e1f6b6a47f37f6e",
+      "olean_sha256": "02cd005f649957cdfe21cc0dffb7c7eaf515c8aded75fa10a89f5d713b251655",
+      "type": "∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V} {w : V → ℝ} {S : Set V},\n  L128.MaxCut G w S →\n    Erdos128.TriangleFree G →\n      Erdos128.PositiveNormalized w →\n        1 / 2 ≤ Erdos128.setMass w S →\n          L128.StrictCE G w →\n            L128.Primary.Profile (Erdos128.setMass w S) (L128.Universal.density G w)\n              (Erdos128.energy G (Erdos128.restricted w S)) (Erdos128.energy G (Erdos128.restricted w Sᶜ))\n              (Erdos128.interaction G (Erdos128.restricted w Sᶜ) (Erdos128.restricted w S)) (L128.height G w S)",
+      "line": 13,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "clean source build, original declaration register",
+      "print_axioms": "'L128.MaxCut.profile' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "L128.MaxCut.primary_budget": {
+      "module": "Region.Primary",
+      "source_sha256": "6ebd493377fbf5060071c60b49483cf99af51aa99c7e27513e1f6b6a47f37f6e",
+      "olean_sha256": "02cd005f649957cdfe21cc0dffb7c7eaf515c8aded75fa10a89f5d713b251655",
+      "type": "∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V} {w : V → ℝ} {S : Set V},\n  L128.MaxCut G w S →\n    Erdos128.TriangleFree G →\n      Erdos128.PositiveNormalized w →\n        ∀ {D : ℝ},\n          (∀ (v : V), Erdos128.weightedDegree G w v ≤ D) →\n            L128.Primary.Budget (Erdos128.setMass w S) (Erdos128.energy G (Erdos128.restricted w S))\n              (Erdos128.energy G (Erdos128.restricted w Sᶜ))\n              (Erdos128.interaction G (Erdos128.restricted w Sᶜ) (Erdos128.restricted w S)) (L128.height G w S) D",
+      "line": 24,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "clean source build, original declaration register",
+      "print_axioms": "'L128.MaxCut.primary_budget' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "L128.Primary.Profile.first": {
+      "module": "Region.PrimaryScalar",
+      "source_sha256": "6d00a64cfe2893765238644ab096762284604c2a797b9ba915b8370f1e317357",
+      "olean_sha256": "f008cbe9f5d906434262bd1b963f26a5dfd3c72268e777f306d54ac39a355440",
+      "type": "∀ {y r j u C h D : ℝ},\n  L128.Primary.Profile y r j u C h → 0 ≤ D → L128.Primary.Budget y j u C h D → 3 * L128.Primary.A y r D ≤ h",
+      "line": 38,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "clean source build, original declaration register",
+      "print_axioms": "'L128.Primary.Profile.first' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "L128.Primary.Profile.second": {
+      "module": "Region.PrimaryScalar",
+      "source_sha256": "6d00a64cfe2893765238644ab096762284604c2a797b9ba915b8370f1e317357",
+      "olean_sha256": "f008cbe9f5d906434262bd1b963f26a5dfd3c72268e777f306d54ac39a355440",
+      "type": "∀ {y r j u C h D : ℝ},\n  L128.Primary.Profile y r j u C h →\n    y ≤ 2 / 3 → 1 / 5 ≤ r → 9 / 25 ≤ D → L128.Primary.Budget y j u C h D → L128.Primary.P y r D ≤ h",
+      "line": 55,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "clean source build, original declaration register",
+      "print_axioms": "'L128.Primary.Profile.second' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "L128.Primary.Profile.general": {
+      "module": "Region.PrimaryScalar",
+      "source_sha256": "6d00a64cfe2893765238644ab096762284604c2a797b9ba915b8370f1e317357",
+      "olean_sha256": "f008cbe9f5d906434262bd1b963f26a5dfd3c72268e777f306d54ac39a355440",
+      "type": "∀ {y r j u C h : ℝ},\n  L128.Primary.Profile y r j u C h →\n    7 / 40 ≤ r →\n      (r ≤ 1 / 5 → L128.Primary.Budget y j u C h (8 / 25)) → L128.Primary.Budget y j u C h (2 / 5) → 201 / 4000 < h",
+      "line": 97,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "clean source build, original declaration register",
+      "print_axioms": "'L128.Primary.Profile.general' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "L128.Primary.Profile.upper": {
+      "module": "Region.PrimaryScalar",
+      "source_sha256": "6d00a64cfe2893765238644ab096762284604c2a797b9ba915b8370f1e317357",
+      "olean_sha256": "f008cbe9f5d906434262bd1b963f26a5dfd3c72268e777f306d54ac39a355440",
+      "type": "∀ {y r j u C h : ℝ},\n  L128.Primary.Profile y r j u C h →\n    1243 / 5000 ≤ r →\n      L128.Primary.Budget y j u C h (2 / 5) → L128.Primary.Budget y j u C h (32 / 125 + r / 2) → 1377 / 25000 < h",
+      "line": 111,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "clean source build, original declaration register",
+      "print_axioms": "'L128.Primary.Profile.upper' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "L128.MaxCut.atom550": {
+      "module": "Region.StrictCut",
+      "source_sha256": "b26c10a0ad1302c5bc749b928dd9b99cbfda2dbbae42060884ea509f0cc64d06",
+      "olean_sha256": "0aa925f352d12facae7b8cde8efd47f60a60bd4aeda4387fa8445cf7bac1a84c",
+      "type": "∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V} {w : V → ℝ} {S : Set V},\n  L128.MaxCut G w S →\n    Erdos128.TriangleFree G →\n      Erdos128.PositiveNormalized w →\n        ∀ {r : V},\n          r ∉ S →\n            let X := Erdos128.restricted w Sᶜ;\n            let Y := Erdos128.restricted w S;\n            let N := Erdos128.restricted Y (Erdos128.neighborSites G r);\n            w r * Erdos128.weightedDegree G w r ≤ Erdos128.interaction G X N - Erdos128.interaction G Y N",
+      "line": 14,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "clean source build, original declaration register",
+      "print_axioms": "'L128.MaxCut.atom550' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "L128.MaxCut.gap550": {
+      "module": "Region.StrictCut",
+      "source_sha256": "b26c10a0ad1302c5bc749b928dd9b99cbfda2dbbae42060884ea509f0cc64d06",
+      "olean_sha256": "0aa925f352d12facae7b8cde8efd47f60a60bd4aeda4387fa8445cf7bac1a84c",
+      "type": "∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V} {w : V → ℝ} {S : Set V},\n  L128.MaxCut G w S →\n    Erdos128.TriangleFree G →\n      Erdos128.PositiveNormalized w →\n        ∀ {r : V},\n          r ∉ S →\n            w r * Erdos128.weightedDegree G w r ≤\n              Erdos128.interaction G (Erdos128.restricted w Sᶜ) (Erdos128.restricted w S) -\n                2 * Erdos128.energy G (Erdos128.restricted w S)",
+      "line": 64,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "clean source build, original declaration register",
+      "print_axioms": "'L128.MaxCut.gap550' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "L128.MaxCut.strict_cross": {
+      "module": "Region.StrictCut",
+      "source_sha256": "b26c10a0ad1302c5bc749b928dd9b99cbfda2dbbae42060884ea509f0cc64d06",
+      "olean_sha256": "0aa925f352d12facae7b8cde8efd47f60a60bd4aeda4387fa8445cf7bac1a84c",
+      "type": "∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V} {w : V → ℝ} {S : Set V},\n  L128.MaxCut G w S →\n    Erdos128.TriangleFree G →\n      Erdos128.PositiveNormalized w →\n        0 < Erdos128.interaction G (Erdos128.restricted w Sᶜ) (Erdos128.restricted w S) →\n          2 * Erdos128.energy G (Erdos128.restricted w S) <\n            Erdos128.interaction G (Erdos128.restricted w Sᶜ) (Erdos128.restricted w S)",
+      "line": 83,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "clean source build, original declaration register",
+      "print_axioms": "'L128.MaxCut.strict_cross' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "L128.Cycles.spectral_total": {
+      "module": "Region.Cycles",
+      "source_sha256": "60656f72c411d0a82f5cadd2767d658f25ed47b0c0fd733032a810f499c74f86",
+      "olean_sha256": "3319bada963de4654ff3840e881268fbed0b5b1ca22eb5226c1f96f5967a7d1f",
+      "type": "∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V} {w : V → ℝ} {S : Set V},\n  Erdos128.TriangleFree G →\n    Erdos128.Normalized w →\n      L128.MaxCut G w S → L128.Universal.density G w ^ 3 ≤ (1 - L128.Universal.density G w) * L128.surplus G w S",
+      "line": 111,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "clean source build, original declaration register",
+      "print_axioms": "'L128.Cycles.spectral_total' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "L128.sparse_halves": {
+      "module": "Region.RazDensity",
+      "source_sha256": "b38682311d88df4de270371e3c386c1cd10ff8f2d98cd98a6f85dc190296bce9",
+      "olean_sha256": "df0b329dfd226fe94c6d87bfbfbf7d5feb0bdb3c4b4b6926706f9bc0045d0446",
+      "type": "∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V} {w : V → ℝ},\n  Erdos128.TriangleFree G →\n    Erdos128.Normalized w → 2 * Erdos128.energy G w ≤ (33 - √161) / 116 → Erdos128.HasHalfAtMost G w (1 / 50)",
+      "line": 104,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "clean source build, original declaration register",
+      "print_axioms": "'L128.sparse_halves' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Erdos128.deleted_cut_completion": {
+      "module": "Erdos128.DeletedCutCompletion",
+      "source_sha256": "4901ab9c4ceaf150317dbf1ed3330cd89a64698f4860b821f2813ece4d8dd288",
+      "olean_sha256": "f12e7188d385cf8049a7b788aeeaccea2c3288d55c40041980fd0dcbce477a0d",
+      "type": "∀ {V : Type u_1} [inst : Fintype V] (G : SimpleGraph V),\n  Erdos128.TriangleFree G →\n    ∀ {w : V → ℝ},\n      Erdos128.Normalized w →\n        ∀ (X : Set V),\n          1 / 3 ≤ Erdos128.setMass w X →\n            ∃ f,\n              Erdos128.PhysicalHalf w f ∧\n                Erdos128.energy G f ≤\n                  Erdos128.energy G (Erdos128.restricted w X) + Erdos128.completionPsi (Erdos128.setMass w X)",
+      "line": 60,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "clean source build, original declaration register",
+      "print_axioms": "'Erdos128.deleted_cut_completion' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "L128.PetersenCurve.finite_profile": {
+      "module": "PetersenCurve.Optimal",
+      "source_sha256": "080750e56daf3e2f7bb0288ebc10fbd3b11fa8d7622b178efe299f1496bc8089",
+      "olean_sha256": "8b2dc07e6f1cc982df0cab30c40f54b852aa26cc6ceee67db36c690f61a0b4ec",
+      "type": "L128.PetersenCurve.finite_profile {I : ℝ} (hl : 0 ≤ I) (hu : I ≤ 3 / 100) :\n  sSup (L128.PetersenCurve.costs I) = (√(1 + 32 * I) - 1) / 8 - I",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.PetersenCurve.finite_profile' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.PetersenCurve.Examples.rational": {
+      "module": "PetersenCurve.Examples",
+      "source_sha256": "8bd9153f0b310d7eeee0b5d5424ff8bf5cf2917f5f8266bb82aaf357fe663975",
+      "olean_sha256": "45e5eab63712e8e3c5c95fc3df77fc83c19f738b60c5d98738b4a2af5d44e8d6",
+      "type": "L128.PetersenCurve.Examples.rational (r : ℚ) (hr : 2 / 5 ≤ ↑r) (hu : ↑r ≤ 1 / 2) : L128.PetersenCurve.Realised ↑r",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.PetersenCurve.Examples.rational' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.PetersenCurve.finite_endpoint": {
+      "module": "PetersenCurve.Endpoint",
+      "source_sha256": "bc4031d11594024d7b9d01c6d99c7ab8eebb97b08237916a5dfe9bee1c03421a",
+      "olean_sha256": "c22e0811365e5fa5bf8efe45661013161fcdc4b3d55b3de05613bab261bf0730",
+      "type": "L128.PetersenCurve.finite_endpoint.{u_1} {V : Type u_1} [Fintype V] {G : SimpleGraph V} {w : V → ℝ}\n  (tf : Erdos128.TriangleFree G) (hw : Erdos128.Normalized w) :\n  L128.PetersenCurve.cut G w ≤ 3 / 100 ∧ 1 / 50 ≤ L128.Bound23.beta G w ↔ L128.PetersenCurve.IsPetersen G w",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.PetersenCurve.finite_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.PetersenCurve.balanced_values": {
+      "module": "PetersenCurve.Endpoint",
+      "source_sha256": "bc4031d11594024d7b9d01c6d99c7ab8eebb97b08237916a5dfe9bee1c03421a",
+      "olean_sha256": "c22e0811365e5fa5bf8efe45661013161fcdc4b3d55b3de05613bab261bf0730",
+      "type": "L128.PetersenCurve.balanced_values.{u_1} {V : Type u_1} [Fintype V] {G : SimpleGraph V} {w : V → ℝ}\n  (tf : Erdos128.TriangleFree G) (hw : Erdos128.Normalized w) (h : L128.PetersenCurve.IsPetersen G w) :\n  L128.PetersenCurve.cut G w = 3 / 100 ∧ L128.Bound23.beta G w = 1 / 50",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.PetersenCurve.balanced_values' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.PetersenCurve.identification": {
+      "module": "PetersenCurve.Identification",
+      "source_sha256": "d1c37eae57cdb2278b1a272e82864815a1358d2f5b32ec1b6c03b61350b305f4",
+      "olean_sha256": "031ea66edc62854a76c5f723835eeed52509d5e53461b3d3819cffb33e451af7",
+      "type": "L128.PetersenCurve.identification :\n  (∀ (x : L128.PetersenCurve.Name), (L128.PetersenCurve.label x).1 < (L128.PetersenCurve.label x).2) ∧\n    (∀ (i j : Fin 5), i < j → ∃ x, L128.PetersenCurve.label x = (i, j)) ∧\n      (∀ (x y : L128.PetersenCurve.Name), L128.PetersenCurve.label x = L128.PetersenCurve.label y → x = y) ∧\n        ∀ (x y : L128.PetersenCurve.Name),\n          L128.PetersenCurve.petersen.Adj x y ↔\n            L128.PetersenCurve.separate (L128.PetersenCurve.label x) (L128.PetersenCurve.label y)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.PetersenCurve.identification' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.PetersenCurve.finite_petersen": {
+      "module": "PetersenCurve.Identification",
+      "source_sha256": "d1c37eae57cdb2278b1a272e82864815a1358d2f5b32ec1b6c03b61350b305f4",
+      "olean_sha256": "031ea66edc62854a76c5f723835eeed52509d5e53461b3d3819cffb33e451af7",
+      "type": "L128.PetersenCurve.finite_petersen.{u_1} {V : Type u_1} [Fintype V] {G : SimpleGraph V} {w : V → ℝ}\n  (tf : Erdos128.TriangleFree G) (hw : Erdos128.Normalized w) :\n  L128.PetersenCurve.cut G w ≤ 3 / 100 ∧ 1 / 50 ≤ L128.Bound23.beta G w ↔\n    ∃ π,\n      (∀ (a : L128.PetersenCurve.Name), (∑ i, if π i = a then w i else 0) = 1 / 10) ∧\n        ∀ (i j : V),\n          0 < w i →\n            0 < w j →\n              (G.Adj i j ↔\n                L128.PetersenCurve.separate (L128.PetersenCurve.label (π i)) (L128.PetersenCurve.label (π j)))",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.PetersenCurve.finite_petersen' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "SparseHalfSuite.FiniteCheck.Petersen.exact_half": {
+      "module": "Model_Petersen",
+      "source_sha256": "6baabdec5eda8d85c8218fd3506bdf527ef31c54a138a87dfea749b4f8e5c87c",
+      "olean_sha256": "f13df23021910e0abcd9319ecfc9498ee3b54875d6b66660c3a3c800e7da1a93",
+      "record": "clean source build, original archival declaration verified",
+      "print_axioms": "'SparseHalfSuite.FiniteCheck.Petersen.exact_half' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "beta (realMatrix adjacent) (Regular.uniform (Fin 10))=(1:ℝ)/50"
+    },
+    "L128.PetersenCurve.upper": {
+      "module": "PetersenCurve.Upper",
+      "source_sha256": "6c6af5903b14a70c2d61a9956d049b7acb36f9b4b89bbf9748beceeec1e24f89",
+      "olean_sha256": "1a1da645deb003b89265121681a7f770015ba35dfa923e303ed72061784f3aba",
+      "type": "L128.PetersenCurve.upper.{u_1} {I : ℝ} {V : Type u_1} [Fintype V] {G : SimpleGraph V} {w : V → ℝ}\n  (tf : Erdos128.TriangleFree G) (hw : Erdos128.Normalized w) (hc : L128.PetersenCurve.cut G w ≤ I) (hu : I ≤ 3 / 100) :\n  L128.Bound23.beta G w ≤ L128.PetersenCurve.profile I",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.PetersenCurve.upper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.PetersenCurve.extension_upper": {
+      "module": "PetersenCurve.Force",
+      "source_sha256": "b8542527735b7e71fb1ae53fc77fb85fe49bdcfb3a36568035ca47aa2c2c6367",
+      "olean_sha256": "b699527ea7850cfea2ea4279e7c82dd01bff74e2c22769387c372d29f39fd44d",
+      "type": "L128.PetersenCurve.extension_upper.{u_1} {r : ℝ} {V : Type u_1} [Fintype V] {G : SimpleGraph V} {w : V → ℝ}\n  (tf : Erdos128.TriangleFree G) (hw : Erdos128.Normalized w) (hr : L128.PetersenCurve.start ≤ r) (hu : r ≤ 1 / 2)\n  (hc : L128.PetersenCurve.cut G w ≤ L128.PetersenCurve.budget r) : L128.Bound23.beta G w ≤ L128.PetersenCurve.height r",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.PetersenCurve.extension_upper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.PetersenCurve.rigidity": {
+      "module": "PetersenCurve.Force",
+      "source_sha256": "b8542527735b7e71fb1ae53fc77fb85fe49bdcfb3a36568035ca47aa2c2c6367",
+      "olean_sha256": "b699527ea7850cfea2ea4279e7c82dd01bff74e2c22769387c372d29f39fd44d",
+      "type": "L128.PetersenCurve.rigidity.{u_1} {r : ℝ} {V : Type u_1} [Fintype V] {G : SimpleGraph V} {w : V → ℝ} {S : Set V}\n  (tf : Erdos128.TriangleFree G) (hw : Erdos128.Normalized w) (hr : L128.PetersenCurve.start ≤ r) (hu : r < 1 / 2)\n  (hc : Erdos128.cutInternalEnergy G w S ≤ L128.PetersenCurve.budget r)\n  (hs : Erdos128.setMass w S ≤ Erdos128.setMass w Sᶜ) (hb : L128.PetersenCurve.height r ≤ L128.Bound23.beta G w) :\n  Erdos128.setMass w S = r ∧\n    Erdos128.interaction G (Erdos128.restricted w S) (Erdos128.restricted w Sᶜ) = r * (1 - r) / 2 ∧\n      Erdos128.energy G (Erdos128.restricted w Sᶜ) = L128.PetersenCurve.budget r ∧\n        Erdos128.energy G (Erdos128.restricted w S) = 0 ∧ L128.Bound23.beta G w = L128.PetersenCurve.height r",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.PetersenCurve.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.PetersenCurve.tight": {
+      "module": "PetersenCurve.Tight",
+      "source_sha256": "545828d58e3899e183619d2020e3dbf8f056d3b4ed72fa328d24e5c9009d1622",
+      "olean_sha256": "06d80226bdfe8bf781742efd667fd367387db9299631edb5f195b47b534b3588",
+      "type": "L128.PetersenCurve.tight.{u_1} {V : Type u_1} [Fintype V] {G : SimpleGraph V} {w : V → ℝ} {r : ℝ}\n  (tf : Erdos128.TriangleFree G) (hw : Erdos128.Normalized w) (hr : L128.PetersenCurve.start ≤ r) (hu : r < 1 / 2)\n  (hc : L128.PetersenCurve.cut G w ≤ L128.PetersenCurve.budget r)\n  (hb : L128.PetersenCurve.height r ≤ L128.Bound23.beta G w) : ∃ X Y, L128.PetersenCurve.Tight G w X Y r",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.PetersenCurve.tight' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.PetersenCurve.Tight.dot_cap": {
+      "module": "PetersenCurve.Correlation",
+      "source_sha256": "85d7d0c86ec740cf25bfd8b561280dd59d518c4d96a994a3e5ba579fa41ede26",
+      "olean_sha256": "fc18ec47c61c0ab7d82b60c528661a516dee0409b052cb244301d829245167f0",
+      "type": "L128.PetersenCurve.Tight.dot_cap.{u_1} {V : Type u_1} [Fintype V] {G : SimpleGraph V} {w X Y : V → ℝ} {r : ℝ} {u : V}\n  (p : L128.PetersenCurve.Tight G w X Y r) (hu : 0 < Y u) :\n  ∑ z, Y z * L128.PetersenCurve.dot G X u z ^ 2 ≤ r ^ 2 * (1 - r - 4 * (1 / 2 - r))",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.PetersenCurve.Tight.dot_cap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.PetersenCurve.finite_extension": {
+      "module": "PetersenCurve.Correlation",
+      "source_sha256": "85d7d0c86ec740cf25bfd8b561280dd59d518c4d96a994a3e5ba579fa41ede26",
+      "olean_sha256": "fc18ec47c61c0ab7d82b60c528661a516dee0409b052cb244301d829245167f0",
+      "type": "L128.PetersenCurve.finite_extension.{u_1} {V : Type u_1} [Fintype V] {G : SimpleGraph V} {w : V → ℝ} {r : ℝ}\n  (tf : Erdos128.TriangleFree G) (hw : Erdos128.Normalized w) (hr : L128.PetersenCurve.start ≤ r) (hu : r < 2 / 5)\n  (hc : L128.PetersenCurve.cut G w ≤ L128.PetersenCurve.budget r) : L128.Bound23.beta G w < L128.PetersenCurve.height r",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.PetersenCurve.finite_extension' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.PetersenCurve.tangent": {
+      "module": "PetersenCurve.Tangent",
+      "source_sha256": "eb69990afa235b174da70aad4a3e255910d044b04e7a9423fe73df8d09e7aabd",
+      "olean_sha256": "052fd4cc48bbfcb0550de1610f55cd78c29f4672555eee566f8756a15d21e251",
+      "type": "L128.PetersenCurve.tangent.{u_1} {x y T a : ℝ} {V : Type u_1} [Fintype V] {G : SimpleGraph V} {w X Y A Z : V → ℝ}\n  (hw : Erdos128.Normalized w) (hNo : Erdos128.NoCheapHalf G w T) (hT : 0 < T) (d : L128.PetersenCurve.Sides w X Y x y)\n  (hx : 0 < x) (hu : x < 1 / 2) (p : L128.Selection.Split G Y A Z a (y - a)) :\n  L128.PetersenCurve.line x y (1 / 2 - x) a T ≤ x ^ 2 * Erdos128.energy G Y ∧\n    L128.PetersenCurve.line x y (1 / 2 - x) a T ≤\n      x ^ 2 * (y * (Erdos128.energy G X + Erdos128.energy G Y) + (1 / 2 - x) * Erdos128.interaction G X Y)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.PetersenCurve.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.PetersenStability.finite_lambda": {
+      "module": "PetersenStability.Main",
+      "source_sha256": "9e3293f114f2005e16e540d4947c3c68adf67bcad537d801dcf90b73c98a525a",
+      "olean_sha256": "e787b27ba47601944172cc721dc28f1d8baa2e85c0f6939c698a562485b3fb13",
+      "type": "L128.PetersenStability.finite_lambda.{u_1} {V : Type u_1} [Fintype V] {G : SimpleGraph V} {w : V → ℝ}\n  (tf : Erdos128.TriangleFree G) (hw : Erdos128.Normalized w)\n  (h :\n    L128.PetersenCurve.cut G w ≤ 3 / 100 + L128.PetersenStability.η ∧\n        1 / 50 - L128.PetersenStability.η ≤ L128.Bound23.beta G w ∨\n      L128.PetersenStability.dOne G w ≤ 1 / 100000000)\n  {l : ℝ} (hl : 0 ≤ l) (hu : l ≤ 1 / 4) :\n  L128.Bound23.beta G w - l * L128.PetersenCurve.cut G w ≤ 1 / 50 - 3 * l / 100 - L128.PetersenStability.dOne G w / 6000",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in PetersenStability.Main",
+      "print_axioms": "'L128.PetersenStability.finite_lambda' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "0a26073ad861d8fd181afc635cdd1f1cbcedcdd79e4f45a28887ead3a0422b33"
+    },
+    "L128.PetersenStability.finite_window": {
+      "module": "PetersenStability.Main",
+      "source_sha256": "9e3293f114f2005e16e540d4947c3c68adf67bcad537d801dcf90b73c98a525a",
+      "olean_sha256": "e787b27ba47601944172cc721dc28f1d8baa2e85c0f6939c698a562485b3fb13",
+      "type": "L128.PetersenStability.finite_window.{u_1} {V : Type u_1} [Fintype V] {G : SimpleGraph V} {w : V → ℝ}\n  (tf : Erdos128.TriangleFree G) (hw : Erdos128.Normalized w)\n  (hc : L128.PetersenCurve.cut G w ≤ 3 / 100 + L128.PetersenStability.η) :\n  L128.Bound23.beta G w ≤ 1 / 50 - min L128.PetersenStability.η (L128.PetersenStability.dOne G w / 6000)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in PetersenStability.Main",
+      "print_axioms": "'L128.PetersenStability.finite_window' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "0a26073ad861d8fd181afc635cdd1f1cbcedcdd79e4f45a28887ead3a0422b33"
+    },
+    "L128.PetersenStability.finite_equality": {
+      "module": "PetersenStability.Main",
+      "source_sha256": "9e3293f114f2005e16e540d4947c3c68adf67bcad537d801dcf90b73c98a525a",
+      "olean_sha256": "e787b27ba47601944172cc721dc28f1d8baa2e85c0f6939c698a562485b3fb13",
+      "type": "L128.PetersenStability.finite_equality.{u_1} {V : Type u_1} [Fintype V] {G : SimpleGraph V} {w : V → ℝ}\n  (tf : Erdos128.TriangleFree G) (hw : Erdos128.Normalized w)\n  (hc : L128.PetersenCurve.cut G w ≤ 3 / 100 + L128.PetersenStability.η) :\n  L128.Bound23.beta G w = 1 / 50 ↔\n    ∃ π,\n      (∀ (a : L128.PetersenCurve.Name), (∑ i, if π i = a then w i else 0) = 1 / 10) ∧\n        ∀ (i j : V),\n          0 < w i →\n            0 < w j →\n              (G.Adj i j ↔\n                L128.PetersenCurve.separate (L128.PetersenCurve.label (π i)) (L128.PetersenCurve.label (π j)))",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in PetersenStability.Main",
+      "print_axioms": "'L128.PetersenStability.finite_equality' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "0a26073ad861d8fd181afc635cdd1f1cbcedcdd79e4f45a28887ead3a0422b33"
+    },
+    "L128.Colours.independent_cap": {
+      "module": "Colours.Class",
+      "source_sha256": "98e9d1ca8e51665afc276536899747ff34f688638c8b964c36c7f6c4ccc74e86",
+      "olean_sha256": "97c86859f48d517adc577c5941d409237d924e8a392a7ccaeab45c13a4a674d0",
+      "type": "L128.Colours.independent_cap.{u} {V : Type u} [Fintype V] {G : SimpleGraph V} {A : V → V → ℝ} {w : V → ℝ}\n  (h : L128.Colours.Obstruction G w A) (S : Set V) (hs : Erdos128.IndependentSet G S) :\n  Erdos128.setMass w S ≤ L128.Colours.cap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.Colours.independent_cap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.Colours.spread": {
+      "module": "Colours.Spread",
+      "source_sha256": "45bd8a300c7747510eeb79abd44e2b1b1116d1a8dc5bd8696a0d9f8ced16ddd1",
+      "olean_sha256": "9cc376197f3f0cbc174a7374961614e47dcca0895b43eeb72e47a82a3e6abc18",
+      "type": "L128.Colours.spread.{u} {V : Type u} [Fintype V] {G : SimpleGraph V} {A : V → V → ℝ} {w : V → ℝ} {χ : V → Fin 3}\n  (h : L128.Colours.Obstruction G w A) (c : L128.Colours.Proper G χ) (p : Fin 3) :\n  L128.Colours.lower ≤ L128.Colours.z w χ p ∧\n    L128.Colours.z w χ p ≤ L128.Colours.upper ∧\n      9 * L128.Colours.z w χ p - 3 ≤ 25 * L128.Colours.rho A w - 6 ∧\n        3 - 9 * L128.Colours.z w χ p ≤ 25 * L128.Colours.rho A w - 6",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.Colours.spread' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.Colours.quantile": {
+      "module": "Colours.Quantile",
+      "source_sha256": "1013b9d80711dece8045d8ab158f0fee0569306910d60c45ef4b618cd31d1699",
+      "olean_sha256": "4f9b3d9eafdfaa242a99c94e9a57c31693b111da6080462493236779bc3ade21",
+      "type": "L128.Colours.quantile.{u} {V : Type u} [Fintype V] {U a : V → ℝ} {h L : ℝ} (hu : ∀ (i : V), 0 ≤ U i)\n  (ha : ∀ (i : V), 0 ≤ a i) (hl : 0 ≤ L) (hc : ∀ (i : V), 0 < U i → a i ≤ L) (hh : 0 ≤ h)\n  (hs : h ≤ L128.Colours.mass U) :\n  ∃ T,\n    0 ≤ T ∧\n      T ≤ L ∧\n        ∃ f,\n          L128.Colours.Box U f ∧\n            L128.Colours.mass f = h ∧\n              ∀ (g : V → ℝ),\n                L128.Colours.Box U g → (Erdos128.lawMean f fun i => a i - T) ≤ Erdos128.lawMean g fun i => a i - T",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.Colours.quantile' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.Colours.profile": {
+      "module": "Colours.Centre",
+      "source_sha256": "c05fb8db2a949d0b52b9942ade1cecca1a4cff97b0c8d7b5f529556e4a7a3d32",
+      "olean_sha256": "edb1b6c52ba48d6fb754924c06eb16c530466319d0905c011ceef566cd5c56ee",
+      "type": "L128.Colours.profile.{u} {V : Type u} [Fintype V] {G : SimpleGraph V} {A : V → V → ℝ} {w : V → ℝ} {χ : V → Fin 3}\n  (h : L128.Colours.Obstruction G w A) (c : L128.Colours.Proper G χ) : ∃ θ, L128.Colours.Profile A w χ θ",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.Colours.profile' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.Colours.paid_expense": {
+      "module": "Colours.Separation",
+      "source_sha256": "4f4e5d1c048ea8817dbefe73d9f4ea014a8e9cb83226a9b739b20fe8b2658481",
+      "olean_sha256": "850a762748160c972970817d94ab116cd0fb8e95dcf873b3c3c8182dabfffd20",
+      "type": "L128.Colours.paid_expense.{u, u_1} {V : Type u} [Fintype V] {G : SimpleGraph V} {A : V → V → ℝ} {w : V → ℝ}\n  {χ : V → Fin 3} {Ω : Type u_1} [Fintype Ω] {p : Ω → ℝ} {B : Ω → V → V → Bool} {θ : V → ℝ}\n  (h : L128.Colours.Setting G w A χ θ p B) {q : L128.Colours.Bill} (hq : L128.Colours.Earns w p χ θ B q)\n  (hl : L128.Colours.rho A w ≤ L128.Colours.goal) : L128.Colours.Earns w p χ θ B (L128.Colours.expense q)",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.Colours.paid_expense' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.Colours.collect_exact": {
+      "module": "Colours.Maximum",
+      "source_sha256": "e6be8dc3847842baca9da882782e862115a0c40b70ed981a950a83772dffbcd1",
+      "olean_sha256": "41bb9136bf60153bb5252684d26c7bcb87acb6e51668d61a6a5c5201e106ea98",
+      "type": "L128.Colours.collect_exact {L C : List ℕ} (hl : L128.Host.complete 6 L = true) (hc : L128.Host.complete 3 C = true)\n  (q : L128.Colours.Bill) (v : L128.Colours.View) (t : Fin 6 → ℝ) :\n  ∑ j, (L128.Colours.group L C q v j).pay (t j) = L128.Colours.tally q v t",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.Colours.collect_exact' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.Colours.testView_sound": {
+      "module": "Colours.Maximum",
+      "source_sha256": "e6be8dc3847842baca9da882782e862115a0c40b70ed981a950a83772dffbcd1",
+      "olean_sha256": "41bb9136bf60153bb5252684d26c7bcb87acb6e51668d61a6a5c5201e106ea98",
+      "type": "L128.Colours.testView_sound {L C : List ℕ} (hl : L128.Host.complete 6 L = true) (hc : L128.Host.complete 3 C = true)\n  (q : L128.Colours.Bill) (v : L128.Colours.View) (h : L128.Colours.testView L C q v < 0) : L128.Colours.Defeats q v",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.Colours.testView_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.Colours.impossible": {
+      "module": "Colours.Separation",
+      "source_sha256": "4f4e5d1c048ea8817dbefe73d9f4ea014a8e9cb83226a9b739b20fe8b2658481",
+      "olean_sha256": "850a762748160c972970817d94ab116cd0fb8e95dcf873b3c3c8182dabfffd20",
+      "type": "L128.Colours.impossible.{u, u_1} {V : Type u} [Fintype V] {G : SimpleGraph V} {A : V → V → ℝ} {w : V → ℝ}\n  {χ : V → Fin 3} {Ω : Type u_1} [Fintype Ω] {p : Ω → ℝ} {B : Ω → V → V → Bool} {θ : V → ℝ}\n  (h : L128.Colours.Setting G w A χ θ p B) {q : L128.Colours.Bill} (doneQ : L128.Colours.Terminal q)\n  (cash : ∀ (τ : L128.Colours.Names), L128.Colours.Earns w p (fun v => τ (χ v)) θ B q) : False",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.Colours.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.Colours.criterion": {
+      "module": "Colours.Physical",
+      "source_sha256": "f42e32a6e6f797addca645f2077c9f76b33c242fb01fc423589de54130539fb3",
+      "olean_sha256": "a8c1833f8a64b88590a36069574d6bddc81a1d8bc7583220ab0c42696184bfd4",
+      "type": "L128.Colours.criterion.{u} {V : Type u} [Fintype V] {G : SimpleGraph V} {A : V → V → ℝ} {w : V → ℝ} {χ : V → Fin 3}\n  {S : L128.Colours.Dossier} (hs : S.Valid) (doneQ : L128.Colours.Terminal (L128.Colours.expense S.weighted))\n  (h : L128.Colours.Scene G w A) (c : L128.Colours.Proper G χ) (cost : L128.Colours.High A w (1 / 50)) :\n  L128.Colours.goal < L128.Colours.rho A w",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.Colours.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.Colours.Data.admissible": {
+      "module": "Colours.Factor",
+      "source_sha256": "0a631a5443d4ff6b8de9af4363a0abf47c8c95ebac6f9ef7b226a082b311ab2f",
+      "olean_sha256": "d9d5df6b8c65365b84198b838a490b1b3fa2341c10f1a8966fc55c0054067366",
+      "type": "L128.Colours.Data.admissible : L128.Colours.Data.witness.Valid",
+      "axioms": [
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.Colours.Data.admissible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.Colours.Data.terminal": {
+      "module": "Colours.Complete",
+      "source_sha256": "eca206209be21f3848a174c3507dead678868eefc50e63dfd2ccacbcbe262111",
+      "olean_sha256": "db0b19eb6177583eb74599cec26df5724809b4cd4dd590afca813c44f9b1b391",
+      "type": "L128.Colours.Data.terminal : L128.Colours.Terminal (L128.Colours.expense L128.Colours.Data.witness.weighted)",
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.Colours.Data.terminal' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.Colours.weighted": {
+      "module": "Colours.Main",
+      "source_sha256": "6c969866ce642eceb40c9d09b01ad8e78be36e0b719d5d0869fbba4158b7789a",
+      "olean_sha256": "2b788b6097486c5134d94e670cb85e81f0789ebcc898f6d0e05e2d587bf10090",
+      "type": "L128.Colours.weighted.{u} {V : Type u} [Fintype V] {G : SimpleGraph V} {A : V → V → ℝ} {w : V → ℝ} {χ : V → Fin 3}\n  (h : L128.Colours.Scene G w A) (c : L128.Colours.Proper G χ) {b : ℝ} (hb : 1 / 50 ≤ b)\n  (high : b ≤ L128.Colours.beta A w) : 50 * b * (4859 / 20000) < L128.Colours.rho A w",
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.Colours.weighted' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.Colours.intensities": {
+      "module": "Colours.Main",
+      "source_sha256": "6c969866ce642eceb40c9d09b01ad8e78be36e0b719d5d0869fbba4158b7789a",
+      "olean_sha256": "2b788b6097486c5134d94e670cb85e81f0789ebcc898f6d0e05e2d587bf10090",
+      "type": "L128.Colours.intensities.{u} {V : Type u} [Fintype V] {A : V → V → ℝ} {w : V → ℝ} {χ : V → Fin 3}\n  (hw : Erdos128.Normalized w) (hs : ∀ (i j : V), A i j = A j i) (lo : ∀ (i j : V), 0 ≤ A i j)\n  (hi : ∀ (i j : V), A i j ≤ 1) (tf : ∀ (i j k : V), A i j ≠ 0 → A j k ≠ 0 → A k i = 0)\n  (c : ∀ (i j : V), A i j ≠ 0 → χ i ≠ χ j) {b : ℝ} (hb : 1 / 50 ≤ b) (high : b ≤ L128.Colours.beta A w) :\n  50 * b * (4859 / 20000) < L128.Colours.rho A w",
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.Colours.intensities' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.Colours.physical": {
+      "module": "Colours.Main",
+      "source_sha256": "6c969866ce642eceb40c9d09b01ad8e78be36e0b719d5d0869fbba4158b7789a",
+      "olean_sha256": "2b788b6097486c5134d94e670cb85e81f0789ebcc898f6d0e05e2d587bf10090",
+      "type": "L128.Colours.physical.{u} {V : Type u} [Fintype V] {G : SimpleGraph V} {A : V → V → ℝ} {w : V → ℝ} {χ : V → Fin 3}\n  (h : L128.Colours.Scene G w A) (c : L128.Colours.Proper G χ) (hr : L128.Colours.rho A w ≤ 4859 / 20000) :\n  ∃ f, Erdos128.PhysicalHalf w f ∧ L128.Colours.E A f < 1 / 50",
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.Colours.physical' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.Colours.simple": {
+      "module": "Colours.Main",
+      "source_sha256": "6c969866ce642eceb40c9d09b01ad8e78be36e0b719d5d0869fbba4158b7789a",
+      "olean_sha256": "2b788b6097486c5134d94e670cb85e81f0789ebcc898f6d0e05e2d587bf10090",
+      "type": "L128.Colours.simple.{u} {V : Type u} [Fintype V] {G : SimpleGraph V} {w : V → ℝ} {χ : V → Fin 3}\n  (tf : Erdos128.TriangleFree G) (hw : Erdos128.Normalized w) (c : L128.Colours.Proper G χ)\n  (hr : 2 * Erdos128.energy G w ≤ 4859 / 20000) : ∃ f, Erdos128.PhysicalHalf w f ∧ Erdos128.energy G f < 1 / 50",
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.Colours.simple' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.Colours.ordinary": {
+      "module": "Colours.Main",
+      "source_sha256": "6c969866ce642eceb40c9d09b01ad8e78be36e0b719d5d0869fbba4158b7789a",
+      "olean_sha256": "2b788b6097486c5134d94e670cb85e81f0789ebcc898f6d0e05e2d587bf10090",
+      "type": "L128.Colours.ordinary {W : Type} [Fintype W] {H : SimpleGraph W} {colour : W → Fin 3} (tf : Erdos128.TriangleFree H)\n  (c : L128.Colours.Proper H colour) (hn : 0 < Fintype.card W)\n  (he : 40000 * H.edgeSet.ncard ≤ 4859 * Fintype.card W ^ 2) :\n  ∃ D, D.card = Fintype.card W / 2 ∧ 50 * (SimpleGraph.induce (↑D) H).edgeSet.ncard < Fintype.card W ^ 2",
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report in StructuralRoots",
+      "print_axioms": "'L128.Colours.ordinary' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "root_key": "2ed6b590bc8484959d6c6e28f5955b88a473b45587123ba69e2e34553cea865f"
+    },
+    "L128.Paths.Plan.finite_path": {
+      "module": "Paths.Main",
+      "source_sha256": "d7baf48364a784f52205c92dedf67c95ef79b0700465de20be29a173f876ccd1",
+      "olean_sha256": "f9d24cdb3a11af25db0f70819bb8fd725d59d505f24252f5928703328280dd59",
+      "type": "L128.Paths.Plan.finite_path.{u_1} {ι : Type u_1} [Fintype ι] (K : L128.Paths.Kernel ι) (hx : 0 < K.path₃) :\n  K.path₄ + 2 / 25 * K.V + K.J / 100 < 15811580413566 / 10 ^ 14 * K.path₃",
+      "line": 42,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report at source",
+      "print_axioms": "'L128.Paths.Plan.finite_path' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "ff821c4c2981c7c6a162bc1e4ef4a2c4b35457287b64f48b34c45f1f6a8fd606"
+    },
+    "L128.Paths.Plan.finite_band": {
+      "module": "Paths.Main",
+      "source_sha256": "d7baf48364a784f52205c92dedf67c95ef79b0700465de20be29a173f876ccd1",
+      "olean_sha256": "f9d24cdb3a11af25db0f70819bb8fd725d59d505f24252f5928703328280dd59",
+      "type": "L128.Paths.Plan.finite_band.{u_1} {ι : Type u_1} [Fintype ι] (K : L128.Paths.Kernel ι) (hl : 11 / 50 ≤ K.r)\n  (hu : K.r ≤ 2 / 5) :\n  ∃ t,\n    L128.Paths.Plan.Arc K.r t ∧\n      (∀ (s : ℝ), L128.Paths.Plan.Arc K.r s → s = t) ∧\n        K.path₄ + L128.Paths.Plan.gain K.r * K.V + K.J / 100 ≤ L128.Paths.curve t * K.path₃ ∧\n          (K.r - L128.Paths.curve t) * K.path₃ + 4 / 5 * L128.Paths.Plan.gain K.r * K.V ≤ K.u ∧\n            (K.r - L128.Paths.curve t) * K.r ^ 2 ≤\n                (K.r - L128.Paths.curve t) * K.path₃ + 4 / 5 * L128.Paths.Plan.gain K.r * K.V ∧\n              (K.path₄ + L128.Paths.Plan.gain K.r * K.V + K.J / 100 = L128.Paths.curve t * K.path₃ ↔\n                  L128.Paths.Plan.Examples K) ∧\n                (K.u = (K.r - L128.Paths.curve t) * K.r ^ 2 ↔ L128.Paths.Plan.Examples K)",
+      "line": 49,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "Lean signature and literal axiom report at source",
+      "print_axioms": "'L128.Paths.Plan.finite_band' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "root_key": "ff821c4c2981c7c6a162bc1e4ef4a2c4b35457287b64f48b34c45f1f6a8fd606"
+    },
+    "L128.Paths.collision": {
+      "module": "Paths.Collision",
+      "source_sha256": "24ef791deed913dd66bbef392b16ce9ceb85c72a9484f3b6478642a67b49a85f",
+      "olean_sha256": "80c391d34e7f7cd793e9c08678e74784ab1152bae9b001cd97d9769acd5ee309",
+      "type": "variable {ι : Type*} [Fintype ι]\ntheorem collision (μ f b : ι → ℝ) (H R : ι → ι → ℝ) {t D : ℝ}\n    (ht : 0 ≤ t) (hμ : ∀ i, 0 ≤ μ i) (hf : ∀ i, 0 ≤ f i ∧ f i ≤ D)\n    (hh : ∀ i j, 0 ≤ H i j ∧ H i j ≤ 1)\n    (hb : ∀ i j, b i + b j ≤ 2 * H i j * R i j) :\n    2*t*(∑ i, μ i*f i*b i) ≤\n      (∑ i, μ i * ∑ j, μ j * H i j * R i j ^ 2) + (t*D)^2",
+      "line": 24,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "source signature with section variables and clean build output",
+      "print_axioms": "'L128.Paths.collision' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "L128.Paths.correction": {
+      "module": "Paths.Finite",
+      "source_sha256": "2f4896687c9a4ea88773a03498ba9733ab62c26444dd84d0ea29722f81fe23d0",
+      "olean_sha256": "d387a18221dbf89f70224d3f7e5aab7993a45440c8bd0c492005e727ce7d523c",
+      "type": "variable {ι : Type*} [Fintype ι]\nvariable (w : ι → ℝ) (W : ι → ι → ℝ)\nvariable (hw : ∀ i, 0 ≤ w i) (hW : ∀ i j, 0 ≤ W i j ∧ W i j ≤ 1)\n         (tf : ∀ j k a, W j k * (W j a * W k a) = 0)\ninclude hw hW\ninclude tf\ntheorem correction {v g s k : ℝ}\n    (hv : 2 ≤ v) (hg : g ≤ 1/2) (hs : s ≤ 1/2) (hk : 0 ≤ k) :\n    (2*k/(1-s)^2) *\n      (∑ i, w i * ∑ j, ν w W i j * (p w W i j - s * d w W i)^2 * B w W v g i j) ≤\n    (∑ i, w i * ∑ j, ν w W i j *\n      ∑ a, ν w W i a * (1-W j a) * R w W v g i j a ^ 2)\n      + k^2 * ∑ i, w i * d w W i ^ 4",
+      "line": 90,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "source signature with section variables and clean build output",
+      "print_axioms": "'L128.Paths.correction' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "L128.Paths.curve_lt": {
+      "module": "Paths.Envelope",
+      "source_sha256": "30239aa2941ed69c2f3c3bca0b2af84cfdd9a217c3d3b6e748428e2156459c79",
+      "olean_sha256": "826a002f69ce6f9d9eac2507c0788046071682f7d6676ab42c9f48defdaa9e3c",
+      "type": "theorem curve_lt {t : ℝ} (ht : 0 < t) : curve t < top",
+      "line": 47,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "source signature with section variables and clean build output",
+      "print_axioms": "'L128.Paths.curve_lt' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "L128.Paths.witness": {
+      "module": "Paths.Envelope",
+      "source_sha256": "30239aa2941ed69c2f3c3bca0b2af84cfdd9a217c3d3b6e748428e2156459c79",
+      "olean_sha256": "826a002f69ce6f9d9eac2507c0788046071682f7d6676ab42c9f48defdaa9e3c",
+      "type": "theorem witness : 15811580413565/10^14 < curve point",
+      "line": 58,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "source signature with section variables and clean build output",
+      "print_axioms": "'L128.Paths.witness' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "L128.Paths.spectral_polynomial": {
+      "module": "Paths.Envelope",
+      "source_sha256": "30239aa2941ed69c2f3c3bca0b2af84cfdd9a217c3d3b6e748428e2156459c79",
+      "olean_sha256": "826a002f69ce6f9d9eac2507c0788046071682f7d6676ab42c9f48defdaa9e3c",
+      "type": "theorem spectral_polynomial {r : ℝ} (hl : 11/50 ≤ r) (hu : r ≤ 2/5) :\n    (4-6*r^2)*(3*(r-21/100)/2) ≤ 20*r^3",
+      "line": 61,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "source signature with section variables and clean build output",
+      "print_axioms": "'L128.Paths.spectral_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "L128.Paths.spectral_step": {
+      "module": "Paths.Envelope",
+      "source_sha256": "30239aa2941ed69c2f3c3bca0b2af84cfdd9a217c3d3b6e748428e2156459c79",
+      "olean_sha256": "826a002f69ce6f9d9eac2507c0788046071682f7d6676ab42c9f48defdaa9e3c",
+      "type": "theorem spectral_step {r x z u F K ξ : ℝ} (hr : 0 ≤ r) (hx : r^2 ≤ x)\n    (hf : r-F ≤ 2*r^2) (hk : 0 ≤ K) (hp : (4-6*r^2)*K ≤ 20*r^3)\n    (ht : x^2+ξ^4 ≤ u) (hz : r*x+(r-ξ)*(x-r^2) ≤ z)\n    (hpath : z-u+K*(x-r^2) ≤ F*x) :\n    (r-F)*x + (4/5)*K*(x-r^2) ≤ u",
+      "line": 74,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "record": "source signature with section variables and clean build output",
+      "print_axioms": "'L128.Paths.spectral_step' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    }
+  },
+  "coverage": "Publication crosswalk. A is the formal assertion with exactly the listed hypotheses. B is a written proof. All literal axiom lines are taken from the clean Lean run, including the uniform Petersen computation."
+}

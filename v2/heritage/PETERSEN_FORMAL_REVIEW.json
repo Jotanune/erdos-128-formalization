@@ -1,0 +1,237 @@
+{
+  "axiom_reports": {
+    "PetersenCurve.Base": [
+      "'L128.PetersenCurve.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenCurve.lower' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenCurve.fill' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenCurve.scale' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Basket": [
+      "'L128.PetersenCurve.Tight.shop_zero' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenCurve.Tight.shop_price' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Correlation": [
+      "'L128.PetersenCurve.Tight.dot_cap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenCurve.finite_extension' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Endpoint": [
+      "'L128.PetersenCurve.finite_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenCurve.balanced_values' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Energy": [
+      "'L128.PetersenCurve.Examples.total' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Examples": [
+      "'L128.PetersenCurve.Examples.rational' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Force": [
+      "'L128.PetersenCurve.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenCurve.extension_upper' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Frame": [
+      "'L128.PetersenCurve.Tight.frame' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenCurve.Tight.covering' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Graph": [
+      "'L128.PetersenCurve.Examples.no_three' depends on axioms: [propext]"
+    ],
+    "PetersenCurve.Identification": [
+      "'L128.PetersenCurve.identification' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenCurve.finite_petersen' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Incidence": [
+      "'L128.PetersenCurve.Tight.small_large' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenCurve.Tight.large_large' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.LargeLabels": [
+      "'L128.PetersenCurve.Tight.places' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Market": [
+      "'L128.PetersenCurve.order_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Mean": [
+      "'L128.PetersenCurve.mean_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenCurve.domain' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Normalize": [
+      "'L128.PetersenCurve.Examples.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Optimal": [
+      "'L128.PetersenCurve.approach' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenCurve.finite_profile' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Orientation": [
+      "'L128.PetersenCurve.Tight.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Parity": [
+      "'L128.PetersenCurve.Tight.parity' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Pole": [
+      "'L128.PetersenCurve.Tight.linked' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenCurve.Tight.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Push": [
+      "'L128.PetersenCurve.push_energy' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenCurve.push_cut' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Quotient": [
+      "'L128.PetersenCurve.Tight.isPetersen' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Raw": [
+      "'L128.PetersenCurve.Examples.lower_raw' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Ring": [
+      "'L128.PetersenCurve.Examples.link_lower' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Signs": [
+      "'L128.PetersenCurve.signed_floor' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenCurve.Tight.signed_price' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Squeeze": [
+      "'L128.PetersenCurve.squeeze' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Swap": [
+      "'L128.PetersenCurve.first_order' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenCurve.buy_constant' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Tangent": [
+      "'L128.PetersenCurve.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Tight": [
+      "'L128.PetersenCurve.tight' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenCurve.Tight.split' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenCurve.Tight.y_deg' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Trace": [
+      "'L128.PetersenCurve.offers' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Upper": [
+      "'L128.PetersenCurve.upper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenCurve.half' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.PetersenCurve.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.Word": [
+      "'L128.PetersenCurve.Examples.tariffs' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "PetersenCurve.WordLabels": [
+      "'L128.PetersenCurve.Tight.words' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "compiled_checks": {},
+  "dependencies": {
+    "Bound23.Minimum": "f208d20099097ac464fcfbb72525bd38a327376b96413f49108ee06b45379646",
+    "Erdos128.BCLTransfer": "f63996775fe53cbaff8dfcdd8398dc11bcf15c886492706fb5ae330015e3c7b8",
+    "Erdos128.BCLWeightedTransfer": "71825c8b50ec85f790bf7543fe2c18dd6f1fe426463f8c32409c0b78a5a4be83",
+    "Erdos128.BoundaryGuard": "bdf4f9b27da53de69d3f6f0dd5fa9d564ae8584a5e9ff477699d1687c3ba2305",
+    "Erdos128.CutHalves": "7cf12f5ae024cdcdb98e5914089497b5b57993d9cfc413350577759f6db99a21",
+    "Erdos128.Definitions": "45e0dff1f12fe6d66b1c6eb77bb99b01890f36d8b39e9a459ddceb40ccf27fc8",
+    "Erdos128.DegreeLaw": "f8ec4931a478428b2166ad8ea95e8eb984536c91863fd44a2c0e81f24563e560",
+    "Erdos128.DeletedCutCompletion": "c542cf1f7fa6d0fd628be73121c84773d7993194b71e90fe5cffe939f043cb65",
+    "Erdos128.EdgeVariance": "322e0be3fe02567db845567176ae01608ad0149a1cb4d7fd16d29d7811d5a0b2",
+    "Erdos128.GramFactor": "03e16cea3a96e07dc9c0db1d70d0cc3f4b6744edc54f9c72c0f24990d7d6ae6b",
+    "Erdos128.GraphMoment": "e026c3183315a16bd49ddc949e069ca89a1bbf03df993a3e61fc3337675c65d0",
+    "Erdos128.IndependentCompletion": "28c708e6ab5685307d7fdd7338b192126e809a12a2d9fe68ee68e853096f23fa",
+    "Erdos128.MixedMoment": "7a60e94ac699acbdef4aa2b1c3c5a23f2ffbe8a7875ff31c4432f6edecbe58b8",
+    "Erdos128.NormalizedMoment": "f2f15bedcfcf60a17558bd6286041e334d8d7f4c0b01c23680ee66566db0a632",
+    "Erdos128.OriginalDomain": "a934151966c89b2214ecb3b319d6d71df995bdf9abccd7dffbea72e45a91e279",
+    "Erdos128.OriginalMoment": "2ae3f9d77998b32ded4433901f6e43a38d4ceed9ca4e9ee21795b016197d055f",
+    "Erdos128.OuterReduction": "6be0cded38688e66e0dd5fe96643a189e8a4f5ede70bf81e8cc0627fca4e6e4a",
+    "Erdos128.PhysicalDuality": "476e67b2a2715f3c73be7aca6bd65e0d42d4ca6a4e34e4c82b65d9c802a91451",
+    "Erdos128.PureProfiles": "ea1299587635bf8ee32140f4075dbed454231759da2b040697bd295a59ca7479",
+    "Erdos128.UniformPurity": "c56350cf230098dd830cdf4c231de6e4ca1e62df1360baec58850e4ca0de48db",
+    "Erdos128.WeightedMantel": "08d402228399ba0ad9c40eb855325e98df007a56af0ee2f38dc4bd8cbb00bcb9",
+    "PetersenCurve.Base": "2fe8bde653c776d24d18d24ede199ea35bda7276674eb6fcf5157ae425e61eb5",
+    "PetersenCurve.Basket": "9c6783f7ef099fc760aad0dfdef60b50b227f17d14856d9ff3d87626aea94d92",
+    "PetersenCurve.Correlation": "c4dc0df34ca54b8d043c5e7f771401b518dfe8931a4f553e1199c08b06b7f42f",
+    "PetersenCurve.Endpoint": "670ae189669af0b9042c09ca06e150e40e62e87dc679e68093342ea240885737",
+    "PetersenCurve.Energy": "51a65406203bbb2a18033b99d50916e5411dee2405e5b9fa645fb1dcbb20793b",
+    "PetersenCurve.Examples": "5cf1360e6be7bbc33747e28e1356dc54575ee8a8a57572ddff1e7221ae453a13",
+    "PetersenCurve.Force": "cb999691ba2913459c5f9d11f4c3254168d109a0718429b90574b02440912a2b",
+    "PetersenCurve.Frame": "466359c4dfc2f1b764f47b6403b103cc4194daf08f312800b8519b2aff697d5c",
+    "PetersenCurve.Graph": "c03d91c3b099695fa61a588b4f793b1de7909ba5bdfa6bacfb30245f92c14167",
+    "PetersenCurve.Identification": "10a23380b3a397eff37a73c79fc4afa1691639fafcfa198abbcc2e6e71e4358b",
+    "PetersenCurve.Incidence": "1a13d6eabc0f4b722f197ca1581da30eb5b0abe68493dbcd55faaced6212c9df",
+    "PetersenCurve.LargeLabels": "5e06c2f7a588f57d4fa44fd4f5a3ff9a572305d049b0bfa641ba7260658ea054",
+    "PetersenCurve.Market": "ab76a18cb29b8a68616ea93f01757b14224d254d172853634e90e1308475f2e3",
+    "PetersenCurve.Mean": "b0895cacd4a577a076632f81a9fc9051bc0a624d59d99523f43bd05a423b224e",
+    "PetersenCurve.Normalize": "01ae52b1eaf6929b769a28f0cc51d3823d47849eaadf2a0e31dae155cefb4d85",
+    "PetersenCurve.Optimal": "8a6e4ee548b268639c9206977403bb0044fbf1d1fbb1707fd9699337d6a73711",
+    "PetersenCurve.Orientation": "73ae7675c33cd431fef0557d583df694a2f770370dbcc71c085e559417cc7497",
+    "PetersenCurve.Parity": "7586b12a18ceb69b5448f05ab00a3f87d930bf35991d007ed06fbf93648a9f23",
+    "PetersenCurve.Pole": "7b13ee507088a9582fba860f5377a90100654063dde8f976e2943b724d8a9a91",
+    "PetersenCurve.Push": "f86d5dd73d50331155824fdd390a14cf4c7d77b67e559125e6e849893c614f00",
+    "PetersenCurve.Quotient": "454f2fad5d38e946a17bc653ea3969cb6788c050401eca4081adbf9c1bdca741",
+    "PetersenCurve.Raw": "061b874b426f370bf86cc50e1c5fd4f207f74f6e8309aa66e143d331f3679cef",
+    "PetersenCurve.Ring": "e1b14e90ea38f55574d1942998a95b06caf6c14eec46031ede2fe2687dee535d",
+    "PetersenCurve.Signs": "03e13f819ea68564e6bc9f69c456ffc25091c5765c2e6a9dda0aa2ff6beccae4",
+    "PetersenCurve.Squeeze": "bde9675dd65e3dcb90ba4c6f17f3b87ac739336f84c5c44aef5e6f547b20bdef",
+    "PetersenCurve.Swap": "5986c857c0e673a902e5a531beace6776b18d27745b653cdd30cfd33a0a05b02",
+    "PetersenCurve.Tangent": "fb111c285847d7afc01b36bfe325789d17d6835f0039cf6cc31ed927b64ccb0a",
+    "PetersenCurve.Tight": "702cb0580ea4f3ef2ae481cd7329aa309a3575bba4871865e096597d0f569252",
+    "PetersenCurve.Trace": "ebbfa673201eb8feafac1282bbb1eb7159445b09df5bea7689265f4857e1ae7f",
+    "PetersenCurve.Upper": "91191887f6b6cb503928b74efbbe55b4c79001c59fc042423177469de5428193",
+    "PetersenCurve.Word": "24b8b2df54862cdca2c5993b22ba10adfb372dcca6ff6addf329f1ea99d02a79",
+    "PetersenCurve.WordLabels": "d646d1ea5ae5980e04befd99aa3c939e7e3feff859c44a3e65ddae93eadc9a51",
+    "Selection.Basis": "db6b80ebc6035a08a26aa3480df3ca4de397eace5302c705829be1dfa2e35b5f",
+    "Selection.Columns": "3060e40fd34d13acacd82451e472a605ced86565de86e4e0a0f0ab104c1c35ba",
+    "Selection.Cut": "5de182f4d5dd0c09bfcd5022a8b0b48f3868e82c9beeb01dae5b82373c1c4263",
+    "Selection.Input": "47488c8cfcc875496d23c9abcad551d58b9012fc75bf34511a2029ab573dd9fb",
+    "Selection.Laws": "5260b5a28065a10148e3e74b7b20f1b1965e2c3569752a2d9815dcd03c1657fa",
+    "Selection.Transfer": "970b9bafb8d7b71f2754c994da9e1b833742e66c77c95f5a4aa5f71fc2857fdb",
+    "Universal.Centered": "a597898de7a28441c57639b57d4677529ed6fb114712e548008768ffc7325e67",
+    "Universal.Deletion": "ff247e0686a297c38fb517e470f69d3d9a208632e4fc257bc6c437186b27b836",
+    "Universal.Density": "b3c34968557390d88e418f22f8aa5f0e4dd4f0e5b905dcfa3646e9473e5b9291",
+    "Universal.Filling": "98e886968f98392413329672a6000ec9d45398f5525f448645a99e90d331331c",
+    "Universal.Moments": "63f1faa43b6af6b6050099c4126cadf4dc92d2ab640004ff9be1c2079240adbd",
+    "Universal.Quota": "5bb010028c331567a3550cb3f741eacc8c171922ab8013c4c9d862087f3a2dee",
+    "Universal.Sampling": "5f6833769ddcd50d5d1f7b859ba55c45cd78c4c8bee87673c9300d907bc225c3",
+    "Universal.SignedHalf": "4b24784e4aadaa9c4a58d66a5229d5cec92af01e3b38669823e306e68a268eb8",
+    "Universal.SmallQuota": "80576cba1f872cd31c50e2375bf1d856173b974db99f423b9797a705182d0229",
+    "Verify.Bernstein": "faf10c6eeb0d586b31cdb42399768cc65861248b2b44f7185baa72fb55c0b50e",
+    "Verify.Cover": "29cfa8729146e278a8e5c21f2fee3b02a6d58d28555bdea9c4b6f37d127df5fb",
+    "Verify.Flags": "a4f22097802e8ed8294c886026d691e5d4f3ccb73183f0beb0a14051f4518cfb"
+  },
+  "modules": 71,
+  "numerical_data": {},
+  "other_modules_containing_native_decide": [],
+  "roots": {
+    "PetersenCurve.Correlation": "c4dc0df34ca54b8d043c5e7f771401b518dfe8931a4f553e1199c08b06b7f42f",
+    "PetersenCurve.Identification": "10a23380b3a397eff37a73c79fc4afa1691639fafcfa198abbcc2e6e71e4358b",
+    "PetersenCurve.Optimal": "8a6e4ee548b268639c9206977403bb0044fbf1d1fbb1707fd9699337d6a73711"
+  },
+  "sources": {
+    "PetersenCurve.Base": "e0b20346d0194959d452572a2a39b331aedd598edbf17e371043e548d284b5d1",
+    "PetersenCurve.Basket": "1394742e980ea5824d7cd7c5157f5901fcb854c4563fd5b3f7b6768878b0f778",
+    "PetersenCurve.Correlation": "85d7d0c86ec740cf25bfd8b561280dd59d518c4d96a994a3e5ba579fa41ede26",
+    "PetersenCurve.Endpoint": "bc4031d11594024d7b9d01c6d99c7ab8eebb97b08237916a5dfe9bee1c03421a",
+    "PetersenCurve.Energy": "cdbba9143436edc314868a39fd3436e80ee0cea2680c158b45bad27c388784e7",
+    "PetersenCurve.Examples": "8bd9153f0b310d7eeee0b5d5424ff8bf5cf2917f5f8266bb82aaf357fe663975",
+    "PetersenCurve.Force": "b8542527735b7e71fb1ae53fc77fb85fe49bdcfb3a36568035ca47aa2c2c6367",
+    "PetersenCurve.Frame": "753aaec38415c7469de066cb39c4cedbd4d44891150a3c9c543466543f1aa0e2",
+    "PetersenCurve.Graph": "427dd4ad60f412e4d1fcb42f77ef2ff3e2f792448f2eb86aa15f24bac8b57265",
+    "PetersenCurve.Identification": "d1c37eae57cdb2278b1a272e82864815a1358d2f5b32ec1b6c03b61350b305f4",
+    "PetersenCurve.Incidence": "a98c06cc3369ae30cc1f7299f3fff4e504aa7a9e3a5682abe5941c4142c38c7e",
+    "PetersenCurve.LargeLabels": "fcb74d5db3c3ab0d7d5dc59e950554dabec4bfba15706ddf53655fd8da35d5ac",
+    "PetersenCurve.Market": "b2a3deb1cad982918a634dc3b77c486ac9509d12e85553b2ad4d72591dd18506",
+    "PetersenCurve.Mean": "a3164a930d911860aec7a7ef189b26a253bc887401b0e572f0106018a1668488",
+    "PetersenCurve.Normalize": "c97e938715e0485461cfcdf084c6bba2a60377c300f7a537c106e9aed0c17dd5",
+    "PetersenCurve.Optimal": "080750e56daf3e2f7bb0288ebc10fbd3b11fa8d7622b178efe299f1496bc8089",
+    "PetersenCurve.Orientation": "b8e815187449d3b758bfbb69253102c61fd9312ce60c3e58e9a11b30ed0be1a0",
+    "PetersenCurve.Parity": "46217dddf954011d577db413c75edc53a6667bf96398c1634a8003e1cb984ae7",
+    "PetersenCurve.Pole": "36f51d1f6f616508ee2e5d6097571e4926d8d0147f27804e64a38387a0da5158",
+    "PetersenCurve.Push": "149ce964ce083a6e63cdb50c36ffc3c42c7b7d703a0de8a17d6dca9319f9e302",
+    "PetersenCurve.Quotient": "7aec344cfa39a2e49d7ff4b64f5eb8492215a788cdadeb62ec847e32dc7884d7",
+    "PetersenCurve.Raw": "b6c2e383325b0e373c0e96816ba1c16d80d441f861d638e4f561738bdee6b3b9",
+    "PetersenCurve.Ring": "a6df7ec436c1f56194e7198ea5bac0fcd1ac2481234a626375606b2756f0f8a9",
+    "PetersenCurve.Signs": "677a4f200c9529eb84177b230575a6933d5bb0e1b7f02ecf04b9d4d798ed32bd",
+    "PetersenCurve.Squeeze": "a25e1a2e36c94faee814b13f95979376ee3517902e890adb5ed4ccb2c4b7f41e",
+    "PetersenCurve.Swap": "5c7d65fbfd33b0756386c5b0bda0a83f48c4ef97d54f72379272d6d13a2397e2",
+    "PetersenCurve.Tangent": "eb69990afa235b174da70aad4a3e255910d044b04e7a9423fe73df8d09e7aabd",
+    "PetersenCurve.Tight": "545828d58e3899e183619d2020e3dbf8f056d3b4ed72fa328d24e5c9009d1622",
+    "PetersenCurve.Trace": "9af08ca9af29401df79784585b5de7e3efae356c9eeaef320607288b9cf3f9d1",
+    "PetersenCurve.Upper": "6c6af5903b14a70c2d61a9956d049b7acb36f9b4b89bbf9748beceeec1e24f89",
+    "PetersenCurve.Word": "7fd6d7f13a17bc3a63ac8d344b78585783879b94050d78e6861283429aff9f14",
+    "PetersenCurve.WordLabels": "f6c2d1e594006946997ed76179baacf030ceafed9553a9e7931e2bf894586a3e"
+  },
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+}

@@ -1,0 +1,1086 @@
+{
+  "axiom_reports": {
+    "Balance.Circuit": [
+      "'L128.Balance.shorten' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Balance.Cuts.Codes": [
+      "'L128.Balance.Cuts.exhaustive' depends on axioms: [propext]"
+    ],
+    "Balance.Cuts.First": [
+      "'L128.Balance.Cuts.coveredFirst' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Main": [
+      "'L128.Balance.Cuts.all_hosts' depends on axioms: [propext, Quot.sound]",
+      "'L128.Balance.Cuts.paid' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Balance.Cuts.Mark": [
+      "'L128.Balance.Cuts.purchase' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Balance.Cuts.Moments": [
+      "'L128.Balance.Cuts.cut_mean' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Balance.Cuts.Permute": [
+      "'L128.Balance.Cuts.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Balance.Cuts.Second": [
+      "'L128.Balance.Cuts.coveredSecond' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Tariffs": [
+      "'L128.Balance.Cuts.degree_nn' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Balance.Cuts.gated_nn' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Balance.Cuts.physical' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Balance.Cuts.Third": [
+      "'L128.Balance.Cuts.thirds' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H000": [
+      "'L128.Balance.Cuts.H000' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H001": [
+      "'L128.Balance.Cuts.H001' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H002": [
+      "'L128.Balance.Cuts.H002' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H003": [
+      "'L128.Balance.Cuts.H003' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H004": [
+      "'L128.Balance.Cuts.H004' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H005": [
+      "'L128.Balance.Cuts.H005' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H006": [
+      "'L128.Balance.Cuts.H006' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H007": [
+      "'L128.Balance.Cuts.H007' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H008": [
+      "'L128.Balance.Cuts.H008' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H009": [
+      "'L128.Balance.Cuts.H009' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H010": [
+      "'L128.Balance.Cuts.H010' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H011": [
+      "'L128.Balance.Cuts.H011' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H012": [
+      "'L128.Balance.Cuts.H012' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H013": [
+      "'L128.Balance.Cuts.H013' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H014": [
+      "'L128.Balance.Cuts.H014' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H015": [
+      "'L128.Balance.Cuts.H015' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H016": [
+      "'L128.Balance.Cuts.H016' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H017": [
+      "'L128.Balance.Cuts.H017' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H018": [
+      "'L128.Balance.Cuts.H018' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H019": [
+      "'L128.Balance.Cuts.H019' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H020": [
+      "'L128.Balance.Cuts.H020' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H021": [
+      "'L128.Balance.Cuts.H021' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H022": [
+      "'L128.Balance.Cuts.H022' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H023": [
+      "'L128.Balance.Cuts.H023' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H024": [
+      "'L128.Balance.Cuts.H024' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H025": [
+      "'L128.Balance.Cuts.H025' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H026": [
+      "'L128.Balance.Cuts.H026' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H027": [
+      "'L128.Balance.Cuts.H027' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H028": [
+      "'L128.Balance.Cuts.H028' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H029": [
+      "'L128.Balance.Cuts.H029' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H030": [
+      "'L128.Balance.Cuts.H030' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H031": [
+      "'L128.Balance.Cuts.H031' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H032": [
+      "'L128.Balance.Cuts.H032' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H033": [
+      "'L128.Balance.Cuts.H033' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H034": [
+      "'L128.Balance.Cuts.H034' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H035": [
+      "'L128.Balance.Cuts.H035' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H036": [
+      "'L128.Balance.Cuts.H036' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H037": [
+      "'L128.Balance.Cuts.H037' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H038": [
+      "'L128.Balance.Cuts.H038' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H039": [
+      "'L128.Balance.Cuts.H039' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H040": [
+      "'L128.Balance.Cuts.H040' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H041": [
+      "'L128.Balance.Cuts.H041' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H042": [
+      "'L128.Balance.Cuts.H042' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H043": [
+      "'L128.Balance.Cuts.H043' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H044": [
+      "'L128.Balance.Cuts.H044' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H045": [
+      "'L128.Balance.Cuts.H045' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H046": [
+      "'L128.Balance.Cuts.H046' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H047": [
+      "'L128.Balance.Cuts.H047' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H048": [
+      "'L128.Balance.Cuts.H048' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H049": [
+      "'L128.Balance.Cuts.H049' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H050": [
+      "'L128.Balance.Cuts.H050' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H051": [
+      "'L128.Balance.Cuts.H051' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H052": [
+      "'L128.Balance.Cuts.H052' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H053": [
+      "'L128.Balance.Cuts.H053' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H054": [
+      "'L128.Balance.Cuts.H054' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H055": [
+      "'L128.Balance.Cuts.H055' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H056": [
+      "'L128.Balance.Cuts.H056' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H057": [
+      "'L128.Balance.Cuts.H057' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H058": [
+      "'L128.Balance.Cuts.H058' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H059": [
+      "'L128.Balance.Cuts.H059' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H060": [
+      "'L128.Balance.Cuts.H060' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H061": [
+      "'L128.Balance.Cuts.H061' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H062": [
+      "'L128.Balance.Cuts.H062' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H063": [
+      "'L128.Balance.Cuts.H063' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H064": [
+      "'L128.Balance.Cuts.H064' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H065": [
+      "'L128.Balance.Cuts.H065' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H066": [
+      "'L128.Balance.Cuts.H066' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H067": [
+      "'L128.Balance.Cuts.H067' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H068": [
+      "'L128.Balance.Cuts.H068' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H069": [
+      "'L128.Balance.Cuts.H069' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H070": [
+      "'L128.Balance.Cuts.H070' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H071": [
+      "'L128.Balance.Cuts.H071' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H072": [
+      "'L128.Balance.Cuts.H072' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H073": [
+      "'L128.Balance.Cuts.H073' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H074": [
+      "'L128.Balance.Cuts.H074' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H075": [
+      "'L128.Balance.Cuts.H075' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H076": [
+      "'L128.Balance.Cuts.H076' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H077": [
+      "'L128.Balance.Cuts.H077' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H078": [
+      "'L128.Balance.Cuts.H078' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H079": [
+      "'L128.Balance.Cuts.H079' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H080": [
+      "'L128.Balance.Cuts.H080' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H081": [
+      "'L128.Balance.Cuts.H081' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H082": [
+      "'L128.Balance.Cuts.H082' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H083": [
+      "'L128.Balance.Cuts.H083' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H084": [
+      "'L128.Balance.Cuts.H084' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H085": [
+      "'L128.Balance.Cuts.H085' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H086": [
+      "'L128.Balance.Cuts.H086' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H087": [
+      "'L128.Balance.Cuts.H087' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H088": [
+      "'L128.Balance.Cuts.H088' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H089": [
+      "'L128.Balance.Cuts.H089' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H090": [
+      "'L128.Balance.Cuts.H090' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H091": [
+      "'L128.Balance.Cuts.H091' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H092": [
+      "'L128.Balance.Cuts.H092' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H093": [
+      "'L128.Balance.Cuts.H093' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H094": [
+      "'L128.Balance.Cuts.H094' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H095": [
+      "'L128.Balance.Cuts.H095' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H096": [
+      "'L128.Balance.Cuts.H096' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H097": [
+      "'L128.Balance.Cuts.H097' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H098": [
+      "'L128.Balance.Cuts.H098' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H099": [
+      "'L128.Balance.Cuts.H099' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H100": [
+      "'L128.Balance.Cuts.H100' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H101": [
+      "'L128.Balance.Cuts.H101' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H102": [
+      "'L128.Balance.Cuts.H102' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H103": [
+      "'L128.Balance.Cuts.H103' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H104": [
+      "'L128.Balance.Cuts.H104' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H105": [
+      "'L128.Balance.Cuts.H105' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Cuts.Totals.H106": [
+      "'L128.Balance.Cuts.H106' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Gram.Batch1": [
+      "'L128.Balance.Gram.batch1' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Balance.Gram.Batch2": [
+      "'L128.Balance.Gram.batch2' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Balance.Gram.Factored": [
+      "'L128.Balance.Gram.factored' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Balance.Gram.Fast": [
+      "'L128.Balance.Gram.readAll_eq' depends on axioms: [propext]",
+      "'L128.Balance.Gram.fast_eq' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Gram.Grouped": [
+      "'L128.Balance.Gram.check_eq' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Gram.Hosts": [
+      "'L128.Balance.Gram.validate_iff' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Gram.Main": [
+      "'L128.Balance.Gram.paid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Balance.Gram.Positive": [
+      "'L128.Balance.Gram.MatrixBlock.factored' depends on axioms: [propext, Quot.sound]",
+      "'L128.Balance.Gram.observation_map' depends on axioms: [propext, Quot.sound]",
+      "'L128.Balance.Gram.Booklet.Valid.mean' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Balance.Gram.Totals": [
+      "'L128.Balance.Gram.totals' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Balance.Gram.Transport": [
+      "'L128.Balance.Gram.summed' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Balance.Main": [
+      "'L128.Balance.two' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Balance.three' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "'L128.Balance.partitions' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Balance.Pivot": [
+      "'L128.Balance.companion' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Balance.drop' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Balance.Receipt": [
+      "'L128.Balance.signs' depends on axioms: [propext]",
+      "'L128.Balance.conflict' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Balance.Reciprocal": [
+      "'L128.Balance.cut_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Balance.Root": [
+      "'L128.Balance.rev_sum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Balance.root' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Balance.cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Balance.Round": [
+      "'L128.Balance.circuit' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Balance.round' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Balance.Selection": [
+      "'L128.Balance.selection' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "'L128.Balance.linear_selection' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "'L128.Balance.cut_selection' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Balance.Space": [
+      "'L128.Balance.plain' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Balance.Transfer": [
+      "'L128.Balance.integral_columns' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Balance.plug' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Balance.Two": [
+      "'L128.Balance.two' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Balance.large_three' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.Basis": [
+      "'L128.Selection.finite_law' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.normalized_law' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.by_parts' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.half' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.third' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.Bernstein": [
+      "'L128.Selection.bern2_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.bern3_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.bern4_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.bern5_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.bern7_pos' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.Big": [
+      "'L128.Selection.Split.missing_edges' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.big_cost' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.large_neighbourhood' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.Center": [
+      "'L128.Selection.Small.center_energy' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.centered_second' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.raw_energy' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.row_energy' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.Charges": [
+      "'L128.Selection.charge_identity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.charge_limit' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.blend_cost' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.Columns": [
+      "'L128.Selection.divisible_clones' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.rational_columns' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.Contraction": [
+      "'L128.Selection.young_pair' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.self_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.tilt_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.penalty_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.Corollaries": [
+      "'L128.Selection.linear_selection' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.cut_selection' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.Cut": [
+      "'L128.Selection.neigh_split' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Split.masses' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Split.portion' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Split.cost' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Split.total' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Split.upper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Split.cross' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.degree_range' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.Direct": [
+      "'L128.Selection.scaled_cost' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.UnitData.by_half' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.third_charge_le' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.UnitData.by_third' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.Feasible": [
+      "'L128.Selection.atom_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.ray' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.feasible' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.FinalGap": [
+      "'L128.Selection.last_gap_low_0' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.last_gap_low' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.last_gap_high_0' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.last_gap_high_1' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.last_gap_high' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.Input": [
+      "'L128.Selection.Partitions' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.Kernel": [
+      "'L128.Selection.Small.norm' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.mean' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.energy_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.margin' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.tilt_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.probability' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.delta_avg' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.displacement_mass' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.displacement_avg' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.atom_mass' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.atom_avg' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.Laws": [
+      "'L128.Selection.mix_two' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.affine' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.thin_half' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.complement' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.combine' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.Main": [
+      "'L128.Selection.no_large_site' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.remove_sites' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.selection' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.Majority": [
+      "'L128.Selection.mass_max' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.majority' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.Middle": [
+      "'L128.Selection.UnitData.by_neighbour' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.middle' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.Minor": [
+      "'L128.Selection.minor_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.exterior_secant' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.exterior_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Split.omit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.MinorGap": [
+      "'L128.Selection.first_gap_0' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.first_gap_1' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.first_gap_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.first_gap_3' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.first_gap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.second_gap_0' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.second_gap_1' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.second_gap_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.second_gap_3' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.second_gap' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.Sharpness": [
+      "'L128.Selection.oneEdge_energy' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.edge_floor' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.edge_law' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.Small": [
+      "'L128.Selection.Small.complement_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.linear_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.quadratic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.small_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.tilt_law' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.small' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.SplitEdge0": [
+      "'L128.Selection.edge0_pos' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.SplitEdge1": [
+      "'L128.Selection.edge1_pos' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.SplitEdge2": [
+      "'L128.Selection.edge2_pos' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.SplitFormula": [
+      "'L128.Selection.interpolate_gap' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.SplitGap": [
+      "'L128.Selection.coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.split_gap' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.SplitLayer0": [
+      "'L128.Selection.entry00_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.entry01_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.entry02_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.entry03_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.entry04_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.entry05_pos' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.SplitLayer1": [
+      "'L128.Selection.entry10_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.entry11_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.entry12_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.entry13_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.entry14_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.entry15_pos' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.SplitLayer2": [
+      "'L128.Selection.entry20_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.entry21_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.entry22_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.entry23_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.entry24_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.entry25_pos' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.ThirdGap": [
+      "'L128.Selection.third_gap_low_0' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.third_gap_low' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.third_gap_high_0' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.third_gap_high' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.Transfer": [
+      "'L128.Selection.closed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.rational_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.real_columns' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.UnitData": [
+      "'L128.Selection.with_mean' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.UnitData.mean' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.UnitData.range' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.UnitData.square' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.UnitData.best' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.UnitData.parts' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Selection.Variance": [
+      "'L128.Selection.Small.moment_formula' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.drift_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.drift_cross' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.signal' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.shift' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.gamma_cross' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Selection.Small.variance_identity' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "compiled_checks": {
+    "Balance.Gram.Batch1": 1,
+    "Balance.Gram.Batch2": 1,
+    "Balance.Gram.Factored": 1
+  },
+  "dependencies": {
+    "Balance.Circuit": "8eaafa86809005a77cc1e91f60e65b0c0f3ec1a5f334290001f95c55b48e1791",
+    "Balance.Cuts.Codes": "6f99d5f15bf5dd4d630dfc1ab00806e3b14671af7de530cf44dde292c31efd9e",
+    "Balance.Cuts.Data": "8b7ed8e4bb6e913d0aa33d3a1a670a938a9cf64f1d3e445a6046e428ef340d02",
+    "Balance.Cuts.First": "2bae72758f308abb94b9585c18f98ebadb3afe548f0dccdc39681b6dcd3dbb0b",
+    "Balance.Cuts.Main": "8edbc3d5781a364f00333170a5c9d43da56fe2dbcdd860f1b49c59235bf55735",
+    "Balance.Cuts.Mark": "1d3814de77d4d61aca4c17ac8dde77ad50b16025c351770142d28f4fd691ef31",
+    "Balance.Cuts.Moments": "33c4d7bd0a8a653609a14df13814a9bf35685e31260ad8d9ba429469937aa7f3",
+    "Balance.Cuts.Permute": "9ef66586b3f566ff7af54fd16afaa884118a0c1cbbc77e83ec79b0710f6d8f85",
+    "Balance.Cuts.Second": "0114d95e9aa84154c4a83116707d54d2cb403f0ea26ba5549d293d0cffa56b7a",
+    "Balance.Cuts.Tariffs": "d1117dc8bce04afd8e5c412041c105212b58ead334ead020818058e9ab395b55",
+    "Balance.Cuts.Third": "e5b70470beff0c2e52c9c424f9760075a26b06fa1d554da47bf18844fa84680b",
+    "Balance.Cuts.Totals.H000": "b9613ee08f152d4bd97c5d95a148fb5f98496e33181906b5276ad84d8f3fb875",
+    "Balance.Cuts.Totals.H001": "3acf893afc53a5280dc4a370716a1a7ed286467234774b811ecc7ee18d9a9ea5",
+    "Balance.Cuts.Totals.H002": "57f39abec25905fb2f5323f5ed212106962f2ac49efe2f6f9361cd2943c4481a",
+    "Balance.Cuts.Totals.H003": "c656ec88ac0d9b4ec5df18ec68c45c7a4f7521cdc65c6fd0c38fe0a0a9e88612",
+    "Balance.Cuts.Totals.H004": "d65828676386f3fc0e9d0eef7279dd7584978ab17046d5f4bf95c6f9ba80e048",
+    "Balance.Cuts.Totals.H005": "18c13d43062602d1ceea769f4c6da2cc5ba858ac6ea585098940057d2f28e18f",
+    "Balance.Cuts.Totals.H006": "90e4b95198fbacedbed58a9d0172dd36bd46fb76a9c6848c34b0df04eb27d646",
+    "Balance.Cuts.Totals.H007": "cc63fb5fb965d94e83632071428e5e16262dbad432e1b9e5c57dbc1ea71e3f51",
+    "Balance.Cuts.Totals.H008": "0000a8ef43d8f23405c474f691ffc79358b03b29137db22fef64f28bd490efee",
+    "Balance.Cuts.Totals.H009": "92600c8e478fdf4ebea42986a402c6a1759949611952fc17f8c8eb858508d6fa",
+    "Balance.Cuts.Totals.H010": "c02a4279887a76004d03e62199bb0f8a17c9a2d0ffd1aab4716ad27d5e1a053a",
+    "Balance.Cuts.Totals.H011": "ab76a31a24145e0c187708b92fe75269a44b26036e7f74b929d76cb3057e3d65",
+    "Balance.Cuts.Totals.H012": "1fe61857830fbe9f4693b9e702529f55b4ab7f03409af6dcdf8dce0b4277104b",
+    "Balance.Cuts.Totals.H013": "228cee74596523ca81d1616de626026df97b46eb05fc56502f2f94e75472bde0",
+    "Balance.Cuts.Totals.H014": "85f9f826c559ea09d2a8c2e6da3daf3fdc6bb73674eaeb58af0bbdbb33509092",
+    "Balance.Cuts.Totals.H015": "7e1428dc1e35ae0287395177d96e613f6ed35214de4c0b6aafbcf9c2084c2da3",
+    "Balance.Cuts.Totals.H016": "92454dc8202e6f5ea15a6eff487cbd506ea0a2db11bc2b992ab0bc2d950d5f5f",
+    "Balance.Cuts.Totals.H017": "0a6e3a373d59b8d9bc30131a235667058cf49261a79de97f504e133bae788f6f",
+    "Balance.Cuts.Totals.H018": "fa1389507584b0f1855a0f95d677bb389a8fe3ad06d6146dc9fc656f4ede6dab",
+    "Balance.Cuts.Totals.H019": "8acb1f3c75bfcbf1715aba147dd9ad9e41eb0d429c4d845723968499398b7e21",
+    "Balance.Cuts.Totals.H020": "cdad2767fea209a971df5d156f5db27ec868cd2ba04649d8d2c2790545e94319",
+    "Balance.Cuts.Totals.H021": "c6628e48d226b1b4f515a3efe328037abe0cee6d451ca9210da43091780d5f24",
+    "Balance.Cuts.Totals.H022": "0e55a33d60cb14e77d54cd5ea948c71fdfa93d60efc0a6d359314ebddbb4921c",
+    "Balance.Cuts.Totals.H023": "5a732667fcb17e6987058f802afcee6e53e768e2973e1a9355987ba33013b62d",
+    "Balance.Cuts.Totals.H024": "d48746d423d95ff4f7cceafa3bf95e686d0e37cfc94c374a414f84f3a5a0e805",
+    "Balance.Cuts.Totals.H025": "d4f736f921c2d2f37e1185f88509470bf9026650e2d459d401fdb71fc6b458b2",
+    "Balance.Cuts.Totals.H026": "bcdd8a1fd120d4bcd310775a50f5d66732523b06051e32c7ec352926cee9dbc1",
+    "Balance.Cuts.Totals.H027": "23c3b1565ef90c3ef59a9bb112ca358de074d09dc19f1bf96405c0d057515c7f",
+    "Balance.Cuts.Totals.H028": "11cc6592770fed21b73d7b662093fee1d7d3dcdb08faf5518003e7be1ac8849a",
+    "Balance.Cuts.Totals.H029": "0dac8415d27c11deda9285365398a6da8cbffb65503cd53ea9661075ae844f54",
+    "Balance.Cuts.Totals.H030": "26b8880fa10d0238ca432088541e3935c56b5f824e2de1c2dffd24e1c62e0988",
+    "Balance.Cuts.Totals.H031": "169d4af7ba3bc31319fcea8b3b9ddd3112987616ee08c52b2ed3b44dda51974a",
+    "Balance.Cuts.Totals.H032": "998b1b6217e74ee8cb8a8dc81c4a914494950d54c6063438721acebf71896e67",
+    "Balance.Cuts.Totals.H033": "6a1f38cc2e14284082f1fcc45c581b4c8da7111fc2b895f1326a151df5dc359e",
+    "Balance.Cuts.Totals.H034": "a5669a0ea4104c7e2bcd0ea571092b5c10f64bfe4aff9ef56ab4230758943fb3",
+    "Balance.Cuts.Totals.H035": "10502bb5cf40489cb5640d08d33c1ad754b67aec0dc2ffaa54c054c540bf65fb",
+    "Balance.Cuts.Totals.H036": "0bd295bfc26a131d0382383b5fb64a6f7e1764079e7fb8a73070f8eb9e285619",
+    "Balance.Cuts.Totals.H037": "5ad0e2003299081568170cef1eb999dc3c6295edb210de95f20bc25a6a06bbca",
+    "Balance.Cuts.Totals.H038": "87ceb67daa566e35c343df6732a3d1e760bd23fb7ea61d16962a03ce0ea6e4ea",
+    "Balance.Cuts.Totals.H039": "2287b62173b48a0036fa959e753129508fcf826db159097073bd62602498f530",
+    "Balance.Cuts.Totals.H040": "3c59c300aff25d8b0df74cba95606725e1c68f74b00e2001602a30e59c50e101",
+    "Balance.Cuts.Totals.H041": "682fd41458b6fcb4edf7d3870957583b640e86708b8099657a0eacacf3fe395e",
+    "Balance.Cuts.Totals.H042": "a013c21c8df0fdba79893be53ad07c42cd89c9e1b92b599af46f08cc400c03a7",
+    "Balance.Cuts.Totals.H043": "2400d73d52a2dcc4a1dcf84a0e330566aa744acc718f4dbec01eb386894afccd",
+    "Balance.Cuts.Totals.H044": "a6a8270115570696423739cb48a8db81ee4fa9bb4f687385ffabb54f12bd27ba",
+    "Balance.Cuts.Totals.H045": "e25c757e64714e2413064342e54d5403f73ba036061f124453a27bd19df129c3",
+    "Balance.Cuts.Totals.H046": "ebb80d53e890eb4944dc00f3cd81227ad2a0298e39ba3fe8adbd478ab46a7e81",
+    "Balance.Cuts.Totals.H047": "d6769e534b57d95c79648d87c3f0311b16b18b0f49eb127bda421d8661c891cf",
+    "Balance.Cuts.Totals.H048": "492e26e4c40c1bc7829be00a9b26ffe6ace3dafeb0ca99588028b7393e599b4d",
+    "Balance.Cuts.Totals.H049": "328dcf3049d30eac3f32f29c69fc706ce0e79bbd4116d7a35a7991dc9c133dd5",
+    "Balance.Cuts.Totals.H050": "467ca785c7847aa8288344147b1627f8c406cba02ee9855fbf50d827c1a0f0d6",
+    "Balance.Cuts.Totals.H051": "640e97c66c27f8d67cfc1be664cfded9ecdc440a5f2998854ae9b9664d499fa6",
+    "Balance.Cuts.Totals.H052": "d8cb18180db4e1a39fc9a29d5cc3bfed96fcd96f73bb0fa86700b6e84b8f055d",
+    "Balance.Cuts.Totals.H053": "0bebe3151ee115bba813b17a1677402a28123915b55a7dc2a95b9cad1584088e",
+    "Balance.Cuts.Totals.H054": "8c481865d8954877b471e0332c8d42e6dfba3de9b6e62c5cdb10704c56bc3c6a",
+    "Balance.Cuts.Totals.H055": "9981971ef046e514088bb60b27e6daa6065f34e29dad2f23b377a6b7f9f11c62",
+    "Balance.Cuts.Totals.H056": "cbe72b3094b9ac26010c6e13dfdd6f8bec91645ed566633b60b56688f27bd74b",
+    "Balance.Cuts.Totals.H057": "09aa84e7b02f7dad3e13499327ef1b4b5363993c4172766bcd59ca5701651f7e",
+    "Balance.Cuts.Totals.H058": "04b2a07c8c6771e9774524531adf17a95ea7118b88924f1165a9f8b0280d64e6",
+    "Balance.Cuts.Totals.H059": "128372d2f9659cb79b14e9504def64399799900d37f067bddaa78594375d1af4",
+    "Balance.Cuts.Totals.H060": "df449f39882d758099882a06d989853765c2e3d534006331ffd9b35b3665fc8d",
+    "Balance.Cuts.Totals.H061": "9026d0e95ab716b2248a3f6413b6c130cc92a5b1096468318a05828ceb7043c1",
+    "Balance.Cuts.Totals.H062": "0ce83fef34f454c2e53833fa7850f5ec163b6052bcc5c34d9f7dcf91b0552f5b",
+    "Balance.Cuts.Totals.H063": "8912b9533072702287229f7625ae2ff2b9a8efb5ffd5d603f81db3d78a5bc75b",
+    "Balance.Cuts.Totals.H064": "58b4d7b5430d51d447d1b38689826810d5bddad86685f833fcb477c34b238ae2",
+    "Balance.Cuts.Totals.H065": "09671e266b5353ac8bbd7462658229785625c67b7d8b48859fc19313104842ed",
+    "Balance.Cuts.Totals.H066": "033720c249e58fd89f7db34b53ff040980b016370a3cd946ecc90e819d98c21a",
+    "Balance.Cuts.Totals.H067": "a68a68ccf0d91e3b03318ad128d96964baff65ee4fede4459faac9440c220971",
+    "Balance.Cuts.Totals.H068": "e9be46d13887386d75283b0ca6e30e3137287b2060818a631e03884cb4e3d48a",
+    "Balance.Cuts.Totals.H069": "bb227223544d8f953c844f47431b987684756ce886c77d6f6f5887e0a2fe6761",
+    "Balance.Cuts.Totals.H070": "0ee95155319545129dcd7151ad28accd6fdbfe5dbf92a10db36c22c9b3e956f8",
+    "Balance.Cuts.Totals.H071": "8fda0d664344c6ed1426bef616d3e6268ab05b0424ccfd4e60988d4ee4903274",
+    "Balance.Cuts.Totals.H072": "fb2610bb9deee07f2c33800cc82ae352c3357ae8c05cfe5b2aad464df9e13869",
+    "Balance.Cuts.Totals.H073": "517e5a8c3e3064310f6a29c3cc7db674e5d804cf6fbbc6a8b8a188fb88407897",
+    "Balance.Cuts.Totals.H074": "4283a54b3345b6d5047f49bbe680b157f05f9448b3a8e1e1c6010512297df2ab",
+    "Balance.Cuts.Totals.H075": "1ec2a3c47bb5c7294b83e91879cf539e9d269cc7f6bd0d529bba5f049cb20718",
+    "Balance.Cuts.Totals.H076": "834f13b9ef839786380e9eb9c30d2986d8bf12919b9ab9dbc10e9635d20a167d",
+    "Balance.Cuts.Totals.H077": "7105dd31ee82d8b769f22880c4807d82908c29e221493062d59eb0410191917d",
+    "Balance.Cuts.Totals.H078": "db1509e16adfea05e92a36b6373e865531b79885e95fb745bcf25860ba12e7bf",
+    "Balance.Cuts.Totals.H079": "31df87f582e34be829e9c4cacbb1dd82eab8360665bc81ba563b3872b499ccfb",
+    "Balance.Cuts.Totals.H080": "39ecf539cfc04dbe8b43754238d48563776db381399d647375abf3f3834c2b69",
+    "Balance.Cuts.Totals.H081": "a2df4575d65411e7a8002d817d65851a273eccbcc5c4685f15ab7a3641d9bc13",
+    "Balance.Cuts.Totals.H082": "57d5a7d4bea9e0059d22c42401c55c9abe0bde9a6de8d8e5d2f1a3baf49c71c5",
+    "Balance.Cuts.Totals.H083": "eb962aee4f8107a7d579d6b381b500afafaa7a40f6e6f66216e844b40d998050",
+    "Balance.Cuts.Totals.H084": "6a4ecb6f59a8519ba3e7244a0b28a7872a1ea1490a4d38d25dad42a0de822359",
+    "Balance.Cuts.Totals.H085": "e80421978b18fd2f81612554ef78d900d8f59347531c0a5c46269e6abeb289db",
+    "Balance.Cuts.Totals.H086": "80fa4a51f16614abcd0aff1bd1eb5bbe09417b23672f9356567617717afc495c",
+    "Balance.Cuts.Totals.H087": "0ee8840a900052f91c651ab0300b05be9e292f9a2088e11704a81dd16883ac5a",
+    "Balance.Cuts.Totals.H088": "c4088f79712475882c94282ddc4a9e2ca2602cf82cd09fe9238ce7702052ea37",
+    "Balance.Cuts.Totals.H089": "6c5adc8147f9e4d6666d777b152d8a6d2f3f388f33aa522d186bf8acea1cede1",
+    "Balance.Cuts.Totals.H090": "82f0d0a0b22cd7b880a56ba6e80ff23733b12f1885452090f9209d87678594a8",
+    "Balance.Cuts.Totals.H091": "02eb190e5517f7fd89066384693c87500baa3a1ff04d69c3a843882b6d51f7c5",
+    "Balance.Cuts.Totals.H092": "2a3a3e85f4a2c29c5f182e5ccdb2ec3a039015c81ba33994967a098a58b41aae",
+    "Balance.Cuts.Totals.H093": "cde711466a62041313a338205ae797e31c1ba396748e4f91dc150208d5ccbcee",
+    "Balance.Cuts.Totals.H094": "22e6b45356200af58d8f59633c0fd1f2514cfdcca7bade780cffd60dbeba27bb",
+    "Balance.Cuts.Totals.H095": "4eb7128eaa1b66732c769fb326f36740f9bafe2c39dd3ad6b9cce0692c16d96e",
+    "Balance.Cuts.Totals.H096": "7963b31c3d7541dd20a9ce5e5afe86d978103a5a5317d4aaa509c71926743593",
+    "Balance.Cuts.Totals.H097": "a85848f0d76cc57a99f7a875a7a4e6f330f5c56b223c85b5c83c365a38c1d5ea",
+    "Balance.Cuts.Totals.H098": "039de5a9153745000cece1a8712a79f9893ea52421fcc57f62b9e3531d648be2",
+    "Balance.Cuts.Totals.H099": "e5c891deb505ee22c038acab8ca75388b7d255661cf01d28350992903cb61b90",
+    "Balance.Cuts.Totals.H100": "1d5dea20e122933c5c28d392043355accc7b1dadeb10a9098ef523b597a7499b",
+    "Balance.Cuts.Totals.H101": "d1e0ceb556b23d09e4e3c96a380973e1e28165a4bec4bd2610d01b9247607b9d",
+    "Balance.Cuts.Totals.H102": "dacdcffcd43a1ba1b6f875f62000e11a4d9b98c6f122411ceb4fad2b46382270",
+    "Balance.Cuts.Totals.H103": "ae1868b32970697e5e41e2cb096e8105ed97b5cb168c04bfb79e1d060d20fb1a",
+    "Balance.Cuts.Totals.H104": "40fae84ade0671c1ec3a5122e08e6ea95b3186bbc9a02a3d37983aef902e5f77",
+    "Balance.Cuts.Totals.H105": "dbc86dc75619e715b3aacdb57fc1b98f643dfdcb6295ca6c9eca4e5d7ee45258",
+    "Balance.Cuts.Totals.H106": "f00e71c58185dfb92d965f027615ebc654adccf892910b35213a8fae576f11ad",
+    "Balance.Gram.Batch1": "94e100b66b24cba2dd34f8818684805ae015e5c174a7fadb81b7b7b1b7fc04c8",
+    "Balance.Gram.Batch2": "1a3ee74f3f1b98281190367be5e073321f71ca41b20453cabdb4f3e4dfdb8978",
+    "Balance.Gram.Blocks": "74d6952eb3a9dc037ff1474dd792ba3614f2998d55e2313ae091370c6a4a6045",
+    "Balance.Gram.Factored": "0a53bd1095da71739aa793c4a9a1cf278437d0324f42fc1bf745c3bedf85cdae",
+    "Balance.Gram.Fast": "69bae404f4834b18e82eccfceb66adce13bdfbea70eadf396ce240abd8e8f788",
+    "Balance.Gram.Grouped": "ccb5005aa86f8cb0d64ca627eb1e90aa165a10b0418ca5c6b771311810c05cfe",
+    "Balance.Gram.Hosts": "d4fa3ed2d541ebf9ab5305c4426f94c8df23121f3625459c87c055c70558cc9a",
+    "Balance.Gram.Main": "c256dcd0c9d3e0c196f6c640e625855e84b2c47d39072969a93df8bd12248c91",
+    "Balance.Gram.Positive": "4b0cda4e3c3f73cb07e778e75e35454c4faa0ff9e292a482e24984f753340a2d",
+    "Balance.Gram.Reader": "1638e41e9377891dbf0576d15df85e2710503bb7c700140ab2b5ad88ef441449",
+    "Balance.Gram.Totals": "3fa83fe8be516e1239b016f8c67c1396e635ee44faf408e545cc2ab86784a6d3",
+    "Balance.Gram.Transport": "609c111c982cdcc468a3bf2963fffd2b12be33b173f3e3abb66e4e41b52beb2b",
+    "Balance.Main": "cb9bb97eebcb58e8d5b4be901d22d9a7f802fa3bd2ed05f296d52ca72f7abc32",
+    "Balance.Pivot": "4ec24ecd817b14f6bfe0f79313b70185d23e6a91561d44a5a2923c865519ddad",
+    "Balance.Receipt": "ad4ed21c30bc62e8b7eddc3a3f84d49265044489b57f09e779ee882191e29dc2",
+    "Balance.Reciprocal": "6e65cb8fd27a0af33edfc50abd7cf434d1ae7ab04bb405d4e07439e0b3e94f23",
+    "Balance.Root": "067604bcfedc1939d799dcaf87d02a08463d2f692e1173ccf1dcd48a26d0be08",
+    "Balance.Round": "5b493bbfd60260b77a713be9c372ae1874beff25ec89b81375eea2464ed32821",
+    "Balance.Selection": "b222d73d321073896864add63001a1df463049f1d40bbc9942b983873bc7fb75",
+    "Balance.Space": "a337c4741aa7bbce2acbc8cde71bd90d82fb7e32d8b678d3c6c3f2b98198db35",
+    "Balance.Transfer": "5a1ca567034600c770957f871032e42a462137651ed42913261bdfa65a5abb86",
+    "Balance.Two": "ed57cdc91094ffe52ba59bbe519e6cc4dfb50e757a881eb53fb0aba6706f48a6",
+    "Bound23.Lanes": "6f4c505221b1b972b84b47d56149089e506428bf75d8daa084d77424680bd4cf",
+    "Bound23.Rounding": "0bcca3cd5d83c91c61a8c6d789fd4e778e9264c01cdd953a8449b0ec75ed9e01",
+    "Bound23.Sums": "d79ad66e0c028b8495432ab30e3bd675d83ecc407fe097ce4401316489392429",
+    "Bound23.TermReader": "35d42487bb79454596bc43116d9d7c0f7a2a9cfeb2ecc0a0514d796e71d46257",
+    "Erdos128.BCLTransfer": "f63996775fe53cbaff8dfcdd8398dc11bcf15c886492706fb5ae330015e3c7b8",
+    "Erdos128.BCLWeightedTransfer": "71825c8b50ec85f790bf7543fe2c18dd6f1fe426463f8c32409c0b78a5a4be83",
+    "Erdos128.BoundaryGuard": "bdf4f9b27da53de69d3f6f0dd5fa9d564ae8584a5e9ff477699d1687c3ba2305",
+    "Erdos128.CutHalves": "7cf12f5ae024cdcdb98e5914089497b5b57993d9cfc413350577759f6db99a21",
+    "Erdos128.Definitions": "45e0dff1f12fe6d66b1c6eb77bb99b01890f36d8b39e9a459ddceb40ccf27fc8",
+    "Erdos128.DegreeLaw": "f8ec4931a478428b2166ad8ea95e8eb984536c91863fd44a2c0e81f24563e560",
+    "Erdos128.DeletedCutCompletion": "c542cf1f7fa6d0fd628be73121c84773d7993194b71e90fe5cffe939f043cb65",
+    "Erdos128.EdgeVariance": "322e0be3fe02567db845567176ae01608ad0149a1cb4d7fd16d29d7811d5a0b2",
+    "Erdos128.GramFactor": "03e16cea3a96e07dc9c0db1d70d0cc3f4b6744edc54f9c72c0f24990d7d6ae6b",
+    "Erdos128.GraphMoment": "e026c3183315a16bd49ddc949e069ca89a1bbf03df993a3e61fc3337675c65d0",
+    "Erdos128.IndependentCompletion": "28c708e6ab5685307d7fdd7338b192126e809a12a2d9fe68ee68e853096f23fa",
+    "Erdos128.MixedMoment": "7a60e94ac699acbdef4aa2b1c3c5a23f2ffbe8a7875ff31c4432f6edecbe58b8",
+    "Erdos128.NormalizedMoment": "f2f15bedcfcf60a17558bd6286041e334d8d7f4c0b01c23680ee66566db0a632",
+    "Erdos128.OriginalDomain": "a934151966c89b2214ecb3b319d6d71df995bdf9abccd7dffbea72e45a91e279",
+    "Erdos128.OriginalMoment": "2ae3f9d77998b32ded4433901f6e43a38d4ceed9ca4e9ee21795b016197d055f",
+    "Erdos128.OuterReduction": "6be0cded38688e66e0dd5fe96643a189e8a4f5ede70bf81e8cc0627fca4e6e4a",
+    "Erdos128.PhysicalDuality": "476e67b2a2715f3c73be7aca6bd65e0d42d4ca6a4e34e4c82b65d9c802a91451",
+    "Erdos128.PureProfiles": "ea1299587635bf8ee32140f4075dbed454231759da2b040697bd295a59ca7479",
+    "Erdos128.UniformPurity": "c56350cf230098dd830cdf4c231de6e4ca1e62df1360baec58850e4ca0de48db",
+    "Erdos128.WeightedMantel": "08d402228399ba0ad9c40eb855325e98df007a56af0ee2f38dc4bd8cbb00bcb9",
+    "Even.Binary": "9bd14a20cd607beb8d014da868705e420ee867d19a840ed0dfe7d9832727137c",
+    "Even.Deck": "a0d68ed3ce29f5caf11d82d17a6e0126dd6bd1477f97d46d4609205e500de240",
+    "Even.Sample": "f207802170f8867dc4df3b3e3698c3b95c85fa283256fdce6d87764be7ec4164",
+    "Even.Tables": "df0141001d1d31c8abe2dcf1bffb187e463670ced29dbeb075e04b624297ea65",
+    "Even.Word": "50fe341503841bfbab71abc8f2ae45a8945e6c468147d96aa9c146c5dc09e991",
+    "HostData.Plain0": "b04d6f70e12e56fd4375f3707523a9611921298a75b7f8f6301878d005a91fbd",
+    "HostData.Plain1": "c2f55e5fc870782b1cb5586cbfd27b3d1bed23bde18f09f475090af08337437f",
+    "HostData.Plain2": "65e6f2cb7e3a54471d512d6b74aa732d4da46154be59f74ecde08fc7a3731da9",
+    "HostData.Plain3": "0c36f55cb8d8e619f66a7e18dd1c23b73596ac428f52601e2406d5d042190651",
+    "HostData.Plain4": "39502d0fe00327ee376a91dac838f7c011618312eef11349194622f718d4a1d8",
+    "HostData.Plain5": "681280a2a67682da69244c8f4fe4c42108ef7eb3b04be26a39b2e2ef3d9f0769",
+    "HostData.Plain6": "7ac56075b55f94e447d7b79ca4baccda294a4f631157ff028b5dd5e3ad6ed0ae",
+    "HostData.Plain7": "9fa08285821cb6e87c80a7e4330c82eaf3d2bc867c3fc90eb9e041478ddc2782",
+    "Selection.Basis": "db6b80ebc6035a08a26aa3480df3ca4de397eace5302c705829be1dfa2e35b5f",
+    "Selection.Bernstein": "d1bf2da6dbe84c42333095c3414c64edee324dbb4c4c4ace639a3388960b5141",
+    "Selection.Big": "349658bda3cd3848223f7fac848506b141f312ab5a00ddfcb6875f412bf7a3d4",
+    "Selection.Center": "a55f356fcdeb6ed90307585d8dda6957fad6e94536fc477def65de0017e93b1f",
+    "Selection.Charges": "459ebead6a685fa8a199445c0c66fe502b43cc74c5631e9b5c45b9139cc1144b",
+    "Selection.Columns": "3060e40fd34d13acacd82451e472a605ced86565de86e4e0a0f0ab104c1c35ba",
+    "Selection.Contraction": "37699e92b90fbaf61313d9118841c45705b676a82b84f2eeb5502547a9f2e72c",
+    "Selection.Corollaries": "c806ea09d2b51ca199238adc7f0d2cadf12a0484a5c9affc5ce60d95f62c2e2c",
+    "Selection.Cut": "5de182f4d5dd0c09bfcd5022a8b0b48f3868e82c9beeb01dae5b82373c1c4263",
+    "Selection.Direct": "fd63100b92bee9562ef0b18735af7dddc9812f09e975978158c5ea37da01bb79",
+    "Selection.Feasible": "917782b64a709ac3f6eaaa826067bb6f8b079d4526e2e2be9df3c89b0fcc34db",
+    "Selection.FinalGap": "de8f9091f7d15c7b600b96df2c948697e9299bf032f85da9379ae2fcbf82967e",
+    "Selection.Input": "47488c8cfcc875496d23c9abcad551d58b9012fc75bf34511a2029ab573dd9fb",
+    "Selection.Kernel": "565c564ce282a2e7ea267fddde86b60598d8657dc00aee723e4568325854f0b8",
+    "Selection.Laws": "5260b5a28065a10148e3e74b7b20f1b1965e2c3569752a2d9815dcd03c1657fa",
+    "Selection.Main": "c67cf04186bf73dbc8f1c15313a6939e0a717abfcbb2ec6727736d5626b24d7a",
+    "Selection.Majority": "d3e35312d0dafa67d67392ba8976e830e5a8f5a822698ffd9182e91cc9620b6a",
+    "Selection.Middle": "9bda0e868bd056508dc3d7c5596652134780440dce8433d8509ed95dcdfb9403",
+    "Selection.Minor": "e545979ed63c7e00c6077b1026bb9196220bc7b08ab3c54af8a618404aa3056f",
+    "Selection.MinorGap": "4586db4c11bc231ea22a5471c46759855f4f94c5fc2d5d72cd932a21dbd0e788",
+    "Selection.Sharpness": "a44ea1bbec9588da91e8cfa4000bcb8325ff0c40a0973aac19924a9f3d54e14e",
+    "Selection.Small": "94477aa690d4eca5303073a9ec770309b6397b24d2ebcdb341fa6fcf8abf71e6",
+    "Selection.SplitEdge0": "9db6303468dfb22590365cf829ff0da91ae86e1c423939d724efec66488c290e",
+    "Selection.SplitEdge1": "dd12419ca40e48194e683516707add32aca4b606ca06554665a0be6c8b88b5e4",
+    "Selection.SplitEdge2": "8c77d89b4b7a94ebaf216eca9e8073d8b578a889fb1f4a31eda19a3efb7ebe7f",
+    "Selection.SplitFormula": "487644c31d3921761c8638ff83c9e008b023df593ce87036c81bb0abb7866953",
+    "Selection.SplitGap": "f4ba7aa9aab1da07ad1d402a9122b8951f059c166306db5d67d48021a2bcba81",
+    "Selection.SplitLayer0": "00aacd751336a9856634a5ff2ef9cbf1c017b77c79e34583b8bbea840c03729e",
+    "Selection.SplitLayer1": "8d849c06de9df2d9b3dd3485a2145a9615092ba2b09a757fb69ceac475efc76e",
+    "Selection.SplitLayer2": "2f187a641f351f715956acbb13643ceced33b4602ef49a5c4f93ba4be51345d3",
+    "Selection.ThirdGap": "4dd4c4d9ddbb815e6a5d202bb62f0b54d70db790119a078e3baf0af0cb33a8b9",
+    "Selection.Transfer": "970b9bafb8d7b71f2754c994da9e1b833742e66c77c95f5a4aa5f71fc2857fdb",
+    "Selection.UnitData": "ad5dfa6383600e5e50fc2a4ab09ce671d7fd1338be15249ca219175a655437f1",
+    "Selection.Variance": "f46ad41f8df7067b7618ac3e934e3a23cd4f3b97dfc8e9e821f40e3be323cc0c",
+    "Universal.Centered": "a597898de7a28441c57639b57d4677529ed6fb114712e548008768ffc7325e67",
+    "Universal.Deletion": "ff247e0686a297c38fb517e470f69d3d9a208632e4fc257bc6c437186b27b836",
+    "Universal.Density": "b3c34968557390d88e418f22f8aa5f0e4dd4f0e5b905dcfa3646e9473e5b9291",
+    "Universal.Filling": "98e886968f98392413329672a6000ec9d45398f5525f448645a99e90d331331c",
+    "Universal.Moments": "63f1faa43b6af6b6050099c4126cadf4dc92d2ab640004ff9be1c2079240adbd",
+    "Universal.Quota": "5bb010028c331567a3550cb3f741eacc8c171922ab8013c4c9d862087f3a2dee",
+    "Universal.Sampling": "5f6833769ddcd50d5d1f7b859ba55c45cd78c4c8bee87673c9300d907bc225c3",
+    "Universal.SignedHalf": "4b24784e4aadaa9c4a58d66a5229d5cec92af01e3b38669823e306e68a268eb8",
+    "Universal.SmallQuota": "80576cba1f872cd31c50e2375bf1d856173b974db99f423b9797a705182d0229",
+    "Verify.Bernstein": "faf10c6eeb0d586b31cdb42399768cc65861248b2b44f7185baa72fb55c0b50e",
+    "Verify.Ceiling": "9967c651400e5cda11696c2d9ca154cd21a15bd06e895e265c81083d17909f38",
+    "Verify.Chart": "b508f0a043a9da0fcb7251e498b1ae41a49e13290e20f6e923448ea8ac9f530e",
+    "Verify.Cover": "29cfa8729146e278a8e5c21f2fee3b02a6d58d28555bdea9c4b6f37d127df5fb",
+    "Verify.Exchange": "3c7b542e6c52d750e8490056f13f17d2af9be04e9f594ad709e5f510dff56f74",
+    "Verify.Extension": "95a34fbdbe87683ff700fd32c4ca924d588825e9e23fd175b28c41bbd33cfa7c",
+    "Verify.Fiber": "cda9eeeba35e2834b82ff04064f5d31ec0c3457af4504af42d609e294b4f96f9",
+    "Verify.Flags": "a4f22097802e8ed8294c886026d691e5d4f3ccb73183f0beb0a14051f4518cfb",
+    "Verify.Host": "90e85f6e2096b417513f7a6722b4f879cc0449f93313755f860c0c351171b8a1",
+    "Verify.Permutations": "978ac9a7f6f33264d54f01e51d2277c39b1773aa1ad5d9e35bfd8395e7e41110",
+    "Verify.Pushforward": "194cbac3e9e9ef7f78d8a9ff594ec9345351c6097c8204302b02f729f0f6fa99",
+    "Verify.ReadFiber": "ffdcda49808502a7426da5380106fd20bd9c2b26f972a7f3d47736390de72fbe",
+    "Verify.Residual": "018bf68856daa3007b758fe0005ec7156fd4fe2d21e9b94d3874097577f903fa",
+    "Verify.Split": "9b57d0816a1e1c539d3881e1e2acba0fd9528cfa2bc823e0108eee1f16dbde03"
+  },
+  "modules": 234,
+  "numerical_data": {
+    "data/balance/gram/block01.bin": "e9a5a4e1c2ba0b6a8de66062ca856a2a787ac52d0c039bd4455fbe3669231b28",
+    "data/balance/gram/block02.bin": "27a9b936b06cb2fe78d6111325c84ca73f972378c50c61d6ec2dfde7eceb97dd",
+    "data/balance/gram/block03.bin": "66cc06d2d97bfc679284a243bab4e1b1dde0164326d0ffa9747ba3f5f6982ade",
+    "data/balance/gram/block04.bin": "ca97f21c5cef95f858973724d71b4f335d23eec371478cd9c7401540b7296fc0",
+    "data/balance/gram/block05.bin": "ab1c396a82bc30877cef7c471c594fb4b026beea25bcee5cb4a3441b4e0ebbaf",
+    "data/balance/gram/block06.bin": "d59ae7e376c833cc4741e9c1ef1ffae331e9a7e5b64cabc3ca30df6861564bd0",
+    "data/balance/gram/block07.bin": "4e2da78a6ef7df4b3d6bb2f4dc1ddb5c86c5dc94b8ffaf0b48cca59abeb3cad9",
+    "data/balance/gram/block08.bin": "c4e4057e68c5d7ec5bd0b734cf390817c513d4ad3f162626f4909f82b0fb10b8",
+    "data/balance/gram/block09.bin": "b22561e87b01932de96e033f95ec7714772474ad0325ebdb76d90511c7d431ff",
+    "data/balance/gram/block10.bin": "74d1c04585dea92822f040052becf42a67145495304943ace008c5f5daf44760",
+    "data/balance/gram/block11.bin": "55b1a09184179b02a022c4effc5f52bb4e3371509e370d4092906d4fa885bb32",
+    "data/balance/gram/block12.bin": "41e9628b9fc8239c28cd3e710349afcc6de98a5021fa673e0d8fe9d4aa11c073",
+    "data/balance/gram/block13.bin": "6df4ddcb5ca9a3e48e7c4afba3cc40f2d1aa95d746dd38c509d9135ccdc1f0ab",
+    "data/balance/gram/block14.bin": "8ed72cbbee33b201615e494c1ec58fac689a0edbae95abb6d63cb261d8fd7244",
+    "data/balance/gram/block15.bin": "7b95d6e926319c6542104f1b32c79051eb8127da3f412edbbbc0d8cef193d5cb",
+    "data/balance/gram/block16.bin": "22fe3346ea615e78590aea0cd2d29cdd751a6caba770fdb7596f3360623fa1c2",
+    "data/balance/gram/block17.bin": "2e2825969166e093ab935f323ef81391d71745fa822c34312cd1c603254641cf",
+    "data/balance/gram/block18.bin": "5fad70fce12e118fe0a73e78ea50c4d187a2a42946e6fe20270206c9dc7702b4",
+    "data/balance/gram/costs.bin": "6792d0af221243a9d6ce490ca473a15da0cb9ccfc1d51a069a7204cfafecc39c"
+  },
+  "other_modules_containing_native_decide": [],
+  "roots": {
+    "Balance.Selection": "b222d73d321073896864add63001a1df463049f1d40bbc9942b983873bc7fb75"
+  },
+  "sources": {
+    "Balance.Circuit": "95e8e658cb6311ac46c4b28f9446279092b587d47fae66e49b5bfea444051be9",
+    "Balance.Cuts.Codes": "757f8856c83c0b35992b367192f4b23ebf6243dff1429b5521e243adb1c8531c",
+    "Balance.Cuts.Data": "db98ea787a27c1fa6b782af13ab8bb5da78bf3b1dca3e66896fbf2ded8298b63",
+    "Balance.Cuts.First": "45e6acc450cfe846c982be0302618400d6dd63e2be46e9be1f383b549998bfaf",
+    "Balance.Cuts.Main": "e299190e87bc23aa983085c64d2ae044bf6fb632777e65e6446d3816c6b23715",
+    "Balance.Cuts.Mark": "4d4e3a8cbfc5d4ce10d5db9ab9a957bef15166b816e3ca62fb8c5d2fdb8841e4",
+    "Balance.Cuts.Moments": "14dd983eaa5c1b5e863572ec33a097aeb6139de3d068d348efbefe4166c8f43e",
+    "Balance.Cuts.Permute": "fdfa215a8813b829a43cd14b907f3822838116e759a38eac14a7b4eb3cc5e4b5",
+    "Balance.Cuts.Second": "8aae16d07ea8f6c5b216bd47ee8f6e27c0ed886055a4a4f6bfbea28351a65d59",
+    "Balance.Cuts.Tariffs": "441519f061c8fb2d31137ee03723763805e7bb97b08716306fd5c42d7e0b584b",
+    "Balance.Cuts.Third": "c6ee3eda36e25e9b01c2b7e67b191faf17836eabbb4d69ddc2a0da0a9d727f6c",
+    "Balance.Cuts.Totals.H000": "b69b3dbe0ad2387c6c2f900049db97a4c79a9bae8468328d5cd264bfea535ee7",
+    "Balance.Cuts.Totals.H001": "9d3df4deeb77cd5893807d8a9d37db3fa60c8e1a72a59f58ac1954f80f1bd2f9",
+    "Balance.Cuts.Totals.H002": "2abf2ed0580f1e2fcfa4fcb0f0f180a51dfa030f2942253feb49e487780b6b94",
+    "Balance.Cuts.Totals.H003": "44e66f48b2412834e7685474e4d6776d3e049e12a3b5f221e8134e14f89fad62",
+    "Balance.Cuts.Totals.H004": "3c69f61e78acbf3fb907d14e9673fa8fae79a63f7b44cafda311365bb4fee01d",
+    "Balance.Cuts.Totals.H005": "4daaa5ed5c078f848b8ebf551c9167a5297b63cf771e2fb462de351d10cdfd33",
+    "Balance.Cuts.Totals.H006": "10ba6e5c2396684d92719895ffbfbe1c117443c4549a7d5b0faf2c38b9676070",
+    "Balance.Cuts.Totals.H007": "ae11d7925ad0865c2be1caf4b533e5f2ac8021299e94ce85bb039d485f85e566",
+    "Balance.Cuts.Totals.H008": "4f7fecf371c83125f4e1196573c5ec10c93448020eab65d52cd9597a2a01b26f",
+    "Balance.Cuts.Totals.H009": "3c3c5144e6aa6d15eba40f6c5846314bf55c92e7ba79b8160651c9bcb2bdfd97",
+    "Balance.Cuts.Totals.H010": "37ce2d83408d2ab0a3cce36f569d9c5efe2e7868ad52ca5b3bd1fda3a469570a",
+    "Balance.Cuts.Totals.H011": "c25b0a1aec7eed26610a88ef0565925e619475829604604bb4c9ee6be70ead76",
+    "Balance.Cuts.Totals.H012": "9d2c59e128640837ad016902c7b7df95df252655cb45212c4e4fa36e9c781b51",
+    "Balance.Cuts.Totals.H013": "35da34cae16c422c065aba79a1157efec0182b438d3ef997c1dbd3b87c21a3d2",
+    "Balance.Cuts.Totals.H014": "810cde4c2e2d183e6d5507b916e1233950e0874397e4fd8ce917a739537d1410",
+    "Balance.Cuts.Totals.H015": "55740bae0e1fc2a32e863f14e3d625c988c37936fe3721ce5af4ae4b4455343d",
+    "Balance.Cuts.Totals.H016": "a28b6e6ad595e11fb76262950795980f4406bcb1f5b54c5c4ed70b1b5c5e8359",
+    "Balance.Cuts.Totals.H017": "abb40c5394054afd7a225c5531476b6e6fc36a6d8c1bc50435cd6fc0c247782b",
+    "Balance.Cuts.Totals.H018": "021eeef48af99bf9dfd08df0ddc1784510bbca0b286752890926b27280f4b129",
+    "Balance.Cuts.Totals.H019": "b33454928f8d11f019a0760a148b9ad05ce336766eff86391b7b5c392d3609b6",
+    "Balance.Cuts.Totals.H020": "e442043b7ce2ebe541cb9f807b0e91f4f9f3ec0887d4f4f26d9ed5cfd2001125",
+    "Balance.Cuts.Totals.H021": "0fb2f82bbef0857ce4e11d99cbda083020c8802772eea251186267de39856337",
+    "Balance.Cuts.Totals.H022": "31a1474963026f55682b1db1b05c70c6a7fb3ad82cc577e8e08f41b3394844cc",
+    "Balance.Cuts.Totals.H023": "3f1124007a260f5652abe43eac5dbe4964748f2d18de54583150ff5c2388cde8",
+    "Balance.Cuts.Totals.H024": "4b250ffd42b32ce3703c3a4ec01d6ebd9d28f633149bfbe6c571840a8e88a92b",
+    "Balance.Cuts.Totals.H025": "7633553520b367ed03da17192b492b7d68761ccc8b161896cf1b3c833f7c7d6e",
+    "Balance.Cuts.Totals.H026": "79b8c667a1f05c076868801ecf9cf1b49e6bd7d93e812299695f0e06d53ed366",
+    "Balance.Cuts.Totals.H027": "244bd14c054329bd85fb56dc2452602d895ad6d7b51a4c4a8f6c276195f37759",
+    "Balance.Cuts.Totals.H028": "c03e3b56e2d17112b22bf134e1e3f8559b10cf865ead221e055d1a4a186d50e4",
+    "Balance.Cuts.Totals.H029": "d424d3f210844e90d773c98472d342d0bd4c7cd2910b706b6b7627ea6b46c988",
+    "Balance.Cuts.Totals.H030": "004eb80e05bba05a7b0080c8395224f5c1bc73d1d2dbdece6696dc435091e3aa",
+    "Balance.Cuts.Totals.H031": "daedc9b838579366857ca34780c17986074c37d2c8760bc9e9ad7410f22c9584",
+    "Balance.Cuts.Totals.H032": "23c1089e6ddaf5af19ffb1cbbcd6782275449a05aaca5e4425b527e25aab5f97",
+    "Balance.Cuts.Totals.H033": "7cb431b43600375af914da221878f1551a579c080ee8e9ffa0b79a07f9fdf148",
+    "Balance.Cuts.Totals.H034": "58efa83da3fab44cf0d2c4ba9f072930258f70f28d65ab13aebd0e182334cf9c",
+    "Balance.Cuts.Totals.H035": "f0d0bc6883d2105bd65a63023d8b000843ba1c50cce84dde88fe7517b7d0bed9",
+    "Balance.Cuts.Totals.H036": "4d2a1eccfe513dcca83ac8652f19df34ebb0c104d89ac1443cfb9099cc001708",
+    "Balance.Cuts.Totals.H037": "0ae68a3248229268eccda96e08c8f3f1935dc0b204b540540362354d95a54b27",
+    "Balance.Cuts.Totals.H038": "e991c79eb0b6380e561597e29b695ecde2be6972c2637f3c8eff4d2ee839f25e",
+    "Balance.Cuts.Totals.H039": "5eb4d7bd180034fdfdd46c8887ad78eb70f35b1cb738e3b1a9ce4cf1374e2fa6",
+    "Balance.Cuts.Totals.H040": "edfaf6ee06e28a888f76fd79df335ed1c4d564e8501b710994bab755087be386",
+    "Balance.Cuts.Totals.H041": "118e316b2d60c6fb8c92c82fc821f018ef4f24edd7b671e9ee707e02f64a05c1",
+    "Balance.Cuts.Totals.H042": "5c3d602e09d09af4cf2ab06f7138421a316a3183b31f6f676ecf9aa23f6563c3",
+    "Balance.Cuts.Totals.H043": "02182a6ed38e7df6b36249982f40bc396bd5161f0c1f795bea5b5e8362f4e936",
+    "Balance.Cuts.Totals.H044": "14675e6457f8f2e348bb0c67127bab9251cffcbe467f29fd572c4279ee720c97",
+    "Balance.Cuts.Totals.H045": "01822b68b498fa041fc644967ef2a67fa25172ae64ca400e22ee3a22f66fd982",
+    "Balance.Cuts.Totals.H046": "c222b5999085d8c6d91773bb9685778851512d3842effddc67823b76e2e9b1d4",
+    "Balance.Cuts.Totals.H047": "e538f6be624b9895ed0a39d81dd0e0fd7355cd9b3fc277c28c17dc8f2d09512f",
+    "Balance.Cuts.Totals.H048": "ae78f9e573bab5e34dcc52ab5be1c2d409a86a71785044593c8ee8623ae0d91f",
+    "Balance.Cuts.Totals.H049": "cfae02bbc7ac0f6b2406e7fe0d6ab8bb6cd64e49a7342c2ebd67034ae7607cbc",
+    "Balance.Cuts.Totals.H050": "b2087f3222b197d884d42f54aab86d35116fa0c5b9d8b3d4ca74745308cd5d88",
+    "Balance.Cuts.Totals.H051": "682669be37aabb2228abc19f014671aea58cf519a7e9adc807acf9bc18267269",
+    "Balance.Cuts.Totals.H052": "c688271d5fc01dd63648a58b8c7320f60bbc862f181eea212f3ef866a53567d1",
+    "Balance.Cuts.Totals.H053": "edfc5698abecbf78402db19379f79c47ff9859b6c72373b45934d837c5e392ac",
+    "Balance.Cuts.Totals.H054": "6701370f76d67204c46ad238cde4323c1bb4cf68ac8992bbe7af60d5204835c1",
+    "Balance.Cuts.Totals.H055": "9e5c72124ff90405fa71d8cbe961abc0af397b8483f303a5a55993f421b1cfc1",
+    "Balance.Cuts.Totals.H056": "5251834fd4ae991f55345915386d9611add43f4400f9d2ea848e537beddbae5e",
+    "Balance.Cuts.Totals.H057": "39116d82acf1549577e95124b50e763f0ab2a5b87a82a0a42b622e442838519c",
+    "Balance.Cuts.Totals.H058": "daf26a838ba0b6806a89edd1ae89775e4137bece6da315285d9c98a66a418ce7",
+    "Balance.Cuts.Totals.H059": "c8907582696e12256967cd6c07aeeac7f17afa6d6d96eafaecef346350cf2e71",
+    "Balance.Cuts.Totals.H060": "61568ed082867bff59e836b8f80f584a59430fc08cd4635f1e0b6883f28024c1",
+    "Balance.Cuts.Totals.H061": "171a9dca58c75a56a5dcff4fdb86b7e387fb12a2b8a99e0ef4100741759d95ba",
+    "Balance.Cuts.Totals.H062": "c6ed41a24f25bcc5b523bbe193193ae4d3b464400f2d37c32faaff5e73bfb62c",
+    "Balance.Cuts.Totals.H063": "98fd092c42d1b948f68004a7bea457450655ff2a70a13d34b442fae31561e915",
+    "Balance.Cuts.Totals.H064": "dde3ebeaaa86d1e16a562154b55d6c6c1f14211045bdc5ca360eb5325e9f45af",
+    "Balance.Cuts.Totals.H065": "a09ce2d91095101fdf5dfdb78c60e42420178759cdc9b101f4e44ef61bc3efc3",
+    "Balance.Cuts.Totals.H066": "7d4eee7191faab73f2b5a9f78933128abf8e118cb0e333329c0df8c1043cf0ef",
+    "Balance.Cuts.Totals.H067": "5d444354b6d782f9275cd3d193ca1c3025f4096c0c598e207fe4f20c16532df3",
+    "Balance.Cuts.Totals.H068": "00043498980d240127de732b765d13abf1ac035c292e0468ef7f9b1984fc4d1a",
+    "Balance.Cuts.Totals.H069": "78310c462fa746fe1d331b127b7adc720229d71fa33861403d566326918c0a1a",
+    "Balance.Cuts.Totals.H070": "ed0dc24625787fe669d647053941537adf5f4138e543be599263109044a8a60c",
+    "Balance.Cuts.Totals.H071": "16353a66de25abc0a211d78176f800a5695c1f0d6d2e3f0e66cc50225e119b5b",
+    "Balance.Cuts.Totals.H072": "c8227ef732241e4a548ec396924963fb68db8ce8bb1faf28a5e3d1b72797e97d",
+    "Balance.Cuts.Totals.H073": "dea511e53d0fb0900b935306e8727ef278cafc2a43cfd4f8b24ac6a180ff4479",
+    "Balance.Cuts.Totals.H074": "3728375f76a18b47c167aeddeed634feb5e31a558463a8bdb8ca1f1ddf2a11de",
+    "Balance.Cuts.Totals.H075": "271db446670d8bf830fcbced4b84e68322cb77118280de96003be97d1b081d8c",
+    "Balance.Cuts.Totals.H076": "9e5c816979c639ddce65af44e8efe738f22d385577c859d783f74b9b6340dd49",
+    "Balance.Cuts.Totals.H077": "a19646386e81eb3d1c0ccf19a1f647579225f7569c77735b1e099bf9e9a2d0f7",
+    "Balance.Cuts.Totals.H078": "f8f811fe095e3f6d6b893d657b6951687b5764c9102bccebfb6a2e849dfddce7",
+    "Balance.Cuts.Totals.H079": "65771453553c0298d688c57a6d811b0b3be290400be8f4832d5000cfdaa132ec",
+    "Balance.Cuts.Totals.H080": "091eee734db6c1cf58913a9b83770e9860c1de3a028deac638fb354437b82f11",
+    "Balance.Cuts.Totals.H081": "c81b84cd024a33134fbf35e67626cb293feeb79f6efb9b4292d9f6a732cf5ef2",
+    "Balance.Cuts.Totals.H082": "c3f8a99b03b589fe8775e169cd7e7c6050c987784a096da9b6e09fea1d392757",
+    "Balance.Cuts.Totals.H083": "2e870a189e33a75708e48cb3e7f5b4fca6f6b538bdf1af052fa54c01d6167dbf",
+    "Balance.Cuts.Totals.H084": "746727f42d9e9d48f25d6aae99e2a8ea05e0731f0958fe608a3a1f98c3a4203c",
+    "Balance.Cuts.Totals.H085": "bbf464a815be36a0521e51be4abff4e715dd9ad2e041ea2c915fbe0f66614f38",
+    "Balance.Cuts.Totals.H086": "b2de1512d506e0d08f80ace76f960e94661441bee405f6aa28b078f7d068a2d9",
+    "Balance.Cuts.Totals.H087": "88ea4fb0a501e0403ef74076487c9e1eb3c7945a5c1fce15fc7fc960ff5f9189",
+    "Balance.Cuts.Totals.H088": "71d31ab63fa66fcba66b101327dcccdfcf0e77a3d5454e132bac1f6e0e9c0f07",
+    "Balance.Cuts.Totals.H089": "20b9b64bbbd2005c75e8ae5159e699f4773d9838a0929d893897404163f961ff",
+    "Balance.Cuts.Totals.H090": "ddd3a449394489fce5c1d71897f42719d9e5617948477ae72afe1ca9e2f2f1bd",
+    "Balance.Cuts.Totals.H091": "78bba8c8072e2c3509817aea276bccd66743d281277ee45879d8463546a717ec",
+    "Balance.Cuts.Totals.H092": "3b8917388f895009101a4c03210d6c3e820077491731dacb3937939fe14c3c65",
+    "Balance.Cuts.Totals.H093": "7377927f9e60aed20312e115b934bcd588320e14949e00a094b4bb035163a301",
+    "Balance.Cuts.Totals.H094": "f79af7ff80307b20d1b2fac93f2c3d3752fe624b67e91604134d4fea1c0260e7",
+    "Balance.Cuts.Totals.H095": "5e556a24e031594cdc2e12b804916ac960f53bc807f656fcd59582c81149eaa2",
+    "Balance.Cuts.Totals.H096": "bc510bc296af4b2dc12bc96538f0abf7492d9cdbe4969a382e5c112e59563087",
+    "Balance.Cuts.Totals.H097": "4cf1b5aac75097f9e0b078f0f3ab57311430faee59ae1347d627cbf1bf2ad24c",
+    "Balance.Cuts.Totals.H098": "cd010e68805bfb864fd636d09e363f102e14bfb206f8ef1d018679ba728d9ea2",
+    "Balance.Cuts.Totals.H099": "51ea90f038ae8625266e386a019b563e92bcf97798f344e9858147088509ef12",
+    "Balance.Cuts.Totals.H100": "61d2160410c792f15915580aee1f4d085913c8f3ed599a9d06f9dab1acd1c76a",
+    "Balance.Cuts.Totals.H101": "ea84bcac47a188c844a4b005ed3381b178a887fd1e8c0a169598e2ce05141413",
+    "Balance.Cuts.Totals.H102": "a2ffce16fed27f473adf85c8029158d977d010eda34135bdce5cfd04a57b2860",
+    "Balance.Cuts.Totals.H103": "a7a089077aef4b6c77440b5fea16b7d513308b27c4e8b53c0d3ac4271440d184",
+    "Balance.Cuts.Totals.H104": "a9f219900d74525b7f9af4073c57c2a4cdcc2a30ad67dc27469218ed668180c5",
+    "Balance.Cuts.Totals.H105": "ab2e601f540daf8aacc6ca5c417d937bbeb2edc66818e0a7d43554aae1b74891",
+    "Balance.Cuts.Totals.H106": "23ec1257ce7341027281faed75e13bfab34c79c8ea7b05ea4a67be6c46e6723d",
+    "Balance.Gram.Batch1": "ab8091d88e0c74556e7187a0c48131eb181b3b49525c2d21945eb856a192b95b",
+    "Balance.Gram.Batch2": "8c5c494087a3b3fa5e4e472d00745c7be8c2b833293d40823050726d0dd8774a",
+    "Balance.Gram.Blocks": "ff4135daeb22c4c8f9feb8b912e2e3b63b002553a75ea24dc1cbd85e32eb9e8b",
+    "Balance.Gram.Factored": "9134d171db2243d73a9ec888dec0408b48b993f4184c959bd0d4df4e9c853abe",
+    "Balance.Gram.Fast": "7d1fcca710e4783c4f0fe1c9c33934aded6ce4939e2cfd8bd981702d28f43b24",
+    "Balance.Gram.Grouped": "caadbb0ce731664ef33162bbb88f72e87e416a90991e90eaedd28f2f30ce7e91",
+    "Balance.Gram.Hosts": "1a398aad1d3e42e6108e2fb6bfffd6a3b670f90cee74fe3f2314f289e9cc1f5c",
+    "Balance.Gram.Main": "c0749071f68ecb6a57ca204e20946335e68a7cfdaf4cf9211c38f8dfb9f54772",
+    "Balance.Gram.Positive": "7dd174ac2be6627c3ed8e4020a1a938a9681956c92330c30825123e9e2bed109",
+    "Balance.Gram.Reader": "09eb4076cfa0edac95e03420001d044b9e4dbbe94a169bd475a8033f0b1192f4",
+    "Balance.Gram.Totals": "89fdf1e51f2b055a551d84a7cafebd8b4e5439ac59d6841255deb08903edfd24",
+    "Balance.Gram.Transport": "de8a3344b8ee5cbe42cb9293bc053c8323cb38469d7511caefe0a7ba4c9f524e",
+    "Balance.Main": "bede5cfabc3b7bc46e6e3105bcc10a3a6584d6b8fec70bb2b0a000dfa7f96e07",
+    "Balance.Pivot": "eab1b0fc561fdb0693350cbe353c5a9b32c429367201bd54945aee259dff1731",
+    "Balance.Receipt": "e16daa8be64537115a083b6bcd60d14c42f7aa3a11dd1d3c3015e24832c49de1",
+    "Balance.Reciprocal": "17cdb8bde3668bf92ef77d3ea3c9d3f2c19e0e1da7daea4e7be6bf93806ce85c",
+    "Balance.Root": "8405f879b0dd3dbacd41e145834611c7dc514a2cc50a5cc41778d051544154b6",
+    "Balance.Round": "8891d77d74ba337f901b1a3d2f39b184d755725f18df826cc6abcd535c267b4e",
+    "Balance.Selection": "c380ead992debb2d7c854907887ad015e06a6ac00adea89a5212d11a06d2d2ce",
+    "Balance.Space": "34f252262a4e1a64fc6553ed08b615a7bc28060c633aba5751703308e47860ce",
+    "Balance.Transfer": "3b4b0d52db3e7050868844c7b8bd51d5b51a28f41100e9e3c0a8a368c9e56d33",
+    "Balance.Two": "ca22d1f9247067f30463d7113bc00a85acb60790cb792fcf954ebb46db9b4bd5",
+    "Selection.Basis": "6f6d5018b8ec59076047fcb1129552191f94e600cdd6076998dd40bdbbc8874f",
+    "Selection.Bernstein": "a8ff1e6899f3ba61bba84065d200bd3271495e1d887ef731d98d46006608b9d3",
+    "Selection.Big": "da27344b2212c3ae11712ef686d94b601b2e1ad7bc6acc2cd26362e03b649c2e",
+    "Selection.Center": "a03c8a8547d2ccb367423cf7fa4af4811cdae01118b1502f620fbd920c9b735c",
+    "Selection.Charges": "fb51d3497cf11fa72cbc8e03e5e203b376a57e0e524dab5016872576034bba08",
+    "Selection.Columns": "9a36f58ce5a3cfc0b7eb70017cb768707ef1718b12204df1c23182c50f0ff824",
+    "Selection.Contraction": "65361dc9e555c356f8a0d6ae59a918573b045931646661c2b4cf800ed41e0575",
+    "Selection.Corollaries": "78af67f45708f4f70beca73809df855742509bb03c1e7c3be1fe847126f727f4",
+    "Selection.Cut": "5e72d76d4dc8eb52ee8262ceec62f582eb3b3f0735edec0577b068e394a02609",
+    "Selection.Direct": "a85407b26408f578e68ef1589a6bf1eae6d89aaa9e27cc8817fafe42cf8a9abb",
+    "Selection.Feasible": "032ef5872580c1ba2bc1847df139a32d191995b800d2069fdd6ab9e533e5332c",
+    "Selection.FinalGap": "b19e2dd4d5cd9d0da05ba9f26feb7d6ab829b48b48e23e4456991651374ffd05",
+    "Selection.Input": "0b5eaa65c34e19a619fd552d6b94becec92a7f6c46cf45ebb570b80df595d83d",
+    "Selection.Kernel": "2af4931c67150f36d8842ba5bbc64690929c8aed9377dfa23659de4f7ad2d707",
+    "Selection.Laws": "2a94ccc883c1c0fa7ff85c579d8aef010beeb198f2896da4862b486ec36c21d1",
+    "Selection.Main": "0da70749c82601fe465cdab69f10f735681bb3a2f5e41f9f5ec8d62f02e676dd",
+    "Selection.Majority": "7f92be02f6895d3f6a56168d7b2c588bad8243740d679c5bae2bfc116d2ce0bd",
+    "Selection.Middle": "584c907835d959979afbdc92678063405f221234606b39dbd2fb8b374e46f8d7",
+    "Selection.Minor": "7f88c341071d16825eb8f90bdfe4f983415939168228cb6be3b56c02f741f2fb",
+    "Selection.MinorGap": "8e306d61992b8c97fd5dad374d4edf1d933e60ef85fa6ff14edc30ee320016a9",
+    "Selection.Sharpness": "57fcf7f772fcaaf15ceb2ed156565bf08052ec2615a34febb7678db7e62c71e6",
+    "Selection.Small": "a0c814cd22f70eeec5bbac14c5a725a09825bf8232ef731676f726cc9be5225f",
+    "Selection.SplitEdge0": "8fe82ad6be7efabf7af470d0fcc83daf08cddc09acbd8741db2c89228f0e46ab",
+    "Selection.SplitEdge1": "bfdcb16a9d1f2976ff64649718d1232e0bc59fc1aa6a76174442b4f3094c5ca1",
+    "Selection.SplitEdge2": "3d423f1c16d167f61b8a130181f358842b8e1589e046f94b18e894be0077d9d3",
+    "Selection.SplitFormula": "4a19a532ba9eee7c33dd2a9a621a75fbee1dc91ecc385d2d4e099e3c4efc3681",
+    "Selection.SplitGap": "9812c2298e943f49c794c53cdd1fd5bb90504e12c08c5c0a6cc582b5274814bd",
+    "Selection.SplitLayer0": "e0bd20701f9f8262842fd80b7b6040e7156616c881d4bade3fbca1a2a64f0811",
+    "Selection.SplitLayer1": "c4f1d64802f9e7230124993a3a4990393fe16686d84222a7c9f0b6d4c947cbb0",
+    "Selection.SplitLayer2": "ceeafb215b97f48531b57e4755463d66df3003a35953460df8f05f164831ffd7",
+    "Selection.ThirdGap": "ae787a8d3f8d3148e93bddd410057e2055a64a4763505bd30f1773888eaf60e1",
+    "Selection.Transfer": "5a9c955149841bc56b4181eaaebae4964591016ea1579946ddbd1de549a6fce3",
+    "Selection.UnitData": "cf5470349f24ae067ff14f394f3d78aa0542469ee6313ef66e86de64ba6548ea",
+    "Selection.Variance": "e531185ac904244431c08ccac90d98aa528dd51064b6d9a3237f3f9db6c280e7"
+  },
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+}

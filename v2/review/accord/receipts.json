@@ -1,0 +1,790 @@
+{
+  "Accord.Batches": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Sound": "8d7862864627aae729b8a75929889fe7239391f1ff45861b3348e59e8cb3a0e8"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "ac31f457e0105e8f6f4cdfa57773205ce257102837863730b939c2753fadea55",
+    "module": "Accord.Batches",
+    "object": "da7eede06b7ed81c428b8458373895efbaefa210859bf328272d502fd4d5231f",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.audit_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 2.47392,
+    "source": "297253aa6aebde2795ed8850ac74568262ffc9c5f523e0a1451879d8cc8f6e0f",
+    "threads": 1,
+    "utc": "2026-12-12T12:09:02.544109+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Data": {
+    "axioms": [],
+    "dependencies": {
+      "Accord.Load": "2dd49f223a59841102e72f8e5b333f3901b132f2351859bdbcd52edbc8aeb308"
+    },
+    "exit": 0,
+    "inputs": {
+      "data/accord/board.bin": "a843c7c826377c1bb19f71afa38e0f638f114107af0269788c9363db50d50895"
+    },
+    "key": "a17fdb3cf2bb381aebbb8c67e79c490be2a2d51fe2bd31215604bb313cc1fb7f",
+    "module": "Accord.Data",
+    "object": "edd631ce4d5475c6727c9424d5d3a0470f96bc7db1f3dc73bb29c60f69a29b90",
+    "ok": true,
+    "output": "",
+    "seconds": 2.53051,
+    "source": "27603808e3639422c087f41b77fecedf4de22c27cacdd96d3454791268607c7c",
+    "threads": 1,
+    "utc": "2026-12-12T11:57:26.986982+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Load": {
+    "axioms": [],
+    "dependencies": {
+      "Accord.Table": "7cf303abb92a8ece1473171c077658d54d91acb61932061f47b253c2e40b5f48"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "2dd49f223a59841102e72f8e5b333f3901b132f2351859bdbcd52edbc8aeb308",
+    "module": "Accord.Load",
+    "object": "d00abb969a2b393041180718ce4a44f64f2892802b8b9617a3bf8fe71319683a",
+    "ok": true,
+    "output": "",
+    "seconds": 2.24584,
+    "source": "e907f2d2edc54f6b91a05b6970bf51568b23085b4ee630cf5c9ca5ca433e6947",
+    "threads": 1,
+    "utc": "2026-12-12T11:57:24.442708+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Main": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Ready": "416dd27725215ce39d52f88f32fc7006a1b47975dec3966541911f447425bcd7",
+      "Accord.RowsA": "adfcba7360db431fa3cfbfcbf65e0f7629b43690f1139fc18f3a15a86f0b5424",
+      "Accord.RowsB": "a6bb134868e5293431db2e5ab430f9d26bff721cf9e1b4b16c832bdf027981b9",
+      "Accord.RowsC": "73a281e32dc20b33f661a85f4c51b6501ab022cf3ae201f6db57ade235454d2d",
+      "Accord.RowsD": "e6468cd45bf0e6a8190ccffeee0411ad3cf1147a6616275c1387a00d3bdca02b",
+      "Accord.RowsE": "6ef2a1812d068f7b5d1f49c615b06dc8b152e8f346afb272a446d5e60a8c89a2",
+      "Accord.RowsF": "2848c08c8e35929f9f3f768279be4961c89bdf8585d4a9028e1f4f553ff91577",
+      "Bound23.SumAll": "9e3888587a41d53b634db1a760ee39ec3be5b16d2a97144085280b7dac2a6d72"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "02c78d0494612a37851a37003c2e95d004f99159cad53162d3611c2a00e3ed77",
+    "module": "Accord.Main",
+    "object": "d5be6396cb93b407aa3741324b6cee670a16ee56d520475f0dc6159db04b8853",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.support_inventory' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Bound23.Lanes.support_counts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Bound23.Lanes.support_charge' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 6.84767,
+    "source": "dfad5fce92642d2eeb0c7db8f5dbe03a6e7a84e918eab02bb6ca4a037bde5f67",
+    "threads": 1,
+    "utc": "2026-12-12T12:10:57.063752+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Physical": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Texture": "438560ae78f0a3492168a5e08aeb5c77185f027e078470a3a7d7057086faa779"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "62437d48b6adc94bcfb90b66542febb6b6d580608cdbf69170cd141294e598a3",
+    "module": "Accord.Physical",
+    "object": "fd07debc24b8e25475afc800f99273d83586dc9aacb3ad1a6a0c763fc1d88726",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.twoEdge_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Bound23.Lanes.Accord.conditional_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Bound23.Lanes.Accord.law_of_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 3.05363,
+    "source": "ec446decd3698a76a65e79a7dbee977caa697d3ef6a6d7df27e546a31d75c10b",
+    "threads": 1,
+    "utc": "2026-12-12T11:55:44.307209+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Plane": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Table": "7cf303abb92a8ece1473171c077658d54d91acb61932061f47b253c2e40b5f48",
+      "Bound23.CheckPanel": "f2f27e62d7ea328c2e6e97e79a5b872149c482ce12afe0d70cca0c50196b5c20"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "00c78d25e4319106c1e2837e8fb043dae356eaa5a14a4e594f4700b30fed7315",
+    "module": "Accord.Plane",
+    "object": "9485c7449c4a9c89005c2f01046de6eb402531229dc5880e6b18cc4a32d16746",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.align_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 3.18174,
+    "source": "de4aaf0ce6abca0a3c8bfdc2d772a079f7327d1c8d589e43d4cd4c4db4ea65f0",
+    "threads": 1,
+    "utc": "2026-12-12T12:05:24.201894+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Ready": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Runs000": "35e9ce894a91737eea6576726bc78026c6b8f5499b6a793a99a90d33e03572e0",
+      "Accord.Runs024": "1b50aaef7c54213c76dd1d4ca452c8d67814bd36c78f2796e7a54a98308d0a66",
+      "Accord.Runs048": "4dbb3251ee2b8523a7dd948221a1506dc94d6507ed5ec647d8797bb9c10fbd0b",
+      "Accord.Runs072": "41fc15a570006d609e130c5802bea55e2bfee7f95373ae9ef0f5decc70aefc49",
+      "Accord.Runs096": "5b2907aa61d4d690552773e68466ffb1e9a40caa0cf98927eb88c9ecb8b1e501",
+      "Accord.Runs120": "61b648c7f468dc48b9a8219010766c01c3bac973540ca78141a3d1fc609d1eed",
+      "Accord.Runs144": "9a13817699556b5482eec205ec59f8fb84a2f5f9e64f62eccc81a118004a6572",
+      "Accord.Runs168": "983b9abb15729b4fd044e6c38d5b520fa8887c09ed9c748a5391a402fb9f4b66",
+      "Accord.Runs192": "d6741ec00c8a7e2430263ac45dc4e70d02775041eadd2be1952c82b26e30618e",
+      "Accord.Runs216": "6bbdf7421b9405e42873997b18234f22315cb71ae4ca96581b7ffbfe285e96d7",
+      "Accord.Runs240": "32e6f43bbb0bcc8b296a0789450ac3b7996dc2c331ba5493404efa5349513d46",
+      "Accord.Runs264": "41156db3e08d2b3a99892ea1466e5a40f0b6ad511da07f3668f6f3dd1220d8db",
+      "Accord.Runs288": "d46eef83b95a08983afb3af7452c2aaca3864fe59bb3ed0eb1daaf89801ba156",
+      "Accord.Runs312": "755e5e0e72740af81cb31a389a876e451fdf6a5cbc0182eeef4cf7711c0af1f6",
+      "Accord.Runs336": "95a1115bddad8008cf3fd92f341847444b1b609be87544a27a8c6bc291eab3b7",
+      "Accord.Runs360": "a18bfd1f836cc7cf709bd4e4fd9f472d634e94282a9980b2aa82463fb4bccf48",
+      "Accord.Runs384": "20be0b93b6f6aeaa2e80bd4bb5b108f816f9153dccc8276b0cab6b24a9bf4187",
+      "Accord.Runs408": "b29b8cdc3965092cad166e234e39c30749c14d010a8740e17c002a9f41c82d69"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "416dd27725215ce39d52f88f32fc7006a1b47975dec3966541911f447425bcd7",
+    "module": "Accord.Ready",
+    "object": "c4c329fbc41fb28540c328b091db2650ba0d61ec0be14804ac4007b6c0d45308",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.archive_valid' depends on axioms: [propext, Quot.sound]\n",
+    "seconds": 2.43496,
+    "source": "995a9d9ba7a692d6f6c697d3709bf1c46c88a7850d394c474e280bf171dc5dff",
+    "threads": 1,
+    "utc": "2026-12-12T12:05:07.640027+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.RowsA": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Batches": "ac31f457e0105e8f6f4cdfa57773205ce257102837863730b939c2753fadea55",
+      "Accord.Data": "a17fdb3cf2bb381aebbb8c67e79c490be2a2d51fe2bd31215604bb313cc1fb7f",
+      "Bound23.LedgerA": "fbb49c669f9fa4d1c06481e20e361ae66d65f21ecc66ba7d3218e27c7998b4f0"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "adfcba7360db431fa3cfbfcbf65e0f7629b43690f1139fc18f3a15a86f0b5424",
+    "module": "Accord.RowsA",
+    "object": "5f64cd842e134e028d835ee5656c7b21e30a0f4a43e38857b240f23b129af66f",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.RowsA.counted' does not depend on any axioms\n'L128.Bound23.Lanes.Accord.RowsA.checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 8.09985,
+    "source": "ad2ca72d4e2d53f8a511ba7a773e4b530c945b56dd036a1c8863d7e904b5ded3",
+    "threads": 1,
+    "utc": "2026-12-12T12:09:51.283226+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.RowsB": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Batches": "ac31f457e0105e8f6f4cdfa57773205ce257102837863730b939c2753fadea55",
+      "Accord.Data": "a17fdb3cf2bb381aebbb8c67e79c490be2a2d51fe2bd31215604bb313cc1fb7f",
+      "Bound23.LedgerB": "4c5eab7b9ead1f98a897157ec71fca2790ff4e22b5c0cd7ac795ffa3609e2704"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "a6bb134868e5293431db2e5ab430f9d26bff721cf9e1b4b16c832bdf027981b9",
+    "module": "Accord.RowsB",
+    "object": "832d26a101b9309ecbb578ae3bd9c9e4c3de413ede3963d0db5ee7356a03c76b",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.RowsB.counted' does not depend on any axioms\n'L128.Bound23.Lanes.Accord.RowsB.checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 7.91075,
+    "source": "ca9cfc639e1d2b8882e55cbc343cf8ce3148bf9d54fd5e807191a510c0c43009",
+    "threads": 1,
+    "utc": "2026-12-12T12:10:32.602229+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.RowsC": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Batches": "ac31f457e0105e8f6f4cdfa57773205ce257102837863730b939c2753fadea55",
+      "Accord.Data": "a17fdb3cf2bb381aebbb8c67e79c490be2a2d51fe2bd31215604bb313cc1fb7f",
+      "Bound23.LedgerC": "1283f63844c2f6168b2edbffea42d3af3f0bb5750fa8ec4e6675aedcc46588e5"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "73a281e32dc20b33f661a85f4c51b6501ab022cf3ae201f6db57ade235454d2d",
+    "module": "Accord.RowsC",
+    "object": "1e31c1c14a55a95ac2c04955d407564a8568a94b2ae0de7d67f605df06f84d46",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.RowsC.counted' does not depend on any axioms\n'L128.Bound23.Lanes.Accord.RowsC.checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 3.61157,
+    "source": "000976cf93472b5d5a8c7af9de1e8c39d6e8301b219e64032dd7f9452a6a220a",
+    "threads": 1,
+    "utc": "2026-12-12T12:10:36.221796+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.RowsD": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Batches": "ac31f457e0105e8f6f4cdfa57773205ce257102837863730b939c2753fadea55",
+      "Accord.Data": "a17fdb3cf2bb381aebbb8c67e79c490be2a2d51fe2bd31215604bb313cc1fb7f",
+      "Bound23.LedgerD": "8eb0887d037b5a1b2bcf7124f7793a3f803e3dba0b0e4d1aa349958ac2d1f6b8"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "e6468cd45bf0e6a8190ccffeee0411ad3cf1147a6616275c1387a00d3bdca02b",
+    "module": "Accord.RowsD",
+    "object": "662d1ab07f3ebfe561402dc3620f5dd4c769d41e32ee811222d8a8150e6bacb5",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.RowsD.counted' does not depend on any axioms\n'L128.Bound23.Lanes.Accord.RowsD.checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 4.97185,
+    "source": "ad3a0ccc267bc42667864628d83da903c7d5104aa771c26ae624409197417091",
+    "threads": 1,
+    "utc": "2026-12-12T12:10:41.204291+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.RowsE": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Batches": "ac31f457e0105e8f6f4cdfa57773205ce257102837863730b939c2753fadea55",
+      "Accord.Data": "a17fdb3cf2bb381aebbb8c67e79c490be2a2d51fe2bd31215604bb313cc1fb7f",
+      "Bound23.LedgerE": "5c015f4487e9db84ac7015aea8dc17c719e4a10100e1f5ee170df8ce1bf0bbc1"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "6ef2a1812d068f7b5d1f49c615b06dc8b152e8f346afb272a446d5e60a8c89a2",
+    "module": "Accord.RowsE",
+    "object": "f03bddc348c3aa5a41d43071f7f4d949b2674b7909c740a11dac11efe5090553",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.RowsE.counted' does not depend on any axioms\n'L128.Bound23.Lanes.Accord.RowsE.checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 4.51545,
+    "source": "b460886c6ac9dd84a8b0ddd417c6f2014b22a977132ce282f60cac9e0b3193cd",
+    "threads": 1,
+    "utc": "2026-12-12T12:10:45.729426+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.RowsF": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Batches": "ac31f457e0105e8f6f4cdfa57773205ce257102837863730b939c2753fadea55",
+      "Accord.Data": "a17fdb3cf2bb381aebbb8c67e79c490be2a2d51fe2bd31215604bb313cc1fb7f",
+      "Bound23.LedgerF": "6ba60537156a065a0ebe48b963f0db752e0f5297711b5b6d7842a43a1fec0bc4"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "2848c08c8e35929f9f3f768279be4961c89bdf8585d4a9028e1f4f553ff91577",
+    "module": "Accord.RowsF",
+    "object": "d35b152638773acf26b34098cb9aaf9b4bd6287191afecc7a4d896ace81a4bfb",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.RowsF.counted' does not depend on any axioms\n'L128.Bound23.Lanes.Accord.RowsF.checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 4.46549,
+    "source": "e6398d3c0c0fc94f5cf4683d0922113a87c62b5447874b9b2340ac18175f8930",
+    "threads": 1,
+    "utc": "2026-12-12T12:10:50.207438+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Rules": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Translate": "27dda468cc151584559b8fc60f63e73461b169373bf17fc648f0c2fc11dc7e29"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "f7f823f9eff5da27bd5fbd7df04602022f04bbf9c01ccf80ef67aa31767cbafd",
+    "module": "Accord.Rules",
+    "object": "d5d7986a05f6542c3cc930d48c56770a500daa1b4848a50fbba77fccb1ac269b",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.objective_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Bound23.Lanes.Accord.link_bill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Bound23.Lanes.Accord.quadratic_eval' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 3.85296,
+    "source": "554f3f7f163cdfc74f1b51479da76730f37387f6cf2abf4f2a68e785fb8e5a99",
+    "threads": 1,
+    "utc": "2026-12-12T12:05:52.966441+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Runs000": {
+    "axioms": [
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Data": "a17fdb3cf2bb381aebbb8c67e79c490be2a2d51fe2bd31215604bb313cc1fb7f"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "35e9ce894a91737eea6576726bc78026c6b8f5499b6a793a99a90d33e03572e0",
+    "module": "Accord.Runs000",
+    "object": "aacce6f518424c727de643deacd40835525822f7380cc1284c6ccd441d9c5c9d",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.batch0' depends on axioms: [propext]\n",
+    "seconds": 15.85202,
+    "source": "5994e03b5a7e003173d2fa78a7c29a2559db3617b38640bf03d53285a10f8699",
+    "threads": 1,
+    "utc": "2026-12-12T11:58:36.889813+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Runs024": {
+    "axioms": [
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Data": "a17fdb3cf2bb381aebbb8c67e79c490be2a2d51fe2bd31215604bb313cc1fb7f"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "1b50aaef7c54213c76dd1d4ca452c8d67814bd36c78f2796e7a54a98308d0a66",
+    "module": "Accord.Runs024",
+    "object": "fcc5cd32107e75913535220566ed24db6f7e04a6b47cdf9850bf2a28f1b8f92b",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.batch24' depends on axioms: [propext]\n",
+    "seconds": 15.93403,
+    "source": "d19716ff77a2556a3240d5034c8ad056703295a43c198de5bacfe4c3a713b70c",
+    "threads": 1,
+    "utc": "2026-12-12T11:58:55.487860+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Runs048": {
+    "axioms": [
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Data": "a17fdb3cf2bb381aebbb8c67e79c490be2a2d51fe2bd31215604bb313cc1fb7f"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "4dbb3251ee2b8523a7dd948221a1506dc94d6507ed5ec647d8797bb9c10fbd0b",
+    "module": "Accord.Runs048",
+    "object": "7d41416c66d84a9a1d4678d3cd94c9353f4033322e1a57bb84955dc2bcd8b093",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.batch48' depends on axioms: [propext]\n",
+    "seconds": 15.58929,
+    "source": "4e641c8988843b21f603cf128272c10b477a0e47815aa1ffdb44739468db4d29",
+    "threads": 1,
+    "utc": "2026-12-12T11:59:11.085828+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Runs072": {
+    "axioms": [
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Data": "a17fdb3cf2bb381aebbb8c67e79c490be2a2d51fe2bd31215604bb313cc1fb7f"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "41fc15a570006d609e130c5802bea55e2bfee7f95373ae9ef0f5decc70aefc49",
+    "module": "Accord.Runs072",
+    "object": "89406f8f0a1bb238373c3d3edbe75b0675754496d53ed0de3adcfe626feefbd1",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.batch72' depends on axioms: [propext]\n",
+    "seconds": 15.91758,
+    "source": "7f7443ee173db3f9839d6bcea785b43396ba7c93cad439cf125ec56777116818",
+    "threads": 1,
+    "utc": "2026-12-12T11:59:29.924548+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Runs096": {
+    "axioms": [
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Data": "a17fdb3cf2bb381aebbb8c67e79c490be2a2d51fe2bd31215604bb313cc1fb7f"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "5b2907aa61d4d690552773e68466ffb1e9a40caa0cf98927eb88c9ecb8b1e501",
+    "module": "Accord.Runs096",
+    "object": "0436ce8e7c0c9735c8c6e5e52a2563ff1e72f99b5f42574e07dc58ce21625eb1",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.batch96' depends on axioms: [propext]\n",
+    "seconds": 16.20375,
+    "source": "4752884f12267ada0415085a64ba799015d53c6275bf455a4956976cac91e3e8",
+    "threads": 1,
+    "utc": "2026-12-12T11:59:46.139449+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Runs120": {
+    "axioms": [
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Data": "a17fdb3cf2bb381aebbb8c67e79c490be2a2d51fe2bd31215604bb313cc1fb7f"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "61b648c7f468dc48b9a8219010766c01c3bac973540ca78141a3d1fc609d1eed",
+    "module": "Accord.Runs120",
+    "object": "56aaba9e6faf128498d127c942f0d8cf093c1d26066ef1c65e631663b0b18232",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.batch120' depends on axioms: [propext]\n",
+    "seconds": 16.2074,
+    "source": "82799bae213af06f208b3e09e8ec21a10d2d9dff897e94a2e236dabc61521b56",
+    "threads": 1,
+    "utc": "2026-12-12T12:00:05.171826+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Runs144": {
+    "axioms": [
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Data": "a17fdb3cf2bb381aebbb8c67e79c490be2a2d51fe2bd31215604bb313cc1fb7f"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "9a13817699556b5482eec205ec59f8fb84a2f5f9e64f62eccc81a118004a6572",
+    "module": "Accord.Runs144",
+    "object": "3bfea6c0a2b4e76dece109b88229e88d50821ac94a305af402f5cd0cc12e8724",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.batch144' depends on axioms: [propext]\n",
+    "seconds": 16.47234,
+    "source": "65844bb7f310a65f207e1d0c642a87b338e9c2cdb847336f2edb10a519e33852",
+    "threads": 1,
+    "utc": "2026-12-12T12:00:21.653185+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Runs168": {
+    "axioms": [
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Data": "a17fdb3cf2bb381aebbb8c67e79c490be2a2d51fe2bd31215604bb313cc1fb7f"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "983b9abb15729b4fd044e6c38d5b520fa8887c09ed9c748a5391a402fb9f4b66",
+    "module": "Accord.Runs168",
+    "object": "a077e8d0e7ed5514038bf022660108904430f7bc582e0f22c955edee264ec9cb",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.batch168' depends on axioms: [propext]\n",
+    "seconds": 16.76872,
+    "source": "fe10f6cee2cd96c86cbb28ca0fabd6ed8040feef85da0e0045ebadf009d7fc44",
+    "threads": 1,
+    "utc": "2026-12-12T12:00:41.282644+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Runs192": {
+    "axioms": [
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Data": "a17fdb3cf2bb381aebbb8c67e79c490be2a2d51fe2bd31215604bb313cc1fb7f"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "d6741ec00c8a7e2430263ac45dc4e70d02775041eadd2be1952c82b26e30618e",
+    "module": "Accord.Runs192",
+    "object": "7f1401ed89e96ac25387d8b7b25fba2825f606d35c272675ac2ae23496352d59",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.batch192' depends on axioms: [propext]\n",
+    "seconds": 16.91401,
+    "source": "e29184254c4949fe7f64c8120588117eaae0a986b075fdf0990c23f327a9ae19",
+    "threads": 1,
+    "utc": "2026-12-12T12:00:58.207723+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Runs216": {
+    "axioms": [
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Data": "a17fdb3cf2bb381aebbb8c67e79c490be2a2d51fe2bd31215604bb313cc1fb7f"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "6bbdf7421b9405e42873997b18234f22315cb71ae4ca96581b7ffbfe285e96d7",
+    "module": "Accord.Runs216",
+    "object": "63adc6586bfabe07f55f8ddc3d4b36670d2fe7c3e670037b6f6bcaf906346e72",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.batch216' depends on axioms: [propext]\n",
+    "seconds": 17.12036,
+    "source": "c3a94769bd33fbdb785d4dea8d6c10ec8a546a92a74f1d8138fa4f37a5a1e02b",
+    "threads": 1,
+    "utc": "2026-12-12T12:01:18.187801+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Runs240": {
+    "axioms": [
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Data": "a17fdb3cf2bb381aebbb8c67e79c490be2a2d51fe2bd31215604bb313cc1fb7f"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "32e6f43bbb0bcc8b296a0789450ac3b7996dc2c331ba5493404efa5349513d46",
+    "module": "Accord.Runs240",
+    "object": "56bd244db5eea6e49ef11dbffc92e8b73a4e491e628dd94de31b16fa51d0c105",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.batch240' depends on axioms: [propext]\n",
+    "seconds": 17.76149,
+    "source": "193f1a6cb616d585a7be5ec7e59661fffa330a85f659f069dcb416fa48ab3de0",
+    "threads": 1,
+    "utc": "2026-12-12T12:01:35.957024+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Runs264": {
+    "axioms": [
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Data": "a17fdb3cf2bb381aebbb8c67e79c490be2a2d51fe2bd31215604bb313cc1fb7f"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "41156db3e08d2b3a99892ea1466e5a40f0b6ad511da07f3668f6f3dd1220d8db",
+    "module": "Accord.Runs264",
+    "object": "ed45b742380427aaa0a2715e10f3a4176cfd4e58737d1cbc62adf5ecc69d5dc1",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.batch264' depends on axioms: [propext]\n",
+    "seconds": 18.65772,
+    "source": "9105834c198c410d1a67950819cfbfbf623ec051e1eac491d71db59bc392c73a",
+    "threads": 1,
+    "utc": "2026-12-12T12:01:57.482325+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Runs288": {
+    "axioms": [
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Data": "a17fdb3cf2bb381aebbb8c67e79c490be2a2d51fe2bd31215604bb313cc1fb7f"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "d46eef83b95a08983afb3af7452c2aaca3864fe59bb3ed0eb1daaf89801ba156",
+    "module": "Accord.Runs288",
+    "object": "5b26294ed6044ae3bd87634e4b6fc44fe1ddde8c9f6f7e943c105a944c4bab6d",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.batch288' depends on axioms: [propext]\n",
+    "seconds": 17.61339,
+    "source": "44513137eb928f6cedb5ccc3b5abaabe4e0deb5152061f6bb1ffa6b8c9f5ba18",
+    "threads": 1,
+    "utc": "2026-12-12T12:02:15.104379+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Runs312": {
+    "axioms": [
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Data": "a17fdb3cf2bb381aebbb8c67e79c490be2a2d51fe2bd31215604bb313cc1fb7f"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "755e5e0e72740af81cb31a389a876e451fdf6a5cbc0182eeef4cf7711c0af1f6",
+    "module": "Accord.Runs312",
+    "object": "303c7cce0ba96b39f4e2c74b34f5dd353f51803b1b5b9eff20cde850e62d03a1",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.batch312' depends on axioms: [propext]\n",
+    "seconds": 16.64004,
+    "source": "87c39a187f6f8b971d487a2ca92988c426048075beccc4ad0d42a4599b37f840",
+    "threads": 1,
+    "utc": "2026-12-12T12:02:34.609623+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Runs336": {
+    "axioms": [
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Data": "a17fdb3cf2bb381aebbb8c67e79c490be2a2d51fe2bd31215604bb313cc1fb7f"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "95a1115bddad8008cf3fd92f341847444b1b609be87544a27a8c6bc291eab3b7",
+    "module": "Accord.Runs336",
+    "object": "1c69a1be9a1ee8e0ba4fb2a7395cfe5d5caa3003e0f05aab5e0abbe9d80aa0ae",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.batch336' depends on axioms: [propext]\n",
+    "seconds": 17.35072,
+    "source": "c020142b9ace1da1f41d41aaf2ffb016ce0c98956f779d1894bd327a72c9f17c",
+    "threads": 1,
+    "utc": "2026-12-12T12:02:54.829249+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Runs360": {
+    "axioms": [
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Data": "a17fdb3cf2bb381aebbb8c67e79c490be2a2d51fe2bd31215604bb313cc1fb7f"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "a18bfd1f836cc7cf709bd4e4fd9f472d634e94282a9980b2aa82463fb4bccf48",
+    "module": "Accord.Runs360",
+    "object": "52237578f73f4c14a61752d195794c0482a6cc0d17df32f0b48907d2fddc14e8",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.batch360' depends on axioms: [propext]\n",
+    "seconds": 17.85125,
+    "source": "0914f0fe7367b5b40ab4b25e1cf3eb1d2876c28a6a6f80535ad8ef07b9ec597e",
+    "threads": 1,
+    "utc": "2026-12-12T12:03:12.687190+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Runs384": {
+    "axioms": [
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Data": "a17fdb3cf2bb381aebbb8c67e79c490be2a2d51fe2bd31215604bb313cc1fb7f"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "20be0b93b6f6aeaa2e80bd4bb5b108f816f9153dccc8276b0cab6b24a9bf4187",
+    "module": "Accord.Runs384",
+    "object": "5fb0be42227643e1ab3ce0b4f7f11746242c4565d9096cef4083f1e891ea5408",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.batch384' depends on axioms: [propext]\n",
+    "seconds": 15.55526,
+    "source": "73b56bca1be42435837a48673d576404234d84c9dcf7d616f9f10b2c88c015ef",
+    "threads": 1,
+    "utc": "2026-12-12T11:58:21.022169+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Runs408": {
+    "axioms": [
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Data": "a17fdb3cf2bb381aebbb8c67e79c490be2a2d51fe2bd31215604bb313cc1fb7f"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "b29b8cdc3965092cad166e234e39c30749c14d010a8740e17c002a9f41c82d69",
+    "module": "Accord.Runs408",
+    "object": "12196fa076674ee911db6364a68d87479827a373b036b4ccba15a3fcfe774889",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.batch408' depends on axioms: [propext]\n",
+    "seconds": 3.52873,
+    "source": "0dffe7efa7cda5e01398d794df4998f56d9bdab116615d50d5306f8d164bc57d",
+    "threads": 1,
+    "utc": "2026-12-12T12:03:16.223922+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Sound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Rules": "f7f823f9eff5da27bd5fbd7df04602022f04bbf9c01ccf80ef67aa31767cbafd"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "8d7862864627aae729b8a75929889fe7239391f1ff45861b3348e59e8cb3a0e8",
+    "module": "Accord.Sound",
+    "object": "ed69fa11534660d43da90b75b0c9c486acceb47da6030d287c7b9f628736cfea",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.Claim.sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 2.70478,
+    "source": "f19eca3baea38adff654ef46380783571883f9fd648afa08a873f26f6edc0102",
+    "threads": 1,
+    "utc": "2026-12-12T12:08:26.648598+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Table": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Physical": "62437d48b6adc94bcfb90b66542febb6b6d580608cdbf69170cd141294e598a3",
+      "Bound23.TermReader": "35d42487bb79454596bc43116d9d7c0f7a2a9cfeb2ecc0a0514d796e71d46257"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "7cf303abb92a8ece1473171c077658d54d91acb61932061f47b253c2e40b5f48",
+    "module": "Accord.Table",
+    "object": "8f2292466b667ff551f7b4c545a223fa4228863f74625abf7d32e4dd6f47d7fb",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.Board.factor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Bound23.Lanes.Accord.Board.edges' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Bound23.Lanes.Accord.Board.disjoint_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 2.87623,
+    "source": "9d2b4e94bd96006328665a5f9e0002ae08edf70ea04e2609ea4a96e7f3c92ffe",
+    "threads": 1,
+    "utc": "2026-12-12T11:56:36.889122+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Texture": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Bound23.Lanes": "6f4c505221b1b972b84b47d56149089e506428bf75d8daa084d77424680bd4cf",
+      "Universal.Terminal": "8b32cb08f50cbea5f19b41324f2b3cc32dba0c9843de521ce7bf3ec5b86d25fc"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "438560ae78f0a3492168a5e08aeb5c77185f027e078470a3a7d7057086faa779",
+    "module": "Accord.Texture",
+    "object": "464ce08ce81a41ffaf8e6647ced3bf4dbb9c1c7061e017b63b7e56c3128a85b3",
+    "ok": true,
+    "output": "'L128.Bound23.Lanes.Accord.Aligned.histogram_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Bound23.Lanes.Accord.histogram_digit' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 2.61028,
+    "source": "93f56c3fb3c7c4fb24799b4b0f4a204c16116565d1ec3905b0c8e63852c68e6b",
+    "threads": 1,
+    "utc": "2026-12-12T11:54:29.793104+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  },
+  "Accord.Translate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dependencies": {
+      "Accord.Plane": "00c78d25e4319106c1e2837e8fb043dae356eaa5a14a4e594f4700b30fed7315"
+    },
+    "exit": 0,
+    "inputs": {},
+    "key": "27dda468cc151584559b8fc60f63e73461b169373bf17fc648f0c2fc11dc7e29",
+    "module": "Accord.Translate",
+    "object": "61d11b7e3acb92df6d0235f8d2c1d220963dae3aee6d9f5a23e29f3cc719de20",
+    "ok": true,
+    "output": "Accord/Translate.lean:57:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'L128.Bound23.Lanes.Accord.translate' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "seconds": 3.02857,
+    "source": "eebb2fed2d3fd18ff431c7a759d9e83b988f3ba0257a1739f40e5ed6ceebad07",
+    "threads": 1,
+    "utc": "2026-12-12T12:05:27.236486+00:00",
+    "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+  }
+}

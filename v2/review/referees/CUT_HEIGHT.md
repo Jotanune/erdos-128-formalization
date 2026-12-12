@@ -1,0 +1,32 @@
+# Maximum cuts, neighbourhood moments and sparse halves in triangle-free graphs
+
+Internal mathematical and editorial review, 12 December 2026. Both language versions were reviewed. See `papers.json` for the exact source, bibliography, PDF and archive digests. This is a separate AI-assisted check within the project, without external peer review.
+
+**Verdict.** I found no blocking mathematical error. The implication concerns every maximum cut of a finite triangle-free graph with a choice of heavy side, under the strict counterexample hypothesis. Equality with an applicable threshold already gives a sparse half. The density comparison uses twice the unordered edge weight. No lower bound on the order or minimality of the counterexample is needed.
+
+## Reconstruction and attempted falsification
+
+* Opposite signs of the cut optimality inequalities on its two sides are essential. I recovered them by switching a single positive atom. Zero atoms must first be deleted and the resulting half extended by zero. Under independent sampling, the marked point and its neighbour are distinguished by an edge. A repeated heavy-side draw cannot have the required incidence pattern. This gives six orders, with no division by a sample size or a falling factorial.
+* For completion, I checked the case where the selected neighbourhood has insufficient mass, including the cost of the remainder via Mantel. The residual quadratic about the mean contains a negative coefficient of three quarters. The product refinement allows the fractional choice. With this choice the constant and linear terms have the claimed signs. The endpoint where no extension is needed follows separately from the comparison with the initial independent set.
+* I recomputed the cancellation by integrating the neighbourhood cut estimate **only over the heavy side**. The mixed moment has precisely the opposite sign in the incidence deficit. Adding the two estimates gives the displayed factor of three. In the internal estimate all four cases use the sign of the coefficient before bounding the other degree. In substituting the lower bound on the lighter internal mass, the bound may be negative. The coefficient is nonnegative, so there is no truncation error.
+* I tested both ends of each density piece, including the switch between the two caps, the comparison point 1243/5000 and the right endpoint 36/125. In the variable-cap piece concavity places the minimum at an endpoint. The four degree-four Bernstein charts have respective coefficient minima 87/40000, 3/20000, 1873717/2025000000 and 463/2025000 after subtraction of the required levels. The supplementary inequality involving the surplus uses the explicit split in the paper. The four-cycle estimate uses ordered walks including repeated vertices.
+* The appendix polynomial expansion was checked coefficient by coefficient in the quadratic algebra of the smaller root of `58r²−33r+4`. In particular zero coefficients at the boundary were retained. No numerical square-root approximation is involved.
+
+Run `python -I -S -B check_papers.py` with normal assertion checking. The independent arithmetic record is `arithmetic.json`. This check is separate from Lean. I matched the source and object digests and read the types in `PAPER_LEAN_MAP.json`. The register uses only `propext`, `Classical.choice` and `Quot.sound` for the cited statements. The finite positive-weight restriction on the main height declarations is real. Deleting null sites suffices for the stated extension. I compared the archived axioms and types, without rebuilding that library as part of this review.
+
+## Attribution and presentation
+
+I checked [Razborov, Theorems 3.4 and 3.6](https://arxiv.org/pdf/2104.09406v2), [Balogh, Clemen and Lidický](https://arxiv.org/pdf/2103.14179v1), and the [earlier account, section 4](https://github.com/Jotanune/erdos-128-formalization/blob/c8c8bae64600a4570eacdd2c6cd82734b8b7e3d6/main_paper/en/main_en.tex). The lower cut-height comparison of 273/5875 has the same normalization. The stronger numerical exclusion in the older account is distinguished from the direct proof. The external bipartisation result is cited for context. The new thresholds are not advertised as a solution of the general conjecture.
+
+I compared the English and Spanish statements, all forty displayed blocks after translation of table headings, equation numbers, references, archive members and the recorded clean rebuild. Both eight-page PDFs were inspected in rendered form. The sole author is Javier Núñez Gallego-Albertos. The personal verification statement remains commented out.
+
+---
+
+## Dictamen en español
+
+**Favorable dentro del alcance indicado.** Revisión interna del 12 de diciembre de 2026, asistida por IA e independiente de la redacción. No constituye una evaluación externa. Revisé las dos versiones, sus ocho páginas, las cuarenta expresiones destacadas y las tablas, las referencias cruzadas y los ficheros de envío. Las huellas de las versiones examinadas figuran en `papers.json`.
+
+Rehice el recuento en seis órdenes, incluidos los muestreos con repetición, y la variación de un átomo en cada orilla. La estimación que anula el momento mixto exige integrar sólo sobre la orilla mayor. En la sustitución siguiente el coeficiente es no negativo incluso cuando la cota inferior de la energía interior de la orilla menor es negativa. Revisé por separado la completación con vecindad insuficiente, los cuatro casos de la cota interior y las transiciones entre los distintos topes del grado. Las cuatro tablas de Bernstein tienen margen positivo. La expansión del apéndice conserva los ceros de frontera y emplea la ecuación cuadrática exacta. La estimación por ciclos cuenta recorridos ordenados y admite coincidencias.
+
+El resultado requiere un corte máximo con la orientación indicada. La violación de una sola de las desigualdades estrictas aplicables ya garantiza una mitad de coste a lo sumo 1/50. La densidad es el doble del peso no ordenado. La prueba prescinde de una hipótesis de soporte mínimo y del teorema externo de bipartización. La versión anterior y los resultados de Razborov están correctamente diferenciados. Las declaraciones principales de Lean usan masas positivas. Los puntos nulos se eliminan y se restituyen con ocupación cero. Contrasté tipos y huellas con el registro formal, sin repetir la compilación de la biblioteca. Los cálculos independientes de `check_papers.py` y `arithmetic.json` son adicionales a la comprobación formal.
+

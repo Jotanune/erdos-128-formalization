@@ -1,0 +1,79 @@
+{
+  "board_cells": 32800,
+  "board_sha256": "a843c7c826377c1bb19f71afa38e0f638f114107af0269788c9363db50d50895",
+  "cells": 1387850,
+  "hosts": 410,
+  "order_six_labelled": 5789,
+  "order_six_types": 38,
+  "programs": [
+    {
+      "cells": 378840,
+      "counts": {
+        "guard": 231,
+        "link": 76,
+        "objective": 1
+      },
+      "fee_source": "f359014402141b5052eddd17aa56b1eedf843a3727f2f2b4f07ef34691e4e57f",
+      "program": "A",
+      "rows": 308,
+      "terms": "1a26611d9b42d1d2fbf137da2273cd7e772ad060daf3e890f7e9e423e5f07f99"
+    },
+    {
+      "cells": 377610,
+      "counts": {
+        "guard": 231,
+        "link": 76
+      },
+      "fee_source": "c7e5ea9fdf914f1944b739c807315af6a1ac798d43be074545b1ed6f3832995a",
+      "program": "B",
+      "rows": 307,
+      "terms": "26d180e41e1ad239c09cdc1c0a7f6c4f52c524d0772bcba9a7779bcac3533c9d"
+    },
+    {
+      "cells": 157440,
+      "counts": {
+        "guard": 154,
+        "link": 38
+      },
+      "fee_source": "91164b1594fa18bbcbf3518f3e107c90e89c848b8233d6dfe639668e15f75ea7",
+      "program": "C",
+      "rows": 192,
+      "terms": "c20449260b22c83045ac1358f90bbc7532304334523040172da8fbe762a931f5"
+    },
+    {
+      "cells": 158260,
+      "counts": {
+        "guard": 154,
+        "link": 38,
+        "objective": 1
+      },
+      "fee_source": "56826ebc5595074b87e173974d31ce3d3f9209a884eb2ac87a28e4ef60719eab",
+      "program": "D",
+      "rows": 193,
+      "terms": "6e4f90ec733e9632d15cb2bef5ecc30e7dc3b754f55e470b46b3f54e23654f9e"
+    },
+    {
+      "cells": 158260,
+      "counts": {
+        "guard": 154,
+        "link": 38,
+        "objective": 1
+      },
+      "fee_source": "552fd87d52a1f6fd33be06e5e986be845b5d812db80f53b9bb3055b094f1e009",
+      "program": "E",
+      "rows": 193,
+      "terms": "f938601c49ddffe3f566bf7f25a0be219c4e386f877e78f4823fe8799032a63c"
+    },
+    {
+      "cells": 157440,
+      "counts": {
+        "guard": 154,
+        "link": 38
+      },
+      "fee_source": "5ebbe82368fa2e3635742de958a7215ccba40b00c1102f554c61eb55cff5fa76",
+      "program": "F",
+      "rows": 192,
+      "terms": "e069c51029f68cb12122c0602f0dde0a8fdf73b17f2ab2a9e4322d10c64be2fe"
+    }
+  ]
+}

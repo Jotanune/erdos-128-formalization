@@ -1,0 +1,18 @@
+import Projection.Quoted.tickete2
+
+namespace L128.Bound23.Price.Projection
+open Erdos128 Host Host.Plain Flags
+open scoped Classical
+noncomputable section
+set_option warningAsError true
+set_option maxHeartbeats 0
+set_option maxRecDepth 262144
+universe u
+variable {V : Type u} {G : SimpleGraph V} {w : V → ℝ}
+
+set_option Elab.async false
+theorem rate_tickete2_000000 : chartC.Rates (Hinge.collect tickete 2) cells_tickete2 0 57707 :=
+  Schedule.sparsed (Sale.quiet ledger_tickete 2) (by native_decide)
+end
+end L128.Bound23.Price.Projection
+#print axioms L128.Bound23.Price.Projection.rate_tickete2_000000

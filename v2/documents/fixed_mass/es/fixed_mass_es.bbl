@@ -1,0 +1,25 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+% \MRhref is called by the amsart/book/proc definition of \MR.
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{1}
+
+\bibitem{BCLdata}
+J{\'o}zsef Balogh, Felix~Christian Clemen, and Bernard Lidick{\'y}, \emph{Datos suplementarios de 10 problems for partitions of triangle-free graphs}, 2022, Soluci\'on num\'erica del lema 5.2, \href{https://lidicky.name/pub/10problems/anc_all.tar.gz}{archivo auxiliar de lidicky.name}.
+
+\bibitem{BCL}
+\bysame, \emph{10 problems for partitions of triangle-free graphs}, European Journal of Combinatorics \textbf{121} (2024), 103841, \url{https://doi.org/10.1016/j.ejc.2023.103841}, \href{https://arxiv.org/abs/2203.15764v1}{arXiv:2203.15764v1}.
+
+\bibitem{ks}
+Peter Keevash and Benny Sudakov, \emph{Sparse halves in triangle-free graphs}, Journal of Combinatorial Theory, Series B \textbf{96} (2006), no.~4, 614--620, \url{https://doi.org/10.1016/j.jctb.2005.11.003}.
+
+\bibitem{cutprofiles}
+{qper74}, \emph{Filling a cut by independent sets and bounding the variance of the other shore}, Notas de demostraci\'on, 1 de diciembre, revisi\'on \texttt{dc4c689}, 2026, \href{https://github.com/qper74/erdos-128-sparse-halves/blob/dc4c689fb9a9efa390d7d7d37356c3515521cbc4/problems/erdos-128/cut_profiles.md\#L57-L88}{\texttt{cut\_profiles.md}, 57--88}.
+
+\bibitem{raz}
+Alexander Razborov, \emph{More about sparse halves in triangle-free graphs}, Sbornik: Mathematics \textbf{213} (2022), no.~1, 109--128, \url{https://doi.org/10.1070/SM9615}.
+
+\end{thebibliography}

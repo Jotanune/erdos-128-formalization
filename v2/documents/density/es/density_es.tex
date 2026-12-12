@@ -1,0 +1,482 @@
+\pdfoutput=1
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\documentclass[11pt,reqno]{amsart}
+\usepackage[letterpaper,hmargin=1.38in,vmargin=1.0in,includeheadfoot]{geometry}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs,url}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\urlstyle{same}
+\raggedbottom
+\usepackage[hidelinks,bookmarksopen=false]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[1]
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Teorema}[section]
+\newtheorem{lemma}[theorem]{Lema}
+\newtheorem{cor}[theorem]{Corolario}
+\newtheorem{prop}[theorem]{Proposici\'on}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Observaci\'on}
+\renewcommand{\proofname}{Demostraci\'on}
+\renewcommand{\abstractname}{Resumen}
+\renewcommand{\refname}{Referencias}
+\renewcommand{\appendixname}{Ap\'endice}
+\renewcommand{\tablename}{Cuadro}
+\newcommand{\EE}{\mathbb E}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\ind}{\mathbf1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\leanname}[1]{\texttt{\small #1}}
+\newcommand{\half}{\tfrac12}
+\newcommand{\ep}{\varepsilon}
+\newcommand{\R}{\mathbb R}
+\author{Javier N\'u\~nez Gallego-Albertos}
+% \address{}
+% \email{}
+% He revisado de forma independiente los enunciados, las demostraciones y los certificados de este artículo.
+\date{}
+\subjclass[2020]{05C35, 05C80, 68V20}
+\title[Mitades dispersas a densidad baja]{Selección adaptativa de mitades dispersas en grafos sin triángulos de densidad baja}
+\keywords{Mitad dispersa, grafo sin triángulos, grafo ponderado, álgebra de banderas, supresión de vecindades}
+\newcommand{\pos}[1]{(#1)_+}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\low}{\tfrac{7751}{40000}}
+\begin{document}
+\begin{abstract}
+Todo grafo sin triángulos de orden $n\ge1$ con a lo sumo $7751n^2/80000$ aristas contiene un conjunto de $\lfloor n/2\rfloor$ vértices que induce menos de $n^2/50$ aristas. Admitimos pesos reales en los vértices e intensidades en las aristas. Si toda mitad tiene energía al menos $b\ge1/50$, contando cada arista una vez, la densidad de pares ordenados adyacentes supera $(7751/800)b$. Para acotar la energía de una submedida cuya masa excede en poco a la de una mitad, elegimos qué parte de una vecindad conviene retirar. A masas mayores empleamos una cota cúbica. De ambas estimaciones deducimos restricciones simultáneas para dos selecciones complementarias. Dados cuatro vértices al azar, dejamos que las fracciones elegidas dependan de dos formas lineales en las masas de las clases que determinan sus vecindades. Una identidad de cuadrados permite evaluar la regla con ocho posiciones, aun cuando se anulen ambas formas. Damos un certificado exacto sobre los $410$ grafos de orden ocho sin triángulos y un ejemplo racional que separa la regla adaptativa de todas las localizaciones escalares de una misma elección fija.
+\end{abstract}
+\maketitle
+
+\section{El problema a densidad baja}
+
+El problema de la mitad dispersa de Erd\H{o}s pregunta si en todo grafo sin triángulos de orden $n$ se pueden escoger $\lfloor n/2\rfloor$ vértices que induzcan a lo sumo $n^2/50$ aristas. La cuestión sigue abierta. Basta tomar un conjunto al azar de ese tamaño si $e(G)\le 2n^2/25$. Para rebasar este intervalo se puede suprimir una vecindad independiente, aplicar una cota al grafo restante y promediar en el centro de la vecindad. Afinaremos la elección de los vértices que se suprimen. Al escoger después la mitad aprovecharemos la información local que proporcionan cuatro vértices.
+
+Sea $A$ una matriz simétrica sobre un conjunto finito $V$, con entradas en $[0,1]$, diagonal nula y soporte sin triángulos. Se admite que el peso de probabilidad $w$ se anule en algunos vértices. Escribimos
+\[
+ |f|=\sum_{i\in V}f_i,\quad E(f)=\tfrac12 f^{\mathsf T}Af,\quad
+ P_0=E(w)=\rho/2,\qquad
+ \beta=\min_{\substack{0\le f\le w\\|f|=1/2}} E(f).
+\]
+A cada $f$ admisible lo llamamos mitad física. El mínimo se alcanza por compacidad y $w/2$ es admisible. Fijemos $b_0=1/50$ y $R=7751/40000$.
+
+\begin{theorem}\label{th:main}
+Para toda elección de $A,w$ como la anterior y todo real $b$ se tiene
+\begin{equation}\label{eq:threshold}
+        \beta\ge b\ge b_0\quad\Longrightarrow\quad
+                    \rho>\frac{7751}{800}\,b .
+\end{equation}
+\end{theorem}
+
+\begin{cor}\label{cor:finite}
+Si $G$ no tiene triángulos, es de orden $n\ge1$ y satisface $80000e(G)\le7751n^2$, hay en él un conjunto de $\lfloor n/2\rfloor$ vértices que induce menos de $n^2/50$ aristas.
+\end{cor}
+\begin{proof}
+Para la matriz de adyacencia y el peso uniforme se tiene $\rho=2e(G)/n^2\le R$. El Teorema~\ref{th:main} da $\beta<b_0$. Mientras queden dos coordenadas interiores $i,j$, trasladamos masa entre ellas. La derivada segunda de la energía a lo largo del segmento es $-2A_{ij}\le0$, luego en alguno de sus extremos el coste no aumenta. Al cabo de un número finito de pasos quedará a lo sumo una coordenada interior. Para $n$ impar basta descartarla, pues todas las entradas son no negativas.
+\end{proof}
+
+Para situar el resultado empleamos la convención $e(G)/n^2=\rho/2$. Sobre el problema general y el extremo de densidad alta, véanse \cite{Kri,KS,NY,Razborov}. A densidad baja, la inducción por supresión de vecindades independientes introducida por iskamag \cite{ISK} en la colaboración Open Math Agents dio lugar a los potenciales cúbicos de AminAhantab \cite{Amin}. En este último trabajo se da el umbral $(14163-\sqrt{33159529})/89920$. Un certificado de dos tramos de connoranderson \cite{Con} alcanza $0.09351$ para todo orden. Conservamos la idea de una cota inductiva en función de la masa restante. En el tramo inicial, elegir los vecinos que se conservan obliga a concentrar parte de las incidencias. De ahí se obtiene otra cota para enlazar con el tramo cúbico.
+
+El 10 de diciembre de 2026, faddat \cite{Seven} comunicó exclusiones con siete posiciones hasta $0.0951$ para la rama de grado mínimo bajo de una reducción por orden mínimo, y un resultado hasta $0.0954$ para grafos regulares de orden par. En la misma discusión se anuncia una cota de $128e(G)/625$ para grafos que admiten seis colores \cite{Six}, que alcanza $25/256$ con esa hipótesis adicional. Aquí llegamos a $7751/80000=0.0968875$ sin restricciones de grado, coloración ni paridad. Comparamos los intervalos enunciados en esas comunicaciones públicas. La demostración que sigue prescinde de sus certificados numéricos.
+
+La demostración emplea cuadrados condicionales en el sentido de las álgebras de banderas \cite{Flag}. También usaremos un teorema de selección de masa fija \cite{Selection}, cuyo enunciado preciso damos en la Sección~\ref{sec:price}. Empezamos por $b=b_0$. Para llegar a una contradicción, en el argumento del certificado supondremos que
+\begin{equation}\label{eq:contradiction}
+                    \beta\ge b_0,\qquad 8b_0\le\rho\le R .
+\end{equation}
+La cota inferior de $\rho$ se obtiene al ensayar $w/2$.
+
+\section{Supresión selectiva de una parte de la vecindad}
+\label{sec:short}
+
+La siguiente estimación vale para un vector cualquiera de capacidades $P\ge0$. Suponemos que todo subvector $0\le f\le P$ de masa $1/2$ tiene coste al menos $b_0$. Por \eqref{eq:contradiction}, así ocurre si $P\le w$. Fijamos las constantes
+\[
+             K=\frac{479}{5000},\qquad \mu=\frac{12723}{5000}.
+\]
+
+\begin{lemma}\label{lem:short}
+Si $1/2\le |P|\le1/2+K$, se cumple $E(P)\ge b_0 |P|/(1-|P|)$.
+\end{lemma}
+
+\begin{proof}
+Supongamos primero que el coste de toda mitad supera estrictamente $b=b_0$. Sea $\phi(y)=by/(1-y)$. Si falla la conclusión estricta, entre los vectores $0\le Q\le P$ de masa $y\ge1/2$ tales que $E(Q)\le\phi(y)$ elegimos uno de masa mínima. Existe por compacidad. Entonces $y=1/2+k$ con $0<k\le K$. Al reducir el vector por homotecia y usar la continuidad se ve que en $Q$ hay igualdad. Pongamos $x=1-y$ y escribamos $\int g=\sum_i Q_i g_i$. Trabajaremos en el soporte de $Q$. Definimos
+\[
+ s_i=(AQ)_i,\quad d=\frac{2\phi(y)}y=\frac{2b}{x},\quad
+ X_i=s_i-d,\quad U_i=\sum_j A_{ij}Q_jX_j .
+\]
+La simetría y la retirada de una cantidad infinitesimal en $i$ dan
+\begin{equation}\label{eq:moments}
+ \int X=0,\qquad \int U=\int s_i X_i=\int X^2=:\mathcal V,
+ \qquad X_i\le \phi'(y)-d=\frac{dk}x=:M .
+\end{equation}
+En efecto, $E(Q)-t s_i>\phi(y-t)$ para $t>0$ suficientemente pequeño. Además $k<d$, pues $K(1/2-K)<2b$ y $k(1/2-k)$ es creciente en este intervalo.
+
+Sean $\mathcal H=\{i:s_i\ge k\}$ y $\mathcal L=\{i:s_i<k\}$. Cada fila $B_{ij}=A_{ij}Q_j$ es una submedida de masa $s_i$ con soporte independiente. Para $i\in\mathcal H$ podemos retirar cualquier parte de esa fila de masa $k$. La pérdida de energía es la integral del grado $s_j$ respecto de la masa retirada. Como $\phi(y)-b=kd$, la integral de $X_j$ respecto de la misma masa ha de ser negativa. Por retirada proporcional resulta $U_i<0$. De hecho,
+\begin{equation}\label{eq:positive}
+ k(-U_i)\ \ge\ (s_i-k)\sum_j B_{ij}\pos{X_j}\qquad(i\in\mathcal H).
+\end{equation}
+En la fila, la masa $c_i$ de los puntos con $X_j>0$ es menor que $k$. Retiramos toda esa masa y la fracción $(k-c_i)/(s_i-c_i)$ del resto. Multiplicar por $s_i-c_i$ da \eqref{eq:positive} incluso con $k-c_i$ en lugar de $k$ en el primer miembro.
+
+Escribamos $D_+=\int\pos{X}$ y $R_*=-\int_{\mathcal H} U$. Integramos \eqref{eq:positive} e intercambiamos los índices. Reincorporar los términos con $s_i-k<0$ solo puede disminuir el segundo miembro. Por tanto
+\[
+ kR_*\ \ge\ \int\pos{X_i}\big(U_i+(d-k)s_i\big)
+           \ \ge\ -M R_*+(d-k)dD_+ .
+\]
+En la última desigualdad hemos usado \eqref{eq:moments} y $\{X_i>0\}\subseteq\mathcal H$. En particular,
+\begin{equation}\label{eq:tau}
+       R_*\ge \tau D_+,\qquad
+       \tau=\frac{(d-k)d}{k(1+d/x)} .
+\end{equation}
+
+La masa $a_0$ de $\mathcal L$ es positiva, pues en otro caso $\int U<0$. Al retirar una fila corta entera y acudir a la minimalidad de la masa de contacto se obtiene
+\[
+ U_i\le\phi(y)-\phi(y-s_i)-ds_i=f(s_i),\qquad
+ f(s)=\frac{ds(k-s)}{x+s}.
+\]
+La desigualdad es estricta para $s_i>0$. Denotemos por $s$ y $F$ las medias respectivas de $s_i$ y $U_i$ en $\mathcal L$ y pongamos $D=d-s>0$. Se tiene $D_+\ge a_0D$ y $\mathcal V\ge a_0D^2$. Se sigue que
+\begin{equation}\label{eq:shortmean}
+      a_0 F=\mathcal V+R_*\ge \mathcal V+a_0\tau D,
+      \qquad 0<F<f(s).
+\end{equation}
+En efecto, $f''(s)=-dx/(x+s)^3<0$ y, al ser $F>0$, alguna fila corta tiene masa positiva. En particular $s>0$.
+
+La distribución de estas filas impone otra restricción. Definamos
+\[
+       n_i=\frac1{a_0}\sum_{j\in\mathcal L}B_{ij},\qquad
+       r=\sqrt{F-\tau D}-D\ge0 .
+\]
+Se cumple $0\le n_i\le1$, $\int n=s$, $\int nX=F$, $\int_{\mathcal H} nX\ge F$ e $\int_{\mathcal H} X=a_0D$. Para $t\ge0$ integramos el cuadrado de $X-r-tn$ sobre $\mathcal H$. Al usar $n^2\le n$ y la media de $X$ en $\mathcal L$ llegamos a
+\[
+ \mathcal V\ge
+ a_0D^2+2ra_0D+2tF-(y-a_0)r^2-s(2rt+t^2).
+\]
+Según \eqref{eq:shortmean}, $\mathcal V\le a_0(D+r)^2$. Restando queda $2t(F-sr)-st^2\le yr^2$. Con $t=\pos{F/s-r}$ se obtiene $F\le (s+\sqrt{sy})r$. Tomemos
+\[
+ \ell=s+\frac{\mu s+y/\mu}{2}\ \ge\ s+\sqrt{sy}.
+\]
+Deducimos
+\begin{equation}\label{eq:rise}
+      D\le\sqrt{F-\tau D}-F/\ell
+       <\sqrt{f(s)-\tau D}-f(s)/\ell .
+\end{equation}
+El último paso es estricto por monotonía en $F$, ya que $4f(s)/s\le4dk/x<1/2\le y$ y $\ell^2\ge sy$.
+
+Aumentemos $k$ hasta $K$ sin variar $k-s$. La diferencia $D$ decrece, pues $d'=d/x<1$. Disminuye también $\tau$, ya que decrecen $d-k$ y $d/k$ y aumenta $1+d/x$. En cambio, $\ell$ y $f(s)$ crecen, esta última con $x+s$ constante. Se conserva la desigualdad estricta entre los extremos de \eqref{eq:rise}. Basta aumentar primero $\ell$ y disminuir $\tau D$, y aplicar a continuación la misma monotonía hasta el nuevo valor de $f(s)$. Para $k=K$, sean $z=(x+s)\ell$ y $g=ds(K-s)$. Elevando al cuadrado tendríamos
+\begin{equation}\label{eq:shortpoly}
+                (Dz+g)^2+\tau Dz^2-gz\ell<0.
+\end{equation}
+El polinomio del primer miembro es estrictamente positivo para $0\le s\le K$, como certifica el Cuadro~\ref{tab:profiles}. Queda probado el caso estricto.
+
+Bajo la hipótesis no estricta, sustituimos $b$ por $(1-\ep)b_0$. El mínimo del polinomio en el intervalo compacto es positivo y las condiciones $K(1/2-K)<2b$, $d/x<1$, $4dk/x<1/2$ se mantienen para todo $\ep>0$ suficientemente pequeño. Aplicamos el argumento anterior y hacemos $\ep\downarrow0$.
+\end{proof}
+
+\section{Prolongación cúbica}
+\label{sec:cubic}
+
+La estimación para masas mayores debe admitir también las retiradas que atraviesan $K$. Pongamos
+\[
+ a=\frac{8535}{10^5},\quad v=\frac{11586}{10^5},\quad
+ c=\frac{1410}{10^5},\qquad C(k)=b_0+ak+vk^2+ck^3 .
+\]
+\begin{lemma}\label{lem:cubic}
+Bajo la hipótesis del Lema~\ref{lem:short} sobre las mitades, si $|P|=1/2+k$ con $0\le k\le1/2$, entonces
+\begin{equation}\label{eq:cubic}
+ E(P)\ \ge\ \Phi(k):=
+ \begin{cases}
+ b_0(1/2+k)/(1/2-k)&0\le k\le K,\\
+ C(k)&K<k\le1/2 .
+ \end{cases}
+\end{equation}
+\end{lemma}
+\begin{proof}
+Supongamos primero que el coste de toda mitad supera $b_0$. Al pasar a la derecha de $K$ el salto es descendente. Por tanto $\Phi$ es semicontinua superiormente y continua por la izquierda. Si la desigualdad estricta falla, tomemos una submedida de masa mínima $y=1/2+k$ para la que falle. Como antes, hay igualdad y, por la versión estricta del Lema~\ref{lem:short}, $k>K$. Denotemos esta submedida por $Q$. Sean $m=C(k)$, $d=2m/y$, $s_i=(AQ)_i$ y $T_i=\sum_j A_{ij}Q_j s_j$. Al integrar respecto de $Q$ se tiene
+\[
+                   \int(s_i-d)=0,\qquad \int T_i=\int s_i^2 .
+\]
+Retiramos la fila completa si $0<s_i\le k$ y la fracción $k/s_i$ si $s_i\ge k$. Como su soporte es independiente,
+\[
+ T_i<m-\Phi(k-s_i)\quad(0<s_i\le k),\qquad
+ T_i<(m-b_0)s_i/k\quad(s_i\ge k).
+\]
+Para $s_i=0$ se tiene igualdad en la primera comparación. Como $m>0$, hay algún grado positivo en el soporte. Al integrar se llega entonces a una contradicción si un mismo número $\lambda$, independiente de $i$, satisface
+\begin{equation}\label{eq:contact}
+ \begin{aligned}
+ x^2+\lambda(x-d)+\Phi(k-x)-m&\ge0&& (0\le x\le k),\\
+ x^2+\lambda(x-d)-(m-b_0)x/k&\ge0&& (x\ge k).
+ \end{aligned}
+\end{equation}
+Elegimos $\lambda=C'(k-d)-2d$, evaluando el polinomio aun cuando $k-d\le K$. Si $k-x>K$, sustituimos $\Phi$ por $C$ en la primera expresión. El polinomio en $x$ así obtenido tiene derivada nula en $d$ y derivada segunda positiva entre $x$ y $d$, pues $d<1/2$ y $2+2v-3c>0$. Su valor en $d$ es
+\[
+                 d\big((1+v+3ck)d-cd^2-C'(k)\big)>0 .
+\]
+Para $u=k-x\in[0,K]$ usamos directamente la expresión inicial. Si $x\ge k$, basta comprobar que el discriminante es negativo. El Cuadro~\ref{tab:profiles} recoge los signos necesarios para $K\le k\le1/2$, $0\le u\le K$. Solo en la primera fila, $s\in[0,K]$ y $d,D,\tau,g,z$ se interpretan como al final de la demostración anterior.
+
+\begin{table}[htbp]
+\caption{Pruebas de positividad estricta. La última columna indica el número de intervalos o rectángulos terminales.}
+\label{tab:profiles}
+\centering\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Expresión & Grado & Celdas\\
+\midrule
+$(Dz+g)^2+\tau Dz^2-gz\ell$ & $6$ & $8$\\
+$y(1/2-d)$ & $3$ & $1$\\
+$y^2\big((1+v+3ck)d-cd^2-C'(k)\big)$ & $6$ & $2$\\
+$y^3(1/2-u)\big((k-u)^2+\lambda(k-u-d)+\Phi(u)-m\big)$ & $(9,3)$ & $32$\\
+$y^4\big(-4\lambda d-(\lambda-a-vk-ck^2)^2\big)$ & $12$ & $1$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Recordemos que, en un intervalo $[l,h]$, el coeficiente de Bernstein de índice $i$ del monomio de grado $k$ elevado a grado $n$ es
+\begin{equation}\label{eq:bernstein}
+       \binom ni^{-1}\sum_j\binom{k}{j}\binom{n-k}{i-j}l^{k-j}h^j ,
+\end{equation}
+donde solo se suman los índices admisibles. La fórmula resulta de desarrollar $(l(1-t)+ht)^k((1-t)+t)^{n-k}$. En dos variables se toman productos de estos coeficientes. Si alguno impide decidir el signo, se biseca el intervalo. En el rectángulo se alternan las coordenadas, empezando por $k$. El programa \texttt{check\_forms.py} desarrolla las expresiones del cuadro sobre los racionales. Las cinco pruebas terminan con coeficientes positivos. Las otras comparaciones constantes son
+\[
+ (1/2-K)\big(\Phi(K)-C(K)\big)=
+ \frac{576507623599321}{6250000000000000000},\quad
+                 2+2v-3c=\frac{109471}{50000}.
+\]
+Por último multiplicamos ambas ramas de $\Phi$ y el umbral $b_0$ por $1-\ep$ y volvemos a calcular $d$ y $\lambda$. Las comprobaciones siguen siendo válidas para $\ep>0$ pequeño, por el margen estricto en los dominios compactos. En el tramo inicial, la comparación con el potencial reducido se deduce ya del Lema~\ref{lem:short}. Haciendo tender $\ep$ a cero se obtiene el resultado bajo la hipótesis no estricta.
+\end{proof}
+
+\section{Precios de selecciones complementarias}
+\label{sec:price}
+
+Supongamos \eqref{eq:contradiction} y descompongamos $w=W+V'$ en submedidas no negativas de masas respectivas $(1+y)/2$ y $(1-y)/2$, con $0\le y\le1$. Los soportes pueden solaparse. Llamaremos a $W$ la parte mayor, con libertad de elección en el empate. Sean $p=2K$ y
+\begin{equation}\label{eq:heavy}
+ H(y)=
+ \begin{cases}
+  2b_0(1+y)/(1-y) &0\le y\le p,\\
+  \max\big\{2b_0(1+y)^2/(1-p^2),\,2C(y/2)\big\}&p<y\le1.
+ \end{cases}
+\end{equation}
+La primera expresión del segundo tramo se obtiene reduciendo $W$ a masa $(1+p)/2$, aplicando el Lema~\ref{lem:short} y deshaciendo la homotecia. En $p$ valen ambas estimaciones inferiores.
+
+\begin{lemma}\label{lem:both}
+Se cumple $2E(W)\ge H(y)$ y $2E(V')\ge G_R(y)$, donde
+\begin{equation}\label{eq:light}
+ G_R(y)=2b_0(1+y)-Ry+
+         y\max\left\{\frac{H(y)}{1+y},\ H(y)-\frac4{27}y^2\right\}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Para $W$ basta aplicar \eqref{eq:cubic} y \eqref{eq:heavy}. Usaremos el teorema de masa fija de \cite{Selection}. Dado un peso no negativo $U$ de masa $M>0$ sobre un grafo simple finito sin triángulos y dado $0\le t\le M$, existe una distribución finita de vectores $0\le F\le U$ de masa exactamente $t$ tal que
+\begin{equation}\label{eq:quota}
+                    \EE F=(t/M)U,\qquad
+                    \EE E(F)\le 8t^3/(27M).
+\end{equation}
+El enunciado se mantiene para intensidades. Se aplica al grafo soporte y se conserva la ley, pues disminuir las entradas de la matriz solo puede reducir cada coste interno. El coeficiente importa en este paso. Un argumento anterior de qper74 \cite{cutprofiles} da $5/16$ en lugar de $8/27$. La versión más precisa emplea desigualdades de partición equilibrada de Balogh, Clemen y Lidick\'y \cite{BCL}, que en \cite{Selection} se demuestran también para esta aplicación.
+
+Apliquemos \eqref{eq:quota} a $U=W$ y $t=y/2$. También podemos tomar el vector determinista $F=yW/(1+y)$, de idéntica media. Eligiendo la menor de las cotas obtenemos una mitad $V'+F$ de energía esperada a lo sumo
+\[
+  E(V')+\frac{y}{1+y}\big(\rho/2-E(V')-E(W)\big)
+      +\min\left\{\frac{y^2 E(W)}{(1+y)^2},
+                      \frac{2y^3}{27(1+y)}\right\}.
+\]
+El término central es el coste esperado exacto del cruce, calculado con $A$. La expresión ha de ser al menos $b_0$. Al multiplicar por $2(1+y)$ y despejar se obtiene \eqref{eq:light}, ya que $\rho\le R$.
+\end{proof}
+
+Diremos que el precio de parámetros reales $(\alpha,\kappa,L,c_0)$ es admisible si $|L|\le1/2$ y, para cada $\sigma\in\{-1,1\}$ y todo $0\le y\le1$,
+\begin{equation}\label{eq:admissible}
+ (\half+\sigma L)H(y)+(\half-\sigma L)G_R(y)
+               +\alpha y^2-\sigma\kappa y-c_0\ge0 .
+\end{equation}
+\begin{prop}\label{prop:price}
+Dado un precio admisible y un vector de signo libre $-w\le u\le w$, si $d=\sum_i u_i$, entonces
+\begin{equation}\label{eq:price}
+ \frac{\rho+u^{\mathsf T}Au}{4}+L u^{\mathsf T}Aw
+                           -\kappa d+\alpha d^2-c_0\ge0 .
+\end{equation}
+\end{prop}
+\begin{proof}
+Sean $P_\pm=(w\pm u)/2$ y $\sigma$ tal que $\sigma d=y\ge0$. La suma de los dos primeros términos de \eqref{eq:price} es $(1+2\sigma L)E(P_\sigma)+(1-2\sigma L)E(P_{-\sigma})$. Aplicamos el Lema~\ref{lem:both} y \eqref{eq:admissible}.
+\end{proof}
+
+Intervienen $334$ precios distintos. Para cada signo comprobamos \eqref{eq:admissible} en los intervalos $[0,p]$ y $[p,1]$. Elegimos una estimación de la parte mayor y una de las dos formas de completar la menor. Usamos la misma estimación de la parte mayor en ambos términos. Suprimimos su denominador positivo y multiplicamos por $1+y$. Queda un polinomio de grado a lo sumo cinco. En cada intervalo basta con que una elección tenga todos los coeficientes de Bernstein no negativos. En caso de duda se biseca. Por el binomio de Newton, al hacer medias sucesivas de coeficientes contiguos se obtienen las dos listas correspondientes a los subintervalos. A grado cinco en todos los casos hacen falta $5693$ celdas terminales y la máxima profundidad es $23$. Quedan incluidos los empates y las masas nulas.
+
+\section{Dos formas lineales para una elección adaptativa}
+\label{sec:adaptive}
+
+Muestreamos ocho posiciones de manera independiente y con reemplazo según $w$. Condicionados a sus imágenes, asignamos a cada par no ordenado de posiciones distintas un indicador de arista independiente de media $A_{ij}$ si las imágenes son $i,j$. Incluso dos pares con las mismas imágenes se sortean por separado. Cuando coinciden las dos imágenes de un par, el indicador vale cero. El grafo obtenido no tiene triángulos casi seguramente. Condicionamos a las imágenes de las primeras cuatro o seis posiciones, que llamaremos raíces, y a sus indicadores internos.
+
+La firma de una posición nueva es el subconjunto de las raíces a las que se une. Es un conjunto independiente del grafo observado en las raíces. Denotemos por $K_i(s)$ la probabilidad condicional de la firma $s$ dada la imagen $i$ de la nueva posición. Sean
+\[
+  z_s=\sum_i w_iK_i(s),\qquad
+  F_{st}=\sum_{i,j}w_iw_j A_{ij}K_i(s)K_j(t).
+\]
+Así, $F_{st}$ es la probabilidad de observar las firmas ordenadas $s,t$ y la arista que las une. Dado un vector $x$ sobre las firmas con $|x_s|\le1$, en \eqref{eq:price} tomamos $u_i=w_i\sum_s K_i(s)x_s$. Resulta
+\begin{equation}\label{eq:B}
+ B(x)=\frac{\one^{\mathsf T}F\one+x^{\mathsf T}Fx}{4}
+ +Lx^{\mathsf T}F\one-\kappa x^{\mathsf T}z
+          +\alpha(x^{\mathsf T}z)^2-c_0\ge0 .
+\end{equation}
+En particular, en un sitio fijo la decisión física promedia los posibles resultados del sorteo de la firma. Si dos posiciones libres escogen ese mismo sitio, las dos firmas se siguen sorteando de forma independiente.
+
+Con seis raíces, las otras dos posiciones bastan para evaluar \eqref{eq:B}. Con cuatro raíces podemos multiplicar \eqref{eq:B} por $(q^{\mathsf T}z)^2$ para un vector real $q$ cualquiera. Dos posiciones más permiten evaluar el cuadrado. Este factor da peso preferente a ciertos vectores de masas. En el siguiente paso dejamos que las propias masas determinen la decisión.
+
+\begin{prop}\label{prop:adaptive}
+Supongamos que $|x_s|+|v_s|\le1$ para cada firma $s$. Escribamos $B(x+t v)=B(x)+t C_1+t^2D_1$ y definamos
+\[
+ H_1=\tfrac14\sum_{s,t}F_{st}\pos{v_s v_t}
+                  +\pos{\alpha}(v^{\mathsf T}z)^2.
+\]
+Sean $Q=q^{\mathsf T}z$ y $P=p^{\mathsf T}z$ dos formas lineales reales de signo libre. Para $r\in[0,1]$ se cumple
+\begin{equation}\label{eq:adaptive}
+   (Q^2+P^2)B(x)+2QPC_1+
+      4\big((1-r)^2P^2+r^2Q^2\big)H_1\ge0 .
+\end{equation}
+\end{prop}
+\begin{proof}
+De $D_1=v^{\mathsf T}Fv/4+\alpha(v^{\mathsf T}z)^2$ se deduce $H_1\ge\max\{D_1,0\}$. Si $S=Q^2+P^2=0$, todos los sumandos son nulos. En otro caso el valor $t=2QP/S$ tiene módulo a lo sumo uno. Aplicamos \eqref{eq:B} a $x+t v$, multiplicamos por $S$ y usamos
+\[
+    \big((1-r)^2P^2+r^2Q^2\big)S-Q^2P^2=(rS-P^2)^2.
+\]
+Sustituir $D_1$ por $H_1$ y aumentar después su coeficiente da \eqref{eq:adaptive}.
+\end{proof}
+
+Veamos cómo evaluar la expresión con cuatro posiciones libres. Si las dos primeras tienen firmas $i,j$ e indicador de arista mutua $e$, pongamos
+\begin{equation}\label{eq:atoms}
+ \begin{aligned}
+ B_{ij}^e&=\tfrac e4(1+x_ix_j)
+     +\tfrac12(Le-\kappa)(x_i+x_j)+\alpha x_ix_j-c_0,\\
+ C_{ij}^e&=(\tfrac e4+\alpha)(v_i x_j+x_i v_j)
+                  +\tfrac12(Le-\kappa)(v_i+v_j),\\
+ H_{ij}^e&=\tfrac e4\pos{v_i v_j}+\pos{\alpha} v_i v_j .
+ \end{aligned}
+\end{equation}
+Las esperanzas condicionales respectivas son $B(x),C_1,H_1$. En particular, el valor de $H_{ij}^e$ puede ser negativo en una realización. Solo al promediar se convierte su segundo sumando en un múltiplo no negativo de un cuadrado. Sean $k,l$ las firmas de las dos últimas posiciones. Condicionadas las raíces, son dos extracciones independientes de $z$, independientes también de $i,j,e$. Por tanto,
+\begin{equation}\label{eq:charge}
+ \begin{aligned}
+ &(q_kq_l+p_kp_l)B_{ij}^e+(q_kp_l+p_kq_l)C_{ij}^e\\
+ &\hspace{35mm} +4\big((1-r)^2p_kp_l+r^2q_kq_l\big)H_{ij}^e
+ \end{aligned}
+\end{equation}
+tiene esperanza condicional no negativa. Multiplicamos por la indicadora del grafo rotulado prescrito en las raíces y promediamos respecto de estas. Los sucesos de probabilidad cero aportan cero. En ningún paso dividimos por la probabilidad de observar un tipo de raíces.
+
+\section{El certificado de ocho posiciones}
+\label{sec:certificate}
+
+Sea $\mathcal H_j$ un sistema de representantes de los grafos sin triángulos de orden $j$ salvo isomorfismo. Para una función de grafos rotulados de orden ocho, entenderemos por su valor en $H\in\mathcal H_8$ la media sobre las $8!$ permutaciones de los vértices de $H$. Se cuentan las repeticiones debidas a automorfismos. La probabilidad de obtener el tipo $H$ en la muestra de ocho posiciones se denotará por $\pi_H$. Por intercambiabilidad,
+\[
+ \EE L=\sum_{H\in\mathcal H_8}\pi_H L(H),\qquad
+                  \pi_H\ge0,\quad\sum_H\pi_H=1
+\]
+para toda función de este tipo, que aquí denotamos provisionalmente por $L$. Construiremos una combinación lineal de esperanza no negativa cuyo valor en cada $H$ es estrictamente negativo.
+
+\subsection{Restricciones de densidad y selecciones}
+Para cada uno de los $38$ tipos de seis raíces usamos los términos $e-4/25$ y $R-e$, multiplicados por la indicadora del tipo rotulado prescrito. El indicador $e$ corresponde a las dos posiciones libres, a las que no imponemos ninguna incidencia con las raíces. Su media condicional es $\rho$, así que \eqref{eq:contradiction} justifica ambos signos. Los demás términos lineales son los siguientes.
+\begin{center}\small
+\begin{tabular}{@{}crl@{}}
+\toprule
+Raíces & Número & Valor en las posiciones libres\\
+\midrule
+$6$ & $717$ & $B_{ij}^e$\\
+$4$ & $1153$ & $q_kq_l B_{ij}^e$\\
+$4$ & $419$ & Expresión \eqref{eq:charge}\\
+\bottomrule
+\end{tabular}
+\end{center}
+Cada término incluye de nuevo la indicadora de las raíces correspondientes. Cada registro empieza por el índice del tipo, un vector entero, el denominador $96$ de $x$ y los cuatro parámetros del precio de \eqref{eq:admissible}. En el segundo grupo se añade $q$. En el último se añaden $q,p$, el numerador de $v$ con el mismo denominador y el parámetro $r$. Comprobamos todas las dimensiones y la condición $|x_i|+|v_i|\le1$ cuando hay desplazamiento. En \eqref{eq:charge} importa el orden de las posiciones libres. El primer par determina el coste de energía y del segundo solo se leen las firmas.
+
+\subsection{Cuadrados condicionales}
+Tomemos $t\in\{0,2,4,6\}$ raíces y pongamos $d=(8-t)/2$. Fijamos un tipo rotulado en las raíces. Agrupamos las demás posiciones en dos bloques de tamaño $d$. En cada bloque observamos el grafo que induce junto con las raíces, salvo permutaciones del bloque que fijen las raíces. Sean $i,j$ los dos tipos obtenidos. Dadas las imágenes de las raíces y sus indicadores internos, los tipos son independientes y tienen una misma distribución condicional $\lambda$. Por tanto, para cualquier matriz entera $U$ cuyas columnas estén indexadas por estos tipos,
+\[
+          \sum_{i,j}\lambda_i\lambda_j(U^{\mathsf T}U)_{ij}
+                   =\sum_a\Big(\sum_i U_{ai}\lambda_i\Big)^2\ge0 .
+\]
+Volvemos a multiplicar por la indicadora del tipo rotulado. No se usa ninguna arista que enlace los dos bloques libres. Hay $1+2+7+38=48$ tipos posibles de raíces. Sea $M_j(H)$ la media por permutaciones de la entrada de Gram del bloque $j$ con su indicadora. Las matrices enteras adjuntas tienen en total $1690$ columnas.
+
+\subsection{Signos y normalización}
+Denotemos por $L_i(H)$ las medias de los $2365$ términos lineales, incluidas las $76$ restricciones de densidad. Dividimos cada uno por $m_i=\max_H |L_i(H)|$, que comprobamos positivo. Por ello, suprimir denominadores positivos o cancelar multiplicidades comunes a una fila no cambia su contribución. Con los enteros positivos $w'_i$ del certificado definimos
+\begin{equation}\label{eq:receipt}
+ S(H)=\sum_{i=1}^{2365}\frac{w'_i L_i(H)}{10^{14}m_i}
+                  +\sum_{j=1}^{48}\frac{M_j(H)}{10^{20}} .
+\end{equation}
+Para $s=18,30$, multiplicamos cada uno de los $2413$ sumandos por $10^s$, tomamos su techo por separado y sumamos. Llamamos $U_s(H)$ al entero obtenido. Si $u$ es el numerador, de signo libre, y $d$ el denominador positivo, el techo es el único entero $q$ tal que $u\le qd<u+d$. El lector comprueba ambas desigualdades también para numeradores negativos. Los máximos exactos son
+\begin{equation}\label{eq:maxima}
+ \begin{aligned}
+ \max_H U_{18}(H)&=-419607095236,\\
+ \max_H U_{30}(H)&=-419607095666135867247439.
+ \end{aligned}
+\end{equation}
+
+\begin{proof}[Demostración del Teorema~\ref{th:main}]
+Bajo \eqref{eq:contradiction}, cada familia de \eqref{eq:receipt} tiene esperanza no negativa. Sin embargo, por \eqref{eq:maxima} se cumple $S(H)\le10^{-s}U_s(H)<0$ para todo $H$. Esto prueba la afirmación para $b=b_0$. Para $b\ge b_0$ sustituimos $A$ por $A/(50b)$. Se mantienen las hipótesis sobre la matriz, las mitades admisibles son las mismas y tanto sus costes como la densidad quedan divididos por $50b$. Se obtiene así el enunciado general.
+\end{proof}
+
+\subsection{Cómo reproducir la enumeración}
+Dada una lista ordenada de vértices, codificamos las entradas por encima de la diagonal en orden lexicográfico de pares, empezando por el bit menos significativo. Para identificar un grafo sin rótulos ordenamos los vértices por grado creciente y después por la lista ordenada de los grados de sus vecinos. En los empates minimizamos el código. A partir del grafo vacío añadimos un vértice con cada posible vecindad independiente y retenemos una copia por código. Así se obtienen todos los grafos sin triángulos, pues al suprimir un vértice se obtiene un grafo del paso anterior donde sus vecinos forman un conjunto independiente. Los números de clases por orden creciente son
+\[
+                       1,1,2,3,7,14,38,107,410.
+\]
+Dentro de cada lista se usa el orden creciente del código. Para los términos lineales de seis raíces la permutación \texttt{six\_template\_order} lleva cada índice de la lista ordenada al índice empleado en esos términos. Los índices empiezan en cero. Las firmas se ordenan por el entero que representa su máscara, con la primera raíz en el bit menos significativo. Para los cuadrados condicionales se fijan las raíces y se ordenan los vértices libres por su vector de incidencias con las raíces ordenadas y después por grado en la extensión. De nuevo se minimiza el código en los empates y se ordenan las columnas por código.
+
+Para cada grafo el lector recorre todas las inyecciones ordenadas de las raíces que dan el tipo prescrito. Elige como primer bloque libre un subconjunto y reserva su complemento para el segundo. Cada elección pesa $(d!)^2$ por las permutaciones internas de los dos bloques. El recuento sirve también para \eqref{eq:charge}, simétrica en las dos posiciones de cada par. En los términos lineales de seis raíces, las dos posibilidades para la primera posición libre dan ambos órdenes. Fijado el número $t$ de raíces, si multiplicamos el recuento de cada tipo rotulado $T$ por $t!/|\mathrm{Aut}(T)|$ y sumamos sobre los tipos, se recupera $8!$ en cada grafo. Esta última multiplicidad solo sirve para comprobar el recuento. En \eqref{eq:receipt} se usa el suceso rotulado particular. En ambas líneas de \eqref{eq:maxima} el máximo se alcanza únicamente en el índice $402$.
+
+\section{Efecto de la elección adaptativa}
+\label{sec:separation}
+
+Cabe preguntar si para obtener \eqref{eq:adaptive} bastaría variar el multiplicador de \eqref{eq:B}. El ejemplo siguiente distingue las dos operaciones cuando se mantienen fijos el precio y el vector inicial. La afirmación se refiere a una relajación.
+
+\begin{prop}\label{prop:test}
+Existen una ley intercambiable sobre grafos de ocho posiciones sin triángulos, un suceso de cuatro raíces, un precio admisible con parámetro superior de densidad $969/5000$ y un vector fijo $x$ tales que la esperanza del término $q_kq_l B_{ij}^e$ en dicho suceso es no negativa para \emph{todo} vector real $q$. La esperanza de \eqref{eq:charge} en el mismo suceso es negativa para cierta elección de $v,p,q,r$.
+\end{prop}
+\begin{proof}
+Dividimos los $410$ enteros no negativos de \texttt{separation.json} por su suma y rotulamos al azar, uniformemente, el grafo elegido. Sea $D$ el suceso de que las cuatro primeras posiciones no induzcan aristas. Tomamos
+\[
+  (\alpha,\kappa,L,c_0)=
+  \left(\frac1{25},\frac{4863}{50000},\frac12,
+                        \frac{985199}{25000000}\right).
+\]
+Comprobamos \eqref{eq:admissible} sustituyendo $R$ por $969/5000$, sobre los mismos dos intervalos de antes. Numeramos las firmas mediante sus máscaras de cuatro bits. Fijamos $x_0=1$, $x_2=-21/96$ y $x_j=-1$ para los demás índices. Sean $v_2=75/96$ y $v_j=0$ en las restantes coordenadas. De este modo $x+tv$ es admisible en todo $[-1,1]$.
+
+Denotemos por $K_1,K_2$ las firmas de las dos últimas posiciones y pongamos
+\[
+  T_{kl}=\tfrac12\EE\left[\ind_D B_{ij}^e\big(
+       \ind_{(K_1,K_2)=(k,l)}+\ind_{(K_1,K_2)=(l,k)}\big)\right].
+\]
+La prueba con elección fija da $q^{\mathsf T}Tq$. Evaluamos las entradas mediante el recuento anterior y eliminamos las coordenadas de la última a la primera. En cada paso, si $j$ es el último índice presente, el pivote $T_{jj}$ es positivo y las nuevas entradas son $T_{ab}-T_{aj}T_{jb}/T_{jj}$ para $a,b<j$. Los dieciséis pivotes racionales son positivos. Completando cuadrados en cada paso vemos que la matriz es definida positiva.
+
+Tomamos ahora $r=103/2000$ y los dos vectores enteros $q,p$ del mismo archivo. Sea $Z$ la expresión \eqref{eq:charge}. El mismo recuento de permutaciones da el siguiente cociente, cuyo denominador es positivo.
+\[
+ \frac{\EE[\ind_D Z]}{\EE[\ind_D(q_{K_1}q_{K_2}+p_{K_1}p_{K_2})]}
+ =
+ -\frac{20963712639302789718332025459977}
+       {801746743122614395988705971200000000}
+ < -\frac{26}{10^6}.
+\]
+\end{proof}
+
+El ejemplo no presupone la validez de las demás pruebas de la Sección~\ref{sec:certificate}. De hecho, por la Proposición~\ref{prop:adaptive} la ley no puede proceder de una matriz que cumpla las correspondientes hipótesis sobre mitades y densidad. Queda abierta la cuestión de si la desigualdad se puede obtener variando también el vector inicial y el precio.
+
+\section{Reproducción y alcance}
+\label{sec:replay}
+
+La carpeta \texttt{anc/} contiene los datos de \eqref{eq:receipt}, el ejemplo y dos lectores que solo usan la biblioteca estándar de Python. Desde esa carpeta se ejecuta
+\begin{center}\small
+\texttt{python -I -S -B check\_density.py}
+\end{center}
+con Python 3.11 o posterior. El cálculo incluye la comprobación de los polinomios. El archivo comprimido \texttt{density7751.json.gz} contiene las decisiones, los multiplicadores, los factores de Gram y una lista de totales en la malla gruesa para cotejo. El programa regenera los grafos y ambas listas de totales. El certificado del teorema consta de decisiones racionales exactas y matrices enteras. No se usa el criterio de parada de un optimizador ni el valor de sus residuos numéricos.
+
+El grafo vacío permite comprobar la orientación de los signos. Si $n_H$ cuenta los pares cuyo complemento de seis vértices es independiente y $m_H$ los que además forman arista, la primera fila de densidad inferior es proporcional a $25m_H-4n_H$. En esta normalización el máximo valor absoluto es $147$ y el valor en el grafo vacío es $-112$. Una lista preliminar cuyo primer peso era $25510742$ daba allí un total positivo de $4981761850967$ unidades de $10^{-18}$. El primer peso definitivo es $760510742$. El cambio en la malla gruesa es exactamente $5\cdot10^{10}(25m_H-4n_H)$ para cada $H$, un entero antes incluso de tomar el techo. El lector comprueba el rechazo del valor preliminar y vuelve a calcular directamente la lista corregida.
+
+\subsection{Verificación formal}
+Para la prueba en Lean conviene redondear \eqref{eq:receipt} antes de promediar. Sea $z_i(H,\pi)$ el valor de la prueba lineal en la rotulación $\pi$, incluida la indicadora del patrón de raíces. Suprimimos los denominadores mediante un factor positivo que solo depende de la fila. Ponemos $N_i=\max_H|\sum_\pi z_i(H,\pi)|$ y denotamos por $\mu_j(H,\pi)$ la entrada entera de Gram con su indicadora. Sean $D=8!\,10^{20}$ y
+\[
+ V(H)=\sum_{\pi}\left(
+   \sum_i\left\lceil\frac{10^6\cdot8!\, w'_i z_i(H,\pi)}{N_i}\right\rceil
+       +\sum_j\mu_j(H,\pi)\right).
+\]
+Se sigue que $0\le V(H)-DS(H)<2365\cdot8!$. El cotejo de \texttt{check\_ordered.py} da $\max_H V(H)=-1691855809724515200$. Este máximo y los dos de \eqref{eq:maxima} se alcanzan en la estrella $K_{1,5}$ con dos vértices aislados, grafo número $402$ al enumerar desde cero. Para la prueba formal bastan la positividad de los denominadores de las filas y el signo estrictamente negativo de cada suma. No se presupone qué grafo da el máximo.
+
+En Lean 4.21.0, \texttt{L128.\allowbreak{}Density.\allowbreak{}intensities} demuestra el Teorema~\ref{th:main} y \texttt{L128.\allowbreak{}Density.\allowbreak{}ordinary} el Corolario~\ref{cor:finite}. La prueba incluye \eqref{eq:quota}, las condiciones de admisibilidad de los precios y la deducción de las desigualdades de los $410$ grafos a partir del muestreo independiente. No toma como hipótesis ningún teorema externo sobre grafos. Para los cálculos finitos, entre ellos los productos matriciales, las tablas de contribuciones y las sumas sobre permutaciones, emplea evaluación compilada (\texttt{Lean.ofReduceBool}). La Proposición~\ref{prop:test} se verifica por separado con aritmética racional, fuera de esta prueba formal. En la elaboración de los argumentos, el código y la exposición se emplearon búsquedas numéricas, cálculo simbólico y asistencia de IA.
+
+El Teorema~\ref{th:main} es estricto en el extremo de densidad. Para densidades mayores, el grado medio por sí solo puede perder información que sí detecta una selección con cuatro raíces. Queda por determinar qué otras leyes condicionales de ocho posiciones hacen falta además de las pruebas escalares y de dos formas. El certificado presente no alcanza la cota $1/50$ en todo el intervalo de densidades.
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

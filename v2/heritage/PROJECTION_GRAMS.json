@@ -1,0 +1,638 @@
+{
+  "4": {
+    "amounts": 24344,
+    "hosts": 12172,
+    "order": 10,
+    "roots": 4,
+    "sha256_decimal_lines": [
+      "c0433db38f4f2b443635cf7880c15ccc89cd6dc5a8baf8328a123caec1dae9c7",
+      "e609ca9f9d1e53b93c29bbcca450332b340d4f401afe1e35b9fb03de925f32fb"
+    ],
+    "unordered_splits_per_host": 2100,
+    "views": 25561200
+  },
+  "5": {
+    "amounts": 9485,
+    "hosts": 1897,
+    "minimum_slack": [
+      321,
+      78,
+      189,
+      354,
+      176
+    ],
+    "order": 9,
+    "roots": 5,
+    "sha256_decimal_lines": [
+      "34263ac4de9e049bb6bed8eba08546db16cce086d5773e2d06a739ee11ea6f08",
+      "79a05aae0a72ca682dfbffa44f2d246f16cce5947859e595d3d38801438453c7",
+      "e5a8ede8bdda6038a00d010a943b7cff37553f13266851a943e00569dd434e27",
+      "ba5433a4b61d38c43528eef4e82f3b1cde7ae725608622888df0d7af8b36f5e5",
+      "019b425fe7b312cb71546ec377220a1c1bc78eecc274d2449bd74372ffacd29c"
+    ],
+    "unordered_splits_per_host": 378,
+    "views": 717066
+  },
+  "6": {
+    "amounts": 24344,
+    "hosts": 12172,
+    "order": 10,
+    "roots": 6,
+    "sha256_decimal_lines": [
+      "eeddb1a0308f8db40ac646db6351f84fceedf507554877b58d687b4b4c45afb8",
+      "0bb20fec7646fa60d722b8c7eb7e92ae358736533e90e3065136b54957699d8f"
+    ],
+    "unordered_splits_per_host": 630,
+    "views": 7668360
+  },
+  "PSD": {
+    "active": 1827,
+    "blocks": 2982,
+    "coefficients": 3163038,
+    "entries": 10386153,
+    "products": 356323352,
+    "rank_budget": 21312,
+    "tables": {
+      "five_0": {
+        "active": 14,
+        "blocks": 14,
+        "coefficients": 14353,
+        "cols_sha": "d1edf1c9244e064677136b98f38bb8559e4cfeee90121e9c9e4761b46cab0a93",
+        "entries": 45492,
+        "products": 717320,
+        "rank_budget": 156,
+        "table_sha": "ddf0d3b228127f4b034a97cccd152d6790a7ad68195334545c443bb7c2e43a80"
+      },
+      "five_1": {
+        "active": 14,
+        "blocks": 14,
+        "coefficients": 9732,
+        "cols_sha": "b3181675b68239811bf7746e1cc62bea7e17fbc0ee92721e80cdef6aefee3b32",
+        "entries": 45492,
+        "products": 483133,
+        "rank_budget": 106,
+        "table_sha": "b96ab96dd591c8e8786e18de3189fe115db40d338d417d8fc594a7dc5ad32fb5"
+      },
+      "five_2": {
+        "active": 14,
+        "blocks": 14,
+        "coefficients": 20512,
+        "cols_sha": "caaec3c5d2c3facaa517a7a567f2e9d6bc76cc2df024825cdfea409a6c5b18dd",
+        "entries": 45492,
+        "products": 1017587,
+        "rank_budget": 226,
+        "table_sha": "814e185e3552f7a82d17769fa74623c248e30c16a372546bd3b96591e55db3ec"
+      },
+      "five_3": {
+        "active": 14,
+        "blocks": 14,
+        "coefficients": 21549,
+        "cols_sha": "894426a350f3279b21ff4bb47a799d082e5b43ec6ec21d5f57c64b77320e2a95",
+        "entries": 45492,
+        "products": 1073242,
+        "rank_budget": 236,
+        "table_sha": "11323b36f6d98078ce63f0507a7fccd0235d8dab6b9650c9b7c90a40313aa430"
+      },
+      "five_4": {
+        "active": 14,
+        "blocks": 14,
+        "coefficients": 21574,
+        "cols_sha": "7a70e5048704280000ee083f88d243b60880c6788ade0bbcb79818824d065ea6",
+        "entries": 45492,
+        "products": 1074035,
+        "rank_budget": 237,
+        "table_sha": "3f5116408f1f0d8b2646901ae7018fa3f908c51c129a97dabb3e9a15fc946542"
+      },
+      "full_mix5a": {
+        "active": 14,
+        "blocks": 14,
+        "coefficients": 102720,
+        "cols_sha": "8ed678c48431ea5806fb0700b01463e742fb18188396484894d6ab2f7857c5de",
+        "entries": 180935,
+        "products": 10107584,
+        "rank_budget": 574,
+        "table_sha": "0ca10461adb41523b8eb47128e8be6b1de95642315dbcf84e055952900f12ff7"
+      },
+      "full_mix5b": {
+        "active": 14,
+        "blocks": 14,
+        "coefficients": 104038,
+        "cols_sha": "3de4f70a81bfe07e30785820004f84e3584727887406e4c9195f5a362878b429",
+        "entries": 180935,
+        "products": 10181445,
+        "rank_budget": 586,
+        "table_sha": "6092db0d25134dd0370f4742672f48412ba8bf9a83533fbccda48322529d516c"
+      },
+      "full_mix5c": {
+        "active": 14,
+        "blocks": 14,
+        "coefficients": 104096,
+        "cols_sha": "53072a8fbf64e19ee2157baee1a2ad96cc4c467c39b1ee0615a35cdcf52b47ba",
+        "entries": 180935,
+        "products": 10208880,
+        "rank_budget": 585,
+        "table_sha": "54a7dd926e4792bdcf165e61bc12fbb6c45c9022de9decbc40b5e1d128b71b74"
+      },
+      "full_mix5d": {
+        "active": 14,
+        "blocks": 14,
+        "coefficients": 109234,
+        "cols_sha": "910760e31332c5538b7a3b26dd2537f3711769903757e87c1882333b065d06bd",
+        "entries": 180935,
+        "products": 10703963,
+        "rank_budget": 617,
+        "table_sha": "9118eb71b20a0ed03c3171bd2306c845431f1478a98a51c3e556f51cc4fc8162"
+      },
+      "full_mix5e": {
+        "active": 14,
+        "blocks": 14,
+        "coefficients": 97414,
+        "cols_sha": "75cd538513d037c58cde44e7bd4654b8a4fae22c45694920289b4330182883ca",
+        "entries": 180935,
+        "products": 9517745,
+        "rank_budget": 550,
+        "table_sha": "75ea51732e49d38baf7b6c145758eb74f8c320f87912e487d6879e28d299be06"
+      },
+      "full_mix7a": {
+        "active": 98,
+        "blocks": 107,
+        "coefficients": 50738,
+        "cols_sha": "e58333a5c2ce5112057d45b3f5536f4919362333cbb29bf800b6557394b2515d",
+        "entries": 293187,
+        "products": 2016707,
+        "rank_budget": 676,
+        "table_sha": "b9f9bc3004cde784a5fee96d80d0dc90d0a9d55c55d0aea107095d903b4216f8"
+      },
+      "full_mix7b": {
+        "active": 105,
+        "blocks": 107,
+        "coefficients": 57732,
+        "cols_sha": "c511f01eba2ce3519a9a9b8168e8bba6a833355e82ca29140bd2de3915c0c39a",
+        "entries": 356542,
+        "products": 2327202,
+        "rank_budget": 767,
+        "table_sha": "2478fe5835caad02aba7b8c5778866cf65bb12b4b0870b8d34501c7594e5b4a2"
+      },
+      "full_mix7c": {
+        "active": 102,
+        "blocks": 107,
+        "coefficients": 56300,
+        "cols_sha": "b307e1d8abc07a67c632e0f31a0a80b9cfd9313ee868606e9e554cc4d6c54d99",
+        "entries": 334840,
+        "products": 2285462,
+        "rank_budget": 742,
+        "table_sha": "1b1ff0cc1e204a43fd9bb157d4ec69c62298e01545bc9eedb061f40e9a2ac2ed"
+      },
+      "full_mix7d": {
+        "active": 105,
+        "blocks": 107,
+        "coefficients": 62152,
+        "cols_sha": "5bcb98d6b5c23960347bd9d54d93d3d04cf311c8db86f3ffa9868d29871f23e1",
+        "entries": 356542,
+        "products": 2520860,
+        "rank_budget": 823,
+        "table_sha": "848654815d410414ab4dc21dabaae59f2e64fbbbfae4c630b0d1e9d0c55d9a2f"
+      },
+      "full_mix7e": {
+        "active": 93,
+        "blocks": 107,
+        "coefficients": 47282,
+        "cols_sha": "f83314087d5370a692f11432aa5c78acd038c686eacd9c3c1a627e4e91ee45c2",
+        "entries": 290476,
+        "products": 1845631,
+        "rank_budget": 641,
+        "table_sha": "e9d8f2f80ac5f366450ecae6d28dc056c801cacab33022d65916e6d681bb426b"
+      },
+      "mat_flat0A": {
+        "active": 1,
+        "blocks": 1,
+        "coefficients": 245,
+        "cols_sha": "002b3d0380516e89625928e580e7b37382a95ad7d7dadbd9808820dbca643b99",
+        "entries": 630,
+        "products": 4410,
+        "rank_budget": 7,
+        "table_sha": "d0ed8e4a1914a07b1af61bee2c80577916a03ee4251ee902051b4fdcdc39f4a6"
+      },
+      "mat_flat0B": {
+        "active": 3,
+        "blocks": 3,
+        "coefficients": 32678,
+        "cols_sha": "fb76fa029e83919af3fb1ec0b3771b47a4dd7c1dad63d89e5d5b06de72e7201d",
+        "entries": 70246,
+        "products": 4128476,
+        "rank_budget": 146,
+        "table_sha": "3c9fed36779754c3e2e4295bc5721744142fca789aa942ffe293639d5d109b6e"
+      },
+      "mat_flat0C": {
+        "active": 14,
+        "blocks": 14,
+        "coefficients": 67522,
+        "cols_sha": "91598ed37911acf36ed139519e782dd080d3ceece0ed8651771e44b9a8b9d210",
+        "entries": 501181,
+        "products": 8605249,
+        "rank_budget": 303,
+        "table_sha": "eb7d06163a7a9713340f426d797f239ec3eb4673a9535040f4c21139234a0438"
+      },
+      "mat_flat0D": {
+        "active": 26,
+        "blocks": 107,
+        "coefficients": 2405,
+        "cols_sha": "4d5cc32158d1b74f9c279d3cedc0e4b930d3372cf99d4e2baad01b1eb0f4fa08",
+        "entries": 18309,
+        "products": 46211,
+        "rank_budget": 66,
+        "table_sha": "3762d3a9b5e0bc8bd541c798a01ad5ac6ae173f425db6f0b410e58ede0d1585e"
+      },
+      "mat_hinge0A": {
+        "active": 1,
+        "blocks": 1,
+        "coefficients": 385,
+        "cols_sha": "9edc6b07e7d69c6b4e502c6bb2710468e2da8a9117520c80dee1c030a9123502",
+        "entries": 630,
+        "products": 6930,
+        "rank_budget": 11,
+        "table_sha": "615880b33afdeda9eb15cf665e1d1162c22c6f2aa92a6f3b374082b5da5ce388"
+      },
+      "mat_hinge0B": {
+        "active": 3,
+        "blocks": 3,
+        "coefficients": 39243,
+        "cols_sha": "a84642ba20382869c9b78787e4a1d192ff65f001dbe8d6945f0f1e106bdc5393",
+        "entries": 70246,
+        "products": 4993626,
+        "rank_budget": 174,
+        "table_sha": "2b126df55df3b2b78bd00aa7ee5074f5b0b71a19efc871537870cf361849cbf6"
+      },
+      "mat_hinge0C": {
+        "active": 14,
+        "blocks": 14,
+        "coefficients": 63204,
+        "cols_sha": "adee14b81cd5041d26f55f766031278265f18b435494750be75fcbc6a7771028",
+        "entries": 501181,
+        "products": 7747500,
+        "rank_budget": 295,
+        "table_sha": "12e9f3b8e5cb787f866e64bf7fe65649826042eea9950a71264ecca1bdb4133f"
+      },
+      "mat_hinge0D": {
+        "active": 19,
+        "blocks": 107,
+        "coefficients": 1322,
+        "cols_sha": "4a37c8baac630e102f4b48f5541af282d5563dca9ab7398903b0594b9d5386a9",
+        "entries": 13419,
+        "products": 25599,
+        "rank_budget": 36,
+        "table_sha": "a832781b65b2687358ca6b6c7e64914d2eabbc69cd9ac48cee9b9ab549660052"
+      },
+      "mat_hinge1A": {
+        "active": 1,
+        "blocks": 1,
+        "coefficients": 385,
+        "cols_sha": "6e1e4affed138c13a61bb4f0a0602818b081fb620265455b3a082a4d74ae0c53",
+        "entries": 630,
+        "products": 6930,
+        "rank_budget": 11,
+        "table_sha": "9c15e697c80a5e4074fa06e13a3659d6d4711bdce0aaeb3cc11bf00e432761ef"
+      },
+      "mat_hinge1B": {
+        "active": 3,
+        "blocks": 3,
+        "coefficients": 44187,
+        "cols_sha": "97b732834161b1875e72f6f52cd13f9f8a366cd4885738170c8005c86cb0c3cf",
+        "entries": 70246,
+        "products": 5688364,
+        "rank_budget": 193,
+        "table_sha": "5da1cdf6b6d7cd69c74e92366fe5461b60d61d32f8a33f444040a93348d4e9e2"
+      },
+      "mat_hinge1C": {
+        "active": 14,
+        "blocks": 14,
+        "coefficients": 113160,
+        "cols_sha": "15ea66604db2b4bf9f9a58863f6c92bef2d8034c1cf7ff6850001261becb2b2b",
+        "entries": 501181,
+        "products": 16992813,
+        "rank_budget": 470,
+        "table_sha": "768cec170e22006e5cb170f854466311d3f21d5010e01badb6a6316f7796df8c"
+      },
+      "mat_hinge1D": {
+        "active": 36,
+        "blocks": 107,
+        "coefficients": 4661,
+        "cols_sha": "5b527692df17ab42a5bb51069ffe05c3252718143acbb781e00ec5251fe56299",
+        "entries": 26000,
+        "products": 91990,
+        "rank_budget": 125,
+        "table_sha": "c646a60bcea45be23767683c99a0e26ad705b5efb4956585271ae5fe87316ad1"
+      },
+      "mat_lab0C": {
+        "active": 14,
+        "blocks": 14,
+        "coefficients": 144709,
+        "cols_sha": "e6aede5752078af99f80cc100fa6077a723bca5d28d023b30d86975bfdc55327",
+        "entries": 501181,
+        "products": 22057708,
+        "rank_budget": 603,
+        "table_sha": "18035e8b323bf9e298e4b2177ce708594cf57d180dcd18d19442270b7ccc4136"
+      },
+      "mat_lab1C": {
+        "active": 14,
+        "blocks": 14,
+        "coefficients": 139651,
+        "cols_sha": "d0580731d951f806b9dd7ab9631f016ea314f1208d346b4b1488ab46fefc5471",
+        "entries": 501181,
+        "products": 20431376,
+        "rank_budget": 594,
+        "table_sha": "e47dbb65f4c67fbe3dc3bafb7bb8a7159fccd5291d20fa3213ce0e542354c3cb"
+      },
+      "mat_lab2C": {
+        "active": 14,
+        "blocks": 14,
+        "coefficients": 137508,
+        "cols_sha": "5060508ca0a4422defea55cf13c59cf4ca6274452e8f69db6a17813033d0f8ad",
+        "entries": 501181,
+        "products": 19960419,
+        "rank_budget": 588,
+        "table_sha": "6c8bc875f1cd8432ec740440ab620e95af0360ed3548e4799bd069bd8b5c9d52"
+      },
+      "mat_pin0A": {
+        "active": 1,
+        "blocks": 1,
+        "coefficients": 385,
+        "cols_sha": "3960517756b5e31af4117b09ab56fbeb2e4047509b02229f7a9e266c800a1b2e",
+        "entries": 630,
+        "products": 6930,
+        "rank_budget": 11,
+        "table_sha": "8b2680c8a2c756be41999505bd554077a752268478be74e6230ed81bbe50a2b7"
+      },
+      "mat_pin0B": {
+        "active": 3,
+        "blocks": 3,
+        "coefficients": 46923,
+        "cols_sha": "ca565a66e37b7772ad498b51605f991306e359df6f61851f6e4445319eea88f7",
+        "entries": 70246,
+        "products": 5950296,
+        "rank_budget": 209,
+        "table_sha": "c111bf0dc93cc57aa37a2174971d86a711a89c71ebc4a491f08d8d2b5f81daf5"
+      },
+      "mat_pin0C": {
+        "active": 14,
+        "blocks": 14,
+        "coefficients": 128306,
+        "cols_sha": "8ba74026bacdfcd49b26647382362b1b1b8f16388e8f12800820cf9bdf4c83fc",
+        "entries": 501181,
+        "products": 18320161,
+        "rank_budget": 557,
+        "table_sha": "aef8e957ada1dd79f4db457dad7f07a9e49bec3e7648452e07a2fbe45a1a9b1b"
+      },
+      "mat_pin0D": {
+        "active": 19,
+        "blocks": 107,
+        "coefficients": 1200,
+        "cols_sha": "6c3296ff319307a362cd5374c8e37e8791eb6500d85dc3bc3ec763c6ef39fa09",
+        "entries": 12297,
+        "products": 21600,
+        "rank_budget": 35,
+        "table_sha": "8b9eaece68564deb81883468332fe02d8299e46d0e70eae752202d1318b0d184"
+      },
+      "mat_pin1A": {
+        "active": 1,
+        "blocks": 1,
+        "coefficients": 420,
+        "cols_sha": "d0314496a88e897c23fab2aef56be9c231a9d7b3ea7746e6126f79c6950538dd",
+        "entries": 630,
+        "products": 7560,
+        "rank_budget": 12,
+        "table_sha": "0078777e8ce1f3e366a8d0c7b8cb8276b755da503d176cd116f5aaccca16b4d7"
+      },
+      "mat_pin1B": {
+        "active": 3,
+        "blocks": 3,
+        "coefficients": 47792,
+        "cols_sha": "fa64cdc474c63a86c5011bf1123f55576f4c7819cd14159c327056e7f4ce4f6e",
+        "entries": 70246,
+        "products": 6084914,
+        "rank_budget": 212,
+        "table_sha": "9165eec1d7d56a8957e123db63c28fa05fd3cd9a3ea4b95e233367c3ed6de814"
+      },
+      "mat_pin1C": {
+        "active": 14,
+        "blocks": 14,
+        "coefficients": 118161,
+        "cols_sha": "5993be8037f66f0326078c78ea5de3fa87ead506587ad27b3b8b4a41a43fa702",
+        "entries": 501181,
+        "products": 17069170,
+        "rank_budget": 507,
+        "table_sha": "f57cc80a842ea2e3eeabef2e52de9a6ebfea626f64cd9dd3484044a2f0d8d91e"
+      },
+      "mat_pin1D": {
+        "active": 19,
+        "blocks": 107,
+        "coefficients": 841,
+        "cols_sha": "956feaf09cfea5b0d9ad2358e8519d925654f06ca0fd02d94432516f7da76740",
+        "entries": 11871,
+        "products": 14965,
+        "rank_budget": 25,
+        "table_sha": "39f1ac74819fc23d5856011adab2228cd4a225fa0d6fc4afee8b7de52e686ce5"
+      },
+      "mat_pin2A": {
+        "active": 1,
+        "blocks": 1,
+        "coefficients": 385,
+        "cols_sha": "ff7db8f60e22b2b76d6362f7d53d9b3088505c46056ad81fc9c53e71d887f54c",
+        "entries": 630,
+        "products": 6930,
+        "rank_budget": 11,
+        "table_sha": "7b59066c6612f568c0e1341429cd996e6bea12c240c23d80cb1b65fd55250af2"
+      },
+      "mat_pin2B": {
+        "active": 3,
+        "blocks": 3,
+        "coefficients": 42822,
+        "cols_sha": "bb660d2987aaab8c5485a5e2dfbbf636b5b6a429f9cab167c6eedef0adf2a36b",
+        "entries": 70246,
+        "products": 5465834,
+        "rank_budget": 189,
+        "table_sha": "8a865f5dadd9d1fa6cf5518e4e9c1965aab7e64b865032e452f4aa8a83aabe73"
+      },
+      "mat_pin2C": {
+        "active": 14,
+        "blocks": 14,
+        "coefficients": 100318,
+        "cols_sha": "75df6818f449cf279559d422b242f91d97f45aab8c96da202fc714f21954cdba",
+        "entries": 501181,
+        "products": 14148105,
+        "rank_budget": 430,
+        "table_sha": "54b96138b0da21c1b8ca22f5a3f0538c34357064906ff23d5d087f9076bd5ca9"
+      },
+      "mat_pin2D": {
+        "active": 23,
+        "blocks": 107,
+        "coefficients": 1549,
+        "cols_sha": "2ae52e3aa1fa5c2ac6b83319861a36da641fab9d10368b6e8f6bda60e50ebc70",
+        "entries": 14844,
+        "products": 28069,
+        "rank_budget": 45,
+        "table_sha": "36928fb3cb96db9ba94cf01e6aed8fc61980d06a9b7e3da9a607ce8417942371"
+      },
+      "mat_ten8a": {
+        "active": 79,
+        "blocks": 410,
+        "coefficients": 10058,
+        "cols_sha": "ad31f4277ea663f5b5255313d3e9c1696bb25ce0f0e89fa524bb8f7e8ac2c35e",
+        "entries": 110398,
+        "products": 269227,
+        "rank_budget": 195,
+        "table_sha": "01fbb10d6b5dcd98c8fc99472598d3abb8739749a0763447092b3ab14d3c5910"
+      },
+      "mat_ten8b": {
+        "active": 163,
+        "blocks": 410,
+        "coefficients": 29987,
+        "cols_sha": "49f3643867a5961741539962810ef1b1457761fc91aea247173057182009ee85",
+        "entries": 244532,
+        "products": 840958,
+        "rank_budget": 559,
+        "table_sha": "db14ba3397588e43cc4838d787ec40ace7573cc497a0a8b3e3fc099053a3c1bb"
+      },
+      "mid_mix5a": {
+        "active": 14,
+        "blocks": 14,
+        "coefficients": 32169,
+        "cols_sha": "04cad30eeb44e7a8cb58c25410917c773e43b1ffd0836324a1e1944db510f5dd",
+        "entries": 45492,
+        "products": 1584764,
+        "rank_budget": 363,
+        "table_sha": "9290c6b5d73299c97b93e9e25fe3620bba6ddb5744b0455f8bab23eb37b42a5a"
+      },
+      "mid_mix5b": {
+        "active": 14,
+        "blocks": 14,
+        "coefficients": 31204,
+        "cols_sha": "66d864067b399c2d05ad3c15c364e4843529c586e4dbcb997ad2411a15257913",
+        "entries": 45492,
+        "products": 1528655,
+        "rank_budget": 354,
+        "table_sha": "2f31353378055753a5977b33890f793d1d1eeb2072d858f9f72e9e990246b990"
+      },
+      "mid_mix5c": {
+        "active": 14,
+        "blocks": 14,
+        "coefficients": 30732,
+        "cols_sha": "fac93167cf466e525f1a853337a561297b05d7a3ce7d2157497a97f7c84dd931",
+        "entries": 45492,
+        "products": 1511905,
+        "rank_budget": 347,
+        "table_sha": "bb102e170e00c03cc546d2429447785a3ace77f918ab507e5db40910da1f7de9"
+      },
+      "mid_mix5d": {
+        "active": 14,
+        "blocks": 14,
+        "coefficients": 29730,
+        "cols_sha": "96ac1eda09cf4b5eb41b6c99945c310a2f8294cd55d66a8cd26ecef38433e05d",
+        "entries": 45492,
+        "products": 1460054,
+        "rank_budget": 337,
+        "table_sha": "bd7e6e08131f36a49d3eb3120036419883ef54774e41e8c125ec8a5cf1115fe8"
+      },
+      "mid_mix5e": {
+        "active": 14,
+        "blocks": 14,
+        "coefficients": 26972,
+        "cols_sha": "fa50fc4bca8d0f4fe7295f98bad884f57c4d773e2c4e6ef189670bb6d4d3b046",
+        "entries": 45492,
+        "products": 1332253,
+        "rank_budget": 302,
+        "table_sha": "5897d2773075723a8b8ac91a602b91ad39a76bf43d92655619eed40e3bf90f60"
+      },
+      "mid_mix7a": {
+        "active": 104,
+        "blocks": 107,
+        "coefficients": 18970,
+        "cols_sha": "395f7500b759aeade28dc11f38240042cb1622545d249ebae0f5335eb070f822",
+        "entries": 89462,
+        "products": 387678,
+        "rank_budget": 504,
+        "table_sha": "db4f7515034285fb6a2070e20b724223cfafb4e8fa543dce17228bf391bee8e2"
+      },
+      "mid_mix7b": {
+        "active": 104,
+        "blocks": 107,
+        "coefficients": 21086,
+        "cols_sha": "613394b206b89f0afea73fd9894842a338ea2f4505615ac20ee7cca34f5f9349",
+        "entries": 91562,
+        "products": 442588,
+        "rank_budget": 548,
+        "table_sha": "f17bc4503feb8958f4e58f7e23ec8fb8f338fc142b65b52fcfb56aad5ea2845c"
+      },
+      "mid_mix7c": {
+        "active": 102,
+        "blocks": 107,
+        "coefficients": 18786,
+        "cols_sha": "df2bca7420f7b6ae18996aeed9b2aff00b4328577de86dc92a674233e2c9def8",
+        "entries": 84530,
+        "products": 380660,
+        "rank_budget": 502,
+        "table_sha": "a9790c4fca8f5fd18fb4cd618b15c6fbad746501b699e7500701f452645a5e13"
+      },
+      "mid_mix7d": {
+        "active": 96,
+        "blocks": 107,
+        "coefficients": 18598,
+        "cols_sha": "ccbcc3618ca69cf78f070f32091ecc856158755ad769abc7a12750468f2243e1",
+        "entries": 77552,
+        "products": 381775,
+        "rank_budget": 488,
+        "table_sha": "ddbbf182456f36f939563960e45d507130d472c67d7da0e281c2e9903ffc8ec1"
+      },
+      "mid_mix7e": {
+        "active": 86,
+        "blocks": 107,
+        "coefficients": 16195,
+        "cols_sha": "5f3bb8d056a561fa90b63b62f14f7b91c7d0281996b87948df76bfe504646b27",
+        "entries": 62701,
+        "products": 318663,
+        "rank_budget": 438,
+        "table_sha": "b7f6fb9976047ee68d6bdf31a4fc6cd89835dca9a573297a3e2589c55674f04f"
+      },
+      "ten4_0": {
+        "active": 7,
+        "blocks": 7,
+        "coefficients": 124920,
+        "cols_sha": "2923eaf77870d1ea52ae7d0b8b64544243523276bdc768ebfbef874920b91bea",
+        "entries": 216490,
+        "products": 21532587,
+        "rank_budget": 416,
+        "table_sha": "944c2db6706bfde08fee5f35cb593685007aafe8a6424faf42c2ac986551d381"
+      },
+      "ten4_1": {
+        "active": 7,
+        "blocks": 7,
+        "coefficients": 138424,
+        "cols_sha": "5371304c078cfddd3d019b13ddd9bae8705ea6691b8e72974f4c5972b3bf2a43",
+        "entries": 216490,
+        "products": 23671056,
+        "rank_budget": 467,
+        "table_sha": "d2b58f2d3171a518b4dacced153c8d473b86452fe6e0deaeb73328b6056c808e"
+      },
+      "ten6_0": {
+        "active": 36,
+        "blocks": 38,
+        "coefficients": 208070,
+        "cols_sha": "e6ac32dd71475cc8a3a9579049057a2d0a6f43e7f591a689318ee43f131dbb4c",
+        "entries": 582961,
+        "products": 26064110,
+        "rank_budget": 951,
+        "table_sha": "0e3fff266f8805a3e3915aa1c5673e980e7e0e8fb1fe98b2cc546d9805948c17"
+      },
+      "ten6_1": {
+        "active": 38,
+        "blocks": 38,
+        "coefficients": 247344,
+        "cols_sha": "3db7eb2cca922ed9f6d8a71403040e9d1ee7ca61f75977836b1b7c94f9d062fb",
+        "entries": 585668,
+        "products": 30623488,
+        "rank_budget": 1154,
+        "table_sha": "a15705d44908721166c5267652ab57ee6c314fcea30b36e89c4cdbbf87f5501c"
+      }
+    }
+  }
+}

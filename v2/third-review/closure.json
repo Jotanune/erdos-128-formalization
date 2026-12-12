@@ -1,0 +1,240 @@
+{
+  "by_directory": {
+    "Accord": {
+      "compiled_call_files": 0,
+      "compiled_calls": 0,
+      "compiled_report_files": 0,
+      "compiled_reports": 0,
+      "modules": 36,
+      "prints": 49
+    },
+    "Balance": {
+      "compiled_call_files": 3,
+      "compiled_calls": 3,
+      "compiled_report_files": 7,
+      "compiled_reports": 10,
+      "modules": 140,
+      "prints": 154
+    },
+    "Bound23": {
+      "compiled_call_files": 0,
+      "compiled_calls": 0,
+      "compiled_report_files": 5,
+      "compiled_reports": 14,
+      "modules": 280,
+      "prints": 415
+    },
+    "Chambers": {
+      "compiled_call_files": 37,
+      "compiled_calls": 37,
+      "compiled_report_files": 48,
+      "compiled_reports": 51,
+      "modules": 74,
+      "prints": 80
+    },
+    "Cubic": {
+      "compiled_call_files": 50,
+      "compiled_calls": 94,
+      "compiled_report_files": 55,
+      "compiled_reports": 145,
+      "modules": 68,
+      "prints": 166
+    },
+    "Curve": {
+      "compiled_call_files": 0,
+      "compiled_calls": 0,
+      "compiled_report_files": 0,
+      "compiled_reports": 0,
+      "modules": 22,
+      "prints": 45
+    },
+    "Erdos128": {
+      "compiled_call_files": 0,
+      "compiled_calls": 0,
+      "compiled_report_files": 0,
+      "compiled_reports": 0,
+      "modules": 20,
+      "prints": 70
+    },
+    "Even": {
+      "compiled_call_files": 48,
+      "compiled_calls": 92,
+      "compiled_report_files": 53,
+      "compiled_reports": 96,
+      "modules": 68,
+      "prints": 108
+    },
+    "Fork": {
+      "compiled_call_files": 58,
+      "compiled_calls": 58,
+      "compiled_report_files": 64,
+      "compiled_reports": 67,
+      "modules": 97,
+      "prints": 108
+    },
+    "HostData": {
+      "compiled_call_files": 0,
+      "compiled_calls": 0,
+      "compiled_report_files": 0,
+      "compiled_reports": 0,
+      "modules": 26,
+      "prints": 33
+    },
+    "Marginal": {
+      "compiled_call_files": 2,
+      "compiled_calls": 2,
+      "compiled_report_files": 4,
+      "compiled_reports": 7,
+      "modules": 5,
+      "prints": 15
+    },
+    "OMA": {
+      "compiled_call_files": 0,
+      "compiled_calls": 0,
+      "compiled_report_files": 0,
+      "compiled_reports": 0,
+      "modules": 4,
+      "prints": 10
+    },
+    "Operator": {
+      "compiled_call_files": 130,
+      "compiled_calls": 227,
+      "compiled_report_files": 140,
+      "compiled_reports": 141,
+      "modules": 147,
+      "prints": 155
+    },
+    "Price": {
+      "compiled_call_files": 190,
+      "compiled_calls": 190,
+      "compiled_report_files": 203,
+      "compiled_reports": 204,
+      "modules": 215,
+      "prints": 227
+    },
+    "Projection": {
+      "compiled_call_files": 973,
+      "compiled_calls": 982,
+      "compiled_report_files": 1239,
+      "compiled_reports": 1313,
+      "modules": 1539,
+      "prints": 1679
+    },
+    "Ramp": {
+      "compiled_call_files": 37,
+      "compiled_calls": 66,
+      "compiled_report_files": 42,
+      "compiled_reports": 43,
+      "modules": 48,
+      "prints": 55
+    },
+    "Region": {
+      "compiled_call_files": 0,
+      "compiled_calls": 0,
+      "compiled_report_files": 0,
+      "compiled_reports": 0,
+      "modules": 14,
+      "prints": 18
+    },
+    "Selection": {
+      "compiled_call_files": 0,
+      "compiled_calls": 0,
+      "compiled_report_files": 0,
+      "compiled_reports": 0,
+      "modules": 34,
+      "prints": 142
+    },
+    "Universal": {
+      "compiled_call_files": 0,
+      "compiled_calls": 0,
+      "compiled_report_files": 0,
+      "compiled_reports": 0,
+      "modules": 23,
+      "prints": 36
+    },
+    "Verify": {
+      "compiled_call_files": 0,
+      "compiled_calls": 0,
+      "compiled_report_files": 0,
+      "compiled_reports": 0,
+      "modules": 18,
+      "prints": 15
+    }
+  },
+  "data_bytes": 1287345089,
+  "data_files": 3158,
+  "data_sha256": "8653053e56adc22115f954a3d32a50f6af597af80cd1998bcd589ba5e781ffbd",
+  "diagnostic_modules": [
+    "Accord.Translate",
+    "Bound23.Field",
+    "Bound23.Rounding",
+    "Chambers.Averages",
+    "Chambers.Endpoints",
+    "Chambers.Envelope",
+    "Chambers.Scalars",
+    "Cubic.Model",
+    "Cubic.Tests",
+    "Cubic.Wire",
+    "Curve.Spend",
+    "Fork.Constraint",
+    "Fork.Flow",
+    "OMA.Sparse",
+    "Price.Axis",
+    "Region.Cut",
+    "Universal.Sampling"
+  ],
+  "files_sha256": "1ce8d858edb6c3c26c02eca00d53d3477309d66d2105c23fc2fc17ae9a0b50f6",
+  "library_boundary": [
+    "Lean.Elab.Term",
+    "Mathlib.Algebra.BigOperators.Field",
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Pi",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Sigma",
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Algebra.Order.BigOperators.Ring.Finset",
+    "Mathlib.Analysis.Convex.Topology",
+    "Mathlib.Combinatorics.SimpleGraph.Basic",
+    "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+    "Mathlib.Data.Fin.Tuple.Basic",
+    "Mathlib.Data.Finset.Max",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.Data.Fintype.EquivFin",
+    "Mathlib.Data.Fintype.Option",
+    "Mathlib.Data.Fintype.Perm",
+    "Mathlib.Data.Fintype.Powerset",
+    "Mathlib.Data.Fintype.Sum",
+    "Mathlib.Data.Nat.Bitwise",
+    "Mathlib.Data.Nat.Choose.Sum",
+    "Mathlib.Data.Rat.Cast.Order",
+    "Mathlib.Data.Real.Archimedean",
+    "Mathlib.Data.Real.Basic",
+    "Mathlib.Data.Real.Sqrt",
+    "Mathlib.Data.Set.Card",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Topology.Algebra.Ring.Real",
+    "Mathlib.Topology.ContinuousOn",
+    "Mathlib.Topology.Order.Basic"
+  ],
+  "project_total": {
+    "compiled_call_files": 1528,
+    "compiled_calls": 1751,
+    "compiled_report_files": 1860,
+    "compiled_reports": 2091,
+    "modules": 2878,
+    "prints": 3580
+  },
+  "roots": {
+    "Bound23.Final": "13bbc8e60367ba24f99987d9988010c26972a6f342967ce50eed41ecb4573fb6",
+    "Bound23.Outside": "e6d09167308421e910e969b0d38658dc519bb7b0fdc808b1030c5cb383ac6874"
+  },
+  "status": "PASS",
+  "terminal_logs": {
+    "Bound23.Final": "L128.Bound23.original.{u} {V : Type u} [Fintype V] (G : SimpleGraph V) (w : V → ℝ)\n  (tf : ∀ (a b c : V), G.Adj a b → G.Adj b c → ¬G.Adj c a) (hn : ∀ (v : V), 0 ≤ w v) (hm : ∑ v, w v = 1) :\n  ∃ f,\n    (∀ (v : V), 0 ≤ f v ∧ f v ≤ w v) ∧ ∑ v, f v = 1 / 2 ∧ (∑ i, ∑ j, if G.Adj i j then f i * f j else 0) / 2 < 23 / 1000\nL128.Bound23.beta_lt.{u} {V : Type u} [Fintype V] {G : SimpleGraph V} {w : V → ℝ} (tf : Erdos128.TriangleFree G)\n  (hw : Erdos128.Normalized w) : L128.Bound23.beta G w < 23 / 1000\nL128.Bound23.finite_strict {W : Type} [Fintype W] (H : SimpleGraph W) (tf : Erdos128.TriangleFree H)\n  (hn : 0 < Fintype.card W) :\n  ∃ S, S.card = Fintype.card W / 2 ∧ 1000 * (SimpleGraph.induce (↑S) H).edgeSet.ncard < 23 * Fintype.card W ^ 2\nL128.Bound23.finite_weak {W : Type} [Fintype W] (H : SimpleGraph W) (tf : Erdos128.TriangleFree H) :\n  ∃ S, S.card = Fintype.card W / 2 ∧ 1000 * (SimpleGraph.induce (↑S) H).edgeSet.ncard ≤ 23 * Fintype.card W ^ 2\n'L128.Bound23.paid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Bound23.program_bound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Bound23.weighted' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Bound23.beta_lt' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Bound23.original' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Bound23.finite_strict' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'L128.Bound23.finite_weak' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n",
+    "Bound23.Outside": "L128.Bound23.outside.{u} {V : Type u} [Fintype V] {G : SimpleGraph V} {w : V → ℝ} (tf : Erdos128.TriangleFree G)\n  (hw : Erdos128.Normalized w) (hr : 2 * Erdos128.energy G w ≤ 2617 / 10000 ∨ 3197 / 10000 ≤ 2 * Erdos128.energy G w) :\n  L128.Bound23.beta G w < 23 / 1000\n'L128.Bound23.outside' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n"
+  },
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+}

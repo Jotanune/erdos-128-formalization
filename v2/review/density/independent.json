@@ -1,0 +1,101 @@
+{
+  "catalogue": "596eabf5a528b69ec062c482343c38bf14a858b22989c40cb3831e9594d61ec5",
+  "files": {
+    "density7751.json.gz": "4118a381811a7cce8998cbb812c7b59d4a25dda884f11e2ecdd374d3d3a20567",
+    "separation.json": "3757f5613ce0345c00f2d6e7ed3e4292290c90f75f73f69a1078da56b6ad6357"
+  },
+  "patterns": {
+    "0": {
+      "distinct_columns": 7,
+      "distinct_observations": 0,
+      "distinct_pairs": 28,
+      "positions": 16531200
+    },
+    "2": {
+      "distinct_columns": 91,
+      "distinct_observations": 0,
+      "distinct_pairs": 2248,
+      "positions": 16531200
+    },
+    "4": {
+      "distinct_columns": 608,
+      "distinct_observations": 46612,
+      "distinct_pairs": 32676,
+      "positions": 4288512
+    },
+    "6": {
+      "distinct_columns": 984,
+      "distinct_observations": 20367,
+      "distinct_pairs": 14927,
+      "positions": 416804
+    }
+  },
+  "prices": {
+    "cells": 5693,
+    "count": 334,
+    "depth": 23,
+    "exact_zero": 0,
+    "separation": {
+      "cells": 17,
+      "depth": 7,
+      "minimum": "307179176106981/20480000000000000000000"
+    }
+  },
+  "primary_projection": "1e42192d9cf1758e826fde5258de9b9e9a851ad328da7b98d45a76ee2beac491",
+  "profile": [
+    {
+      "cells": 8,
+      "depth": 7,
+      "least": "19475083197798961631021251881995430125177541565713807/2859297113379724691972643755130880000000000000000000000000000000"
+    },
+    {
+      "cells": 1,
+      "depth": 0,
+      "least": "149622189571301/625000000000000"
+    },
+    {
+      "cells": 2,
+      "depth": 1,
+      "least": "3081911303370954017181/250000000000000000000000000"
+    },
+    {
+      "cells": 32,
+      "depth": 10,
+      "least": "1209170948212864504178760341471572954533251645303748667753/10066329600000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "cells": 1,
+      "depth": 0,
+      "least": "953503210499047469562136632106449405099694455116567849327210271/15258789062500000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "separation": {
+    "minor_sha256": "837cf314968440647810282d6ba90ca385be887f67cb46b7a3215a2e07222331",
+    "positive_minors": 16,
+    "quotient": "-20963712639302789718332025459977/801746743122614395988705971200000000",
+    "weight_sum": 10000000000000005
+  },
+  "witness": {
+    "normalizers": "009da9923eb688f7ce8453a3b8af77a58ff7939e025107d9ff58b6b24a4847a2",
+    "rejected": {
+      "empty_host": 4981761850967,
+      "old_weight": 25510742,
+      "sha256": "0d95c7725a51b86b5fb21e424f9f08c684023246e2a26ce1fff82e188632b198",
+      "total_nonnegative": 1
+    },
+    "summands": 2413,
+    "upper": {
+      "18": {
+        "argmax": 402,
+        "max": -419607095236,
+        "sha256": "f409f595d987293c5bf17f55b7f86ff9434cb06cc2529c4c7745c0588366cc73"
+      },
+      "30": {
+        "argmax": 402,
+        "max": -419607095666135867247439,
+        "sha256": "dfd787b4faa5e6649fe89fcd08a1d96d309f6201aa476b3e5b07b9e00c8ecc8e"
+      }
+    },
+    "vectors": "f97daf59003bbd47e7ab0ab2fa6cd6d621f1765943df384f65ce6e1af54e6f98"
+  }
+}

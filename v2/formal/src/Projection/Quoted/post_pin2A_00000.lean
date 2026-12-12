@@ -1,0 +1,18 @@
+import Projection.Quoted.pin2A
+
+namespace L128.Bound23.Price.Projection
+open Erdos128 Host Host.Plain Flags
+open scoped Classical
+noncomputable section
+set_option warningAsError true
+set_option maxHeartbeats 0
+set_option maxRecDepth 262144
+universe u
+variable {V : Type u} {G : SimpleGraph V} {w : V → ℝ}
+
+set_option Elab.async false
+theorem post_pin2A_00000 : chartA.Posted cells_pin2A host_pin2A 0 1428 :=
+  Schedule.post (by native_decide)
+end
+end L128.Bound23.Price.Projection
+#print axioms L128.Bound23.Price.Projection.post_pin2A_00000

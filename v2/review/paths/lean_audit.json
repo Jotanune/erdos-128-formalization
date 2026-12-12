@@ -1,0 +1,29 @@
+{
+  "Paths.Collision": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "printed": "'L128.Paths.collision' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "sha256": "24ef791deed913dd66bbef392b16ce9ceb85c72a9484f3b6478642a67b49a85f"
+  },
+  "Paths.Envelope": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "printed": "'L128.Paths.curve_lt' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.spectral_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.spectral_step' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "sha256": "30239aa2941ed69c2f3c3bca0b2af84cfdd9a217c3d3b6e748428e2156459c79"
+  },
+  "Paths.Finite": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "printed": "'L128.Paths.correction' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "sha256": "2f4896687c9a4ea88773a03498ba9733ab62c26444dd84d0ea29722f81fe23d0"
+  }
+}

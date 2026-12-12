@@ -1,0 +1,1351 @@
+{
+  "closure": {
+    "Paths.Band": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "e21438778e7ffcb9510efc86851627774fe8707cada014e223c16b44d1a002b6",
+      "source": "536a159c0faf5837aa5eeefcb1a655a8b55ce88ce1930d52d26737449fdadd10"
+    },
+    "Paths.Bernstein": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "f9ee76b5005a413afef2a98746a3d7605c0f8ca0e5b0997f7aa307a557c1ce1f",
+      "source": "3e38e0bb6ee82814196f1a423b25b993f3e3ca26a55008167eb718e5784df2ba"
+    },
+    "Paths.Centre": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "1e2e2ba4525a7dddb3018929ef51e8b1a8294dd4032b6ab0f4cf3d4a730112e1",
+      "source": "d89be80fe5f53197c21e3e2caf345d46e04db92809b5234c37887f0c16175005"
+    },
+    "Paths.Coefficients": {
+      "axioms": [
+        "propext"
+      ],
+      "key": "ae1bd6ef20dbb2380e58e2d3bcc839ad4457816a06c3654b071b9044b359ddc7",
+      "source": "7a1dcf7caaf268f50464909df4613519fc8a861e6f8a03e3780e7b13af5ca79c"
+    },
+    "Paths.Collision": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "c271882d7017c3eee101ce84acfb2b086b5e2e437eedb495874e4ca0687034dc",
+      "source": "24ef791deed913dd66bbef392b16ce9ceb85c72a9484f3b6478642a67b49a85f"
+    },
+    "Paths.Converse": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "beb6348589a47e04c492d4294f2a20a2dffb356eb881aed22b2ad85c8df04eea",
+      "source": "8488b410dc07469050081293af1352934b6ef4d59d04cf206a3793a73f837b0e"
+    },
+    "Paths.Corrected": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "f6f8368d9204907b6816d7b7b7cba8351d5b6462f6c3b3b310cd936998660174",
+      "source": "3bec32a91a9e1cc4caf8289cb76779357e41c360db51e75fd24e7c8975153f84"
+    },
+    "Paths.Counts": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "8efd9acf1ad189a0b2324095bb8c1e12400974571216864ac9b671b70bf6ade8",
+      "source": "e932978fb2b316c76a3d6e5e31a4431c60024787ba95a27ff12b304f00751ae9"
+    },
+    "Paths.Cycles": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "03779b89dd47fe830d9f2daafeecd9a5565bb80eb4e2bc8a60db469b6c9cbfee",
+      "source": "11248d634cc82b0e32bdb71a2c4a5274361a7c51d547ac575e4e63206810a630"
+    },
+    "Paths.Degree": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "0d20d9bf54ac85bd17c76047efb4cac5d80564fb92727e1f66884d58a851fba3",
+      "source": "eb16a72391bd7af6f6eb7a5bae00bdaa546a6dc6d98c23a6b89c3338975d5ea6"
+    },
+    "Paths.Digits": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "2fc02694573097f84989663b6160f81b1a44faba371c3cc233776862049c5edc",
+      "source": "84e9454109514fab8a4e9cd663ef96c685fb1a10cf7f2b95d64e9cf18fc79c72"
+    },
+    "Paths.Dispersion": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "cf6dfd244216042939d3b5cd3af01fc429815709a74652bfb85f3e4a6eb47da4",
+      "source": "4cb443a01955e3737c353c115c3bea5a20fa629c4891a3d8f17d546c80db1abb"
+    },
+    "Paths.ETable": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "b03a64e33c7c03f50ab499299bd26e519a338b9b21c1b2d84d8d21d12af9c948",
+      "source": "6da7c9956c837e853af6a602451a161756bfaffe5d0d89fa30d9cb491a09c18c"
+    },
+    "Paths.EdgeMixed": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "7e92f6d62c15b417341f4fc75e32db11626ed28c4accd024ff31221f2ee38bcc",
+      "source": "05d31dd51bb72d3c5ecdf3ac10a9f6514fe708b99d3c5e117bfedaca434a60f3"
+    },
+    "Paths.Edges": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "2935322cd8a4c5b23667a21ec1c0c63ba9267145178ce9921e7137269c9e8eb0",
+      "source": "681ed98220813bd3ce78c445cc31077ec6c05a380d8880515dd562c67252823b"
+    },
+    "Paths.Envelope": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "ba1085509f4b8154cf94b6b333e2a88f5ec8c3648424b00f98a43d002a97a67f",
+      "source": "30239aa2941ed69c2f3c3bca0b2af84cfdd9a217c3d3b6e748428e2156459c79"
+    },
+    "Paths.Expression": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "71a42c55d875d78bdf10ce181550f1eaf562aad361f2f6d509d1a0e339c57657",
+      "source": "31d9d23032eb6867d5fca14209d9239cafb96dd508debfb864d625d5a2b3f688"
+    },
+    "Paths.Extremal": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "f45da067d0c77c1a2000bfea283c62da1d189690f78181fcf606ebf13bb24d87",
+      "source": "debbdf792b05f6833caea4eaef085dacba3a4e268c49ea41d25cfdae3bd9e45b"
+    },
+    "Paths.Finite": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "c42b38449df084ad2f8ed814addb83691325325ce4eef366c51289ea5792930c",
+      "source": "2f4896687c9a4ea88773a03498ba9733ab62c26444dd84d0ea29722f81fe23d0"
+    },
+    "Paths.Form": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "daef6c7727ac74337280104778f6e2b94bdcc8e8c1d8a49cb2b247e5f16fd5a8",
+      "source": "e4e119a8dc97b36a08b9143c0de87b55b72cef02253e82cd70e1c48deb997282"
+    },
+    "Paths.Gap": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "06a1da4c67d508b08766238b29f309e899c4f28c2218b33f7d133e02ffd0f9ec",
+      "source": "03995f5bd7acc6f4cadcd97484e16217f7bd9b21236667f6add8b6e29d6b9e97"
+    },
+    "Paths.High": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "fc2a8b7124624a4517ac65ea83618b501c3ca3de91de23e69744eb26efca3f7b",
+      "source": "ed5dd8a1f9e325c1873b4bd1fb70756231d211d52418af80fe1ef4f677f70205"
+    },
+    "Paths.ITable": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "28bb607276998bf7efcadeb0399d3285048bf6ca07ccfbbea3f05d939d35f416",
+      "source": "03d23b1ce4071cc37ee1b51ff9b477b5e6b866065c700e876b6d2e78892eceef"
+    },
+    "Paths.Independent": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "d0ee8c03841e424789fac6ec1a963f27ca1313e09e5926b6fed9bbfa728226d2",
+      "source": "4947f8b299851da4e4a7179a2312871820eea2f6b6c11acb9ab1013463494577"
+    },
+    "Paths.IntegralCases": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5a0516f04835f6062a3fcd2b14bae87f2e2e1817a5ba1f1868e97d2dd08e35a8",
+      "source": "350f22bb33eb0c6464b117d736744967e8ffc015069437603ce37708a85bd4c1"
+    },
+    "Paths.Low": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "44d65b49a95bc59389980bfcc7cfa96b6500cc06bb3fb40b2ddffefae51490af",
+      "source": "e12ae71c8cb84a24a6737e2ca6e878d80bab961344121728be6130d3257e491c"
+    },
+    "Paths.Main": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "ff821c4c2981c7c6a162bc1e4ef4a2c4b35457287b64f48b34c45f1f6a8fd606",
+      "source": "d7baf48364a784f52205c92dedf67c95ef79b0700465de20be29a173f876ccd1"
+    },
+    "Paths.Mean": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "75d10faaf81617ce49258ff43fb1e26ccfd6e8415d82aaef8491ce82bbd69c3c",
+      "source": "c1dca7be12f3a46ce68ae9d27e29bc795de4fb2adcb86b03209d43f4baa5b618"
+    },
+    "Paths.Pairs": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "f57b0340cd42e611546ba3f67f3ae491c1de3c3ddc75a729f4f411a21a484aaa",
+      "source": "68e074f6c1df8be470c8b5508d8b319e155b4021be2506e23f725d22cbbee3c5"
+    },
+    "Paths.Physical": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "2137d738972bcefd56fe797be7086192920c903391e25054ac2a4283d3c88b53",
+      "source": "14eb989839519578dd48fb9b5aa68292dd2966a1ea164db7803fb9cd8bbd9203"
+    },
+    "Paths.Quotient": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "d747ab708e3e8e71d4d75c953018f0b631f36a0c9dc9b5828347c5a18252cd9c",
+      "source": "a51358b7d49fde8f29c65a9083055388b3359338e7e4ee4d1a463656c75c1668"
+    },
+    "Paths.Recipes": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "cbcac7ca3ced19ba22f4c2d6677304a1a1daeb49daf697b61a3f272284216c6e",
+      "source": "cc7421212ac81e9aedd7f721672e1ca644ff33098456e8960794a1e739c83827"
+    },
+    "Paths.Regular": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "a5ba98f8fd7e9cc74b079359b4391092c247ed7aefe17838f9e049b01d361153",
+      "source": "6abd3723f1621368284c8eb1f0bd654085687dbb5e323f8b7b93d47569716b8c"
+    },
+    "Paths.Residual": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "1304ce290b941847939eea87311a3268b2003481d7e44bf6c2673d70672100aa",
+      "source": "9cc486116f3a5702b6c4479504ad68ab570b8488387e7e76aafc34e687dc4c7a"
+    },
+    "Paths.Short": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "2e1ce597b16870df9227b810685559d0efce53bbbe5f9553f3f9437c9eaa60bf",
+      "source": "d0080d8f6b0a09ca7db179ef5f950ca34d6ef308a83e4b257ff34499e4f96ae3"
+    },
+    "Paths.Space": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5f67e8d5ee6aea48bb173555ce410f72fa9a0cb5df21e068747476ecc5f4cc66",
+      "source": "7e27db8123ac11ab0d4ecab57e0e27957149b70bfd11b12cfca8f65fa794878a"
+    },
+    "Paths.Spectral": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "04479d2f9c8c47bec7d962d434048cac233453eb4048fdd29bd268b8db4b118f",
+      "source": "6d196595147cf65b3141c8ccb6b429a79c2045bcf1d13ef909c0cafe337be7da"
+    },
+    "Paths.Strong": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "86da71ba19793631defe8095dd7a358c02c36d9f0d7d1f4f2e207b8382625238",
+      "source": "10c6ac88c7fed80ea4ca1560de618acf8ed43f03d023e8372501f1c324c49cd6"
+    },
+    "Paths.Sylvester": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "2dd04bfb5b87bed55670b7d382b647ed853473a0d99b98fe157ffb24cffd89be",
+      "source": "084b3e91541efe2761d2e9e2ff1ab199e44447daaee04f4da7e8da2cf65cc51c"
+    },
+    "Paths.Triple": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "210d7e289cb53a77684d2ec0217368627c7fac8d8df23ec16af24704e5cb9184",
+      "source": "740edca8a4036287316d896630d32305f8be3d45a07e0057b581bcd09ff87616"
+    },
+    "Paths.Twins": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "82fb4a81c50df8d832ae708136e1b7088caf81c6da32c02fc9f331acea08e3d7",
+      "source": "516c3e15fb7ace7dc00222efb770ce55ed3bba81ef7fc120e1df3f74de164a5d"
+    },
+    "Paths.Uniform": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "f71d4b14b41fb34fb386c4149b07fea7b08e122d85c79166b787d1693aaf4cff",
+      "source": "d1a27d17c92b3934571f5f9798d4b4648b8f5ae181921efc0818ec9bcf2effc8"
+    },
+    "Paths.Wide": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "5265f45e42685bb93b3b9443e57adef66bbd419c7a1fed9152f203b8e0a1bb41",
+      "source": "0efbbd5336d9f63d5f4e8b836e9ade867bd744c6d5165795f72f1f7b59d87e2b"
+    }
+  },
+  "compiled_modules": [],
+  "receipts": {
+    "Paths.Band": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Physical": "2137d738972bcefd56fe797be7086192920c903391e25054ac2a4283d3c88b53"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "e21438778e7ffcb9510efc86851627774fe8707cada014e223c16b44d1a002b6",
+      "module": "Paths.Band",
+      "object": "238b84c27b738d76bad6f322310188b6a117ba685d4ee5b3366465706e8c648f",
+      "ok": true,
+      "output": "'L128.Paths.Plan.target_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.band_path' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.path' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.reward_cases' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.63069,
+      "source": "536a159c0faf5837aa5eeefcb1a655a8b55ce88ce1930d52d26737449fdadd10",
+      "threads": 1,
+      "utc": "2026-12-12T15:15:00.942516+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Bernstein": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Expression": "71a42c55d875d78bdf10ce181550f1eaf562aad361f2f6d509d1a0e339c57657"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "f9ee76b5005a413afef2a98746a3d7605c0f8ca0e5b0997f7aa307a557c1ce1f",
+      "module": "Paths.Bernstein",
+      "object": "0b907721d636c191c28e6832784f77052cef6ee1289179e1755345080f41bd3b",
+      "ok": true,
+      "output": "'L128.Paths.Digits.Expr.interval' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 2.48163,
+      "source": "3e38e0bb6ee82814196f1a423b25b993f3e3ca26a55008167eb718e5784df2ba",
+      "threads": 1,
+      "utc": "2026-12-12T15:08:00.535413+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Centre": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Residual": "1304ce290b941847939eea87311a3268b2003481d7e44bf6c2673d70672100aa",
+        "Paths.Sylvester": "2dd04bfb5b87bed55670b7d382b647ed853473a0d99b98fe157ffb24cffd89be"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "1e2e2ba4525a7dddb3018929ef51e8b1a8294dd4032b6ab0f4cf3d4a730112e1",
+      "module": "Paths.Centre",
+      "object": "1ab98d7026dc624f3459ecd418b4f050b28d468901a9bc74b8724b22390e0e8a",
+      "ok": true,
+      "output": "'L128.Paths.Plan.Band.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.centered' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.remainder_nn' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.48622,
+      "source": "d89be80fe5f53197c21e3e2caf345d46e04db92809b5234c37887f0c16175005",
+      "threads": 1,
+      "utc": "2026-12-12T15:13:24.000755+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Coefficients": {
+      "axioms": [
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Recipes": "cbcac7ca3ced19ba22f4c2d6677304a1a1daeb49daf697b61a3f272284216c6e"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "ae1bd6ef20dbb2380e58e2d3bcc839ad4457816a06c3654b071b9044b359ddc7",
+      "module": "Paths.Coefficients",
+      "object": "187667fca573e309340016b8bfa2de896ac80218a15b4796c76b938f53f27229",
+      "ok": true,
+      "output": "'L128.Paths.Plan.cancellation' depends on axioms: [propext]\n",
+      "seconds": 3.08695,
+      "source": "7a1dcf7caaf268f50464909df4613519fc8a861e6f8a03e3780e7b13af5ca79c",
+      "threads": 1,
+      "utc": "2026-12-12T15:10:20.229871+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Collision": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Mathlib.Algebra.Order.BigOperators.Ring.Finset": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+        "Mathlib.Data.Real.Basic": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+        "Mathlib.Tactic.FieldSimp": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+        "Mathlib.Tactic.Linarith": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+        "Mathlib.Tactic.Ring": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "c271882d7017c3eee101ce84acfb2b086b5e2e437eedb495874e4ca0687034dc",
+      "module": "Paths.Collision",
+      "object": "80c391d34e7f7cd793e9c08678e74784ab1152bae9b001cd97d9769acd5ee309",
+      "ok": true,
+      "output": "'L128.Paths.collision' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 2.74177,
+      "source": "24ef791deed913dd66bbef392b16ce9ceb85c72a9484f3b6478642a67b49a85f",
+      "threads": 1,
+      "utc": "2026-12-12T12:38:41.817494+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Converse": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.IntegralCases": "5a0516f04835f6062a3fcd2b14bae87f2e2e1817a5ba1f1868e97d2dd08e35a8"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "beb6348589a47e04c492d4294f2a20a2dffb356eb881aed22b2ad85c8df04eea",
+      "module": "Paths.Converse",
+      "object": "88ead2ed57fa6aa207cca2b8f8c239b3e7259d3f141de3d67dc4da1dd626a3cb",
+      "ok": true,
+      "output": "'L128.Paths.Plan.Classes.replicate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.converse' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.equality' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.23652,
+      "source": "8488b410dc07469050081293af1352934b6ef4d59d04cf206a3793a73f837b0e",
+      "threads": 1,
+      "utc": "2026-12-12T15:30:09.802684+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Corrected": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Gap": "06a1da4c67d508b08766238b29f309e899c4f28c2218b33f7d133e02ffd0f9ec"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "f6f8368d9204907b6816d7b7b7cba8351d5b6462f6c3b3b310cd936998660174",
+      "module": "Paths.Corrected",
+      "object": "3e4661b5665dc186af4070b356c33d02024a33a7ab9ebd74914096f1154840d5",
+      "ok": true,
+      "output": "'L128.Paths.Kernel.tri_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.S_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.41305,
+      "source": "3bec32a91a9e1cc4caf8289cb76779357e41c360db51e75fd24e7c8975153f84",
+      "threads": 1,
+      "utc": "2026-12-12T14:47:47.031546+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Counts": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Twins": "82fb4a81c50df8d832ae708136e1b7088caf81c6da32c02fc9f331acea08e3d7"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "8efd9acf1ad189a0b2324095bb8c1e12400974571216864ac9b671b70bf6ade8",
+      "module": "Paths.Counts",
+      "object": "8b0f49a04ae60c6564b4ab59ceaa373e8d7854ecb152255ebe1e3d0a14127138",
+      "ok": true,
+      "output": "'L128.Paths.Plan.Band.alpha_equation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.Extremal.size_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.Extremal.count_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.Extremal.degrees_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.Extremal.common_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.Extremal.find_nonedge' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.1,
+      "source": "e932978fb2b316c76a3d6e5e31a4431c60024787ba95a27ff12b304f00751ae9",
+      "threads": 1,
+      "utc": "2026-12-12T15:23:28.858724+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Cycles": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Spectral": "04479d2f9c8c47bec7d962d434048cac233453eb4048fdd29bd268b8db4b118f"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "03779b89dd47fe830d9f2daafeecd9a5565bb80eb4e2bc8a60db469b6c9cbfee",
+      "module": "Paths.Cycles",
+      "object": "24614ae9a4acbe2d875aa9f1df6d754b775f4930ccacf5a05aa3497cbedd026e",
+      "ok": true,
+      "output": "'L128.Paths.Plan.cycle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.absolute' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.band_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.72677,
+      "source": "11248d634cc82b0e32bdb71a2c4a5274361a7c51d547ac575e4e63206810a630",
+      "threads": 1,
+      "utc": "2026-12-12T15:18:07.674182+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Degree": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Low": "44d65b49a95bc59389980bfcc7cfa96b6500cc06bb3fb40b2ddffefae51490af"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "0d20d9bf54ac85bd17c76047efb4cac5d80564fb92727e1f66884d58a851fba3",
+      "module": "Paths.Degree",
+      "object": "e34ee6e3c425ac1dfff97898b568f602b1174739ce0aa890b75dd13d11c8416c",
+      "ok": true,
+      "output": "'L128.Paths.Kernel.V_nn' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.J_nn' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.degree_amgm' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.72252,
+      "source": "eb16a72391bd7af6f6eb7a5bae00bdaa546a6dc6d98c23a6b89c3338975d5ea6",
+      "threads": 1,
+      "utc": "2026-12-12T14:50:40.572520+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Digits": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Envelope": "ba1085509f4b8154cf94b6b333e2a88f5ec8c3648424b00f98a43d002a97a67f"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "2fc02694573097f84989663b6160f81b1a44faba371c3cc233776862049c5edc",
+      "module": "Paths.Digits",
+      "object": "840ff7979ba6e85ad61f34f4e2f08bfd49103f3a697411124888e5f6ca631dc7",
+      "ok": true,
+      "output": "'L128.Paths.Digits.Rep.mul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Digits.Rep.detect' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.46185,
+      "source": "84e9454109514fab8a4e9cd663ef96c685fb1a10cf7f2b95d64e9cf18fc79c72",
+      "threads": 1,
+      "utc": "2026-12-12T15:06:32.285257+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Dispersion": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Regular": "a5ba98f8fd7e9cc74b079359b4391092c247ed7aefe17838f9e049b01d361153"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "cf6dfd244216042939d3b5cd3af01fc429815709a74652bfb85f3e4a6eb47da4",
+      "module": "Paths.Dispersion",
+      "object": "fb46949e7e8dc73292bca6fe2933ccd7b29778727ff3d709b700e5a00a8452a4",
+      "ok": true,
+      "output": "'L128.Paths.Plan.variance_split' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.reg_phi' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.dispersion' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.4088,
+      "source": "4cb443a01955e3737c353c115c3bea5a20fa629c4891a3d8f17d546c80db1abb",
+      "threads": 1,
+      "utc": "2026-12-12T15:19:45.798411+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.ETable": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.ITable": "28bb607276998bf7efcadeb0399d3285048bf6ca07ccfbbea3f05d939d35f416"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "b03a64e33c7c03f50ab499299bd26e519a338b9b21c1b2d84d8d21d12af9c948",
+      "module": "Paths.ETable",
+      "object": "70c70cc6c85dbfbc0c148181f014ff111599eee31ccaa96e6f35d162a6581cf3",
+      "ok": true,
+      "output": "'L128.Paths.Kernel.ed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.er' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.eid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.eir' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.edd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.edp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.err' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.addiff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.mixdiff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.ppdiff' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.767,
+      "source": "6da7c9956c837e853af6a602451a161756bfaffe5d0d89fa30d9cb491a09c18c",
+      "threads": 1,
+      "utc": "2026-12-12T14:45:36.970302+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.EdgeMixed": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Edges": "2935322cd8a4c5b23667a21ec1c0c63ba9267145178ce9921e7137269c9e8eb0"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "7e92f6d62c15b417341f4fc75e32db11626ed28c4accd024ff31221f2ee38bcc",
+      "module": "Paths.EdgeMixed",
+      "object": "93d64962941b0274fea7c200252ca5065f3132632c4a8213ae90fbdd2959acc0",
+      "ok": true,
+      "output": "'L128.Paths.Kernel.eip' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.ejp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.ekp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.epp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.epq' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.92724,
+      "source": "05d31dd51bb72d3c5ecdf3ac10a9f6514fe708b99d3c5e117bfedaca434a60f3",
+      "threads": 1,
+      "utc": "2026-12-12T14:41:25.105755+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Edges": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Pairs": "f57b0340cd42e611546ba3f67f3ae491c1de3c3ddc75a729f4f411a21a484aaa"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "2935322cd8a4c5b23667a21ec1c0c63ba9267145178ce9921e7137269c9e8eb0",
+      "module": "Paths.Edges",
+      "object": "58d383b53c5ba80fee42299e2ec7d23a71f458b1bba245894edcb535eb8c3087",
+      "ok": true,
+      "output": "'L128.Paths.Kernel.eii' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.eij' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.ejk' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.09192,
+      "source": "681ed98220813bd3ce78c445cc31077ec6c05a380d8880515dd562c67252823b",
+      "threads": 1,
+      "utc": "2026-12-12T14:35:55.572869+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Envelope": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Mathlib.Tactic.NormNum": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+        "Mathlib.Tactic.Positivity": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+        "Paths.Collision": "c271882d7017c3eee101ce84acfb2b086b5e2e437eedb495874e4ca0687034dc"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "ba1085509f4b8154cf94b6b333e2a88f5ec8c3648424b00f98a43d002a97a67f",
+      "module": "Paths.Envelope",
+      "object": "826a002f69ce6f9d9eac2507c0788046071682f7d6676ab42c9f48defdaa9e3c",
+      "ok": true,
+      "output": "'L128.Paths.curve_lt' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.spectral_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.spectral_step' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.24637,
+      "source": "30239aa2941ed69c2f3c3bca0b2af84cfdd9a217c3d3b6e748428e2156459c79",
+      "threads": 1,
+      "utc": "2026-12-12T12:40:57.436221+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Expression": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Digits": "2fc02694573097f84989663b6160f81b1a44faba371c3cc233776862049c5edc"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "71a42c55d875d78bdf10ce181550f1eaf562aad361f2f6d509d1a0e339c57657",
+      "module": "Paths.Expression",
+      "object": "bd52ece47781f58d50bd950723500454abe86f90907df87d6f5a814eb98ccafb",
+      "ok": true,
+      "output": "'L128.Paths.Digits.Expr.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Digits.Expr.agree' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 2.95936,
+      "source": "31d9d23032eb6867d5fca14209d9239cafb96dd508debfb864d625d5a2b3f688",
+      "threads": 1,
+      "utc": "2026-12-12T15:07:31.052618+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Extremal": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Dispersion": "cf6dfd244216042939d3b5cd3af01fc429815709a74652bfb85f3e4a6eb47da4"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "f45da067d0c77c1a2000bfea283c62da1d189690f78181fcf606ebf13bb24d87",
+      "module": "Paths.Extremal",
+      "object": "d2a004c629efee99f5075a23bc49ab19994c2cff876aa9504ad39a12a6ae6152",
+      "ok": true,
+      "output": "'L128.Paths.Plan.Extremal.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.Extremal.binary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.Extremal.equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.95429,
+      "source": "debbdf792b05f6833caea4eaef085dacba3a4e268c49ea41d25cfdae3bd9e45b",
+      "threads": 1,
+      "utc": "2026-12-12T15:20:49.827319+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Finite": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Collision": "c271882d7017c3eee101ce84acfb2b086b5e2e437eedb495874e4ca0687034dc"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "c42b38449df084ad2f8ed814addb83691325325ce4eef366c51289ea5792930c",
+      "module": "Paths.Finite",
+      "object": "d387a18221dbf89f70224d3f7e5aab7993a45440c8bd0c492005e727ce7d523c",
+      "ok": true,
+      "output": "'L128.Paths.correction' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.99972,
+      "source": "2f4896687c9a4ea88773a03498ba9733ab62c26444dd84d0ea29722f81fe23d0",
+      "threads": 1,
+      "utc": "2026-12-12T12:39:41.618770+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Form": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Corrected": "f6f8368d9204907b6816d7b7b7cba8351d5b6462f6c3b3b310cd936998660174"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "daef6c7727ac74337280104778f6e2b94bdcc8e8c1d8a49cb2b247e5f16fd5a8",
+      "module": "Paths.Form",
+      "object": "0d41bc8cc610d4894c4395f1308df1c0ddfc4a217304bbcda2d66e4d243b13f4",
+      "ok": true,
+      "output": "'L128.Paths.Kernel.phi_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.psi_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.phi_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.psi_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.quadratic3' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.quadratic4' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.6956,
+      "source": "e4e119a8dc97b36a08b9143c0de87b55b72cef02253e82cd70e1c48deb997282",
+      "threads": 1,
+      "utc": "2026-12-12T14:48:36.889251+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Gap": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.ETable": "b03a64e33c7c03f50ab499299bd26e519a338b9b21c1b2d84d8d21d12af9c948"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "06a1da4c67d508b08766238b29f309e899c4f28c2218b33f7d133e02ffd0f9ec",
+      "module": "Paths.Gap",
+      "object": "bfa5dd302ced94943f41633e61055b8a2603f8ceef48a1ab67b6a6eb492a915d",
+      "ok": true,
+      "output": "'L128.Paths.Kernel.gap_u' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.gap_v' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.gap_delta' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.bill_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.47329,
+      "source": "03995f5bd7acc6f4cadcd97484e16217f7bd9b21236667f6add8b6e29d6b9e97",
+      "threads": 1,
+      "utc": "2026-12-12T14:46:13.532700+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.High": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Degree": "0d20d9bf54ac85bd17c76047efb4cac5d80564fb92727e1f66884d58a851fba3"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "fc2a8b7124624a4517ac65ea83618b501c3ca3de91de23e69744eb26efca3f7b",
+      "module": "Paths.High",
+      "object": "ef4b8fe44d85d23e14488059c7bd794444a37a6512834fd962d33be7b7f40b00",
+      "ok": true,
+      "output": "'L128.Paths.Kernel.path_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.path_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.high' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.06942,
+      "source": "ed5dd8a1f9e325c1873b4bd1fb70756231d211d52418af80fe1ef4f677f70205",
+      "threads": 1,
+      "utc": "2026-12-12T14:51:02.344156+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.ITable": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Triple": "210d7e289cb53a77684d2ec0217368627c7fac8d8df23ec16af24704e5cb9184"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "28bb607276998bf7efcadeb0399d3285048bf6ca07ccfbbea3f05d939d35f416",
+      "module": "Paths.ITable",
+      "object": "927490601b3265025567e37940322165590161c1fe6cf6a7327aab99d7e5e61b",
+      "ok": true,
+      "output": "'L128.Paths.Kernel.gg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.gl' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.gt' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.ll' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.lt' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.93664,
+      "source": "03d23b1ce4071cc37ee1b51ff9b477b5e6b866065c700e876b6d2e78892eceef",
+      "threads": 1,
+      "utc": "2026-12-12T14:44:46.952744+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Independent": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.EdgeMixed": "7e92f6d62c15b417341f4fc75e32db11626ed28c4accd024ff31221f2ee38bcc"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "d0ee8c03841e424789fac6ec1a963f27ca1313e09e5926b6fed9bbfa728226d2",
+      "module": "Paths.Independent",
+      "object": "4f094743a5e7a2592f1ef59c45ebbf6183fccb0b0a0c30a6d68d2c1610418861",
+      "ok": true,
+      "output": "'L128.Paths.Kernel.ii' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.ijk' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.iip' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.ikp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.ipp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.ipq' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.72279,
+      "source": "4947f8b299851da4e4a7179a2312871820eea2f6b6c11acb9ab1013463494577",
+      "threads": 1,
+      "utc": "2026-12-12T14:42:00.036278+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.IntegralCases": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Counts": "8efd9acf1ad189a0b2324095bb8c1e12400974571216864ac9b671b70bf6ade8"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "5a0516f04835f6062a3fcd2b14bae87f2e2e1817a5ba1f1868e97d2dd08e35a8",
+      "module": "Paths.IntegralCases",
+      "object": "bd59dfaab62e20592c41e7973d13f022c50b30ab2e1e1ddbaace79c68102db9c",
+      "ok": true,
+      "output": "'L128.Paths.Plan.integer_profile' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.classification' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.31928,
+      "source": "350f22bb33eb0c6464b117d736744967e8ffc015069437603ce37708a85bd4c1",
+      "threads": 1,
+      "utc": "2026-12-12T15:24:17.702082+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Low": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Form": "daef6c7727ac74337280104778f6e2b94bdcc8e8c1d8a49cb2b247e5f16fd5a8"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "44d65b49a95bc59389980bfcc7cfa96b6500cc06bb3fb40b2ddffefae51490af",
+      "module": "Paths.Low",
+      "object": "cd12673f4db0b62c952b093506ab63b46071db3bcd0459e315b80a8e423ae303",
+      "ok": true,
+      "output": "'L128.Paths.Kernel.low' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.12427,
+      "source": "e12ae71c8cb84a24a6737e2ca6e878d80bab961344121728be6130d3257e491c",
+      "threads": 1,
+      "utc": "2026-12-12T14:49:28.745800+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Main": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Converse": "beb6348589a47e04c492d4294f2a20a2dffb356eb881aed22b2ad85c8df04eea",
+        "Paths.Strong": "86da71ba19793631defe8095dd7a358c02c36d9f0d7d1f4f2e207b8382625238"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "ff821c4c2981c7c6a162bc1e4ef4a2c4b35457287b64f48b34c45f1f6a8fd606",
+      "module": "Paths.Main",
+      "object": "f9d24cdb3a11af25db0f70819bb8fd725d59d505f24252f5928703328280dd59",
+      "ok": true,
+      "output": "'L128.Paths.Plan.finite_path' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.finite_band' depends on axioms: [propext, Classical.choice, Quot.sound]\nL128.Paths.Plan.finite_path.{u_1} {\u03b9 : Type u_1} [Fintype \u03b9] (K : L128.Paths.Kernel \u03b9) (hx : 0 < K.path\u2083) :\n  K.path\u2084 + 2 / 25 * K.V + K.J / 100 < 15811580413566 / 10 ^ 14 * K.path\u2083\nL128.Paths.Plan.finite_band.{u_1} {\u03b9 : Type u_1} [Fintype \u03b9] (K : L128.Paths.Kernel \u03b9) (hl : 11 / 50 \u2264 K.r)\n  (hu : K.r \u2264 2 / 5) :\n  \u2203 t,\n    L128.Paths.Plan.Arc K.r t \u2227\n      (\u2200 (s : \u211d), L128.Paths.Plan.Arc K.r s \u2192 s = t) \u2227\n        K.path\u2084 + L128.Paths.Plan.gain K.r * K.V + K.J / 100 \u2264 L128.Paths.curve t * K.path\u2083 \u2227\n          (K.r - L128.Paths.curve t) * K.path\u2083 + 4 / 5 * L128.Paths.Plan.gain K.r * K.V \u2264 K.u \u2227\n            (K.r - L128.Paths.curve t) * K.r ^ 2 \u2264\n                (K.r - L128.Paths.curve t) * K.path\u2083 + 4 / 5 * L128.Paths.Plan.gain K.r * K.V \u2227\n              (K.path\u2084 + L128.Paths.Plan.gain K.r * K.V + K.J / 100 = L128.Paths.curve t * K.path\u2083 \u2194\n                  L128.Paths.Plan.Examples K) \u2227\n                (K.u = (K.r - L128.Paths.curve t) * K.r ^ 2 \u2194 L128.Paths.Plan.Examples K)\n",
+      "seconds": 3.85949,
+      "source": "d7baf48364a784f52205c92dedf67c95ef79b0700465de20be29a173f876ccd1",
+      "threads": 1,
+      "utc": "2026-12-12T15:31:55.604548+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Mean": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Space": "5f67e8d5ee6aea48bb173555ce410f72fa9a0cb5df21e068747476ecc5f4cc66"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "75d10faaf81617ce49258ff43fb1e26ccfd6e8415d82aaef8491ce82bbd69c3c",
+      "module": "Paths.Mean",
+      "object": "d1dacbf7e154824620d52cc29ca40cd194f084e75571135e811380e48a731e9e",
+      "ok": true,
+      "output": "'L128.Paths.Kernel.identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.cycle_empty' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.edge_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.52532,
+      "source": "c1dca7be12f3a46ce68ae9d27e29bc795de4fb2adcb86b03209d43f4baa5b618",
+      "threads": 1,
+      "utc": "2026-12-12T14:34:11.407466+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Pairs": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Mathlib.Tactic.LinearCombination": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+        "Paths.Mean": "75d10faaf81617ce49258ff43fb1e26ccfd6e8415d82aaef8491ce82bbd69c3c"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "f57b0340cd42e611546ba3f67f3ae491c1de3c3ddc75a729f4f411a21a484aaa",
+      "module": "Paths.Pairs",
+      "object": "64259f452d51bc1ca46df6c582d530966fe95fbf47f26a1fd9b85def79ad1622",
+      "ok": true,
+      "output": "'L128.Paths.Kernel.P_dd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.edge_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.ends_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.05688,
+      "source": "68e074f6c1df8be470c8b5508d8b319e155b4021be2506e23f725d22cbbee3c5",
+      "threads": 1,
+      "utc": "2026-12-12T14:35:06.184330+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Physical": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Centre": "1e2e2ba4525a7dddb3018929ef51e8b1a8294dd4032b6ab0f4cf3d4a730112e1"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "2137d738972bcefd56fe797be7086192920c903391e25054ac2a4283d3c88b53",
+      "module": "Paths.Physical",
+      "object": "976b30de7346c7cc9dbb17da8a2ed2cd3faa37f171f0eacf98a813c2bfdf907b",
+      "ok": true,
+      "output": "'L128.Paths.Plan.charge_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.charge_nn' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.eSym_nn' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.eAnti_nn' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.51054,
+      "source": "14eb989839519578dd48fb9b5aa68292dd2966a1ea164db7803fb9cd8bbd9203",
+      "threads": 1,
+      "utc": "2026-12-12T15:14:02.615160+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Quotient": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Extremal": "f45da067d0c77c1a2000bfea283c62da1d189690f78181fcf606ebf13bb24d87"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "d747ab708e3e8e71d4d75c953018f0b631f36a0c9dc9b5828347c5a18252cd9c",
+      "module": "Paths.Quotient",
+      "object": "ceb59b1f8a2ed8405229e13b1fbfdff4ac34fce04e74840c31a93f0744bc2d07",
+      "ok": true,
+      "output": "'L128.Paths.Plan.Classes.total' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.Classes.degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.Classes.common_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.Classes.adj_common' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.89059,
+      "source": "a51358b7d49fde8f29c65a9083055388b3359338e7e4ee4d1a463656c75c1668",
+      "threads": 1,
+      "utc": "2026-12-12T15:21:34.105785+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Recipes": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Bernstein": "f9ee76b5005a413afef2a98746a3d7605c0f8ca0e5b0997f7aa307a557c1ce1f"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "cbcac7ca3ced19ba22f4c2d6677304a1a1daeb49daf697b61a3f272284216c6e",
+      "module": "Paths.Recipes",
+      "object": "e4792b9357eeadd7f70671fb5b373114a2524b41909b759fe0114faf4572e406",
+      "ok": true,
+      "output": "'L128.Paths.Plan.alpha_val' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.beta_val' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.pi_val' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.39799,
+      "source": "cc7421212ac81e9aedd7f721672e1ca644ff33098456e8960794a1e739c83827",
+      "threads": 1,
+      "utc": "2026-12-12T15:09:44.190399+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Regular": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Cycles": "03779b89dd47fe830d9f2daafeecd9a5565bb80eb4e2bc8a60db469b6c9cbfee"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "a5ba98f8fd7e9cc74b079359b4391092c247ed7aefe17838f9e049b01d361153",
+      "module": "Paths.Regular",
+      "object": "8a34893713218e8e51e6e9c828a95ebf7555393878b1c9930249ca1120bd3f35",
+      "ok": true,
+      "output": "'L128.Paths.Plan.equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.sharp_regular' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.23099,
+      "source": "6abd3723f1621368284c8eb1f0bd654085687dbb5e323f8b7b93d47569716b8c",
+      "threads": 1,
+      "utc": "2026-12-12T15:18:47.524702+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Residual": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Coefficients": "ae1bd6ef20dbb2380e58e2d3bcc839ad4457816a06c3654b071b9044b359ddc7",
+        "Paths.High": "fc2a8b7124624a4517ac65ea83618b501c3ca3de91de23e69744eb26efca3f7b"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "1304ce290b941847939eea87311a3268b2003481d7e44bf6c2673d70672100aa",
+      "module": "Paths.Residual",
+      "object": "e8eb4f71a3ba3809e53a8eec1a2cbe87ed9de21351ab4eb0dc5f764a627520ee",
+      "ok": true,
+      "output": "'L128.Paths.Plan.identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.cancelled' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.21622,
+      "source": "9cc486116f3a5702b6c4479504ad68ab570b8488387e7e76aafc34e687dc4c7a",
+      "threads": 1,
+      "utc": "2026-12-12T15:12:01.816457+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Short": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Coefficients": "ae1bd6ef20dbb2380e58e2d3bcc839ad4457816a06c3654b071b9044b359ddc7"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "2e1ce597b16870df9227b810685559d0efce53bbbe5f9553f3f9437c9eaa60bf",
+      "module": "Paths.Short",
+      "object": "81980b686001eeb976b87340e5d8f8842267f26124436fec5a8337b0ecb2c3fb",
+      "ok": true,
+      "output": "'L128.Paths.Plan.Short.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.Short.minor2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.Short.minor3' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.49804,
+      "source": "d0080d8f6b0a09ca7db179ef5f950ca34d6ef308a83e4b257ff34499e4f96ae3",
+      "threads": 1,
+      "utc": "2026-12-12T15:11:10.269646+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Space": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Finite": "c42b38449df084ad2f8ed814addb83691325325ce4eef366c51289ea5792930c"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "5f67e8d5ee6aea48bb173555ce410f72fa9a0cb5df21e068747476ecc5f4cc66",
+      "module": "Paths.Space",
+      "object": "4231bb85d229343adf314da9f0392a660da18f535859ba5b694074105aa9bf73",
+      "ok": true,
+      "output": "'L128.Paths.Kernel.avg_e' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.avg_p' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.36625,
+      "source": "7e27db8123ac11ab0d4ecab57e0e27957149b70bfd11b12cfca8f65fa794878a",
+      "threads": 1,
+      "utc": "2026-12-12T14:33:27.499828+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Spectral": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Uniform": "f71d4b14b41fb34fb386c4149b07fea7b08e122d85c79166b787d1693aaf4cff"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "04479d2f9c8c47bec7d962d434048cac233453eb4048fdd29bd268b8db4b118f",
+      "module": "Paths.Spectral",
+      "object": "ef5816caf16d3e6e22136dea531ee843b6ae9038dc42f680234c86a42d14ea45",
+      "ok": true,
+      "output": "'L128.Paths.Kernel.form_value' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.rayleigh' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.bessel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.spectral' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 5.10946,
+      "source": "6d196595147cf65b3141c8ccb6b429a79c2045bcf1d13ef909c0cafe337be7da",
+      "threads": 1,
+      "utc": "2026-12-12T15:17:02.535077+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Strong": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Space": "5f67e8d5ee6aea48bb173555ce410f72fa9a0cb5df21e068747476ecc5f4cc66"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "86da71ba19793631defe8095dd7a358c02c36d9f0d7d1f4f2e207b8382625238",
+      "module": "Paths.Strong",
+      "object": "d306660523bf385ff7830e2e59e137dacf1911d17f1023ae2a67513e1a34f985",
+      "ok": true,
+      "output": "'L128.Paths.Kernel.path\u2083_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.path\u2084_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 2.63568,
+      "source": "10c6ac88c7fed80ea4ca1560de618acf8ed43f03d023e8372501f1c324c49cd6",
+      "threads": 1,
+      "utc": "2026-12-12T15:30:57.753668+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Sylvester": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.High": "fc2a8b7124624a4517ac65ea83618b501c3ca3de91de23e69744eb26efca3f7b",
+        "Paths.Short": "2e1ce597b16870df9227b810685559d0efce53bbbe5f9553f3f9437c9eaa60bf",
+        "Paths.Wide": "5265f45e42685bb93b3b9443e57adef66bbd419c7a1fed9152f203b8e0a1bb41"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "2dd04bfb5b87bed55670b7d382b647ed853473a0d99b98fe157ffb24cffd89be",
+      "module": "Paths.Sylvester",
+      "object": "023838bb886d335ed3fa38225d2a28cfabc731f1ae2e2f3a55e06c9a21311f1a",
+      "ok": true,
+      "output": "'L128.Paths.Plan.form_property' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.signs' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.44358,
+      "source": "084b3e91541efe2761d2e9e2ff1ab199e44447daaee04f4da7e8da2cf65cc51c",
+      "threads": 1,
+      "utc": "2026-12-12T15:12:34.822068+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Triple": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Independent": "d0ee8c03841e424789fac6ec1a963f27ca1313e09e5926b6fed9bbfa728226d2"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "210d7e289cb53a77684d2ec0217368627c7fac8d8df23ec16af24704e5cb9184",
+      "module": "Paths.Triple",
+      "object": "d1f1c5c5378e968ef6f17fd79a1662fdfe4b50f79e4f339489fc82bca5fe86e3",
+      "ok": true,
+      "output": "'L128.Paths.Kernel.tr_T' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.drop_T' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.idT' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.ipT' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Kernel.iTT' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.46208,
+      "source": "740edca8a4036287316d896630d32305f8be3d45a07e0057b581bcd09ff87616",
+      "threads": 1,
+      "utc": "2026-12-12T14:42:48.621347+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Twins": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Quotient": "d747ab708e3e8e71d4d75c953018f0b631f36a0c9dc9b5828347c5a18252cd9c"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "82fb4a81c50df8d832ae708136e1b7088caf81c6da32c02fc9f331acea08e3d7",
+      "module": "Paths.Twins",
+      "object": "eb60f56a8f4b7a1ac42cbe56e178ef1e4e3cacfb779f90d4352bda56152f5fb9",
+      "ok": true,
+      "output": "'L128.Paths.Plan.Extremal.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.Extremal.mass_equation' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.69912,
+      "source": "516c3e15fb7ace7dc00222efb770ce55ed3bba81ef7fc120e1df3f74de164a5d",
+      "threads": 1,
+      "utc": "2026-12-12T15:22:20.068637+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Uniform": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Mathlib.Topology.Algebra.Ring.Real": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+        "Mathlib.Topology.Order.IntermediateValue": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+        "Paths.Band": "e21438778e7ffcb9510efc86851627774fe8707cada014e223c16b44d1a002b6"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "f71d4b14b41fb34fb386c4149b07fea7b08e122d85c79166b787d1693aaf4cff",
+      "module": "Paths.Uniform",
+      "object": "5156db58c87e628e0eb63997d417d4ed73d17fa1b16a25c891815ed6a17b428b",
+      "ok": true,
+      "output": "'L128.Paths.Plan.parameter' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.parameter_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.strong_path' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.22083,
+      "source": "d1a27d17c92b3934571f5f9798d4b4648b8f5ae181921efc0818ec9bcf2effc8",
+      "threads": 1,
+      "utc": "2026-12-12T15:15:54.611427+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    },
+    "Paths.Wide": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "Paths.Coefficients": "ae1bd6ef20dbb2380e58e2d3bcc839ad4457816a06c3654b071b9044b359ddc7"
+      },
+      "exit": 0,
+      "inputs": {},
+      "key": "5265f45e42685bb93b3b9443e57adef66bbd419c7a1fed9152f203b8e0a1bb41",
+      "module": "Paths.Wide",
+      "object": "81e308ef445647073739c8959f9ebea7048bd199172178345f53912c1e637f53",
+      "ok": true,
+      "output": "'L128.Paths.Plan.Wide.excess' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.Wide.gain' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.Wide.height' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.Wide.regular' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.Wide.monotone' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.Wide.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.Wide.minor2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Paths.Plan.Wide.minor3' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 4.71709,
+      "source": "0efbbd5336d9f63d5f4e8b836e9ade867bd744c6d5165795f72f1f7b59d87e2b",
+      "threads": 1,
+      "utc": "2026-12-12T15:11:06.758256+00:00",
+      "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+    }
+  },
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+}

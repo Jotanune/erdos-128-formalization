@@ -1,0 +1,211 @@
+{
+  "arithmetic": {
+    "blocks": 18,
+    "columns": 353,
+    "distinct_profiles": 107,
+    "entries": 8609,
+    "hosts": 107,
+    "masks": 466,
+    "nonzero_ordered": 28028,
+    "nonzero_upper_triangle": 14407,
+    "normalized_products_sha256": "08b094cb34cde7634e38595ef623f30fac5b016a87befe32c4326b48b35ed632",
+    "normalized_reference_sha256": "8e964b0801f3d6d399a99e4f3cd3bd0acc8a313e4054a185b4803b66d4862448",
+    "ordered_permutations": 539280,
+    "reference_sha256": "acfe0d1b33f36e5b173a74eef6208f5ed77fb99c698b73be2f0b9dd2b4cc6e22",
+    "reference_text_compared": true,
+    "scalar_multiplications": 264035,
+    "text_sha256": "9b9b02ebe4c3e7e0b369612c4e08efe7f189ad764851c0d3472e2553460e2ada"
+  },
+  "axiom_reports": {
+    "Balance.Gram.Batch1": [
+      "'L128.Balance.Gram.batch1' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Balance.Gram.Batch2": [
+      "'L128.Balance.Gram.batch2' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Balance.Gram.Factored": [
+      "'L128.Balance.Gram.factored' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Balance.Gram.Fast": [
+      "'L128.Balance.Gram.readAll_eq' depends on axioms: [propext]",
+      "'L128.Balance.Gram.fast_eq' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Gram.Grouped": [
+      "'L128.Balance.Gram.check_eq' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Gram.Hosts": [
+      "'L128.Balance.Gram.validate_iff' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Balance.Gram.Main": [
+      "'L128.Balance.Gram.paid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Balance.Gram.Positive": [
+      "'L128.Balance.Gram.MatrixBlock.factored' depends on axioms: [propext, Quot.sound]",
+      "'L128.Balance.Gram.observation_map' depends on axioms: [propext, Quot.sound]",
+      "'L128.Balance.Gram.Booklet.Valid.mean' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Balance.Gram.Totals": [
+      "'L128.Balance.Gram.totals' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Balance.Gram.Transport": [
+      "'L128.Balance.Gram.summed' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "compiled_checks": {
+    "Balance.Gram.Batch1": 1,
+    "Balance.Gram.Batch2": 1,
+    "Balance.Gram.Factored": 1
+  },
+  "data": {
+    "HostData/Plain7.lean": "d05299408e82f88202d2e0f2320912f2c93c74711bae8992d0987912b83ddae7",
+    "data/balance/gram.json": "758dff3792c2f2bbba3a601c52d585c35e9faadfda7b66811353eee01a14d368",
+    "data/balance/gram/block01.bin": "e9a5a4e1c2ba0b6a8de66062ca856a2a787ac52d0c039bd4455fbe3669231b28",
+    "data/balance/gram/block02.bin": "27a9b936b06cb2fe78d6111325c84ca73f972378c50c61d6ec2dfde7eceb97dd",
+    "data/balance/gram/block03.bin": "66cc06d2d97bfc679284a243bab4e1b1dde0164326d0ffa9747ba3f5f6982ade",
+    "data/balance/gram/block04.bin": "ca97f21c5cef95f858973724d71b4f335d23eec371478cd9c7401540b7296fc0",
+    "data/balance/gram/block05.bin": "ab1c396a82bc30877cef7c471c594fb4b026beea25bcee5cb4a3441b4e0ebbaf",
+    "data/balance/gram/block06.bin": "d59ae7e376c833cc4741e9c1ef1ffae331e9a7e5b64cabc3ca30df6861564bd0",
+    "data/balance/gram/block07.bin": "4e2da78a6ef7df4b3d6bb2f4dc1ddb5c86c5dc94b8ffaf0b48cca59abeb3cad9",
+    "data/balance/gram/block08.bin": "c4e4057e68c5d7ec5bd0b734cf390817c513d4ad3f162626f4909f82b0fb10b8",
+    "data/balance/gram/block09.bin": "b22561e87b01932de96e033f95ec7714772474ad0325ebdb76d90511c7d431ff",
+    "data/balance/gram/block10.bin": "74d1c04585dea92822f040052becf42a67145495304943ace008c5f5daf44760",
+    "data/balance/gram/block11.bin": "55b1a09184179b02a022c4effc5f52bb4e3371509e370d4092906d4fa885bb32",
+    "data/balance/gram/block12.bin": "41e9628b9fc8239c28cd3e710349afcc6de98a5021fa673e0d8fe9d4aa11c073",
+    "data/balance/gram/block13.bin": "6df4ddcb5ca9a3e48e7c4afba3cc40f2d1aa95d746dd38c509d9135ccdc1f0ab",
+    "data/balance/gram/block14.bin": "8ed72cbbee33b201615e494c1ec58fac689a0edbae95abb6d63cb261d8fd7244",
+    "data/balance/gram/block15.bin": "7b95d6e926319c6542104f1b32c79051eb8127da3f412edbbbc0d8cef193d5cb",
+    "data/balance/gram/block16.bin": "22fe3346ea615e78590aea0cd2d29cdd751a6caba770fdb7596f3360623fa1c2",
+    "data/balance/gram/block17.bin": "2e2825969166e093ab935f323ef81391d71745fa822c34312cd1c603254641cf",
+    "data/balance/gram/block18.bin": "5fad70fce12e118fe0a73e78ea50c4d187a2a42946e6fe20270206c9dc7702b4",
+    "data/balance/gram/costs.bin": "6792d0af221243a9d6ce490ca473a15da0cb9ccfc1d51a069a7204cfafecc39c"
+  },
+  "generator": "a87c29605bec05bd625d57135df76e3d008f211535dd1cd38d8fcc11a99cabef",
+  "modules": 52,
+  "other_modules_containing_native_decide": [],
+  "own": {
+    "Balance.Gram.Batch1": {
+      "axioms": [
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "94e100b66b24cba2dd34f8818684805ae015e5c174a7fadb81b7b7b1b7fc04c8",
+      "object": "95225e422a97370c7f38529f7ff91ee86dbdb7625c0ea29119be3824ae23e6eb",
+      "seconds": 6.63788,
+      "source": "ab8091d88e0c74556e7187a0c48131eb181b3b49525c2d21945eb856a192b95b"
+    },
+    "Balance.Gram.Batch2": {
+      "axioms": [
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "1a3ee74f3f1b98281190367be5e073321f71ca41b20453cabdb4f3e4dfdb8978",
+      "object": "ac3b738c676e1e51c809628bea18063b779edb2dc63036e247cf04738f615979",
+      "seconds": 12.90135,
+      "source": "8c5c494087a3b3fa5e4e472d00745c7be8c2b833293d40823050726d0dd8774a"
+    },
+    "Balance.Gram.Blocks": {
+      "axioms": [],
+      "key": "74d6952eb3a9dc037ff1474dd792ba3614f2998d55e2313ae091370c6a4a6045",
+      "object": "6980a5d30a8cb1da264ef1031f3fcc47d142c55f216bac5e383a8a1f7e154f42",
+      "seconds": 2.51772,
+      "source": "ff4135daeb22c4c8f9feb8b912e2e3b63b002553a75ea24dc1cbd85e32eb9e8b"
+    },
+    "Balance.Gram.Factored": {
+      "axioms": [
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "0a53bd1095da71739aa793c4a9a1cf278437d0324f42fc1bf745c3bedf85cdae",
+      "object": "6ebd6c88af7af799860a5f26206b5974bb507dfb8625e8d00fbdccafd338358a",
+      "seconds": 2.34431,
+      "source": "9134d171db2243d73a9ec888dec0408b48b993f4184c959bd0d4df4e9c853abe"
+    },
+    "Balance.Gram.Fast": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "69bae404f4834b18e82eccfceb66adce13bdfbea70eadf396ce240abd8e8f788",
+      "object": "3e5707418b00c526b5f9b929bf6c22e0aef33f8b60efe6fe0c3719df783b479a",
+      "seconds": 2.64108,
+      "source": "7d1fcca710e4783c4f0fe1c9c33934aded6ce4939e2cfd8bd981702d28f43b24"
+    },
+    "Balance.Gram.Grouped": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "ccb5005aa86f8cb0d64ca627eb1e90aa165a10b0418ca5c6b771311810c05cfe",
+      "object": "3696ce8e88c37861388e0080ecdfa91d8e40f7b6c888e8e343df80ef47c8d6c2",
+      "seconds": 2.27282,
+      "source": "caadbb0ce731664ef33162bbb88f72e87e416a90991e90eaedd28f2f30ce7e91"
+    },
+    "Balance.Gram.Hosts": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "d4fa3ed2d541ebf9ab5305c4426f94c8df23121f3625459c87c055c70558cc9a",
+      "object": "12d5e2efe611cc912e08f1fc9a56b75b0936ab1985dba5ec2df61dc861980e85",
+      "seconds": 2.42442,
+      "source": "1a398aad1d3e42e6108e2fb6bfffd6a3b670f90cee74fe3f2314f289e9cc1f5c"
+    },
+    "Balance.Gram.Main": {
+      "axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "c256dcd0c9d3e0c196f6c640e625855e84b2c47d39072969a93df8bd12248c91",
+      "object": "7f979b7fd059e5ceb4279b334293f0a4f1027543bedd1e5743d7effffbfca4fe",
+      "seconds": 2.93326,
+      "source": "c0749071f68ecb6a57ca204e20946335e68a7cfdaf4cf9211c38f8dfb9f54772"
+    },
+    "Balance.Gram.Positive": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "4b0cda4e3c3f73cb07e778e75e35454c4faa0ff9e292a482e24984f753340a2d",
+      "object": "44bb8a249d7688015e8d80b18ea87e789dc26c0fe487d44bc7c595249778dd12",
+      "seconds": 2.86626,
+      "source": "7dd174ac2be6627c3ed8e4020a1a938a9681956c92330c30825123e9e2bed109"
+    },
+    "Balance.Gram.Reader": {
+      "axioms": [],
+      "key": "1638e41e9377891dbf0576d15df85e2710503bb7c700140ab2b5ad88ef441449",
+      "object": "76747b83a1f5ae8508c887afddd73c0e9075bd3e7a920bbe5f920e49c5b9df52",
+      "seconds": 2.51424,
+      "source": "09eb4076cfa0edac95e03420001d044b9e4dbbe94a169bd475a8033f0b1192f4"
+    },
+    "Balance.Gram.Totals": {
+      "axioms": [
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "3fa83fe8be516e1239b016f8c67c1396e635ee44faf408e545cc2ab86784a6d3",
+      "object": "c1de60c72070b8dc4b40d8b77c215ea412f1e9c06531cec49002de8f84bd66be",
+      "seconds": 2.98089,
+      "source": "89fdf1e51f2b055a551d84a7cafebd8b4e5439ac59d6841255deb08903edfd24"
+    },
+    "Balance.Gram.Transport": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "key": "609c111c982cdcc468a3bf2963fffd2b12be33b173f3e3abb66e4e41b52beb2b",
+      "object": "1160b7cd26df86bbaeccc4c48b0e72738c46e6c8e79a9506120760442f91d80d",
+      "seconds": 2.59565,
+      "source": "de8a3344b8ee5cbe42cb9293bc053c8323cb38469d7511caefe0a7ba4c9f524e"
+    }
+  },
+  "root": "c256dcd0c9d3e0c196f6c640e625855e84b2c47d39072969a93df8bd12248c91",
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+}

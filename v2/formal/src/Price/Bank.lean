@@ -1,0 +1,87 @@
+import Price.Bank.M000
+import Price.Bank.M010
+import Price.Bank.M020
+import Price.Bank.M030
+import Price.Bank.M040
+import Price.Bank.M049
+import Price.Bank.M050
+import Price.Bank.M055
+import Price.Bank.M060
+import Price.Bank.M067
+import Price.Bank.M070
+import Price.Bank.M073
+import Price.Bank.M076
+import Price.Bank.M080
+import Price.Bank.M090
+import Price.Bank.M100
+import Price.Bank.M110
+import Price.Bank.M117
+import Price.Bank.M120
+import Price.Bank.M124
+import Price.Bank.M128
+import Price.Bank.M130
+import Price.Bank.M140
+import Price.Bank.M148
+import Price.Bank.M150
+import Price.Bank.M160
+import Price.Bank.M166
+import Price.Bank.M170
+import Price.Bank.M180
+import Price.Bank.M190
+import Price.Bank.M200
+import Price.Bank.M207
+import Price.Bank.M210
+import Price.Bank.M214
+import Price.Bank.M220
+import Price.Bank.M230
+import Price.Bank.M238
+import Price.Bank.M240
+import Price.Bank.M243
+import Price.Bank.M246
+import Price.Bank.M250
+import Price.Bank.M256
+import Price.Bank.M260
+import Price.Bank.M265
+import Price.Bank.M268
+import Price.Bank.M270
+import Price.Bank.M274
+import Price.Bank.M277
+import Price.Bank.M280
+import Price.Bank.M286
+import Price.Bank.M290
+import Price.Bank.M293
+import Price.Bank.M298
+import Price.Bank.M300
+import Price.Bank.M304
+import Price.Bank.M306
+import Price.Bank.M309
+import Price.Bank.M310
+import Price.Bank.M313
+import Price.Bank.M315
+import Price.Bank.M318
+import Price.Bank.M320
+import Price.Bank.M328
+import Price.Bank.M330
+import Price.Bank.M336
+import Price.Bank.M340
+import Price.Bank.M346
+import Price.Bank.M349
+import Price.Bank.M350
+import Price.Bank.M356
+import Price.Bank.M360
+import Price.Bank.M367
+import Price.Bank.M370
+import Price.Bank.M377
+import Price.Bank.M380
+import Price.Bank.M383
+import Price.Bank.M390
+import Price.Bank.M400
+namespace L128.Bound23.Price.BankData
+set_option maxHeartbeats 0
+set_option maxRecDepth 262144
+set_option Elab.async false
+def measurements : Records := (combine 246 (combine 124 (combine 67 (combine 40 (combine 20 (combine 10 box000 box010) (combine 30 box020 box030)) (combine 50 (combine 49 box040 box049) (combine 55 box050 (combine 60 box055 box060)))) (combine 90 (combine 73 (combine 70 box067 box070) (combine 76 box073 (combine 80 box076 box080))) (combine 110 (combine 100 box090 box100) (combine 117 box110 (combine 120 box117 box120))))) (combine 190 (combine 150 (combine 130 (combine 128 box124 box128) (combine 140 box130 (combine 148 box140 box148))) (combine 166 (combine 160 box150 box160) (combine 170 box166 (combine 180 box170 box180)))) (combine 220 (combine 207 (combine 200 box190 box200) (combine 210 box207 (combine 214 box210 box214))) (combine 238 (combine 230 box220 box230) (combine 240 box238 (combine 243 box240 box243)))))) (combine 313 (combine 280 (combine 265 (combine 256 (combine 250 box246 box250) (combine 260 box256 box260)) (combine 270 (combine 268 box265 box268) (combine 274 box270 (combine 277 box274 box277)))) (combine 300 (combine 290 (combine 286 box280 box286) (combine 293 box290 (combine 298 box293 box298))) (combine 306 (combine 304 box300 box304) (combine 309 box306 (combine 310 box309 box310))))) (combine 350 (combine 330 (combine 318 (combine 315 box313 box315) (combine 320 box318 (combine 328 box320 box328))) (combine 340 (combine 336 box330 box336) (combine 346 box340 (combine 349 box346 box349)))) (combine 377 (combine 360 (combine 356 box350 box356) (combine 367 box360 (combine 370 box367 box370))) (combine 383 (combine 380 box377 box380) (combine 390 box383 (combine 400 box390 box400)))))))
+theorem checked : Statistics 0 410 layout measurements :=
+  (combined (combined (combined (combined (combined (combined box000_ok box010_ok) (combined box020_ok box030_ok)) (combined (combined box040_ok box049_ok) (combined box050_ok (combined box055_ok box060_ok)))) (combined (combined (combined box067_ok box070_ok) (combined box073_ok (combined box076_ok box080_ok))) (combined (combined box090_ok box100_ok) (combined box110_ok (combined box117_ok box120_ok))))) (combined (combined (combined (combined box124_ok box128_ok) (combined box130_ok (combined box140_ok box148_ok))) (combined (combined box150_ok box160_ok) (combined box166_ok (combined box170_ok box180_ok)))) (combined (combined (combined box190_ok box200_ok) (combined box207_ok (combined box210_ok box214_ok))) (combined (combined box220_ok box230_ok) (combined box238_ok (combined box240_ok box243_ok)))))) (combined (combined (combined (combined (combined box246_ok box250_ok) (combined box256_ok box260_ok)) (combined (combined box265_ok box268_ok) (combined box270_ok (combined box274_ok box277_ok)))) (combined (combined (combined box280_ok box286_ok) (combined box290_ok (combined box293_ok box298_ok))) (combined (combined box300_ok box304_ok) (combined box306_ok (combined box309_ok box310_ok))))) (combined (combined (combined (combined box313_ok box315_ok) (combined box318_ok (combined box320_ok box328_ok))) (combined (combined box330_ok box336_ok) (combined box340_ok (combined box346_ok box349_ok)))) (combined (combined (combined box350_ok box356_ok) (combined box360_ok (combined box367_ok box370_ok))) (combined (combined box377_ok box380_ok) (combined box383_ok (combined box390_ok box400_ok)))))))
+#print axioms checked
+end L128.Bound23.Price.BankData

@@ -1,0 +1,1085 @@
+{
+  "root": "ThirdLedger",
+  "modules": {
+    "ThirdSignatures": {
+      "source": "0be21280ece18a27ba35d2802389f4031215d3ebde73ce110c84b943339efab5",
+      "olean": "36fc3cea12fc96533291bfeca3494b30190e7ff9d69d8151c02e54155a1ef72b",
+      "seconds": 5.555613199991058,
+      "earlier_seconds": 2.593152599991299,
+      "imports": [
+        "Rigidity_OccurrenceCensus"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.simultaneous": "'SparseHalfSuite.Graphon.Third.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.activity_moves": "'SparseHalfSuite.Graphon.Third.activity_moves' does not depend on any axioms",
+        "SparseHalfSuite.Graphon.Third.opposed_edge": "'SparseHalfSuite.Graphon.Third.opposed_edge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.signatures": "'SparseHalfSuite.Graphon.Third.signatures' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdColourKernel": {
+      "source": "8c4c406fc991a4b4ad556035de1c8f104412c969248211fdaffcb0d0afd57a65",
+      "olean": "a9cb8962ce0b648132a0f402a352c86a11004084d3dc4d80bd89f141ef5848bc",
+      "seconds": 2.851846599995042,
+      "earlier_seconds": 3.1021114000031957,
+      "imports": [
+        "ThirdSignatures"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Palette.label_four": "'SparseHalfSuite.Graphon.Third.Palette.label_four' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Palette.bit_overlap": "'SparseHalfSuite.Graphon.Third.Palette.bit_overlap' depends on axioms: [propext, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Palette.assigned": "'SparseHalfSuite.Graphon.Third.Palette.assigned' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Palette.colourable": "'SparseHalfSuite.Graphon.Third.Palette.colourable' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdPacking": {
+      "source": "e563abb1a8ad88104d99d28dba54d7f9b01dbd35961513b1f25a66c027d18e9a",
+      "olean": "d4bcec8ce49c99ad4f50b05411d00403d3debddcb75db238a21ef0b75667a16a",
+      "seconds": 3.0837479999900097,
+      "earlier_seconds": 3.2490543000021717,
+      "imports": [
+        "ThirdColourKernel"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Census.row_bit": "'SparseHalfSuite.Graphon.Third.Census.row_bit' depends on axioms: [propext, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Census.weave_bit": "'SparseHalfSuite.Graphon.Third.Census.weave_bit' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Census.new_bit": "'SparseHalfSuite.Graphon.Third.Census.new_bit' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Census.extend": "'SparseHalfSuite.Graphon.Third.Census.extend' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Census.empty": "'SparseHalfSuite.Graphon.Third.Census.empty' depends on axioms: [propext, Quot.sound]"
+      }
+    },
+    "ThirdPermutation": {
+      "source": "37bbae95f6e212c710bb0f69cd0f7869396fe95d8c07267aa8460e4c38c98675",
+      "olean": "c03fbc82502f8197e29b8b0d2377f4ceee065ef488035bc9b4eb4364b489d2ec",
+      "seconds": 2.2382706999924267,
+      "earlier_seconds": 2.1442184999905294,
+      "imports": [
+        "ThirdPacking"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Census.freely": "'SparseHalfSuite.Graphon.Third.Census.freely' depends on axioms: [propext, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Census.cheaper": "'SparseHalfSuite.Graphon.Third.Census.cheaper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Census.order_next": "'SparseHalfSuite.Graphon.Third.Census.order_next' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdFour": {
+      "source": "0738576f832a0c1827e99b7e93bec7eb5713f838fa0121e67989478fd3c42133",
+      "olean": "af446d53d1f725ce0a8b0eb56e2829ff1628576d8d619a787421b29317f16857",
+      "seconds": 2.4138649000087753,
+      "earlier_seconds": 2.515299700011383,
+      "imports": [
+        "ThirdPermutation"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Census.complete_check": "'SparseHalfSuite.Graphon.Third.Census.complete_check' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.actual": "'SparseHalfSuite.Graphon.Third.Census.actual' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Census.outside": "'SparseHalfSuite.Graphon.Third.Census.outside' depends on axioms: [propext, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Census.restrict": "'SparseHalfSuite.Graphon.Third.Census.restrict' depends on axioms: [propext, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Census.block_word": "'SparseHalfSuite.Graphon.Third.Census.block_word' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdWalk": {
+      "source": "616cebcf8f660e514f0f9ddf43da23d508715a7c32830e3f35065f8f15633cae",
+      "olean": "0fa8c129c7d472566070399a0c270640e945d694b5e7e85646b7298345dbf31f",
+      "seconds": 2.723018000004231,
+      "earlier_seconds": 2.6095123999984935,
+      "imports": [
+        "ThirdFour"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Census.no_triangle": "'SparseHalfSuite.Graphon.Third.Census.no_triangle' depends on axioms: [propext, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Census.step": "'SparseHalfSuite.Graphon.Third.Census.step' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Census.exhaust": "'SparseHalfSuite.Graphon.Third.Census.exhaust' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdRep": {
+      "source": "73e4021d3673e1b0a1cd745cffcca1aecdb7f957c9790a87823024d1156eb178",
+      "olean": "5f4ab654e4ed1ffa64e7b4dd962201fb5c5f7be484b9549503120a2881f84e7a",
+      "seconds": 2.197653499999433,
+      "earlier_seconds": 2.2104838999948697,
+      "imports": [
+        "ThirdWalk"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Census.final_bits": "'SparseHalfSuite.Graphon.Third.Census.final_bits' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.represented": "'SparseHalfSuite.Graphon.Third.Census.represented' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Census.glue": "'SparseHalfSuite.Graphon.Third.Census.glue' depends on axioms: [propext, Quot.sound]"
+      }
+    },
+    "ThirdCatalogue": {
+      "source": "f79ed23ec2a778c9855b7c9861d446201425a93fbebaa22c9fb930736d956ae3",
+      "olean": "0fe2bdce4a0efcbcbf1dc5c3c51a9f334463bec65cc3504e31767e595c485ff2",
+      "seconds": 4.479223300004378,
+      "earlier_seconds": 4.4236499999969965,
+      "imports": [
+        "ThirdRep"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Census.reps_valid": "'SparseHalfSuite.Graphon.Third.Census.reps_valid' depends on axioms: [propext, Quot.sound]"
+      }
+    },
+    "ThirdValidate": {
+      "source": "90cdb5375d31c6a648886b7117e8515abc4cb3046abca474944174f0f384e25f",
+      "olean": "71809b0ce9f0f1da099f792a6a55c3d7bd67f185c26e180b1e8b7cd4395a776b",
+      "seconds": 27.383985699998448,
+      "earlier_seconds": 26.486118200002238,
+      "imports": [
+        "ThirdCatalogue"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Census.checked": "'SparseHalfSuite.Graphon.Third.Census.checked' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.accepted": "'SparseHalfSuite.Graphon.Third.Census.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdHead": {
+      "source": "4e6d469c62d9b360d4551683735d67c31179354b3322cf55c4e3c916fa5d5c50",
+      "olean": "c5626a537f444351c2f76ca366415cb112c08c81eb8dfcb554054ade2dc7eb52",
+      "seconds": 3.49586470000213,
+      "earlier_seconds": 3.041769799994654,
+      "imports": [
+        "ThirdCatalogue"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Census.head_check": "'SparseHalfSuite.Graphon.Third.Census.head_check' depends on axioms: [propext]"
+      }
+    },
+    "ThirdBranch00": {
+      "source": "24c30b5a1c76479aa7ad34ed8566d2a55c6277f5801e8ac310a5d01ff96dc3c0",
+      "olean": "593cb65c619c0a6393926abd858710e2804bc71f65ef3339df52e84fe92b7b5b",
+      "seconds": 5.619447899996885,
+      "earlier_seconds": 5.214004199995543,
+      "imports": [
+        "ThirdCatalogue"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Census.branch00": "'SparseHalfSuite.Graphon.Third.Census.branch00' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.branch01": "'SparseHalfSuite.Graphon.Third.Census.branch01' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.branch02": "'SparseHalfSuite.Graphon.Third.Census.branch02' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.branch03": "'SparseHalfSuite.Graphon.Third.Census.branch03' depends on axioms: [propext]"
+      }
+    },
+    "ThirdBranch01": {
+      "source": "36be572752953cedd447c08be38718a28d2bc4b25e16f397778c777fd8dedc72",
+      "olean": "462d723343395e8d8bad585099692aebb769f7ba7a59c47870afe3cc47f4881d",
+      "seconds": 5.337845200003358,
+      "earlier_seconds": 5.16999150000629,
+      "imports": [
+        "ThirdCatalogue"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Census.branch04": "'SparseHalfSuite.Graphon.Third.Census.branch04' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.branch05": "'SparseHalfSuite.Graphon.Third.Census.branch05' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.branch06": "'SparseHalfSuite.Graphon.Third.Census.branch06' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.branch07": "'SparseHalfSuite.Graphon.Third.Census.branch07' depends on axioms: [propext]"
+      }
+    },
+    "ThirdBranch02": {
+      "source": "d52505e35e0027e3ca005ed7b1fd56ad43103ffcc4ad2d5d4db8d4324ff1f2d3",
+      "olean": "cc0b720e7d1fb3d16a8861f14ab52785d0fb930e43db6066de2c8060fefc4679",
+      "seconds": 9.048693599994294,
+      "earlier_seconds": 7.947064199994202,
+      "imports": [
+        "ThirdCatalogue"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Census.branch08": "'SparseHalfSuite.Graphon.Third.Census.branch08' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.branch09": "'SparseHalfSuite.Graphon.Third.Census.branch09' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.branch10": "'SparseHalfSuite.Graphon.Third.Census.branch10' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.branch11": "'SparseHalfSuite.Graphon.Third.Census.branch11' depends on axioms: [propext]"
+      }
+    },
+    "ThirdBranch03": {
+      "source": "a9f521e1e886d83485fdcd970ba0e3bd319b21470a6f647d36c6b34db8308c05",
+      "olean": "91e25a485d4996e9f062fba6dcac79bf3e0d5a86645e25bd1b22a4ac1b90908a",
+      "seconds": 8.108408899992355,
+      "earlier_seconds": 7.624804099992616,
+      "imports": [
+        "ThirdCatalogue"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Census.branch12": "'SparseHalfSuite.Graphon.Third.Census.branch12' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.branch13": "'SparseHalfSuite.Graphon.Third.Census.branch13' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.branch14": "'SparseHalfSuite.Graphon.Third.Census.branch14' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.branch15": "'SparseHalfSuite.Graphon.Third.Census.branch15' depends on axioms: [propext]"
+      }
+    },
+    "ThirdBranch04": {
+      "source": "f4d5ab1cdb3e97bed57a04341be78f8bbba3786c53587c5ed95abdd1a1512a35",
+      "olean": "89da64cdc6052524adfb1bcebac6bf61ad80a7bfdcfa5a56ee9b8af4a613e457",
+      "seconds": 7.691768300006515,
+      "earlier_seconds": 6.55778809999174,
+      "imports": [
+        "ThirdCatalogue"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Census.branch16": "'SparseHalfSuite.Graphon.Third.Census.branch16' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.branch17": "'SparseHalfSuite.Graphon.Third.Census.branch17' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.branch18": "'SparseHalfSuite.Graphon.Third.Census.branch18' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.branch19": "'SparseHalfSuite.Graphon.Third.Census.branch19' depends on axioms: [propext]"
+      }
+    },
+    "ThirdBranch05": {
+      "source": "dc9620cc7bf8e94aa639fad13e540525f872ac2a747b4160b2941651a6f7696e",
+      "olean": "a1ca0dac893fa71284e7f49577893f08ef40831ee943535eed6a58ad14d69ca2",
+      "seconds": 9.63733250000223,
+      "earlier_seconds": 8.265022100007627,
+      "imports": [
+        "ThirdCatalogue"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Census.branch20": "'SparseHalfSuite.Graphon.Third.Census.branch20' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.branch21": "'SparseHalfSuite.Graphon.Third.Census.branch21' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.branch22": "'SparseHalfSuite.Graphon.Third.Census.branch22' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.branch23": "'SparseHalfSuite.Graphon.Third.Census.branch23' depends on axioms: [propext]"
+      }
+    },
+    "ThirdBranch06": {
+      "source": "991a2a37ba29c20bb8ed2dccf2fba2891df602e5a60d1a82a472aac246f32dfc",
+      "olean": "fe78676b5cf00f3735d3198fb94b73ba78523c9fc5c7462ffbcc3651a5c41921",
+      "seconds": 6.567196000003605,
+      "earlier_seconds": 6.436894200000097,
+      "imports": [
+        "ThirdCatalogue"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Census.branch24": "'SparseHalfSuite.Graphon.Third.Census.branch24' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.branch25": "'SparseHalfSuite.Graphon.Third.Census.branch25' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.branch26": "'SparseHalfSuite.Graphon.Third.Census.branch26' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.branch27": "'SparseHalfSuite.Graphon.Third.Census.branch27' depends on axioms: [propext]"
+      }
+    },
+    "ThirdBranch07": {
+      "source": "659909663877fafdbe404cba23b26540bb4e49026a9cf003569de4197c9a9d4a",
+      "olean": "3fb428bb361067492d885b897f264ac276fbb058f2e9594c960e65822283b1f3",
+      "seconds": 8.011138900008518,
+      "earlier_seconds": 7.487838400003966,
+      "imports": [
+        "ThirdCatalogue"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Census.branch28": "'SparseHalfSuite.Graphon.Third.Census.branch28' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.branch29": "'SparseHalfSuite.Graphon.Third.Census.branch29' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.branch30": "'SparseHalfSuite.Graphon.Third.Census.branch30' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.branch31": "'SparseHalfSuite.Graphon.Third.Census.branch31' depends on axioms: [propext]"
+      }
+    },
+    "ThirdBranch08": {
+      "source": "394eaec2846bd84b08e9922d462b16460b4390d32f60a53c0d381eda5e968869",
+      "olean": "498a91c890b394be48b296af7925c90c8fbaddb05830626f9513de354a192fa6",
+      "seconds": 6.164011400003801,
+      "earlier_seconds": 6.165193499997258,
+      "imports": [
+        "ThirdCatalogue"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Census.branch32": "'SparseHalfSuite.Graphon.Third.Census.branch32' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.branch33": "'SparseHalfSuite.Graphon.Third.Census.branch33' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Census.branch34": "'SparseHalfSuite.Graphon.Third.Census.branch34' depends on axioms: [propext]"
+      }
+    },
+    "ThirdCensus": {
+      "source": "4a9aeca358d1ec77607abefb1040b05109080bde9945562862df1ec2558df443",
+      "olean": "6e65e2c494f9f2cf1a8eaf4b6a7803f7ffba2aeb28f988effce123bc588ebf6e",
+      "seconds": 2.3106926000036765,
+      "earlier_seconds": 2.0865021999925375,
+      "imports": [
+        "ThirdValidate",
+        "ThirdHead",
+        "ThirdBranch00",
+        "ThirdBranch01",
+        "ThirdBranch02",
+        "ThirdBranch03",
+        "ThirdBranch04",
+        "ThirdBranch05",
+        "ThirdBranch06",
+        "ThirdBranch07",
+        "ThirdBranch08"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Census.all_walk": "'SparseHalfSuite.Graphon.Third.Census.all_walk' depends on axioms: [propext, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Census.classification": "'SparseHalfSuite.Graphon.Third.Census.classification' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdHexagon": {
+      "source": "0e327ec6e592d240baf3ca353e805deaae7ec8036b37019d93c71eaa63e87952",
+      "olean": "cb0149bae3c58a367a02761ba6f88eec6e1271617c71083b25e9b479e3a68a9b",
+      "seconds": 2.3930625000066357,
+      "earlier_seconds": 2.610208199999761,
+      "imports": [
+        "ThirdSignatures"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Six.isolation": "'SparseHalfSuite.Graphon.Third.Six.isolation' depends on axioms: [propext, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.between": "'SparseHalfSuite.Graphon.Third.Six.between' depends on axioms: [propext, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.touch": "'SparseHalfSuite.Graphon.Third.Six.touch' depends on axioms: [propext, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.variable_core": "'SparseHalfSuite.Graphon.Third.Six.variable_core' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.hub_uniformity": "'SparseHalfSuite.Graphon.Third.Six.hub_uniformity' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdSecond": {
+      "source": "39d8f6a889b524bffa51168ce10b35abf88517596d8ce96f50314ce13652eba2",
+      "olean": "974579906ace46bc0918cb700c27ae1a1fd1ef0a9196c8a6321d7cf867f61e0b",
+      "seconds": 3.660362900001928,
+      "earlier_seconds": 4.048128499998711,
+      "imports": [
+        "ThirdSignatures"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Second.excluded_table": "'SparseHalfSuite.Graphon.Third.Second.excluded_table' depends on axioms: [propext, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Second.middle_table": "'SparseHalfSuite.Graphon.Third.Second.middle_table' depends on axioms: [propext, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Second.remainder": "'SparseHalfSuite.Graphon.Third.Second.remainder' depends on axioms: [propext, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Second.central_touches": "'SparseHalfSuite.Graphon.Third.Second.central_touches' depends on axioms: [propext, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Second.central_dichotomy": "'SparseHalfSuite.Graphon.Third.Second.central_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Second.witness_dichotomy": "'SparseHalfSuite.Graphon.Third.Second.witness_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdPalettes": {
+      "source": "d1dac990bee0fd5f557c827283a5c079043b47d8abcd71888e2acf04e0c35238",
+      "olean": "b3f841db81ba0132c93ff6936583b2d2503e97e64474febe13c42d70ecf32fda",
+      "seconds": 4.254337799997302,
+      "earlier_seconds": 4.232849500011071,
+      "imports": [
+        "ThirdColourKernel"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Palette.clean03": "'SparseHalfSuite.Graphon.Third.Palette.clean03' depends on axioms: [propext, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Palette.clean04": "'SparseHalfSuite.Graphon.Third.Palette.clean04' depends on axioms: [propext, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Palette.clean05": "'SparseHalfSuite.Graphon.Third.Palette.clean05' depends on axioms: [propext, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Palette.clean06": "'SparseHalfSuite.Graphon.Third.Palette.clean06' depends on axioms: [propext, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Palette.clean07": "'SparseHalfSuite.Graphon.Third.Palette.clean07' depends on axioms: [propext, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Palette.clean08": "'SparseHalfSuite.Graphon.Third.Palette.clean08' depends on axioms: [propext, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Palette.clean09": "'SparseHalfSuite.Graphon.Third.Palette.clean09' depends on axioms: [propext, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Palette.clean10": "'SparseHalfSuite.Graphon.Third.Palette.clean10' depends on axioms: [propext, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Palette.clean12": "'SparseHalfSuite.Graphon.Third.Palette.clean12' depends on axioms: [propext, Quot.sound]"
+      }
+    },
+    "ThirdDeficit": {
+      "source": "553ca2db24d6a13694783908dffcfb0fad049e1092796def2903ad9e36e665cb",
+      "olean": "503a73b905f0f7fbaf231baf3e4b131a9696a318ddfcf47c82381d95de8fb32c",
+      "seconds": 5.381898699997691,
+      "earlier_seconds": 5.107153999997536,
+      "imports": [
+        "Rigidity_KernelMomentLimits",
+        "Rigidity_KernelCutBills"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.gap_int": "'SparseHalfSuite.Graphon.Third.gap_int' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.deficit_zero": "'SparseHalfSuite.Graphon.Third.deficit_zero' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.deficit_compare": "'SparseHalfSuite.Graphon.Third.deficit_compare' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.relabel_deficit": "'SparseHalfSuite.Graphon.Third.relabel_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdTraces": {
+      "source": "80122d4ba83b5e5ce5ffa944e9a796465f02e0dada8b65cba2ed4cadfc1da586",
+      "olean": "ed0b255420a02b071375daae54f6355a1da79105f0ed84ace8259829c5f003ea",
+      "seconds": 3.992285799991805,
+      "earlier_seconds": 4.434395300006145,
+      "imports": [
+        "ThirdDeficit"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.trace_iff": "'SparseHalfSuite.Graphon.Third.trace_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.trace_fibres": "'SparseHalfSuite.Graphon.Third.trace_fibres' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.trace_sum": "'SparseHalfSuite.Graphon.Third.trace_sum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.trace_saturation": "'SparseHalfSuite.Graphon.Third.trace_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.shared_trace": "'SparseHalfSuite.Graphon.Third.shared_trace' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdSampling": {
+      "source": "4ff65d7a5bb1070ed8a56642c7c14d8f3ffeb389dd2f6369040f8dd2b1ab8fa2",
+      "olean": "0321db5e3d110faab4379be731fde59c69a6bb087f2e4f45c8bfbb2c185953dd",
+      "seconds": 3.620704500004649,
+      "earlier_seconds": 3.6889019000082044,
+      "imports": [
+        "ThirdTraces",
+        "Mathlib.MeasureTheory.Constructions.Pi"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.single_ae": "'SparseHalfSuite.Graphon.Third.single_ae' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.pair_ae": "'SparseHalfSuite.Graphon.Third.pair_ae' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.section_positive": "'SparseHalfSuite.Graphon.Third.section_positive' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.coordinate_positive": "'SparseHalfSuite.Graphon.Third.coordinate_positive' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdSaturation": {
+      "source": "dd43c39c37815c3a91703d734aa527926154bebc190bf57a30a629fd0b545d8f",
+      "olean": "5a35e805fb89f8ae2a88ca5aaca4ec7761542a2cf50a707851eca65613682090",
+      "seconds": 2.7434133000060683,
+      "earlier_seconds": 4.026954000000842,
+      "imports": [
+        "Rigidity_ChvatalInduced"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.saturated_list": "'SparseHalfSuite.Graphon.Third.saturated_list' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.chvatal_min_degree": "'SparseHalfSuite.Graphon.Third.chvatal_min_degree' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdEquality": {
+      "source": "7c8e4164a6ab91828792017533cf28decd46199b404d5868bdf4e2219c74449b",
+      "olean": "48b876912b3ffff8de7b9181d63050e1784afca1258a39e045575a95b5c23097",
+      "seconds": 5.034199100002297,
+      "earlier_seconds": 6.583699300012086,
+      "imports": [
+        "ThirdDeficit",
+        "Rigidity_KernelFiniteMoments",
+        "Rigidity_GraphonSameWindow"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.petersen_rows": "'SparseHalfSuite.Graphon.Third.petersen_rows' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.petersen_degree": "'SparseHalfSuite.Graphon.Third.petersen_degree' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.high_independence": "'SparseHalfSuite.Graphon.Third.high_independence' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.large_independence_bound": "'SparseHalfSuite.Graphon.Third.large_independence_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdHom": {
+      "source": "4aefcd59a3317f91eea581d25e22c53d151afe5dc7db5c4ed0dd1ea38a792c1a",
+      "olean": "d78dee57cc179b4ae9d0aadda2e230f5cccf98f00e468ede5936ea0bf2fa87fb",
+      "seconds": 2.714348499997868,
+      "earlier_seconds": 3.1614074999961304,
+      "imports": [
+        "ThirdEquality"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.finite_domination": "'SparseHalfSuite.Graphon.Third.finite_domination' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdChvatal": {
+      "source": "1c812186334e943d4369ef29498ef3fd298f7995f1e04086d61e910dd9865899",
+      "olean": "95203edb885d9aac3b2226cf3e3c558202aa56373a83a8faafda5277f8baf797",
+      "seconds": 3.359163400004036,
+      "earlier_seconds": 3.431045699995593,
+      "imports": [
+        "ThirdTraces",
+        "ThirdSaturation",
+        "ThirdHom"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.labelled_fibre": "'SparseHalfSuite.Graphon.Third.labelled_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.label_canonical": "'SparseHalfSuite.Graphon.Third.label_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.chvatal_graphon": "'SparseHalfSuite.Graphon.Third.chvatal_graphon' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdCopies": {
+      "source": "4397244bcab520ca4e135f599c83c1cafb9e187dc1a7c35f07804481878a7c5b",
+      "olean": "d321aaebb32f3d7d1f56f4e6bca3716be52a207ddc62e38182f150b23f622d71",
+      "seconds": 4.088184399995953,
+      "earlier_seconds": 4.105851500004064,
+      "imports": [
+        "ThirdSampling",
+        "ThirdChvatal"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.measurable_copies": "'SparseHalfSuite.Graphon.Third.measurable_copies' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.incident_mass": "'SparseHalfSuite.Graphon.Third.incident_mass' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.occurrence_cover": "'SparseHalfSuite.Graphon.Third.occurrence_cover' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdLimits": {
+      "source": "818836c0ec2f055282511c4c7cb15db6b05a1adc8a9c1bcd2c1662fbc4b17ac6",
+      "olean": "6d779d4af8bfd1a982b3d55f607c04e9225a55687b8c601579e83cb31bc931b2",
+      "seconds": 5.528493899997557,
+      "earlier_seconds": 6.737133399990853,
+      "imports": [
+        "ThirdEquality",
+        "Rigidity_ThirdCompact"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.rectangles_add": "'SparseHalfSuite.Graphon.Third.rectangles_add' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.exclude_pentagon": "'SparseHalfSuite.Graphon.Third.exclude_pentagon' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.deficit_obstruction": "'SparseHalfSuite.Graphon.Third.deficit_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdChvatalPositive": {
+      "source": "7516417debe3e205b6436f93e1dfdd2175731338c38b622174aff29921703a86",
+      "olean": "9fb1befba1a70d0f156eff561ee2555ffb5fc8a7c50aedc824e7be3369684ead",
+      "seconds": 4.564507699993555,
+      "earlier_seconds": 4.420986799988896,
+      "imports": [
+        "ThirdCopies",
+        "ThirdLimits"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.near_data": "'SparseHalfSuite.Graphon.Third.near_data' depends on axioms: [propext, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.chvatal_positive": "'SparseHalfSuite.Graphon.Third.chvatal_positive' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.reduced_obstruction": "'SparseHalfSuite.Graphon.Third.reduced_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdReduction": {
+      "source": "79ffa5b693f8132fec5b8acb2affddd74cabb1fc33362febd8f6bc6399b1589b",
+      "olean": "2cdbb39edb8710444046f1478e122c32955896b6980cd69319df291088c005e8",
+      "seconds": 3.076485900004627,
+      "earlier_seconds": 2.9630708000040613,
+      "imports": [
+        "ThirdHexagon",
+        "ThirdSecond",
+        "ThirdPalettes",
+        "ThirdChvatalPositive",
+        "Rigidity_OccurrenceBound"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.cycle_reduction": "'SparseHalfSuite.Graphon.Third.cycle_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.six_reduction": "'SparseHalfSuite.Graphon.Third.six_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.listed_reduction": "'SparseHalfSuite.Graphon.Third.listed_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.twelve_reduction": "'SparseHalfSuite.Graphon.Third.twelve_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.saturated_reduction": "'SparseHalfSuite.Graphon.Third.saturated_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdObstruction": {
+      "source": "308e6070243fe0fefd8d16932b84d06124154f45658d5c0952a1c1e1692bd6c7",
+      "olean": "c07ac267ecbe7d991357b68a6ba0b2203fe010593cfc5abfe106fe9034bc6d16",
+      "seconds": 2.9178481999988435,
+      "earlier_seconds": 2.561526400008006,
+      "imports": [
+        "ThirdCensus",
+        "ThirdReduction"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.structural_split": "'SparseHalfSuite.Graphon.Third.structural_split' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.endpoint_alternatives": "'SparseHalfSuite.Graphon.Third.endpoint_alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdHexFields": {
+      "source": "1c4fbecf8cf6c4f53c95cd1af1ba0efe374cab34e68a4aa9ce0fa92b5537491a",
+      "olean": "68d29c0c99ca101823ab888b6844627c94d1b79d48a49b0c56d076bd2b8e720e",
+      "seconds": 8.3278025000036,
+      "earlier_seconds": 7.169814299995778,
+      "imports": [
+        "ThirdObstruction"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Six.field_nonneg": "'SparseHalfSuite.Graphon.Third.Six.field_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.field_cap": "'SparseHalfSuite.Graphon.Third.Six.field_cap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.field_gap": "'SparseHalfSuite.Graphon.Third.Six.field_gap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.anti": "'SparseHalfSuite.Graphon.Third.Six.anti' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.exact_degree": "'SparseHalfSuite.Graphon.Third.Six.Ground.exact_degree' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.triples": "'SparseHalfSuite.Graphon.Third.Six.Ground.triples' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.masses": "'SparseHalfSuite.Graphon.Third.Six.Ground.masses' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.pair_mass": "'SparseHalfSuite.Graphon.Third.Six.Ground.pair_mass' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.split": "'SparseHalfSuite.Graphon.Third.Six.Ground.split' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdHexFloor": {
+      "source": "c733791f84aa7899f2b20b3ac3f4b416d1dfeec0c90bef41c2cee33d20e7defb",
+      "olean": "252046c405bc59ab6cb804706f90f3a11baf19406b4d85e5d1603560392553d0",
+      "seconds": 4.398324500012677,
+      "earlier_seconds": 4.602123999997275,
+      "imports": [
+        "ThirdHexFields"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Six.Ground.side_low": "'SparseHalfSuite.Graphon.Third.Six.Ground.side_low' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.side_strict": "'SparseHalfSuite.Graphon.Third.Six.Ground.side_strict' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.outer": "'SparseHalfSuite.Graphon.Third.Six.Ground.outer' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.head_low": "'SparseHalfSuite.Graphon.Third.Six.Ground.head_low' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.cap": "'SparseHalfSuite.Graphon.Third.Six.Ground.cap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.gap_le": "'SparseHalfSuite.Graphon.Third.Six.Ground.gap_le' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.gap_lt": "'SparseHalfSuite.Graphon.Third.Six.Ground.gap_lt' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdHexLoss": {
+      "source": "3d065950d29c682b063b71ad786db1c4ac2d7f13b944ebe04ce739b84e45b207",
+      "olean": "938d4bb89e4e0aad07c4db8fee54d2be6132f0e4e7fd10d8c587b42f26b1f665",
+      "seconds": 3.8585378999996465,
+      "earlier_seconds": 3.559418899996672,
+      "imports": [
+        "ThirdHexFloor"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Six.Ground.absent": "'SparseHalfSuite.Graphon.Third.Six.Ground.absent' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.pair": "'SparseHalfSuite.Graphon.Third.Six.Ground.pair' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.same": "'SparseHalfSuite.Graphon.Third.Six.Ground.same' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.head_side": "'SparseHalfSuite.Graphon.Third.Six.Ground.head_side' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.touching": "'SparseHalfSuite.Graphon.Third.Six.Ground.touching' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.spoke": "'SparseHalfSuite.Graphon.Third.Six.Ground.spoke' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.loss": "'SparseHalfSuite.Graphon.Third.Six.Ground.loss' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdHexSpine": {
+      "source": "6508113372a15a9a44642ef175bc760700ef22f71361ba1ae4e4d222d55b6590",
+      "olean": "a87bcef58b5a340427474ee0a668ca513ce2bc2f7178686e5dc7bf0b62f5ac15",
+      "seconds": 2.9787637000117684,
+      "earlier_seconds": 2.9500463000003947,
+      "imports": [
+        "ThirdHexLoss"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Six.level_path": "'SparseHalfSuite.Graphon.Third.Six.level_path' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.parts": "'SparseHalfSuite.Graphon.Third.Six.parts' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.transfer": "'SparseHalfSuite.Graphon.Third.Six.Ground.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.joined": "'SparseHalfSuite.Graphon.Third.Six.Ground.joined' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.arms": "'SparseHalfSuite.Graphon.Third.Six.Ground.arms' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.same_hub": "'SparseHalfSuite.Graphon.Third.Six.Ground.same_hub' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.bridge": "'SparseHalfSuite.Graphon.Third.Six.Ground.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdHexTwo": {
+      "source": "676c7d8b1f828e2d9b66a48c282d428d263b4eebf45d3c7b4478dd5ce9909de4",
+      "olean": "c1ea248472c8c0e25b9e00289f59e7c0536d9e2bdf655ff2bde5212a4662ca4e",
+      "seconds": 2.9528224999958184,
+      "earlier_seconds": 2.9566346000065096,
+      "imports": [
+        "ThirdHexSpine"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Six.Ground.witness": "'SparseHalfSuite.Graphon.Third.Six.Ground.witness' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.two_active": "'SparseHalfSuite.Graphon.Third.Six.Ground.two_active' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdHexBuyer": {
+      "source": "8d75bf4b8ebc377f4de8d7b7204ff942e7e742ea02475599df1ca5b065544bc5",
+      "olean": "1907d32abaf3431c50e0fd757af7b44d0cf855ddebb80401be80acb8270e5ed3",
+      "seconds": 11.606309099995997,
+      "earlier_seconds": 10.487338099992485,
+      "imports": [
+        "ThirdHexTwo"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Six.ordered_purchase": "'SparseHalfSuite.Graphon.Third.Six.ordered_purchase' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.purchase": "'SparseHalfSuite.Graphon.Third.Six.purchase' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdHexSingle": {
+      "source": "e06634041ea4829986fb37c06ed963e95fa1e8976ab2943593ac64e97b91252d",
+      "olean": "ee9b582951bfbddd1284f279b52dcf607297d70182fd69b983aaeb5c266c799d",
+      "seconds": 3.6060030000080587,
+      "earlier_seconds": 3.499253999994835,
+      "imports": [
+        "ThirdHexBuyer"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Six.Ground.heavy": "'SparseHalfSuite.Graphon.Third.Six.Ground.heavy' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.single": "'SparseHalfSuite.Graphon.Third.Six.Ground.single' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdHexTable": {
+      "source": "78bd373f15470d418c83d6737e79c99f67caff4c435173e0d6e0c55eeba6af58",
+      "olean": "7435fe01f1a6b7267e740596ac54247bf6af265eee66f1348e94630a8fb1380d",
+      "seconds": 3.5187332999921637,
+      "earlier_seconds": 3.4986517000070307,
+      "imports": [
+        "ThirdHexSingle"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Six.injective": "'SparseHalfSuite.Graphon.Third.Six.injective' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Six.order": "'SparseHalfSuite.Graphon.Third.Six.order' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Six.excluded": "'SparseHalfSuite.Graphon.Third.Six.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.charge": "'SparseHalfSuite.Graphon.Third.Six.charge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.cost": "'SparseHalfSuite.Graphon.Third.Six.cost' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdHexReceipt": {
+      "source": "4f59e59aa5b01e24a1695ad570ba7a025bb6d76e9bc793721b3888a4b41315c2",
+      "olean": "76a25a49c0b0c3faa4f9a6a5d38d86156f5bd977bcbe2ed1c7f30946458de796",
+      "seconds": 3.580575300002238,
+      "earlier_seconds": 3.6512459000077797,
+      "imports": [
+        "ThirdHexTable"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Six.reindex": "'SparseHalfSuite.Graphon.Third.Six.reindex' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.upper": "'SparseHalfSuite.Graphon.Third.Six.Ground.upper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.realize": "'SparseHalfSuite.Graphon.Third.Six.Ground.realize' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.single_bound": "'SparseHalfSuite.Graphon.Third.Six.Ground.single_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdHexEnd": {
+      "source": "211b25768815f062349f83355d38f6947476b1613a2a7f874388d35362b89b1b",
+      "olean": "0cf707668e7e5b42b63cff78b0d9ce3482e6e5cd6374f0cb3ea68fad3f3ed3d0",
+      "seconds": 3.467470499992487,
+      "earlier_seconds": 3.461528999992879,
+      "imports": [
+        "ThirdHexReceipt"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Six.conflict": "'SparseHalfSuite.Graphon.Third.Six.conflict' depends on axioms: [propext, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.last_two": "'SparseHalfSuite.Graphon.Third.Six.last_two' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.colours": "'SparseHalfSuite.Graphon.Third.Six.Ground.colours' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.endpoint_reduced": "'SparseHalfSuite.Graphon.Third.Six.endpoint_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdBorderPrice": {
+      "source": "803d5e569d80d40a90f28e839f313b90035afae89702b8b6f763a49b3eadb423",
+      "olean": "5674538d90564af864947aa2f7b4b1f64e0a1b4d9804a19fb8c06763c21cb7a9",
+      "seconds": 6.127205199998571,
+      "earlier_seconds": 5.872186000007787,
+      "imports": [
+        "Rigidity_VegaForm"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Border.ordered_price": "'SparseHalfSuite.Graphon.Third.Border.ordered_price' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.general_price": "'SparseHalfSuite.Graphon.Third.Border.general_price' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.full_price": "'SparseHalfSuite.Graphon.Third.Border.full_price' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.fractional_price": "'SparseHalfSuite.Graphon.Third.Border.fractional_price' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdBorderSelect": {
+      "source": "7cfa8930881d66ea232ce01d16d803787a1843f92ec5a6d6b24b0568999a88f0",
+      "olean": "270b1a4c98e11f020e2576b6f6d6f9fc24e3725fd4998fb3496b8454cfb1d414",
+      "seconds": 5.993551100007608,
+      "earlier_seconds": 5.743213599998853,
+      "imports": [
+        "ThirdBorderPrice"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Border.pivot": "'SparseHalfSuite.Graphon.Third.Border.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.partial_selection": "'SparseHalfSuite.Graphon.Third.Border.partial_selection' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.selection": "'SparseHalfSuite.Graphon.Third.Border.selection' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdBorderProfile": {
+      "source": "75c9471ce14d1f03d167824585204f6229a5af84d263c33f951b13c8714b00f5",
+      "olean": "fe63a1e377a8122982ca48fd4cb4a201226f50320687c81fba6a07b2d617bbfe",
+      "seconds": 3.684430200009956,
+      "earlier_seconds": 3.536305799992988,
+      "imports": [
+        "ThirdBorderSelect"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Border.three": "'SparseHalfSuite.Graphon.Third.Border.three' depends on axioms: [propext, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.three_sum": "'SparseHalfSuite.Graphon.Third.Border.three_sum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.pair_sum": "'SparseHalfSuite.Graphon.Third.Border.pair_sum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.whole_cost": "'SparseHalfSuite.Graphon.Third.Border.whole_cost' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.whole_charge": "'SparseHalfSuite.Graphon.Third.Border.whole_charge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.realize": "'SparseHalfSuite.Graphon.Third.Border.realize' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdBorderDegrees": {
+      "source": "32e6b6345c9bb3d3b79452aeb1a6ecbf3611f3bf9e641fbff38c5342bf0517f6",
+      "olean": "474437375e3bdbf64bc52869b75724c5707a65a1838492344607354f7771f2dd",
+      "seconds": 7.455671300005633,
+      "earlier_seconds": 7.4285604000033345,
+      "imports": [
+        "ThirdBorderProfile"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Border.Setup.centre": "'SparseHalfSuite.Graphon.Third.Border.Setup.centre' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.Setup.other": "'SparseHalfSuite.Graphon.Third.Border.Setup.other' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.Setup.core": "'SparseHalfSuite.Graphon.Third.Border.Setup.core' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.Setup.nonneg": "'SparseHalfSuite.Graphon.Third.Border.Setup.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.Setup.total": "'SparseHalfSuite.Graphon.Third.Border.Setup.total' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.Setup.slack_sum": "'SparseHalfSuite.Graphon.Third.Border.Setup.slack_sum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.Setup.size": "'SparseHalfSuite.Graphon.Third.Border.Setup.size' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.Setup.crossing": "'SparseHalfSuite.Graphon.Third.Border.Setup.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.Setup.component": "'SparseHalfSuite.Graphon.Third.Border.Setup.component' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.Setup.sum_poles": "'SparseHalfSuite.Graphon.Third.Border.Setup.sum_poles' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.Setup.spread": "'SparseHalfSuite.Graphon.Third.Border.Setup.spread' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.Setup.extend": "'SparseHalfSuite.Graphon.Third.Border.Setup.extend' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdBorderSmall": {
+      "source": "886e68ba6a74ac0ec2e6097b77155bfe85fd0d235ede5e4242c1faf1f8ae97cd",
+      "olean": "9631f3c03cf4003eb7b8222dbad19c054d59e16e1a8e4bf720b30a7813293a3a",
+      "seconds": 5.220912999997381,
+      "earlier_seconds": 4.976971699987189,
+      "imports": [
+        "ThirdBorderDegrees",
+        "Rigidity_VegaPublished"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Border.scale_core": "'SparseHalfSuite.Graphon.Third.Border.scale_core' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.side_pick": "'SparseHalfSuite.Graphon.Third.Border.side_pick' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.Setup.tiny": "'SparseHalfSuite.Graphon.Third.Border.Setup.tiny' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.Setup.small_centres": "'SparseHalfSuite.Graphon.Third.Border.Setup.small_centres' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.Setup.published_small_centres": "'SparseHalfSuite.Graphon.Third.Border.Setup.published_small_centres' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]"
+      }
+    },
+    "ThirdVegaBase": {
+      "source": "f12aef0f5fadf1230bf3d0a951996b1d5a88e35f2de9376076ddfb26e50e3c2d",
+      "olean": "468951d5381005753af1fcd454e74c073f7d9fa5a962ffdec1f47572af0fb104",
+      "seconds": 5.367098000002443,
+      "earlier_seconds": 4.995849700004328,
+      "imports": [
+        "ThirdBorderSmall"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Crown.base_ordinary": "'SparseHalfSuite.Graphon.Third.Crown.base_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.symmetry": "'SparseHalfSuite.Graphon.Third.Crown.symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.entries": "'SparseHalfSuite.Graphon.Third.Crown.entries' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.pure": "'SparseHalfSuite.Graphon.Third.Crown.pure' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.noTri": "'SparseHalfSuite.Graphon.Third.Crown.noTri' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.rb": "'SparseHalfSuite.Graphon.Third.Crown.rb' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.bg": "'SparseHalfSuite.Graphon.Third.Crown.bg' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.gr": "'SparseHalfSuite.Graphon.Third.Crown.gr' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdVegaSetup": {
+      "source": "3e2feac2d89d45a4b14247d99c6ddf9ce94a84b3d5c30f27affd35527a2282ff",
+      "olean": "739c3410383817d4579d188a7875cdbef176c358004040d61783456496d79bf5",
+      "seconds": 4.950035000001662,
+      "earlier_seconds": 4.702305400001933,
+      "imports": [
+        "ThirdVegaBase"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Crown.reconstruct": "'SparseHalfSuite.Graphon.Third.Crown.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Weighted.linked": "'SparseHalfSuite.Graphon.Third.Crown.Weighted.linked' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Weighted.setup": "'SparseHalfSuite.Graphon.Third.Crown.Weighted.setup' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Weighted.tiny": "'SparseHalfSuite.Graphon.Third.Crown.Weighted.tiny' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Weighted.small": "'SparseHalfSuite.Graphon.Third.Crown.Weighted.small' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Weighted.finish": "'SparseHalfSuite.Graphon.Third.Crown.Weighted.finish' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Weighted.price_nonneg": "'SparseHalfSuite.Graphon.Third.Crown.Weighted.price_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Weighted.price_total": "'SparseHalfSuite.Graphon.Third.Crown.Weighted.price_total' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Weighted.border_total": "'SparseHalfSuite.Graphon.Third.Crown.Weighted.border_total' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Weighted.both": "'SparseHalfSuite.Graphon.Third.Crown.Weighted.both' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdVegaOmissions": {
+      "source": "53ce50dfe7084496bac5238eea8b7052bccec79e65658d4c8411e0e8d9933c3d",
+      "olean": "3383862c7d5032988068dfb86f7aea9f8327229840f004e2c634e4af7e23a79d",
+      "seconds": 4.485951499998919,
+      "earlier_seconds": 4.179432400007499,
+      "imports": [
+        "ThirdVegaSetup"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Crown.Weighted.omissions": "'SparseHalfSuite.Graphon.Third.Crown.Weighted.omissions' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Weighted.miss_pair": "'SparseHalfSuite.Graphon.Third.Crown.Weighted.miss_pair' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Weighted.blue_large": "'SparseHalfSuite.Graphon.Third.Crown.Weighted.blue_large' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Weighted.red_large": "'SparseHalfSuite.Graphon.Third.Crown.Weighted.red_large' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Weighted.ordered": "'SparseHalfSuite.Graphon.Third.Crown.Weighted.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Weighted.red_finish": "'SparseHalfSuite.Graphon.Third.Crown.Weighted.red_finish' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdVegaTriples": {
+      "source": "4a523f6b7dbed37dff9a5921194a23ac2e5f5c7fc2d0113d9f264b9d55ddd112",
+      "olean": "f4b9661507e02b433685a108ff25b8eb3dcd703a4a4e7b1a6bcab736d33ddde7",
+      "seconds": 3.023721999998088,
+      "earlier_seconds": 3.0433613999921363,
+      "imports": [
+        "ThirdVegaOmissions"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Crown.count_red": "'SparseHalfSuite.Graphon.Third.Crown.count_red' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.count_green": "'SparseHalfSuite.Graphon.Third.Crown.count_green' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdVegaLarge": {
+      "source": "73245a10ecf01524bcc61cc714bb79a9f61d2e56ebbcb255ca5b507b26f0c3af",
+      "olean": "d31526344c159418250b956adddebf5a63e316e2b87b4c0bf6acc2a7faaaf945",
+      "seconds": 3.5476416000019526,
+      "earlier_seconds": 3.5414268000022275,
+      "imports": [
+        "ThirdVegaTriples"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Crown.Weighted.triple": "'SparseHalfSuite.Graphon.Third.Crown.Weighted.triple' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Weighted.two": "'SparseHalfSuite.Graphon.Third.Crown.Weighted.two' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Weighted.high_index": "'SparseHalfSuite.Graphon.Third.Crown.Weighted.high_index' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdVegaRelabel": {
+      "source": "c5d628f442540622d060d608abb658fbfd9166d7299ae3a9940f88a328b4cdd6",
+      "olean": "9bf9734427fdd850200a2c9eafe9e8172197d0fbcbeb48e058bd138dcb23e11a",
+      "seconds": 3.7855970000091475,
+      "earlier_seconds": 3.471163299996988,
+      "imports": [
+        "ThirdVegaLarge"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Crown.relabel_bound": "'SparseHalfSuite.Graphon.Third.Crown.relabel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.adjacency": "'SparseHalfSuite.Graphon.Third.Crown.Small.adjacency' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.rearrange": "'SparseHalfSuite.Graphon.Third.Crown.Small.rearrange' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdVegaPerm": {
+      "source": "54e48011f3b2369a6870e042a1404df73b51cfbb96fde2ac6897f0ad58fd6757",
+      "olean": "891f4af3146ce85ed29e943a6155485b65b17ac7e6ab1478f71c57a0cbcdde63",
+      "seconds": 2.9637794000009308,
+      "earlier_seconds": 2.8869440999988,
+      "imports": [
+        "ThirdVegaRelabel"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Crown.Small.turn_ok": "'SparseHalfSuite.Graphon.Third.Crown.Small.turn_ok' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.back_ok": "'SparseHalfSuite.Graphon.Third.Crown.Small.back_ok' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.flip_ok": "'SparseHalfSuite.Graphon.Third.Crown.Small.flip_ok' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.switch": "'SparseHalfSuite.Graphon.Third.Crown.Small.switch' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdVegaIndex": {
+      "source": "4f3f07c9a0f98eefc2b4d349ac99a5ff45a31e6ad6b48a4bc08dd2307327c182",
+      "olean": "d21fbbc4439a6e84b59104d1a452c127998b6ed71ccf98daecd6a3981f1c711d",
+      "seconds": 5.246921300000395,
+      "earlier_seconds": 5.0324743000091985,
+      "imports": [
+        "ThirdVegaPerm"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Crown.Small.redmass": "'SparseHalfSuite.Graphon.Third.Crown.Small.redmass' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.bluemass": "'SparseHalfSuite.Graphon.Third.Crown.Small.bluemass' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.greenmass": "'SparseHalfSuite.Graphon.Third.Crown.Small.greenmass' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.middlegap": "'SparseHalfSuite.Graphon.Third.Crown.Small.middlegap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.ready": "'SparseHalfSuite.Graphon.Third.Crown.Small.ready' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.bluefinish": "'SparseHalfSuite.Graphon.Third.Crown.Small.bluefinish' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.short": "'SparseHalfSuite.Graphon.Third.Crown.Small.short' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.criterion": "'SparseHalfSuite.Graphon.Third.Crown.Small.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdVegaTwelve": {
+      "source": "52a44d4522bde511ddb3933880be7fdd3535b3b76ffae4c64d309162cfc04342",
+      "olean": "0cd4afac4c385d1da5b47423e63b75387516ca696481e8733bb7316d11b02a7f",
+      "seconds": 5.014755500000319,
+      "earlier_seconds": 5.026601600009599,
+      "imports": [
+        "ThirdVegaIndex"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Crown.Small.oriented13": "'SparseHalfSuite.Graphon.Third.Crown.Small.oriented13' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.thirteen": "'SparseHalfSuite.Graphon.Third.Crown.Small.thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.oriented12": "'SparseHalfSuite.Graphon.Third.Crown.Small.oriented12' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.twelve": "'SparseHalfSuite.Graphon.Third.Crown.Small.twelve' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdVegaPentagon": {
+      "source": "8b3235ac70543a32d79f61520f1cd836df862c5a014986437fa87ec8e9ca15a0",
+      "olean": "e2163592e3b1ea7d97c009a79022ecfb558ef1a0c90e95f420a04fea2c99cd42",
+      "seconds": 3.65479490000871,
+      "earlier_seconds": 3.894906700006686,
+      "imports": [
+        "ThirdVegaTwelve"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Crown.Small.rot_ok": "'SparseHalfSuite.Graphon.Third.Crown.Small.rot_ok' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.rot_x": "'SparseHalfSuite.Graphon.Third.Crown.Small.rot_x' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.Blocked.rotate": "'SparseHalfSuite.Graphon.Third.Crown.Small.Blocked.rotate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.Blocked.shadows": "'SparseHalfSuite.Graphon.Third.Crown.Small.Blocked.shadows' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdVegaPivot": {
+      "source": "5f194bd86b174ee7b42d86e6706b8feae52be9468215ff661b01ed3de4553ca7",
+      "olean": "414756c200c1ddfa598fe86af1c5f0e3ecff1abaf8828ed5970d0be0fedb847c",
+      "seconds": 5.013973300010548,
+      "earlier_seconds": 6.083799300002283,
+      "imports": [
+        "ThirdVegaPentagon"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Crown.Small.Blocked.total": "'SparseHalfSuite.Graphon.Third.Crown.Small.Blocked.total' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.Blocked.selected": "'SparseHalfSuite.Graphon.Third.Crown.Small.Blocked.selected' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.Blocked.missing": "'SparseHalfSuite.Graphon.Third.Crown.Small.Blocked.missing' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.Blocked.short_u": "'SparseHalfSuite.Graphon.Third.Crown.Small.Blocked.short_u' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.Blocked.pentagon": "'SparseHalfSuite.Graphon.Third.Crown.Small.Blocked.pentagon' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdVegaSpokes": {
+      "source": "b881afb03bd9b8167f5f20a408945e07a02275bdc13652fc3d71660828ceb42f",
+      "olean": "90871dd0472cb1ab8f9ffafe9a614c9c1aa882f1c27358304d4f462f2dfd7936",
+      "seconds": 4.6819773000024725,
+      "earlier_seconds": 5.071113999991212,
+      "imports": [
+        "ThirdVegaPivot"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Crown.Small.Blocked.rim": "'SparseHalfSuite.Graphon.Third.Crown.Small.Blocked.rim' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.Blocked.apex_small": "'SparseHalfSuite.Graphon.Third.Crown.Small.Blocked.apex_small' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.charge": "'SparseHalfSuite.Graphon.Third.Crown.Small.charge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.purchasable": "'SparseHalfSuite.Graphon.Third.Crown.Small.purchasable' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.purchase_cost": "'SparseHalfSuite.Graphon.Third.Crown.Small.purchase_cost' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdVega": {
+      "source": "baa210dcb7652c60c01c1b7753190efe51a57196d4c5fa020610e6ec696b8c85",
+      "olean": "92e9a8bb32155d29d1ea25b1b0ee6676f607e1dae8e8feac16736ea852c3dbbf",
+      "seconds": 4.675841500007664,
+      "earlier_seconds": 5.037444000001415,
+      "imports": [
+        "ThirdVegaSpokes"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Crown.Small.Blocked.last": "'SparseHalfSuite.Graphon.Third.Crown.Small.Blocked.last' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.eleven": "'SparseHalfSuite.Graphon.Third.Crown.Small.eleven' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.index_two": "'SparseHalfSuite.Graphon.Third.Crown.Small.index_two' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.weighted_vega": "'SparseHalfSuite.Graphon.Third.Crown.weighted_vega' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdBernstein": {
+      "source": "923e5c1471458f4a8c64343c3b285f668cc84f53dad721608ce2a91d4059c078",
+      "olean": "b957db2e3aef1f433efc2f9b71ce94b742886285375b46e8c920288c066fbf7b",
+      "seconds": 6.331147899996722,
+      "earlier_seconds": 6.15294119999453,
+      "imports": [
+        "ThirdVega"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Rim.positive": "'SparseHalfSuite.Graphon.Third.Rim.positive' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Rim.signs": "'SparseHalfSuite.Graphon.Third.Rim.signs' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Rim.polynomial_margin": "'SparseHalfSuite.Graphon.Third.Rim.polynomial_margin' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Rim.threshold_high": "'SparseHalfSuite.Graphon.Third.Rim.threshold_high' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Rim.strict": "'SparseHalfSuite.Graphon.Third.Rim.strict' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdBlocks": {
+      "source": "79faa484214040532b526a5664db8b7f38f4a84e6dd9fb0e085b39894ea16649",
+      "olean": "6fcd850136e17034fc62160482be2d11ee4dbcc44a04cb36853c8f1def00c3ab",
+      "seconds": 6.448451600008411,
+      "earlier_seconds": 6.308341200012364,
+      "imports": [
+        "ThirdBernstein"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Rim.matched_upper": "'SparseHalfSuite.Graphon.Third.Rim.matched_upper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Rim.whole_bound": "'SparseHalfSuite.Graphon.Third.Rim.whole_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Rim.matched_bound": "'SparseHalfSuite.Graphon.Third.Rim.matched_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Rim.exclusion": "'SparseHalfSuite.Graphon.Third.Rim.exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Rim.circle_budget": "'SparseHalfSuite.Graphon.Third.Rim.circle_budget' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThirdLedger": {
+      "source": "1aa84cc5aa1fd7034cf31f1850b7b524f879304fe13fbb7bc44455c95672c046",
+      "olean": "8c6b1426f39050cc7db848ce8b13d0acc9d4feb3469f0e045f312c3db7844201",
+      "seconds": 9.634130100006587,
+      "earlier_seconds": 9.395343299998785,
+      "imports": [
+        "ThirdHexEnd",
+        "ThirdBlocks"
+      ],
+      "axiom_output": {
+        "SparseHalfSuite.Graphon.Third.Border.Setup.unc": "'SparseHalfSuite.Graphon.Third.Border.Setup.unc' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.Setup.und": "'SparseHalfSuite.Graphon.Third.Border.Setup.und' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.Setup.sl": "'SparseHalfSuite.Graphon.Third.Border.Setup.sl' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Weighted.red_pos": "'SparseHalfSuite.Graphon.Third.Crown.Weighted.red_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Weighted.blue_pos": "'SparseHalfSuite.Graphon.Third.Crown.Weighted.blue_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Weighted.green_pos": "'SparseHalfSuite.Graphon.Third.Crown.Weighted.green_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.bluechoice": "'SparseHalfSuite.Graphon.Third.Crown.Small.bluechoice' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.redchoice": "'SparseHalfSuite.Graphon.Third.Crown.Small.redchoice' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.left_live": "'SparseHalfSuite.Graphon.Third.Crown.Small.left_live' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.right_live": "'SparseHalfSuite.Graphon.Third.Crown.Small.right_live' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.Small.sum_sites": "'SparseHalfSuite.Graphon.Third.Crown.Small.sum_sites' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.different": "'SparseHalfSuite.Graphon.Third.Six.different' depends on axioms: [propext]",
+        "SparseHalfSuite.Graphon.Third.Six.sum9": "'SparseHalfSuite.Graphon.Third.Six.sum9' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.pair_index": "'SparseHalfSuite.Graphon.Third.Six.pair_index' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.large_independence_bound": "'SparseHalfSuite.Graphon.Third.large_independence_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.deficit_obstruction": "'SparseHalfSuite.Graphon.Third.deficit_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.reduced_obstruction": "'SparseHalfSuite.Graphon.Third.reduced_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.chvatal_positive": "'SparseHalfSuite.Graphon.Third.chvatal_positive' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Census.classification": "'SparseHalfSuite.Graphon.Third.Census.classification' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.structural_split": "'SparseHalfSuite.Graphon.Third.structural_split' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.loss": "'SparseHalfSuite.Graphon.Third.Six.Ground.loss' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.two_active": "'SparseHalfSuite.Graphon.Third.Six.Ground.two_active' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.Ground.single_bound": "'SparseHalfSuite.Graphon.Third.Six.Ground.single_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Six.endpoint_reduced": "'SparseHalfSuite.Graphon.Third.Six.endpoint_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Border.Setup.extend": "'SparseHalfSuite.Graphon.Third.Border.Setup.extend' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Crown.weighted_vega": "'SparseHalfSuite.Graphon.Third.Crown.weighted_vega' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Rim.exclusion": "'SparseHalfSuite.Graphon.Third.Rim.exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "SparseHalfSuite.Graphon.Third.Rim.circle_budget": "'SparseHalfSuite.Graphon.Third.Rim.circle_budget' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    }
+  },
+  "ordinary_imports_sha256": "64f93407b00969ae758af12fd2f186120fddd71b9ff0a70cbf339feb21c56d54",
+  "signatures_sha256": "9bcd6c30d9cd2d67fa19d02937303026bd4f8359cc9bfdc23ab0825294fd91da",
+  "statements": [
+    "SparseHalfSuite.Graphon.Third.large_independence_bound",
+    "SparseHalfSuite.Graphon.Third.deficit_obstruction",
+    "SparseHalfSuite.Graphon.Third.reduced_obstruction",
+    "SparseHalfSuite.Graphon.Third.chvatal_positive",
+    "SparseHalfSuite.Graphon.Third.Census.classification",
+    "SparseHalfSuite.Graphon.Third.structural_split",
+    "SparseHalfSuite.Graphon.Third.Six.Ground.loss",
+    "SparseHalfSuite.Graphon.Third.Six.Ground.two_active",
+    "SparseHalfSuite.Graphon.Third.Six.Ground.single_bound",
+    "SparseHalfSuite.Graphon.Third.Six.endpoint_reduced",
+    "SparseHalfSuite.Graphon.Third.Border.Setup.extend",
+    "SparseHalfSuite.Graphon.Third.Crown.weighted_vega",
+    "SparseHalfSuite.Graphon.Third.Rim.exclusion",
+    "SparseHalfSuite.Graphon.Third.Rim.circle_budget"
+  ]
+}

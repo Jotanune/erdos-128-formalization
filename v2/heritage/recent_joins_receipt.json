@@ -1,0 +1,87 @@
+[
+  {
+    "group": "S220",
+    "candidate": "J20u",
+    "pinned_edges": 48,
+    "prices": [
+      37,
+      17,
+      3
+    ],
+    "gram_rows": 96,
+    "guard_endpoints": 154,
+    "affine_links": 38,
+    "charged_coordinates": 820,
+    "fee_units_checked": 37,
+    "rounding": 69,
+    "contribution": [
+      "313558406737581849658924165093/1000000000000000000000000000000",
+      "78389601684384986105357247321/250000000000000000000000000000"
+    ],
+    "previous": [
+      "124539533437813000704145667167/500000000000000000000000000000",
+      "98859992593329015439525784992819/300500109161767476885145582480000"
+    ],
+    "if_beta_at_least_229_over_10000": [
+      "124539533437813000704145667167/500000000000000000000000000000",
+      "10660985829090144933464498476817/34000000000041905237495175809000"
+    ],
+    "receipt_sha256": {
+      "joint": "5950264fdfe06a4d76f93f8e8e72c1d1994abb7c2be7a9974b24b935391ab115",
+      "upper": "453adb208b9883d88199153b430f6abb4f77a4c8d83ee2668bfb8ef189c86024",
+      "candidate": "c3a9feffcb2856c890a6a1405d9cc6440e5bef4fbcb56e3d2ce4b21f3b41e5b8",
+      "geometry": "f77df60743ee5b394815023af3ee5f96e54c4dcabbe9a9bec5a57ac1aaac26fd",
+      "quota": "a5785d187dd79ee763fecabe81f7d9db4dec20fec8213cf6dbf2a393875ba017",
+      "joint_price": "c0212bce80a7eb8c99a396abc33626afa84ff8604af2f3c6608adb106dbbca32"
+    },
+    "reviewed_sources": [
+      "S220G",
+      "S220Q",
+      "S220N"
+    ],
+    "classification": "C",
+    "status": "Exact arithmetic conditional on physical rows, integer Gram columns, the starting interval and the stated external premises. No feasibility or graph is inferred."
+  },
+  {
+    "group": "S223",
+    "candidate": "J22r",
+    "pinned_edges": 48,
+    "prices": [
+      27,
+      12,
+      1
+    ],
+    "gram_rows": 96,
+    "guard_endpoints": 154,
+    "affine_links": 38,
+    "charged_coordinates": 820,
+    "fee_units_checked": 27,
+    "rounding": 64,
+    "contribution": [
+      "307643751717931089206685899659/1000000000000000000000000000000",
+      "307643751717932753183648746101/1000000000000000000000000000000"
+    ],
+    "previous": [
+      "124539533437813000704145667167/500000000000000000000000000000",
+      "10660985829090144933464498476817/34000000000041905237495175809000"
+    ],
+    "if_beta_at_least_229_over_10000": [
+      "124539533437813000704145667167/500000000000000000000000000000",
+      "23791116799517958926966877488671/77333333333326400095988139825000"
+    ],
+    "receipt_sha256": {
+      "joint": "d2ef3033dd306e8d98613048d0eed2f25987b6823e3533ca46a9a4f7bb1bbf3e",
+      "upper": "eb205c02f7da4abfb5aa3b5c4a889c47ad3d2b8f15caa362b4e41a23fa6c7984",
+      "candidate": "29b3054d3990239a69b253e5fa82ce9ef4fadfd9a51299d386aac4ed2a733a87",
+      "geometry": "af7d4bd5675342b1e1b5cbbde98b1d72975108afa60b4d81ec0fc1a794a18def",
+      "quota": "06427e696fbfcc90851e431e9876e435c0360eb42fe38ee282461c0aaa3e66b5",
+      "joint_price": "6c9d428f1a85d72d75fae8988c9aa6438973aa06131c62e38eca806e6d5a5cc5"
+    },
+    "reviewed_sources": [
+      "S223Q",
+      "S223N"
+    ],
+    "classification": "C",
+    "status": "Exact arithmetic conditional on physical rows, integer Gram columns, the starting interval and the stated external premises. No feasibility or graph is inferred."
+  }
+]

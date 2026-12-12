@@ -1,0 +1,58 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+% \MRhref is called by the amsart/book/proc definition of \MR.
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{10}
+
+\bibitem{newman}
+{ashnewmanjones}, \emph{Sparse case of problem 128, induction of edges and degree counts}, \href{https://github.com/lefttosolve2/open-math-agents/tree/1f8c294eb8ce89a1ed00aa916a383fe6b47cfc4a}{Left to Solve, Open Math Agents}, 2026, \texttt{1f8c294}, Apache 2.0.
+
+\bibitem{BCL}
+J{\'o}zsef Balogh, Felix~Christian Clemen, and Bernard Lidick{\'y}, \emph{10 problems for partitions of triangle-free graphs}, European Journal of Combinatorics \textbf{121} (2024), 103841, \url{https://doi.org/10.1016/j.ejc.2023.103841}, \href{https://arxiv.org/abs/2203.15764v1}{arXiv:2203.15764v1}.
+
+\bibitem{problem}
+Thomas~F. Bloom, \emph{{Erd\H{o}s Problems}, problem 128}, \url{https://www.erdosproblems.com/128}, Consulted 12 December 2026.
+
+\bibitem{eriksson}
+Lluis Eriksson, \emph{Sparse halves in triangle-free graphs below 1/40}, AIRR, v1, 2026, \href{https://airr.science/papers/ARR-2026-29E9M584AC9CT82C/versions/v1/}{ARR-2026-29E9M584AC9CT82C}.
+
+\bibitem{garman}
+Drew Garman, \emph{A universal sparse-half bound for triangle-free graphs and two sharp families}, BeaconLight Research, v2, 2026, \href{https://github.com/BeaconLight-Research/beaconlight-lean4-preprints-2027/blob/c0ff9c5dabaf46689d471a731c012b6ef69d2bf2/2027-02-erdos-128/main.tex}{Manuscript, 4 December 2026}.
+
+\bibitem{ks}
+Peter Keevash and Benny Sudakov, \emph{Sparse halves in triangle-free graphs}, Journal of Combinatorial Theory, Series B \textbf{96} (2006), no.~4, 614--620, \url{https://doi.org/10.1016/j.jctb.2005.11.003}.
+
+\bibitem{kri}
+Michael Krivelevich, \emph{On the edge distribution in triangle-free graphs}, Journal of Combinatorial Theory, Series B \textbf{63} (1995), 245--260, \url{https://doi.org/10.1006/jctb.1995.1018}.
+
+\bibitem{certificates}
+Javier N{\'u}{\~n}ez Gallego-Albertos, \emph{Exact certificates and verification programs for the $23/1000$ bound}, \href{https://github.com/Jotanune/erdos-128-formalization/releases/tag/v2.0.0}{GitHub, v2.0.0}, 2026, \url{https://doi.org/10.5281/zenodo.25121164}.
+
+\bibitem{old}
+\bysame, \emph{Sparse halves in triangle-free graphs. {An} exact rational upper bound of 477/20000 and formal research archive}, Zenodo, v1.1.1, 2026, \url{https://doi.org/10.5281/zenodo.24835233}.
+
+\bibitem{selection}
+\bysame, \emph{Sparse selections of fixed mass with prescribed marginals in triangle-free graphs}, Companion paper in the same research archive, 2026, \url{https://doi.org/10.5281/zenodo.25121164}.
+
+\bibitem{cutprofiles}
+{qper74}, \emph{Filling a cut by independent sets and bounding the variance of the other shore}, Public proof notes, 1 December, revision \texttt{dc4c689}, 2026, \href{https://github.com/qper74/erdos-128-sparse-halves/blob/dc4c689fb9a9efa390d7d7d37356c3515521cbc4/problems/erdos-128/cut_profiles.md\#L57-L88}{\texttt{cut\_profiles.md}, 57--88}.
+
+\bibitem{qper}
+\bysame, \emph{Sparse halves in triangle-free graphs}, Public research draft and integer certificates, 2026, \url{https://github.com/qper74/erdos-128-sparse-halves}.
+
+\bibitem{flag}
+Alexander Razborov, \emph{Flag algebras}, Journal of Symbolic Logic \textbf{72} (2007), no.~4, 1239--1282, \url{https://doi.org/10.2178/jsl/1203350785}.
+
+\bibitem{raz}
+\bysame, \emph{More about sparse halves in triangle-free graphs}, Sbornik: Mathematics \textbf{213} (2022), no.~1, 109--128, \url{https://doi.org/10.1070/SM9615}.
+
+\bibitem{sonny}
+{Sonny}, \emph{Unconditional 253/10000 sparse halves in triangle-free graphs}, Zenodo, v1.0.0, 2026, \url{https://doi.org/10.5281/zenodo.24632351}.
+
+\bibitem{wiseman}
+Chris Wiseman, \emph{Unconditional all-$n$ 1/39 sparse-halves bound for {Erd\H{o}s} problem 128}, Palomar Registry, 2026, \href{https://delphi.science/r/palomar/PALOMAR-2026-12-04-000057}{PALOMAR-2026-12-04-000057}, \href{https://github.com/wiseguy325/formal-conjectures/blob/def2cb9d10dc1b53c45e0ac7fe21f18be63f0fd9/erdos_128_constant_39/Solution.lean}{\texttt{Solution.lean}}.
+
+\end{thebibliography}

@@ -1,0 +1,65 @@
+{
+  "central_withdrawals": 52,
+  "western_nonnegative_after_removing_the_common_nine_position_row": 589,
+  "wrapper": [
+    {
+      "code": 1,
+      "rejected_for": "Verification requires assertions",
+      "test": "optimized -O"
+    },
+    {
+      "code": 1,
+      "rejected_for": "Verification requires assertions",
+      "test": "optimized -OO"
+    },
+    {
+      "code": 1,
+      "rejected_for": "incorrect or missing CODEX_NATIVE_RESEARCH/density/S110/audit.py",
+      "test": "single extra newline in reader"
+    },
+    {
+      "code": 1,
+      "rejected_for": "unexpected payload index",
+      "test": "payload digest replaced"
+    },
+    {
+      "code": 1,
+      "rejected_for": "S172G table hash",
+      "test": "negated first table entry in the isolated comparison"
+    }
+  ],
+  "wrong_slope": {
+    "aut": 8,
+    "buy": 39127674093695612050092203520,
+    "ceiling": "157107/500000",
+    "clipped_buy": 40661456470484859599761866240,
+    "masks": [
+      768,
+      768,
+      640,
+      640,
+      96,
+      784,
+      656,
+      332,
+      163,
+      111
+    ],
+    "minimum": -1533716105265335488665044160,
+    "negative": 4183,
+    "original": 66271523912061004618560,
+    "residues": "e051f02297a0e4f1dce8de167a0f35c28877a7ab3e003fa42c5aacb2ad4f0cfa",
+    "slope": "111107/500000",
+    "tail": [
+      "-787/25000000",
+      "-58607/500000"
+    ],
+    "witness": 11685,
+    "zero": 0
+  },
+  "zero_site": {
+    "corrected_fraction": "1/5",
+    "energy_change": "0",
+    "raw_fraction": "-1/20"
+  }
+}

@@ -1,0 +1,1164 @@
+{
+  "bernstein": "3ea5317d365568dfb74926e6d2ab0b5665d8527f2ad0dfa4f60c592985cd476b",
+  "external": "L128.Selection.Partitions",
+  "kernel": {
+    "L128.Selection.Small.atom_avg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.atom_mass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.center_energy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.complement_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.contraction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.delta_avg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.displacement_avg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.displacement_mass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.drift_cross": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.drift_scaled": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.energy_scaled": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.feasible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.gamma_cross": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.linear_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.margin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.mean": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.moment_formula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.norm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.penalty_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.probability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.quadratic_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.raw_energy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.ray": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.row_energy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.self_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.shift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.signal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.tilt_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.tilt_law": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.tilt_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Small.variance_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Split.cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Split.cross": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Split.masses": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Split.missing_edges": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Split.omit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Split.portion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Split.total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.Split.upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.UnitData.best": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.UnitData.by_half": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.UnitData.by_neighbour": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.UnitData.by_third": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.UnitData.mean": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.UnitData.parts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.UnitData.range": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.UnitData.square": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.affine": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.atom_coeff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.bern2_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.bern3_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.bern4_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.bern5_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.bern7_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.big_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.blend_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.by_parts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.centered_second": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.charge_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.charge_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.closed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.combine": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.complement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.coordinate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.cut_selection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.degree_range": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.divisible_clones": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.edge0_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.edge1_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.edge2_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.edge_floor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.edge_law": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.entry00_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.entry01_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.entry02_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.entry03_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.entry04_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.entry05_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.entry10_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.entry11_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.entry12_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.entry13_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.entry14_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.entry15_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.entry20_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.entry21_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.entry22_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.entry23_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.entry24_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.entry25_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.exterior_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.exterior_secant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.finite_law": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.first_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.first_gap_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.first_gap_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.first_gap_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.first_gap_3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.half": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.interpolate_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.large_neighbourhood": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.last_gap_high": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.last_gap_high_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.last_gap_high_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.last_gap_low": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.last_gap_low_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.linear_selection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.majority": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.mass_max": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.middle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.minor_endpoints": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.mix_two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.neigh_split": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.no_large_site": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.normalized_law": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.oneEdge_energy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.rational_columns": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.rational_scaled": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.real_columns": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.remove_sites": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.scaled_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.second_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.second_gap_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.second_gap_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.second_gap_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.second_gap_3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.selection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.sharpness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.small": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.small_scalar": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.split_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.thin_half": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.third": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.third_charge_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.third_gap_high": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.third_gap_high_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.third_gap_low": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.third_gap_low_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.with_mean": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "L128.Selection.young_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "lean": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)",
+  "mathlib": "308445d7985027f538e281e18df29ca16ede2ba3",
+  "modules": {
+    "Erdos128.BCLTransfer": {
+      "imports": [
+        "Erdos128.OriginalMoment"
+      ],
+      "source": "125fa59ae06c6a9ab1b5ed8d3d8cbf2127c122311a60caa8fea0a57b7253b0c9"
+    },
+    "Erdos128.BCLWeightedTransfer": {
+      "imports": [
+        "Erdos128.BCLTransfer",
+        "Mathlib.Topology.Algebra.Ring.Real",
+        "Mathlib.Topology.Order.Basic",
+        "Mathlib.Topology.ContinuousOn",
+        "Mathlib.Data.Fintype.BigOperators",
+        "Mathlib.Algebra.Order.BigOperators.Ring.Finset"
+      ],
+      "source": "a231259e1747b61f7d8d876fe71e0048a8b4616a954ec4f870122e47018afcff"
+    },
+    "Erdos128.BoundaryGuard": {
+      "imports": [
+        "Mathlib.Data.Real.Basic",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ],
+      "source": "bcd309a8b32595d9b5511b4c502da42ed41bd8003ad582ac67d3f5f478bc2108"
+    },
+    "Erdos128.CutHalves": {
+      "imports": [
+        "Erdos128.Definitions",
+        "Mathlib.Tactic.FieldSimp"
+      ],
+      "source": "5a2d0e352f66fbd605a536d92ca0e54ab68ff1ec4603ed57fe73b12f159f207a"
+    },
+    "Erdos128.Definitions": {
+      "imports": [
+        "Mathlib.Combinatorics.SimpleGraph.Basic",
+        "Mathlib.Data.Real.Basic",
+        "Mathlib.Algebra.BigOperators.Field",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Positivity"
+      ],
+      "source": "43f3750bd8390431d178d9c014b40d1da347ae529c0a91899d821017dec554dc"
+    },
+    "Erdos128.DegreeLaw": {
+      "imports": [
+        "Erdos128.PhysicalDuality",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Sigma"
+      ],
+      "source": "5b813430a3ed588fca4cf12feca02e652f5dab32b1fb5baa95e558de07151282"
+    },
+    "Erdos128.DeletedCutCompletion": {
+      "imports": [
+        "Erdos128.IndependentCompletion"
+      ],
+      "source": "4901ab9c4ceaf150317dbf1ed3330cd89a64698f4860b821f2813ece4d8dd288"
+    },
+    "Erdos128.EdgeVariance": {
+      "imports": [
+        "Erdos128.IndependentCompletion",
+        "Erdos128.DegreeLaw",
+        "Mathlib.Data.Fintype.BigOperators"
+      ],
+      "source": "7e00a68e402e7ff609d3d8257f4fad3261cea754e407ab0c4895a3f02b68e392"
+    },
+    "Erdos128.GramFactor": {
+      "imports": [
+        "Erdos128.Definitions",
+        "Mathlib.Algebra.Order.BigOperators.Ring.Finset",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Sigma"
+      ],
+      "source": "58a62122e2f5895a9aba55512e8c87ce7be31aecfcf8256d72e9da6fc10f5ccd"
+    },
+    "Erdos128.GraphMoment": {
+      "imports": [
+        "Erdos128.Definitions"
+      ],
+      "source": "84df76e493a4f23e47b4b6160e984519606721817aaa34c1d158c112d2b71ca7"
+    },
+    "Erdos128.IndependentCompletion": {
+      "imports": [
+        "Erdos128.WeightedMantel",
+        "Erdos128.PhysicalDuality",
+        "Erdos128.UniformPurity",
+        "Mathlib.Data.Fintype.Powerset"
+      ],
+      "source": "d7102f9a4e2186aec7633d37760d16fcaa4a8aa333aa89cd7a15a46aaa07963f"
+    },
+    "Erdos128.MixedMoment": {
+      "imports": [
+        "Erdos128.OriginalMoment"
+      ],
+      "source": "ddc8f1ad36c8a5595e1004ee9780ab9dc21b93ce51302f36cc4eaaa6098ff9cd"
+    },
+    "Erdos128.NormalizedMoment": {
+      "imports": [
+        "Erdos128.GraphMoment",
+        "Erdos128.CutHalves"
+      ],
+      "source": "5a467eb3df84df7541b6e747b9a0e6c21c006f13541a7d4a7054a3e1c3174cfc"
+    },
+    "Erdos128.OriginalDomain": {
+      "imports": [
+        "Erdos128.DeletedCutCompletion",
+        "Erdos128.OuterReduction",
+        "Erdos128.BoundaryGuard"
+      ],
+      "source": "9c6fe5415020afed9cd2b6a8d1c8c1806be602ef0de9e4f95cb616827a434481"
+    },
+    "Erdos128.OriginalMoment": {
+      "imports": [
+        "Erdos128.PureProfiles"
+      ],
+      "source": "088e1436d807410f81d7ba64eb0f7550c5ab8ed638d32e498a86b7ca9e6e2542"
+    },
+    "Erdos128.OuterReduction": {
+      "imports": [
+        "Erdos128.IndependentCompletion",
+        "Erdos128.MixedMoment"
+      ],
+      "source": "86519e8a02a28bd2e533c1bfd1fdbabfce185963737a1d1dc7caa1606cac46a4"
+    },
+    "Erdos128.PhysicalDuality": {
+      "imports": [
+        "Erdos128.MixedMoment",
+        "Erdos128.NormalizedMoment"
+      ],
+      "source": "53e9886ca93712d57a1b02744f9380599d812cbc8871122eb253955f695d569f"
+    },
+    "Erdos128.PureProfiles": {
+      "imports": [
+        "Erdos128.NormalizedMoment"
+      ],
+      "source": "0aa48d33a5d6bf221e1d3d5ca3db3ee734e4cfc7ba622fec65994b0f2f9d7285"
+    },
+    "Erdos128.UniformPurity": {
+      "imports": [
+        "Erdos128.GramFactor",
+        "Erdos128.PhysicalDuality",
+        "Mathlib.Data.Finset.Max"
+      ],
+      "source": "3fa894ff2bfeb61b881a061c3cae86af201bc769804f83325e8005004eecafab"
+    },
+    "Erdos128.WeightedMantel": {
+      "imports": [
+        "Erdos128.OriginalMoment"
+      ],
+      "source": "3e2193c6a655c161abe88a0d4a301803a845978900ea12c8560a27e8866be0a3"
+    },
+    "Selection.Basis": {
+      "imports": [
+        "Selection.Transfer",
+        "Universal.Filling"
+      ],
+      "source": "6f6d5018b8ec59076047fcb1129552191f94e600cdd6076998dd40bdbbc8874f"
+    },
+    "Selection.Bernstein": {
+      "imports": [
+        "Verify.Bernstein"
+      ],
+      "source": "a8ff1e6899f3ba61bba84065d200bd3271495e1d887ef731d98d46006608b9d3"
+    },
+    "Selection.Big": {
+      "imports": [
+        "Selection.Cut"
+      ],
+      "source": "da27344b2212c3ae11712ef686d94b601b2e1ad7bc6acc2cd26362e03b649c2e"
+    },
+    "Selection.Center": {
+      "imports": [
+        "Selection.Feasible"
+      ],
+      "source": "a03c8a8547d2ccb367423cf7fa4af4811cdae01118b1502f620fbd920c9b735c"
+    },
+    "Selection.Charges": {
+      "imports": [
+        "Selection.SplitGap",
+        "Selection.Direct"
+      ],
+      "source": "fb51d3497cf11fa72cbc8e03e5e203b376a57e0e524dab5016872576034bba08"
+    },
+    "Selection.Columns": {
+      "imports": [
+        "Selection.Input",
+        "Erdos128.BCLWeightedTransfer"
+      ],
+      "source": "9a36f58ce5a3cfc0b7eb70017cb768707ef1718b12204df1c23182c50f0ff824"
+    },
+    "Selection.Contraction": {
+      "imports": [
+        "Selection.Variance"
+      ],
+      "source": "65361dc9e555c356f8a0d6ae59a918573b045931646661c2b4cf800ed41e0575"
+    },
+    "Selection.Corollaries": {
+      "imports": [
+        "Selection.Sharpness"
+      ],
+      "source": "78af67f45708f4f70beca73809df855742509bb03c1e7c3be1fe847126f727f4"
+    },
+    "Selection.Cut": {
+      "imports": [
+        "Selection.Laws",
+        "Universal.Filling"
+      ],
+      "source": "5e72d76d4dc8eb52ee8262ceec62f582eb3b3f0735edec0577b068e394a02609"
+    },
+    "Selection.Direct": {
+      "imports": [
+        "Selection.UnitData",
+        "Selection.ThirdGap"
+      ],
+      "source": "a85407b26408f578e68ef1589a6bf1eae6d89aaa9e27cc8817fafe42cf8a9abb"
+    },
+    "Selection.Feasible": {
+      "imports": [
+        "Selection.Kernel"
+      ],
+      "source": "032ef5872580c1ba2bc1847df139a32d191995b800d2069fdd6ab9e533e5332c"
+    },
+    "Selection.FinalGap": {
+      "imports": [
+        "Selection.Bernstein"
+      ],
+      "source": "b19e2dd4d5cd9d0da05ba9f26feb7d6ab829b48b48e23e4456991651374ffd05"
+    },
+    "Selection.Input": {
+      "imports": [
+        "Universal.Sampling"
+      ],
+      "source": "0b5eaa65c34e19a619fd552d6b94becec92a7f6c46cf45ebb570b80df595d83d"
+    },
+    "Selection.Kernel": {
+      "imports": [
+        "Selection.Middle"
+      ],
+      "source": "2af4931c67150f36d8842ba5bbc64690929c8aed9377dfa23659de4f7ad2d707"
+    },
+    "Selection.Laws": {
+      "imports": [
+        "Selection.Basis"
+      ],
+      "source": "2a94ccc883c1c0fa7ff85c579d8aef010beeb198f2896da4862b486ec36c21d1"
+    },
+    "Selection.Main": {
+      "imports": [
+        "Selection.Small"
+      ],
+      "source": "0da70749c82601fe465cdab69f10f735681bb3a2f5e41f9f5ec8d62f02e676dd"
+    },
+    "Selection.Majority": {
+      "imports": [
+        "Selection.Minor"
+      ],
+      "source": "7f92be02f6895d3f6a56168d7b2c588bad8243740d679c5bae2bfc116d2ce0bd"
+    },
+    "Selection.Middle": {
+      "imports": [
+        "Selection.Charges"
+      ],
+      "source": "584c907835d959979afbdc92678063405f221234606b39dbd2fb8b374e46f8d7"
+    },
+    "Selection.Minor": {
+      "imports": [
+        "Selection.Big",
+        "Selection.MinorGap"
+      ],
+      "source": "7f88c341071d16825eb8f90bdfe4f983415939168228cb6be3b56c02f741f2fb"
+    },
+    "Selection.MinorGap": {
+      "imports": [
+        "Selection.Bernstein"
+      ],
+      "source": "8e306d61992b8c97fd5dad374d4edf1d933e60ef85fa6ff14edc30ee320016a9"
+    },
+    "Selection.Sharpness": {
+      "imports": [
+        "Selection.Main"
+      ],
+      "source": "57fcf7f772fcaaf15ceb2ed156565bf08052ec2615a34febb7678db7e62c71e6"
+    },
+    "Selection.Small": {
+      "imports": [
+        "Selection.Contraction",
+        "Selection.FinalGap"
+      ],
+      "source": "a0c814cd22f70eeec5bbac14c5a725a09825bf8232ef731676f726cc9be5225f"
+    },
+    "Selection.SplitEdge0": {
+      "imports": [
+        "Selection.SplitLayer0"
+      ],
+      "source": "8fe82ad6be7efabf7af470d0fcc83daf08cddc09acbd8741db2c89228f0e46ab"
+    },
+    "Selection.SplitEdge1": {
+      "imports": [
+        "Selection.SplitLayer1"
+      ],
+      "source": "bfdcb16a9d1f2976ff64649718d1232e0bc59fc1aa6a76174442b4f3094c5ca1"
+    },
+    "Selection.SplitEdge2": {
+      "imports": [
+        "Selection.SplitLayer2"
+      ],
+      "source": "3d423f1c16d167f61b8a130181f358842b8e1589e046f94b18e894be0077d9d3"
+    },
+    "Selection.SplitFormula": {
+      "imports": [
+        "Selection.Bernstein"
+      ],
+      "source": "4a19a532ba9eee7c33dd2a9a621a75fbee1dc91ecc385d2d4e099e3c4efc3681"
+    },
+    "Selection.SplitGap": {
+      "imports": [
+        "Selection.SplitEdge0",
+        "Selection.SplitEdge1",
+        "Selection.SplitEdge2"
+      ],
+      "source": "9812c2298e943f49c794c53cdd1fd5bb90504e12c08c5c0a6cc582b5274814bd"
+    },
+    "Selection.SplitLayer0": {
+      "imports": [
+        "Selection.SplitFormula"
+      ],
+      "source": "e0bd20701f9f8262842fd80b7b6040e7156616c881d4bade3fbca1a2a64f0811"
+    },
+    "Selection.SplitLayer1": {
+      "imports": [
+        "Selection.SplitFormula"
+      ],
+      "source": "c4f1d64802f9e7230124993a3a4990393fe16686d84222a7c9f0b6d4c947cbb0"
+    },
+    "Selection.SplitLayer2": {
+      "imports": [
+        "Selection.SplitFormula"
+      ],
+      "source": "ceeafb215b97f48531b57e4755463d66df3003a35953460df8f05f164831ffd7"
+    },
+    "Selection.ThirdGap": {
+      "imports": [
+        "Selection.Bernstein"
+      ],
+      "source": "ae787a8d3f8d3148e93bddd410057e2055a64a4763505bd30f1773888eaf60e1"
+    },
+    "Selection.Transfer": {
+      "imports": [
+        "Selection.Columns"
+      ],
+      "source": "5a9c955149841bc56b4181eaaebae4964591016ea1579946ddbd1de549a6fce3"
+    },
+    "Selection.UnitData": {
+      "imports": [
+        "Selection.Majority"
+      ],
+      "source": "cf5470349f24ae067ff14f394f3d78aa0542469ee6313ef66e86de64ba6548ea"
+    },
+    "Selection.Variance": {
+      "imports": [
+        "Selection.Center"
+      ],
+      "source": "e531185ac904244431c08ccac90d98aa528dd51064b6d9a3237f3f9db6c280e7"
+    },
+    "Universal.Centered": {
+      "imports": [
+        "Universal.Moments"
+      ],
+      "source": "4235c98ddfd8d033c2fedbeab87335c1567cb52c944e136329732f8d5465358a"
+    },
+    "Universal.Deletion": {
+      "imports": [
+        "Universal.Density"
+      ],
+      "source": "651473730535b4e3dde52ff68e0db9a556abb2692bfae0e50ff2b30c0343afea"
+    },
+    "Universal.Density": {
+      "imports": [
+        "Erdos128.OriginalDomain",
+        "Verify.Cover"
+      ],
+      "source": "5f248d0966b0cae88303b6d1bec5ac1207d4b38133a4b2018d69ba0e9c7dfac8"
+    },
+    "Universal.Filling": {
+      "imports": [
+        "Universal.Quota",
+        "Erdos128.EdgeVariance",
+        "Mathlib.Data.Real.Archimedean"
+      ],
+      "source": "bc1a2b11a25fb918655f51a0099f72f1d7bf7e10eefd7e4c3583d0d5af6735db"
+    },
+    "Universal.Moments": {
+      "imports": [
+        "Universal.Deletion",
+        "Verify.Flags"
+      ],
+      "source": "1fd700f2f3b4989347f3bc6a54799150ce44b536947ba1daec9cca2822725ce2"
+    },
+    "Universal.Quota": {
+      "imports": [
+        "Universal.SignedHalf",
+        "Universal.SmallQuota"
+      ],
+      "source": "7d0e6c7c777f97c2a98991516dc602807a7e74a24fd99a7219d44800faf84302"
+    },
+    "Universal.Sampling": {
+      "imports": [
+        "Universal.Centered",
+        "Mathlib.Data.Fintype.Option"
+      ],
+      "source": "cd077ac53183d5dfd6d24744923b6f8d04e5be0eba0eb7369a2ba1af2a369a7c"
+    },
+    "Universal.SignedHalf": {
+      "imports": [
+        "Universal.Sampling"
+      ],
+      "source": "02074584d65b4630903b1496b23212ff2b29859612741c9a1bedb51e069888fc"
+    },
+    "Universal.SmallQuota": {
+      "imports": [
+        "Universal.Sampling"
+      ],
+      "source": "f6fb3e812a6893662beae0ee4b2d3e635af37f103dae470bca4a93e00a1e22f6"
+    },
+    "Verify.Bernstein": {
+      "imports": [
+        "Mathlib.Data.Real.Basic",
+        "Mathlib.Data.Rat.Cast.Order",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Positivity"
+      ],
+      "source": "9bee174ee64760dbe9afea0b95f083b38551a8d4eeed3620b422b4aecf8358ed"
+    },
+    "Verify.Cover": {
+      "imports": [
+        "Verify.Bernstein"
+      ],
+      "source": "c4beab3fd36fb7aa1d0c2e1af26d2b09a39679c9caba17ce2d6edaa2d29b826c"
+    },
+    "Verify.Flags": {
+      "imports": [
+        "Erdos128.PhysicalDuality",
+        "Mathlib.Data.Fintype.BigOperators"
+      ],
+      "source": "1545350b6c2a45687aa5dbb55ab78ed8db3407b61ed88f3b6c3c3872ed814cd9"
+    }
+  },
+  "root": "Selection.Corollaries"
+}

@@ -1,0 +1,1253 @@
+\pdfoutput=1
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs,url}
+\urlstyle{same}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks
+\raggedbottom
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\G}{\Gamma}
+\newcommand{\D}{D}
+\newcommand{\de}{\Delta_-}
+\newcommand{\TF}{\mathcal{T}}
+\newcommand{\Ch}{\mathcal{H}}
+\newcommand{\ess}{\operatorname{ess}}
+\newcommand{\cut}{\square}
+\newcommand{\Lone}{L^1}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\cD}{\mathcal D}
+\numberwithin{equation}{section}
+\author{Javier N\'u\~nez Gallego-Albertos}
+% \address{}
+% \email{}
+\date{}
+\subjclass[2020]{05C35, 05C15, 05C63, 05C85}
+
+\newtheorem{theorem}{Teorema}[section]
+\newtheorem{lemma}[theorem]{Lema}
+\newtheorem{prop}[theorem]{Proposición}
+\newtheorem{cor}[theorem]{Corolario}
+\title[Mitades dispersas en la frontera del tercio]{Mitades dispersas en la frontera del tercio y una condición de déficit medio de grado}
+\keywords{Grafos libres de triángulos, mitades dispersas, grado mínimo, grafones, estabilidad}
+\renewcommand{\abstractname}{Resumen}
+\renewcommand{\proofname}{Demostración}
+\renewcommand{\refname}{Referencias}
+\renewcommand{\tablename}{Cuadro}
+\renewcommand{\figurename}{Figura}
+\providecommand{\keywordsname}{}
+\renewcommand{\keywordsname}{Palabras clave}
+\providecommand{\subjclassname}{}
+\renewcommand{\subjclassname}{Clasificación matemática de 2020}
+\begin{document}
+\begin{abstract}
+En un grafón libre de triángulos cuyos grados son casi por doquier mayores o iguales que un tercio, la energía mínima de una mitad no excede de $1/50$. Probamos que sólo hay igualdad para el pentágono equilibrado. La cota superior persiste si la integral de la parte positiva de $1/3-d_W$ es suficientemente pequeña. En particular, obtenemos un enunciado uniforme para grafos finitos con pesos reales. En la frontera surgen dos dificultades. Los circuitos de una tricoloración dan lugar a seis clases de gemelos. Para pasar de una representación circular al grafo original sumamos el coste de los cortes de estas clases a lo largo de un mismo recorrido. Por otra parte, si falla la condición del teorema fuerte de Brandt y Thomassé, aparece un grafo regular sobre seis o doce posiciones. Reducimos las configuraciones excepcionales al grafo de Chvátal o a un hexágono en el que sólo varía un par de clases opuestas. Detallamos las comprobaciones finitas exactas y precisamos qué pasos requieren argumentos de teoría de la medida.
+\end{abstract}
+\maketitle
+
+\section{El caso frontera}\label{intro}
+
+El problema de Erd\H{o}s \cite{Erdos} pide encontrar, en todo grafo
+de $n$ vértices sin triángulos, $\lfloor n/2\rfloor$ vértices que
+induzcan a lo sumo $n^2/50$ aristas. La constante es óptima, como
+muestra el pentágono en el que cada vértice se sustituye por una clase
+independiente del mismo tamaño. Bispo, Mendonça y Mota
+\cite[Teorema~1.1]{BMM} han probado la afirmación para grado mínimo
+\emph{estrictamente mayor} que $n/3$. Al admitir la igualdad se pierde la
+holgura del recuento de vecindades que permite aplicar el teorema de
+estructura. De ese caso nos ocupamos aquí.
+
+Sea $G=(V,E)$ un grafo finito simple sin triángulos. Fijados pesos $w_v\ge0$
+de suma uno, escribimos $d_v=\sum_{u\sim v}w_u$. Cada arista se cuenta
+una vez, de modo que $E(f)=\sum_{uv\in E}f_u f_v$ y $P_0=E(w)=\rho/2$,
+donde $\rho$ es la densidad de pares ordenados adyacentes. Llamaremos
+mitad física a todo perfil $0\le f_v\le w_v$ con $\sum_v f_v=1/2$.
+El mínimo de $E(f)$ sobre las mitades se denota por $\beta(G,w)$.
+Podemos suprimir los vértices de peso nulo. Sean
+\[
+ D=1/3,\qquad \tau=1/50,\qquad
+ \de(G,w)=\sum_v w_v(D-d_v)_+.
+\]
+Trabajaremos también con un núcleo medible simétrico $W\colon[0,1]^2\to[0,1]$
+de densidad de triángulos nula, respecto de la medida de Lebesgue.
+Su función de grados es $d_W(x)=\int W(x,y)\,\dd y$.
+Escribimos $\de(W)=\int(D-d_W)_+$ y
+\begin{equation}\label{mass}
+ E_W(h)=\tfrac12\iint W(x,y)h(x)h(y)\,\dd x\,\dd y,\qquad
+ \beta(W)=\min_{0\le h\le1,\ \int h=1/2} E_W(h).
+\end{equation}
+Si $W$ es el grafón escalonado de $G$ con partes de masas $w_v$, las
+integrales de $h$ sobre las partes son precisamente las coordenadas del
+problema finito.
+
+\begin{theorem}\label{degree}
+Si $d_W\ge D$ casi por doquier, entonces $\beta(W)\le\tau$.
+Sólo se da la igualdad para el pentágono equilibrado con todos los
+cruces completos entre partes consecutivas, salvo conjuntos nulos y
+cambios de variable que preserven la medida.
+\end{theorem}
+\begin{theorem}\label{window}
+Existe una constante absoluta $\eta>0$ tal que $\de(W)\le\eta$ implica
+$\beta(W)\le\tau$.
+\end{theorem}
+\begin{cor}\label{finite}
+Ambas afirmaciones valen para pesos reales arbitrarios de masa total uno.
+En la condición de grado basta considerar el soporte de los pesos.
+En particular, con pesos uniformes, si
+$\sum_v(n/3-\deg v)_+\le\eta n^2$, hay $\lfloor n/2\rfloor$ vértices que
+inducen a lo sumo $n^2/50$ aristas.
+\end{cor}
+\begin{proof}
+Para la última afirmación, elijamos una mitad óptima con el menor número
+de coordenadas parciales. Al transferir masa entre dos de ellas, la
+energía es afín o cóncava. En algún extremo seguiría siendo mínima,
+en contra de la elección. Basta suprimir la posible coordenada parcial.
+\end{proof}
+
+En un debate público de faddat \cite{ThirdDiscussion} se han anunciado el caso
+frontera y una ventana unilateral de grado mínimo para grafos
+tricoloreables. Se propone además una anchura $10^{-8}$ para orden
+par y grado medio a lo sumo $(1/3+1/1000)n$. El mismo debate incluye
+descomposiciones en hexágonos y una reducción al grafo de Chvátal
+para el segundo grafo de doce posiciones \cite{TraceDiscussion}.
+Dejamos constancia de estas coincidencias con anuncios públicos.
+Ninguna de las dos pruebas se apoya en esos comentarios.
+El Teorema~\ref{window} no limita el número de colores y admite
+un promedio de los déficits individuales.
+
+El grado interviene de tres maneras. Determina la estructura de los
+circuitos de una tricoloración, limita las masas periféricas en los
+grafos de Vega y convierte en un recubrimiento exacto cada fallo de
+la condición de vecindad común. En la Sección~\ref{tri} tratamos la
+primera cuestión mediante un recorrido de intervalos. La
+Sección~\ref{vega} adapta la selección de franjas de \cite{BMM}
+para obtener desigualdades estrictas aun en la frontera de grado.
+En la tercera cuestión usamos el teorema fuerte de Brandt y Thomassé
+de Łuczak, Polcyn y Reiher \cite{StrongBT}. Li y Li
+\cite[Sección~2]{LiLi} estudian esta frontera para probar que bastan
+cuatro colores. No conocemos una manera de deducir esta cota para
+$\beta$ de la mera existencia de una coloración con cuatro colores. En las Secciones~\ref{routes}--\ref{chv}
+conservamos las incidencias de las configuraciones excepcionales y sus
+masas. Cerramos el argumento con el teorema local de Norin y Yepremyan
+\cite{NY} en torno al pentágono.
+
+El Teorema~\ref{window} admite grados muy pequeños en un conjunto de masa
+reducida. Imponer sólo una cota inferior al grado medio sería una condición
+distinta. No obtenemos un valor numérico de $\eta$. Queda abierta la
+pregunta de \cite[Sección~6]{BMM} para los grafos que admiten un
+homomorfismo a un grafo de Vega sin condición de grado.
+
+La reconstrucción del análisis por casos, el código de verificación y la
+redacción han contado con herramientas computacionales y asistencia de
+inteligencia artificial. La Sección~\ref{proofstatus} precisa el alcance de
+la comprobación en Lean.
+% He revisado y verificado de forma independiente todos los enunciados matemáticos, las demostraciones formales y los certificados racionales de este artículo.
+
+\section{Límites en corte y extensión maximal}\label{prep}
+
+Sea $\alpha(W)$ la máxima medida de un conjunto medible $A$ con $W=0$
+casi por doquier en $A^2$. Tanto este máximo como el mínimo de
+\eqref{mass} se alcanzan. En efecto, el operador integral de $W$ es de
+Hilbert--Schmidt. Su forma cuadrática es débilmente continua en los
+subconjuntos acotados de $L^2$. Podemos, pues, tomar límites débiles
+entre las funciones admisibles de \eqref{mass}. Para los conjuntos
+independientes se toma el soporte positivo del límite débil de sus
+indicadoras. Por no negatividad es independiente, y su medida es al
+menos la masa límite.
+
+Usaremos la norma de corte $\|K\|_\cut=\sup_{A,B}|\int_{A\times B}K|$.
+Al escribir $h$ como integral de indicadoras y usar la fórmula
+$\de(W)=\sup_A\int_A(D-d_W)$ se obtiene
+\begin{equation}\label{lipschitz}
+  2|\beta(U)-\beta(W)|\le\|U-W\|_\cut,\qquad
+  |\de(U)-\de(W)|\le\|U-W\|_\cut .
+\end{equation}
+El promedio condicional sobre las fibras muestra que los parámetros se
+conservan al componer con aplicaciones que preservan la medida. Para
+$\alpha$ se vuelve a tomar el soporte positivo. El mismo argumento de
+límite débil, tras alinear los grafones, da
+$\limsup\alpha(W_n)\le\alpha(W)$ en distancia de corte. Emplearemos la
+compacidad, la continuidad de las densidades de subgrafos fijos y la
+convergencia casi segura en corte de las muestras aleatorias de
+\cite{Lovasz}.
+
+Si $\alpha\ge1/2$ se tiene $\beta=0$. Para $2/5\le\alpha\le1/2$, la
+desigualdad de compleción de Razborov \cite[Teorema~3.6]{Razborov} da
+\[
+  \beta\le \alpha(1/2-\alpha)/2\le\tau .
+\]
+En efecto, al muestrear puntos independientes uniformes y elegir las
+aristas condicionalmente independientes según $W$, la frecuencia de un
+conjunto independiente máximo de $W$ tiende a $\alpha$. Por
+semicontinuidad superior convergen los números de independencia
+normalizados. Se aplica el resultado finito para proporciones de al
+menos $3/8$ y se pasa al límite. Completar $\lfloor n/2\rfloor$ puntos
+hasta una mitad física cuesta a lo sumo $1/(2n)$ en la escala normalizada.
+La igualdad exige $\alpha=2/5$. Por la clasificación de
+\cite[Teorema~1.1]{Rigidity}, los únicos modelos de igualdad para esta
+independencia son el pentágono y el grafo de Petersen equilibrados.
+En el segundo el grado es $3/10$. El pentágono equilibrado alcanza
+$\tau$, como se comprueba en sus cinco masas por el argumento de
+extremos del Corolario~\ref{finite}.
+
+Queda por demostrar la desigualdad \emph{estricta} cuando $\alpha<2/5$
+y $d_W\ge D$. Podemos pasar al soporte binario y ampliarlo a un núcleo
+binario $U$ maximal sin triángulos, módulo conjuntos nulos. Se mantienen
+ambas hipótesis y $\beta$ sólo puede crecer. Para justificar la
+existencia, en cada cadena se elige una sucesión creciente cuyas
+integrales tienden al supremo. Por convergencia monótona, la unión
+carece de triángulos y domina a cada elemento salvo un conjunto nulo.
+Basta aplicar el lema de Zorn.
+
+\begin{lemma}\label{sat}
+Para casi todo par no adyacente de $U$, la vecindad común tiene medida
+positiva. El grafo de una muestra numerable independiente de $U$ es
+casi seguramente maximal sin triángulos.
+\end{lemma}
+\begin{proof}
+Casi todas las vecindades son independientes. Como los grados valen al
+menos $D$, una sucesión de vecindades elegidas al azar cubre casi todo
+el espacio y proporciona una partición numerable en independientes.
+Al refinarla mediante intervalos diádicos podemos separar casi todo par
+en dos celdas independientes disjuntas. Si los pares sin cubrir tuviesen
+medida positiva, podríamos añadir simétricamente un conjunto de medida
+positiva de tales aristas entre dos de estas celdas. La densidad de
+triángulos con una sola arista nueva es nula por la condición de
+vecindad común. Con dos aristas nuevas haría falta una arista previa
+dentro de una celda. Se contradice la maximalidad. Para cada par no
+adyacente de la muestra, el resto de la muestra corta casi seguramente
+su vecindad común. Basta tomar la intersección numerable.
+\end{proof}
+
+Precisamos cómo usaremos la muestra. Consideramos las filas en $\Lone$,
+donde la aplicación fila es medible por aproximación rectangular.
+Llamamos gemelos a dos puntos de igual fila. Casi seguramente cada par
+de puntos muestreados con filas distintas queda distinguido por un
+tercer punto. Además, para cada tupla finita de índices distintos,
+la muestra restante visita todas las celdas de medida positiva
+determinadas por la adyacencia a la tupla y evita las de medida nula.
+Ambas propiedades valen simultáneamente para todas las tuplas.
+Una incidencia constante entre dos celdas en la muestra se cumple
+casi por doquier en las celdas medibles correspondientes. Para verlo,
+se condiciona a la tupla y se usan pares disjuntos de índices nuevos.
+El mismo principio vale para toda configuración finita fija. Su
+aparición sobre índices distintos implica que las incidencias descritas
+tienen probabilidad positiva, aunque se hayan elegido los índices a la
+vista de la muestra.
+
+\section{Tres colores y un recorrido circular}\label{tri}
+
+\begin{prop}\label{stricttri}
+Sea un núcleo binario sin triángulos que admite una tricoloración
+medible. Si $d\ge D$ casi por doquier y $\alpha<2/5$, entonces $\beta<\tau$.
+\end{prop}
+\begin{proof}
+Orientemos las aristas del color $i$ al $i+1$ módulo tres. Denotemos por
+$a_i$ las masas de los colores y por $b$ el grado de salida. A lo largo
+de $u\to v$, las vecindades en el tercer color son disjuntas, luego
+\begin{equation}\label{orient}
+ b(v)-b(u)\le a_{i+2}-d(u)\le a_{i+2}-D .
+\end{equation}
+En un circuito el último miembro suma cero. Todos los grados del
+circuito son $D$ y las vecindades de dos vértices consecutivos en el
+tercer color son complementarias.
+
+\smallskip\noindent\emph{Las componentes con circuitos.}
+Consideremos en la muestra numerable un circuito de la forma
+$A_j B_j C_j A_{j+1}$, con índices módulo $k$. Pongamos
+$M_{ij}=[A_i\sim B_j]$. Por complementariedad,
+\[
+ [B_i\sim C_j]=M_{ij}=1-M_{j+1,i},\qquad
+ [C_j\sim A_i]=1-M_{ij}.
+\]
+En particular, $M_{ij}=M_{i+1,j+1}$. La relación $M$ es reflexiva y
+transitiva, ya que $M_{ij}=M_{j\ell}=1$ impide $C_\ell\sim A_i$.
+Las diferencias de los índices relacionados forman un subgrupo de
+$\Z/k\Z$. La aplicación $r\mapsto-1-r$ intercambia el subgrupo con
+su complemento. Así, $k$ es par y el subgrupo está formado por los
+residuos pares.
+
+Fijados el predecesor y el sucesor de un vértice, casi todo sustituto
+del mismo color adyacente a ambos tiene su fila contenida en la
+original. Cada inclusión en uno de los otros colores se deduce de la
+ausencia de triángulos y de la complementariedad en una arista del
+circuito. Por la cota de grado las filas coinciden. El argumento vale
+también para dos vértices del circuito de igual color y paridad.
+En casi toda tupla que realiza el circuito, cada conjunto de sustitutos
+tiene medida positiva. Basta aplicar Fubini dejando libre una posición.
+Los seis tipos son por tanto clases de gemelos de medida positiva.
+Los dos tipos opuestos de cada color son distintos, pues una clase
+vecina los distingue. Todo ello vale simultáneamente para los circuitos
+de la muestra.
+
+Fuera de las seis clases, un punto de color $A$ ve exactamente un extremo
+de cada arista $B_0C_0$ y $B_1C_1$. Si viese una $B$ y una $C$ sería
+un sustituto. Ve, pues, una pareja de opuestos. Lo mismo ocurre en
+los otros colores. Todas sus aristas con el bloque tienen un mismo
+sentido. Un punto que recibe aristas del bloque no puede enviar una
+arista a otro que las envía al bloque, pues ambos verían la misma pareja.
+Así, un circuito no puede salir del bloque y volver a él. Los bloques
+coinciden o son disjuntos y hay a lo sumo una cantidad numerable de
+ellos, por la positividad de las masas. Restando los grados de opuestos,
+las diferencias de sus masas con signo satisfacen
+$\delta_B-\delta_C=\delta_A+\delta_C=\delta_B-\delta_A=0$.
+Las dos clases de cada pareja pesan lo mismo.
+
+\smallskip\noindent\emph{Bloques grandes.}
+Supongamos $\beta\ge\tau$. Afirmamos que en todo bloque, si $a\le b\le c$
+son las masas de las parejas y $s=a+b+c$, se tiene
+\begin{equation}\label{small}
+ s\le 2/5,\qquad b+c<D .
+\end{equation}
+Una terna alterna es independiente, luego $s<4/5$. Designemos las tres
+masas en otro orden por $i,j,k$, con $j\le k$. El conjunto exterior
+$T_i$ que ve la primera pareja es independiente y pesa $D-(j+k)/2$.
+Tomando $T_b$ con la pareja de masa $c$ obtenemos $c-a<2/15$.
+Si $j+k\ge D$, tomamos $T_i$, la pareja $k$ entera y masa
+$1/6-(k-j)/2$ de $j$. En caso contrario, si $s>2/5$, tomamos $T_i$ y
+las parejas $j,k$ completas, y añadimos $1/6-(j+k)/2$ de $i$.
+Los respectivos costes son
+\[
+ B(j,k)=k[1-3(k-j)]/12,\qquad C(j,k)=(D-j)(D-k)/2.
+\]
+En el primer caso cada punto añadido ve $k/2$ y en el segundo el coste
+es $jk/2$ más $D$ por la última masa añadida.
+
+Si $b+c<D$ y $s>2/5$, se tiene $C(b,c)\le(1-s)^2/18<\tau$.
+Si $b+c\ge D>a+c$, basta observar que $2c<D+2/15$ y
+$B(b,c)\le c/12<\tau$. Para $a+c\ge D$ y $c\le6/25$ se cumple
+$B(a,c)\le c/12\le\tau$, con igualdad sólo si $a=b=c=6/25$.
+Para $c>6/25$ y $s\le18/25$, de $3c-s\le2(c-a)\le9c(c-a)$
+se sigue $B(a,c)\le s/36\le\tau$, sin igualdad simultánea.
+
+Queda el intervalo $18/25\le s<4/5$. Tomemos una terna alterna y una
+mitad del exterior normalizado, de coste a lo sumo $1/36$ por el
+teorema de Krivelevich \cite{Kri} y muestreo. Con $t=1-s$ el coste
+total no supera $t^2/36+ct/4$. Es estrictamente menor que $\tau$
+si $c<q=2/(25t)-t/9$. En otro caso
+$12B(a,c)\le c(1+3s/2-9c/2)$, función decreciente para $c\ge q>1/4$.
+En efecto, $5000t^2[6/25-q(1+3s/2-9q/2)]$ vale
+\[
+ 144-1000t+1400t^2+12500t^3/9-5000t^4/9 .
+\]
+Sus coeficientes de Bernstein de grado cuatro en los dos intervalos
+que determina $6/25$ en $[1/5,7/25]$ son, por orden,
+\[
+\begin{gathered}
+ (92/9,329/45,124/25,398/125,1248/625),\\
+ (1248/625,506/625,132/625,1211/5625,1564/1875).
+\end{gathered}
+\]
+Todos son positivos. Queda probado \eqref{small}.
+
+\smallskip\noindent\emph{Ordenación de la muestra.}
+Tomemos los $n$ primeros puntos con pesos uniformes. Suprimimos los
+bloques incompletos y en cada pareja de opuestos de los completos
+retiramos el exceso hasta igualar los efectivos. Se pierde masa $o(1)$
+casi seguramente. En cualquier lista inicial finita los recuentos
+normalizados convergen a sus masas y el resto tiene masa límite tan
+pequeña como se quiera. Tras normalizar, las masas de los bloques
+convergen en $\ell^1$. Puesto que sólo se alteran $o(n)$ vértices,
+el límite en corte se conserva. Por la desigualdad de Hoeffding,
+condicionando a cada raíz, la cota de unión para $n$ raíces y error
+$n^{-1/4}$ es sumable. Los grados de los vértices conservados en los
+bloques son uniformemente $D+o(1)$.
+
+Las componentes fuertemente conexas son los bloques con sus seis tipos
+y los vértices sueltos. Ordenémoslas topológicamente y añadamos todas
+las aristas hacia delante que respeten el orden cíclico de los colores.
+Un triángulo sería un circuito dirigido. Por la regla de las parejas
+exteriores ya estaban todas las aristas posibles que inciden en un
+bloque. Sea $S$ la masa total de los bloques en el límite. La masa de
+aristas $u$ tras la compleción satisface
+\begin{equation}\label{edge}
+  u\le [DS+\alpha(1-S)]/2+o(1),
+\end{equation}
+pues las vecindades son independientes y añadir aristas no aumenta el
+número de independencia.
+
+\smallskip\noindent\emph{Arcos de media masa.}
+Asignemos a las componentes, en su orden, intervalos disjuntos de rango
+en $(0,D)$. Distribuyamos la masa del color $i$ de cada componente
+uniformemente sobre su intervalo trasladado en $iD$ en la circunferencia
+de longitud uno. Sea $\mu$ la medida obtenida. Para formar $H$ unimos
+puntos cuya distancia circular corta supere $D$. Entre componentes
+distintas se recupera la muestra completada. Dentro de un bloque, para
+colores de masas $a_i,a_{i+1}$, la zona de adyacencia es el triángulo
+de rangos crecientes. La masa de aristas es $a_i a_{i+1}/2$, la de los
+dos cruces completos del emparejamiento original. Así, $u$ se conserva.
+
+Todo arco de longitud $D$ pesa a lo sumo $\alpha+o(1)$. Si sus extremos
+caen en dos intervalos de un bloque, podemos sustituir las porciones
+$1-x,x$ por el color entero de mayor masa. Obtenemos un independiente
+de masa al menos igual, pues las incidencias exteriores son constantes
+en cada color del bloque. En los demás casos se obtiene directamente
+un independiente. Todo arco de media masa tiene, pues, longitud en
+$(D,2D)$. El arco que va del centro de un intervalo al centro del
+siguiente color del bloque pesa $D+o(1)$, exactamente el grado empírico
+del tercer color. Un arco entre puntos cualesquiera de estos dos
+intervalos pesa a lo sumo $D+(a_i+a_{i+1})/2+o(1)<1/2$. La cota es
+uniforme por \eqref{small} y la sumabilidad de las masas de los
+bloques. Una mitad que empieza dentro del primer intervalo contiene
+todo el segundo y, aplicando la misma cota al complemento, no alcanza
+el tercero.
+
+Devolvemos la mitad a la muestra usando la fracción elegida en cada
+color de cada componente de manera uniforme. Para un sufijo que comienza
+en la posición relativa $x$, el coste pasa de $a_i a_{i+1}(1-x)^2/2$
+a $a_i a_{i+1}(1-x)/2$. Se pierden $a_i a_{i+1}x(1-x)/2$.
+Un prefijo que termina en la posición $x$ del color siguiente produce
+la misma pérdida. Los demás costes se conservan.
+
+\smallskip\noindent\emph{Suma en un mismo recorrido.}
+Extendemos $\mu$ periódicamente a la recta. Sea $z_j$ el primer final
+de una mitad que parte de $\xi_j$ y definamos $\xi_{j+1}=z_j-D$.
+Cada paso tiene longitud en $(0,D)$. Sean $I_j=[\xi_j,\xi_{j+1})$,
+$m_j=\mu(I_j)$ y $L(x)=\mu([x,x+D])$. Contando las aristas desde
+su primer extremo se obtiene
+\[
+ E_H(\ind_{[\xi_j,z_j]})=m_j/2-m_j^2/2-\int_{I_j} L\,\dd\mu,
+ \qquad \int_{\rm circ} L\,\dd\mu=1/2-u.
+\]
+El cuadrado procede de integrar la masa anterior a cada punto de $I_j$
+respecto de una medida sin átomos. Casi todo par no adyacente tiene
+una única orientación corta.
+
+En $N$ pasos que completan $k$ vueltas se tiene $\sum m_j=k+O(1)$.
+Si un paso empieza en un intervalo de color, el siguiente lo habrá
+rebasado. La mitad anterior acabó en la misma posición relativa del
+color siguiente. Ambas pérdidas suman a lo sumo $a_i a_{i+1}/4$ por
+visita y cada intervalo recibe a lo sumo $k+2$ visitas. Las pérdidas
+totales quedan acotadas por $kP+O(1)$, donde
+\[
+ P=\tfrac14\sum_{\rm bloques}(ab+bc+ca)\le\tfrac1{12}\sum_{\rm bloques}s^2.
+\]
+Cada mitad devuelta acota superiormente el mínimo de la muestra.
+Sumando y aplicando periodicidad y la desigualdad de Cauchy con
+$\bar m=N^{-1}\sum m_j$, este mínimo queda acotado por
+$(u+P)\bar m-\bar m^2/2+O(1/N)\le (u+P)^2/2+O(1/N)$.
+Hacemos tender a infinito primero $N$ y después $n$. De \eqref{edge}
+resulta
+\[
+  \beta\le\tfrac12\left(\tfrac12[DS+\alpha(1-S)]
+                          +\tfrac1{12}\sum s^2\right)^2<\tau .
+\]
+En efecto, $\sum s^2\le2S/5$. La igualdad en la última cota exigiría
+$S=1$ y que cada bloque de masa positiva pesase $2/5$, lo que impide
+que la suma sea uno. Queda demostrada la proposición.
+\end{proof}
+
+\smallskip\noindent\emph{El cálculo finito.}
+Para precisar qué parte del argumento anterior se ha formalizado,
+damos la versión finita del último paso. Consideremos tres filas de
+masas no negativas con un mismo orden de columnas y masa total uno.
+Designemos por $A,B,C$ las filas en cualquier orden cíclico.
+Escribamos $|A|=\sum_j A_j$ y
+\[
+  T(A,B)=\sum_{j<k} A_j B_k+\tfrac12\sum_j A_j B_j .
+\]
+En cada color de un bloque se toma la misma fracción de todos sus
+puntos. Por tanto, el coste de las filas es
+$u=T(A,B)+T(B,C)+T(C,A)$. Supongamos que la masa de cada fila no
+supera $2/5$, que $u+P\le1/5$ para
+$P=\tfrac14\sum_j(A_jB_j+B_jC_j+C_jA_j)$ y que, cíclicamente,
+$|A_{\ge j}|+|B_{\le j}|<1/2$ si $A_jB_j>0$.
+Son hipótesis sobre el cuadro ordenado de masas. En el argumento
+anterior se han justificado las estimaciones límite de la muestra.
+
+Un prefijo $p$ consta de unos seguidos de ceros, con a lo sumo una
+fracción intermedia. Escribamos $Ap$ para el producto coordenada a
+coordenada. Definimos
+\[
+\begin{gathered}
+ L_{AB}(p)=\tfrac12\sum_j A_jB_jp_j(1-p_j),\qquad
+ P_{AB}(p)=\tfrac14\sum_{p_j>0} A_jB_j,\\
+ F_{AB}(p)=|A|\,|Ap|-|Ap|^2/2+T(Bp,Ap)-3|Ap|/10-P_{AB}(p).
+\end{gathered}
+\]
+Como $T(A,B)+T(B,A)=|A|\,|B|$, la suma cíclica de $F_{AB}(\ind)$
+es $1/5-u-P\ge0$. Elijamos constantes que satisfagan cíclicamente
+$o_B-o_A\le F_{AB}(\ind)$. Basta imponer la igualdad dos veces.
+Entre las tres filas iniciales y todos sus prefijos, escojamos $A,p$
+de modo que $o_A+F_{AB}(p)+L_{AB}(p)$ diste a lo sumo
+$\epsilon>0$ de su ínfimo. La expresión está acotada inferiormente
+pese a los saltos de $P_{AB}$.
+
+Tomemos $A'=A-Ap$. Si es posible, completemos la mitad con $Bq$,
+donde $q$ es un prefijo. Entonces $2L_{AB}(q)\le P_{AB}(q)-P_{AB}(p)$.
+En efecto, si para una columna se tuviese $A_jB_j>0$, $p_j>0$ y
+$q_j<1$, la masa elegida no superaría $|A_{\ge j}|+|B_{\le j}|<1/2$.
+Pongamos $m=|Aq|-|Ap|$. Al desarrollar las sumas triangulares se obtiene
+\[
+\begin{aligned}
+ T(A',Bq)={}&m/5-m^2/2+F_{AB}(p)-F_{AB}(q)\\
+ &+P_{AB}(p)-P_{AB}(q)+L_{AB}(p)+L_{AB}(q)\\
+ &-T(B-Bq,Ap).
+\end{aligned}
+\]
+Si $B$ no basta, tomémosla entera y completemos con $Cq$. Ahora sea
+$m=|A'|+|Bq|$. Al acotar $T(Cq,A')$ por $|Cq|\,|A'|$ se obtiene para
+el coste la cota superior
+\[
+\begin{aligned}
+ m/5-m^2/2&+F_{AB}(p)-F_{AB}(\ind)-F_{BC}(q)\\
+ &+P_{AB}(p)-P_{AB}(\ind)-P_{BC}(q)+L_{AB}(p)+L_{BC}(q).
+\end{aligned}
+\]
+En ambos desarrollos se usa
+$T(A-Ap,Bp)=T(B-Bp,Ap)=L_{AB}(p)$, pues sólo contribuye la diagonal.
+En el primer caso comparamos el potencial elegido con el de $A,q$.
+En el segundo lo comparamos con el de $B,q$ y usamos
+$2L_{BC}(q)\le P_{BC}(q)$. En ambos casos el coste no excede de
+$m/5-m^2/2+\epsilon\le\tau+\epsilon$.
+
+\section{Compleción de una franja cuando se admite la igualdad}\label{vega}
+
+Sea $\G_i$ el grafo sobre $\Z/(3i-1)\Z$ cuyas diferencias admisibles son
+$i,\ldots,2i-1$. Por el teorema de Bedenknecht, Mota, Reiher y Schacht
+\cite[Teorema~1.2]{BMRS}, todo grafo que admite un homomorfismo a algún
+$\G_i$ contiene una mitad dispersa. El muestreo y \eqref{lipschitz}
+extienden la conclusión a pesos reales y a núcleos cuyas muestras finitas
+admitan tales homomorfismos. En particular, basta que la orientación
+cíclica de una tricoloración carezca de circuitos en toda muestra finita.
+En una ordenación topológica de $n$ vértices se envía el de color $j$ y
+posición $h$ a $ji+h$ con $i=n+1$. Cada arista dirigida tiene diferencia
+admisible, incluido el paso del color dos al cero.
+
+Damos una demostración directa del caso de orden par de este resultado,
+para precisar la parte finita que se usará a continuación. Completemos
+todas las aristas permitidas por el homomorfismo. Se obtiene un grafo
+$H$ sin triángulos de orden $n=2m>0$. Si algún grado alcanza $2n/5$,
+la vecindad correspondiente es independiente y se aplica la desigualdad
+de compleción de la Sección~\ref{prep}. Con pesos uniformes y orden
+par una mitad óptima puede hacerse entera sin aumentar el coste.
+Basta trasladar masa entre dos coordenadas parciales hasta llegar
+a un extremo, pues la energía es cóncava en el segmento.
+
+En el caso restante, ordenemos las imágenes
+$a_0\le\cdots\le a_{n-1}$ en $\{0,\ldots,3i-2\}$, deshaciendo
+arbitrariamente los empates, y prolonguémoslas por
+$a_{j+n}=a_j+3i-1$. Sea
+$L_j=\#\{k:j\le k<j+n,\ a_k<a_j+i\}$.
+Cada vértice se cuenta a sí mismo y cada par de vértices distintos
+no adyacentes se cuenta en un solo sentido, incluso si las imágenes
+coinciden. Por tanto
+\[
+ q=\frac1n\sum_{j=0}^{n-1} L_j
+   =\frac{n+1}{2}-\frac{e(H)}n>\frac{3n}{10}+\frac12.
+\]
+En un período, elijamos un índice $r$ que minimice la suma parcial
+de $L_j-q$ anterior a $r$. Por periodicidad, cualquier suma inicial
+a partir de $r$ es no negativa. Entre las $m$ posiciones siguientes
+sólo en un tramo inicial, de longitud $d$, se cumple
+$a_j+i\le a_{r+m-1}$. En ese tramo cada vértice tiene a lo sumo
+$r+m-j-L_j$ vecinos posteriores en la mitad. Fuera de él no tiene
+ninguno. Si $d=0$ el coste es cero. En otro caso el número de aristas
+es a lo sumo
+\[
+ dm-\tfrac12d(d-1)-dq < nd/5-d^2/2\le n^2/50 .
+\]
+La demostración basta también para la aplicación ponderada tomando
+muestras de orden par creciente.
+
+Consideremos un núcleo dividido en tres franjas independientes de masas
+$R,B,G$, indizadas por $r,b,g$. Supongamos que entre cada par de franjas
+hay masa de aristas positiva. Añadimos seis clases independientes de
+masas positivas $X_j,Y_j$ para $j=r,b,g$, que llamaremos polos. Cada
+polo ve toda la franja de su color. Unimos $X_j$ con $Y_k$ para
+$j\ne k$. Dos clases más, de masas $x,y$, ven respectivamente todos los
+polos $X$ y todos los $Y$, y se ven entre sí. Admitimos que falte un
+centro y tomamos $x>0$ intercambiando lados si procede. No hay más
+aristas. Usamos el mismo símbolo para una clase y su masa. Suponemos
+$d\ge D$ y que el núcleo normalizado admite una mitad de coste a lo
+sumo $\tau$.
+
+\begin{lemma}\label{border}
+Sean $b_t$ la masa de la franja $t$, $C=R+B+G$, $z=x+y$,
+$p_j=d(X_j)-D$, $q_j=d(Y_j)-D$ y $s_j=p_j+q_j$.
+Para $t,j,k$ distintos pongamos $S=s_j+s_k$. Cada una de las
+siguientes condiciones implica $\beta<\tau$.
+\begin{align}
+ & b_t\ge1/10,\quad S<1/15,\quad X_j\ge X_k,\quad Y_j\ge Y_k,
+      \label{ordered}\\
+ & b_t\ge5/48,\quad S\le1/18,\label{any}\\
+ & \max(R,B,G)\le5/48. \label{tiny}
+\end{align}
+En particular, basta que $z\le1/18$.
+\end{lemma}
+\begin{proof}
+Damos la versión ponderada de las dos elecciones de
+\cite[Sección~4]{BMM}, cuidando las desigualdades estrictas.
+Sean $L=\sum X_j+y$, $M=\sum Y_j+x$ los dos lados independientes.
+De los seis grados de los polos se deduce
+\begin{equation}\label{pole}
+ z=\sum s_j,\quad X_j=b_j+L-D-q_j,\quad Y_j=b_j+M-D-p_j .
+\end{equation}
+Se tiene $L\ge D$ y, sumando los tres grados de los polos $X$,
+$C+2M+x\ge1$. Por tanto $C\le D+z$. Si hay dos centros también vale
+$M\ge D$ y entonces $C\le D$.
+
+Conservamos entera la franja $t$. En los cuatro polos de colores $j,k$
+las dos componentes bipartitas completas pesan $D-b_t-q_j-p_k$ y
+$D-b_t-q_k-p_j$. Suman $c=2D-2b_t-S$ y difieren en valor absoluto a
+lo sumo en $S$. Los extremos de una arista entre las otras dos franjas
+tienen vecindades disjuntas en el núcleo y estos cuatro polos, de modo
+que $C+c\ge2D$. Así, $2b_t+S\le C\le D+z$ y la masa que falta,
+$m=1/2-b_t$, cumple $0<m\le c+z$.
+
+Para $m<c$ tomamos la proporción $m/c$ de los cuatro polos. Para
+$m\ge c$ los tomamos completos y añadimos $m-c$ de los centros.
+En este último caso ambas componentes crecen en la misma masa al añadir
+la porción elegida de $y$ al lado $X$ y la de $x$ al lado $Y$. Sólo la
+arista central puede contarse dos veces. La suma de los dos órdenes es
+$h=m$ en el primer caso y $h=2m-c=D+S$ en el segundo. La diferencia
+sigue acotada por $S$. Por tanto la suma de los productos de masas de
+los lados no supera $(h^2+S^2)/8$. Bajo el orden de \eqref{ordered},
+el mayor lado $X$ está emparejado con el menor lado $Y$, luego el
+intercambio de compañeros no puede disminuir la suma. El doble de ésta
+no supera el producto de las masas totales de los lados, a lo sumo
+$h^2/4$. Hay margen estricto en \eqref{any} pues
+$h\le\max(19/48,7/18)$, y en \eqref{ordered} salvo si $m<c$ y
+$m=2/5$. En ese caso los dos extremos de una arista entre polos son
+parciales y, por concavidad estricta, se reduce la energía transfiriendo
+masa en uno de los dos sentidos.
+
+En \eqref{tiny} tomamos el mayor de los lados independientes, digamos
+$L$, recortándolo si tiene masa al menos $1/2$. En otro caso
+$m=1/2-L\le C/2$. Reducimos una mitad del núcleo hasta la masa $m$.
+Por \eqref{pole}, cada unidad añadida ve a lo sumo
+$5/48+L-D=13/48-m$ en el lado elegido. El coste queda acotado por
+\[
+  m(13/48-m)+2m^2/25\le4225/211968<\tau .
+\]
+La última afirmación se deduce de \eqref{pole}, \eqref{any} y
+\eqref{tiny}.
+\end{proof}
+
+Un grafo de Vega de índice $i\ge2$ tiene la forma anterior. Su núcleo
+es $\G_i$, con franjas $r_0,\ldots,r_{i-1}$, $b_0,\ldots,b_{i-1}$,
+$g_0,\ldots,g_{i-2}$ en orden cíclico. Las aristas son
+$r_j b_k$ para $j\le k$, $b_k g_\ell$ para $k\le\ell$ y
+$g_\ell r_j$ para $\ell<j$. Se permite suprimir $y$, $r_0$ o ambos.
+Las clases conservadas tienen masa positiva. En \cite{StrongBT}
+el vértice que se puede suprimir del núcleo es $2i-1$. La reflexión
+$j\mapsto2i-1-j\bmod(3i-1)$ intercambia las dos primeras franjas
+y sus polos, y lleva el vértice suprimido a $r_0$.
+
+\begin{prop}\label{strictvega}
+Todo grafo de Vega con pesos positivos en las clases conservadas y
+grados al menos $D$ satisface $\beta<\tau$.
+\end{prop}
+\begin{proof}
+Detallamos las modificaciones necesarias en la frontera respecto de
+\cite[Sección~5]{BMM}. Si $v$ pertenece a la franja $j$, la masa
+que deja de ver en las otras dos es $b_j-s_j-(d(v)-D)$ por
+\eqref{pole}. Al aplicarlo a $b_{i-1}$ resulta $B\ge G+s_b$, de donde
+$X_b\ge X_g$, $Y_b\ge Y_g$. Las mismas comparaciones valen con rojo
+en lugar de azul si se conserva $r_0$.
+
+Para $0\le h\le i-2$, las vecindades de $r_{h+1},b_{h+1},g_h$ cuentan
+una vez cada clase distinta de los centros, salvo $r_{h+1}$, contada
+dos veces. Al cambiar $b_{h+1}$ por $b_h$ la clase repetida pasa a ser
+$g_h$. Así, cada una de $r_{h+1},g_h$ pesa al menos $z$. Si $i\ge3$
+podemos suponer $z>1/18$, luego $R,B,G\ge 2z>1/10$. De
+$6z\le C\le D+z$ se sigue $z\le1/15$. Aplicamos \eqref{ordered}
+a la franja roja salvo si $s_b+s_g=1/15$. La igualdad fuerza $i=3$,
+$R=B=G=2z$, $s_b=0$ y $s_g=z$. Pero $g_1$ no ve $r_1$, de masa
+al menos $z$, ni $b_2$, de masa positiva, en contra de $G-s_g=z$.
+
+Supongamos $i=2$ y que se conserva $r_0$. Para $z<1/15$ usamos
+\eqref{tiny} o completamos la mayor de las franjas roja y azul por
+\eqref{ordered}. En otro caso escribimos $Q=r_0+b_1$ en términos de
+masas, con lo que $s_g\le G-Q$. Por reflexión tomamos $s_r\ge s_b$.
+Entonces $2R\ge z+G+Q$ y $2(s_b+s_g)\le z+G-Q$.
+Es suficiente que
+\begin{equation}\label{index2}
+ z+G+Q\ge1/5,\qquad z+G-Q<2/15 .
+\end{equation}
+Sobre trece vértices la permutación
+$(x\, b_1\, y\, r_0)(X_g\,r_1\,Y_g\,b_0)(X_r\,X_b\,Y_b\,Y_r)$
+es un automorfismo. Elegimos $z\le Q$ y volvemos a reducir si $z<1/15$.
+Ahora $1/15\le z\le Q\le G\le1/9$, lo que prueba \eqref{index2}.
+
+La permutación identifica los dos grafos de doce vértices. Tomamos
+el que carece de $y$. Por la involución
+$(x\,Y_g)(X_g\,g_0)(Y_r\,b_0)(Y_b\,r_1)$
+podemos exigir $x+G\le Y_g+X_g$, con $x,Y_g\ge1/15$ tras las reducciones
+anteriores. En la presentación sin $r_0$ las franjas pesan
+$X_g,x+Y_g,G$ y los centros suman $Q$. Por tanto $x+G\le1/6$.
+Probamos \eqref{any} en la nueva franja azul. Si falla, se cumple
+\[
+ Q>1/18,\qquad X_g+G>x+Y_g+1/18
+\]
+por $2b_t+S\le C$. En particular $x+G-Q<1/9$. Si falla la primera
+desigualdad de \eqref{index2}, entonces $G+Q<2/15\le x+Y_g$,
+de donde $Q<1/15$ y $X_g>Q+1/18>1/9$. Completamos la nueva franja
+roja con \eqref{ordered}.
+
+Sobre once vértices usamos el pentágono
+$(u_0,\ldots,u_4)=(X_r,Y_b,X_g,g_0,r_1)$, las sombras
+$(w_0,\ldots,w_4)=(b_1,x,b_0,Y_r,Y_g)$ y el ápice $a=X_b$.
+Cada $w_j$ ve $u_{j-1},u_{j+1},a$ módulo cinco. Por rotación podemos
+llevar cualquier sombra al centro, luego suponemos $w_j>1/18$ para
+todas ellas. Giramos para obtener $u_2\ge1/10$ si es posible, y en
+otro caso para minimizar $w_2$. Con centro $w_2$, la franja azul pesa
+$w_1+w_3>1/9$ y sus polos son $a,u_2$. Si \eqref{any} no se aplica,
+la suma de los excesos de sus dos grados es menor que $w_2-1/18$.
+El complemento $U_0$ de la unión de ambas vecindades consta de
+$a,u_2,u_0,u_4$. Por inclusión y exclusión,
+\[
+ 1/2-|U_0|<w_2+1/9-w_1-w_3<w_2 .
+\]
+Si $u_2\ge1/10$, lo situamos en la franja roja. La unión de ésta con
+sus cuatro polos complementarios es $U_0\cup w_2$, de masa
+$2D-u_2-S>1/2$, luego $S<1/15$ y se aplica \eqref{ordered}.
+En el caso restante los cinco grados del pentágono suman $2(1-a)$,
+luego $a\le1/6$ y $|U_0|<1/2$. Falta menos de $1/9-w_2<1/18$.
+Completamos con $w_2$. Sólo contribuyen $u_0u_4$ y $aw_2$,
+con coste menor que $1/100+1/108<\tau$.
+\end{proof}
+
+\section{La condición de vecindad común y sus excepciones}\label{routes}
+
+Fijemos la extensión maximal $U$ de la Sección~\ref{prep}, con
+$\alpha(U)<2/5$ y $d_U\ge D$, y una muestra numerable típica $F$.
+Si $F$ admite tres colores, también $U$ admite una tricoloración
+medible. En efecto, alineamos las muestras finitas con $U$ en norma
+de corte y tomamos límites débiles simultáneos de las tres indicadoras
+de color en $L^2$. Suman uno y sus soportes positivos son independientes
+por compacidad del operador de $U$. Asignamos cada punto al primer
+soporte que lo contenga.
+
+La condición $\cD_4$ de \cite{StrongBT} exige que para cada $1\le m\le4$
+y cada lista de $3m$ vértices, con repeticiones permitidas, algún
+vértice vea al menos $m+1$ posiciones. Empecemos por el caso en que
+$F$ la cumple.
+
+\begin{lemma}\label{largeA}
+Si $F$ contiene $\G_k$ para índices $k$ arbitrariamente grandes,
+entonces $U$ admite una tricoloración medible.
+\end{lemma}
+\begin{proof}
+Fijemos una copia, con $n=3k-1$. Casi todo punto $v$ ve en ella un
+independiente $P(v)$ contenido en un intervalo de $k$ posiciones
+consecutivas. En efecto, desde cualquiera de sus elementos las dos
+distancias extremas a izquierda y derecha son a lo sumo $k-1$ y lo
+mismo vale para la suma, pues de lo contrario los extremos serían
+adyacentes. Elegimos el primer intervalo posible para cada traza,
+incluida la vacía. Así $g(v)=k-|P(v)|\ge0$ y $\int g\le k-nD=1/3$.
+
+Giramos uniformemente una partición de las posiciones en arcos de
+tamaños $k,k,k-1$. Damos a $v$ el color del arco donde empieza su
+intervalo. Para casi toda arista $vw$ las trazas son disjuntas, luego
+los intervalos coinciden en a lo sumo $g(v)+g(w)$ posiciones.
+A distancia cíclica $d$ entre sus comienzos, la probabilidad de
+coincidir en color es a lo sumo $3(k-d)_+/n$, el triple de la longitud
+de intersección dividido por $n$. La masa esperada de aristas
+monocromáticas es a lo sumo $3\int g\,d_U/n\le1/n$.
+Basta pasar al límite débil en las coloraciones obtenidas.
+\end{proof}
+
+Si los índices están acotados, también lo están los de los grafos de
+Vega, pues aun suprimiendo $r_0$ el núcleo contiene $\G_{i-1}$.
+Se aplica el teorema fuerte de Brandt y Thomassé
+\cite[Teorema~1.3 y demostración del Teorema~5.9]{StrongBT} a un
+grafo numerable maximal sin triángulos que cumpla $\cD_4$ con tales
+índices acotados. Como se observa allí, la única utilización de la
+finitud en la demostración estructural es la elección final de un
+subgrafo de este tipo de orden máximo. Por tanto, $F$ se obtiene
+sustituyendo por clases de gemelos los vértices de un grafo finito de
+Andrásfai o de Vega. La distribución de filas de $U$ tiene soporte
+finito, pues la muestra distingue las filas distintas y el número de
+clases de gemelos de la muestra está acotado. Todas las clases positivas
+aparecen y dan el mismo cociente que en $F$. Por simetría y Fubini sus
+incidencias son constantes casi por doquier. El caso de Andrásfai
+admite tres colores. Las Proposiciones~\ref{stricttri} y
+\ref{strictvega} dan, pues, la desigualdad estricta.
+
+\begin{lemma}\label{occurrence}
+Si falla $\cD_4$, se obtiene un hexágono o un grafo sin triángulos
+4-regular sobre doce posiciones. Cada posición representa una clase
+positiva de gemelos de grado $D$. Casi todo punto ve exactamente
+dos o cuatro posiciones, respectivamente.
+\end{lemma}
+\begin{proof}
+Si la lista $(v_j)_{j=1}^{3m}$ incumple la condición, por la muestra
+restante $\sum_j U(v_j,\cdot)\le m$ casi por doquier. Integrando se
+obtiene la igualdad casi por doquier y $d_U(v_j)=D$ para cada $j$.
+Fijado uno de los índices distintos de la lista, de multiplicidad $r$,
+su fila multiplicada por $r$ queda prescrita en $\Lone$ por las demás.
+Condicionando a estas últimas, la probabilidad de obtener la fila
+prescrita es cero si su fibra es nula. El argumento vale a la vez
+para la familia numerable de listas. Así, cada raíz pertenece a una
+clase positiva de gemelos. Entre estas clases las aristas son constantes
+casi por doquier y cada clase es independiente. Al aplicar la identidad
+de recubrimiento en cada clase, el grafo de las posiciones resulta
+$m$-regular. La suma de grados $3m^2$ es par, luego $m=2$ o $4$.
+Toda componente necesita al menos $2m$ vértices por las vecindades
+disjuntas de los extremos de una arista. De aquí se sigue la conexión
+y el lema.
+\end{proof}
+
+Fijado el grafo de las posiciones, etiquetamos cada punto por su
+\emph{traza}, el conjunto independiente de posiciones que ve. La
+adyacencia exige trazas disjuntas. Denotaremos por $K$ el grafo de
+todos los independientes de tamaño $m$ con esta regla. Trabajamos en
+$F$ con las propiedades simultáneas de muestreo de la Sección~\ref{prep}.
+La traza de una raíz es su vecindad en el grafo de las posiciones.
+Usaremos la siguiente exclusión. Si una traza $P$ omite la posición
+$i$, difiere de la traza de $i$ y ninguna traza es disjunta de
+$P\cup N(i)$, entonces $P$ no puede aparecer. En otro caso el punto
+y la raíz contradirían la maximalidad. Si una sola traza es disjunta
+de esa unión, debe aparecer como traza de un vecino común.
+
+Describimos las pequeñas enumeraciones para que puedan repetirse sin
+recurrir a un catálogo de grafos. Usamos la numeración de
+\cite{RegularTables} conforme a las listas de adyacencia de
+\path{anc/occurrence-tables.json}. Se parte de doce filas nulas.
+En la fila $i$ se completa el grado hasta cuatro entre vértices
+posteriores de grado inferior a cuatro y sin vecino previo común con $i$.
+Dentro de cada clase con iguales filas previas se toma un segmento
+inicial, puesto que sus permutaciones conservan lo ya fijado.
+Se rellena la matriz por simetría y se prosigue recursivamente.
+Resultan $319$ matrices terminales. Al extender isomorfismos parciales
+para comprobar las biyecciones se obtienen doce grafos distintos, de
+multiplicidades
+\[
+ 3,\ 18,\ 9,\ 33,\ 4,\ 33,\ 12,\ 90,\ 45,\ 24,\ 42,\ 6.
+\]
+En nueve casos el archivo contiene una tricoloración de $K$. Basta
+verificar que cada par de trazas del mismo color se corta. La
+entrada 11 es el grafo de Chvátal $\Ch$, que trataremos en la
+Sección~\ref{chv}. En la entrada 1 la exclusión anterior elimina
+$24$ de las $33$ trazas. Las posiciones $(0,1,6,10,8,3)$ forman un
+hexágono y cada traza restante lo corta dos veces. Se llega así al
+caso de la Sección~\ref{hex}.
+
+\begin{lemma}\label{opposed}
+Sean $Z$ una clase y $(P_i,Q_i)$, $i=1,2$, dos pares de clases.
+Supongamos que un vecino común de $z\in Z$ y un punto de un miembro
+de un par sólo puede estar en el otro miembro. Si en $Z$ varían
+las filas hacia cada unión $P_i\cup Q_i$, existen $z,z'\in Z$ y
+una arista en cada par de la que $z,z'$ ven exactamente extremos
+opuestos.
+\end{lemma}
+\begin{proof}
+Dos aplicaciones no constantes en un conjunto difieren simultáneamente
+en algún par de puntos. En efecto, de lo contrario un par distinguido
+por la primera tendría la misma segunda imagen y cualquier tercer punto
+tendría esa imagen al compararlo con uno de ellos. Elegimos así $z,z'$.
+En cada unión tomamos un punto visto sólo por uno de los dos. La
+maximalidad da un vecino común con el otro, necesariamente en el
+miembro opuesto del par. La última incidencia queda prohibida por la
+ausencia de triángulos.
+\end{proof}
+
+\smallskip\noindent\emph{Entrada 2.}
+Numeramos sus $25$ trazas en orden lexicográfico desde cero. Las raíces
+tienen etiquetas $(9,0,0,5,6,9,14,15,21,21,22,22)$. Las posiciones
+3 y 7 fuerzan un vecino común de etiqueta 20. Consideremos los ocho pares
+\[
+ (1,11),(2,10),(3,13),(4,12),(7,24),(8,23),(16,19),(17,18).
+\]
+Si aparece una de estas aristas, sus extremos, un punto de etiqueta
+20 y nueve raíces dan $\Ch$. Las ocho inmersiones se detallan en
+\path{anc/second-patterns.json}. Ningún extremo puede ver la etiqueta
+20 y las incidencias con las raíces vienen dadas por las trazas.
+Recíprocamente, cada etiqueta de cada par fuerza un vecino con la
+etiqueta compañera por la prueba de unicidad del vecino común.
+En ausencia de tales aristas quedan, por este orden,
+\[
+ (0,9,21,22,\ 5,15,\ 6,14,\ 20).
+\]
+Si uno de los pares centrales $(5,15)$ o $(6,14)$ carece de aristas,
+sirven las cadenas de colores respectivas $010122021$ y $011002221$.
+En otro caso cada punto de estos pares tiene algún vecino de etiqueta
+20, al probarlo con la raíz de la etiqueta opuesta. Las dos aplicaciones fila de la
+etiqueta 20 hacia los pares varían, pues los extremos de una arista
+no pueden tener un vecino común. Las únicas etiquetas posibles para un
+vecino común con 20 son las opuestas en cada par. Aplicamos el
+Lema~\ref{opposed}. Los cuatro extremos elegidos y los dos puntos de
+etiqueta 20, junto con raíces de las cuatro primeras etiquetas y las
+raíces de etiquetas $5,15$, dan $\Ch$ en las cuatro orientaciones.
+Estas dos últimas raíces ven ambos puntos elegidos de etiqueta 20,
+luego son distintas de los extremos que los distinguen.
+El mismo archivo contiene las cuatro matrices y sus biyecciones.
+
+\section{Un hexágono con recubrimiento exacto}\label{hex}
+
+Numeremos las posiciones del hexágono de $0$ a $5$. Sus nueve
+pares independientes determinan las clases
+\[
+ A_i\ \text{de traza }\{i-1,i+1\}\quad(i\bmod 6),\qquad
+ B_i\ \text{de traza }\{i,i+3\}\quad(i\bmod3).
+\]
+Sólo puede haber aristas entre clases $A$ consecutivas u opuestas,
+de $B_i$ a $A_i,A_{i+3}$ o entre dos clases $B$ distintas.
+Los cruces de $A$ consecutivas son completos, pues ninguna traza
+permite un vecino común. Cada $A_i$ contiene la clase positiva de
+gemelos de la raíz $i$, que ve todo $B_i$ y nada de $A_{i+3}$.
+Las raíces opuestas fuerzan un vecino común de tipo $B_i$, de modo que
+todas las clases son positivas. Sean $|B_i|=b_i$, $b=\sum b_i$.
+De los seis grados de las raíces resulta
+\begin{equation}\label{hexmass}
+ |A_i|=|A_{i+3}|=a_i=b_i+1/6-b/2 .
+\end{equation}
+En efecto, al restar las ecuaciones opuestas se anulan las tres
+diferencias con signo, y $a_j+a_k=D-b_i$ para $i,j,k$ distintos.
+
+Llamaremos activo al índice $i$ si $A_i A_{i+3}$ tiene masa de aristas
+positiva. Si no hay ninguno, damos a $A_i$ el color $i$ módulo tres y
+a $B_i$ el color $i+1$. Para $i$ activo, todo punto de la pareja en la
+muestra tiene algún vecino en $B_i$, al confrontarlo con la raíz opuesta. Por tanto las
+filas de $B_i$ hacia la pareja varían. Si varían también hacia
+$B_j\cup B_k$, la inspección de las nueve trazas permite aplicar el
+Lema~\ref{opposed}. Sus dos aristas, los dos puntos que las distinguen
+y las seis raíces dan $\Ch$. En efecto, entre los seis puntos que se
+añaden a las raíces sólo están las dos aristas elegidas y las cuatro
+incidencias que las distinguen. Las incidencias con las raíces vienen
+dadas por las trazas. Las cuatro posibilidades se comprueban en
+\path{anc/check.py}. En adelante suponemos que para cada índice
+activo $i$ las filas de $B_i$ en las demás clases $B$ coinciden casi
+por doquier.
+
+Para $i$ activo, los extremos de una arista entre opuestos tienen
+vecindades disjuntas contenidas en la unión de las clases $A$ con
+$B_i$, y omiten al menos las dos clases de gemelos de las raíces
+de la pareja. De aquí
+\begin{equation}\label{outerbound}
+ b-b_i<D .
+\end{equation}
+Además, $B_i$ tiene masa de aristas positiva hacia cada $B_j$ restante.
+Si no, los grados en $B_i,B_j$ serían a lo sumo $2a_i+b_k,2a_j+b_k$,
+lo que obliga a $b_i=b_j$ por \eqref{hexmass}. Se alcanzan las dos
+cotas y $B_i$ ve la pareja entera, contra la actividad.
+Para un índice inactivo su clase $B$ ve toda la pareja por maximalidad,
+pues un vecino común exigiría una arista entre opuestos.
+
+\begin{lemma}\label{loss}
+Para un índice activo sean $(X,Y,Z)=(A_i,A_{i+3},B_i)$ con masas
+$(a,a,r)$. Sea $e$ la masa que deja de ver $Z$ en las otras dos
+clases $B$. Entonces $2e\le r$. Si $e>0$, la terna normalizada admite
+una mitad de coste a lo sumo $\tau$. Si $2e=r>0$, los puntos incidentes
+con aristas de $XY$ forman un bipartito completo de lados de masa $r/2$.
+Ven dos mitades complementarias fijas de $Z$ y todos los demás puntos
+de $X\cup Y$ ven $Z$ entero.
+\end{lemma}
+\begin{proof}
+Los grados en la terna están acotados inferiormente en las tres partes
+por $r,r,2a-r+e$, respectivamente, por \eqref{hexmass}. Para casi toda
+arista $xy$ los conjuntos $S_x=N_Z(x),S_y=N_Z(y)$ tienen masa positiva
+por maximalidad frente a las clases de las raíces opuestas. Son disjuntos.
+Casi todo punto de $S_x$ omite $N_Y(x)$, luego $|N_Y(x)|\le r-e$.
+Así $|S_x|\ge e$ y análogamente $|S_y|\ge e$.
+
+En caso de igualdad ambos conjuntos pesan $r/2$. Casi todo punto de
+$S_x$ omite exactamente $N_Y(x)$, de masa $r/2$, y ve casi todo $X$.
+La propiedad simétrica vale para $S_y$. Para una arista típica los dos
+conjuntos dividen $Z$ y ninguna mitad ve toda la parte contraria.
+Por tanto las mitades vienen determinadas sólo por $X,Y$ y son las
+mismas para casi todas las aristas. Por Fubini, casi todo extremo
+de grado positivo hacia el opuesto tiene la fila indicada.
+Entre los dos conjuntos de tales extremos una no arista carecería de
+vecino común. El Lema~\ref{sat} da la adyacencia de casi todos los pares.
+Los dos grados en este bipartito valen $r/2$, de donde se sigue la
+afirmación sobre las masas. Los demás puntos ven todo $Z$ por su grado.
+
+Si $e>0$ orientamos la terna $X\to Y\to Z\to X$.
+En una parte de masa $m$, sea $\phi$ el grado de salida en la terna
+más $m$. Por la disjunción de vecindades de \eqref{orient}, en cada
+arista saliente la disminución es al menos el grado interno menos
+$2a+r-2m$. Es no negativa y en $Z$ es al menos $e$. Toda muestra
+finita es, pues, casi seguramente acíclica. Se aplica el argumento de
+ordenación de la Sección~\ref{vega}.
+\end{proof}
+
+Los tres índices no pueden ser activos, pues la igualdad de filas y las
+incidencias positivas harían completos los tres cruces de clases $B$.
+Supongamos activos 0 y 1. Sean $(r,u,v)=(b_0,b_1,b_2)$. El par
+$B_0B_1$ es completo. Casi todo punto de $B_2$ ve íntegramente una y
+sólo una de esas dos clases, por maximalidad y ausencia de triángulos.
+Sean $p,q$ las masas positivas respectivas. Sus grados
+$2a_2+r=D+v-u$ y $2a_2+u=D+v-r$ dan $v\ge r,u$.
+El Lema~\ref{loss} en las dos ternas activas implica
+\[
+ v=p+q\le(r+u)/2\le v .
+\]
+Por tanto $r=u=v$ y $p=q=v/2$. En cada terna activa conservamos por
+orden la mitad de $Z$ que ve todo $X$, los dos lados del bipartito
+en $X,Y$ y la mitad de $Z$ que ve todo $Y$. Añadimos $A_2,A_5$ y las
+dos partes de $B_2$ en el orden $p,q$. Estas doce clases inducen $\Ch$.
+Sus imágenes en la numeración de la Sección~\ref{routes} son
+$(7,1,5,11,4,0,2,8,3,6,10,9)$.
+
+Si lo único que se busca es una copia de $\Ch$, hay un atajo.
+Elegimos en cada par activo una arista entre clases opuestas y,
+para cada extremo, un vecino en el $B_i$ correspondiente. Estos
+vecinos son distintos y ninguno ve el extremo ajeno. En $B_2$ se
+toma un vecino de cada una de las dos clases $B$ activas, y en
+$A_2,A_5$ se eligen las raíces. La constancia de las filas de las
+clases $B$ activas determina las incidencias restantes y se obtienen
+las mismas doce etiquetas. De este modo no hace falta el caso de
+igualdad del Lema~\ref{loss} para construir el testigo.
+
+Supongamos por último que sólo 0 es activo. En $B_1,B_2$ separamos los
+vecinos $B_1^+,B_2^+$ de $B_0$ de las partes restantes de masas $x,y$.
+Entre $B_1,B_2$ están todas las aristas salvo el cruce $B_1^+B_2^+$,
+pues sólo $B_0$ puede aportar un vecino común. Las seis clases
+\[
+ A_1,\ A_2,\ B_2^+,\ A_5,\ A_4,\ B_1^+
+\]
+forman un ciclo cuyas parejas de opuestos ven, respectivamente, sólo
+$A_0,A_3,B_0$ de la terna central. Las dos clases restantes se ven
+entre sí y ven ternas alternas opuestas del ciclo. Si $z=x+y=0$,
+damos a cada parte del núcleo un color y a cada pareja de polos el
+color siguiente. En otro caso el Lema~\ref{loss} da $z=e\le r/2$ y
+una mitad dispersa del núcleo normalizado. En el núcleo los tres pares
+tienen masa de aristas positiva. Si $r\le7/75$ resulta
+$z\le7/150<1/18$ y se aplica el Lema~\ref{border}.
+
+Para $r$ mayor, sea $d=|u-v|$. La clase de masa $x$, cuando es no
+vacía, tiene grado $D+u-r$, y la de masa $y$ tiene grado $D+v-r$.
+Así $\max(u,v)\ge r$. Como $u+v<D$ por \eqref{outerbound}, se tiene
+$r<D$, $b<2D$ y $d\ge2r-D$. Partimos de $B_0$ y de las dos parejas
+de masas $2a_1,2a_2$. Si $r\ge D/2$ tomamos las tres enteras y
+añadimos $r-D/2$ de $A_0$, lo que permite $b<2D$. El coste es a lo sumo
+\[
+  2a_1a_2+D(r-D/2)=(r^2-d^2)/2\le D^2/6<\tau .
+\]
+Si $r<D/2$, tomamos $B_0$ y la pareja más pesada, recortando sin coste
+si ya bastan. En otro caso completamos con la otra pareja.
+El emparejamiento entre ambas cuesta
+\[
+  (D-r+d)(D/2-d)/2\le(1-3r)/36<\tau ,
+\]
+pues el producto decrece para $d\ge0$. Así se agota el caso del
+hexágono salvo las copias de $\Ch$.
+
+\section{El cálculo para el grafo de Chvátal}\label{chv}
+
+\begin{prop}\label{chbound}
+Si $d_U\ge D$ y el núcleo binario $U$ sin triángulos contiene las aristas
+de $\Ch$ con probabilidad de muestreo positiva, entonces
+$\beta(U)\le23/1152<\tau$.
+\end{prop}
+\begin{proof}
+El número de independencia de $\Ch$ es cuatro. Para doce posiciones
+típicas que realizan la copia, casi todo punto ve a lo sumo cuatro de
+ellas. Al integrar se obtiene el recubrimiento exacto y la positividad
+de las clases de gemelos como en el Lema~\ref{occurrence}. En particular
+aparecen las doce trazas de las vecindades. La copia no puede contener
+ninguna arista más, pues cada raíz ya ve cuatro posiciones.
+
+Hay veinte independientes de cuatro elementos, numerados desde cero en
+orden lexicográfico. Llamaremos canónicas a las doce trazas de las
+vecindades. Formamos el grafo de disjunción como antes. Sean $S$ el
+conjunto de trazas positivas, $A$ la matriz de adyacencia restringida
+a $S$ y $w$ sus masas. Entonces
+\begin{equation}\label{poly}
+ w>0,\quad \sum w_i=1,\quad Aw\ge D\ind .
+\end{equation}
+En efecto, al incluir todos los pares disjuntos sólo se añaden aristas.
+Para cualquier mitad de masas admisibles $f$ se puede tomar una
+fracción constante en cada clase con coste a lo sumo $f^\top Af/2$.
+Este paso no requiere que el grafo completado carezca de triángulos.
+
+Detallamos el cálculo exacto. Codificamos $S$ por los ocho bits
+de las trazas no canónicas, en orden creciente y empezando por el bit
+menos significativo. Para $233$ de las $256$ posibilidades las tablas
+proporcionan un vector de probabilidad $z$ con $Az\le D\ind$ y alguna
+coordenada estricta. Es imposible, pues $D\le z^\top Aw=w^\top Az<D$.
+Mediante permutaciones verificadas las otras $23$ posibilidades se
+reducen a los siguientes representantes.
+\[
+ \begin{array}{c|rrrrrrr}
+ \text{máscara}&0&5&9&13&27&45&54\\
+ \text{vértices del politopo cerrado}&4&3&4&4&2&4&2
+ \end{array}
+\]
+El politopo cerrado viene dado por \eqref{poly} admitiendo coordenadas
+nulas. Cada traza es disjunta de exactamente cuatro trazas canónicas.
+Al sumar las doce desigualdades correspondientes se fuerza la igualdad
+en todas ellas. Salvo para las máscaras 9 y 13, un vector de probabilidad
+positivo $z$ con $Az=D\ind$ fuerza la igualdad en cada coordenada de
+$Aw\ge D\ind$. Tras la eliminación quedan a lo sumo cuatro coordenadas
+libres. En dimensión $d$ se interseca cada elección de $d$ hiperplanos
+de frontera independientes y se conservan los puntos admisibles.
+Así se obtienen todos los vértices y los recuentos de la tabla.
+
+Precisamos las elecciones de mitades, con coordenadas en orden creciente
+de trazas salvo indicación contraria. Para la máscara 0 reordenamos
+por la raíz original. Con $l=1/6$ las masas y una mitad son
+\[
+\begin{aligned}
+ w&=(s,l-s,s,l-t,t,l-s,t,l-t,l-t,l-s,s,t),\\
+ f&=(0,l-s,t,l-t,t,0,0,0,l-t,0,s,0).
+\end{aligned}
+\]
+Las dos reflexiones y el intercambio de coordenadas, inducidos por
+automorfismos, reducen el cuadrado $0\le s,t\le l$ al triángulo
+$0\le t\le s\le l/2$. En él $f$ es admisible y cuesta
+$(s+t)(l-t)\le(l/2+t)(l-t)\le1/64$.
+Para las máscaras 27 y 54 tomamos completas las coordenadas de
+$\{0,1,2,4,5,10,12,14\}$ y $\{0,1,2,3,4,11,13,15\}$ respectivamente.
+En los dos segmentos el coste es $1/64-(w_2-1/24)^2$, como se comprueba
+en los extremos y el punto medio.
+
+Para la máscara 45 representamos por un conjunto de índices el vector
+que vale $1/6$ en ellos y cero en los demás. Dadas las coordenadas
+baricéntricas $q_i$ respecto de las cuatro filas de la primera columna,
+usamos esos mismos coeficientes en cualquiera de las otras dos columnas.
+\[
+\begin{array}{c|c|c}
+ w& f^{(1)}& f^{(2)}\\\hline
+ 0,5,7,9,13,15&0,1,5&0,13,15\\
+ 2,4,7,9,13,15&1,2,4&2,13,15\\
+ 1,3,6,11,12,14&3,12,14&1,3,11\\
+ 1,3,8,10,12,14&3,12,14&1,3,8
+\end{array}
+\]
+Por simetría tomamos $p=q_0+q_1\le1/2$, $q_1\le q_0$ y $q_3\le q_2$.
+El primer perfil necesita $p\le1-p$ en la coordenada 1. Las demás
+capacidades se comprueban directamente en las filas. Los costes
+multiplicados por $36$ son $1-p$ y $q_1p+2p(1-p)+q_3(1-p)$.
+Usamos el primero si $p\ge7/24$ y en otro caso el segundo, a lo sumo
+$1/2+p-p^2$. El coste obtenido no supera $17/864$. La máscara 5 se
+incluye en este politopo al extender por ceros, como se comprueba en
+sus tres vértices.
+
+Para las máscaras 9 y 13 usamos \path{anc/half-tetrahedra.json}.
+Al bisecar una arista de un tetraedro se obtienen dos hijos sustituyendo
+uno u otro extremo por el punto medio. Ambos cubren al padre, incluida
+la cara común, como se ve comparando las dos coordenadas baricéntricas.
+Hay $41$ y $73$ tetraedros terminales, respectivamente. Para cada uno,
+de vértices $w^0,\ldots,w^3$, el archivo da mitades $f^i\le w^i$.
+Las diez desigualdades
+\begin{equation}\label{polar}
+ (f^i)^\top A f^j/2\le23/1152\qquad (0\le i\le j\le3)
+\end{equation}
+se cumplen en cada hoja. La interpolación de los perfiles conserva
+la masa y las capacidades. Su coste es un promedio de \eqref{polar},
+con pesos ordenados $q_iq_j$ para coordenadas baricéntricas $q$.
+Queda probada la proposición.
+\end{proof}
+
+\section{Igualdad, estabilidad y verificación}\label{proofstatus}
+
+\begin{proof}[Demostración del Teorema~\ref{degree}]
+La Sección~\ref{prep} resuelve el caso $\alpha\ge2/5$, incluida la
+igualdad. En otro caso pasamos a la extensión maximal. Si la muestra
+numerable cumple $\cD_4$, la Sección~\ref{routes} da una desigualdad
+estricta. Si falla, el Lema~\ref{occurrence} y la reducción de esa
+sección dan una tricoloración, un hexágono con recubrimiento exacto o
+el grafo de Chvátal con probabilidad de muestreo positiva.
+La Sección~\ref{hex} reduce el hexágono a los otros dos casos o da
+directamente una cota estricta. Las Proposiciones~\ref{stricttri} y
+\ref{chbound} concluyen la prueba, pues suprimir aristas o disminuir
+los valores del núcleo no puede aumentar el mínimo.
+\end{proof}
+
+\begin{proof}[Demostración del Teorema~\ref{window}]
+Sea $P$ el grafón del pentágono equilibrado. Veamos primero que en un
+entorno de $P$ en distancia de corte se cumple la cota para todos los
+núcleos sin triángulos. La afirmación local de
+\cite[Teoremas~4.8 y 5.5, demostración del Teorema~1.2]{NY} da un
+$\epsilon>0$ con la siguiente propiedad. Todo grafo sin triángulos
+de $n$ vértices que admita cinco partes de tamaños a distancia
+inferior a $\epsilon n$ de $n/5$ y difiera del pentágono completo
+correspondiente en a lo sumo $\epsilon n^2$ aristas tiene una mitad
+dispersa.
+
+Una distancia de corte menor que $\epsilon/50$ permite alinear los
+grafones con $\int |W-P|<\epsilon/2$, pues $W-P$ tiene signo constante
+en cada uno de los $25$ rectángulos. En una muestra independiente
+conservamos la etiqueta de cada punto en el pentágono. Las proporciones
+de las partes tienden a $1/5$ y el número de pares no ordenados
+discrepantes dividido por $n^2$ tiende a $\tfrac12\int |W-P|$.
+Por ejemplo, la independencia de los pares disjuntos hace tender la
+varianza a cero, lo que basta pasando a una subsucesión. Se aplica,
+pues, el resultado finito. Por la convergencia en corte,
+\eqref{lipschitz} y la desaparición del error de redondeo,
+$\beta(W)\le\tau$.
+
+Fuera de este entorno, en el compacto de los grafones sin triángulos
+con $\beta\ge\tau$, módulo distancia de corte nula, el mínimo del
+déficit es estrictamente positivo por el Teorema~\ref{degree} y
+\eqref{lipschitz}, salvo si el compacto es vacío. La mitad de ese mínimo
+es un valor admisible de $\eta$. En el caso vacío sirve cualquier
+$\eta>0$.
+\end{proof}
+
+El argumento de compacidad da también una forma de estabilidad. Si
+$\de(W_n)\to0$ y $\liminf\beta(W_n)\ge\tau$, entonces las distancias
+de corte a $P$ tienden a cero. Por el argumento de los rectángulos
+se obtiene incluso convergencia en $\Lone$ tras el alineamiento.
+Queda sin clasificar la igualdad para un déficit positivo fijo.
+
+\smallskip\noindent\emph{Alcance de la verificación.}
+El verificador autónomo \path{anc/check.py} usa aritmética entera
+y racional. Reconstruye los doce grafos, comprueba las tricoloraciones
+de trazas, las inmersiones excepcionales y las simetrías de los grafos
+de Vega pequeños, y recalcula los politopos cerrados y las $1\,140$
+desigualdades de \eqref{polar}. La suficiencia de estas verificaciones
+finitas se ha justificado en la demostración.
+
+En Lean~4.21.0, el recuento circular discreto de la Sección~\ref{vega}
+da \texttt{Arc.ordinary}. Una vez hecho el paso a pesos reales, queda
+demostrada la parte de Andrásfai que usa \texttt{weighted\_vega},
+la prueba formal de la Proposición~\ref{strictvega}. La declaración
+\texttt{structural\_split} parte de una lista con recubrimiento exacto
+en un grafo maximal sin triángulos. Incluye la prueba de exhaustividad
+del catálogo de doce vértices por reducción en el núcleo de Lean.
+El caso final de la Sección~\ref{hex}, con un solo par activo y
+$0<e\le7/150$, queda resuelto en grafos finitos por
+\texttt{small\_hexagon}. Así, \texttt{finite\_reduction} muestra
+que un grafo maximal sin triángulos con pesos positivos, grado mínimo
+al menos $D$ y $\beta\ge\tau$ satisface $\cD_4$ o admite tres colores.
+
+Para grafos finitos aislamos la clasificación
+\cite[Teorema~1.2]{StrongBT} como premisa explícita
+\texttt{Finite.StrongBT}. Se refiere sólo al grafo sin pesos.
+Bajo esta premisa, \texttt{Finite.strict\_degree} prueba
+$\beta\le\tau$ para pesos reales de probabilidad cuando $d_v>D$ en
+el soporte. En efecto, para toda lista de $3m$ vértices la media
+ponderada del número de incidencias es mayor que $m$, de modo que
+tras la extensión maximal se cumple $\cD_4$. Para $d_v\ge D$,
+\texttt{Finite.to\_three} reduce una posible violación a un grafo
+maximal tricolorable en el soporte positivo. De la Sección~\ref{tri}
+se han verificado el polinomio de grado cuatro y las estimaciones
+escalares para bloques grandes. El argumento finito de los prefijos
+figura en \texttt{Sweep.consecutive} con las hipótesis indicadas
+sobre el cuadro de masas. El paso de los componentes cíclicos a
+estos datos se justifica en el texto.
+
+En grafones, \texttt{chvatal\_positive} demuestra la cota de la
+Proposición~\ref{chbound} a partir de la condición de grado y de
+la probabilidad positiva de observar las aristas indicadas en una
+muestra independiente. La prueba de igualdad para conjuntos
+independientes grandes emplea la aproximación en corte por grafos
+finitos. Con esta premisa, la compacidad en corte y el teorema local
+del pentágono para grafos finitos de orden par,
+\texttt{reduced\_obstruction} demuestra que un fallo del
+Teorema~\ref{window} daría un núcleo en la frontera de grado con
+$\alpha<2/5$, $\beta\ge\tau$ y probabilidad nula de una copia de ese
+tipo. Las declaraciones citadas usan los fundamentos habituales de Lean
+con las premisas matemáticas externas indicadas. En sus listas de
+axiomas no interviene la evaluación compilada. En grafones se
+justifican en el texto la extensión maximal, el paso por una muestra
+numerable, el límite circular y la identificación del núcleo para
+pérdidas pequeñas. Aún no se ha formalizado por completo ninguno
+de los dos teoremas principales. Para obtener una cota numérica del
+déficit admisible habría que controlar de forma efectiva tanto el
+radio local como la separación respecto del pentágono.
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

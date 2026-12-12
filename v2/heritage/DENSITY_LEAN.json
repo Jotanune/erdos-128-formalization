@@ -1,0 +1,1157 @@
+{
+  "axiom_reports": {
+    "Density.Account": [
+      "'L128.Density.Kit.fetch_score' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.Kit.paid' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Density.Adaptive": [
+      "'L128.Density.adaptive' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Density.Atom": [
+      "'L128.Density.atom_step' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.atom_valid' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.major_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Density.Band": [
+      "'L128.Density.Band.paid4' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.Band.paid6' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Density.Cache": [
+      "'L128.Density.Seal.fetch_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.Seal.Cover.join' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Density.Cast": [
+      "'L128.Density.Price.castB' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.Price.castC' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.Price.castH' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.Policy.castFour' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Density.ChargePay": [
+      "'L128.Density.charge_paid4' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.charge_paid6' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Density.CheckData": [
+      "'L128.Density.Data.block_ok' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.Data.gram_ok' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Density.Complete": [
+      "'L128.Density.Data.all_negative' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Density.Conversion": [
+      "'L128.Density.certified' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "'L128.Density.Kit.threshold_actual' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "'L128.Density.Kit.scaled' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "'L128.Density.Kit.graph_case' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "'L128.Density.Kit.discrete' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Density.Draws": [
+      "'L128.Density.draws' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Density.Fast": [
+      "'L128.Density.compact_eq' depends on axioms: [propext]"
+    ],
+    "Density.GramCheck": [
+      "'L128.Density.Data.gram_ready' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Density.Hosts0": [
+      "'L128.Density.Data.trial0' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts108": [
+      "'L128.Density.Data.trial108' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts12": [
+      "'L128.Density.Data.trial12' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts120": [
+      "'L128.Density.Data.trial120' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts132": [
+      "'L128.Density.Data.trial132' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts144": [
+      "'L128.Density.Data.trial144' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts156": [
+      "'L128.Density.Data.trial156' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts168": [
+      "'L128.Density.Data.trial168' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts180": [
+      "'L128.Density.Data.trial180' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts192": [
+      "'L128.Density.Data.trial192' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts2": [
+      "'L128.Density.Data.trial2' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts204": [
+      "'L128.Density.Data.trial204' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts216": [
+      "'L128.Density.Data.trial216' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts228": [
+      "'L128.Density.Data.trial228' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts24": [
+      "'L128.Density.Data.trial24' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts240": [
+      "'L128.Density.Data.trial240' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts252": [
+      "'L128.Density.Data.trial252' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts264": [
+      "'L128.Density.Data.trial264' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts276": [
+      "'L128.Density.Data.trial276' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts288": [
+      "'L128.Density.Data.trial288' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts300": [
+      "'L128.Density.Data.trial300' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts312": [
+      "'L128.Density.Data.trial312' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts324": [
+      "'L128.Density.Data.trial324' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts336": [
+      "'L128.Density.Data.trial336' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts348": [
+      "'L128.Density.Data.trial348' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts36": [
+      "'L128.Density.Data.trial36' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts360": [
+      "'L128.Density.Data.trial360' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts372": [
+      "'L128.Density.Data.trial372' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts384": [
+      "'L128.Density.Data.trial384' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts396": [
+      "'L128.Density.Data.trial396' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts408": [
+      "'L128.Density.Data.trial408' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts48": [
+      "'L128.Density.Data.trial48' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts60": [
+      "'L128.Density.Data.trial60' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts72": [
+      "'L128.Density.Data.trial72' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts84": [
+      "'L128.Density.Data.trial84' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Hosts96": [
+      "'L128.Density.Data.trial96' depends on axioms: [propext, Lean.ofReduceBool]"
+    ],
+    "Density.Main": [
+      "'L128.Density.weighted' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "'L128.Density.intensities' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "'L128.Density.physical' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "'L128.Density.simple' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "'L128.Density.original' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "'L128.Density.ordinary' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Density.PairMean": [
+      "'L128.Density.fresh_edge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.joint_edge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.coin_mean' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Density.Part0_0": [
+      "'L128.Density.Data.part0_0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Density.Part0_10": [
+      "'L128.Density.Data.part0_10' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Density.Part0_122": [
+      "'L128.Density.Data.part0_122' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Density.Part0_66": [
+      "'L128.Density.Data.part0_66' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Density.Part1_0": [
+      "'L128.Density.Data.part1_0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Density.Part2_0": [
+      "'L128.Density.Data.part2_0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Density.Part3_0": [
+      "'L128.Density.Data.part3_0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Density.Part4_0": [
+      "'L128.Density.Data.part4_0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Density.Part5_0": [
+      "'L128.Density.Data.part5_0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Density.Part6_0": [
+      "'L128.Density.Data.part6_0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Density.Permutation": [
+      "'L128.Density.gather_sound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.gathered' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "'L128.Density.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.Negative.clean' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Density.Plane": [
+      "'L128.Density.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.localize' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Density.Ready": [
+      "'L128.Density.Data.checked' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Density.Round": [
+      "'L128.Density.Scale.upper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.Scale.paid' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Density.Rule": [
+      "'L128.Density.Price.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.Policy.conditions' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Density.Sample": [
+      "'L128.Density.valid' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.Stage.norm' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.Earns.add' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Density.Seed": [
+      "'L128.Density.fresh_coin' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.tilt_mass' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.tilt_range' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Density.Shelf": [
+      "'L128.Density.Shelf.fetch_sound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Density.Signs": [
+      "'L128.Density.accept' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "'L128.Density.Signed.all' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Density.SixCheck": [
+      "'L128.Density.Data.six_ok' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Density.Sound": [
+      "'L128.Density.orbit_earns' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.Kit.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Density.SquarePay": [
+      "'L128.Density.square_paid0' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.square_paid2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.square_paid4' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.square_paid6' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Density.Squares": [
+      "'L128.Density.square_pair' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.square_triple' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.square_quad' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Density.Symmetry": [
+      "'L128.Density.view_reorder' depends on axioms: [propext, Quot.sound]",
+      "'L128.Density.reorder_mean' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Density.Tiles": [
+      "'L128.Density.Policy.canon' depends on axioms: [propext, Quot.sound]",
+      "'L128.Density.Band.canon' depends on axioms: [propext, Quot.sound]"
+    ],
+    "Density.Valid": [
+      "'L128.Density.Policy.paid6' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.Policy.paid4' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.Stage.rho_floor' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Density.paid_limit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Density.Widths": [
+      "'L128.Density.Data.band_accept' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Tariff.Average": [
+      "'L128.Tariff.row_zero' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.swap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.commute' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.law_loss' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Tariff.Choice": [
+      "'L128.Tariff.priority' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.Touch.selective' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.Touch.low' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Tariff.Contact": [
+      "'L128.Tariff.contact' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Tariff.Corner": [
+      "'L128.Tariff.Corner.positive' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Tariff.Filling": [
+      "'L128.Tariff.Shores.proportional_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.Shores.quota_bound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Tariff.Guard0": [
+      "'L128.Tariff.guard0' does not depend on any axioms"
+    ],
+    "Tariff.Guard1": [
+      "'L128.Tariff.guard1' does not depend on any axioms"
+    ],
+    "Tariff.Guard2": [
+      "'L128.Tariff.guard2' does not depend on any axioms"
+    ],
+    "Tariff.Guard3": [
+      "'L128.Tariff.guard3' does not depend on any axioms"
+    ],
+    "Tariff.Guarded": [
+      "'L128.Tariff.guarded' depends on axioms: [propext]"
+    ],
+    "Tariff.Initial": [
+      "'L128.Tariff.Touch.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.initial' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Tariff.Last": [
+      "'L128.Tariff.Step.long_case' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.Step.near_case' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.Step.far_case' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.Step.contradict' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Tariff.Main": [
+      "'L128.Tariff.rates_valid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Tariff.Matching": [
+      "'L128.Tariff.matching' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Tariff.Opt0": [
+      "'L128.Tariff.opt0_sound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Tariff.Opt1": [
+      "'L128.Tariff.opt1_sound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Tariff.Opt2": [
+      "'L128.Tariff.opt2_sound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Tariff.Opt3": [
+      "'L128.Tariff.opt3_sound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Tariff.Opt4": [
+      "'L128.Tariff.opt4_sound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Tariff.Opt5": [
+      "'L128.Tariff.opt5_sound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Tariff.Paid": [
+      "'L128.Tariff.at_price' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Tariff.Polys": [
+      "'L128.Tariff.Poly.val_left' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.Poly.val_right' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.Poly.good_val' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Tariff.Profile": [
+      "'L128.Tariff.extended' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.profile' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Tariff.Rates": [
+      "'L128.Tariff.rate_count' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Tariff.Savings": [
+      "'L128.Tariff.Touch.pos_mass' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.Touch.priced' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Tariff.ShortRow": [
+      "'L128.Tariff.Touch.have_stats' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.Touch.bill' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.Touch.budget' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Tariff.Sound": [
+      "'L128.Tariff.verified_valid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Tariff.Subdivide": [
+      "'L128.Tariff.cover_sound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Tariff.Sweep": [
+      "'L128.Tariff.Corner.prohibit' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.Touch.price' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Tariff.Switch": [
+      "'L128.Tariff.Potential.bridge_pos' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Tariff.TailProof": [
+      "'L128.Tariff.Step.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.tailProof' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Tariff.Tangent": [
+      "'L128.Tariff.Potential.room_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.Potential.slope_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.Potential.long_pos' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Tariff.TangentLink": [
+      "'L128.Tariff.Step.big' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.Step.middle' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.Step.small' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Tariff.Touch": [
+      "'L128.Tariff.Touch.mean_gain' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.Touch.withdraw' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.Touch.cap' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Tariff.Transfer": [
+      "'L128.Tariff.transfer' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "Tariff.Variance": [
+      "'L128.Tariff.Touch.square_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'L128.Tariff.Touch.concentration' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "compiled_checks": {
+    "Density.GramCheck": 1,
+    "Density.Hosts0": 1,
+    "Density.Hosts108": 1,
+    "Density.Hosts12": 1,
+    "Density.Hosts120": 1,
+    "Density.Hosts132": 1,
+    "Density.Hosts144": 1,
+    "Density.Hosts156": 1,
+    "Density.Hosts168": 1,
+    "Density.Hosts180": 1,
+    "Density.Hosts192": 1,
+    "Density.Hosts2": 1,
+    "Density.Hosts204": 1,
+    "Density.Hosts216": 1,
+    "Density.Hosts228": 1,
+    "Density.Hosts24": 1,
+    "Density.Hosts240": 1,
+    "Density.Hosts252": 1,
+    "Density.Hosts264": 1,
+    "Density.Hosts276": 1,
+    "Density.Hosts288": 1,
+    "Density.Hosts300": 1,
+    "Density.Hosts312": 1,
+    "Density.Hosts324": 1,
+    "Density.Hosts336": 1,
+    "Density.Hosts348": 1,
+    "Density.Hosts36": 1,
+    "Density.Hosts360": 1,
+    "Density.Hosts372": 1,
+    "Density.Hosts384": 1,
+    "Density.Hosts396": 1,
+    "Density.Hosts408": 1,
+    "Density.Hosts48": 1,
+    "Density.Hosts60": 1,
+    "Density.Hosts72": 1,
+    "Density.Hosts84": 1,
+    "Density.Hosts96": 1,
+    "Density.Part0_0": 1,
+    "Density.Part0_10": 1,
+    "Density.Part0_122": 1,
+    "Density.Part0_66": 1,
+    "Density.Part1_0": 1,
+    "Density.Part2_0": 1,
+    "Density.Part3_0": 1,
+    "Density.Part4_0": 1,
+    "Density.Part5_0": 1,
+    "Density.Part6_0": 1,
+    "Density.SixCheck": 1
+  },
+  "dependencies": {
+    "Balance.Circuit": "8eaafa86809005a77cc1e91f60e65b0c0f3ec1a5f334290001f95c55b48e1791",
+    "Balance.Cuts.Codes": "6f99d5f15bf5dd4d630dfc1ab00806e3b14671af7de530cf44dde292c31efd9e",
+    "Balance.Cuts.Data": "8b7ed8e4bb6e913d0aa33d3a1a670a938a9cf64f1d3e445a6046e428ef340d02",
+    "Balance.Cuts.First": "2bae72758f308abb94b9585c18f98ebadb3afe548f0dccdc39681b6dcd3dbb0b",
+    "Balance.Cuts.Main": "8edbc3d5781a364f00333170a5c9d43da56fe2dbcdd860f1b49c59235bf55735",
+    "Balance.Cuts.Mark": "1d3814de77d4d61aca4c17ac8dde77ad50b16025c351770142d28f4fd691ef31",
+    "Balance.Cuts.Moments": "33c4d7bd0a8a653609a14df13814a9bf35685e31260ad8d9ba429469937aa7f3",
+    "Balance.Cuts.Permute": "9ef66586b3f566ff7af54fd16afaa884118a0c1cbbc77e83ec79b0710f6d8f85",
+    "Balance.Cuts.Second": "0114d95e9aa84154c4a83116707d54d2cb403f0ea26ba5549d293d0cffa56b7a",
+    "Balance.Cuts.Tariffs": "d1117dc8bce04afd8e5c412041c105212b58ead334ead020818058e9ab395b55",
+    "Balance.Cuts.Third": "e5b70470beff0c2e52c9c424f9760075a26b06fa1d554da47bf18844fa84680b",
+    "Balance.Cuts.Totals.H000": "b9613ee08f152d4bd97c5d95a148fb5f98496e33181906b5276ad84d8f3fb875",
+    "Balance.Cuts.Totals.H001": "3acf893afc53a5280dc4a370716a1a7ed286467234774b811ecc7ee18d9a9ea5",
+    "Balance.Cuts.Totals.H002": "57f39abec25905fb2f5323f5ed212106962f2ac49efe2f6f9361cd2943c4481a",
+    "Balance.Cuts.Totals.H003": "c656ec88ac0d9b4ec5df18ec68c45c7a4f7521cdc65c6fd0c38fe0a0a9e88612",
+    "Balance.Cuts.Totals.H004": "d65828676386f3fc0e9d0eef7279dd7584978ab17046d5f4bf95c6f9ba80e048",
+    "Balance.Cuts.Totals.H005": "18c13d43062602d1ceea769f4c6da2cc5ba858ac6ea585098940057d2f28e18f",
+    "Balance.Cuts.Totals.H006": "90e4b95198fbacedbed58a9d0172dd36bd46fb76a9c6848c34b0df04eb27d646",
+    "Balance.Cuts.Totals.H007": "cc63fb5fb965d94e83632071428e5e16262dbad432e1b9e5c57dbc1ea71e3f51",
+    "Balance.Cuts.Totals.H008": "0000a8ef43d8f23405c474f691ffc79358b03b29137db22fef64f28bd490efee",
+    "Balance.Cuts.Totals.H009": "92600c8e478fdf4ebea42986a402c6a1759949611952fc17f8c8eb858508d6fa",
+    "Balance.Cuts.Totals.H010": "c02a4279887a76004d03e62199bb0f8a17c9a2d0ffd1aab4716ad27d5e1a053a",
+    "Balance.Cuts.Totals.H011": "ab76a31a24145e0c187708b92fe75269a44b26036e7f74b929d76cb3057e3d65",
+    "Balance.Cuts.Totals.H012": "1fe61857830fbe9f4693b9e702529f55b4ab7f03409af6dcdf8dce0b4277104b",
+    "Balance.Cuts.Totals.H013": "228cee74596523ca81d1616de626026df97b46eb05fc56502f2f94e75472bde0",
+    "Balance.Cuts.Totals.H014": "85f9f826c559ea09d2a8c2e6da3daf3fdc6bb73674eaeb58af0bbdbb33509092",
+    "Balance.Cuts.Totals.H015": "7e1428dc1e35ae0287395177d96e613f6ed35214de4c0b6aafbcf9c2084c2da3",
+    "Balance.Cuts.Totals.H016": "92454dc8202e6f5ea15a6eff487cbd506ea0a2db11bc2b992ab0bc2d950d5f5f",
+    "Balance.Cuts.Totals.H017": "0a6e3a373d59b8d9bc30131a235667058cf49261a79de97f504e133bae788f6f",
+    "Balance.Cuts.Totals.H018": "fa1389507584b0f1855a0f95d677bb389a8fe3ad06d6146dc9fc656f4ede6dab",
+    "Balance.Cuts.Totals.H019": "8acb1f3c75bfcbf1715aba147dd9ad9e41eb0d429c4d845723968499398b7e21",
+    "Balance.Cuts.Totals.H020": "cdad2767fea209a971df5d156f5db27ec868cd2ba04649d8d2c2790545e94319",
+    "Balance.Cuts.Totals.H021": "c6628e48d226b1b4f515a3efe328037abe0cee6d451ca9210da43091780d5f24",
+    "Balance.Cuts.Totals.H022": "0e55a33d60cb14e77d54cd5ea948c71fdfa93d60efc0a6d359314ebddbb4921c",
+    "Balance.Cuts.Totals.H023": "5a732667fcb17e6987058f802afcee6e53e768e2973e1a9355987ba33013b62d",
+    "Balance.Cuts.Totals.H024": "d48746d423d95ff4f7cceafa3bf95e686d0e37cfc94c374a414f84f3a5a0e805",
+    "Balance.Cuts.Totals.H025": "d4f736f921c2d2f37e1185f88509470bf9026650e2d459d401fdb71fc6b458b2",
+    "Balance.Cuts.Totals.H026": "bcdd8a1fd120d4bcd310775a50f5d66732523b06051e32c7ec352926cee9dbc1",
+    "Balance.Cuts.Totals.H027": "23c3b1565ef90c3ef59a9bb112ca358de074d09dc19f1bf96405c0d057515c7f",
+    "Balance.Cuts.Totals.H028": "11cc6592770fed21b73d7b662093fee1d7d3dcdb08faf5518003e7be1ac8849a",
+    "Balance.Cuts.Totals.H029": "0dac8415d27c11deda9285365398a6da8cbffb65503cd53ea9661075ae844f54",
+    "Balance.Cuts.Totals.H030": "26b8880fa10d0238ca432088541e3935c56b5f824e2de1c2dffd24e1c62e0988",
+    "Balance.Cuts.Totals.H031": "169d4af7ba3bc31319fcea8b3b9ddd3112987616ee08c52b2ed3b44dda51974a",
+    "Balance.Cuts.Totals.H032": "998b1b6217e74ee8cb8a8dc81c4a914494950d54c6063438721acebf71896e67",
+    "Balance.Cuts.Totals.H033": "6a1f38cc2e14284082f1fcc45c581b4c8da7111fc2b895f1326a151df5dc359e",
+    "Balance.Cuts.Totals.H034": "a5669a0ea4104c7e2bcd0ea571092b5c10f64bfe4aff9ef56ab4230758943fb3",
+    "Balance.Cuts.Totals.H035": "10502bb5cf40489cb5640d08d33c1ad754b67aec0dc2ffaa54c054c540bf65fb",
+    "Balance.Cuts.Totals.H036": "0bd295bfc26a131d0382383b5fb64a6f7e1764079e7fb8a73070f8eb9e285619",
+    "Balance.Cuts.Totals.H037": "5ad0e2003299081568170cef1eb999dc3c6295edb210de95f20bc25a6a06bbca",
+    "Balance.Cuts.Totals.H038": "87ceb67daa566e35c343df6732a3d1e760bd23fb7ea61d16962a03ce0ea6e4ea",
+    "Balance.Cuts.Totals.H039": "2287b62173b48a0036fa959e753129508fcf826db159097073bd62602498f530",
+    "Balance.Cuts.Totals.H040": "3c59c300aff25d8b0df74cba95606725e1c68f74b00e2001602a30e59c50e101",
+    "Balance.Cuts.Totals.H041": "682fd41458b6fcb4edf7d3870957583b640e86708b8099657a0eacacf3fe395e",
+    "Balance.Cuts.Totals.H042": "a013c21c8df0fdba79893be53ad07c42cd89c9e1b92b599af46f08cc400c03a7",
+    "Balance.Cuts.Totals.H043": "2400d73d52a2dcc4a1dcf84a0e330566aa744acc718f4dbec01eb386894afccd",
+    "Balance.Cuts.Totals.H044": "a6a8270115570696423739cb48a8db81ee4fa9bb4f687385ffabb54f12bd27ba",
+    "Balance.Cuts.Totals.H045": "e25c757e64714e2413064342e54d5403f73ba036061f124453a27bd19df129c3",
+    "Balance.Cuts.Totals.H046": "ebb80d53e890eb4944dc00f3cd81227ad2a0298e39ba3fe8adbd478ab46a7e81",
+    "Balance.Cuts.Totals.H047": "d6769e534b57d95c79648d87c3f0311b16b18b0f49eb127bda421d8661c891cf",
+    "Balance.Cuts.Totals.H048": "492e26e4c40c1bc7829be00a9b26ffe6ace3dafeb0ca99588028b7393e599b4d",
+    "Balance.Cuts.Totals.H049": "328dcf3049d30eac3f32f29c69fc706ce0e79bbd4116d7a35a7991dc9c133dd5",
+    "Balance.Cuts.Totals.H050": "467ca785c7847aa8288344147b1627f8c406cba02ee9855fbf50d827c1a0f0d6",
+    "Balance.Cuts.Totals.H051": "640e97c66c27f8d67cfc1be664cfded9ecdc440a5f2998854ae9b9664d499fa6",
+    "Balance.Cuts.Totals.H052": "d8cb18180db4e1a39fc9a29d5cc3bfed96fcd96f73bb0fa86700b6e84b8f055d",
+    "Balance.Cuts.Totals.H053": "0bebe3151ee115bba813b17a1677402a28123915b55a7dc2a95b9cad1584088e",
+    "Balance.Cuts.Totals.H054": "8c481865d8954877b471e0332c8d42e6dfba3de9b6e62c5cdb10704c56bc3c6a",
+    "Balance.Cuts.Totals.H055": "9981971ef046e514088bb60b27e6daa6065f34e29dad2f23b377a6b7f9f11c62",
+    "Balance.Cuts.Totals.H056": "cbe72b3094b9ac26010c6e13dfdd6f8bec91645ed566633b60b56688f27bd74b",
+    "Balance.Cuts.Totals.H057": "09aa84e7b02f7dad3e13499327ef1b4b5363993c4172766bcd59ca5701651f7e",
+    "Balance.Cuts.Totals.H058": "04b2a07c8c6771e9774524531adf17a95ea7118b88924f1165a9f8b0280d64e6",
+    "Balance.Cuts.Totals.H059": "128372d2f9659cb79b14e9504def64399799900d37f067bddaa78594375d1af4",
+    "Balance.Cuts.Totals.H060": "df449f39882d758099882a06d989853765c2e3d534006331ffd9b35b3665fc8d",
+    "Balance.Cuts.Totals.H061": "9026d0e95ab716b2248a3f6413b6c130cc92a5b1096468318a05828ceb7043c1",
+    "Balance.Cuts.Totals.H062": "0ce83fef34f454c2e53833fa7850f5ec163b6052bcc5c34d9f7dcf91b0552f5b",
+    "Balance.Cuts.Totals.H063": "8912b9533072702287229f7625ae2ff2b9a8efb5ffd5d603f81db3d78a5bc75b",
+    "Balance.Cuts.Totals.H064": "58b4d7b5430d51d447d1b38689826810d5bddad86685f833fcb477c34b238ae2",
+    "Balance.Cuts.Totals.H065": "09671e266b5353ac8bbd7462658229785625c67b7d8b48859fc19313104842ed",
+    "Balance.Cuts.Totals.H066": "033720c249e58fd89f7db34b53ff040980b016370a3cd946ecc90e819d98c21a",
+    "Balance.Cuts.Totals.H067": "a68a68ccf0d91e3b03318ad128d96964baff65ee4fede4459faac9440c220971",
+    "Balance.Cuts.Totals.H068": "e9be46d13887386d75283b0ca6e30e3137287b2060818a631e03884cb4e3d48a",
+    "Balance.Cuts.Totals.H069": "bb227223544d8f953c844f47431b987684756ce886c77d6f6f5887e0a2fe6761",
+    "Balance.Cuts.Totals.H070": "0ee95155319545129dcd7151ad28accd6fdbfe5dbf92a10db36c22c9b3e956f8",
+    "Balance.Cuts.Totals.H071": "8fda0d664344c6ed1426bef616d3e6268ab05b0424ccfd4e60988d4ee4903274",
+    "Balance.Cuts.Totals.H072": "fb2610bb9deee07f2c33800cc82ae352c3357ae8c05cfe5b2aad464df9e13869",
+    "Balance.Cuts.Totals.H073": "517e5a8c3e3064310f6a29c3cc7db674e5d804cf6fbbc6a8b8a188fb88407897",
+    "Balance.Cuts.Totals.H074": "4283a54b3345b6d5047f49bbe680b157f05f9448b3a8e1e1c6010512297df2ab",
+    "Balance.Cuts.Totals.H075": "1ec2a3c47bb5c7294b83e91879cf539e9d269cc7f6bd0d529bba5f049cb20718",
+    "Balance.Cuts.Totals.H076": "834f13b9ef839786380e9eb9c30d2986d8bf12919b9ab9dbc10e9635d20a167d",
+    "Balance.Cuts.Totals.H077": "7105dd31ee82d8b769f22880c4807d82908c29e221493062d59eb0410191917d",
+    "Balance.Cuts.Totals.H078": "db1509e16adfea05e92a36b6373e865531b79885e95fb745bcf25860ba12e7bf",
+    "Balance.Cuts.Totals.H079": "31df87f582e34be829e9c4cacbb1dd82eab8360665bc81ba563b3872b499ccfb",
+    "Balance.Cuts.Totals.H080": "39ecf539cfc04dbe8b43754238d48563776db381399d647375abf3f3834c2b69",
+    "Balance.Cuts.Totals.H081": "a2df4575d65411e7a8002d817d65851a273eccbcc5c4685f15ab7a3641d9bc13",
+    "Balance.Cuts.Totals.H082": "57d5a7d4bea9e0059d22c42401c55c9abe0bde9a6de8d8e5d2f1a3baf49c71c5",
+    "Balance.Cuts.Totals.H083": "eb962aee4f8107a7d579d6b381b500afafaa7a40f6e6f66216e844b40d998050",
+    "Balance.Cuts.Totals.H084": "6a4ecb6f59a8519ba3e7244a0b28a7872a1ea1490a4d38d25dad42a0de822359",
+    "Balance.Cuts.Totals.H085": "e80421978b18fd2f81612554ef78d900d8f59347531c0a5c46269e6abeb289db",
+    "Balance.Cuts.Totals.H086": "80fa4a51f16614abcd0aff1bd1eb5bbe09417b23672f9356567617717afc495c",
+    "Balance.Cuts.Totals.H087": "0ee8840a900052f91c651ab0300b05be9e292f9a2088e11704a81dd16883ac5a",
+    "Balance.Cuts.Totals.H088": "c4088f79712475882c94282ddc4a9e2ca2602cf82cd09fe9238ce7702052ea37",
+    "Balance.Cuts.Totals.H089": "6c5adc8147f9e4d6666d777b152d8a6d2f3f388f33aa522d186bf8acea1cede1",
+    "Balance.Cuts.Totals.H090": "82f0d0a0b22cd7b880a56ba6e80ff23733b12f1885452090f9209d87678594a8",
+    "Balance.Cuts.Totals.H091": "02eb190e5517f7fd89066384693c87500baa3a1ff04d69c3a843882b6d51f7c5",
+    "Balance.Cuts.Totals.H092": "2a3a3e85f4a2c29c5f182e5ccdb2ec3a039015c81ba33994967a098a58b41aae",
+    "Balance.Cuts.Totals.H093": "cde711466a62041313a338205ae797e31c1ba396748e4f91dc150208d5ccbcee",
+    "Balance.Cuts.Totals.H094": "22e6b45356200af58d8f59633c0fd1f2514cfdcca7bade780cffd60dbeba27bb",
+    "Balance.Cuts.Totals.H095": "4eb7128eaa1b66732c769fb326f36740f9bafe2c39dd3ad6b9cce0692c16d96e",
+    "Balance.Cuts.Totals.H096": "7963b31c3d7541dd20a9ce5e5afe86d978103a5a5317d4aaa509c71926743593",
+    "Balance.Cuts.Totals.H097": "a85848f0d76cc57a99f7a875a7a4e6f330f5c56b223c85b5c83c365a38c1d5ea",
+    "Balance.Cuts.Totals.H098": "039de5a9153745000cece1a8712a79f9893ea52421fcc57f62b9e3531d648be2",
+    "Balance.Cuts.Totals.H099": "e5c891deb505ee22c038acab8ca75388b7d255661cf01d28350992903cb61b90",
+    "Balance.Cuts.Totals.H100": "1d5dea20e122933c5c28d392043355accc7b1dadeb10a9098ef523b597a7499b",
+    "Balance.Cuts.Totals.H101": "d1e0ceb556b23d09e4e3c96a380973e1e28165a4bec4bd2610d01b9247607b9d",
+    "Balance.Cuts.Totals.H102": "dacdcffcd43a1ba1b6f875f62000e11a4d9b98c6f122411ceb4fad2b46382270",
+    "Balance.Cuts.Totals.H103": "ae1868b32970697e5e41e2cb096e8105ed97b5cb168c04bfb79e1d060d20fb1a",
+    "Balance.Cuts.Totals.H104": "40fae84ade0671c1ec3a5122e08e6ea95b3186bbc9a02a3d37983aef902e5f77",
+    "Balance.Cuts.Totals.H105": "dbc86dc75619e715b3aacdb57fc1b98f643dfdcb6295ca6c9eca4e5d7ee45258",
+    "Balance.Cuts.Totals.H106": "f00e71c58185dfb92d965f027615ebc654adccf892910b35213a8fae576f11ad",
+    "Balance.Gram.Batch1": "94e100b66b24cba2dd34f8818684805ae015e5c174a7fadb81b7b7b1b7fc04c8",
+    "Balance.Gram.Batch2": "1a3ee74f3f1b98281190367be5e073321f71ca41b20453cabdb4f3e4dfdb8978",
+    "Balance.Gram.Blocks": "74d6952eb3a9dc037ff1474dd792ba3614f2998d55e2313ae091370c6a4a6045",
+    "Balance.Gram.Factored": "0a53bd1095da71739aa793c4a9a1cf278437d0324f42fc1bf745c3bedf85cdae",
+    "Balance.Gram.Fast": "69bae404f4834b18e82eccfceb66adce13bdfbea70eadf396ce240abd8e8f788",
+    "Balance.Gram.Grouped": "ccb5005aa86f8cb0d64ca627eb1e90aa165a10b0418ca5c6b771311810c05cfe",
+    "Balance.Gram.Hosts": "d4fa3ed2d541ebf9ab5305c4426f94c8df23121f3625459c87c055c70558cc9a",
+    "Balance.Gram.Main": "c256dcd0c9d3e0c196f6c640e625855e84b2c47d39072969a93df8bd12248c91",
+    "Balance.Gram.Positive": "4b0cda4e3c3f73cb07e778e75e35454c4faa0ff9e292a482e24984f753340a2d",
+    "Balance.Gram.Reader": "1638e41e9377891dbf0576d15df85e2710503bb7c700140ab2b5ad88ef441449",
+    "Balance.Gram.Totals": "3fa83fe8be516e1239b016f8c67c1396e635ee44faf408e545cc2ab86784a6d3",
+    "Balance.Gram.Transport": "609c111c982cdcc468a3bf2963fffd2b12be33b173f3e3abb66e4e41b52beb2b",
+    "Balance.Main": "cb9bb97eebcb58e8d5b4be901d22d9a7f802fa3bd2ed05f296d52ca72f7abc32",
+    "Balance.Pivot": "4ec24ecd817b14f6bfe0f79313b70185d23e6a91561d44a5a2923c865519ddad",
+    "Balance.Receipt": "ad4ed21c30bc62e8b7eddc3a3f84d49265044489b57f09e779ee882191e29dc2",
+    "Balance.Reciprocal": "6e65cb8fd27a0af33edfc50abd7cf434d1ae7ab04bb405d4e07439e0b3e94f23",
+    "Balance.Root": "067604bcfedc1939d799dcaf87d02a08463d2f692e1173ccf1dcd48a26d0be08",
+    "Balance.Round": "5b493bbfd60260b77a713be9c372ae1874beff25ec89b81375eea2464ed32821",
+    "Balance.Selection": "b222d73d321073896864add63001a1df463049f1d40bbc9942b983873bc7fb75",
+    "Balance.Space": "a337c4741aa7bbce2acbc8cde71bd90d82fb7e32d8b678d3c6c3f2b98198db35",
+    "Balance.Transfer": "5a1ca567034600c770957f871032e42a462137651ed42913261bdfa65a5abb86",
+    "Balance.Two": "ed57cdc91094ffe52ba59bbe519e6cc4dfb50e757a881eb53fb0aba6706f48a6",
+    "Bound23.Lanes": "6f4c505221b1b972b84b47d56149089e506428bf75d8daa084d77424680bd4cf",
+    "Bound23.Minimum": "f208d20099097ac464fcfbb72525bd38a327376b96413f49108ee06b45379646",
+    "Bound23.Rounding": "0bcca3cd5d83c91c61a8c6d789fd4e778e9264c01cdd953a8449b0ec75ed9e01",
+    "Bound23.Sums": "d79ad66e0c028b8495432ab30e3bd675d83ecc407fe097ce4401316489392429",
+    "Bound23.TermReader": "35d42487bb79454596bc43116d9d7c0f7a2a9cfeb2ecc0a0514d796e71d46257",
+    "Colours.Axis": "bf42b88254c2c9e3491e99c9b3c7c7707e4c969899b0c00f403741e77cdf9aa6",
+    "Colours.Bands": "5451b926fb14ed55daaee9d7019abd7c82393ffdc6bde12b76a905b1e4378a4d",
+    "Colours.Benefit": "0ab2166451cadb2e24d5580465844af48acb93a21d77733efaf5d96f275ffa23",
+    "Colours.Centre": "5c280a0fae851622e5918e58ab86b9bc5f2cf947f0b93fd893b4cd69f17a0725",
+    "Colours.Choices": "598e1da43778ed690370d0a095a72c026ae40ec9ff1e05ef27c090f54dc607e3",
+    "Colours.Class": "0f63963d194d7f545f562c3533b99100e0a8702a8a58c4244fd1c1611dbc681f",
+    "Colours.Coins": "1afde2384dfa7173125a37e9009d3d6393347c31ec65edfda7833b439dacedb0",
+    "Colours.Dossier": "b6a728adb2cb39bba83cce01881fc45df2c0498c3e8412e02e05e81e55a119b2",
+    "Colours.Envelope": "d838328ff925d448bdc7f142629fd0d1a0e389de4733cc448f9dcd6821c46298",
+    "Colours.Exchange": "6585ea51d33c0e51ef21a2a75ccf008a9f6e825a33421755fdebbe30a945d7a8",
+    "Colours.Gram": "28055536867c721feb8ef010d414e5aa4d5c7a47a6fa4e27c348137cce4cac1c",
+    "Colours.Graph": "ae37550f0115a72f2389724a373c4902610dba75888fce87aa6b3b99409a60b8",
+    "Colours.Intensity": "695f8044d3734a5dda484693741437ec31df6267e932f6b0b1d5e5671c7f2738",
+    "Colours.Ledger": "fff7f6891a0cff5440bb431eede2a2e42efce598d1e9d3adb581b79bba528e0f",
+    "Colours.Marks": "d74df776747fdfbea65df842d6822b5ec9194b975497f51324169fbb4c35f66b",
+    "Colours.Physical": "e95e9de0d02db09f788cbba2d0de024c001f6f1a60eeb5a12b8ef6f8697d163b",
+    "Colours.Pivot": "3ff8775489ebeb4e35d291999566650e0721999b3230ced1a86491a2731fa471",
+    "Colours.Prefix": "b522bd1abc7abfaa75a379abebe7d4ece8b57c215de7ba459fd72f0049ee5545",
+    "Colours.Price": "2f1fde7218014c12779e710ac5733f77efb1b381f20bdd8bda97e4234bcc0e7b",
+    "Colours.Quantile": "04374f33acc22408758af34f45c5a7ff14c2f13f3520b81ba68fe682072f5173",
+    "Colours.Quota": "8f77dfeaafac268659223c5c80bc05032dd5197beee514976f45194352e0e22b",
+    "Colours.Reduce": "ad3ee26f35001633b09a40773c852a791fe53fdfeb69d38fc4e9e128c86bcfd4",
+    "Colours.Sample": "f0f9a4fd1d5045696b29aab9c76b913090ccdc6abe07283949e9b6da19f1e373",
+    "Colours.Scalars": "f451c30ea553ab9f73413b37c7b83810457befdf24a657315343416da54a70fd",
+    "Colours.Selector": "710c8fbe567b592851d4d65d1c61fe1819d8dbf5f2d8a6ad276c229811d6f4f1",
+    "Colours.Separation": "9ffd311fb0b08eb33e5f0268853aace2919d5fe279734ef8d18b1af9f0ca75ab",
+    "Colours.Spread": "f8e7cdcfd5fcd94258ef976bea3c463e65aa7d9f53c7717503fa421d16e13a92",
+    "Colours.Squares": "35f04b6ccbc6180c945147f91ef613378aea3dc14bff3ae57244ea364250e7cc",
+    "Colours.Swaps": "9e3a115dea15e9204e69452ab7647fa93313d1d3048f856b0f961fb384ed988b",
+    "Colours.Symmetry": "e2bd769c5a8bb823d681ca9f751aed584ed14572c811e1bbd7780e96780bc481",
+    "Colours.Threshold": "ca24f8130a06ff876c44255fcf35f7061b5d5d4eeb785b8eca1cc9e7b5174048",
+    "Colours.Windows": "8f630413594c215f27d0009cd0ddc79046a710b5cb7d7f7517de6d5efd4b6d18",
+    "Colours.WingMeans": "d984184f699a587430b1ed694f15714535b209595e67619579f5e51709b01bfb",
+    "Colours.Wings": "79d3ad603d85a1f61339a46c62928b95d90a34c0bab744ee1548e65a314f06dc",
+    "Density.Account": "78b28222a7458b8d7e38c42bc35aecb7e899c242df331f1ced178f9a2fc0b757",
+    "Density.Adaptive": "777f9b62c6b3d8814ddcadf8106aa7e4fe7a24460fa772b7409c06d04f861440",
+    "Density.Atom": "2c7208d450fdf2d288f55dd9a84d30d2bc9f2326058b36dd3fe65e284dcaab93",
+    "Density.Band": "af8e07dd722a3680e5831969d6d535c96170de5823fe2f7195d147dbbdae92eb",
+    "Density.Cache": "e9e5000969fd27aaaf1b511e317451c9a63c40452f61e22399010efbe6df8b98",
+    "Density.Cast": "45a59377ff58aabcaadd9506dd479e053a5dab33f4204333c1d0a4701d7b3b67",
+    "Density.ChargePay": "51ad9480f2c27185bc8f9cd63a9ada1abd08880eb9212289ccafded35e7de1a0",
+    "Density.CheckData": "7fac5aed3146a5913ceda72ab459768973245346062934cb6180758c9ccd041a",
+    "Density.Complete": "288e481b0989ca4af2afe36574027a5b09770ed3d310da7264a6f292da83e32e",
+    "Density.Conversion": "9efa6f2c0bec6454cbf8548ad74d066217b084aa6f97b54d8c79e1b02ff7e677",
+    "Density.Coordinates": "7f977808c4ca5e55f932215346ea43ae51efc58a1c2f1a636918fea20f804773",
+    "Density.Data": "0815b194d901d77a543d6d669cd99185dc4764650b074f4b3f2b2ef6e00664f5",
+    "Density.Draws": "f9c116282628f225b64baa94e513a0f9df5c61c3a42ce5605c190aa3861b2d92",
+    "Density.Fast": "47204ffed2ce69d5d9174c4ca4d3bc20282a7265b12c477aa6b4867b8dfc3cee",
+    "Density.GramCheck": "aea213d8e99570f9e27f87b835c2b3f2125f05f07f20295113e161d96db418eb",
+    "Density.Hosts0": "643d761b85172cf1d6e86e7c6fa4c0b140b102663aa553f626e385127f57c933",
+    "Density.Hosts108": "e885805692925a2f643846cf70e3cca1ed0416a4185a70e7140fd2e9e66a2576",
+    "Density.Hosts12": "392b44dd02a50f0ce24d660575cfbc2b0be9728db8a2d012fdc2263e8000c388",
+    "Density.Hosts120": "5136b1e2cffe2da1286d27f884c2c99a7390be6ecf01073de815816db20ad65c",
+    "Density.Hosts132": "6d1228c0071a6b1e20945abb4f52a529af0aa6d37b18e7672f9f01eae6ff2550",
+    "Density.Hosts144": "2a11361a323f04d7db437e9bad423240d59e367b100e2f467ca9eca73d3acd59",
+    "Density.Hosts156": "04b467ab65dcc8152c5a10e2dc6a0caa2615e60dca1024e93f7d35f386acdd75",
+    "Density.Hosts168": "7e8caef736e12f1c10732f3b83eac933be5ff479d7023f7d5d5522f55e0b903d",
+    "Density.Hosts180": "0776187abb12d8eea79c76849f24b13f0c29ae3af61f188231dc634ab8818be1",
+    "Density.Hosts192": "dce9ddecb50e9a392b45a3ce88a2af1ef35ca50197df2403211f8e33b7ceb28b",
+    "Density.Hosts2": "28f2d147273451a87864da8616b2755fa3e44b2c20a5cc82e452587fb70bc333",
+    "Density.Hosts204": "c4090ba835704a3f9b019f2565a4ea3b171a9b13e4d8345469c7372741d2e3b0",
+    "Density.Hosts216": "c85e321a6fc8ff856194bff9d77ca76a99fdc9ab5fdda73fb04c15678717654f",
+    "Density.Hosts228": "5ea594a88fb33e4db0f65c81e4c5fd847fa7447c79d587ef2807cbeca3840596",
+    "Density.Hosts24": "c5fe2325d24d392cb3658752840608970d2ed388cced87780cd381d42da98d83",
+    "Density.Hosts240": "c233e093a0a63fc4aef66b77f7ddf9b3b0a19f4bda60f1437aa1fb0917b852a5",
+    "Density.Hosts252": "51b2a637c8457b729976b21a5cc29d0776f28f0046bb26aeaa1a81870c780873",
+    "Density.Hosts264": "fecf6600d40fc5ba243e0bb554c0add4a7520fceaafa98120057c4244610cedf",
+    "Density.Hosts276": "2c1f3d215dce7bfe501d5c6dd6ab52f8533b84742b738cb465bec51d40fabf69",
+    "Density.Hosts288": "a985cdf8866fbedae4780b74956efb005c7e6039f2663f0db2a5229ada62c079",
+    "Density.Hosts300": "bddaf32b93fb42896fefd54a430f7eb40392e88917622dd768bb5002495f2495",
+    "Density.Hosts312": "41fed5867ec2fff2f52f069e1de83319337743e2f66705bf13e27198e06df2a8",
+    "Density.Hosts324": "febec9d00d084cfb5c84b0fd4ab3ce2b2bbb7e8a0ca0e5e1b5f82091df36c63f",
+    "Density.Hosts336": "126bc4ec1ca79586a901f2485eed39dbfc3394cf53f3aee556193f0383fefe63",
+    "Density.Hosts348": "d9d0a8544255395aaafb19f43a34cb8008ffeab1ed52d5310f5b63cde21cbf0e",
+    "Density.Hosts36": "4409ee77a28ed577f8a134cf28e79d85c1addeded805e3f098fabab518621276",
+    "Density.Hosts360": "baa6af40f01c98538e7262dff0742502943bdb58af5296894cab398ed7f0552a",
+    "Density.Hosts372": "0fd6d41d13fafc6b1ce2b447150eecbead1e8992b0a8680e82129db52c4fb992",
+    "Density.Hosts384": "30f106465560058ce8ebf020b144c95d5b35391fd83b9b1046c8a37db9112b42",
+    "Density.Hosts396": "bd4fc1aa5f76908b2a2186ca28699f8b2b089ce396fef8d3d345e639fe639e5c",
+    "Density.Hosts408": "75a505e1f16920947152dba3a2bc653877b9fbe839b9ddc3ea05663a4fdc28c3",
+    "Density.Hosts48": "11977218a42b319ae2c2ffcc0344b33502d168c2cfe30c56d3280f6c4adc253f",
+    "Density.Hosts60": "3ca7383bfa3a990f2e086045b22782752b01f068f8e7b570f08df0a35fcd487e",
+    "Density.Hosts72": "776bd2280808449f385cd225d4cb449d8bc5e2b6b5099e85f2ce6171b1509fb9",
+    "Density.Hosts84": "523b7671738c49784d6deda92fd9f4b1ffd4351474cf656c2da8dd3e3a30cf6c",
+    "Density.Hosts96": "04d4fd0f8f59909eae8accca96420c6311f9b1043c3ddf2b2fb44a86c65245ae",
+    "Density.Main": "d2f3c13a46cdb5489c87f7cb46419928913c374692a72694d9c964a03815d08f",
+    "Density.PairMean": "a41755af5688fe2bc0536ff722172d84fc4390ccb108aee25361163539dbd8fb",
+    "Density.Part0_0": "a5014d6e5cc350ddaa75119e45f98467ac739f40dd92ca4acda7bd1c5a4aae12",
+    "Density.Part0_10": "4707002d080bdf631c8df51077e5d1bf049fc0337c205208f82d0a0353e53f83",
+    "Density.Part0_122": "ec09f14d48b0b4bf7c7cfe25bd4d08bb804cf17e604a51be838a5f41cd93cbbc",
+    "Density.Part0_66": "1874de514bfc2609592dfa8d19f6178a31e72c49ab8633cc1a5afaf569196099",
+    "Density.Part1_0": "08c1082d3ba7b5d766690ab1ae67aee93843d9cee9778b2142ec27155da2e7fd",
+    "Density.Part2_0": "9ef99e46586a9a271220ba62d0eed75958b894332034f07aa947d42ef62af354",
+    "Density.Part3_0": "8970d3bb138fa438f84cbc0241615a57f247d9bd321f87badac07c9df1f5229b",
+    "Density.Part4_0": "9fabbb23fb957d7ea80affedb6730221501c3e41369e4d245cb405b33c083161",
+    "Density.Part5_0": "9f671b042abe8c1e6c515c992922db653f64d1a46e1fbb46b0741fdfcdb4bb9b",
+    "Density.Part6_0": "c7a2206c51052c32a69a2dc6e30a8f143ec3c56a4646e8e07dcd73324e95093c",
+    "Density.Permutation": "46b01afb7feb9c904a4bf0ab2d5fa7888dbbe5c07463acd3ddef76612f800bcf",
+    "Density.Plane": "68987a5057d3b509552881a3d21fa0e41a59d1c3cc2d64fa34086328b6b78fe0",
+    "Density.Reader": "dec2dfd400db36ee12bf023812bd07294b491f464524587f56d05cd447ced52d",
+    "Density.Ready": "263642ec46cd9af2d702f47441a5a801041a6cdd745c34c265d252896d600b19",
+    "Density.Round": "4c99a6666c01283328f23ec8d9f64fa4a18f77b15a8aa2a23c42d17c25c3f089",
+    "Density.Rule": "4ad96dd88542594b8fcafe981d08b383671f2ddf1ba8ed2af387db8e0ded69b6",
+    "Density.Sample": "f455674a180d5da627f9a4596cffb000fcf551c416da488be28f79777c296287",
+    "Density.Seed": "024349fb2f506ccb4341344a11a3ece2773cd3e11f47c5ead01b033e2b114ac2",
+    "Density.Shelf": "10391190afd6714e414ae838cc9f0c7d08451ce2f8768c97a97411a79fb0322a",
+    "Density.Signs": "76b9701d75bdd46ea59e27111f0de270fe8a955e5448a5c664fc59e4889ba43f",
+    "Density.SixCheck": "c6d351671aa098fc7e87adf6ae4b9fa13035563c65e3f2d6dbdf5127969819b1",
+    "Density.Sound": "3cc17cbac329f17efdcc5a2f3ef7418f515220ff7eb5b4fb9b59dac487c16ba9",
+    "Density.SquarePay": "12677760077d68c4c595d53b5ae7f317eba922cfe9adebdcb3b3f59d9ecdfea1",
+    "Density.Squares": "dec3ed179348e0946e8eeeb9adc9a4d014c05d43cc669fba12ec249b0550007e",
+    "Density.Symmetry": "a5cbf2baf03acc140c4c423a7769c2b6ce551eeaadb761f8b1d04513e91e8d25",
+    "Density.Tiles": "e13d9a6091dc8ffd199fcac0215ae1ed540ac4479229ae6cb5616caaaf536219",
+    "Density.Valid": "9753580f2b98867eab41b94445f4f707901f3f3fa78fd9af52b30248171db1de",
+    "Density.Widths": "32b5b58c40107c6752e02cb7ccf9f2f73abe239e53ae4e41e546cc8d02e0bdbb",
+    "Erdos128.BCLTransfer": "f63996775fe53cbaff8dfcdd8398dc11bcf15c886492706fb5ae330015e3c7b8",
+    "Erdos128.BCLWeightedTransfer": "71825c8b50ec85f790bf7543fe2c18dd6f1fe426463f8c32409c0b78a5a4be83",
+    "Erdos128.BoundaryGuard": "bdf4f9b27da53de69d3f6f0dd5fa9d564ae8584a5e9ff477699d1687c3ba2305",
+    "Erdos128.CutHalves": "7cf12f5ae024cdcdb98e5914089497b5b57993d9cfc413350577759f6db99a21",
+    "Erdos128.Definitions": "45e0dff1f12fe6d66b1c6eb77bb99b01890f36d8b39e9a459ddceb40ccf27fc8",
+    "Erdos128.DegreeLaw": "f8ec4931a478428b2166ad8ea95e8eb984536c91863fd44a2c0e81f24563e560",
+    "Erdos128.DeletedCutCompletion": "c542cf1f7fa6d0fd628be73121c84773d7993194b71e90fe5cffe939f043cb65",
+    "Erdos128.EdgeVariance": "322e0be3fe02567db845567176ae01608ad0149a1cb4d7fd16d29d7811d5a0b2",
+    "Erdos128.GramFactor": "03e16cea3a96e07dc9c0db1d70d0cc3f4b6744edc54f9c72c0f24990d7d6ae6b",
+    "Erdos128.GraphMoment": "e026c3183315a16bd49ddc949e069ca89a1bbf03df993a3e61fc3337675c65d0",
+    "Erdos128.IndependentCompletion": "28c708e6ab5685307d7fdd7338b192126e809a12a2d9fe68ee68e853096f23fa",
+    "Erdos128.MixedMoment": "7a60e94ac699acbdef4aa2b1c3c5a23f2ffbe8a7875ff31c4432f6edecbe58b8",
+    "Erdos128.NormalizedMoment": "f2f15bedcfcf60a17558bd6286041e334d8d7f4c0b01c23680ee66566db0a632",
+    "Erdos128.OriginalDomain": "a934151966c89b2214ecb3b319d6d71df995bdf9abccd7dffbea72e45a91e279",
+    "Erdos128.OriginalMoment": "2ae3f9d77998b32ded4433901f6e43a38d4ceed9ca4e9ee21795b016197d055f",
+    "Erdos128.OuterReduction": "6be0cded38688e66e0dd5fe96643a189e8a4f5ede70bf81e8cc0627fca4e6e4a",
+    "Erdos128.PhysicalDuality": "476e67b2a2715f3c73be7aca6bd65e0d42d4ca6a4e34e4c82b65d9c802a91451",
+    "Erdos128.PureProfiles": "ea1299587635bf8ee32140f4075dbed454231759da2b040697bd295a59ca7479",
+    "Erdos128.UniformPurity": "c56350cf230098dd830cdf4c231de6e4ca1e62df1360baec58850e4ca0de48db",
+    "Erdos128.WeightedMantel": "08d402228399ba0ad9c40eb855325e98df007a56af0ee2f38dc4bd8cbb00bcb9",
+    "Even.Binary": "9bd14a20cd607beb8d014da868705e420ee867d19a840ed0dfe7d9832727137c",
+    "Even.Deck": "a0d68ed3ce29f5caf11d82d17a6e0126dd6bd1477f97d46d4609205e500de240",
+    "Even.PermReader": "6658f4f4b9dd9037f67a2c5582af6c8d64e701178a37b3dc3909e9c49bd4accc",
+    "Even.Perms": "5c3786f329b9c1cdff367ab4355f633cef8f862a2a7833b9c317df3f5f375902",
+    "Even.Sample": "f207802170f8867dc4df3b3e3698c3b95c85fa283256fdce6d87764be7ec4164",
+    "Even.Tables": "df0141001d1d31c8abe2dcf1bffb187e463670ced29dbeb075e04b624297ea65",
+    "Even.Word": "50fe341503841bfbab71abc8f2ae45a8945e6c468147d96aa9c146c5dc09e991",
+    "HostData.Eight000": "ca28704b7933d8e9cb7c2d93b85f4cbff009f3e4dd1283b519215b729f0cbb64",
+    "HostData.Eight007": "a2d00c543d0878513cb86ed74c2a461f52a02a450d77acf104fde69b6e3cd957",
+    "HostData.Eight014": "10862c6bb7fd96752b754b434fb0ed401022b8631b8d8312c1612f858eaca1aa",
+    "HostData.Eight021": "fdfbec5d89ff66dc29885e0534f620a7a45b1cb9a3ce325fb94c16e21cd90219",
+    "HostData.Eight028": "a91f1f26e1f5845d133075e0882e7c2db82d5e4411e9bf9505f3b1ba02f36378",
+    "HostData.Eight035": "25a6636856e6556fe9be1fc3aa03d65948ba60d5e8ab9670b2e14dcc8403c1e8",
+    "HostData.Eight042": "60ca728ca57e5699800d898052b687988b9d7b59ead5867cb383643c16390ac3",
+    "HostData.Eight049": "4b4361cb73f62c578b6828c7dafdcbfce9d9f4ad9f611d765ebc78d859134083",
+    "HostData.Eight056": "ebb032789d95f3b85a4644fa20799fa60afd597b52612e03f9552f1337debd3a",
+    "HostData.Eight063": "3d17c07a9487d5c8df440a09cf22f3fa3b0df9ca003b83a373e1f218fe551987",
+    "HostData.Eight070": "c5b7efeff3b56b9145c7eb23b407f9ef004c1efdb6a85065b1d0c5d57c7a7936",
+    "HostData.Eight077": "07d51305ce3c0eba5d9a491e131ae5b51ec3075f4e0af7c695db1f16155418b4",
+    "HostData.Eight084": "7fd84faa2a5f4948b8b3dca5a9c5ca56b47c0dda047fc1bc6cf9be6fef3ca6ba",
+    "HostData.Eight091": "700fbe263fb9efebcd296efc9c606079fe241ce5aa18bddd366da6e8c8d700f3",
+    "HostData.Eight098": "1cea209837a9051aba9db77b184f8939f76b65801a2a1f479a314788c5c5ee65",
+    "HostData.Eight105": "ef1693c19cb749156b5a2db3c0aa1063461eff44d29a7a88cae9dbed9e5db298",
+    "HostData.EightBase": "f92c34711ccd858eb33eb3a3592480984c83c3d38c37a34dd93c1639074c80f7",
+    "HostData.Plain0": "b04d6f70e12e56fd4375f3707523a9611921298a75b7f8f6301878d005a91fbd",
+    "HostData.Plain1": "c2f55e5fc870782b1cb5586cbfd27b3d1bed23bde18f09f475090af08337437f",
+    "HostData.Plain2": "65e6f2cb7e3a54471d512d6b74aa732d4da46154be59f74ecde08fc7a3731da9",
+    "HostData.Plain3": "0c36f55cb8d8e619f66a7e18dd1c23b73596ac428f52601e2406d5d042190651",
+    "HostData.Plain4": "39502d0fe00327ee376a91dac838f7c011618312eef11349194622f718d4a1d8",
+    "HostData.Plain5": "681280a2a67682da69244c8f4fe4c42108ef7eb3b04be26a39b2e2ef3d9f0769",
+    "HostData.Plain6": "7ac56075b55f94e447d7b79ca4baccda294a4f631157ff028b5dd5e3ad6ed0ae",
+    "HostData.Plain7": "9fa08285821cb6e87c80a7e4330c82eaf3d2bc867c3fc90eb9e041478ddc2782",
+    "HostData.Plain8": "64d9137e0e0e73308e02156efbbf84709841de403bb4cbb81fa01893c8b0cc37",
+    "OMA.Sparse": "9ea06463658d652d19f0ecdd5090ce4f1cbaf6917d1d3629d833cb408078ec56",
+    "Region.Cut": "0fd406597e2fce2c286224e18bc71a3cd9e0de4864c2d9fd2d0806dff91a2750",
+    "Region.Cycles": "bc4266b8dff830b91f56b0fea3f6eca0b3eaed6861e7136291fcd1e9ad108838",
+    "Region.Pair440": "7966ef98174ef42bcea418e747f1b301bef58bb72e63de2dbbf7116330eecde8",
+    "Region.R609Cert": "fc76bf16f3ef0a2dafaa0b3e256167d56467bf27fe136b9bd4ad5477c1b8134e",
+    "Region.R609Scalar": "387ab466cf1102263d12456d8452efa21f8df45eed58224032c44fe29ed47466",
+    "Region.RazDensity": "eb966287cda7b7d163c2a809a6f803c6101b48c85f55c56af125e69835c2a503",
+    "Region.RazHalves": "302d1253e4b982f690c7b55616f15aa89f6ecef59e5bc083a1a2b2e50f3bedc0",
+    "Region.RazPolynomial": "c636f5cbcc3ab791cb4fd10f3e9866a05155c379e7b33755447688e8b417f27f",
+    "Region.RazScalar": "70d0d2aebff5fa896266a368570830d821b6c4f8d44a5096f75f83197d91ffed",
+    "Region.Surplus": "80c3ac4850c31e7c3cc7367144c31dd13b6ab4a6dfc9d62f3a9f45431b8d292c",
+    "Selection.Basis": "db6b80ebc6035a08a26aa3480df3ca4de397eace5302c705829be1dfa2e35b5f",
+    "Selection.Bernstein": "d1bf2da6dbe84c42333095c3414c64edee324dbb4c4c4ace639a3388960b5141",
+    "Selection.Big": "349658bda3cd3848223f7fac848506b141f312ab5a00ddfcb6875f412bf7a3d4",
+    "Selection.Center": "a55f356fcdeb6ed90307585d8dda6957fad6e94536fc477def65de0017e93b1f",
+    "Selection.Charges": "459ebead6a685fa8a199445c0c66fe502b43cc74c5631e9b5c45b9139cc1144b",
+    "Selection.Columns": "3060e40fd34d13acacd82451e472a605ced86565de86e4e0a0f0ab104c1c35ba",
+    "Selection.Contraction": "37699e92b90fbaf61313d9118841c45705b676a82b84f2eeb5502547a9f2e72c",
+    "Selection.Corollaries": "c806ea09d2b51ca199238adc7f0d2cadf12a0484a5c9affc5ce60d95f62c2e2c",
+    "Selection.Cut": "5de182f4d5dd0c09bfcd5022a8b0b48f3868e82c9beeb01dae5b82373c1c4263",
+    "Selection.Direct": "fd63100b92bee9562ef0b18735af7dddc9812f09e975978158c5ea37da01bb79",
+    "Selection.Feasible": "917782b64a709ac3f6eaaa826067bb6f8b079d4526e2e2be9df3c89b0fcc34db",
+    "Selection.FinalGap": "de8f9091f7d15c7b600b96df2c948697e9299bf032f85da9379ae2fcbf82967e",
+    "Selection.Input": "47488c8cfcc875496d23c9abcad551d58b9012fc75bf34511a2029ab573dd9fb",
+    "Selection.Kernel": "565c564ce282a2e7ea267fddde86b60598d8657dc00aee723e4568325854f0b8",
+    "Selection.Laws": "5260b5a28065a10148e3e74b7b20f1b1965e2c3569752a2d9815dcd03c1657fa",
+    "Selection.Main": "c67cf04186bf73dbc8f1c15313a6939e0a717abfcbb2ec6727736d5626b24d7a",
+    "Selection.Majority": "d3e35312d0dafa67d67392ba8976e830e5a8f5a822698ffd9182e91cc9620b6a",
+    "Selection.Middle": "9bda0e868bd056508dc3d7c5596652134780440dce8433d8509ed95dcdfb9403",
+    "Selection.Minor": "e545979ed63c7e00c6077b1026bb9196220bc7b08ab3c54af8a618404aa3056f",
+    "Selection.MinorGap": "4586db4c11bc231ea22a5471c46759855f4f94c5fc2d5d72cd932a21dbd0e788",
+    "Selection.Sharpness": "a44ea1bbec9588da91e8cfa4000bcb8325ff0c40a0973aac19924a9f3d54e14e",
+    "Selection.Small": "94477aa690d4eca5303073a9ec770309b6397b24d2ebcdb341fa6fcf8abf71e6",
+    "Selection.SplitEdge0": "9db6303468dfb22590365cf829ff0da91ae86e1c423939d724efec66488c290e",
+    "Selection.SplitEdge1": "dd12419ca40e48194e683516707add32aca4b606ca06554665a0be6c8b88b5e4",
+    "Selection.SplitEdge2": "8c77d89b4b7a94ebaf216eca9e8073d8b578a889fb1f4a31eda19a3efb7ebe7f",
+    "Selection.SplitFormula": "487644c31d3921761c8638ff83c9e008b023df593ce87036c81bb0abb7866953",
+    "Selection.SplitGap": "f4ba7aa9aab1da07ad1d402a9122b8951f059c166306db5d67d48021a2bcba81",
+    "Selection.SplitLayer0": "00aacd751336a9856634a5ff2ef9cbf1c017b77c79e34583b8bbea840c03729e",
+    "Selection.SplitLayer1": "8d849c06de9df2d9b3dd3485a2145a9615092ba2b09a757fb69ceac475efc76e",
+    "Selection.SplitLayer2": "2f187a641f351f715956acbb13643ceced33b4602ef49a5c4f93ba4be51345d3",
+    "Selection.ThirdGap": "4dd4c4d9ddbb815e6a5d202bb62f0b54d70db790119a078e3baf0af0cb33a8b9",
+    "Selection.Transfer": "970b9bafb8d7b71f2754c994da9e1b833742e66c77c95f5a4aa5f71fc2857fdb",
+    "Selection.UnitData": "ad5dfa6383600e5e50fc2a4ab09ce671d7fd1338be15249ca219175a655437f1",
+    "Selection.Variance": "f46ad41f8df7067b7618ac3e934e3a23cd4f3b97dfc8e9e821f40e3be323cc0c",
+    "Tariff.Average": "f6bb962dd61c11437d3034c81e7ab43b3ccfd624b6ef094588728d9e4ed10831",
+    "Tariff.Choice": "a6a7289b71d49f456efd857e1b5ef0a1b7e2a019b80fcb8e0c578cd51f663452",
+    "Tariff.Codes": "372a4c08133d5ff0ddba716c942029598094523a2aa1db21f473808be5dd3643",
+    "Tariff.Contact": "7cd8bbd5085c72b8a73b2409b87d0674da9d4ac4761b5eab14db5a8e045d2722",
+    "Tariff.Corner": "22c7a91c5f17d0478886b3ac7d0cb3ca731da8e7aabc4d928c56abecf32bcf77",
+    "Tariff.Filling": "2531c0017c0594d0a6626c0b42f0a20a16e2dabeae7c1507ee7c3b3f1f8ccd79",
+    "Tariff.Guard0": "5cc51e06f025f22c68ae9f92de3b9b24f37c3ef006c7060a2d03998abb8fa851",
+    "Tariff.Guard1": "3296327c1f62ce4853b73f35e6f28035c11b5e3c7b08f0bedba09aa628b3775a",
+    "Tariff.Guard2": "1cb485f6e539ddae2441b7550cc7d6feb1c82cc89aa9fb6f0e697b4e52a892bf",
+    "Tariff.Guard3": "196a029fbaa2d568cc1f0d616c0dc229d5bf935ae9ceaa12d6db109d7f8f2e2e",
+    "Tariff.Guarded": "77032db619adc77999804c3c3b91cf2658f8c0b4af4d9172c5c756fb01bbcf5f",
+    "Tariff.Initial": "7be1c2bbb2c3ce08159ffc04a7a922e5197ce598b6e299b5e6f58950d428c2ed",
+    "Tariff.Last": "dd5027e19988335720185a1acf3992f84807a346c595f49e98226fe21593c341",
+    "Tariff.Main": "6bd4221ef3a61d49d7928098c96c1b2313f593f318144be70a9731973870588c",
+    "Tariff.Matching": "d85a6aee095cac514861cbe14dde1b5f8c04f6c2bf8a294082039358aace87b6",
+    "Tariff.Opt0": "1730e748c34d3aa44cb24808d2fd87c2e48580c46c8d546897289a4cf19d635e",
+    "Tariff.Opt1": "1aa768f872c48cdac8b0fe4457b50f9578731308d066c432f7b1c315c482396e",
+    "Tariff.Opt2": "1a84f85ee63df814d30c1f059600f387c2cb7b85911a5fcabd616551dcdf9e3b",
+    "Tariff.Opt3": "e2d80a0ff13689e54a34857817b6fda7d3eb7ade72f6adb6586b49bbd89c4e25",
+    "Tariff.Opt4": "351390f65b847d610535cacfd6acdd0194263c1610312d24ed545f2eedbce168",
+    "Tariff.Opt5": "973c59dc29cb579d9ad0146ecea296a082adad33c268e2c19541c3680d7d08b8",
+    "Tariff.Options": "45906163c823df17adf43c75bdfd633567ffefd3b6e326012fb8a94aa506fcea",
+    "Tariff.Paid": "61093afd02db143e4a6084b1134051d98d968a806e5db856c6735b74120be949",
+    "Tariff.Polys": "4dbbe14c2937a2307deaf873894298f44cc0543d3dbb8b995fa173cd1469c235",
+    "Tariff.Potential": "ec9db1cd19f26e9a08f60184a91aa4bbcf296cea91cafb4dabfd088971935c70",
+    "Tariff.Profile": "9ca3a8aeb510a316d7ecc2e60c9e06352d9bd0ab2deb4af21b6f8954503b237e",
+    "Tariff.Rates": "4e2a6d7d2a0ed1ebef6abfaaee9cd559e68e87a3444d57dccd3b3224ef04ce72",
+    "Tariff.Savings": "f808b4c5f4c8c9da95472f526f5e17aa909ec5954408a78627fffaedbac00f11",
+    "Tariff.ShortRow": "1d64aa7ec37aa6df7a6e90526d451c26fed0771c5fd6ed83bf3f09cec072b3e8",
+    "Tariff.Sound": "deeefd06e40f7623b39b51b6c3ff7da1bbc41c12c96433c7135df0b8e403c089",
+    "Tariff.Spec": "b6be43d3a71c6ddcc8d726438befad48d5fafb9be3aca2aece773615340d3142",
+    "Tariff.Subdivide": "6270da9d3dc8c13e13016cc33564362d9f106c1945175c01a8c567f8f9d7c6dc",
+    "Tariff.Sweep": "69c7f301030374dec2e5ce0452b0d54dce7af14b114b21f21e95f0baba4dd171",
+    "Tariff.Switch": "cb525f1c82b74cc233306b83cc178eeac6f77cadc4e35b367a298462316b1fbb",
+    "Tariff.Tags": "41dbc3da59ea096f3661b76e880895fbf434134492c59688d3e5d05add8fe01b",
+    "Tariff.TailProof": "4b6996da7554492dbbf343b6090ecd31a5d7cd97b8fb6948335cd20320521179",
+    "Tariff.Tangent": "884ea8dea962042ce6b371ad127fd860266cd74a67df2f3d1200de4b0c9cdaad",
+    "Tariff.TangentLink": "8e214e915fbbc0374d5819c5b4863753d4e164bdbb09a3f83b09140c0c3a9cd3",
+    "Tariff.Tile00": "65c569707cc7ec74eded0970a33b756d1db0047c1db47884ecb01d2873d5f419",
+    "Tariff.Tile01": "91e0521aed4d302a02f737325c126f8bfe099997563f989e94b80b4a376d6d1b",
+    "Tariff.Tile02": "4ffbb3e35ac1e7736d3499a04970eeda5bd102d5d4c766b85ea4ee39edcfde9f",
+    "Tariff.Tile03": "8874ff09a683d7c64d980177deb9ee9580b85a3ebd77fc4fdb9d0dc7e9a4eb5d",
+    "Tariff.Tile04": "893a45235a49b8b3c1953f7ba1403ecea003ef9482ccbf7a28a4f7757dc0f9e3",
+    "Tariff.Tile05": "5b428a39f399e3d45f164798663eac5bc92f192c4614717cca752febdf613d0b",
+    "Tariff.Tile06": "24ce8484b576bc7e1b31dc2437491ae8836aa133499f7825a94a503c9067b8b4",
+    "Tariff.Tile07": "da36758792800654b864940b43ce1515aebd26272da62a6c0b53f37453b34c4a",
+    "Tariff.Tile08": "7e47b145bcda9c7a7244b4ff21dd4cc7da911c3e27a856b683ed92d6e3fd8462",
+    "Tariff.Tile09": "c2103ed026aa9920a8ceaf2ce7360ec9eb2f8c9b639e152b40ed3e7e76c19be4",
+    "Tariff.Tile10": "a673b1ae29632841ba2a2b0c8d8d7644b8490259b6a913c7023f7a67eae2e325",
+    "Tariff.Tile11": "09e5ef040f06968f6da6ad2647b9b4e34006784e6d90c813da2267dfc9f55332",
+    "Tariff.Tile12": "f9aa1179eb57ae8852bf953f180df3a40f23bc10496690b250fd7ca24e07b40c",
+    "Tariff.Tile13": "77d0e1c4feeab371edd3d3f16f1494a8a3b799f3a942a1cffb2d19b4c1938327",
+    "Tariff.Tile14": "59de15f4bc44dffcdd089a5ceeb2e96be18a4eb46b955556d30ab71505c80f34",
+    "Tariff.Tile15": "bf2a135e200847e14da58366b1917a2213ff10371f07a313a04431d907876fc2",
+    "Tariff.Touch": "8a6236fa50c832cef13ee444f665e49ad55c3e1771da90d24c12e4b0ace75932",
+    "Tariff.Transfer": "3d7a08de4dcbc45c50ee936142a30277bcd73bc1558360b6f120c3a1cd860e8f",
+    "Tariff.Variance": "8afe0398239cce4baabe7f14fe5165ba169bffabcee83b839ab76d99a923b5bc",
+    "Universal.Centered": "a597898de7a28441c57639b57d4677529ed6fb114712e548008768ffc7325e67",
+    "Universal.Deletion": "ff247e0686a297c38fb517e470f69d3d9a208632e4fc257bc6c437186b27b836",
+    "Universal.Density": "b3c34968557390d88e418f22f8aa5f0e4dd4f0e5b905dcfa3646e9473e5b9291",
+    "Universal.Filling": "98e886968f98392413329672a6000ec9d45398f5525f448645a99e90d331331c",
+    "Universal.Finite": "58d14d57984ce92cb9c57223061cb4b3e730fa1e83e78edae5b6236e5f82dbc5",
+    "Universal.Integral": "4c2a4ae5c37b67e8044109d5bcc4a6e6cb1c6a0a1cbf83b48bdba0c4d39ead64",
+    "Universal.Moments": "63f1faa43b6af6b6050099c4126cadf4dc92d2ab640004ff9be1c2079240adbd",
+    "Universal.Quota": "5bb010028c331567a3550cb3f741eacc8c171922ab8013c4c9d862087f3a2dee",
+    "Universal.Round": "5e4bbc49202c0e21d9b9e5b5493970e4362e8956b241efbfe08186b8df607260",
+    "Universal.Sampling": "5f6833769ddcd50d5d1f7b859ba55c45cd78c4c8bee87673c9300d907bc225c3",
+    "Universal.SignedHalf": "4b24784e4aadaa9c4a58d66a5229d5cec92af01e3b38669823e306e68a268eb8",
+    "Universal.SmallQuota": "80576cba1f872cd31c50e2375bf1d856173b974db99f423b9797a705182d0229",
+    "Verify.Bernstein": "faf10c6eeb0d586b31cdb42399768cc65861248b2b44f7185baa72fb55c0b50e",
+    "Verify.Ceiling": "9967c651400e5cda11696c2d9ca154cd21a15bd06e895e265c81083d17909f38",
+    "Verify.Chart": "b508f0a043a9da0fcb7251e498b1ae41a49e13290e20f6e923448ea8ac9f530e",
+    "Verify.Cover": "29cfa8729146e278a8e5c21f2fee3b02a6d58d28555bdea9c4b6f37d127df5fb",
+    "Verify.Exchange": "3c7b542e6c52d750e8490056f13f17d2af9be04e9f594ad709e5f510dff56f74",
+    "Verify.Extension": "95a34fbdbe87683ff700fd32c4ca924d588825e9e23fd175b28c41bbd33cfa7c",
+    "Verify.Fiber": "cda9eeeba35e2834b82ff04064f5d31ec0c3457af4504af42d609e294b4f96f9",
+    "Verify.Flags": "a4f22097802e8ed8294c886026d691e5d4f3ccb73183f0beb0a14051f4518cfb",
+    "Verify.Host": "90e85f6e2096b417513f7a6722b4f879cc0449f93313755f860c0c351171b8a1",
+    "Verify.Permutations": "978ac9a7f6f33264d54f01e51d2277c39b1773aa1ad5d9e35bfd8395e7e41110",
+    "Verify.Pushforward": "194cbac3e9e9ef7f78d8a9ff594ec9345351c6097c8204302b02f729f0f6fa99",
+    "Verify.ReadFiber": "ffdcda49808502a7426da5380106fd20bd9c2b26f972a7f3d47736390de72fbe",
+    "Verify.Residual": "018bf68856daa3007b758fe0005ec7156fd4fe2d21e9b94d3874097577f903fa",
+    "Verify.Split": "9b57d0816a1e1c539d3881e1e2acba0fd9528cfa2bc823e0108eee1f16dbde03"
+  },
+  "modules": 441,
+  "numerical_data": {
+    "data/density/g0_0.bin": "2429758fdcbde91e2a791cef646ae1b2b07b52612032f6fa62ed52cc40e4efa0",
+    "data/density/g2_0.bin": "840571aba31024ece43e01ce877e1c99715c72d63efd5eb019e6c74cff7b5ca2",
+    "data/density/g2_1.bin": "d804f506565927ef56accdcccc1e8cf457bcfac83bdc82d24644646d866ff359",
+    "data/density/g4_0.bin": "5351b3735064295643a08a773e4cbbed7829713faff1ab59ad3fd18a510900fb",
+    "data/density/g4_1.bin": "8487e11b117b24b45cf6af097599614e8db95b97624c2bf635e0c0247bbe5801",
+    "data/density/g4_2.bin": "c78aeafc96b482435105a48ba2d3b6816ef55e51878b5fe486e8411051e91b6c",
+    "data/density/g4_3.bin": "fe77e66ccb82785b3e7e040264224a06c1c40e1beb7caa153b8dbd864ea6cb0e",
+    "data/density/g4_4.bin": "1b3001095aa9cd01f889208098ddf9f9ae84f97176b08f1e4821152f8e841599",
+    "data/density/g4_5.bin": "d1a436dab01035da0f0c3f205d0fed221c20789da5dee6d177d81a7d4eba24c3",
+    "data/density/g4_6.bin": "eb86ea85d1dbc1e8fec37ed9114c0551e45f7d7ce4088f2abf06ee4f70b5f275",
+    "data/density/g6_0.bin": "47e1137a2a0632e405dad6eb698f055a5f40ad361629eca728e35755d5641764",
+    "data/density/g6_1.bin": "5b6588e1c9c894c36b29c493ed38d99a4608df8dcb429fa28f6ff3aaf6ef94dc",
+    "data/density/g6_10.bin": "39280a62b991102f0c8ef69f17f3cafed5d09c451a8a9b9bfe58896246b61448",
+    "data/density/g6_11.bin": "c92e81544314acfcfb1ec720204c8aae3353e73ee97f893c80588a8a60285d89",
+    "data/density/g6_12.bin": "fd45a4fabd7cb82c5dcb1dd4b34b023283a5891bd408f278f71c4027b8549206",
+    "data/density/g6_13.bin": "ddeda5376ab497457274e66301c39de31d50b562758335a0c51266d6cbf81b79",
+    "data/density/g6_14.bin": "416158951756c7db42c38e50e1d4d226ec53d8a518c41339024bfef02d20338a",
+    "data/density/g6_15.bin": "32e6caaa075c3f84340e10524dc880606cd3a64840fd278f1bcd23f92a18f546",
+    "data/density/g6_16.bin": "a26eb0ac542e0058d30e302a01f798ef4c088fef550ea9d1eb8b24e1566aa541",
+    "data/density/g6_17.bin": "e91f159f7aec78ba3f1811f8ab93d49a24783ae07f2bf670bbfff4f365f732ea",
+    "data/density/g6_18.bin": "7cab03673f9fc1af77b3e3d530f87292a5fecdbf1297811ee44334abd1550b0b",
+    "data/density/g6_19.bin": "cc43d0bff7a21738c7eaca24d557d7f5e14058a7d06918cc422004a7a8372fb6",
+    "data/density/g6_2.bin": "2052dbf4481c438eb2dfe6b1e4e614aaf0af56077c9bea7f28c6a12587d7eb31",
+    "data/density/g6_20.bin": "0882fa438c1d79e2e240ac34cbbb7e0f7bf5e0b11a50929f4106584289703e2a",
+    "data/density/g6_21.bin": "d0680e45dd2a6e398b0de8804a85f69e43ea167b03177f90d7d6a120ac6a0f17",
+    "data/density/g6_22.bin": "2ce58894184326a30d695c02a70c7ce7dcbd0c90dfc7fd248a281189f9b239c0",
+    "data/density/g6_23.bin": "d755574ea6230f977d59094f19196d27b3046921f3dff741065cc51ef7b4d75b",
+    "data/density/g6_24.bin": "5412c5ab9aadd7da64952ee8ca4bdcb9fb84cce412aceca2e8ec71890121e067",
+    "data/density/g6_25.bin": "4cb9cff81e5079279ef33af41c3c6a5827e8e6c730c5fc1f9ef729d700417f60",
+    "data/density/g6_26.bin": "b6d0de309031461676e510337487e06ae2df4717c296ed45d652e6a85ddf5478",
+    "data/density/g6_27.bin": "49893e73e1d2a2ce6b2ce79d4e6047b64774c6d66608b14a2a3c7a737d075846",
+    "data/density/g6_28.bin": "00d67b2df49a51f0602a2307b3d8e9a00b37eface5770369ab58779381f3e9b6",
+    "data/density/g6_29.bin": "7e3ff87ec7e4836b1d81b54ceca9e078c134a73038e3216df26c496493477984",
+    "data/density/g6_3.bin": "56dda020fa7c7e77eab56f20d0958a923a61e1eccb15c7880d2b5b55ff51fb38",
+    "data/density/g6_30.bin": "2a18f05fffa341175b9a447baff3c19f06ce729f0c5fa30c79b0b40648d37493",
+    "data/density/g6_31.bin": "7652f40c61911747114577e0aeb549f91d992fb9b1f3b3b25637291ae952e453",
+    "data/density/g6_32.bin": "ec818434cd68bd4dd8e8a49e336fb280c41c49b3a9373f214a965de1bb78a30b",
+    "data/density/g6_33.bin": "a71271877a1361902cae9331f02a3106816645edabd7b29d02a31dbfb7eb903a",
+    "data/density/g6_34.bin": "b3fb14ae5c94928ee24e339843123d555133c75298abd8cc18aefe09aac4c622",
+    "data/density/g6_35.bin": "0d745d1f444becb17baae342aaba5df1fc514d4d768be540ff7b66b2e43254e7",
+    "data/density/g6_36.bin": "467b3f07efbfce7c87914fbbf920fbc4a7cbe32cc97569052b986dcbb33b8e61",
+    "data/density/g6_37.bin": "aacf6e6e77b2f828a81178eeb49e0e095d6f63937ef0708dd02f62af9b9c3429",
+    "data/density/g6_4.bin": "f735c1f814e3de67626e4d51a87bb8e35683845da53075c07de043c08917cb90",
+    "data/density/g6_5.bin": "aad5766a26b11e06f2fe19409fed42a67d4f2abf217865da1973747176a5dcfe",
+    "data/density/g6_6.bin": "0d16259762fb13ce85fba7eafcd44f2fbd08dbaa5ffc91fe8aaa0e15f464b97c",
+    "data/density/g6_7.bin": "8d356b5ffef7d5ff91265da5439a7fb40b191ef10e0a65a2ef76e4291e9bf5aa",
+    "data/density/g6_8.bin": "d890bba7e9868e2281912118115c2f48c4876743d8040788f818cf93f3d8a104",
+    "data/density/g6_9.bin": "f0fa9cb4438428f707787a8719d0dbb0c5fafc90f55123debea1b5f2ad976840",
+    "data/density/s4_0.bin": "e7600cb5cc71f422ad2b7653dab2e6933bd5d6cb80ec196058d44582e86a444c",
+    "data/density/s4_1.bin": "4db6e428bfd8cd84571b6fb15ded10f383416636f96c1445f6469d5055cccf96",
+    "data/density/s4_2.bin": "2eb17a2c63fdc29cb8c4344fd6b7a5fb227983cc7fc4201103a6e170192c4739",
+    "data/density/s4_3.bin": "d195b20c89c70969bc75119a53807f674ff448b7dc8585b993c1a74578fd66fb",
+    "data/density/s4_4.bin": "42c93ad97fc23464a38812dd6c36dc0a1501e7d63d73dd6a9bc125470654965f",
+    "data/density/s4_5.bin": "7f24f061d0ed94010fb928dde6ce14e2554eb7984a4d150cc473f29b1c0ba76b",
+    "data/density/s4_6.bin": "ea4c544a60eb59b3459f9c5281a44b38d06da53ed8d31c82ab98dd6cba0051b3",
+    "data/density/s6_0.bin": "c469812111981f0d4ee5999f27b8b7fb232bdc937b59fc2a02f7e0848bc8f9e0",
+    "data/density/s6_1.bin": "b7248cfdb548789e37df95b821482a6bcbcdfddc7072ef5ee40d3220a8ae8384",
+    "data/density/s6_10.bin": "932999d2f406dda0130acb55a21257c0e7deb6e8747e5ed6fad4c527cbacbd71",
+    "data/density/s6_11.bin": "28c1e4c63e227936da4a33777d98b1d6ee17970648de75184f76d742c6aae67e",
+    "data/density/s6_12.bin": "1e2e21a33fa826edab1a31f84b8694bec976d5400993cfd21dba4eb219084416",
+    "data/density/s6_13.bin": "085a5c1bdd9987374b230de08b64d115acfb2404200f9aa399eabb4cfab385a5",
+    "data/density/s6_14.bin": "52509e1281a90ccb1e5de1c865d36d4217b9ef749014b157ef07f6b669426b35",
+    "data/density/s6_15.bin": "e54ca78bfc2af13293a9713fcb73c34a8eda21e0a2b032098549479e3c7e5dad",
+    "data/density/s6_16.bin": "baab21d65bc0281a6a414000150e706096e60bbde1c1b7325bfb3b3ea5998e4e",
+    "data/density/s6_17.bin": "6a1c597dc2c6c876e1d77eadbc674a084f118545b81b8e89475dfafc1cda3026",
+    "data/density/s6_18.bin": "966f9c14367db69d159166fc584ccf210836627d005d4f605db51b7fd5101911",
+    "data/density/s6_19.bin": "8f8ba293b5f7345fe536c95e85d01bf8e4ba37c15ff0154032f68a5628c6c695",
+    "data/density/s6_2.bin": "c97b653ab42ce40a3dfc745abc2fc974d7da9d1fa4e6bc3190ff76296c4a08c7",
+    "data/density/s6_20.bin": "bce49e27509474ddfd30da16b5eef969d39eae65f2d6c9b8b30949ae18c66c78",
+    "data/density/s6_21.bin": "c60e2c5088e12b2072964731a87d9d020c83109c2fe519aca51c9d4807b172cd",
+    "data/density/s6_22.bin": "5f9a530600dfe0b2a94610251fcb1d48e662c397780a6c6cf72aca1220214fa9",
+    "data/density/s6_23.bin": "b3b38b87489400bc0120bb3c7cc29e5feb8debfbc10271acb80ee8b5a15d24a0",
+    "data/density/s6_24.bin": "d61873f2808a0522423fbc51ce0ed531859c22f83e2ae12fe366d0db3267c764",
+    "data/density/s6_25.bin": "750d47f616640e1ab13cb9a33bd4c1d3caad90e6daa1ced88406986fd65a48ac",
+    "data/density/s6_26.bin": "5d8a984ad8b7a47d794761a58977688bc9fefdf9cc3ccbed7ad7c88cb681f0a2",
+    "data/density/s6_27.bin": "c905d5fa3c29b5411ab2920919866e33f1093036560784247cfd193382ac6f9f",
+    "data/density/s6_28.bin": "deb23835c29338f69ce3f41cb58b804c07ff2c3030f5ec3a8a42087b5818b30d",
+    "data/density/s6_29.bin": "e2bc66e5ac497494b72b13492f5c80ce7315e0fa62bcdc4ae29cecebe910161a",
+    "data/density/s6_3.bin": "f62763c24059b4ff778fa9d25f6883d7b11609ebda6eb2088536a6fe73ab7f94",
+    "data/density/s6_30.bin": "8baef8c455933752bcc6a06facee1f0c09205717715fc65442e7d6d43a442253",
+    "data/density/s6_31.bin": "17886a643e15d8203e0b235ebfd15908762078450fb743e28182c80317c219d9",
+    "data/density/s6_32.bin": "17154ecb03a10354a8e9ac189bec726a202ac0e8b57de4fdb5ff5f469bc39423",
+    "data/density/s6_33.bin": "57d8809a7d80cfc73952666ab2e8450c062ff042216f7d599c25dd89ab384d21",
+    "data/density/s6_34.bin": "362101c80a70053a8dc4ee39d3d889046e6647dba4b048e3bd83490bece83e14",
+    "data/density/s6_35.bin": "c448f64ce36a3f7fb1e9d16b8c135f86fbb774b989f946ff6d0b3fd85e7597f8",
+    "data/density/s6_36.bin": "2563af8adae5bbc33ebb45c06389a35f229edd1dcb85fe43986d508d87accf2f",
+    "data/density/s6_37.bin": "8fa4d01df6a3ba6fc3ff0b1c8e1b0f2b033bf3715fdbf9102e58582911c6d6eb",
+    "data/density/s6_4.bin": "c6fada23c666a3444bde672cbe39a43dd766a3896bd5b2300173740675d2c115",
+    "data/density/s6_5.bin": "c461f3bc4774b876e45f945e7e40024a15726065dac38c035bc2acf3b026f91a",
+    "data/density/s6_6.bin": "1fc6966c24c034b2715bb6edc0e6f92d0882dc6ec8d9357e015a4338d4d667dd",
+    "data/density/s6_7.bin": "ab9a6cbefd2d63e4d3058bd24a4dcd7007aa3c9903893c28caedf720e35f68ac",
+    "data/density/s6_8.bin": "1af4afc3552c9968cd3f195c6caf652d60867e3002de89a17b3bc9c71336b264",
+    "data/density/s6_9.bin": "5d5f57ab514d3744ad1009432804741ba7134f0bb9174711eb9f6f795918bce9"
+  },
+  "other_modules_containing_native_decide": [
+    "Balance.Gram.Batch1",
+    "Balance.Gram.Batch2",
+    "Balance.Gram.Factored",
+    "Even.Perms"
+  ],
+  "roots": {
+    "Density.Main": "d2f3c13a46cdb5489c87f7cb46419928913c374692a72694d9c964a03815d08f",
+    "Tariff.Main": "6bd4221ef3a61d49d7928098c96c1b2313f593f318144be70a9731973870588c"
+  },
+  "sources": {
+    "Density.Account": "09bad74ab249344f3f6318a6efe935b6f2b1305613cf0947b34691eeb557ab66",
+    "Density.Adaptive": "7bcb1a26765c65930d9a2b4add9002d5128fcd97884dc39bd085d68d4167a189",
+    "Density.Atom": "187c02fc10c7df54752e473a36deda3d642737c4acb3c74accd97b6b92dc914a",
+    "Density.Band": "312dfcc9c0a27fc7e6e2e108c64c7f763e0c21f936bbde5f33c7a4e8011c93e8",
+    "Density.Cache": "a7afc4245495e977c583deaa7013eda144c96807ff4d265d68f5022ad6867bd0",
+    "Density.Cast": "d7e6e78ea47dcc75e074473b517647b64fa87c52cd45be651d0ca23ade421ab3",
+    "Density.ChargePay": "c33b2b365429a6e4f3bceb69abc546642420d775302fccd8262ed23cfdda5215",
+    "Density.CheckData": "22924564cc19cb24dd8f4d099a7af4e7d2c888d4cd50a63d3319c22e19e9536d",
+    "Density.Complete": "2f11d485d29e1383447e6480bfa3e665fcf5e121209021ea3f992719dbcd7965",
+    "Density.Conversion": "f66a92ad195834b9b9bb88f78d866eb2430ae434fa1e2fee2251223085c9c47d",
+    "Density.Coordinates": "0a1f3afc7922a47eb292d6645d633d2377824206552a3984ecc47497a19cc8c2",
+    "Density.Data": "f404984e8a82986b78531f403e2954b604aff98c1594f2ff00533157626b9e54",
+    "Density.Draws": "1eef94fa8272876455309e8ff650fe138636022173ed43f633b502878b1299a1",
+    "Density.Fast": "f108b0e3955ca76b558a96e1ef234d50baffcb9fd74f0cb771f110131b53ab1b",
+    "Density.GramCheck": "efb9f0e1cce840baf4ecdbf6617d3df0c867d42c521c4540c1f3a98f3c3ce9d2",
+    "Density.Hosts0": "91dfd57d8c26556af46c714dc93f99f2eab9e7f3f4db0307cba8d02a7e20c307",
+    "Density.Hosts108": "fbab405d177578b0f27deca149edb49b0ab16133d0c9b447c5696a64ecdcec9f",
+    "Density.Hosts12": "008920786bcb3925f8f8999052e1d70784d44e8308abe874ba48a93740f98ea4",
+    "Density.Hosts120": "044239909d39c993f8cf0fc553ec82d20ea3b791cbab8aedcc76e233ae54416a",
+    "Density.Hosts132": "1842d16da8baf3bc64e996afed55c83f7efa6d09eb5852edd0a1a1f8cbc335f1",
+    "Density.Hosts144": "a0fde43b4b46d2199e5df9e00c96b17e410940a99ad43e34bbac204ac91ccf02",
+    "Density.Hosts156": "1a07bb05dbae558a837f6e3637f1844bbebc856dee7fe16e5ccf5663ea061ab5",
+    "Density.Hosts168": "99d0c92a745d3d41e4923059e0b1d18bca42e4a034b3abe141770e807adc9ef3",
+    "Density.Hosts180": "5f4353178a3b5eaf96cfd411190683ff9fe42abbe597e97c329f8526aacd4ced",
+    "Density.Hosts192": "e5d01776e22e0f125a290e8752b537fbcf396709458ace4c66778976b9162719",
+    "Density.Hosts2": "008e753ab370f09b471bfd7d60f737f2298b35bb4024e55f1717a32cf024a693",
+    "Density.Hosts204": "f7face141952c5df7817bfce96cea11d7d5c893b347ba2e7a09e46e28c43ef2b",
+    "Density.Hosts216": "46adeddbe911182aa27fa0205599aa7dc73e39ba49ff261d81f38792812fb4c0",
+    "Density.Hosts228": "d0788a8ea00a07a6fcd9df23efaaec7f5d5e9ffe3650be588f4bedf4a962940a",
+    "Density.Hosts24": "7ba68da10b3de3daeaf0f65e6ac59f8fbc8253c9f7b5819fac0a39f399efbf5b",
+    "Density.Hosts240": "da8fe7e2ed0b48289d2d8b95e6ea454c29bfc3fcb09af97d9725aa6765f79009",
+    "Density.Hosts252": "1d44765f632a39a542e8c22ab4289dda8a773f4e9863bd20fff823ebbb54548a",
+    "Density.Hosts264": "752bda991fc2c955f60e8e0e0603c1c44b8895f2155a3de133730911c4ebf1cb",
+    "Density.Hosts276": "22111461b09bbf9489c21a78f4f61cc5ade77cc8ad5c9f5c9c1a5045225df29d",
+    "Density.Hosts288": "76dfd42b024d4e87067af41aa15fa21d7a97d50990865c7ce5e75eba031b6d5b",
+    "Density.Hosts300": "5d190258b627c09b7edc580e9e0992e8a1bd2fe9f1aa52f0c01cb8b4d1e20a26",
+    "Density.Hosts312": "0af11d2383bcf8c384bf49878752631fdd8a7818fa0a02ef85b2a8d56d5b4310",
+    "Density.Hosts324": "1e61f5b65f6fc08524825d12de35856578ffbe05c9a2cc1d4cc76ea4bdc712e8",
+    "Density.Hosts336": "a4518d6b8a7020d2c144c1b2f2db12daceb3c25385c363a9fa5c6772cb6953e0",
+    "Density.Hosts348": "32bdffb0fabde426192697d901c77a0e5109bafe03527c45faf7255b61d0e598",
+    "Density.Hosts36": "9644f4adbe7547dcb4a771e5419cdf11f566c6cf0f323136e1ba9b6d518480de",
+    "Density.Hosts360": "804ef5ab56ff9ea99edf97a862e305cd15f0aeb5c3dc1e337106284e9f26679f",
+    "Density.Hosts372": "9a4c0af6acc4a497ef2cd45c5238e8183bb2a315f2febd1cfa44c1784ec60c43",
+    "Density.Hosts384": "72da506caed9cca1acd57c6ef37078dac599331424756d10964be48b81cfb705",
+    "Density.Hosts396": "194142513b09b745f10b3410211f29cc9f5446d1b10f99459636be9c5658517a",
+    "Density.Hosts408": "ef8bd175364edaac4fd9f2c1d9e06f8c8d6cd13bffb575da1c1c8fe5517a9f87",
+    "Density.Hosts48": "5f331d1097b39b1a8495c27a2af817efaddac3613dac2b91e1910b265a6c0f3e",
+    "Density.Hosts60": "992398653300436f4a4418066a8c55b64dc19fe228b9a781c241f58fba077cb1",
+    "Density.Hosts72": "add4a77e9b41d5d979071e356d577478b642f5c05ffe50ff658054c0013aeb2b",
+    "Density.Hosts84": "03888bd9948236fbd5e4f5ce1cccc68f227cf2f96e831085442b7ef072ddc86a",
+    "Density.Hosts96": "2de1fabc3e64370c2a30bb440150e2bc51cdf99ef9e8bf91d8f8f609b9da96c6",
+    "Density.Main": "9472a420c0ab8c5b2f6b845a7ab963be9bd2d4a293bff09903303f04b989eee9",
+    "Density.PairMean": "996fcf90e038a17580d2e988779b1410028dbc2ce974ad1ff78f64e428bba72e",
+    "Density.Part0_0": "fd9c6abbb3c60d67ecf4d8a410a1bb52e488bf8af06ceb45a300d33df3aaf6f5",
+    "Density.Part0_10": "d35d7d39c25acd8132f6423e43a7b20877ab9c3434c9b5b2b284559ec6012235",
+    "Density.Part0_122": "9d139a6d6bfe4d9a8314fea68efe926468b305ecbc414e51ca5ffa823692a76c",
+    "Density.Part0_66": "d9dd8c37771164f9ad967f43653964072a1ecbd707ccba05ab588d21dc50fa05",
+    "Density.Part1_0": "1c3f228ad9d3a53c5d79e0bd3e0e2f1c9f00bf7d5347226ac1b416e5f29637bb",
+    "Density.Part2_0": "89c235f6de03b652a56e4e983d98791b9835500fb9acebb4371285b6eb9b6554",
+    "Density.Part3_0": "630969c16f30dba624a7dab74c233abb7f545bd9623a5c85b3c2e4b9554fb5f5",
+    "Density.Part4_0": "c2c3695640a82b14a90cca962d8b38e433a77a886a1ed0a0b77e4416fdf0058d",
+    "Density.Part5_0": "46e99f32997e3b2707b5c4adb067f34be44ae79617d12ac4fbcf1acc187cefbb",
+    "Density.Part6_0": "5baf6623b84f5714653a18934c7f648b7771111417166d90cb3b363171d2cb7d",
+    "Density.Permutation": "406d60d3c659062fb84f110cf792405dd58a3a3fda46defbbd7ab775fbd18310",
+    "Density.Plane": "334b5dda1fd7fc2128802f6acba3e1f027c44d7a9eb196f61c2a7d89cecb1ecb",
+    "Density.Reader": "3739bb4ed9076f2af862c7921858148bf7565fe53d9432836cdc979e391897f6",
+    "Density.Ready": "8767c01d12da6d0ce62011fda1a9c2f576e82b50477e602ce963f0492ed320f2",
+    "Density.Round": "8167310f5fa319edb7d6be8143e7a60d2c96a3cb6064da76d35700d2e031315e",
+    "Density.Rule": "02f29ea2025f54ec4693255d636863728b2d6ba1f4c4c47482d446eb184adaa1",
+    "Density.Sample": "c7ac11c24185d5f34b56f0b5459feabc08a266b63d92240d9c0766fc492273e8",
+    "Density.Seed": "d8fe9dd27369a0820264440427693d6d9fe88cdbf17b1bf693d54d829a921e23",
+    "Density.Shelf": "5a223142ff09dbade98679f2a63577ccfd7e6080997fae5fdaca54ad7aeb109e",
+    "Density.Signs": "142e7d606b26b55126aa4547cf4a4ed4e7e85d991ae91a997021decb852f6678",
+    "Density.SixCheck": "ad0d384ec066d64a9588f1c1c42e9ef4f87954536da4f018ad0dc3100b28f5fd",
+    "Density.Sound": "ad9293e9ace6790febc13fd4decc9055f376a7f482de802ced21018212907a72",
+    "Density.SquarePay": "0cb1e4470fc352dc1c5f15ecba6c15b9f01c81723731350790c6e83b1ec8c270",
+    "Density.Squares": "642b2962593691a71520cab00a1fced7c929fdb28389a3de7cc30e8cbb1abba6",
+    "Density.Symmetry": "3e63d54395f77d963e9b2a6f88753f92f03d3720b196a8612268792ef5ea4e0a",
+    "Density.Tiles": "57bfaf06b70a16a7945654ff3b8420f0b636f338673c80e1a6822acdec665904",
+    "Density.Valid": "8b253903883242ae32afb0d57d167c7c903c5f28dc9c369b7f33afa56d5fdf37",
+    "Density.Widths": "d4cab56355606a69fdfa34c06a89184fb438ba55779c590c7aaea9b7a171f0cf",
+    "Tariff.Average": "e99e8f69e453c72961675e30ba2391dad2831ddd63032976511fb4296860dc02",
+    "Tariff.Choice": "62fd39eca82ea69fa57ed7c4b86b5ac7e1fb8fb56c3c1e97d160633050ae0031",
+    "Tariff.Codes": "5246174cdfe5e70ec3de8023bdf3059cbc415684acb0f4e455806a548608b445",
+    "Tariff.Contact": "e77fef18ea1870593d17cc7fc455be7a9f4f16c0a691778c28c31c2d8e7580a5",
+    "Tariff.Corner": "6731a0c5daac9d000aa9ff6a0b61da45242c2b4a16944ceaf044b54ae8e52004",
+    "Tariff.Filling": "40ee2b7fdfb2cc72d89995503bb6ca14ea6a5a8c5e2754a373e70e907e6f5ef5",
+    "Tariff.Guard0": "5e82f75bc948ca75aaa5b443b21abba8ebe1f27ae7c0c7783574a0f181789960",
+    "Tariff.Guard1": "4c85c314e14296d71c5b53caeaef1fc6aaaa0247755b2c98878ae47617097050",
+    "Tariff.Guard2": "f339f382036cb0ac264009fad6d72a1a08bf65bc9854813fe2c942382dc242c3",
+    "Tariff.Guard3": "f3192d0e46e47fd37c49fc27d26fffcb2b94fc98e483db5c7181be7d39f14671",
+    "Tariff.Guarded": "44ec0f41bc23e82d6dc7b53955f5e387fc51b5109c802a11589c6e46ce214b28",
+    "Tariff.Initial": "3ca6df121cf21a73308e05ce0de13ac8b08f12c1a77b56c0500e3117849b8ff6",
+    "Tariff.Last": "fb12618a7cb7ccd12373f3fdc5b216f3933f18e79ef301b0cebb8b2212906783",
+    "Tariff.Main": "747d80913f850bb396bdf1906efb4fda8e52d6a06cbac6168639f8f34aa0c9bc",
+    "Tariff.Matching": "778313eaa9489afe8e78fed4e63c39f07f8d1ce17e907d61c187f05ecf0d185b",
+    "Tariff.Opt0": "cacf692368554d807cf4c33a2d1de5c4d2dcca1d823a3a3c73ad607a393bbac1",
+    "Tariff.Opt1": "7c260ecde3cde83c5691a70683ee7d814d2c4c0995c6f1811e5b85626521d655",
+    "Tariff.Opt2": "f39cea8103a788ad1011de1b7656ddb8359c90a3deca5266fe7fcb81231b7977",
+    "Tariff.Opt3": "e609836b9a0aa77c026c25b0b8b2fd40bbb37c811c4504a07952b42da2d5afc9",
+    "Tariff.Opt4": "2128c06d6d1375a4853c60eed0e6d07c0c7876e73bc254580cb605a1a8b142ae",
+    "Tariff.Opt5": "419ed92faa2abda23d02325f4f62403f20182d7c84ef4a827b21c4743d5d3d3e",
+    "Tariff.Options": "d6555806c84d235384321b19e8cc88ac6a20e8be0f757ae6a8154f705bf32a40",
+    "Tariff.Paid": "c787d12e88bad47c004f62feb7787f79fec93770850882e322f674e64798cdf6",
+    "Tariff.Polys": "424ec4f5c4e247a233ba3351df92dc8639705008b501a7a07bc16e5298534ba9",
+    "Tariff.Potential": "be0a52cd1e0ef0b0269fd0c2ffe6ba949556289a74a2915f7ed85ace5c696c75",
+    "Tariff.Profile": "aac797e91406d75856674501bbe8929daad0ba0fc77b3f21c80fd271f06b8aa1",
+    "Tariff.Rates": "3f87eb40ec5c7bd1ad7a99fe9602c10bcb79cbd71ec4e3f125752a3a7aeccc66",
+    "Tariff.Savings": "f3c053b244cb5b80a3a2b434ac6f7cb309e69031e64c6a8de394d548f0a9e593",
+    "Tariff.ShortRow": "1fb5465254e067289de76f4d285a22f817cbd5c721cdbac1a9ec8eec5752b79f",
+    "Tariff.Sound": "7051ba4d75ff975665fb230acb91dcfecad0ac58632b4c654365c6ee13e57586",
+    "Tariff.Spec": "5843c11cf4c09f2dee422339f159a7fd6b6a4f4cffdcc2c76b917b9366dc4658",
+    "Tariff.Subdivide": "69807bb9ac846342efec3976f2dff53fe69a95ff73f54da18ea82c421da9e80e",
+    "Tariff.Sweep": "1cbb132157b2748727b744726660f6a72a58a1db623bd6a14a212623e03c88f3",
+    "Tariff.Switch": "e658ab4c3ab43a5869d3e4ebb2dbb3b1682f0861ebcf889de45d8e040c5ca007",
+    "Tariff.Tags": "fb5137e136c14f15a0d29c836077d0ec15b7f7b1175530d26f72fd2909ae627f",
+    "Tariff.TailProof": "8c2587095d37a5ed23b2903c846f7cebc36784562b9e071ce813b616ad100bec",
+    "Tariff.Tangent": "5ae5be70be6403a8b201811c0fb176404142bc37ee76b0e56f15e67911850a72",
+    "Tariff.TangentLink": "28068f6d518cb60cad4ad4be162df4fd47327faa04de2ca4e8ddb356d6cbda05",
+    "Tariff.Tile00": "dfcce968336dfa3eac76a0b646dbffb33a1ef1eb481611d501cb79fdda10831c",
+    "Tariff.Tile01": "aae01c0ec30a8da03b8f19d18be5e787b179e8543495397833984c1044597dab",
+    "Tariff.Tile02": "dd02977c522537e81380c33fd1ef12042590ac3291be85e405a98af9a45d3786",
+    "Tariff.Tile03": "f47a36408686feffbddb00b9d7720c6c2eb24f20fa4ad46a723c3dd45b311d60",
+    "Tariff.Tile04": "c522215fbbb3abe44b1e141221490d8410d434feddd0853f37b5ac0ade93f1a6",
+    "Tariff.Tile05": "e1cf16f26ed0fc60ae855d168c78920f7559a85bdf4a8ed0b126be01c025f4df",
+    "Tariff.Tile06": "edbfa0d17532749e584df0ffaab6e58559feafc466d0d557ba873c57256c876f",
+    "Tariff.Tile07": "cb74ed0e808e7a19660ea4fe18a325464cb89f561bb8bc7ddcf50737fb172aa0",
+    "Tariff.Tile08": "bca523f0663144c28a554f417f71b210e927433e141bc89f5fc9d47e378a5943",
+    "Tariff.Tile09": "ce81795dfa97377d505266de60e64e2c034d1edf9aec29a61b1fce8d19d09b62",
+    "Tariff.Tile10": "fb4dfbb3e194f8dd7d5409e67e74040b5b8cda06707e73b6295ed9b6cba5d741",
+    "Tariff.Tile11": "4cf4ba37795af73353f1b29a7a6aa0c637e463843b679e76c1983e21575ead0f",
+    "Tariff.Tile12": "26fb3a9637790c0e88667f447b7abdad1dad0b75817c0d3112b5258e1ec8e9c8",
+    "Tariff.Tile13": "1e99af0c9a99e092b79f1030e4378180f0be53d59624a1671083d0eb810e215a",
+    "Tariff.Tile14": "7f51d8b93e9c6438a0990b35760e25daac30433d1a1cb01f24334f84daa607bd",
+    "Tariff.Tile15": "38e13369e8dca6f8e121db02153143dac54d1684f7ba10ddd5f088286ef1be17",
+    "Tariff.Touch": "bb3aed223cc9f5b2e719aecde010987de958ddfccf30f5688a250a3b7e8ccacc",
+    "Tariff.Transfer": "9133f7cdbd92545ec00266a17c75789c7e2aa6eb03d2d8ef4b86e534438e13ee",
+    "Tariff.Variance": "78c60b38607838d859ffa035930dea807fc08f6852380331f7caf4aaaae8a68b"
+  },
+  "version": "Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)"
+}

@@ -1,0 +1,45 @@
+{
+  "arithmetic": "Fraction and Q[R]/(58R^2-33R+4)",
+  "degree_bound_per_variable": 4,
+  "all_scalar_identities": true,
+  "bernstein": [
+    [
+      720000,
+      1566,
+      3078,
+      4355,
+      5461,
+      6460
+    ],
+    [
+      1620000,
+      243,
+      1755,
+      2763,
+      3483,
+      3971
+    ],
+    [
+      32400000000,
+      59639004,
+      65991321,
+      58874838,
+      45525555,
+      29979472
+    ],
+    [
+      2025000,
+      8343,
+      7263,
+      5223,
+      2823,
+      463
+    ]
+  ],
+  "table_compared_with": [
+    "cut_height_en.tex",
+    "cut_height_es.tex"
+  ],
+  "low_density_charts": 3,
+  "scope": "Polynomial identities and estimates. Graph arguments require the paper."
+}

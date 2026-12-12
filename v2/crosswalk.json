@@ -1,0 +1,165 @@
+{
+  "by_family": {
+    "gram": 672,
+    "guard": 1078,
+    "link": 304,
+    "objective": 3,
+    "price": 10951
+  },
+  "certificate": "da1a87343366cb4d408a7a4573dd40cf4346132ce63f4768db75cff23d51a259",
+  "checked_cell_contributions": 13626760,
+  "denominator": 1000000000000000000000000000000,
+  "distinct_summed_cells": 5740,
+  "programs": [
+    {
+      "by_family": {
+        "gram": 144,
+        "guard": 231,
+        "link": 76,
+        "objective": 1,
+        "price": 3237
+      },
+      "cells": 1230,
+      "density": [
+        "23/125",
+        "2617/10000"
+      ],
+      "entries": 4537470,
+      "integer_margins": [
+        5068812992203249755495335,
+        20916038933405782038617911,
+        20946361050654074804743989
+      ],
+      "panel": "Lower",
+      "summands": 3689,
+      "support": [
+        "23/125",
+        "59/200"
+      ]
+    },
+    {
+      "by_family": {
+        "gram": 144,
+        "guard": 231,
+        "link": 76,
+        "price": 3080
+      },
+      "cells": 1230,
+      "density": [
+        "2617/10000",
+        "59/200"
+      ],
+      "entries": 4343130,
+      "integer_margins": [
+        86445673365649509822173,
+        49369467845148332737073,
+        58106500541799331586211
+      ],
+      "panel": "West",
+      "summands": 3531,
+      "support": [
+        "2617/10000",
+        "59/200"
+      ]
+    },
+    {
+      "by_family": {
+        "gram": 96,
+        "guard": 154,
+        "link": 38,
+        "price": 52
+      },
+      "cells": 820,
+      "density": [
+        "59/200",
+        "157107/500000"
+      ],
+      "entries": 278800,
+      "integer_margins": [
+        271726434919421949297506333,
+        271726434755294356785217490
+      ],
+      "panel": "Central",
+      "summands": 340,
+      "support": [
+        "59/200",
+        "157107/500000"
+      ]
+    },
+    {
+      "by_family": {
+        "gram": 96,
+        "guard": 154,
+        "link": 38,
+        "objective": 1,
+        "price": 1780
+      },
+      "cells": 820,
+      "density": [
+        "157107/500000",
+        "15763/50000"
+      ],
+      "entries": 1696580,
+      "integer_margins": [
+        1067755638237624294597105,
+        920742420988389918447604
+      ],
+      "panel": "UpperA",
+      "summands": 2069,
+      "support": [
+        "59/200",
+        "15763/50000"
+      ]
+    },
+    {
+      "by_family": {
+        "gram": 96,
+        "guard": 154,
+        "link": 38,
+        "objective": 1,
+        "price": 1456
+      },
+      "cells": 820,
+      "density": [
+        "15763/50000",
+        "3197/10000"
+      ],
+      "entries": 1430900,
+      "integer_margins": [
+        2296509015755264000311643,
+        2261292016828215609641290
+      ],
+      "panel": "UpperB",
+      "summands": 1745,
+      "support": [
+        "59/200",
+        "3197/10000"
+      ]
+    },
+    {
+      "by_family": {
+        "gram": 96,
+        "guard": 154,
+        "link": 38,
+        "price": 1346
+      },
+      "cells": 820,
+      "density": [
+        "3197/10000",
+        "1/2"
+      ],
+      "entries": 1339880,
+      "integer_margins": [
+        8318074213990244907076596973,
+        8420414274380759391013199339
+      ],
+      "panel": "Tail",
+      "summands": 1634,
+      "support": [
+        "3197/10000",
+        "1/2"
+      ]
+    }
+  ],
+  "smallest_integer_margin": 49369467845148332737073
+}

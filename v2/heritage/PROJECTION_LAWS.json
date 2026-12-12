@@ -1,0 +1,64 @@
+{
+  "books": {
+    "7": 107,
+    "8": 410,
+    "9": 1897,
+    "10": 12172
+  },
+  "decks": {
+    "D": {
+      "edge_deletions": null,
+      "ordered": 17073,
+      "sha256": "b1399679d39fded2184561061e8244852ba15da7a97a8bd64a753d12b9515374",
+      "unordered": 17073
+    },
+    "F": {
+      "edge_deletions": 20432,
+      "ordered": 136584,
+      "sha256": "acd21a93f7d5fa5736ace659c90aab3b9a1784b951f8fe7189af1e112f2fc8f1",
+      "unordered": 68292
+    },
+    "M": {
+      "edge_deletions": 160238,
+      "ordered": 1095480,
+      "sha256": "8760d67c3c101b1f3c3f4c9af016e5eac683c4f01145d71fdb600e70d721b18a",
+      "unordered": 547740
+    },
+    "R": {
+      "edge_deletions": null,
+      "ordered": 3280,
+      "sha256": "ce43ad1da064cdaef94d6a3e259d5ff8dee1d889d9fb1fc6fc7dcef719101ca8",
+      "unordered": 3280
+    }
+  },
+  "designs": {
+    "144": 630,
+    "333": 1680,
+    "433": 4200,
+    "522": 756,
+    "622": 1260,
+    "710": 8,
+    "711": 72,
+    "730": 120,
+    "810": 9,
+    "811": 90
+  },
+  "equal_key_pairs_requiring_exact_isomorphism": {
+    "7": 0,
+    "8": 0,
+    "9": 10,
+    "10": 166
+  },
+  "extensions": {
+    "9": {
+      "all": 104960,
+      "forbidden": 80811,
+      "valid": 24149
+    },
+    "10": {
+      "all": 971264,
+      "forbidden": 807557,
+      "valid": 163707
+    }
+  }
+}

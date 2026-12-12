@@ -1,0 +1,184 @@
+{
+  "review_date": "2026-12-12",
+  "paper": "fixed_mass",
+  "languages": {
+    "en": {
+      "pages": 11,
+      "displayed_equations_and_tables": 48,
+      "minimum_ink_to_page_edge_at_105dpi_in_pixels": 105,
+      "sha256": {
+        "fixed_mass_en.tex": "9d6fc8b183c1adb415a9060f6975c8a392782d3017dc29bb5ad108273bc779fe",
+        "fixed_mass_en.bbl": "759fb429bc343fd3fb0c972e413ef4474c16ca21556972ab6ec615db8882cbdb",
+        "references.bib": "9c51d0f7d4a27869e2acad7eb00bf5de63624b0d84e2523f8fa48cafe2e36cf4",
+        "fixed_mass_en.pdf": "e20e46ff3a115e60d2407ce775da82ff5b23a99f12071fd648ad53652f9b2f42",
+        "fixed_mass_en_arxiv.tar.gz": "4916ba913c5190e857c92d6782a56c88acb2ac1b653da066a538d232a7afc6b0",
+        "anc/check_selection.py": "bfabad846475f8e75c4d39151f8e8dd2139b1418698835041b494a363fed989d",
+        "anc/partition-squares.json": "c4de0582a7f32b7fc83363ae0e65b37a13c15528d0a213e2889c6e2c59514153",
+        "anc/check_partitions.py": "8781eb6bb65a82d594180dc996d8d6ed3658c3b35100ca507194ef0daa7eda22"
+      }
+    },
+    "es": {
+      "pages": 12,
+      "displayed_equations_and_tables": 48,
+      "minimum_ink_to_page_edge_at_105dpi_in_pixels": 105,
+      "sha256": {
+        "fixed_mass_es.tex": "7bfb0bbcf620112b256fdfe35b1c1e89494dadc706404498c59661d1ed74b4df",
+        "fixed_mass_es.bbl": "0e970f409014e741da4dfae81b78f8f6f6cc604caa42eaa3425f850ab92e9269",
+        "references.bib": "c46fb97a70b8a87ed18c6109a3ac09c5f5212047d713d3e336115e88bd1437fd",
+        "fixed_mass_es.pdf": "b2c144ff23debfaa40d108eb0116b4c99b167aada00f24673f0b5c5c1c6eb684",
+        "fixed_mass_es_arxiv.tar.gz": "ccf4c4845664c5dc6bcde3166f5627c38a6d8ce971915227c71f6963e3d23230",
+        "anc/check_selection.py": "bfabad846475f8e75c4d39151f8e8dd2139b1418698835041b494a363fed989d",
+        "anc/partition-squares.json": "c4de0582a7f32b7fc83363ae0e65b37a13c15528d0a213e2889c6e2c59514153",
+        "anc/check_partitions.py": "8781eb6bb65a82d594180dc996d8d6ed3658c3b35100ca507194ef0daa7eda22"
+      }
+    }
+  },
+  "matching_labels_and_numbers": [
+    [
+      "app:round",
+      "C"
+    ],
+    [
+      "app:three",
+      "B"
+    ],
+    [
+      "app:two",
+      "A"
+    ],
+    [
+      "cor:cut",
+      "7.1"
+    ],
+    [
+      "eq:107",
+      "B.2"
+    ],
+    [
+      "eq:bernstein",
+      "6.1"
+    ],
+    [
+      "eq:bias",
+      "5.1"
+    ],
+    [
+      "eq:cauchy",
+      "A.1"
+    ],
+    [
+      "eq:complement",
+      "2.1"
+    ],
+    [
+      "eq:cut",
+      "7.1"
+    ],
+    [
+      "eq:degree",
+      "4.2"
+    ],
+    [
+      "eq:first",
+      "3.1"
+    ],
+    [
+      "eq:last",
+      "5.3"
+    ],
+    [
+      "eq:main",
+      "1.2"
+    ],
+    [
+      "eq:marginal",
+      "1.1"
+    ],
+    [
+      "eq:payment",
+      "B.1"
+    ],
+    [
+      "eq:second",
+      "3.2"
+    ],
+    [
+      "eq:split",
+      "4.3"
+    ],
+    [
+      "eq:third",
+      "4.1"
+    ],
+    [
+      "eq:unit",
+      "2.2"
+    ],
+    [
+      "eq:var",
+      "5.2"
+    ],
+    [
+      "lem:bias",
+      "5.1"
+    ],
+    [
+      "lem:big",
+      "3.1"
+    ],
+    [
+      "lem:integral",
+      "C.1"
+    ],
+    [
+      "lem:middle",
+      "4.1"
+    ],
+    [
+      "lem:minor",
+      "3.2"
+    ],
+    [
+      "lem:parts",
+      "2.1"
+    ],
+    [
+      "lem:peel",
+      "2.2"
+    ],
+    [
+      "lem:variance",
+      "5.2"
+    ],
+    [
+      "pr:three",
+      "B.1"
+    ],
+    [
+      "pr:two",
+      "A.1"
+    ],
+    [
+      "sec:check",
+      "6"
+    ],
+    [
+      "sec:kernel",
+      "5"
+    ],
+    [
+      "sec:mid",
+      "4"
+    ],
+    [
+      "sec:small",
+      "3"
+    ],
+    [
+      "th:quota",
+      "1.1"
+    ]
+  ],
+  "matches_displayed_mathematics_after_header_translation": true,
+  "clean_rebuild_matches_recorded_by_typesetter": true
+}

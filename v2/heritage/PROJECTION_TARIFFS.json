@@ -1,0 +1,81 @@
+{
+  "1": {
+    "details": {},
+    "totals": {
+      "active_transports": 7350,
+      "tables": 6,
+      "vertices": 7350
+    }
+  },
+  "3": {
+    "details": {},
+    "totals": {
+      "active_transports": 948228,
+      "tables": 6,
+      "vertices": 252498
+    }
+  },
+  "5": {
+    "details": {
+      "quota": {
+        "b": 25,
+        "d": 48,
+        "e": 29
+      }
+    },
+    "totals": {
+      "active_transports": 23731106,
+      "tables": 33,
+      "vertices": 4891821
+    }
+  },
+  "7": {
+    "details": {
+      "J11d1": {
+        "charged_cells": 291372,
+        "rules": 348
+      },
+      "J16b1": {
+        "charged_cells": 248562,
+        "rules": 283
+      },
+      "J16c1": {
+        "charged_cells": 238284,
+        "rules": 290
+      },
+      "J16d1": {
+        "charged_cells": 248418,
+        "rules": 296
+      },
+      "J17a1": {
+        "charged_cells": 260436,
+        "rules": 274
+      }
+    },
+    "totals": {
+      "active_transports": 4823739,
+      "tables": 36,
+      "vertices": 2813256
+    }
+  },
+  "8": {
+    "details": {
+      "J13f0": {
+        "charged_cells": 353658,
+        "rules": 193
+      },
+      "J13f1": {
+        "charged_cells": 377182,
+        "rules": 248
+      },
+      "challenge": {
+        "deliberately_wrong_short_endpoint_negative": 4183
+      }
+    },
+    "totals": {
+      "active_transports": 2910340,
+      "tables": 4,
+      "vertices": 2899160
+    }
+  }
+}

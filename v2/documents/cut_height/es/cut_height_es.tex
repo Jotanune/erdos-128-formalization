@@ -1,0 +1,340 @@
+\pdfoutput=1
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\documentclass[11pt,reqno]{amsart}
+\usepackage[letterpaper,hmargin=1.38in,vmargin=1.0in,includeheadfoot]{geometry}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs,url}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\urlstyle{same}
+\raggedbottom
+\usepackage[hidelinks,bookmarksopen=false]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[1]
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Teorema}[section]
+\newtheorem{lemma}[theorem]{Lema}
+\newtheorem{cor}[theorem]{Corolario}
+\newtheorem{prop}[theorem]{Proposici\'on}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Observaci\'on}
+\renewcommand{\proofname}{Demostraci\'on}
+\renewcommand{\abstractname}{Resumen}
+\renewcommand{\refname}{Referencias}
+\renewcommand{\appendixname}{Ap\'endice}
+\renewcommand{\tablename}{Cuadro}
+\newcommand{\EE}{\mathbb E}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\ind}{\mathbf1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\leanname}[1]{\texttt{\small #1}}
+\newcommand{\half}{\tfrac12}
+\newcommand{\ep}{\varepsilon}
+\newcommand{\R}{\mathbb R}
+\author{Javier N\'u\~nez Gallego-Albertos}
+% \address{}
+% \email{}
+% He revisado de forma independiente los enunciados, las demostraciones y los certificados de este artículo.
+\date{}
+\subjclass[2020]{05C35, 05C50, 05C80}
+\title[Cortes máximos y mitades dispersas]{Cortes máximos, momentos de vecindades y mitades dispersas en grafos sin triángulos}
+\keywords{Mitad dispersa, grafo sin triángulos, corte máximo, grafo ponderado, verificación formal}
+\begin{document}
+\begin{abstract}
+Consideremos un corte máximo de un grafo sin triángulos cuyos vértices llevan una medida de probabilidad. Buscamos una mitad de la masa total que induzca un peso de aristas a lo sumo $1/50$. Para cada vértice de la orilla más ligera, marcamos sus vecinos en la otra orilla y medimos cuánto peso de aristas falta entre los vértices marcados y el resto de esa orilla. Llamamos $h$ a seis veces la integral de este defecto. Probamos que basta la condición $h\le201/4000$. Si la densidad de aristas ordenadas alcanza $1243/5000$, el umbral aumenta a $1377/25000$. La idea es comparar el corte máximo con los cortes que definen las vecindades. Al integrar en una sola orilla aparece un momento mixto de los grados que se cancela con el de una segunda estimación. La prueba prescinde de las cotas generales de bipartización y de las hipótesis de minimalidad. Damos las identidades polinómicas que justifican las constantes y una demostración ponderada directa de la cota de Razborov para densidades bajas. Las implicaciones principales se han formalizado en Lean.
+\end{abstract}
+\maketitle
+
+\section{Un parámetro del corte máximo}
+Erd\H{o}s preguntó si en todo grafo sin triángulos de $n$ vértices se pueden elegir $\lfloor n/2\rfloor$ vértices que induzcan a lo sumo $n^2/50$ aristas. Se conocen casos importantes en los que basta una hipótesis sobre los grados o la densidad global \cite{Kri,KS,NY,Razborov}. Aquí examinamos cómo se distribuyen las aristas de un corte máximo con respecto a las que permanecen en una de sus orillas. En un grafo bipartito casi completo, por ejemplo, faltan muy pocas de las incidencias que vamos a medir. El criterio resultante se aplica a un corte dado y no requiere ninguna hipótesis sobre los grados.
+
+Sea $G=(V,E)$ un grafo finito, simple y sin triángulos, y sean $w_v\ge0$ con $\sum_v w_v=1$. Escribimos
+\begin{gather*}
+ E(f)=\sum_{uv\in E} f_u f_v,\qquad P_0=E(w)=\rho/2,\\
+ \beta=\min\{E(f):0\le f\le w,\ \textstyle\sum_v f_v=1/2\}.
+\end{gather*}
+Llamamos mitad física a cada $f$ admisible y contamos cada arista una sola vez. El conjunto factible es compacto y contiene a $w/2$. Se pueden suprimir los vértices de peso nulo. Con pesos uniformes hay un mínimo con a lo sumo un vértice parcialmente ocupado. En efecto, al transferir masa entre dos de esos vértices, el coste es una cuadrática cóncava y cabe llegar a un extremo sin aumentarlo. Si queda un último vértice parcial, se descarta. Así se obtiene la afirmación discreta siempre que $\beta\le1/50$.
+
+La medida de integración será $w$. Usaremos $|S|=w(S)$, $E(S)=E(w\ind_S)$ y $E(S,T)=\int_S d_T$, donde $d_T(v)=\sum_{u\in N(v)\cap T}w_u$. En particular, $E(S,S)=2E(S)$. Elijamos un corte $(X,Y)$ que maximice $C=E(X,Y)$ y orientémoslo de forma que $y=|Y|\ge1/2$. Pongamos
+\[
+ u=E(X),\qquad j=E(Y),\qquad a=d_Y,\quad b=d_X,\quad d=a+b .
+\]
+El coste interior $i=u+j$ es el menor peso de aristas que cabe eliminar para hacer bipartito el grafo. Para $r\in X$ sea $A_r=N(r)\cap Y$ y $U_r=\int_{A_r}a$. Como $A_r$ es independiente, todo su grado en $Y$ va a parar a $Y\setminus A_r$. Así pues,
+\begin{equation}\label{eq:h}
+ \frac h6=\int_X \bigl[a(r)(y-a(r))-U_r\bigr]
+        =yC-\int_Xa^2-\int_Y ab .
+\end{equation}
+El integrando es el déficit de peso descrito en el resumen. También puede leerse $h$ como una probabilidad. Al extraer tres vértices de manera independiente y con reposición, pedimos que uno esté en $X$, los otros dos en $Y$ y que aparezca una sola arista, perteneciente al corte. El factor seis cuenta las ordenaciones de estos tres papeles.
+
+\begin{theorem}\label{th:height}
+Si $\beta>1/50$, para todo corte máximo con $y\ge1/2$ se cumple
+\begin{align}
+ h&>\frac{201}{4000},\label{eq:basic}\\
+ h&>\frac{1377}{25000}\qquad (\rho\ge1243/5000),\label{eq:high}\\
+ h&>\frac{4973}{100000}+\frac{C-2j}{125}.\label{eq:paid}
+\end{align}
+Por tanto, basta que un solo corte máximo incumpla una de las desigualdades aplicables para que exista una mitad física de coste a lo sumo $1/50$.
+\end{theorem}
+
+Conviene distinguir el tamaño del corte de la información sobre sus incidencias. Balogh, Clemen y Lidick\'y \cite{BCL} acotan el coste interior mínimo en función del orden de un grafo sin pesos y mejoran su estimación fuera de un intervalo de densidades. Prescindimos de ese resultado. La elección de $1243/5000$ permite comparar con el extremo izquierdo de dicho intervalo. En la síntesis anterior \cite{Earlier}, la cota $273/5875$ para $h$ precedía a una exclusión más amplia asistida por ordenador. Aquí damos una prueba directa que supera aquel primer valor sin recurrir a un teorema externo sobre cortes. La exclusión numérica más amplia queda al margen de esta demostración.
+
+\section{Consecuencias de la ausencia de mitades dispersas}
+Para los independientes emplearemos el siguiente lema de completación. Cada fracción de un vértice se interpreta como un gemelo. Cuando se admiten fracciones, los mínimos se toman en cajas compactas sujetas a restricciones lineales.
+\begin{lemma}\label{lem:completion}
+La existencia de un conjunto independiente de masa $x\in[3/8,1/2]$ implica
+\[
+             \beta\le x(1/2-x)/2.
+\]
+\end{lemma}
+\begin{proof}
+Recordemos el argumento de completación que da la cota de Razborov por independencia \cite[teorema~3.6 de la prepublicación]{Razborov}. Se puede dividir cada punto en gemelos para tomar cualquier fracción de su masa. Al promediar en la fibra se conserva el coste. Sea $A$ un independiente de masa máxima $\alpha\ge x$. El caso $\alpha\ge1/2$ es inmediato. Si no, pongamos $k=1/2-\alpha$ y minimicemos
+\[
+                  E(B)-k|B|,\qquad A\subseteq B,\quad |B|\le1/2.
+\]
+Escribamos $b=|B|=\alpha+z$ y $\ell=1/2-b=k-z$. Al comparar con $A$ se obtiene $E(B)\le kz$. Si $\ell=0$, basta observar que $k^2\le\alpha k/2$. Supongamos $\ell>0$. Fuera de $B$, el grado $s=d_B$ hacia $B$ es al menos $k$ casi por doquier. En caso contrario, aumentar ligeramente la ocupación donde $s<k$ daría una primera variación negativa. Los puntos con $s>b/2$ forman un independiente, pues dos extremos de una arista tienen vecindades disjuntas. Cabe, por tanto, elegir fuera de $B$ un conjunto $D$ de masa $d=1-b-\alpha=k+\ell$ en el que $k\le s\le b/2$.
+
+Tomemos $v$ al azar con la medida normalizada en $B$ y pongamos $U=N(v)\cap D$, $a=|U|$. Casi seguramente, $U$ es independiente. Si para una elección admisible se tiene $a\ge\ell$, al añadir masa $\ell$ de $U$ el coste total queda acotado por
+\[
+ kz+b\ell/2=\alpha k/2+(3/4-2\alpha)z-z^2/2\le \alpha k/2.
+\]
+En el otro caso añadimos $U$ y la fracción $(\ell-a)/(d-a)$ de $D\setminus U$. El coste es a lo sumo
+\[
+     kz+E(B,U)+ b(\ell-a)/2+a(\ell-a)+(\ell-a)^2/4 .
+\]
+El último sumando procede de la desigualdad de Mantel con pesos. En una masa $p$, los grados de los extremos de cada arista suman a lo sumo $p$. Integrando y aplicando Cauchy--Schwarz se obtiene la cota $p^2/4$ para la energía. Ahora bien,
+\[
+ R=\EE a=\frac1b\int_D s\le d/2,\qquad
+ \EE E(B,U)=\frac1b\int_D s^2\le(k+b/2)R-kd/2 .
+\]
+En efecto, $(s-k)(s-b/2)\le0$. Por concavidad en $a$, al sustituir las medias obtenemos
+\[
+ \frac{\alpha k}{2}+\frac{1-3\alpha}{2}z-\frac{3z^2}{16}
+       +\frac{z}{4}(R-d/2)-\frac34(R-d/2)^2\le\frac{\alpha k}{2}.
+\]
+La función $x(1/2-x)$ decrece en el intervalo considerado, lo que prueba la afirmación.
+\end{proof}
+
+
+Supongamos en adelante que $\beta>1/50$. Por el lema, cada vecindad tiene masa $d<2/5$, donde $d$ denota ahora el grado en un vértice fijo. Sea $U$ el peso de las aristas incidentes con dicha vecindad y sea $P_0=\rho/2$. Podemos formar una mitad tomando una proporción constante del complemento, o bien tomar toda la vecindad y completar uniformemente fuera. Las dos restricciones estrictas de coste son
+\[
+ \frac{(1-d)^2}{50}<\frac{P_0-U}4,\qquad
+ \frac{(1-d)^2}{50}<(1/2-d)^2 P_0+(1/2-d)U/2.
+\]
+Multiplicando la primera por $1-2d$, sumando la segunda y dividiendo por $1-d$, resulta
+\begin{equation}\label{eq:degree}
+             \frac4{25}(1-d)^2<(1-2d)\rho .
+\end{equation}
+El cociente $(1-d)^2/(1-2d)$ crece para $0\le d<1/2$. Al poner $d=8/25$, la densidad exigida por \eqref{eq:degree} supera $1/5$. Además,
+\[
+ \frac4{25}(1-d)^2-(1-2d)(2d-64/125)
+       =(2/5-d)(42/25-104d/25)\ge0 .
+\]
+Obtenemos, pues, las cotas de grado
+\begin{equation}\label{eq:degrees}
+ d\le 8/25\quad(\rho\le1/5),\qquad d\le 32/125+\rho/2,\qquad d\le2/5 .
+\end{equation}
+La mitad proporcional $w/2$ da $\rho>4/25$. Necesitaremos algo más, $\rho>7/40$. Para que la prueba sea autónoma, en el apéndice~\ref{app:raz} demostramos directamente con pesos reales la estimación más fuerte de Razborov \cite[teorema~3.4 de la prepublicación]{Razborov}.
+
+El cambio de orilla de un vértice de peso positivo da $b\le a$ en $X$ y $a\le b$ en $Y$. De aquí $C\ge2j$ y, como $a\le1/5$ en $Y$, también $y\ge10j$. Usaremos dos mitades más. Una se obtiene de $Y$ por proporcionalidad. La otra contiene todo $X$ y la fracción $\theta=(y-1/2)/y$ de $Y$. Se sigue que
+\begin{equation}\label{eq:profiles}
+    j>j_0:=2y^2/25,\qquad u+\theta C+\theta^2 j>1/50 .
+\end{equation}
+Sustituyamos $C=\rho/2-u-j$ en la segunda desigualdad y multipliquemos por $2y$. Resulta
+\begin{equation}\label{eq:other}
+ u>y/25-(y-1/2)\rho+\theta j
+   \ \ge\ u_0:=2y^2/25-(y-1/2)\rho .
+\end{equation}
+La misma expresión sirve incluso cuando $u_0$ es negativo.
+
+\section{Dos estimaciones sobre un mismo corte}
+
+\begin{lemma}\label{lem:cap}
+Si $D$ es una cota superior de los grados, para todo $c\in\R$ se tiene
+\begin{equation}\label{eq:cancel}
+   \frac h3\ \ge\ \frac{y-D}{2}C+yu+4cj-c^2y .
+\end{equation}
+La desigualdad es válida sin imponer cota inferior alguna a $\beta$.
+\end{lemma}
+\begin{proof}
+El corte que tiene como orilla $N(v)$ pesa $\int_{N(v)}d\le C$. Integrando únicamente para $v\in Y$ resulta $yC\ge\int_V a(a+b)$. Al restar los dos últimos momentos de \eqref{eq:h} obtenemos
+\[
+           h/6\ge\int_X ab+\int_Ya^2 .
+\]
+Para $r\in X$ abreviemos $a=a(r)$ y $b=b(r)$. Los grados internos de $Y$ son a lo sumo $D/2$. Al contar por uno u otro extremo las aristas que contribuyen a $U_r$ se obtiene
+\[
+      U_r\le\min\{j,Da/2,D(y-a)/2\}.
+\]
+En consecuencia,
+\[
+ ya-a^2-U_r\ge (y-D)a/2+yb/2-ab.
+\]
+En efecto, para $a\le y/2$ la diferencia es al menos $(y/2-a)(a-b)$ y para $a\ge y/2$ es al menos $(a-y/2)(D-a+b)$. Ambas cantidades son no negativas. La integración sobre $X$ proporciona ahora la cota inferior $(y-D)C/2+yu-\int_X ab$ para $h/6$. Basta sumar la primera estimación y usar $\int_Y(a-c)^2\ge0$.
+\end{proof}
+
+\begin{lemma}\label{lem:internal}
+Bajo la hipótesis $\beta>1/50$ se cumple
+\begin{equation}\label{eq:internal}
+        h\ge3(y-2/5)C+6(y-10j)u.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Sea $\kappa=y/2-5j\ge0$. Para $r\in X$ basta probar
+\[
+     a((y+2/5)/2-a)-U_r-\kappa b\ge0 .
+\]
+Las siguientes minoraciones del miembro izquierdo se obtienen mediante $b\le\min(a,2/5-a)$ y las cotas anteriores de $U_r$ con $D=2/5$.
+\[
+ \begin{array}{c|c|c|l}
+ \text{condición}&\text{cota de }U_r&\text{cota de }b&\text{resto}\\ \hline
+ a\le5j&a/5&a&a(5j-a)\\
+ 5j\le a\le y-5j,\ a\le1/5&j&a&(a-5j)(1/5-a)\\
+ 5j\le a\le y-5j,\ a\ge1/5&j&2/5-a&(a-1/5)(y-5j-a)\\
+ a\ge y-5j&(y-a)/5&2/5-a&(2/5-a)(a-y+5j)
+ \end{array}
+\]
+En cada fila el último producto es no negativo. La integral da \eqref{eq:internal}, pues $\int_X b=2u$.
+\end{proof}
+
+\section{Eliminación de los pesos interiores}
+\begin{proof}[Demostración del teorema~\ref{th:height}]
+Elijamos $c=4y/25$ en \eqref{eq:cancel}. Si $y\ge2/3$, se tiene $C\ge2j>16/225$ por \eqref{eq:profiles}, de modo que \eqref{eq:internal} implica $h>1377/25000$. Queda el intervalo $1/2\le y\le2/3$.
+
+Empecemos con \eqref{eq:cancel} sola. Tras sustituir $C$ por $\rho/2-u-j$, los coeficientes de $u,j$ son $(y+D)/2$ y $7y/50+D/2$. Al introducir $u_0,j_0$ queda
+\begin{equation}\label{eq:A}
+ h\ge 3\Phi(y,\rho,D),\quad
+ \Phi(y,t,D)=\frac{y(1-y-D)t}{2}+\frac{2Dy^2}{25}+\frac{16y^3}{625}.
+\end{equation}
+Para $\rho\le1/5$ tomamos $D=8/25$ en \eqref{eq:A}. Como $1-y-D\ge0$, basta minorar $\Phi(y,7/40,8/25)$.
+
+Para $\rho\ge1/5$ sumamos dos veces \eqref{eq:cancel} y un tercio de \eqref{eq:internal}. Eliminado $C$, el coeficiente de $u$ es $2y+2/5+D-20j\ge0$. Sustituyamos $u$ por $u_0$. Siempre que $D\ge9/25$, el coeficiente de $j$ satisface
+\[
+  2/5+D-18y/25-20u_0
+    \ge (y-1/2)(62/25-8y/5)\ge0 .
+\]
+Sustituyendo también $j_0$ llegamos a
+\begin{align}
+ h&\ge P(y,\rho,D), \label{eq:P}\\
+ P(y,t,D)&=y\bigl(3/5-D-2(y-1/2)(1-4y/5)\bigr)t\notag\\
+ &\quad +(4D/25+8/125)y^2+32y^3/625-16y^4/125 .\notag
+\end{align}
+Si $D=2/5$, el polinomio es creciente en sentido amplio respecto de $t$, pues $2(y-1/2)(1-4y/5)\le 2(1/6)(3/5)=1/5$. Para $1243/5000\le t\le36/125$ conviene la cota de grado $D=32/125+t/2$. El polinomio resultante es cóncavo en $t$, con coeficiente cuadrático $-y/2$, y su mínimo se alcanza en uno de los extremos. Por encima del intervalo volvemos a $D=2/5$.
+
+Las cuatro comparaciones que faltan admiten una comprobación directa. Sea $s=6y-3$. En la fila del polinomio $F$ aparecen los cinco enteros $b_k$ de la identidad
+\[
+             mF=\sum_{k=0}^4 b_k\binom4k s^k(1-s)^{4-k}.
+\]
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}crrrrrr@{}}
+\toprule
+$F$&$m$&$b_0$&$b_1$&$b_2$&$b_3$&$b_4$\\
+\midrule
+$F_1$&720000&1566&3078&4355&5461&6460\\
+$F_2$&1620000&243&1755&2763&3483&3971\\
+$F_3$&32400000000&59639004&65991321&58874838&45525555&29979472\\
+$F_4$&2025000&8343&7263&5223&2823&463\\
+\bottomrule
+\end{tabular}
+\end{center}
+\begin{align*}
+ F_1&=3\Phi(y,7/40,8/25)-201/4000,\\
+ F_2&=P(y,1/5,2/5)-201/4000,\\
+ F_3&=P(y,1243/5000,3803/10000)-1377/25000,\\
+ F_4&=P(y,36/125,2/5)-1377/25000 .
+\end{align*}
+Cada fila es estrictamente positiva, incluidos los extremos. Quedan probadas \eqref{eq:basic} y \eqref{eq:high}. Por último, $C-2j\le \rho/2-3/50$. Para $\rho\le1243/5000$ este último valor es a lo sumo $643/10000$, y \eqref{eq:basic} da \eqref{eq:paid}. En el intervalo restante usamos $\rho\le1/2$ por Mantel y aplicamos \eqref{eq:high}.
+\end{proof}
+
+\section{Dos excedentes de un corte máximo}
+
+En \eqref{eq:paid}, el término $C-2j$ mide la pérdida local que supondría cambiar de orilla los puntos de $Y$, uno a uno. Es distinto de $C-u-j$, la diferencia entre el peso del corte y el interior. Ambas magnitudes admiten cotas inferiores útiles aun sin hipótesis alguna sobre $\beta$.
+
+\begin{prop}\label{prop:surplus}
+Para cada $r\in X$ se cumple
+\[
+ w_r d(r)\le\int_{A_r}(b-a)\le C-2j .
+\]
+En particular, $C>2j$ y $C>2u$ siempre que $C>0$. Además,
+\[
+                   (1-\rho)(C-u-j)\ge \rho^3.
+\]
+\end{prop}
+\begin{proof}
+Al pasar $A_r$ a $X$ se pierde $\int_{A_r}(b-a)$ porque el conjunto es independiente. A continuación, cambiar $r$ de orilla aporta $w_rd(r)$. La maximalidad da la primera desigualdad y $b\ge a$ en $Y$ da la segunda. Para la parte estricta se elige en cada orilla el extremo de una arista del corte de peso positivo.
+
+Dados dos independientes $A,B$, asignemos a cada vértice, independientemente, un signo de media $\ind_A-\ind_B$. La diferencia esperada entre el peso del corte y el interior es $E(A,B)$, incluso si hay solapamiento. No puede superar $C-u-j$. Definamos $K(r,s)=\ind_{\{rs\in E\}}$ y $m(r,x)=|N(r)\cap N(x)|$. Contando recorridos cerrados de longitud cuatro, con repeticiones, se obtiene
+\[
+     \int_{r,x}m(r,x)^2=\int_{r,s}K(r,s)E(N(r),N(s))\le\rho(C-u-j).
+\]
+Como $m$ se anula en las aristas y $\int m=\int d^2\ge \rho^2$, la desigualdad de Cauchy--Schwarz da $\rho^4\le(1-\rho)\int m^2$. Dividimos por $\rho$ si es positiva. Cuando la densidad es nula se anulan todos los términos.
+\end{proof}
+
+\section{Alcance de la formalización e intervalo pendiente}
+En Lean 4.21.0 con Mathlib de la misma versión, \leanname{L128.low\_height\_halves} da la conclusión existencial del teorema~\ref{th:height} para los dos primeros umbrales, y \leanname{L128.paid\_floor} prueba \eqref{eq:paid}. Ambos usan pesos normalizados positivos. El paso a pesos nulos consiste en restringir al soporte, como se indicó al principio. La cancelación figura en \leanname{L128.MaxCut.cancel\_bound}. Para la proposición~\ref{prop:surplus} se usan \leanname{L128.MaxCut.atom550}, \leanname{L128.MaxCut.gap550}, \leanname{L128.MaxCut.strict\_cross} y \leanname{L128.Cycles.spectral\_total}. El caso disperso del apéndice corresponde a \leanname{L128.sparse\_halves}, que admite pesos no negativos. Las dependencias registradas de estos enunciados están contenidas en \leanname{propext}, \leanname{Classical.choice} y \leanname{Quot.sound}. La prueba formal de las comparaciones polinómicas usa desarrollos positivos equivalentes. Estos resultados no requieren decisiones numéricas por evaluación compilada ni una cota supuesta sobre el corte.
+
+La estimación depende de las incidencias del corte elegido. Por ejemplo, tomar para $U_r$ una estimación procedente de otro corte invalidaría la cancelación. El argumento deja abierta la posibilidad de un contraejemplo para valores mayores de $h$. Cabe preguntar si bastarán otros momentos de las mismas orillas para prescindir de grandes tablas de certificados en el intervalo $201/4000<h\le390625/4272489$.
+
+\paragraph{Nota de verificación.} En la deducción de las desigualdades, el código de comprobación, la formalización y la redacción se emplearon cálculo simbólico, asistentes de demostración y herramientas de inteligencia artificial. El alcance formal es el descrito en esta sección.
+
+\appendix
+\section{La cota de densidad baja para pesos reales}\label{app:raz}
+
+Detallamos la parte polinómica del argumento de densidad baja de \cite{Razborov}. Sea $r=(33-\sqrt{161})/116$ y supongamos $\beta>1/50$, $\rho\le r$. Entonces $4/25<\rho\le r$ y $7/40<r<22/125$. El grado máximo $x$ es al menos $\rho$ y menor que $1/4$, ya que en otro caso \eqref{eq:degree} daría $\rho>9/50$. Elijamos un vértice de grado $x$ y uno de sus vecinos de grado máximo $z$. Sus vecindades $A,B$ son independientes y disjuntas, de masas $x,z$. Sean $R$ el resto de los vértices, $m=1-x-z$ y
+\[
+  C'=E(A,B),\quad U=E(A,R),\quad V'=E(B,R),\quad W=E(R).
+\]
+Se tiene $C'+U\le xz$ y $\rho=2(C'+U+V'+W)$. Tomemos $A\cup B$, solo $A$ o solo $B$ y completemos en cada caso hasta masa $1/2$ con una fracción uniforme de $R$. Los tres excesos sobre $1/50$, multiplicados por $m^2$, son positivos y valen
+\begin{align*}
+ L_0&=m^2C'+(m-1/2)m(U+V')+(m-1/2)^2W-m^2/50,\\
+ L_1&=(1/2-x)mU+(1/2-x)^2W-m^2/50,\\
+ L_2&=(1/2-z)mV'+(1/2-z)^2W-m^2/50 .
+\end{align*}
+Definamos
+\begin{align*}
+ Q(t,x,z)&=4(1-x-z)(1-x-z+2xz)\\
+ &\quad-25(1-2z)\bigl((1-2x)^2+4xz\bigr)t\\
+ &\quad-50(1-2z)(1-2x-2z)xz .
+\end{align*}
+Desarrollando se comprueba que
+\begin{align*}
+ &100\big[(1-2x)(1-2z)L_0+(1-2z)L_1+2zL_2\big]\\
+ &\qquad=-m\big[Q(\rho,x,z)+50(1-2z)(1-2x-2z)(xz-C'-U)\big].
+\end{align*}
+El miembro izquierdo es positivo. Para llegar a una contradicción bastará probar que $Q(\rho,x,z)\ge0$.
+
+Como $Q$ es decreciente en sentido amplio respecto de su primera variable, podemos sustituir $\rho$ por $\min(x,r)$. Hay tres casos. En cada fila del cuadro siguiente tomamos $u,v\ge0$. La cota de $u$ se deduce de $4/25\le x\le1/4$ y $z\le x$.
+\[
+ \begin{array}{c|c|c|c|c}
+ & t&x&z&u\\ \hline
+ \mathrm{I}&r-u&r-u&r-u-v&\le1/50\\
+ \mathrm{II}&r&r+u&r-v&\le3/40\\
+ \mathrm{III}&r&r+u+v&r+u&\le3/40
+ \end{array}
+\]
+Escribamos $Q=A_0+A_1v+A_2v^2+A_3v^3$ y pongamos $a=(3736-18700r)/841$, $b=(1316-4332r)/29$, $c=(16+100r)/29$. Reduciendo mediante $58r^2-33r+4=0$ obtenemos, en el primer caso,
+\begin{align*}
+ A_0&=(17-50r)u+(124-348r)u^2+116u^3,\\
+ A_1&=a+(3096-9592r)u/29+(-176+1200r-400u)u^2,\\
+ A_2&=b-600u^2+(-192+1200r)u,\qquad A_3=200(r-u).
+\end{align*}
+En el segundo caso,
+\begin{align*}
+ A_0&=cu+(4-8r)u^2,\\
+ A_1&=a+\bigl((-214+2128r)/29-92u+200ur\bigr)u,\\
+ A_2&=b+(192-800r-200u)u,\qquad A_3=200(r+u).
+\end{align*}
+En el tercer caso,
+\begin{align*}
+ A_0&=(-3272+21600r)u/841+(1646-6692r)u^2/29\\
+ &\quad +(284-1200r-400u)u^3,\\
+ A_1&=c+(446-2592r)u/29+(376-1200r-600u)u^2,\\
+ A_2&=4-8r+(92-200r-200u)u,\qquad A_3=0.
+\end{align*}
+Las cotas indicadas para $u,r$ garantizan en cada caso que los cuatro coeficientes son no negativos. En el segundo se agrupan los términos $(-92+200r)u$ antes de minorarlos por $-57(3/40)$. En el tercero, $446-2592r>-11$, luego la posible contribución negativa a $A_1$ tiene módulo menor que $11(3/40)/29<c$. Con ello concluye la demostración.
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

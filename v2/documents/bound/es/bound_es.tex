@@ -1,0 +1,942 @@
+\pdfoutput=1
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\documentclass[11pt,reqno]{amsart}
+\usepackage[letterpaper,hmargin=1.38in,vmargin=1.0in,includeheadfoot]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,booktabs,url}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\urlstyle{same}
+\raggedbottom
+\usepackage[hidelinks,bookmarksopen=false]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[1]
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Teorema}[section]
+\newtheorem{lemma}[theorem]{Lema}
+\newtheorem{corollary}[theorem]{Corolario}
+\newtheorem{proposition}[theorem]{Proposici\'on}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Observaci\'on}
+\renewcommand{\proofname}{Demostraci\'on}
+\renewcommand{\abstractname}{Resumen}
+\renewcommand{\refname}{Referencias}
+\renewcommand{\appendixname}{Ap\'endice}
+\renewcommand{\tablename}{Cuadro}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\half}{\tfrac12}
+\newcommand{\ep}{\varepsilon}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\ang}[2]{\langle #1,#2\rangle}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\cst}{\frac{16}{27}}
+\newcommand{\leanname}[1]{\texttt{\small #1}}
+\author{Javier N\'u\~nez Gallego-Albertos}
+% \address{}
+% \email{}
+% He revisado de forma independiente los enunciados, las demostraciones y los certificados de este artículo.
+\date{}
+\newcommand{\law}{\pi}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\pair}[2]{\langle #1,#2\rangle}
+\newcommand{\T}{^{\mathsf T}}
+\newcommand{\Div}{\mathbin{/}}
+\subjclass[2020]{05C35, 05C69, 90C22, 68V20}
+\title[Mitades dispersas por debajo de 0,023]{Mitades dispersas en grafos sin triángulos por debajo de $23/1000$}
+\keywords{Problema 128 de Erd\H{o}s, subgrafo inducido, álgebra de banderas, grafo ponderado, programación semidefinida, certificado racional}
+\begin{document}
+\begin{abstract}
+Dado un grafo finito sin triángulos con pesos no negativos de suma uno, probamos que se puede elegir exactamente la mitad de la masa con coste de aristas inferior a $23/1000$, contando cada arista una vez. En particular, si el grafo tiene $n>0$ vértices, hay $\lfloor n/2\rfloor$ de ellos que inducen menos de $23n^2/1000$ aristas. La demostración procede por contradicción y mantiene fijos los pesos iniciales. Estimamos el coste de elegir una masa algo mayor o algo menor que la mitad. Estas estimaciones permiten utilizar reglas de selección que sólo conocen las incidencias con una muestra pequeña. Cuando se deja parte de la masa en reserva, un lema de selección con marginales proporcionales mejora las estimaciones. Combinamos las reglas con cuadrados condicionales e identidades de borrado. Entre las densidades $0.2617$ y $0.295$ resulta útil exigir que cuatro familias de cuadrados provengan de una misma ley de nueve posiciones. Seis certificados racionales cubren todo el intervalo de densidades. La formalización en Lean incluye los dos resultados de partición equilibrada y el paso del grafo a las tablas enteras. Algunos cálculos finitos usan evaluación compilada. Acompañamos la prueba de verificadores racionales independientes de Lean. La cota conjeturada $1/50$ sigue abierta.
+\end{abstract}
+\maketitle
+
+\section{Una cota para cada elección de pesos}
+
+El pentágono con sus cinco vértices sustituidos por clases independientes iguales explica la constante $1/50$ en el problema de las mitades dispersas. Con masa $1/5$ por clase podemos tomar dos clases no adyacentes y media clase más, elegida de modo que el coste sea $1/50$. Recíprocamente, el coste es cóncavo al trasvasar masa entre dos clases parcialmente ocupadas. En un mínimo cabe llenar dos clases y la mitad de otra, con coste al menos $1/50$. La pregunta de Erd\H{o}s y Rousseau es si en todo grafo sin triángulos existe una mitad tan dispersa como en este ejemplo \cite{problem}.
+
+Sea $G=(V,E)$ un grafo finito, simple y sin triángulos, de matriz de adyacencia $A$. Para $w\in\R_{\ge0}^V$ de masa $|w|=\sum_{v\in V}w_v=1$ ponemos
+\begin{equation}\label{eq:not}
+ E(f)=\sum_{\{i,j\}\in E}f_i f_j,\quad e(f,g)=f\T A g,\quad
+ p(f)=e(f,f)=2E(f),\quad \rho=p(w).
+\end{equation}
+En particular $P_0=E(w)=\rho/2$. Llamamos subpeso a todo $0\le f\le w$ y mitad física a un subpeso de masa $1/2$. Su coste mínimo $\beta(G,w)$ existe por compacidad, pues $w/2$ es admisible. Podemos retener en el grafo los vértices de peso cero, incluso como centros de vecindades.
+
+\begin{theorem}\label{th:main}
+Para todo $G,w$ en las condiciones anteriores se cumple
+\[
+                        \beta(G,w)<\frac{23}{1000}.
+\]
+\end{theorem}
+
+\begin{corollary}\label{cor:integer}
+Todo grafo sin triángulos de orden $n\ge1$ contiene $\lfloor n/2\rfloor$ vértices que inducen menos de $23n^2/1000$ aristas.
+\end{corollary}
+\begin{proof}
+Damos peso $1/n$ a cada vértice. Entre dos coordenadas parciales $i,j$ transferimos una masa $t$ en todo el intervalo permitido. El coeficiente de $t^2$ en $E$ es $-A_{ij}\le0$. En uno de los extremos el coste no aumenta y disminuye el número de coordenadas parciales. Iteramos y descartamos la última fracción si la hay. Quedan exactamente $\lfloor n/2\rfloor$ coordenadas completas. Basta multiplicar por $n^2$.
+\end{proof}
+
+Krivelevich \cite{kri} obtuvo $1/36$ y Razborov \cite{raz} llegó a $27/1024$. Keevash y Sudakov \cite{ks} probaron la cota conjeturada en dos regímenes de densidad. Entre los manuscritos y registros de software recientes, Sonny \cite{sonny}, Eriksson \cite{eriksson}, Garman \cite{garman} y qper74 \cite{qper} anuncian, respectivamente, $253/10000$, $31/1250$, $241/10000$ y $239/10000$ para el problema finito. Wiseman \cite{wiseman} comunica una prueba formal de $1/39$. En el depósito anterior \cite{old} se dio $477/20000$ mediante otra familia de certificados. La comparación cuenta aristas no orientadas y divide por $n^2$. El grado de verificación de estos trabajos es diverso. No necesitamos como premisa ninguna de las cotas numéricas citadas.
+
+El método se encuadra en la teoría de álgebras de banderas de Razborov \cite{flag}. Empleamos cuadrados condicionales, factores enteros y muestras inducidas, como en varios de los trabajos anteriores. Nos interesa en particular el problema de selección proporcional de \cite{cutprofiles}. Su solución con la constante óptima \cite{selection} se apoya en dos teoremas de particiones equilibradas de Balogh, Clemen y Lidick\'y \cite{BCL}. Aquí conservamos la densidad al corregir la masa de una elección. Reunimos los dos signos del error en un mayorante polinómico y exigimos que las condiciones para distintos números de raíces sean compatibles con una distribución común. Para ello pasamos de ocho posiciones a nueve y proyectamos de nuevo sobre ocho. En algunas proyecciones intervienen diez posiciones. En ningún momento hay que sustituir el peso dado por uno maximizante.
+
+\subsection*{Naturaleza de la prueba}
+La demostración es asistida por ordenador. Damos las desigualdades sobre el grafo y las reglas para convertirlas en tablas finitas. Los datos y los verificadores exactos forman parte de la prueba \cite{certificates}. La verificación prescinde de optimizadores numéricos. En la sección~\ref{sec:scope} se detalla la correspondencia con la prueba en Lean y el recurso a la evaluación compilada. En la búsqueda, los argumentos, la programación, la redacción y los controles internos se emplearon herramientas computacionales y de asistencia por inteligencia artificial. Esos controles no equivalen a revisión científica externa.
+
+\section{Planteamiento de la contradicción}\label{sec:setup}
+
+Fijemos el grafo y su peso, tomemos $b=23/1000$ y supongamos en lo sucesivo que
+\begin{equation}\label{eq:ce}
+  p(f)\ge 2b\qquad (0\le f\le w,\quad |f|=1/2).
+\end{equation}
+Al tomar $w/2$ se obtiene $\rho\ge 8b=23/125$. Sea $P$ un subpeso de masa $M$ y $d_P=AP$. En cada arista $ij$ se tiene $d_P(i)+d_P(j)\le M$ porque las vecindades son disjuntas. Luego
+\[
+        p(P)^2\le M\sum_i P_i d_P(i)^2\le M^2 p(P)/2 .
+\]
+En particular $p(P)\le M^2/2$ y $\rho\le1/2$. Usaremos los siguientes extremos, ordenados de menor a mayor,
+\begin{equation}\label{eq:edge}
+ (\eta_0,\ldots,\eta_6)=
+ \left(\frac{23}{125},\frac{2617}{10000},\frac{59}{200},
+ \frac{157107}{500000},\frac{15763}{50000},\frac{3197}{10000},\frac12\right).
+\end{equation}
+
+Sea $\law_n$ la ley del grafo sin etiquetas obtenido al extraer $n$ vértices independientes con ley $w$ y con reemplazo. Dos posiciones pueden corresponder a un mismo vértice. El grafo de las posiciones sigue siendo simple y sin triángulos. Para un intervalo cerrado $[l,h]$ que contenga a $\rho$, pongamos
+\begin{equation}\label{eq:weights}
+ t=\frac{\rho-l}{h-l},\qquad B_j=\binom mj (1-t)^{m-j}t^j,\qquad
+ X_j=B_j\law_8,\qquad 0\le j\le m.
+\end{equation}
+Tomaremos $m=1$ o $2$ y siempre $l<h$. En ocho posiciones hay 410 tipos. Las medidas $X_j$ son no negativas y la suma de sus masas es uno. El valor de una tabla $P=(P_{ji})$ es
+\[
+                         [P]=\sum_{j=0}^m\pair{P_j}{X_j}.
+\]
+Buscamos tablas de valor no negativo bajo \eqref{eq:ce}. La contribución de un nodo $j$ puede ser negativa. Para eliminar denominadores se permite un múltiplo positivo común a los nodos. Normalizar cada uno por separado podría cambiar el signo.
+
+\begin{lemma}\label{lem:separate}
+En grado $m$ y sobre $[l,h]$, sumemos tablas de valor no negativo con multiplicadores no negativos, tablas de valor cero con multiplicadores arbitrarios y el objetivo $a\,e_i/28$ en cada nodo, donde $e_i$ cuenta las aristas del tipo $i$. Sea $U$ un mayorante entrada a entrada de la suma. Si $[L,H]\subseteq[l,h]$ y
+\begin{equation}\label{eq:sep}
+           \max_{j,i} U_{ji}<\min\{a L,a H\},
+\end{equation}
+entonces $\rho\notin[L,H]$.
+\end{lemma}
+\begin{proof}
+Cada una de las 28 parejas forma arista con probabilidad $\rho$. Si $\rho\in[L,H]$, resulta $a\rho\le[U]\le\max U_{ji}<a\rho$, contradicción.
+\end{proof}
+
+Las seis aplicaciones se recogen en el cuadro~\ref{tab:schema}. El intervalo de la segunda columna determina los coeficientes polinómicos. Basta excluir el de la tercera. En particular las filas primera y cuarta no requieren extrapolación.
+\begin{table}[htbp]\centering
+\caption{Los seis intervalos. Las cuatro últimas columnas cuentan los sumandos distintos del objetivo.}\label{tab:schema}
+\small
+\begin{tabular}{@{}cccccrrrr@{}}
+\toprule
+& Soporte & Exclusión & $m$ & $a$ & Reglas & Gram & Signos & Enlaces\\
+\midrule
+ A&$[\eta_0,\eta_2]$&$[\eta_0,\eta_1]$&2&$-1$&3237&144&231&76\\
+ B&$[\eta_1,\eta_2]$&$[\eta_1,\eta_2]$&2&0&3080&144&231&76\\
+ C&$[\eta_2,\eta_3]$&$[\eta_2,\eta_3]$&1&0&52&96&154&38\\
+ D&$[\eta_2,\eta_4]$&$[\eta_3,\eta_4]$&1&1&1780&96&154&38\\
+ E&$[\eta_2,\eta_5]$&$[\eta_4,\eta_5]$&1&1&1456&96&154&38\\
+ F&$[\eta_5,\eta_6]$&$[\eta_5,\eta_6]$&1&0&1346&96&154&38\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Construiremos las entradas de estas sumas a partir de desigualdades sobre el grafo. En la sección~\ref{sec:hosts} tratamos las tres últimas columnas y fijamos el convenio de muestreo para las demás reglas. Las secciones~\ref{sec:curves}--\ref{sec:reserve} dan las estimaciones para los subpesos. En la sección~\ref{sec:lifts} incorporamos las restricciones de orden superior y en la sección~\ref{sec:sum} comprobamos \eqref{eq:sep}.
+
+\section{De las muestras a los coeficientes}\label{sec:hosts}
+
+Fijamos un convenio de recuento que evita imponer un tamaño mínimo al soporte de $w$. Sea $\mathcal H_n$ un sistema de representantes de los grafos sin triángulos en $n$ posiciones, salvo isomorfismo. Los llamaremos anfitriones. Para una función $F$ de una muestra etiquetada definimos
+\begin{equation}\label{eq:perm}
+    \overline F(H)=\frac{1}{n!}\sum_{\sigma\in\mathfrak S_n}F(H^\sigma),
+    \qquad A_{ij}(H^\sigma)=A_{\sigma i,\sigma j}(H).
+\end{equation}
+
+\begin{lemma}\label{lem:sample}
+La esperanza de $F$ es $\pair{\overline F}{\law_n}$. Fijadas $r$ raíces ordenadas, consideremos un polinomio en medias condicionales de funciones de grupos disjuntos de posiciones adicionales. Podemos calcular de este modo su esperanza multiplicada por el indicador de un suceso de las raíces, siempre que cada monomio ocupe a lo sumo $n-r$ posiciones adicionales.
+\end{lemma}
+\begin{proof}
+La ley de la muestra es invariante al permutar las posiciones. Promediar $F$ sobre las permutaciones antes de tomar la esperanza prueba la primera afirmación. Para la segunda, fijamos la tupla concreta de raíces. Cada factor de un producto, aun repetido, se evalúa en posiciones nuevas y se ignoran las sobrantes. La independencia da el producto deseado. Sumamos en las raíces multiplicando por el indicador del suceso. El argumento admite coincidencias de vértices y sucesos de probabilidad cero.
+\end{proof}
+
+Los catálogos se pueden generar desde el grafo vacío. A cada representante sobre $n-1$ posiciones se le añade un vértice cuya vecindad recorra los conjuntos independientes, incluido el vacío. Conservamos una copia de cada clase resultante. Para elegir representantes basta minimizar la cadena de bits del triángulo superior respecto de todas las permutaciones, o bien ordenar primero por invariantes de isomorfismo y probar todos los desempates. El borrado de un vértice prueba la exhaustividad por inducción. Si se exige que el último vértice tenga grado máximo, en este argumento se borra uno de grado máximo. Los recuentos para $n=0,\ldots,10$ son
+\[
+          1,\ 1,\ 2,\ 3,\ 7,\ 14,\ 38,\ 107,\ 410,\ 1897,\ 12172 .
+\]
+Al cotejar dos enumeraciones se transportan también los índices de las entradas por el isomorfismo. En particular, el número de un anfitrión, contado a partir de cero, sólo tiene sentido dentro de su catálogo.
+
+\subsection{Cuadrados condicionales}
+Sea $n=r+2k$. Condicionamos por las raíces ordenadas y una identificación fija de su tipo. Sean $B,C$ dos grupos disjuntos de $k$ posiciones nuevas. Una bandera registra las aristas internas de un grupo y sus incidencias con las raíces. Se ignoran las aristas entre grupos. Para cualquier función real $f$ de una bandera,
+\[
+   \E[f(B)f(C)\mid\text{raíces}]=\E[f(B)\mid\text{raíces}]^2 .
+\]
+Se puede imponer el tipo de raíz mediante su indicador. Cuando haya varias identificaciones se promedian los productos usando la misma identificación en ambos factores. Un bloque de filas enteras $v_s$ representa $\sum_s v_s(B)v_s(C)$ por una escala positiva. En orden ocho la contracción completa divide la suma sobre permutaciones por $8!\,10^{20}$. Los tamaños $r=0,2,4,6$ aportan $1,2,7,38$ tipos respectivamente, en total 48 bloques por nodo. Al agrupar términos hay que contar los dos órdenes de banderas distintas y una sola vez el producto diagonal para una partición ordenada fija. Cada etiquetado distinto de un anfitrión tiene $|\Aut H|$ preimágenes en \eqref{eq:perm}.
+
+\subsection{Restricción al intervalo de densidad}
+Para $T\in\mathcal H_6$ denotamos por $M_T(H)$ el número de parejas de posiciones de $H\in\mathcal H_8$ cuyo borrado deja $T$ y por $D_T(H)$ el de las que además son aristas. Se tiene
+\begin{equation}\label{eq:delete}
+       \pair{M_T}{\law_8}=28\law_6(T),\qquad
+       \pair{D_T}{\law_8}=28\rho\,\law_6(T).
+\end{equation}
+En efecto, las dos posiciones borradas son independientes de las otras seis. Resultan 76 esperanzas no negativas por nodo, dadas por $D_T-lM_T$ y $hM_T-D_T$. Se añade $(\rho-l)(h-\rho)$, donde se representa $\rho$ por $e_i/28$ y $\rho^2$ por
+\[
+ \frac{e_i(e_i-1)-\sum_v d_i(v)(d_i(v)-1)}{420}
+\]
+con $d_i$ los grados ordinarios del anfitrión $i$. El numerador cuenta pares ordenados de aristas disjuntas y $420=28\cdot15$. Estas sustituciones son válidas en esperanza.
+
+Por último, para $j<m$ tenemos la identidad
+\begin{equation}\label{eq:link}
+ (m-j)\pair{D_T-lM_T}{X_j}+(j+1)\pair{D_T-hM_T}{X_{j+1}}=0.
+\end{equation}
+Basta usar $(m-j)tB_j=(j+1)(1-t)B_{j+1}$. La identidad incluye ambos extremos sin dividir por los pesos. Así se obtienen $38m$ filas con multiplicador de signo libre.
+
+\subsection{Un ejemplo con tres aristas}
+Numeremos las raíces de 0 a 5 y fijemos como únicas aristas $05,14,23$. La firma de un vértice es el conjunto de raíces adyacentes a él. Restrinjamos $w$ a las tres firmas exactas $\{0,1\},\{2,4\},\{3,5\}$, obteniendo $U$. Multiplicamos $1-2A_{67}$ por el indicador de que las dos posiciones restantes pertenezcan a esta unión. Aquí $A_{67}$ se refiere a posiciones. La esperanza condicional es $|U|^2-2p(U)\ge0$. Para cada anfitrión se recorren los subconjuntos de seis posiciones que inducen un emparejamiento, las $3!\,2^3$ asignaciones a las raíces y los dos órdenes de la pareja restante. Los recuentos con signo son $12,24,-12$ en los anfitriones $40,106,262$ del orden suministrado y cero en los demás. En consecuencia,
+\begin{equation}\label{eq:trio}
+               \law_8(40)+2\law_8(106)-\law_8(262)\ge0 .
+\end{equation}
+Esta fila se puede aplicar en cualquier nodo por separado. Otras requerirán sumar las contribuciones de varios nodos.
+
+\section{El coste a ambos lados de la mitad}\label{sec:curves}
+
+Las estimaciones que siguen permiten aprovechar una elección cuya masa difiera de la de una mitad. Necesitaremos elegir una cantidad dada con marginales prescritas en cada vértice.
+
+\begin{lemma}[{\cite[Theorem 1.1]{selection}}]\label{lem:quota}
+Si $U$ tiene masa $M>0$ y $0\le h\le M$, existe una elección aleatoria $0\le F\le U$ de soporte finito, de masa $h$ en cada realización, tal que
+\begin{equation}\label{eq:quota}
+            \E F=(h/M)U,\qquad \E p(F)\le\cst h^3/M .
+\end{equation}
+\end{lemma}
+
+En el apéndice~\ref{sec:selection} incluimos la demostración. La constante de \eqref{eq:quota} corresponde al doble del coste según \eqref{eq:not}.
+
+Sean $D,I$ dos subpesos complementarios, el primero pesado y el segundo ligero. Así $D+I=w$, $|D|=(1+u)/2$, $|I|=(1-u)/2$, $0\le u\le1$. Sus soportes pueden solaparse. Pongamos
+\[
+          g_D=p(D)-2b-4bu,\qquad g_I=p(I)-2b+(\rho-4b)u.
+\]
+\begin{proposition}\label{prop:profiles}
+Bajo \eqref{eq:ce}, para $g=\min\{u^2,1/25\}$ se tiene
+\begin{align}
+  p(D)&\ge 2b(1+u)^2/(1-g),\label{eq:base}\\
+  g_D&\ge u^2\max\{21/250,4b/(1+u/7)\},\label{eq:heavy}\\
+  g_I&\ge u^2\max\{59/1000,4b/(1+11u/10)\},\label{eq:light}\\
+  g_I-(117/2000)u^2&\ge u\big(g_D-(21/250)u^2\big)/(1+u).\label{eq:left}
+\end{align}
+Si $\rho\ge59/200$, también vale $g_I\ge(37/500)u^2$.
+\end{proposition}
+
+\subsection{Borrado de una vecindad independiente}
+El caso $u=0$ se deduce de \eqref{eq:ce}. Para $u>0$ sean $M=(1+u)/2$, $\mu=D/M$, $s=1/(1+u)$, $q=1-s$, $m_0=E(\mu)$ y $r=2m_0$. Al reducir $D$ a una mitad y aplicar la desigualdad ponderada de Mantel obtenemos $8b\le r\le1/2$. Sea $B$ el mínimo de $E$ a masa $s$ en $\mu$ y pongamos $\xi=1-B/(m_0s^2)$. Sabemos que $M^2B\ge b$.
+
+Elegimos un vértice según $\mu$. En unidades de $\mu$, sean $a$ su grado y $J$ la suma ponderada de los grados de sus vecinos. Intercambiando dos sumas obtenemos $\E a=r$ y $\E J=\E a^2$. Si $a\le q$, borramos la vecindad y ajustamos el resto a masa $s$. Si $a\ge q$, omitimos una fracción $q/a$ de la vecindad. Su independencia da
+\[
+ B\le\begin{cases}
+  (m_0-J)s^2/(1-a)^2 & a\le q,\\
+  m_0-qJ/a & a\ge q.
+ \end{cases}
+\]
+Si $\xi<g$, la segunda rama da $J-ra\le m_0a(\xi s^2-q^2)/q<0$. En la primera,
+\[
+           J-ra\le m_0\big(\xi(1-a)^2-a^2\big)<(a-r)^2 .
+\]
+Para el signo estricto, con $z=a/(1-a)$ minimizamos la cuadrática
+\[
+ \frac{a^2+(a-r)^2/m_0}{(1-a)^2}
+ = z^2+\frac{((1-r)z-r)^2}{m_0}
+ \ge \frac{r^2}{(1-r)^2+r/2}
+ \ge\frac{1058}{23683}>\frac1{25}.
+\]
+Ambas ramas contradicen, al promediar, $\E(J-ra)=\E(a-r)^2$. Así $\xi\ge g$ y $b\le M^2m_0s^2(1-g)$, que es \eqref{eq:base}. En particular $g_D\ge4bu^2/(1-u)$ si $u\le1/5$.
+
+\subsection{Primer contacto y siete mejoras}
+Escribamos $T_c(u)=2b+4bu+cu^2$. Para $c=2/25$ probaremos primero $p(D)>T_c(u)$ si $u>0$. En caso contrario tomemos un fallo de masa mínima. Existe por compacidad en $0\le D\le w$, $|D|\ge3/5$, pues la estimación anterior es estricta hasta $u=1/5$. En el primer fallo $p(D)=T_c(u)$, por continuidad al reducir los pesos proporcionalmente.
+
+Medimos ahora $a,J$ en unidades de $D$, manteniendo la ley $D/M$ al elegir el vértice. Entonces $\E a=p(D)/M=:y$ y $\E J=\E a^2$. Sean $A_0=4b+2cu$, $B_0=4b+cu$. Si $a\le u/2$, el borrado de la vecindad da $2J\le T_c(u)-T_c(u-2a)$, válido también para $a=0$. Si $a\ge u/2$, borramos sólo masa $u/2$ y obtenemos $uJ/a\le T_c(u)-2b$. Por tanto,
+\[
+   J\le A_0a-2ca^2\quad (a\le u/2),\qquad
+   J\le B_0a\quad (a\ge u/2).
+\]
+En el primer intervalo $a^2-J-A_0(a-y)$ es al menos
+\[
+ (1+2c)\left(a-\frac{A_0}{1+2c}\right)^2+
+ \frac{A_0\big[2(1+2c)T_c(u)-(1+u)A_0\big]}{(1+2c)(1+u)} .
+\]
+El corchete vale $4c^2(u-241/320)^2+799/4000000$. En el segundo intervalo la cota inferior es
+\[
+ \left(a-\frac{A_0+B_0}{2}\right)^2
+            + A_0(y-B_0)-\frac{(A_0-B_0)^2}{4}>0
+\]
+porque $y-B_0=((4b-c)u+cu^2)/(1+u)\ge cu^2/2$ y $A_0>c$. La esperanza tendría que ser cero. Queda probada la estimación de partida.
+
+\begin{lemma}\label{lem:improve}
+Supongamos que $f(v)$ acota por debajo a $p$ para masa $(1+v)/2$, $0\le v\le1$. Dados $u>0$ y $T=T_c(u)$, para concluir $p(D)\ge T$ basta que $0<\lambda<M/2$ y que
+\begin{align}
+ M\big((u-v)^2/2-\lambda(u-v)+f(v)-T\big)+2\lambda T&\ge0
+     && (0\le v\le u),\label{eq:full}\\
+ 4\lambda T-M(\lambda+4b+cu)^2&\ge0.\label{eq:part}
+\end{align}
+\end{lemma}
+\begin{proof}
+Supongamos $p=p(D)<T$. Para $a\le u/2$, al borrar la vecindad obtenemos $2J\le p-f(u-2a)$. Tomamos $v=u-2a$ en \eqref{eq:full}. Si sustituimos las dos apariciones de $T$ por $p$, el primer miembro aumenta estrictamente porque $2\lambda<M$. Así modificado, es una cota inferior de $2M(a^2-J-\lambda(a-p/M))$. Para $a\ge u/2$, el borrado parcial da
+\[
+      a^2-J-\lambda(a-p/M)\ge
+             a^2-a\big(\lambda+(p-2b)/u\big)+\lambda p/M>0.
+\]
+El coeficiente de $p$ es negativo y con $p=T$ el discriminante es no positivo por \eqref{eq:part}. De nuevo se contradice la nulidad de la esperanza.
+\end{proof}
+
+Partimos de $f(v)=T_j(v)$ por tramos, con $j=4b/(1-i/20)$ en $[i/20,(i+1)/20]$ para $i=0,1,2,3$ y $j=2/25$ a partir de $1/5$. Aplicamos el lema~\ref{lem:improve} en el orden del cuadro, con $\lambda=e+du$. Tras cada paso se sustituye por $c$ el coeficiente del intervalo indicado.
+\begin{center}
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+$1000u$ & $10^4c$ & $10^4e$ & $10^4d$\\
+\midrule
+$[200,250]$&1120&24&5640\\
+$[250,300]$&1010&988&1840\\
+$[300,350]$&930&1172&1140\\
+$[350,400]$&900&1215&980\\
+$[400,600]$&878&1005&1475\\
+$[600,700]$&855&$-114$&3340\\
+$[700,1000]$&840&1477&1067\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+En esta comprobación y en las siguientes procedemos del mismo modo para polinomios en un intervalo cerrado. Mediante un cambio afín pasamos a $x\in[0,1]$. Para $\sum_{j=0}^n a_j x^j$, los coeficientes de Bernstein en grado $n$ son
+\begin{equation}\label{eq:bern}
+                 c_i=\sum_{j=0}^i a_j\binom ij\big/\binom nj .
+\end{equation}
+La identidad se comprueba al desarrollar $x^j(x+1-x)^{n-j}$. Basta la no negatividad de los coeficientes, pues las funciones de la base son no negativas y suman uno. Para minimizar el primer miembro de \eqref{eq:full} en $v$ sobre cada tramo anterior se proyecta $(u-\lambda-4b)/(1+2j)$ sobre dicho tramo cerrado, admitiendo incluso $v>u$. Dividimos el intervalo de $u$ en los puntos donde cambia la fórmula de la proyección. Los polinomios resultantes y el de \eqref{eq:part} tienen grado a lo sumo tres. Si aparece algún coeficiente negativo, bisecamos el intervalo y repetimos la prueba. Esto ocurre sólo en el último paso, para el tramo anterior $[2/5,3/5]$. Hay que bisecar $[7/10,35497/44665]$ y luego su mitad derecha. Sustituyendo los datos del cuadro se obtienen coeficientes cúbicos no negativos en las 75 pruebas de borrado completo y las siete de borrado parcial. Las cotas de $\lambda$ son afines. En los once tramos finales se cumplen $j\ge21/250$ y $j(1+u/7)\ge4b$, lo que prueba \eqref{eq:heavy}.
+
+\subsection{La parte ligera}
+Añadimos a $I$ una cuota $u/2$ de $D$, primero por el lema~\ref{lem:quota} y después de forma determinista con la misma marginal $uD/(1+u)$. El término cruzado en $p$ tiene media $u(\rho-p(I)-p(D))/(1+u)$. Para $\gamma=4/27$ obtenemos
+\begin{equation}\label{eq:two}
+  p(I)\ge 2b(1+u)-u\rho+
+   \max\{u p(D)-\gamma u^3,\ u p(D)/(1+u)\}.
+\end{equation}
+Escribiendo $p(D)=T_j(u)+W$ con $W\ge0$ resulta
+\begin{equation}\label{eq:spare}
+ g_I\ge\max\left\{u^2(4b+(j-\gamma)u)+uW,\
+       u^2\frac{2b+ju}{1+u}+\frac{uW}{1+u}\right\}.
+\end{equation}
+Usamos la primera expresión hasta $1/2$ y la segunda en adelante. Eliminados los denominadores positivos, \eqref{eq:bern} en los once tramos con una división adicional en $1/2$ da \eqref{eq:light}. Si se fija $j=21/250$, el mismo cálculo con $117/2000$, junto con $uW\ge uW/(1+u)$, da \eqref{eq:left}.
+
+Cuando $\rho\ge59/200$, tomamos $j=2/25$. Si $u\le13/50$, se tiene $4b+(j-\gamma)u\ge37/500+19/67500$. En el resto, $2b+(4b-59/200)u+(37/500)u^2$ es negativo por convexidad y por sus valores extremos $-1111/625000,-83/1000$. Basta $p(I)\ge0$. Así termina la demostración de la proposición~\ref{prop:profiles}.
+
+\begin{corollary}\label{cor:alpha}
+Todo subpeso independiente tiene masa inferior a $1/2$. Cuando $\rho\le3197/10000$ su masa es menor que $2/5$ y también lo es cada grado ponderado.
+\end{corollary}
+\begin{proof}
+La primera afirmación se obtiene reduciendo a una mitad. En el segundo caso, de existir masa suficiente, se podría tomar un subpeso independiente $I$ de masa $2/5$. Para $u=1/5$, el término determinista de \eqref{eq:two} y la cota $p(D)\ge2b(1+u)^2$ dan $p(I)\ge 2b+(4b-\rho)/5\ge23/50000>0$. El razonamiento se aplica también a las vecindades.
+\end{proof}
+
+\section{Reglas con raíces y error de masa}\label{sec:rules}
+
+Fijamos cuatro o seis raíces ordenadas de un tipo dado. Denotamos por $z_i$ la masa de la firma $i$. Las posibles firmas son los subconjuntos independientes del grafo de raíces, ordenados por su máscara binaria con la primera raíz en el bit de menor peso. Dados $x_i\in[-1,1]$, elegimos en la firma $i$ la fracción $(1+x_i)/2$, que define el subpeso $P$. En esta sección ponemos
+\[
+      d=2|P|-1=x\T z,\quad p=p(P),\quad u=|d|,\quad d_-=\max\{0,-d\}.
+\]
+En particular $\sum z_i=1$. El indicador del tipo de raíces multiplicará siempre la expresión final. Buscamos un polinomio de los observables cuyo signo pueda controlarse a la densidad real sin tener que conocer el signo de $d$ al evaluarlo.
+
+\subsection{Retención e interpolación}
+Sea $Z\le P$ una parte independiente, por lo general la restricción a los vecinos de una raíz marcada. Sean $a=|Z|$, $m_0=1-2a>0$, $V=P-Z$ y $v=p(V)$. Si $d\ge0$, conservamos todo $Z$ y tomamos $r=m_0/(m_0+d)$. Como $Z+rV$ es una mitad,
+\begin{equation}\label{eq:keep}
+ 2b\le rp-r(1-r)v,\qquad
+ p-2b\ge\frac{2bd}{m_0}+\frac{dv}{m_0+d}.
+\end{equation}
+En particular $p-2b\ge Ld$ para $L=2b(2a_0-m_0a_0^2)$ y cualquier $a_0$ real, pues $(1-m_0a_0)^2\ge0$. En ausencia de marca tomamos $L=4b+c_H d$ con un coeficiente pesado admisible por la proposición~\ref{prop:profiles} o cualquier otro menor.
+
+Sea $c_L$ un coeficiente ligero admisible, de modo que $p-2b\ge(\rho-4b)d+c_L d^2$ cuando $d\le0$. Para una densidad de prueba $s$ ponemos
+\[
+   D_s=s-4b,\quad Y_s=D_s-L+c_Ld,\quad
+   R_s=p-2b-(D_s+L)d/2-c_L d^2/2 .
+\]
+Las dos cotas implican
+\begin{equation}\label{eq:hinge}
+                   R_s+\tfrac12 Y_s |d|\ge(s-\rho)d_- .
+\end{equation}
+El primer miembro se reduce a $p-2b-Ld$ en la parte pesada y a $p-2b-D_sd-c_Ld^2$ en la ligera. El signo de $Y_s$ es libre. Para $\lambda>0$ el polinomio escalar
+\[
+ F_s=R_s+\frac{Y_s^2/\lambda+\lambda d^2}{4}
+    =p-2b-D_sd-c_Ld^2+\frac{(Y_s+\lambda d)^2}{4\lambda}
+\]
+mayora el primer miembro. En la versión matricial se eligen un vector $q$, dos matrices simétricas $X,V_0$ y una antisimétrica $J$ tales que
+\begin{equation}\label{eq:psd}
+     \begin{pmatrix}X&-qq\T+J\\-qq\T-J&V_0\end{pmatrix}\succeq0.
+\end{equation}
+Evaluamos en $(Y_s z,|d|z)$. Con $W=(q\T z)^2$ resulta
+\begin{equation}\label{eq:matrix}
+          F_s=W R_s+\tfrac14 z\T(Y_s^2X+d^2V_0)z
+                      \ge(s-\rho)d_- W .
+\end{equation}
+En la versión escalar $W=1$. Se necesitan como máximo cuatro posiciones libres en el caso matricial y dos en el escalar. En efecto, $a$ y $d$ consumen una posición cada uno y $p$ se obtiene multiplicando el indicador de la arista entre dos posiciones por ambas fracciones elegidas.
+
+\begin{lemma}\label{lem:transport}
+Supongamos $F_s\ge(s-\rho)B$ en los puntos indicados con el mismo $B$ en todos ellos. En $[l,h]$ el par $(F_l,F_h)$ tiene valor no negativo en grado uno. En grado dos sean $a,c>0$ y $s=(cl+ah)/(a+c)$. La terna
+\begin{equation}\label{eq:polar}
+                  \big(2aF_l,(a+c)F_s,2cF_h\big)
+\end{equation}
+tiene valor no negativo. Si $F_s$ es cuadrático en $s$ con coeficiente principal $K$ y se mantienen fijos todos los auxiliares, se pueden sustituir las entradas del par por $F_s+(s-\xi)(\rho-s)K$ con el mismo $\xi$.
+\end{lemma}
+\begin{proof}
+En grado uno basta $(1-t)l+th=\rho$. En grado dos usamos
+\[
+ a(1-t)^2(l-\rho)+(a+c)t(1-t)(s-\rho)+ct^2(h-\rho)=0 .
+\]
+La corrección del último aserto hace afín el polinomio y conserva su valor en $\rho$. El producto $\rho K$ se observa mediante una arista independiente de las posiciones empleadas para $K$.
+\end{proof}
+
+Del par $(X,Y)$ se obtienen las ternas $(2X,Y,0)$ y $(0,X,2Y)$ multiplicando su valor por $2(1-t)$ y $2t$. Al acortar un intervalo se expresa la coordenada afín antigua en función de la nueva y se desarrolla de nuevo en la base de Bernstein. En B una regla procedente de $[\eta_0,\eta_2]$ usa la coordenada antigua $(7+3t)/10$. En D un par procedente de $[\eta_2,\eta_5]$ usa $1013t/1235$. Se conserva el polinomio completo, incluidos sus términos con signo. Si una fila es válida por separado se puede colocar en un único nodo y dejar ceros en los restantes.
+
+\subsection{Un criterio escalar para coeficientes con signo}
+Otras reglas emplean
+\[
+                   F_s=p-Kd+Ad^2+k|d|-c,\qquad k\ge0 .
+\]
+Para comprobar $F_s\ge(s-\rho)d_-$ ponemos $d=\epsilon u$, $\epsilon\in\{1,-1\}$, $M=2b-c$ y $D=4b+k-\epsilon K-s\ind_{\epsilon=-1}$. Basta añadir a $M+Du+Au^2$ una cota inferior de $g_D$ o $g_I$ según el signo. En estos subíndices seguimos distinguiendo la parte pesada y la ligera. Para $0\le u\le1/5$, por \eqref{eq:base} y \eqref{eq:spare} podemos usar
+\[
+                  4bu^2/(1-u)-\ind_{\epsilon=-1}\,3u^3/16 .
+\]
+En efecto $3/16\ge4/27$. Para $u\ge1/5$ se puede tomar, respectivamente,
+\begin{align*}
+ &2bu^2+b(1+u)^2/12,\\
+ &\max\{4bu^2+bu(1+u)^2/12+(2b-3/16)u^3,\
+                   2bu^2+bu(1+u)/12\}.
+\end{align*}
+Estas expresiones se obtienen de \eqref{eq:base} y de las dos formas de completar en \eqref{eq:two} con la constante cúbica más débil. En la rama ligera se puede usar el primer término hasta $33/100$ y el segundo después. También sirven \eqref{eq:heavy}--\eqref{eq:light}, el coeficiente $37/500$ en su dominio o $p\ge0$. Al eliminar los denominadores positivos bastan comparaciones polinómicas en una variable por \eqref{eq:bern}. Si se subdivide un intervalo se comprueban ambos hijos. Cuando $k>0$ multiplicamos por $W$ y sustituimos $k|d|W$ por $k z\T(X+d^2V_0)z/2$ aplicando \eqref{eq:psd} en $(z,|d|z)$. El segundo miembro pasa a ser $(s-\rho)d_-W$. Por ello el lema~\ref{lem:transport} permite mezclar los dos criterios si se mantienen el campo de fracciones, el multiplicador y el suceso de raíces.
+
+\subsection{Términos cúbicos}
+Para cuatro raíces ponemos $Q=q\T z$, $V=v\T z$. Con marca usamos $T=2b(2QV-m_0V^2)$ y sin ella $T=(4b+c_Hd)Q^2$. De \eqref{eq:keep} y $(Q-m_0V)^2\ge0$ se obtiene $Q^2(p-2b)\ge dT$ en la rama pesada. Sean
+\[
+   Y_s=(s-4b+c_Ld)Q^2,\quad A_s=Q^2(p-2b)-d(Y_s+T)/2,\quad C_s=Y_s-T .
+\]
+Como en \eqref{eq:hinge}, $A_s+|d|C_s/2\ge(s-\rho)d_-Q^2$ incluso si $Q=0$. Para $\sigma_s$ afín en $s$ y $d$, ponemos
+\[
+         \zeta_s=((z_i z_j)_{i\le j},(\sigma_s z_i)_i),\qquad
+         R_s=C_s-z\T N U\zeta_s .
+\]
+Para cualesquiera matrices racionales de tamaños compatibles, si $|d R_s|/2\le e_s$ se tiene
+\begin{equation}\label{eq:cubic}
+       A_s+\tfrac14\big(d^2\norm{N\T z}^2+\norm{U\zeta_s}^2\big)+e_s
+                           \ge(s-\rho)d_- Q^2
+\end{equation}
+al desarrollar $\norm{|d|N\T z-U\zeta_s}^2$. Para los extremos de origen $l,h$ se toma $\sigma_s=(2s-l-h)/(h-l)$. Con $\sum z_i=1$ se homogeneizan a grado tres los términos independientes de $\sigma_s$ y a grado dos su coeficiente. Se agrupan los monomios iguales. La semisuma de los dos máximos de los coeficientes en valor absoluto cubre el error en todo el intervalo, pues la suma de los monomios distintos de un grado no supera uno. En F se corrige la densidad por el lema~\ref{lem:transport} con $\xi=l$. En $s=l$ la corrección se anula y $\sigma_l=-1$. Este extremo aislado sirve también para $\rho\le l$, como se aprovecha en D y C.
+
+En un segundo uso en D cambian $\sigma_s$ y las curvaturas. En la factorización original se sustituye $s$ por $s+\{c_L-(1-\delta)c_H-13b/6+(1-\delta)7b/3\}d$, con $\delta=1$ si hay marca y cero en otro caso. Así se obtiene exactamente la expresión nueva de $C_s$. Ya no se puede suponer $|\sigma_s|\le1$. En cada nuevo extremo se desarrolla $R_s=\sum r_{ijk}(s)z_i z_j z_k$ en ternas ordenadas, dividiendo cada coeficiente agrupado por el número de órdenes distintos. Tomamos
+\[
+       e_s=\tfrac12\Big(\sum_i |x_i|z_i\Big)\sum_{ijk}|r_{ijk}(s)|z_i z_j z_k .
+\]
+Interpolamos los errores linealmente. Como $R_s$ es afín en $s$, se domina el residuo en valor absoluto en todo punto interior. Corregimos de nuevo la norma al cuadrado con su coeficiente cuadrático real. Bastan cuatro posiciones libres, incluida una arista aparte para la corrección. Se usan $(c_H,c_L)=(7b/3,13b/6)$ en origen y $(2/25,37/500)$ en los términos trasladados.
+
+\section{Eliminación de una elección de signo}\label{sec:major}
+
+Con cuatro raíces quedan cuatro posiciones libres. Podemos así utilizar desigualdades de grado cuatro en las masas, asignando grado dos a un coste o una incidencia. La dificultad es que el signo de una media condicional como $d$ no se conoce observando una sola muestra. Veremos dos formas de eliminarlo antes de tomar esperanzas.
+
+\begin{lemma}\label{lem:hide}
+Sea $f$ un vector de observables. Supongamos que $f\T A_+ f\ge0$ en una rama y $f\T A_- f\ge0$ en la otra, y que ambas cubren el conjunto admisible. Si $Q-A_\pm$ son semidefinidas positivas, entonces $f\T Qf\ge0$. Más generalmente, si $f\T Ef=0$ en el conjunto admisible, $\Delta=A_+-A_-+E$ y $T\pm\Delta\succeq0$, entonces $f\T(A_++A_-+T)f\ge0$.
+\end{lemma}
+\begin{proof}
+En el primer caso restamos la forma de la rama que se cumple. En el segundo restamos dos veces esa forma. Salvo un múltiplo de la forma nula queda la de $T-\Delta$ o la de $T+\Delta$.
+\end{proof}
+
+\subsection{Formas cuadráticas en observables de parejas}
+Para 114 reglas de A tomamos $a,m_0,v$ como en \eqref{eq:keep}, $z=(1,d,q,a)$, donde $q$ es la media de un segundo campo, y
+\[
+  f=((z_i z_j)_{i\le j},p,p(w-P),\rho,v).
+\]
+En la rama $d\ge0$, para formas lineales arbitrarias $X,Y$ en $z$ y un escalar $c$, tenemos la forma no negativa
+\begin{align*}
+ &\big(p-2b-2bd/m_0-dv/(m_0+d)\big)X^2\\
+ &\hspace{9mm}+2bdm_0(Y+X/m_0)^2+dv(m_0+d)(c+X/(m_0+d))^2.
+\end{align*}
+Los denominadores se cancelan al desarrollar. Se añaden cuadrados en $z$ multiplicados por $d$ o por $p-2b-4bd-7bd^2/3$. Para $d\le0$ sean $h=\eta_2$, $B=(h-\rho)(-d)$ y $g=p-2b+(4b-h)d-13bd^2/6$. Por \eqref{eq:light} se cumple $g\ge B\ge0$. Podemos usar la suma de $(g-B)zz\T$, ampliada con ceros, y $B(z,1)(z,1)\T$, así como $-dzz\T$.
+
+Los multiplicadores semidefinidos positivos de estos bloques se comprueban por eliminación entera con pivotes positivos. La traza contra un multiplicador así es una suma de evaluaciones de la forma. Reunimos los resultados en dos matrices sobre $f$. Los 55 productos no ordenados de sus diez primeras coordenadas representan 35 monomios, lo que da 20 relaciones. En el segundo criterio del lema~\ref{lem:hide} se usan sus combinaciones lineales para $E$. No se exige positividad de la matriz resultante sobre vectores formales arbitrarios.
+
+\subsection{Dos orientaciones de una selección marcada}
+En otra familia de reglas hay tres configuraciones de cuatro raíces. Al camino de aristas $03,12,23$ le corresponden las firmas $0,1,2,3,4,5,8,10$. La estrella de aristas $03,13,23$ admite las firmas de $0$ a $8$, y el camino de aristas $13,23$ con una raíz aislada, las de $0$ a $9$. Tomamos como $P$ la elección indicada o su complemento, con $d=2|P|-1$ y $A_0=p(P)-2b$. Fijadas la rama y la orientación se conoce el signo de $d$. Para justificar las reservas observamos que un peso independiente de masa $(1-y)/2$ obligaría por \eqref{eq:two} a
+\[
+                      2b-(h-4b)y+2b y^2\le0\qquad(\rho\le h).
+\]
+Para $h=\eta_2$ y $\eta_5$ el polinomio decrece en $[0,1]$ y es positivo en $1-2\alpha$, con $\alpha=191/500$ y $79/200$, respectivamente. Sus valores son $10219/15625000$ y $529/2500000$. La masa independiente es, por tanto, menor que $\alpha$. Las familias de firmas que se cortan dos a dos, exigiendo también que cada una se corte consigo misma, inducen conjuntos independientes.
+
+En la rama pesada retiramos masa $d/2$ de $V\le P$. En la ligera añadimos $-d/2$ de $V\le w-P$. En ambos casos basta $r=2|V|\ge |d|$, condición que se cumple si la capacidad apartada de la parte pesada no excede de $1/2$. Se puede apartar un independiente o tomar fracciones $1,1/(2\alpha)-1$ de dos independientes disjuntos. Más generalmente, el certificado acota la fracción no utilizada de la firma $i$ por $a_*+\sum_{j\in i}a_j$ con coeficientes no negativos y $a_*+\alpha\sum_j a_j\le1/2$. Basta integrar y aplicar a las vecindades la cota anterior.
+
+Aplicar el lema~\ref{lem:quota} y multiplicar por $r$ da
+\begin{equation}\label{eq:stock}
+                  r A_0-2d\,e(P,V)+\gamma |d|^3\ge0 .
+\end{equation}
+Aquí y en lo que sigue $\gamma=4/27$ salvo indicación contraria. Si la reserva es independiente se puede omitir el término cúbico. El relleno proporcional da $p(rP-dV)-2br^2\ge0$. Cuando $r=0$ ambas fórmulas se siguen de $d=0$. Usamos además la cota por escala $A_0\ge4bd+2bd^2$ si $d\ge0$, la ligera $A_0\ge(\rho-4b)d+2bd^2$ si $d\le0$ y \eqref{eq:keep}, con o sin el último término, tras eliminar denominadores. Los factores que las multiplican son no negativos, por ejemplo una masa de firma, el desequilibrio con el signo adecuado o la diferencia entre $\alpha$ y la masa de una vecindad.
+
+También podemos usar en una misma regla dos reservas $U\le P$, $V\le w-P$. Sean
+\[
+ r=2|U|,\quad v=2|V|,\quad H=2e(P,U)-\gamma d^2,\quad L=2e(P,V)+\gamma d^2.
+\]
+Pongamos $R=r-\sigma d$, $S=v+\tau d$ para $\sigma,\tau\ge0$. En la rama pesada
+\[
+           RS A_0-d S(H-\sigma A_0)= S(r A_0-dH)\ge0
+\]
+pues $S\ge0$. En la ligera
+\[
+           RS A_0-d R(L+\tau A_0)= R(v A_0-dL)\ge0
+\]
+porque $R\ge0$. No se precisa el signo de $RS$. Se anulan los términos proporcionales a $(dS)(\lambda R)-(dR)(\lambda S)$, con $\lambda$ una forma lineal cualquiera. Al construir las matrices conservamos las dos factorizaciones.
+
+El vector que se utiliza es la ley $\xi$ de una pareja no ordenada de firmas y su indicador de arista, que sólo puede valer uno para firmas disjuntas. En el orden anterior, estos vectores tienen $57$, $67$ y $81$ entradas. Para dos listas $u,v$ evaluamos el producto de las masas correspondientes en la pareja $i,j$ mediante $(u_i v_j+u_jv_i)/2$. Una incidencia lleva además el indicador de arista. Polarizamos el producto de dos vectores mediante la media de los dos productos exteriores. Al sumar los términos ponderados en cada rama se obtienen las matrices $A_\pm$. Dados los factores $J,H$ formamos
+\[
+   R=JJ\T-HH\T-A_++A_-,\quad
+   \delta=\max_i\sum_j|R_{ij}|,\quad Q=A_-+JJ\T+\delta I.
+\]
+Las diferencias $Q-A_-$ y $Q-A_+$ son semidefinidas positivas. Para la segunda usamos $HH\T+\delta I+R$ y $2|x_i x_j|\le x_i^2+x_j^2$. El lema~\ref{lem:hide} da la no negatividad antes de promediar en las cuatro posiciones libres. Así se justifican 16 políticas en tres nodos de A y seis en dos nodos de D y E. Una de estas últimas se usa también en C.
+
+\section{Una cuota variable entre dos subpesos}\label{sec:chambers}
+
+Estas reglas eligen dos pesos $P,U$ mediante fracciones de las firmas de cuatro raíces. Se comprueba punto a punto $0\le P\le P+U\le w$. Dividimos $P$ en $Z$ y $P-Z$ por pertenencia a una vecindad marcada. En estas reglas las dos partes son independientes, como se comprueba por la intersección de las firmas de cada parte. Pongamos
+\[
+ h_0=1/2-|P|,\quad m_0=|U|,\quad a=|Z|,\quad
+ p=p(P),\quad j=e(P,U),\quad k=p(U).
+\]
+Distinguimos tres casos cerrados. Si $h_0\le0$, tanto $P$ como $P+U$ son pesados. Si $h_0\ge m_0$, los dos son ligeros. En el caso intermedio $P$ es ligero y $P+U$ pesado. En este último caso elegimos $\theta\in[0,1]$ con $\theta m_0=h_0$. La mitad $P+\theta U$ da
+\begin{equation}\label{eq:crossing}
+                 p+2\theta j+\theta^2 k-2b\ge0 .
+\end{equation}
+En C se añaden las dos desigualdades
+\begin{align}
+ p+2\theta j-2b+\cst\theta h_0^2&\ge0,\label{eq:crossin}\\
+ p+2\theta j-2b+(2\theta-1)k+\cst(1-\theta)(m_0-h_0)^2&\ge0.\label{eq:crossout}
+\end{align}
+Para \eqref{eq:crossin} elegimos una cuota $h_0$ en $U$ mediante el lema~\ref{lem:quota}. Para \eqref{eq:crossout} tomamos en $U$ el complemento de una elección de masa $m_0-h_0$. Su coste medio en unidades de $p$ es $(2\theta-1)k$ más el coste medio de lo omitido. Ambas selecciones tienen media $\theta U$. Si $m_0=0$ en el caso intermedio, también $h_0=0$, $j=k=0$ y las tres desigualdades valen para todo $\theta$. Cuando $m_0=0\ne h_0$ se aplica uno de los casos exteriores.
+
+\subsection{Los factores}
+Describimos cómo se generan las desigualdades polinómicas. El vector de masas es $z=(1,h_0,m_0,a)$, al que se puede añadir una coordenada $q$ de valor absoluto a lo sumo uno dada por un campo sobre las firmas. Para el intervalo de origen $[l,h]$ sean $\tau=(\rho-l)/(h-l)$ y
+\[
+                f=((z_i z_j)_{i\le j},(\tau z_i)_i,p,j,k).
+\]
+En cada caso se emplean cuadrados de formas lineales en $f$. En el intermedio se pueden añadir las entradas de $\theta f$ que no contienen $m_0$, y utilizar también cuadrados en $f$ multiplicados por $\theta(1-\theta)$. Son multiplicadores admisibles de los cuadrados en $z$ las cantidades
+\[
+       p,\ j,\ k,\quad |P|^2/2-p,\quad m_0^2/2-k,\quad
+                |P|m_0-j,\quad\tau(1-\tau).
+\]
+Los signos se deducen de las capacidades y de Mantel ponderado. Se usan además $-h_0$, o bien $h_0,m_0-h_0$, o bien $h_0-m_0$, cada cual en su caso, multiplicados por cualquiera de $1,m_0,a,1-2a,|P|,1-|P|-m_0$ y por un cuadrado en $z$.
+
+Para $V=P$ o $P+U$ ponemos $d=2|V|-1$ y $F=p(V)-2b$. En un extremo pesado se usan $F-4bd-2bd^2\ge0$ y, para $a_0=|Z|,|P-Z|$,
+\[
+            \begin{pmatrix}F&-2bd\\-2bd&2bd(1-2a_0)\end{pmatrix}\succeq0 .
+\]
+Es consecuencia de \eqref{eq:keep} y cubre $d=0$. En un extremo ligero se usa $F-(\rho-4b)d-2bd^2\ge0$ por \eqref{eq:two}. Multiplicamos las desigualdades escalares, incluida \eqref{eq:crossing} cuando procede, por cuadrados en $z$. Para la matriz tomamos el producto tensorial con $zz\T$. Se obtienen $20,26,16$ bloques en los tres casos de B. Cada fila de un factor suministrado contribuye una vez a la forma cuadrática, incluidas todas las filas de la prueba de cruce. En C se utilizan también \eqref{eq:crossin} y \eqref{eq:crossout} con los cuadrados correspondientes.
+
+\subsection{Un polinomio común}
+Desarrollamos cada suma sustituyendo cada $\theta m_0$ por $h_0$ y completando los grados inferiores con la masa constante uno. Los monomios resultantes consumen a lo sumo cuatro posiciones libres y tienen grado a lo sumo dos en $\theta$. Eliminamos a la vez $\theta$ y la distinción de casos.
+
+\begin{lemma}\label{lem:envelope}
+Para un monomio $W$ sin $\theta$, sean $a_*,a^*$ el menor y el mayor de sus tres coeficientes, contando como cero los ausentes. Si $W\ge0$ usamos $a^*W$. En general, si $|W|\le W^*$ usamos
+\[
+               (a_*+a^*)W/2+(a^*-a_*)W^*/2.
+\]
+Para $c\theta^i W$, $i>0$, usamos $\max(0,c)W$ cuando $W\ge0$ y $|c|W^*$ en otro caso. La suma de los términos sustituidos es no negativa.
+\end{lemma}
+\begin{proof}
+En el caso que corresponde al grafo, la primera fórmula domina al término respectivo por la desigualdad triangular respecto del punto medio. La segunda utiliza $0\le\theta^i\le1$ en el caso intermedio y mayora el cero en los demás. La suma domina entonces al polinomio no negativo del caso aplicable.
+\end{proof}
+
+Entre las variables visibles sólo $h_0,q$ pueden ser negativas. Para formar $W^*$ se sustituye un factor de cada una que tenga exponente impar por $1/2,1$, respectivamente. Cuando aparece $\tau^2$ los demás factores ocupan a lo sumo dos posiciones. Sea $J$ el indicador de arista de una pareja nueva. Para $\tau^2$ las entradas de los extremos son $0,(J-l)/(h-l)$. Su media con pesos $1-\tau,\tau$ recupera $\tau^2$ en esperanza. Del mismo modo $(2\tau-1)^2$ se representa mediante $1,1+4(J-h)/(h-l)$. Las primeras potencias usan sus valores extremos. Se puede ya restringir el intervalo como en el lema~\ref{lem:transport}.
+
+En B las raíces inducen un camino en 132 reglas y un ciclo en 22, para 20 elecciones de $(P,U)$ en total. Las tres colocaciones posibles de un par $(X,Y)$ son $(2X,Y,0)$, $(0,X,2Y)$ y su suma. Hay otras seis reglas en C, todas sobre el camino. Por cada anfitrión se tienen $8\cdot7\cdot6\cdot5=1680$ elecciones ordenadas de raíces y $24$ órdenes de las posiciones libres. Agrupar por conjuntos de raíces da dos identificaciones por camino y ocho por ciclo. Es una forma abreviada de evaluar \eqref{eq:perm}.
+
+\section{Ganancia en función de la densidad de una reserva}\label{sec:reserve}
+
+Si la parte disponible induce pocas aristas, una cota cúbica uniforme puede resultar peor que la simple elección proporcional. El siguiente lema estima directamente lo que se gana sobre esa elección.
+
+\begin{theorem}\label{th:gain}
+Sea $U\ge0$ de masa $M>0$ en un grafo sin triángulos. Escribamos $r=p(U)/M^2$, $0\le q\le1$ y $v=q(1-q)$. Existe una ley finita sobre $0\le F\le U$ con $|F|=qM$, $\E F=qU$ y
+\begin{equation}\label{eq:discount}
+         \E p(F)\le M^2\big(q^2 r-G(q,r)\big),\qquad
+                   G(q,r)=\frac{v^2r^2}{4v+r}.
+\end{equation}
+Si se anula el denominador, el cociente se toma igual a cero.
+\end{theorem}
+
+\begin{proof}
+Procedemos por inducción en el número de sitios de peso positivo, simultáneamente para todo $q$. Si $vr=0$, basta $F=qU$. Al pasar al complemento se conserva la ganancia por bilinealidad y por la marginal. En el paso inductivo basta entonces estudiar $0<q\le1/2$ con $r>0$.
+
+Maximizamos $|X|^2 G(q,p(X)/|X|^2)$ sobre $0\le X\le U$. La extensión por cero en el origen es continua por $p(X)\le |X|^2/2$ y el máximo es positivo. Construiremos directamente la selección en un maximizador $X$. Basta añadir luego $q(U-X)$, pues la ganancia absoluta en esperanza se conserva. Normalizamos $X$ a masa uno y escribimos $r$ para su propia densidad. En un sitio positivo de grado $a$, la derivada antes de normalizar en el sentido de aumentar su peso vale $2|X|(G+(a-r)G_r)$. Disminuirlo no puede mejorar el máximo. Como $G_r=v^2r(8v+r)/(4v+r)^2>0$,
+\begin{equation}\label{eq:site}
+                    a\ge r-G/G_r=4vr/(8v+r).
+\end{equation}
+
+Sean $a_i$ los grados en $X$ y $D_i=\sum_{j\sim i}X_j a_j$. Como $\sum_i X_i D_i=\sum_i X_i a_i^2\ge r^2=r\sum_i X_i a_i$, existe un sitio positivo con $D_i\ge ra_i$. Lo elegimos y escribimos $a=a_i$, $D=D_i$. Su vecindad $A$ es independiente, de donde $2D\le r$ y $0<a\le1/2$. Sea $B$ el complemento de $A$. Ponemos
+\[
+ d=1-a,\quad x=a/d,\quad t=(2D-ar)/d,\quad
+      xr\le t\le r,\qquad r'=(r-2D)/d^2=(r-t)/d.
+\]
+En $A$ tomamos una fracción aleatoria $f$ con $\E f=q$. Condicionalmente a $f$ aplicamos la inducción en $B$ con fracción $y=(q-af)/d=q-x(f-q)$. En ambos sorteos que siguen $0\le f,y\le1$. El soporte positivo de $B$ ha disminuido estrictamente. Las marginales son las deseadas porque $\E y=q$. Antes de descontar la ganancia en $B$ el coste medio es $\E(2fyD+y^2(r-2D))$. Al desarrollar alrededor de $q$ obtenemos una ganancia total de al menos
+\begin{equation}\label{eq:var}
+                 \operatorname{Var}(f)xt+d^2\E G(y,r').
+\end{equation}
+
+Si $a\le q$, tomamos $f=1$ con probabilidad $q$ y $f=0$ con la probabilidad restante. Es admisible pues $a\le q\le d$. Para $s=1-x^2$ se tiene $\E[y(1-y)]=sv$ y $r'\le sr$ por $t\ge xr$. La convexidad de $z^2 r'^2/(4z+r')$ en $z\ge0$ da
+\[
+               d^2\E G(y,r')\ge s v^2(r-t)^2/(4v+r).
+\]
+En efecto, tras aplicar Jensen acotamos $4sv+r'$ por $s(4v+r)$ y usamos $dr'=r-t$. Si $s=0$ o $r'=0$ la desigualdad es inmediata. Por \eqref{eq:site}, $x(4+r/v)\ge4r(4v+r)/(8v+r)\ge2r$. Luego \eqref{eq:var} es al menos $v^2\{2rt+s(r-t)^2\}/(4v+r)$, que basta por $t^2\ge x^2(r-t)^2$.
+
+Si $q<a$, elegimos $(f,y)=(q/a,0)$ con probabilidad $a$ y $(0,q/d)$ con probabilidad $d$. Así $\operatorname{Var}(f)x=q^2$. Sean $z=1-q$, $Z=1-q/d=z-qx$ y $R=r-t$. La expresión \eqref{eq:var} vale $q^2(t+Z^2R^2/(4qZ+R))$. Se trata de probar $J(Z,R)\le J(z,r)$, donde
+\[
+       J(z,r)=r-\frac{z^2r^2}{4qz+r}
+              =(1-z^2)r+\frac{4qz^3r}{4qz+r}.
+\]
+La última fracción no decrece en ninguna de sus dos variables. Para el otro sumando usamos $R\le(1-x)r$ y obtenemos $(1-Z^2)R\le q(1-x^2)(2-q(1+x))r\le(1-z^2)r$. Queda probado el teorema.
+\end{proof}
+
+\subsection{Una misma reserva para las dos orientaciones}
+En lo que resta de sección $\rho\le\eta_5$ y disponemos de la cota de grado $\alpha=2/5$. Sean de nuevo $D,I$ las partes pesada y ligera. Marcamos $Z\le D$ dentro de una vecindad y escribimos
+\[
+ \begin{gathered}
+  U=D-Z,\quad m=1-2|Z|>1/5,\quad B=2|U|=m+u,\\
+  V=p(U),\quad C=e(I,U),\quad A_D=p(D)-2b,\quad A_I=p(I)-2b .
+ \end{gathered}
+\]
+Conservamos $Z$ y aplicamos el teorema~\ref{th:gain} en $U$ con fracción $m/B$. El coste medio en unidades de $p$ es a lo sumo
+\[
+    \frac mB\left(p(D)-\frac{uV}{B}\right)
+                 -\frac{u^2m^2V^2}{B^4(um+V)}.
+\]
+Si en cambio añadimos a $I$ la fracción $u/B$ de $U$, la ganancia es la misma. Con ganancia y $\delta$ nulos cuando $uV=0$, resulta
+\begin{align}
+ A_D&\ge\frac{2bu}{m}+\frac{uV}{B}(1+\delta),\qquad
+       \delta=\frac{umV}{B^2(um+V)},\label{eq:delta}\\
+ A_I+2uC/B+u^2V/B^2&\ge u^2m^2V^2/(B^4(um+V)).\label{eq:deltaI}
+\end{align}
+En particular, si $T$ es $mB A_D-2buB-muV$ o $B^2 A_I+2uBC+u^2V$, completando un cuadrado obtenemos para $f,c$ reales
+\[
+                     Tf^2-2umVcf+B^2(um+V)c^2\ge0 .
+\]
+
+Otra forma admisible, para $(a_0,c_0)=(1,7)$ o $(15/8,1)$ y $f,h,c,\ell$ reales, es
+\begin{equation}\label{eq:retained}
+ \begin{split}
+ A_D f^2+2buh(mh-2f)+uVc(Bc-2f-2\ell)
+                        +(a_0 uB+c_0 V)\ell^2\ge0.
+ \end{split}
+\end{equation}
+Completamos el cuadrado en $h$ y aplicamos \eqref{eq:delta}. Al completar el cuadrado en $f$ queda el coeficiente $uVB\delta/(1+\delta)$ de $c^2$. Si $uV>0$, con $t=u/B$, $v=V/B^2$ tenemos
+\[
+ \frac{uVB\delta}{1+\delta}
+  =\frac{B^4(tv)^2}{t+(t+1/(1-t))v}
+  \ge \frac{u^2V^2}{a_0 uB+c_0 V}.
+\]
+En efecto, $1/(1-t)=1+u/m\le6$ implica $t+1/(1-t)\le7$ y $t+1/(1-t)\le1+7t$. Además $v\le1/8$ por Mantel. Así se obtienen las dos comparaciones de denominadores. El cuadrado restante en $c,\ell$ prueba \eqref{eq:retained}. Si $uV=0$, desaparece el término cruzado.
+
+El lema~\ref{lem:quota} aplicado en $U$ con masa $u/2$ da otras dos formas. Restamos la elección de $D$ o la añadimos a $I$. Como $2e(D,U)=p(D)+V$, se tiene $BT\ge uJ$ en las dos filas siguientes,
+\[
+\begin{array}{c|cc}
+     & T & J\\ \hline
+ D&A_D+\gamma u^2&p(D)+V+\gamma um\\
+ I&A_I+\alpha u+\gamma u^2&\alpha B-2C+\gamma um .
+\end{array}
+\]
+Por $2C\le2e(w,U)\le\alpha B$, ambas cantidades $J$ son no negativas. En consecuencia,
+\[
+ Tf^2+uJc(Bc-2f)=(T-uJ/B)f^2+(uJ/B)(Bc-f)^2\ge0 .
+\]
+El mismo argumento sirve con $\gamma=3/16$ en ambas columnas.
+
+\subsection{Los demás factores y su proyección}
+Para $W=g_D-(21/250)u^2$, la expresión $(g_I-(117/2000)u^2)f^2+uWc((1+u)c-2f)$ es no negativa por \eqref{eq:left} y el cuadrado $(f-(1+u)c)^2$. Cuando $g\ge4bu^2/(1+ku)$ en \eqref{eq:heavy} o \eqref{eq:light}, ponemos $c_1=4b/(1+k)$ y $c_2=4b-c_1$. Entonces
+\begin{align*}
+ &(g-c_1u^2)f^2+c_2(1-u)h((1+ku)h-2uf)\\
+ &\quad=\left(g-\frac{4bu^2}{1+ku}\right)f^2+
+       \frac{c_2(1-u)}{1+ku}\big(uf-(1+ku)h\big)^2\ge0 .
+\end{align*}
+También se admiten los denominadores mayores con $k=11/12$ en la rama pesada y $k=21/10$ o $9/5$ en la ligera, así como las constantes menores $57/1000$ en \eqref{eq:light} y $111/2000$ en \eqref{eq:left}.
+
+Detallamos los signos elementales para dos campos complementarios $P_j$ con marcas independientes $Z_j$, $j=0,1$. Sean $U_j=P_j-Z_j$, $a_j=|Z_j|$, $B_j=2|U_j|$, $p_j=p(P_j)$, $v_j=p(U_j)$, $C_j=e(P_{1-j},U_j)$ y $F=\rho-p_0-p_1$. Si $M=|P_j|$, pueden multiplicar cuadrados las cantidades
+\[
+\begin{gathered}
+ F,\quad M^2/2-p_j,\quad p_j,\quad \alpha M-p_j-F/2,\quad \alpha-a_j,\\
+ v_j,\quad p_j-v_j,\quad B_j^2/8-v_j,\quad a_jB_j-p_j+v_j,\quad C_j,\quad F-2C_j,\\
+ \alpha B_j-p_j-v_j-2C_j,\qquad
+             2\alpha a_j-p_j+v_j-F+2C_j .
+\end{gathered}
+\]
+En efecto, $p_j-v_j=2e(Z_j,U_j)$, $F-2C_j=2e(Z_j,P_{1-j})$ y las dos últimas expresiones corresponden al doble de las cotas de grado integradas sobre $U_j,Z_j$. Las demás se siguen de la positividad, las capacidades y Mantel.
+
+Como vector de una posición tomamos la ley de las firmas o el vector formado por $1,|P_0|$, una media de campo en $[0,1]$ y $a_0,a_1$. El de dos posiciones contiene los productos no ordenados, los productos con $\tau$ o $2\tau-1$ y los costes anteriores. Se toman cuadrados ordinarios en este vector y las formas precedentes con argumentos lineales en el primer vector. El factor de signo puede multiplicar cuadrados junto con combinaciones no negativas de masas de firmas, una coordenada en $[0,1]$ o su complemento. Desarrollamos en las dos orientaciones y aplicamos el lema~\ref{lem:envelope}, sustituyendo por uno las apariciones de $2\tau-1$ en el mayorante absoluto. Los cuadrados de las variables de densidad se proyectan como en la sección~\ref{sec:chambers}. Resultan 50 aplicaciones de 34 reglas en B y otras diez reglas en C. La orientación se fija antes de cada selección. No es preciso que una misma mitad aleatoria realice las distintas cotas.
+
+\section{Proyecciones desde nueve y diez posiciones}\label{sec:lifts}
+
+Hasta aquí no ha hecho falta considerar una distribución sobre anfitriones de mayor orden. Ahora usaremos su existencia. Debe proceder del mismo grafo ponderado, de modo que distintos borrados tengan marginales compatibles. La ley de orden superior nos servirá para deducir unas pocas desigualdades adicionales sobre $\law_8$.
+
+\subsection{Una ley común de nueve posiciones}
+Denotamos por $D$ el borrado uniforme de una de nueve posiciones y por $R$ el de una de ocho. El operador $F$ borra dos de nueve posiciones al azar y multiplica además por el indicador de la arista borrada. Son aplicaciones lineales en las leyes sin etiquetas y el asterisco denota la traspuesta. En $F$ se divide por las 36 parejas, incluidas las no aristas. Por independencia,
+\begin{equation}\label{eq:margins}
+             D\law_9=\law_8,\qquad R\law_8=\law_7,\qquad
+                          F\law_9=\rho\law_7.
+\end{equation}
+
+\begin{proposition}\label{prop:odd}
+Fijemos el grado $m$ y un intervalo como en \eqref{eq:weights}. Sean $a_j$ vectores reales sobre $\mathcal H_8$, $d_0,\ldots,d_{m-1}$ vectores reales sobre $\mathcal H_7$ y $d_{-1}=d_m=0$. Definimos
+\[
+          U_j=(m-j)d_j+jd_{j-1},\qquad
+          V_j=l(m-j)d_j+hjd_{j-1}.
+\]
+Supongamos que $C_j$ es una suma de cuadrados condicionales simetrizados en nueve posiciones y que, coordenada a coordenada,
+\begin{equation}\label{eq:oddres}
+                      D^*a_j+F^*U_j-C_j\ge0 .
+\end{equation}
+Entonces la tabla $P_j=a_j+R^*V_j$ cumple $[P]\ge0$.
+\end{proposition}
+\begin{proof}
+Integramos \eqref{eq:oddres} respecto de $\law_9$ y aplicamos \eqref{eq:margins}. Para cada $j$ por separado obtenemos
+\begin{equation}\label{eq:physical}
+                     \pair{a_j+\rho R^*U_j}{\law_8}\ge0 .
+\end{equation}
+Multiplicamos por $B_j$ y sumamos. En el coeficiente de $d_j$ usamos
+\[
+         (m-j)(\rho-l)B_j+(j+1)(\rho-h)B_{j+1}=0 .
+\]
+Esto permite sustituir $\rho U_j$ por $V_j$ en la suma. Después de la sustitución el argumento no da el signo de cada nodo por separado.
+\end{proof}
+
+En la fila conjunta de B tomamos $m=2$ y $[l,h]=[\eta_1,\eta_2]$. Las longitudes de $a_j$ y $d_j$ son 410 y 107. Con $1,3,5,7$ raíces se usan $34,610,1494,105$ cuadrados, en total 2243, sobre la misma ley de nueve posiciones. En los 1897 anfitriones los mínimos de \eqref{eq:oddres}, en unidades de $1/9!$, son
+\[
+                         321120,\qquad161280,\qquad212096 .
+\]
+Tomamos $\lceil10^{-9}(a_j+R^*V_j)\rceil$ entrada a entrada. El valor sólo puede aumentar. En $R^*$ se cuentan los ocho borrados, con sus repeticiones.
+
+Para comprobar los factores de simetría también se puede partir de dos banderas y añadir todas las configuraciones de aristas entre grupos que dejen el grafo sin triángulos. Para $r$ raíces de tipo $T$ y dos banderas con $u,v$ etiquetados distintos de las posiciones libres respecto de las raíces ordenadas, la multiplicidad al agrupar los reetiquetados de cada configuración es
+\[
+                   \frac{r!}{|\Aut T|}\,uv\,|\Aut H| .
+\]
+Hay $r!/|\Aut T|$ maneras de etiquetar las raíces. Los grupos libres se etiquetan independientemente y cada etiquetado de $H$ aparece $|\Aut H|$ veces. Al recorrer pares no ordenados de banderas distintas se añade el otro orden. El recuento inverso del suplemento comprueba 15176 residuos y 17220 coordenadas en catorce aplicaciones.
+
+Dos especializaciones explican las demás filas estructurales. Con cinco raíces y dos parejas libres, las funciones invariantes bajo automorfismos de las raíces sólo requieren $\binom95\cdot3=378$ elecciones por anfitrión. Para una fila $a$ se compara $42\sum_{v\in H}a(H-v)$ con la suma de los 378 productos condicionales. El factor es $378/9$. Si los residuos son no negativos, se obtienen desigualdades separadas, utilizables en nodos individuales al igual que \eqref{eq:trio}. Por otra parte, \eqref{eq:physical} da funciones afines de $\rho$ antes de introducir los extremos. Para grado dos sus pendientes son de la forma $(2u,u+v,2v)$, con segunda diferencia cero. Se pueden multiplicar las tres funciones por polinomios no negativos de grado a lo sumo dos cuyos coeficientes cuadráticos sean proporcionales a $(1,-2,1)$. Los términos cúbicos se cancelan. Para $z=1-t$ las cuatro elecciones simultáneas de B son
+\[
+  (z^2,2tz,t^2),\quad (t^2,2tz,z^2),\quad
+  (tz,2t^2,tz),\quad (tz,2(t-1/2)^2,tz).
+\]
+Las seis elecciones restantes ponen $z$ o $t$ sobre una sola función. En grado uno se evalúa cada función afín disponible en los extremos deseados. Así se puede reutilizar un residuo probado antes de sustituir la densidad, incluso donde se desconoce el signo de la tabla obtenida con una sustitución anterior.
+
+\subsection{Cinco proyecciones con campos variables}
+En C se obtienen otros cinco pares en $[l,h]=[\eta_2,\eta_5]$ antes de restringir a $[\eta_2,\eta_3]$. Aquí $t=(\rho-l)/(h-l)$. Siete raíces dejan dos posiciones. Cada regla lleva dos campos $x_0,x_1$ en $[-1,1]$ y dos pesos positivos $u,v$. Sean
+\[
+ U=(1-t)u+tv,\qquad X_i=(1-t)u x_{0i}+tv x_{1i}.
+\]
+Tomamos la fracción $(U+X_i)/(2U)$ en la firma $i$. Sean $a$ la masa elegida en una vecindad marcada, $d=2|P|-1$ y $D=Ud$. Para $0\le\eta,\tau\le1$ y $r$ real ponemos $\chi=21/250$, $\xi=59/1000$, $k=(1-\eta)\chi$ y
+\begin{align*}
+ F&=4b(1-\eta)U+2b\eta U(2r-r^2(1-2a)),\\
+ J&=(1-t)u(l-4b)+tv(h-4b)
+       +(h-l)(u-v)_+\big[(1-t)\tau^2+t(1-\tau)^2\big],\\
+ Q&=F-J+(k-\xi)D .
+\end{align*}
+La diferencia $J-U(\rho-4b)$ vale $(h-l)((v-u)_+t(1-t)+(u-v)_+(t-\tau)^2)$ y es no negativa. Para $z>0$ las expresiones
+\begin{align*}
+ &U^2(p(P)-2b)-FD-kD^2+(zD+Q)^2/(4z),\\
+ &U^2(p(P)-2b)-JD-\xi D^2+(zD-Q)^2/(4z)
+\end{align*}
+son iguales. La primera es no negativa si $D\ge0$ por \eqref{eq:heavy} y \eqref{eq:keep}, y la segunda si $D\le0$ por \eqref{eq:light}. Como $D,Ua,F,J,Q$ son afines en $t$, resulta una cuadrática sobre nueve posiciones. Hay 1491 aplicaciones de estas elecciones. Otras 102 utilizan cinco raíces, un camino y una posición adicional. Se aplica la sección~\ref{sec:chambers} con las dos desigualdades adicionales de cuota y $20,28,16$ bloques. Un par $(A,C)$ se puede multiplicar por $2(a(1-t)+ct)$, con $a,c\ge0$, para dar la terna $(2aA,cA+aC,2cC)$.
+
+Las sumas internas incluyen además cuadrados condicionales sobre cinco y siete raíces con factores afines, cuadrados multiplicados por $2t(1-t)$ y múltiplos con signo de las identidades \eqref{eq:margins}. En concreto, para el indicador $R$ de un suceso en siete posiciones y su producto $E$ con la arista restante, usamos $2((1-t)g_0+tg_1)((1-t)(lR-E)+t(hR-E))$, de esperanza cero. Cada contribución se redondea hacia arriba en unidades de $10^{-24}$ para dar la terna interior $M$. Para cada uno de los cinco pares exteriores $a_0,a_1$ y cada anfitrión $H$ de orden nueve, sean
+\[
+ \begin{gathered}
+    x=\sum_{v\in H}a_0(H-v),\quad y=\sum_{v\in H}a_1(H-v),\\
+    (A,B,C)=(2x-18M_0,\ x+y-18M_1,\ 2y-18M_2).
+ \end{gathered}
+\]
+Las 9485 comprobaciones dan $A,C\ge0$ y en cada caso $B\ge0$ o $B^2\le AC$. Así $A(1-t)^2+2Bt(1-t)+Ct^2\ge0$ en todo el intervalo. Su esperanza es 18 veces el exceso del par exterior sobre la suma interna. Finalmente sustituimos $t$ por $739/950$ veces la coordenada del intervalo corto, lo que equivale a pasar de $(a_0,a_1)$ a $(950a_0,211a_0+739a_1)$ salvo un factor positivo común.
+
+\subsection{Dos proyecciones desde diez posiciones}
+Una construcción proporciona dos filas de B y otra una fila de C. En un anfitrión $H$ de orden diez borramos una pareja uniforme. Sean $T$ el tipo de ocho posiciones restante y $\epsilon$ el indicador de la arista de la pareja borrada. Para vectores $v,u$ en $\mathcal H_8$ definimos
+\begin{equation}\label{eq:ten}
+             M_H=80640\sum_{\{i,j\}\subset V(H)}(v_T+\epsilon u_T).
+\end{equation}
+Como $10!=45\cdot80640$, se tiene $\pair{M}{\law_{10}}/10!=\pair{v+\rho u}{\law_8}$. Se cuentan los 547740 borrados.
+
+De \eqref{eq:ten} descontamos cuadrados condicionales con ocho, seis y cuatro raíces y decisiones sobre ocho raíces. Para estas últimas usamos \eqref{eq:hinge} con $L$ combinación convexa de la tangente marcada y $4b+(21/250)d$, $c_L=59/1000$ y $s$ fijo en la cota superior de origen $h$. Entonces $(s-\rho)d_-\ge0$ y el cuadrado escalar que sigue a \eqref{eq:hinge} da el signo necesario. En B hay 193 decisiones con $h=\eta_2$ y en C son 248 con $h=\eta_5$. Los múltiplos positivos se redondean hacia arriba antes de sumar. Cada decisión sólo necesita las dos posiciones exteriores a las raíces.
+
+Detallamos el recuento de C. Para un bit fijo sea $O$ una órbita de parejas no ordenadas de firmas bajo el grupo de automorfismos de $T$. Escribimos $c=1$ para firmas iguales y $c=2$ para las distintas. Si hay $m$ borrados con estos datos en $H$, se cumple
+\[
+                    2|\Aut T|\,m=|\Aut H|\,|O|\,c.
+\]
+A la izquierda se cuenta un borrado con un orden y una identificación del complemento. A la derecha se eligen las firmas orientadas y un isomorfismo del grafo reconstruido con $H$. Esto permite promediar en la órbita aun con una raíz distinguida. Con seis y cuatro raíces las funciones usadas son invariantes bajo automorfismos de las raíces y permutaciones internas de los grupos. Hay $210\cdot3$ y $210\cdot10$ elecciones de raíces y partición, con multiplicadores $5760,1728$ en escala $10!$. Si $Q$ es la suma de decisiones y $G_k$ las sumas de Gram en este convenio, para C se obtiene
+\[
+          \min_H\{M_H-G_{8,H}-Q_H-5760G_{6,H}-1728G_{4,H}\}=635904 .
+\]
+En B el mínimo correspondiente es $1825920$. Ambas leyes afines tienen, pues, esperanza estrictamente positiva. Evaluamos la función afín resultante en los extremos deseados y en B formamos las dos ternas. Restringir la función afín en C no permite cambiar el parámetro $h$ en las propias decisiones. Sustituirlo allí por $\eta_3$ sin modificar los demás datos produce 4183 residuos negativos. El ensayo permite comprobar qué operación realiza el lector.
+
+\section{Comprobación entera y fin de la demostración}\label{sec:sum}
+
+Explicamos cómo verificar la suma sin repetir la búsqueda numérica. El cuadro~\ref{tab:schema} especifica los intervalos de los seis programas. Para identificar las entradas, en el cuadro~\ref{tab:recipes} contamos cada uso de una regla, incluso las distintas colocaciones de un mismo polinomio. El orden de los sumandos es indiferente.
+\begin{table}[htbp]\centering
+\caption{Descomposición de las 10951 aplicaciones de reglas.}\label{tab:recipes}
+\small
+\begin{tabular}{@{}cl@{}}
+\toprule
+& Construcción\\
+\midrule
+A & $1672$ ternas, $2\cdot585$ pares, $3(114+16)$ formas por ramas, $5$ proyecciones\\
+B & $1672$ ternas, $2\cdot585$ pares, $154$ cuotas, $50$ reservas,\\
+  & $18$ colocaciones fijas, $13$ afines o constantes, $2$ de diez, $1$ conjunta\\
+C & $29$ básicas, $6$ cuotas, $10$ reservas, $1+5$ de nueve, $1$ de diez\\
+D & $1456$ trasladadas o reevaluadas, $164$ de extremo izquierdo, $160$ cúbicas\\
+E & $1002+185$ básicas, $12$ de camino, $242$ a dos ramas, $15$ estructurales\\
+F & $1056+210$ básicas y matriciales, $80$ cúbicas\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+En C las 29 filas básicas corresponden a cuatro pruebas escalares de retención, 17 matriciales, dos reglas con signo, una de camino, tres usos de extremo izquierdo y dos de \eqref{eq:trio}. Para la proyección impar aislada aplicamos la proposición~\ref{prop:odd} en $[\eta_2,314471/10^6]$ y restringimos el par afín a $[\eta_2,\eta_3]$. En D las 164 aplicaciones proceden de dos reglas escalares y 80 cúbicas en ambos nodos. En B, \eqref{eq:trio} y cinco proyecciones separadas de cinco raíces dan las 18 colocaciones fijas. Los intervalos y los signos se refieren todos al mismo $b$.
+
+El cálculo en \cite{certificates} constituye una parte finita de la demostración. La descripción permite también programar una verificación independiente. Para cada anfitrión y nodo se genera cada regla mediante \eqref{eq:perm}, imponiendo el suceso de raíces y las entradas del campo prescrito. Se forman los productos en posiciones disjuntas, respetando la agrupación especificada de los términos polarizados. En las proyecciones se comprueban primero los residuos en el catálogo de orden superior. Se eliminan denominadores positivos y se divide la regla completa por su máximo común divisor positivo para obtener un vector entero $v$. Un multiplicador entero $g$ de una regla o una desigualdad de soporte aporta $g v/(10^{14}\norm v_\infty)$, tomando el máximo sobre todos los nodos. Los divisores de Gram son $8!\,10^{20}$ y las unidades de los enlaces con signo son $10^{-18}$, con los factores de borrado e intervalo de \eqref{eq:delete} y \eqref{eq:link}. Se incluye el objetivo del lema~\ref{lem:separate}. El archivo proporciona tanto los datos generadores como una segunda representación de cada sumando mediante un vector primitivo y un racional con signo.
+
+Para $N=10^{30}$ inicializamos cada celda con $U_{ji}=0$ y por cada sumando $nv/d$, $d>0$, añadimos
+\begin{equation}\label{eq:ceil}
+                 \left\lceil Nn v_{ji}/d\right\rceil
+                  =-\left\lfloor -Nn v_{ji}/d\right\rfloor .
+\end{equation}
+En cada bloque de Gram se redondea una vez sumados sus cuadrados. Se aplica \eqref{eq:ceil} también a las entradas negativas. Hay $10951+672+1078+304+3=13008$ contribuciones, con 23660 cuadrados reunidos en 672 bloques. A los 14 nodos corresponden $14\cdot410=5740$ celdas.
+
+\begin{proposition}\label{prop:arith}
+Los máximos de las tablas enteras de \eqref{eq:ceil} son los del cuadro~\ref{tab:maxima}.
+\end{proposition}
+\begin{table}[htbp]\centering
+\caption{Máximos antes de dividir por $N$, incluido el objetivo.}\label{tab:maxima}
+\small
+\begin{tabular}{@{}crl@{}}
+\toprule
+ & $\max_{j,i} U_{ji}$ & $\min\{a L,a H\}$\\
+\midrule
+ A&$-261705068812992203249755495335$&$-\eta_1$\\
+ B&$-49369467845148332737073$&$0$\\
+ C&$-271726434755294356785217490$&$0$\\
+ D&$314213079257579011610081552396$&$\eta_3$\\
+ E&$315257738707983171784390358710$&$\eta_4$\\
+ F&$-8318074213990244907076596973$&$0$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}
+El cálculo finito se efectúa con los lectores y tablas de enteros de \cite{certificates}. En el directorio descomprimido del archivo de certificados se ejecuta \texttt{python -I -S -B verify.py} con CPython 3.12 y las aserciones activas. Se regeneran las contracciones y se comprueban los signos en 31 pasos y tres controles adicionales. El cotejo entero independiente del suplemento lee los vectores en la posición $410j+i$, contando desde cero. Comprueba los divisores, suma \eqref{eq:ceil} en cada celda y compara las seis tablas resultantes entrada a entrada con las regeneradas. Sus máximos dan el cuadro~\ref{tab:maxima}. Como control, en los tres nodos de B resultan
+\[
+  \begin{gathered}
+  -86445673365649509822173,\quad -49369467845148332737073,\\
+                       -58106500541799331586211 .
+  \end{gathered}
+\]
+El cálculo entero se comprueba asimismo en Lean según se explica a continuación.
+\end{proof}
+
+\begin{proof}[Demostración del teorema~\ref{th:main}]
+Bajo \eqref{eq:ce} tenemos $\eta_0\le\rho\le\eta_6$. Elegimos un intervalo cerrado de la tercera columna del cuadro~\ref{tab:schema} que contenga a $\rho$. Las identidades de muestreo y las desigualdades de las secciones~\ref{sec:hosts}--\ref{sec:lifts} dan valor no negativo a la suma sin su objetivo. Como \eqref{eq:ceil} sólo puede aumentarla, se tiene $a\rho\le[U/N]$. Sin embargo, cada entrada de la segunda columna del cuadro~\ref{tab:maxima} dividida por $N$ es estrictamente menor que la correspondiente de la última columna. El lema~\ref{lem:separate} da una contradicción. Se han incluido ambos extremos de cada intervalo y se ha refutado la hipótesis no estricta en el propio valor $b$.
+\end{proof}
+
+\section{Alcance formal y cuestiones abiertas}\label{sec:scope}
+La formalización usa Lean 4.21.0 y la versión correspondiente de Mathlib. En el espacio de nombres \path{L128.Bound23}, el enunciado \path{original} parte de un grafo simple finito sin triángulos y de pesos reales no negativos de suma uno. Proporciona una mitad admisible y la desigualdad estricta para la semisuma sobre pares ordenados. El teorema \path{minimum} prueba que se alcanza el mínimo y \path{beta_lt} da la cota para ese mínimo. El corolario \path{finite_strict} emplea el redondeo del corolario~\ref{cor:integer} y un recuento de aristas inducidas adaptado de \cite{newman}. La desigualdad no estricta \path{finite_weak} incluye el grafo vacío.
+
+Conviene distinguir las tablas de su interpretación. Para la cota superior, \path{Lanes.reconciled} comprueba los redondeos y sus sumas en las $5740$ coordenadas. Para la inferior, \path{Lanes.support_charge} trata conjuntamente el objetivo, los signos y los enlaces. El teorema \path{Lanes.gram_prices} identifica las $672$ aportaciones de Gram con cuadrados condicionales. Las otras $10\,951$ aplicaciones se justifican en \path{paid} a partir de la muestra inducida por el grafo. En ambos cálculos se usa la misma lista de $13\,008$ términos. Así, al restringir una regla sobre diez posiciones, un cambio indebido de la pendiente podría respetar los signos de una tabla propuesta e invalidar la cota inferior.
+
+El cuadro~\ref{tab:formal} agrupa las aplicaciones por demostración y el cuadro~\ref{tab:recipes}, por construcción. Ambos cuentan las repeticiones. De las $320$ aplicaciones cúbicas en D, por ejemplo, la mitad procede de la construcción de extremo izquierdo.
+\begin{table}[htbp]
+\centering\small
+\caption{Aplicaciones de los diez criterios disjuntos para reglas individuales.}
+\label{tab:formal}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Regla & A&B&C&D&E&F&Total\\
+\midrule
+Directa &1672&1672&0&1002&1002&1056&6404\\
+Operador por pares &1170&1170&0&185&185&210&2920\\
+Dos ramas &0&0&0&242&242&0&484\\
+Tres aristas &0&3&2&2&2&0&9\\
+Extremo izquierdo &0&0&3&4&0&0&7\\
+Cúbica &0&0&0&320&0&80&400\\
+Cuota variable &0&154&6&0&0&0&160\\
+Restricción &0&0&23&0&0&0&23\\
+Eliminación del signo &390&0&1&12&12&0&415\\
+Proyección &5&81&17&13&13&0&129\\
+\midrule
+Total &3237&3080&52&1780&1456&1346&10951\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Por último, \path{program_bound} reúne ambas estimaciones en un intervalo y \path{weighted} aplica el recubrimiento cerrado. Ninguno exige como hipótesis los signos, la validez de las filas, la identidad de un precio o la factibilidad de una relajación. Los dos resultados de partición usados en la exposición se demuestran en \path{L128.Balance.partitions} según los apéndices de \cite{selection}. En las implicaciones analíticas se usan los fundamentos estándar de Lean. Para los teoremas finales, la lista impresa es \path{propext}, \path{Classical.choice}, \path{Lean.ofReduceBool}, \path{Quot.sound}. La tercera entrada registra el uso del compilador en cálculos finitos, entre ellos las tablas de permutaciones y extensiones, los productos de matrices y la obtención de coeficientes a partir de reglas físicas. El grafo de dependencias adjunto identifica cada evaluación. Los verificadores racionales independientes permiten examinar por separado estos cálculos.
+
+La menor separación entera vale $49369467845148332737073$. Este margen de \eqref{eq:sep} no puede restarse de $b$, pues al cambiar $b$ cambian las pruebas físicas y los coeficientes de las tablas. En particular la demostración no da $229/10000$ y la constante $1/50$ sigue abierta. Cabe preguntarse qué condiciones de compatibilidad con una ley común admiten una expresión sin pérdida mediante observables de menor orden. Otra cuestión es si una restricción cuantitativa sobre los casos próximos al extremo del teorema~\ref{th:gain} puede mejorar el argumento de la reserva.
+
+\appendix
+\section{Selección proporcional}\label{sec:selection}
+
+Damos una demostración abreviada del lema~\ref{lem:quota} según \cite{selection}, usando $p=2E$ de forma sistemática. Precisamos los enunciados de partición, demostrados también en los apéndices de \cite{selection}. Los teoremas 1.1 y 1.6 de Balogh, Clemen y Lidick\'y \cite{BCL} dan, para $j=2,3$ y todo múltiplo $N$ de $j$ suficientemente grande, una partición de un grafo sin triángulos de orden $N$ en $j$ clases iguales con suma de aristas internas a lo sumo $N^2/(4j^2)$. Por tanto, en masa $L$ se puede elegir $L/j$ con marginal $1/j$ del peso inicial y coste medio en unidades de $p$ no superior a $L^2/(2j^3)$. Para pesos normalizados racionales tomamos $N$ grande y divisible por los denominadores. Sustituimos cada sitio de peso normalizado $a$ por $Na$ gemelos independientes y cada arista por todas las aristas entre las dos fibras. Proyectamos las clases contando los vértices en cada fibra y multiplicando por $L/N$. Los vectores proyectados suman el peso original. Elegimos uno uniformemente. Para pesos reales tomamos una subsucesión convergente de las $j$ columnas a lo largo de aproximaciones racionales. Todas las condiciones son cerradas. Éste es el único uso de los dos enunciados de partición.
+
+Si $h=0$ elegimos cero. Mientras quede masa al menos $2h$ y una vecindad contenga masa $h$, extraemos de ella una parte independiente de masa $h$. Se consideran todos los centros, incluso los de peso residual cero. Se sortea una de las partes extraídas o el resto, con probabilidades proporcionales a sus masas. En el último caso medimos en unidades de $h$ y llamamos $w$ al peso restante de masa $k\ge1$. Basta elegir masa uno con media $w/k$ y
+\begin{equation}\label{eq:unit}
+                         k\,\E p(F)\le C:=16/27.
+\end{equation}
+Sólo el resto contribuye al coste, con factor $(kh/M)h^2$. Las marginales se suman también en sitios fraccionados.
+
+\subsection*{Masa entre uno y dos}
+Normalizamos aquí a masa uno y ponemos $z=1/k$, $v=1-z$ y $m=E(w)$ en estas unidades. Sea $A$ una vecindad de masa máxima $a$, con complemento $B$ de masa $r$. Buscamos $\E p(F)/z^3\le C$ a masa $z$. Si $a\ge z$, con probabilidad $v$ tomamos $z$ en $A$. En otro caso incluimos todo $B$ y completamos en $A$, siempre proporcionalmente dentro de cada parte. La marginal es $zw$. Si $r>0$, los extremos de una arista de $B$ omiten en total al menos $a$ en $A$, luego por suma $aE(B)\le r(ar-e(A,B))$. Así,
+\[
+ \E p(F)=2z\big(E(B)+(z-r)e(A,B)/a\big)
+           \le 2zr(z-r)+zr(2r-z)_+/2 .
+\]
+Dividimos por $z^3$ y maximizamos las dos cuadráticas en $r/z$ para obtener $9/16$. Para $r=0$ el coste es nulo.
+
+Si $a\le z$ omitimos masa $v$ reduciendo una mitad aleatoria. El coste medio omitido en unidades de $p$ es a lo sumo $v^2/4$ y al pasar al complemento se suma $2(2z-1)m$. Para $a<v$ usamos $m\le v/2$. Si $v\le a\le z$ se puede también omitir $v$ en $A$ o en $B$ con probabilidades $a,r$ y coste medio $2v^2E(B)/r$ cuando $v>0$. Como $m+E(B)\le ra$ por la cota de grado, resulta $E(B)/r\le1-r-m/r\le1-2\sqrt m$. Elegimos la mejor regla. La cota no decrece hasta $m=49/256$ y después es convexa en $\sqrt m$. Por tanto basta acotar por $C$ las cantidades
+\[
+ \begin{gathered}
+ P_1=k(k-1)(2-k)+k(k-1)^2/4,\qquad
+ P_2=49k^2(2-k)/128+k(k-1)^2/4,\\
+                      k^2(2-k)/2=C-(3k-4)^2(3k+2)/54 .
+ \end{gathered}
+\]
+Si $v=0$ basta Mantel.
+
+\subsection*{Masa entre dos y tres}
+Volvemos a masa $k$. El procedimiento de extracción garantiza grados $d_i\le1$. Sea $s=\sum w_i d_i/k$. Hasta $k=7/3$ una mitad reducida da $k\,\E p(F)\le k/4$. Para $7/3\le k\le3$ añadimos a un tercio aleatorio una fracción $(3-k)/(2k)$ de su complemento. Desarrollando con ayuda de la marginal se obtiene
+\[
+ k\,\E p(F)\le T(k,s)=(1-(k-1)^2/4)s+k(k-1)^2/24 .
+\]
+Sea $s_0=k/3-1/24$. Comprobar $T(k,s_0)$ en $[7/3,11/4]$ y $T(k,1)$ en $[11/4,3]$ cubre todos los casos salvo $7/3\le k\le11/4$ y $s\ge s_0$.
+
+En ese caso maximizamos $D+a/3$ sobre las vecindades de masa $a$ y peso incidente $D$. Al promediar con ley $w/k$ resulta $a\ge D\ge D_0=s^2+(s-a)/3$, luego $a\ge a_0=(3s^2+s)/4$. Sea $r=(1-a)/(k-a)$. Formamos $F_1$ con la vecindad y la fracción $r$ del exterior. Con probabilidad $1/k$ tomamos $F_1$. En otro caso, en la masa restante $k-1$ omitimos $k-2$ reduciendo una mitad. La media es $w/k$. Como $p(w-F_1)=(1-r)^2(ks-2D)$, la cota de $k\,\E p(F)$ es
+\[
+    U(D)=2rD+\big(r^2+(3-k)(1-r)^2\big)(ks-2D)+(k-1)(k-2)^2/4 .
+\]
+El coeficiente de $D$ es negativo, pues $s\ge53/72$ implica $a_0>9/16\ge(k-2)^2$. Basta $U(D_0)$.
+
+\subsection*{Masa al menos tres}
+Tomamos $\mu=w/k$ y el núcleo $B(i,j)=kA_{ij}$ que actúa respecto de $\mu$. Todas las integrales y productos escalares se refieren a $\mu$. Así $B1=d$, $\int d=s$. Si $s\le C$ basta $F=\mu$. En otro caso ponemos
+\[
+  \delta=d-s,\qquad g_i=(k-d_i)/(k-s),\qquad \lambda=2/\max\{3,5-3s\}.
+\]
+Elegimos $i$ según $g\mu$ y tomamos $F_j=\mu_j[1+\lambda((B(i,j)-d_i)/g_i-\delta_j)]$. La expresión entre paréntesis tiene media cero tanto en $j$ como en $i$ con sus respectivas leyes, lo que da las dos restricciones. El corchete pertenece a $[0,k]$ porque
+\[
+ \frac{d_i}{g_i}+\delta_j\le\frac{k-s}{k-1}+1-s,\quad
+ \frac{k-d_i}{g_i}-\delta_j\le k,\quad
+ \lambda\le\min\left(\frac{k-1}{2k-1-ks},\frac{k-1}k\right).
+\]
+Sean $V=\int\delta^2$, $W=\int\delta^2/(k-d)$, $H=\ang{\delta}{B\delta}$ y $U=\ang{d\delta/(k-d)}{B\delta}$. Como la forma cuadrática de $B(i,\cdot)$ se anula por ausencia de triángulos, al desarrollar en torno a la media se obtiene $k\,\E p(F)=s+\lambda^2 T$ con
+\[
+ T=-s\int d^2/g-2\ang{d/g}{B\delta}-H
+   =-s^3-s\left(k^2 W/(k-s)+2V\right)-3H-2U .
+\]
+Aquí $d/g=d+d\delta/(k-d)$ y por división $\int d^2/g=s^2+k^2W/(k-s)$. Por Cauchy $(Bf)^2\le d B(f^2)$, luego $B$ es contractivo. Así $|U|\le V/(k-1)$ y $-H\le V$. Además $\ang{1-d}{B(1-d)}\ge0$ da $-H\le s(1-s)^2-2(1-s)V$. Usando $W\ge V/k$ llegamos a
+\[
+ T\le -s^3+(1-3s)V+3\min\{V,s(1-s)^2-2(1-s)V\}.
+\]
+Las pendientes $4-3s$ y $3s-5$ son de signo opuesto. El máximo está en $V_*=s(1-s)^2/(3-2s)$. La cota final es $P_3=s+\lambda^2(-s^3+(4-3s)V_*)$.
+
+\subsection*{Comprobaciones escalares}
+Aplicamos \eqref{eq:bern} a la diferencia entre $C$ y cada cota. En grado tres sobre los cuatro cuartos de $[1,2]$ los mínimos globales de los coeficientes para $P_1,P_2$ son $1/108$ y $5533/110592$. Para $T(k,s_0)$ y $T(k,1)$ en los dos intervalos indicados son $1/144,101/13824$. En $(k-a)^2(C-U(D_0))$ sustituimos $k=(28+5x)/12$, $s=s_0+(1-s_0)y$, $a=a_0+(1-a_0)z$ en el cubo unidad. Al desarrollar, los grados en las variables respectivas no exceden de $(7,5,2)$. Aplicando sucesivamente \eqref{eq:bern} se obtiene el mínimo $1072051/50331648$. En $(3-2s)\max(3,5-3s)^2(C-P_3)$ de grado cuatro dividimos en $C,2/3,5/6,1$. Los mínimos son $22/81,11/324,19/324$. Con esto quedan comprobados los 199 signos y concluida la demostración del lema~\ref{lem:quota}.
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,58 @@
+{
+  "entries": 17220,
+  "inputs": {
+    "CODEX_NATIVE_RESEARCH/density/S170R/residues.json": "966cde23dd488fddee728b3d43981d1869b94ed56563deadc5ee254331fd1841",
+    "CODEX_NATIVE_RESEARCH/density/S210N/gaps.json.gz": "2cea563218fe3a7c205113f7d75f5773aa405f7efbfce28514ce21ef9f522d7f",
+    "CODEX_NATIVE_RESEARCH/density/S210N/rows.json": "2ea2b26f0ce5e5a49eec630d0d99f69faa8c6de1367fc6a73b8b537e8a3f2a6c",
+    "CODEX_NATIVE_RESEARCH/density/S43/replay.json": "facab310cf91406d58777ae130c3b8f1c4e52f03b08e49dcf260fbcf8716ac31",
+    "CODEX_NATIVE_RESEARCH/density/S57/tables.json.gz": "c5e1ec9f57d262b7e144353532e002dc29324af9ec0786a581205267089ff6c2",
+    "INVERSA_128_20261211/law_lab1_west17a.json.gz": "3f9eb448954aa18d5b8df4a4fdfc013cd9e0218e5e3c2b45c4e22b8cbbf87f50",
+    "INVERSA_128_20261211/law_pin29_prova29.json.gz": "96265e4153012d970da04331f55d2b09ead36c4d5c2d9c7da3749e5524ba2c6a",
+    "INVERSA_128_20261211/law_union21_bundle22a.json.gz": "9f8d7b3c3b6a395012aacfc632af1beac2e777e0931b3246b2e43f112b895008"
+  },
+  "minima": {
+    "lab1_west17a": [
+      226560,
+      249408,
+      210240
+    ],
+    "pin29_prova29": [
+      321120,
+      161280,
+      212096
+    ],
+    "union21_bundle22a": [
+      208704,
+      0
+    ]
+  },
+  "raw_residuals": 15176,
+  "roots": {
+    "1": {
+      "extensions": 1860418,
+      "pairs": 630,
+      "types": 1,
+      "weighted_mass": 688383360
+    },
+    "3": {
+      "extensions": 3236880,
+      "pairs": 70246,
+      "types": 3,
+      "weighted_mass": 688383360
+    },
+    "5": {
+      "extensions": 1935928,
+      "pairs": 501181,
+      "types": 14,
+      "weighted_mass": 688383360
+    },
+    "7": {
+      "extensions": 28972,
+      "pairs": 20176,
+      "types": 30,
+      "weighted_mass": 224340480
+    }
+  },
+  "rows": 14,
+  "rows_digest": "2ea2b26f0ce5e5a49eec630d0d99f69faa8c6de1367fc6a73b8b537e8a3f2a6c"
+}

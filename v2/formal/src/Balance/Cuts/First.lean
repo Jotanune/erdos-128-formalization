@@ -1,0 +1,61 @@
+import Balance.Cuts.Totals.H000
+import Balance.Cuts.Totals.H001
+import Balance.Cuts.Totals.H002
+import Balance.Cuts.Totals.H003
+import Balance.Cuts.Totals.H004
+import Balance.Cuts.Totals.H005
+import Balance.Cuts.Totals.H006
+import Balance.Cuts.Totals.H007
+import Balance.Cuts.Totals.H008
+import Balance.Cuts.Totals.H009
+import Balance.Cuts.Totals.H010
+import Balance.Cuts.Totals.H011
+import Balance.Cuts.Totals.H012
+import Balance.Cuts.Totals.H013
+import Balance.Cuts.Totals.H014
+import Balance.Cuts.Totals.H015
+import Balance.Cuts.Totals.H016
+import Balance.Cuts.Totals.H017
+import Balance.Cuts.Totals.H018
+import Balance.Cuts.Totals.H019
+import Balance.Cuts.Totals.H020
+import Balance.Cuts.Totals.H021
+import Balance.Cuts.Totals.H022
+import Balance.Cuts.Totals.H023
+import Balance.Cuts.Totals.H024
+import Balance.Cuts.Totals.H025
+import Balance.Cuts.Totals.H026
+import Balance.Cuts.Totals.H027
+import Balance.Cuts.Totals.H028
+import Balance.Cuts.Totals.H029
+import Balance.Cuts.Totals.H030
+import Balance.Cuts.Totals.H031
+import Balance.Cuts.Totals.H032
+import Balance.Cuts.Totals.H033
+import Balance.Cuts.Totals.H034
+import Balance.Cuts.Totals.H035
+import Balance.Cuts.Totals.H036
+import Balance.Cuts.Totals.H037
+import Balance.Cuts.Totals.H038
+import Balance.Cuts.Totals.H039
+import Balance.Cuts.Totals.H040
+import Balance.Cuts.Totals.H041
+import Balance.Cuts.Totals.H042
+import Balance.Cuts.Totals.H043
+import Balance.Cuts.Totals.H044
+import Balance.Cuts.Totals.H045
+import Balance.Cuts.Totals.H046
+import Balance.Cuts.Totals.H047
+import Balance.Cuts.Totals.H048
+import Balance.Cuts.Totals.H049
+import Balance.Cuts.Totals.H050
+import Balance.Cuts.Totals.H051
+import Balance.Cuts.Totals.H052
+import Balance.Cuts.Totals.H053
+
+namespace L128.Balance.Cuts
+set_option maxHeartbeats 0
+theorem coveredFirst : Covered 0 54 :=
+  (join (join (join (join (join H000 (join H001 H002)) (join H003 (join H004 H005))) (join (join H006 (join H007 H008)) (join (join H009 H010) (join H011 H012)))) (join (join (join H013 (join H014 H015)) (join (join H016 H017) (join H018 H019))) (join (join H020 (join H021 H022)) (join (join H023 H024) (join H025 H026))))) (join (join (join (join H027 (join H028 H029)) (join H030 (join H031 H032))) (join (join H033 (join H034 H035)) (join (join H036 H037) (join H038 H039)))) (join (join (join H040 (join H041 H042)) (join (join H043 H044) (join H045 H046))) (join (join H047 (join H048 H049)) (join (join H050 H051) (join H052 H053))))))
+end L128.Balance.Cuts
+#print axioms L128.Balance.Cuts.coveredFirst

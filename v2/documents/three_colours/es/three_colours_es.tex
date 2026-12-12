@@ -1,0 +1,402 @@
+\pdfoutput=1
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\documentclass[11pt,reqno]{amsart}
+\usepackage[letterpaper,hmargin=1.38in,vmargin=1.0in,includeheadfoot]{geometry}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs,url}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\urlstyle{same}
+\raggedbottom
+\usepackage[hidelinks,bookmarksopen=false]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[1]
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Teorema}[section]
+\newtheorem{lemma}[theorem]{Lema}
+\newtheorem{cor}[theorem]{Corolario}
+\newtheorem{prop}[theorem]{Proposici\'on}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Observaci\'on}
+\renewcommand{\proofname}{Demostraci\'on}
+\renewcommand{\abstractname}{Resumen}
+\renewcommand{\refname}{Referencias}
+\renewcommand{\appendixname}{Ap\'endice}
+\renewcommand{\tablename}{Cuadro}
+\newcommand{\EE}{\mathbb E}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\ind}{\mathbf1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\leanname}[1]{\texttt{\small #1}}
+\newcommand{\half}{\tfrac12}
+\newcommand{\ep}{\varepsilon}
+\newcommand{\R}{\mathbb R}
+\author{Javier N\'u\~nez Gallego-Albertos}
+% \address{}
+% \email{}
+% He revisado de forma independiente los enunciados, las demostraciones y los certificados de este artículo.
+\date{}
+\subjclass[2020]{05C35, 05C50, 05C80}
+\title[Tres colores y mitades dispersas]{Mitades dispersas en grafos sin triángulos que admiten tres colores}
+\keywords{Mitad dispersa, grafo sin triángulos, coloración propia, cuantil, álgebra de banderas}
+\newcommand{\I}[2]{[#1\!:\!#2]}
+\newcommand{\col}{\mathop{\rm col}}
+\begin{document}
+\begin{abstract}
+Si un grafo de $n\ge1$ vértices sin triángulos admite tres colores y tiene a lo sumo $4859n^2/40000$ aristas, hay $\lfloor n/2\rfloor$ vértices que inducen menos de $n^2/50$ aristas. Admitimos pesos reales de masa total uno, clases de color de distinto tamaño e intensidades de arista en el intervalo unidad. Partimos de la vecindad de un vértice y tratamos de completar la mitad en la clase de color de ese vértice. Al ordenar la clase por la diferencia entre dos costes marginales obtenemos un cuantil común a todas las elecciones con el mismo centro. La desigualdad resultante se prolonga al caso en que se agota la clase antes de completar la mitad. La combinamos con intercambios dentro de las clases y con cuadrados de densidades condicionales de banderas. Un cálculo entero comprueba los $307$ tipos de muestras coloreadas de orden seis. Damos todos los detalles del cálculo, incluida la eliminación de los cuantiles y el tratamiento de los vértices repetidos.
+\end{abstract}
+\maketitle
+
+\section{Tres clases de color}
+El problema de las mitades dispersas de Erd\H{o}s pide encontrar, en todo grafo de $n$ vértices sin triángulos, $\lfloor n/2\rfloor$ vértices que induzcan a lo sumo $n^2/50$ aristas. Dos de los parámetros básicos son el número total de aristas y el tamaño de un conjunto independiente máximo \cite{Kri,KS,NY,Razborov}. Cuando los vértices se reparten en tres independientes, estos parámetros se condicionan mutuamente. Por ejemplo, tomar una clase entera y completar la mitad uniformemente en otra ya impone tres cotas inferiores al número de aristas de un contraejemplo. Funcionan especialmente bien si las clases tienen tamaños dispares. Cerca del reparto equitativo empieza a importar cómo se cortan las vecindades dentro de cada clase.
+
+Sea $A$ una matriz simétrica sobre un conjunto finito $V$, con entradas en $[0,1]$ y diagonal nula. Suponemos que el grafo soporte, cuyas aristas son los pares $ij$ con $A_{ij}>0$, carece de triángulos y admite una coloración propia con a lo sumo tres colores. Para un vector de probabilidad $w\ge0$ escribimos
+\begin{gather*}
+ E(f)=\tfrac12 f^{\mathsf T}Af,\qquad P_0=E(w)=\rho/2,\qquad D=Aw,\\
+ \beta=\min\{E(f):0\le f\le w,\ \textstyle\sum_i f_i=1/2\}.
+\end{gather*}
+Cada $f$ admisible es una mitad física. El mínimo existe por compacidad, pues $w/2$ es admisible. En $E$ cada arista se cuenta una sola vez. Integraremos con respecto a la medida $w$ tras suprimir los puntos de peso nulo. Usaremos $|S|=\sum_{i\in S}w_i$ y $w_S=w\ind_S$.
+
+\begin{theorem}\label{t:main}
+Para todo par $A,w$ como el anterior y todo $b$ real se cumple
+\begin{equation}\label{e:main}
+       \beta\ge b\ge1/50 \quad\Longrightarrow\quad
+       \rho>50b\,\frac{4859}{20000}.
+\end{equation}
+En particular, si $\rho\le4859/20000$ se tiene $\beta<1/50$.
+\end{theorem}
+\begin{cor}\label{c:integer}
+Si un grafo de $n\ge1$ vértices sin triángulos admite tres colores y tiene $e(G)\le4859n^2/40000$ aristas, contiene $\lfloor n/2\rfloor$ vértices que inducen menos de $n^2/50$ aristas.
+\end{cor}
+\begin{proof}
+Tomamos la matriz de adyacencia $A$ y pesos $w_i=1/n$, de modo que $\rho=2e(G)/n^2$. Si dos vértices están ocupados a medias, transferimos masa entre ellos. El coeficiente cuadrático del coste es $-A_{ij}$ y por concavidad alguno de los extremos no aumenta el coste. Iterando, y descartando el último vértice parcial si lo hay, obtenemos el conjunto buscado.
+\end{proof}
+
+El 10 de diciembre de 2026, en dos contribuciones de faddat a la discusión de open-math-agents \cite{Split,Centre}, se anunciaron los umbrales $0.12065$ y $0.1211$ para $e(G)/n^2$. Un argumento posterior \cite{Sorted} anuncia la conclusión no estricta en orden par hasta $243/2000=0.1215$, con tamaños de clase y perfiles de grados arbitrarios. La hipótesis de birregularidad aparece allí en otra afirmación y no se exige para esta cota de densidad. El valor $0.121475$ que obtenemos aquí es algo menor.
+
+Para comparar los enunciados, del resultado anunciado ya se deduciría $\beta\le1/50$ con nuestros pesos e intensidades cuando $\rho/2\le0.1215$. Supongamos primero estricta la condición de densidad. Sustituyamos cada vértice por gemelos, con proporciones que tiendan a $w_i$ y orden total $N$ par. Añadamos las aristas de manera independiente con las probabilidades $A_{ij}$ correspondientes. Se conservan la ausencia de triángulos y la coloración propia. Por la desigualdad de Hoeffding, sumando sobre los $2^N$ subconjuntos, con probabilidad tendente a uno el número de aristas de cada subconjunto difiere de su esperanza en menos de $N^{7/4}$. Esto incluye al grafo entero. Para un subconjunto con masas $f_i$ por tipo, la esperanza dividida por $N^2$ es $E(f)$. Basta aplicar la afirmación anunciada y extraer una subsucesión convergente de las masas por tipo de las mitades obtenidas. En la frontera se aplica este razonamiento a $(1-\epsilon)A$ y se hace tender $\epsilon$ a cero.
+
+La aportación de este trabajo es una prueba independiente con conclusión estricta en el intervalo del teorema~\ref{t:main}. Como en \cite{Centre}, estudiamos los codegrados en una clase de color. Al conservar un coste marginal ordenado para cada posible centro hacemos valer una misma elección local en diversas desigualdades, incluidas aquellas en que el propio centro puede participar en un intercambio. No empleamos los certificados de la discusión ni prejuzgamos si el otro argumento permitiría también obtener desigualdades estrictas.
+
+
+Basta probar la implicación para $b=1/50$. En efecto, al pasar de $A$ a $A/(50b)$ se conservan el soporte y la cota superior de las intensidades, mientras que $\rho$ y $\beta$ se dividen por $50b$. En lo sucesivo suponemos $\beta\ge1/50$. Llegaremos a una contradicción si $\rho\le4859/20000$. Para algunas estimaciones intermedias tomaremos una cota $\rho\le R$ algo más holgada.
+
+\section{Desigualdades de intercambio}
+Justificamos primero la cota de independencia en el modelo ponderado. Sólo en el lema siguiente, $E$ y $\beta$ se refieren al grafo soporte simple y en $E(S,T)=w_S^{\mathsf T}Aw_T$ se emplea su matriz de adyacencia.
+\begin{lemma}\label{lem:completion}
+La existencia de un conjunto independiente de masa $x\in[3/8,1/2]$ implica
+\[
+             \beta\le x(1/2-x)/2.
+\]
+\end{lemma}
+\begin{proof}
+Recordemos el argumento de completación que da la cota de Razborov por independencia \cite[teorema~3.6 de la prepublicación]{Razborov}. Se puede dividir cada punto en gemelos para tomar cualquier fracción de su masa. Al promediar en la fibra se conserva el coste. Sea $A$ un independiente de masa máxima $\alpha\ge x$. El caso $\alpha\ge1/2$ es inmediato. Si no, pongamos $k=1/2-\alpha$ y minimicemos
+\[
+                  E(B)-k|B|,\qquad A\subseteq B,\quad |B|\le1/2.
+\]
+Escribamos $b=|B|=\alpha+z$ y $\ell=1/2-b=k-z$. Al comparar con $A$ se obtiene $E(B)\le kz$. Si $\ell=0$, basta observar que $k^2\le\alpha k/2$. Supongamos $\ell>0$. Fuera de $B$, el grado $s=d_B$ hacia $B$ es al menos $k$ casi por doquier. En caso contrario, aumentar ligeramente la ocupación donde $s<k$ daría una primera variación negativa. Los puntos con $s>b/2$ forman un independiente, pues dos extremos de una arista tienen vecindades disjuntas. Cabe, por tanto, elegir fuera de $B$ un conjunto $D$ de masa $d=1-b-\alpha=k+\ell$ en el que $k\le s\le b/2$.
+
+Tomemos $v$ al azar con la medida normalizada en $B$ y pongamos $U=N(v)\cap D$, $a=|U|$. Casi seguramente, $U$ es independiente. Si para una elección admisible se tiene $a\ge\ell$, al añadir masa $\ell$ de $U$ el coste total queda acotado por
+\[
+ kz+b\ell/2=\alpha k/2+(3/4-2\alpha)z-z^2/2\le \alpha k/2.
+\]
+En el otro caso añadimos $U$ y la fracción $(\ell-a)/(d-a)$ de $D\setminus U$. El coste es a lo sumo
+\[
+     kz+E(B,U)+ b(\ell-a)/2+a(\ell-a)+(\ell-a)^2/4 .
+\]
+El último sumando procede de la desigualdad de Mantel con pesos. En una masa $p$, los grados de los extremos de cada arista suman a lo sumo $p$. Integrando y aplicando Cauchy--Schwarz se obtiene la cota $p^2/4$ para la energía. Ahora bien,
+\[
+ R=\EE a=\frac1b\int_D s\le d/2,\qquad
+ \EE E(B,U)=\frac1b\int_D s^2\le(k+b/2)R-kd/2 .
+\]
+En efecto, $(s-k)(s-b/2)\le0$. Por concavidad en $a$, al sustituir las medias obtenemos
+\[
+ \frac{\alpha k}{2}+\frac{1-3\alpha}{2}z-\frac{3z^2}{16}
+       +\frac{z}{4}(R-d/2)-\frac34(R-d/2)^2\le\frac{\alpha k}{2}.
+\]
+La función $x(1/2-x)$ decrece en el intervalo considerado, lo que prueba la afirmación.
+\end{proof}
+
+Al aumentar a uno las intensidades positivas, el mínimo sólo puede crecer. Por tanto, bajo la hipótesis inicial $\beta\ge1/50$ no hay independiente de masa superior a $M=2/5$. En particular $D_i\le M$, pues los vecinos de $i$ son independientes. Cada color tiene masa en $[1/5,2/5]$.
+
+Sean $I,J$ dos clases distintas. Pongamos $a=|I|$, $m=|J|$ y $e_{IJ}=w_I^{\mathsf T}Aw_J$, de nuevo con las intensidades originales. Tomando $I$ y la fracción $q=(1/2-a)/m$ de $J$ obtenemos
+\begin{equation}\label{e:pair}
+              (1/2-a)e_{IJ}-m/50\ge0 .
+\end{equation}
+Tanto $q$ como $1-q$ son positivos porque la tercera clase tiene masa menor que $1/2$. Sumando sobre las otras dos clases resulta
+\begin{equation}\label{e:tangent}
+ 50\int_I D\ \ge\ \frac{1-a}{1/2-a}
+     =18a-2+\frac{18(a-1/3)^2}{1/2-a}
+     \ge 18a-2+60(a-1/3)^2 .
+\end{equation}
+
+\begin{lemma}\label{l:spread}
+Supongamos $\rho\le R$ y elijamos $\ell,u$ tales que
+\begin{equation}\label{e:range}
+ \ell\le\frac{1}{25R-3},\quad
+ \frac13<u\le\frac25,\quad
+ F(u)>25R,\quad F(t)=\frac{1-t}{1/2-t}+\frac{1-t}{t}.
+\end{equation}
+La masa $z$ de cualquier clase satisface
+\begin{equation}\label{e:spread}
+        25\rho-6\ge|9z-3|,\qquad \ell\le z\le u.
+\end{equation}
+Para cada par ordenado de clases, los números $q,1-q$ son al menos
+\begin{equation}\label{e:rate}
+      \max\left\{(1/2-u)/u,\ \frac{1}{25R-4}\right\}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Ordenemos las masas de mayor a menor, $a\ge s\ge c$. Apliquemos \eqref{e:pair} a cada par tomando entera la clase mayor. La suma de los tres pesos de aristas vale $\rho/2$, luego
+\[
+ 25\rho\ge S=\frac{1-a}{1/2-a}+\frac{c}{1/2-s}
+           \ge\max\{F(a),3+1/c\}.
+\]
+Fijado $a$, el segundo término crece con $s$ y alcanza su mínimo en $s=c$. Con $c$ fijo, la derivada respecto a $a$ es $1/(2(1/2-a)^2)-c/(1/2-s)^2>0$, de modo que el mínimo se da en $a=s$. Además,
+\[
+ F(a)-6=\frac{6(a-1/4)(a-1/3)}{a(1/2-a)}
+         \ge9(a-1/3),\qquad 1/c-3\ge9(1/3-c).
+\]
+En efecto, $a\ge1/3$, luego el denominador de la primera fracción es a lo sumo $1/18$ y $a-1/4\ge1/12$. La misma expresión muestra que $F$ crece a partir de $1/3$. Así se obtiene \eqref{e:spread}. En \eqref{e:rate} la primera cota es inmediata. La menor de todas las fracciones vale
+\[
+ \frac{1/2-a}{(1/2-a)+(1/2-c)}
+ =\frac{1}{2+(a-c)/(1/2-a)}.
+\]
+La segunda cota se deduce de la identidad
+\[
+ S-6=\frac{a-c}{1/2-a}+(a-s)
+               \left(\frac1{1/2-a}-\frac1{1/2-s}\right).
+\]
+\end{proof}
+
+Fijemos $0<\gamma$ sin superar \eqref{e:rate}. Dada una función $g:J\to[0,1]$, tomamos $I$ entera y, en cada $y\in J$, la fracción $q+\gamma(m^{-1}\int_Jg-g(y))$. La elección respeta las capacidades y conserva la masa total. Su coste da
+\begin{equation}\label{e:trade}
+  (1/2-a)e_{IJ}-m/50+
+      \gamma\int_Jg(y)\bigl[e_{IJ}-m(Aw_I)_y\bigr]\dd w_y\ge0 .
+\end{equation}
+Al sustituir $g$ por $1-g$ cambia el signo de la integral.
+
+\section{Un cuantil por centro}
+Damos el argumento para una masa inicial arbitraria. Es posible que una clase no alcance a cubrir la cuota pendiente. En ese caso sustituimos el último estadístico de orden por una cota del coste marginal de completar la mitad fuera de la clase.
+
+\begin{lemma}\label{l:quantile}
+Supongamos $D_i\le M$ y $\beta\ge b$. Sean $P,U\ge0$ con $P+U\le w$, $p=\sum_iP_i\le1/2$. Escribamos $u=\sum_iU_i$, $h=1/2-p$. Para $\lambda\in[0,1]$ pongamos
+\[
+  C=E(P)+\lambda(P_0-P^{\mathsf T}D),\qquad
+  a=AP+\half AU-\lambda D+\lambda M\ind .
+\]
+Aquí $\ind$ es el vector de unos. Existe $T\in[0,M]$ tal que, para todo $0\le f\le U$ sin condición de masa,
+\begin{equation}\label{e:Q}
+    C-b+h(T-\lambda M)+\langle a-T\ind,f\rangle\ge0 .
+\end{equation}
+Si el soporte de $U$ es independiente y $p\le M$, para el mismo $T$ se tiene
+\begin{equation}\label{e:S}
+     \bigl((1-\lambda)p+\lambda M-T\bigr)(p+u-1/2)\ge0 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+La combinación convexa de los costes de una mitad y de su complemento se extiende a cualquier ocupación $x$ mediante
+\[
+ H(x)=(1-\lambda)E(x)+\lambda E(w-x)
+     = E(x)+\lambda(P_0-x^{\mathsf T}D).
+\]
+Como $E(f)\le\langle AU,f\rangle/2$ para $0\le f\le U$,
+\[
+   H(P+f)\le C+\langle a-\lambda M\ind,f\rangle .
+\]
+En $f=U$ hay igualdad. Además, $0\le AP+AU/2\le D$, luego $0\le a_i\le M$.
+
+Supongamos $h\le u$. Cubrimos la cuota $h$ por orden creciente de $a_i$ con las capacidades $U_i$. Tomamos como $T$ el primer valor en que la capacidad acumulada alcanza $h$, con $T=0$ si $h=0$, y prorrateamos los empates. La ocupación $f_*$ así obtenida minimiza $\langle a-T\ind,f\rangle$ en toda la caja $0\le f\le U$, pues satura los coeficientes negativos y evita los positivos. Como $H(P+f_*)\ge b$, se sigue \eqref{e:Q}. Si la reserva es independiente, en su soporte se anula $AU$ y se tiene $(AP)_i\le\min(p,D_i)$. Así $a_i\le (1-\lambda)p+\lambda M$ en dicho soporte y obtenemos \eqref{e:S}.
+
+Si $h>u$, tomemos $T=M$. El mínimo de \eqref{e:Q} se alcanza ahora en $U$. A partir de $P+U$ añadimos masa disponible $h-u$ hasta formar una mitad. En todo el segmento cada derivada parcial de $H$ vale $(Ax)_i-\lambda D_i\le(1-\lambda)M$. Por tanto,
+\[
+   b\le H(P+U)+(1-\lambda)M(h-u).
+\]
+Ésta es precisamente \eqref{e:Q} en $U$. Los dos factores de \eqref{e:S} son no positivos si $p\le M$.
+\end{proof}
+
+Para un centro $v$, sea $U$ la restricción de $w$ a su clase $I(v)$, de masa $z$. Tomemos $P_i=w_iA_{vi}$, de modo que $p=D_v$ y, al no haber triángulos, $E(P)=0$. La coloración propia garantiza que $P+U\le w$. Escribimos $T=M\theta_v$ y
+\[
+             s(v,y)=\sum_i w_i A_{vi}A_{yi}.
+\]
+Fijemos $\lambda=1/2$, $M=2/5$, $b=1/50$. Con $f_y=g(y)U_y$, las dos desigualdades del lema~\ref{l:quantile} quedan
+\begin{align}
+ 0&\le \tfrac12(\rho/2-P^{\mathsf T}D)-\tfrac1{50}
+              + (1/2-p)(M\theta_v-M/2) \notag\\
+   &\hspace{12mm}+\int_{I(v)}g(y)\bigl(s(v,y)-D_y/2+M/2-M\theta_v\bigr)\dd w_y ,
+                 \label{e:root}\\
+ 0&\le \bigl(p/2+M/2-M\theta_v\bigr)(p+z-1/2). \label{e:rootSlope}
+\end{align}
+El mismo $\theta_v$ sirve para todo $g$ y es invariante al cambiar los nombres de los colores. La función usada en \eqref{e:trade} puede incluso depender de los $\theta_y$ de los candidatos $y$ al intercambio. No hay que compatibilizar elecciones de óptimos, pues el grafo y su coloración ya han fijado todos los $\theta_y$.
+
+\section{Muestras coloreadas}
+Describimos una combinación lineal finita de esperanzas no negativas. La idea de tomar cuadrados de densidades condicionales procede de las álgebras de banderas \cite{Flag}. El muestreo con reposición proporciona identidades exactas en el modelo finito ponderado.
+
+Permutamos uniformemente los tres nombres $0,1,2$ de los colores. Extraemos $v_0,\dots,v_{n-1}$ de forma independiente con ley $w$, para $n=5$ o $6$. Denotamos por $c_i$ el nuevo color de $v_i$, por $\I{i}{j}$ el indicador $\ind_{\{c_i=j\}}$ y por $z_j$ la masa del color $j$. Para cada par de posiciones sorteamos un bit $d_{ij}=d_{ji}$ de media condicional $A_{v_i v_j}$, independientemente de los otros bits dados los vértices. La coloración obtenida es propia y no hay triángulos, aun cuando se repitan vértices. Dos posiciones que recaen en el mismo vértice dan bit cero y los distintos pares siguen usando sorteos independientes dados los vértices.
+
+Un prefijo de longitud $q$ consta de los primeros $q$ colores y de los bits entre ellos, salvo indicación expresa de otras posiciones. Su código se construye a partir de cero. Se añaden los colores en orden como dígitos en base tres y a continuación los bits en orden lexicográfico de pares como dígitos binarios. Añadir el dígito $a$ en base $b$ significa cambiar $x$ por $bx+a$. Al condicionar fijamos los vértices concretos del prefijo, sus bits y la permutación de colores. Por ello, cualquier entero no negativo que dependa del prefijo puede multiplicar una prueba válida bajo este condicionamiento. Las entradas ausentes tienen peso cero.
+
+\subsection{Desigualdades escalares}
+Denotemos por $\operatorname{num}$ y $\operatorname{den}$ el numerador y el denominador positivo de una fracción reducida. En lo que sigue ponemos
+\begin{align*}
+ L(x,d)&=(25d-6-(9x-3),\ 25d-6+(9x-3)),\\
+ Z(x)&=(\operatorname{den}(\ell)(x-\ell),\
+                      \operatorname{den}(u)(u-x)),\\
+ W(x,y)&=10^{10}(x-\ell)(u-y).
+\end{align*}
+Las filas siguientes usan seis posiciones. La columna central indica la longitud del prefijo. En el cuadro $x=\I{4}{0}$, $y=\I{5}{0}$, $d=d_{45}$. En las filas de dos entradas los coeficientes se aplican mediante el producto escalar.
+\begin{center}\small
+\begin{tabular}{lcl}\toprule
+Nombre & $q$ & Valor\\\midrule
+\texttt{size} &4& $450xd-9(18x-2)-60(3x-1)(3y-1)$\\
+\texttt{pairs} &3& $25(1-2\I{3}{0})x\I{5}{1}d-\I{5}{1}$\\
+\texttt{deg} &5& $2-5d_{05}$\\
+\texttt{R} &4& $\operatorname{num}(R)-\operatorname{den}(R)d$\\
+\texttt{sideG} &4& $L(x,d)$\\
+\texttt{SZG} &5& $Z(y)$\\
+\texttt{windowG} &4& $W(x,y)$\\\bottomrule
+\end{tabular}
+\end{center}
+Las esperanzas de las dos primeras filas son nueve veces la holgura entre los extremos de \eqref{e:tangent} y cincuenta veces la de \eqref{e:pair}. Las demás se deducen de $D_i\le M$, $\rho\le R$ y del lema~\ref{l:spread}. Por ejemplo, $xd$ tiene media $\int_{\{c=0\}}D$, mientras que los dos indicadores de $W$ son independientes.
+
+Las tres últimas filas tienen versiones de cinco posiciones, \texttt{sideV}, \texttt{SZV}, \texttt{windowV}. Se acorta en uno el prefijo y se cambia $(x,y,d)$ por $(\I{3}{j},\I{4}{j},d_{34})$. Se enumeran todas las entradas multiplicadas primero por $\theta=\theta_{v_0}$ y después por $1-\theta$. Dentro de cada grupo se recorre $j=0,1,2$ en ese orden y se respeta el orden de las componentes.
+
+Un coeficiente, \texttt{slope}, indexado por el prefijo de longitud cuatro, multiplica una suma de dos términos. Sea $B=2(d_{04}+[c_0=c_4])-1$. El término de seis posiciones es $(5d_{05}+2)B$ y el de cinco es $-4\theta B$. Al sumar sus esperanzas obtenemos veinte veces el miembro derecho de \eqref{e:rootSlope}, por independencia condicional de las dos últimas posiciones en el primer término.
+
+\subsection{Selectores para los intercambios}
+En \eqref{e:trade} tomemos como $I$ y $J$ los colores cero y uno. Para un candidato en la posición $r$ y dos posiciones auxiliares $s,t$ definamos
+\begin{align*}
+ F_{rst}&=\operatorname{den}(\gamma)
+           \bigl(25(1-2\I{r}{0})\I{s}{0}\I{t}{1}d_{st}-\I{t}{1}\bigr),\\
+ H_{rst}&=50\operatorname{num}(\gamma)\I{r}{1}\I{s}{0}\I{t}{1}(d_{st}-d_{rs}).
+\end{align*}
+Con cualquier selector admisible $g$ del candidato, la esperanza de $F_{rst}+gH_{rst}$ es $50\operatorname{den}(\gamma)$ veces la expresión de \eqref{e:trade}. En efecto, dados $v_r=y$ y el prefijo, los dos términos de $H_{rst}$ tienen medias $e_{IJ}$ y $m(Aw_I)_y$ una vez retirados $\I{r}{1}$ y el factor numérico. Un selector puede depender de los bits del candidato hacia el prefijo. Como estos bits son distintos de los que intervienen en $H_{rst}$, promediarlos primero da una función de $y$ con valores en $[0,1]$.
+
+Precisamos el catálogo de selectores. Una máscara $m$ devuelve en el índice $j$ el bit $j$ de $m$, numerando desde cero a partir del bit menos significativo. En un vector almacenado $(a,b_0,\dots,b_{k-1})$, cada $b_i$ está entre cero y $a$. El peso es $a$ y el selector para la firma $i$ es $b_i/a$. Cuando $a=0$ el término se anula.
+
+La entrada \texttt{toward} usa un prefijo de longitud dos y $(r,s,t)=(2,3,4)$. En el índice $2d_{02}+d_{12}$ se consultan sucesivamente las máscaras $1,2,4,8,3,5,6$. Para cada máscara se anota $F-gH$ seguido de $F+gH$, donde $g$ es el bit obtenido. El signo menos procede del selector complementario en \eqref{e:trade}. La lista de catorce entradas se multiplica por $\theta$ y se repite con multiplicador $1-\theta$.
+
+El selector \texttt{E} emplea un prefijo de longitud tres y $(r,s,t)=(3,4,5)$. La lista de ocho entradas se consulta en $d_{03}+2d_{13}+4d_{23}$. Para el selector \texttt{J} se toman las posiciones $1,2$ como prefijo ordenado y $(r,s,t)=(0,3,4)$. Sus dos listas de longitud cuatro se consultan en $d_{10}+2d_{20}$ y se combinan con pesos $\theta,1-\theta$, respectivamente, conservando el coeficiente inicial común $a$ de $F$. Aquí $\theta$ pertenece al candidato. En particular, el término fijo $F$ se promedia sobre todos los candidatos sin condicionar por su color.
+
+\subsection{Selectores para el cuantil}
+La entrada \texttt{V} usa un prefijo de longitud cuatro, el candidato $4$ y el índice $\sum_{i=0}^3 2^i d_{i4}$. Con el selector así obtenido hacemos $l=[c_0=c_4]g$. Aplicamos el mismo peso a las dos expresiones
+\begin{align}
+  Q_6(l)&=-2+(25d_{45}-10)(1-2d_{04})
+                    +l(100d_{05}d_{45}-50d_{45}+20),\label{e:q6}\\
+  Q_5(l)&=2\theta(10-20d_{04}-20l). \label{e:q5}
+\end{align}
+La suma de las esperanzas equivale a cien veces el miembro derecho de \eqref{e:root}. En el primer producto, $d_{04}d_{45}$ tiene media $P^{\mathsf T}D$ dado el prefijo. En el término del selector, la media de $d_{05}d_{45}$ dado también el candidato es $s(v_0,v_4)$. Los bits del selector se fijan antes de promediar en la posición $5$. En particular, el bit $d_{04}$ puede aparecer en el selector sin utilizarse dos veces en un mismo monomio.
+
+\subsection{Cuadrados condicionales}
+Fijemos un prefijo de longitud $q$. Una bandera añade $k$ posiciones. Se codifica escribiendo, por este orden, los $k$ colores nuevos en base tres, los bits de cada posición nueva hacia las $q$ antiguas en orden y los bits entre las posiciones nuevas en orden lexicográfico. Los bits se añaden como dígitos binarios. Se parte de cero y se toma el mínimo de los códigos correspondientes a las $k!$ ordenaciones de las posiciones nuevas. Un vector $a$ asigna a cada código un entero, nulo fuera de su lista. Sean $X,Y$ las banderas definidas por dos grupos disjuntos y consecutivos de $k$ posiciones inmediatamente después del prefijo. Se tiene
+\[
+  \EE[a(X)a(Y)\mid\mathcal F]=\EE[a(X)\mid\mathcal F]^2,
+\]
+donde $\mathcal F$ fija el prefijo concreto como antes. Los grupos son condicionalmente independientes y tienen la misma distribución. Aunque se repitan vértices, cada grupo usa variables aleatorias nuevas. Sumamos estos productos sobre los vectores almacenados, lo que equivale a evaluar la matriz de Gram entera correspondiente.
+
+En el modo \texttt{G} se toma $q=0,2,4$ con $2k+q=6$. En \texttt{T} y \texttt{S} se toma $q=1,3$ con $2k+q=5$ y se multiplica por $\theta$ y $1-\theta$, respectivamente. Ambos multiplicadores quedan fijados al condicionar en estos dos últimos modos.
+
+El modo \texttt{N} toma $q=2$, $k=1$ y multiplica el producto por \eqref{e:q6} y \eqref{e:q5} en sus respectivos tamaños de muestra. El selector que define $l$ lee el bit $d_{14}$ de una máscara almacenada en $\{0,1,2,3\}$. Sólo las dos banderas usan las posiciones $2$ y $3$. Por tanto, dado el prefijo, su producto es independiente de los demás términos, que utilizan las posiciones $4$ y $5$. La esperanza conjunta es el producto de un cuadrado condicional por la esperanza condicional no negativa de \eqref{e:root}. Hay que formar ese producto mientras el centro permanece fijo.
+
+\section{Eliminación de las variables reales}
+Sea $f_6$ la suma de los términos de seis posiciones. La suma de los términos de cinco posiciones es afín en la única variable $\theta_{v_0}$ y se denotará por $f_5(\theta_{v_0})$. En ambas notaciones omitimos el argumento que indica el grafo coloreado. Hemos probado que
+\begin{equation}\label{e:positive}
+        \EE f_6+\EE f_5(\theta_{v_0})\ge0 .
+\end{equation}
+
+Para un grafo coloreado $H$ de cinco posiciones, recorra $\pi$ las permutaciones de las posiciones y $\sigma$ las seis permutaciones de los colores. Escribimos $\pi(0)$ para la posición original que ahora aparece en primer lugar. Los superíndices indican que se evalúa tras ambas permutaciones. Definamos
+\begin{equation}\label{e:bound5}
+ B(H)=\sum_{\pi,\sigma} f_5^{\pi,\sigma}(0)
+ +\sum_{j=0}^4\max\left\{0,
+     \sum_{\pi(0)=j,\sigma}\bigl(f_5^{\pi,\sigma}(1)-f_5^{\pi,\sigma}(0)\bigr)
+                          \right\}.
+\end{equation}
+Para un grafo coloreado $G$ de seis posiciones sea $A_6(G)=\sum_{\pi,\sigma}f_6^{\pi,\sigma}$. Las sumas cuentan cada permutación aun cuando haya automorfismos no triviales.
+
+\begin{prop}\label{p:elimination}
+Sea $K>0$. Supongamos que todas las desigualdades anteriores son válidas bajo $\beta\ge1/50$, $\rho\le R$ y que, para cada grafo $G$ de orden seis sin triángulos con coloración propia en tres colores, se cumple
+\begin{equation}\label{e:terminal}
+   \frac{|E(G)|}{15}-
+      \frac{A_6(G)+\sum_{j=0}^5B(G-j)}{K}>r,
+\end{equation}
+entonces $\beta\ge1/50$ implica $\rho>r$ siempre que $r\le R$.
+\end{prop}
+\begin{proof}
+Supongamos $\rho\le r$. Fijemos los cinco vértices extraídos y sus bits. En los términos con $\pi(0)=j$ el valor efectivo del parámetro es siempre $\theta_{v_j}$, incluso después de aplicar $\sigma$. Maximizar la suma de estos términos afines en $[0,1]$ da \eqref{e:bound5}. Si dos vértices coinciden, permitir que sus parámetros varíen por separado sigue dando una cota superior. Por invariancia bajo permutaciones,
+\[
+  6\cdot5!\,\EE f_5(\theta_{v_0})\le\EE B(H),
+  \qquad 6\cdot6!\,\EE f_6=\EE A_6(G).
+\]
+Al borrar cualquiera de las seis posiciones queda exactamente la ley de cinco posiciones. Por \eqref{e:positive},
+\[
+ 0\le 6\cdot6!\bigl(\EE f_6+\EE f_5(\theta_{v_0})\bigr)
+      \le\EE\left[A_6(G)+\sum_{j=0}^5B(G-j)\right].
+\]
+Cada arista muestreada tiene media $\rho$, por lo que la esperanza del primer término de \eqref{e:terminal} vale $\rho$. La desigualdad estricta da $\rho>r$, contradicción.
+\end{proof}
+
+\section{El cálculo finito}
+Entregamos dos certificados en los archivos complementarios, ambos con $K=10^{24}$. El primero toma $r=R$ y permite contrastar la convención sobre la cota de densidad. El segundo demuestra el teorema.
+
+\begin{center}\small
+\begin{tabular}{lccccc}
+\toprule
+Archivo & $r$ & $R$ & $\ell$ & $u$ & $\gamma$\\
+\midrule
+\texttt{density607}& $607/2500$ & $607/2500$ & $32573/10^5$ & $6807/20000$ & $469/1000$\\
+\texttt{density4859}&$4859/20000$&$2433/10000$&$32441/10^5$&$8537/25000$&$2321/5000$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{lemma}\label{l:finite}
+Para los dos juegos de datos, en el orden indicado, los mínimos del primer miembro de \eqref{e:terminal} son
+\[
+  \frac{303533717544320122647}{1250000000000000000000},
+  \qquad
+  \frac{75923191985862962907}{312500000000000000000}.
+\]
+\end{lemma}
+\begin{proof}
+Detallamos la comprobación exhaustiva. Los archivos con los nombres indicados y extensión \texttt{.json.gz} contienen los parámetros, los diccionarios \texttt{rows} y \texttt{select} y la lista \texttt{squares}. En los diccionarios se indica el nombre de la prueba, luego el código decimal del prefijo ordenado como cadena y finalmente el vector de pesos. Los selectores son \texttt{E}, \texttt{J}, \texttt{V}. Las demás pruebas que no son bloques de cuadrados se encuentran en \texttt{rows}. Cada bloque da el modo, la longitud y el código del prefijo, una máscara para el modo \texttt{N}, la lista de códigos de bandera y una fila por vector entero en esta base. Los pares de prefijo y bandera ausentes tienen coeficiente cero.
+
+El lector comprueba primero \eqref{e:range}, la cota superior de $\gamma$ en \eqref{e:rate}, la integridad de los coeficientes, la no negatividad donde procede y todos los intervalos de los selectores. Cada archivo contiene $1189$ entradas de prefijo entre ambos diccionarios. Hay $63$ y $66$ bloques de cuadrados, con $895$ y $1051$ vectores enteros, respectivamente. Para evaluar $f_5(0),f_5(1)$ y $f_6$ basta la aritmética entera. En particular, $10^5\ell$ y $10^5u$ son enteros.
+
+Partimos del grafo vacío y ampliamos cada representante con un vértice nuevo de cualquier color, tomando por vecindad un subconjunto independiente arbitrario de los otros colores. Para reconocer una órbita se codifica el grafo entero como prefijo y se marcan todos los códigos obtenidos por permutación de vértices y colores. Esta inducción agota los grafos admisibles, pues al borrar la última posición queda un grafo admisible y sus isomorfismos transportan las vecindades posibles. Como control de cardinalidad, contamos las extensiones de cada representante con la multiplicidad de su órbita anterior y comparamos la suma con el total de códigos distintos en las nuevas órbitas.
+
+\begin{center}\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Orden &1&2&3&4&5&6\\
+\midrule
+Órbitas &1&3&7&22&71&307\\
+Grafos etiquetados &3&15&117&1383&24273&622995\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+En orden cinco evaluamos \eqref{e:bound5} en cada representante recorriendo las $720$ permutaciones de posiciones y colores, manteniendo separados los cinco coeficientes lineales. Asociamos la cota obtenida a todos los códigos de la órbita. En orden seis sumamos $f_6$ sobre los códigos distintos de cada órbita y multiplicamos por $4320$ dividido por el tamaño de la órbita. Consultamos después los seis códigos de borrado. El mínimo de las $307$ fracciones resultantes da los valores enunciados. El programa adjunto \texttt{check\_three.py} ejecuta estos pasos e imprime cada fracción con su representante. Basta Python~3.10 o posterior con su biblioteca estándar.
+\end{proof}
+
+\begin{proof}[Demostración del teorema~\ref{t:main}]
+El segundo mínimo del lema~\ref{l:finite} supera $4859/20000$ en
+\[
+                     \frac{1316985862962907}{312500000000000000000}.
+\]
+Como $4859/20000<2433/10000$, se aplica la proposición~\ref{p:elimination}. La reducción por cambio de escala de las intensidades descrita en la introducción prueba \eqref{e:main}.
+\end{proof}
+
+\section{Alcance y verificación}
+La prueba aprovecha que las tres clases son independientes en \eqref{e:trade} y que la clase del centro es independiente en \eqref{e:root}. Un corte en dos orillas arbitrarias seguido de un segundo corte en una de ellas no garantiza esas hipótesis. Tampoco se deduce que un contraejemplo de orden mínimo admita tres colores. Aun en el caso tricoloreable subsiste la restricción de densidad. Por ejemplo, el pentágono equilibrado tiene $\rho=2/5$ y $\beta=1/50$, como se ve tomando dos vértices no adyacentes y medio vértice más y comprobando las ocupaciones extremas mediante el argumento de transferencia del corolario~\ref{c:integer}. Este ejemplo impide extender la conclusión estricta hasta dicha densidad.
+
+En Lean~4.21.0, \leanname{Erdos128.}\allowbreak\leanname{independent\_completion} demuestra el lema~\ref{lem:completion} para el grafo simple de soporte. El teorema~\ref{t:main} corresponde a \leanname{L128.Colours.}\allowbreak\leanname{intensities}. Para grafos simples, \leanname{L128.Colours.}\allowbreak\leanname{simple} proporciona una mitad y \leanname{L128.Colours.}\allowbreak\leanname{ordinary} demuestra el corolario~\ref{c:integer}. Las pruebas parten de los pesos de los vértices, las intensidades o la relación de adyacencia y una coloración propia. Admiten pesos nulos y no presuponen la validez de las tablas.
+
+La formalización utiliza el segundo certificado. En la suma de \eqref{e:terminal} se pueden agrupar los coeficientes que corresponden a una misma posición inicial en \emph{todos} los borrados y maximizar después respecto de su cuantil. Así se obtiene una cota al menos tan buena, pues $\max(0,x+y)\le\max(0,x)+\max(0,y)$. Así se procede en Lean. En las $4320$ permutaciones, el indicador de adyacencia de las dos primeras posiciones tiene media $|E(G)|/15$, mientras que en \eqref{e:terminal} las pruebas se suman. Para expresarlas mediante una media hay que multiplicar cada término por $4320$. La comprobación de los $66$ productos de Gram, la reducción a órbitas y los $307$ signos finales emplea evaluación compilada (\texttt{native\_decide}, que introduce \texttt{Lean.ofReduceBool}). Las identidades de muestreo y la deducción a partir de esos cálculos se demuestran en Lean. El lector entero adjunto comprueba ambos certificados con los máximos separados de \eqref{e:bound5}. En la preparación de la prueba, el código y la exposición se emplearon búsquedas numéricas, cálculo simbólico y asistencia de IA. Los signos se comprueban con aritmética exacta.
+
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

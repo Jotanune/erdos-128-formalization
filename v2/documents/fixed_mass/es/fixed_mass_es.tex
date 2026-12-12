@@ -1,0 +1,479 @@
+\pdfoutput=1
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\documentclass[11pt,reqno]{amsart}
+\usepackage[letterpaper,hmargin=1.38in,vmargin=1.0in,includeheadfoot]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,booktabs,url}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\urlstyle{same}
+\raggedbottom
+\usepackage[hidelinks,bookmarksopen=false]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[1]
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Teorema}[section]
+\newtheorem{lemma}[theorem]{Lema}
+\newtheorem{corollary}[theorem]{Corolario}
+\newtheorem{proposition}[theorem]{Proposici\'on}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Observaci\'on}
+\renewcommand{\proofname}{Demostraci\'on}
+\renewcommand{\abstractname}{Resumen}
+\renewcommand{\refname}{Referencias}
+\renewcommand{\appendixname}{Ap\'endice}
+\renewcommand{\tablename}{Cuadro}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\half}{\tfrac12}
+\newcommand{\ep}{\varepsilon}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\ang}[2]{\langle #1,#2\rangle}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\cst}{\frac{16}{27}}
+\newcommand{\leanname}[1]{\texttt{\small #1}}
+\author{Javier N\'u\~nez Gallego-Albertos}
+% \address{}
+% \email{}
+% He revisado de forma independiente los enunciados, las demostraciones y los certificados de este artículo.
+\date{}
+\subjclass[2020]{05C35, 05C80, 05C50}
+\title[Selecciones de masa fija]{Selecciones dispersas de masa fija con marginales prescritas en grafos sin triángulos}
+\keywords{Grafo sin triángulos, subgrafo inducido, marginales prescritas, partición equilibrada, grafo ponderado}
+\begin{document}
+\begin{abstract}
+Sean $w$ una distribución de masa $M$ en los vértices de un grafo finito sin triángulos y $h$ una cantidad entre cero y $M$. Queremos elegir al azar una parte de masa exactamente $h$ de modo que, en promedio, cada vértice aporte la misma fracción de su peso. Probamos que el coste medio de las aristas elegidas, contadas una sola vez, puede hacerse a lo sumo $8h^3/(27M)$. Basta una arista para ver que la constante es óptima. Las marginales permiten incorporar al coste cualquier término lineal sin pérdida en la estimación. Usamos particiones equilibradas en dos y tres clases y elegimos una vecindad atendiendo a dos estadísticos de grado. Para cuotas pequeñas, un cambio de medida en la elección del centro permite controlar el coste mediante la varianza del grado. Damos un certificado polinómico exacto de las estimaciones escalares y una aplicación al problema de las mitades dispersas. Los apéndices completan la prueba mediante un argumento con grados recíprocos para la bisección y un certificado entero para la partición en tres.
+\end{abstract}
+\maketitle
+
+\section{El coste de prescribir las marginales}
+Sea $G=(V,E)$ un grafo finito y simple sin triángulos. Para $f\in\R^V$ escribimos
+\[
+ |f|=\sum_{v\in V} f_v,\qquad
+ E(f)=\sum_{\{u,v\}\in E} f_u f_v,\qquad
+ d_f(v)=\sum_{u\sim v} f_u.
+\]
+Cada arista figura una sola vez. Dados $w\ge0$, $|w|=M>0$ y $0\le h\le M$, diremos que una ley de $F$ es \emph{proporcional} para la cuota $h$ cuando
+\begin{equation}\label{eq:marginal}
+ 0\le F\le w,\qquad |F|=h\quad\text{c.s.},\qquad \E F=(h/M)w .
+\end{equation}
+Se admite tomar parte de la masa de un vértice. Las dos primeras condiciones se exigen en cada realización. Todas las leyes que construiremos tienen soporte finito y se permiten pesos nulos.
+
+\begin{theorem}\label{th:quota}
+Para todo $G,w,h$ como en el párrafo anterior existe una ley proporcional tal que
+\begin{equation}\label{eq:main}
+                    \E E(F)\le \frac{8 h^3}{27 M}.
+\end{equation}
+Ni siquiera en la clase de los grafos bipartitos cabe disminuir el factor $8/27$.
+\end{theorem}
+
+En efecto, asignemos masa $1/2$ a cada extremo de una arista y fijemos $h=3/4$. El coste es $x(3/4-x)$, con $1/4\le x\le1/2$. El mínimo vale $1/8$ y, al dar igual probabilidad a las dos elecciones extremas, se obtienen las marginales prescritas.
+
+El problema de las mitades dispersas de Erd\H{o}s \cite{ks,raz} sugiere la pregunta. Una parte con pocas aristas internas puede resultar cara al unirla a un conjunto ya elegido. La condición \eqref{eq:marginal} fija de antemano el coste medio de esa unión. Más generalmente, si a cada vértice se le asigna un precio $c_v$, la contribución lineal esperada es exactamente $(h/M)c^\top w$, aun cuando los precios dependan del grafo entero. La elección determinista $F=(h/M)w$ conserva las marginales, pero sólo da una estimación cuadrática en $h$. La aleatorización permite ganar una potencia.
+
+Partimos de los perfiles de corte de qper74 \cite{cutprofiles}. En unidades de $2M\,\E E(F)/h^3$, allí se obtiene $5/8$, se señala el ejemplo anterior que exige $16/27$ y se emplean la extracción de piezas independientes, el adelgazamiento de particiones y las vecindades centradas. Aquí alcanzamos la cota superior $16/27$. En el intervalo intermedio buscamos una vecindad que maximice cierta combinación de su masa y la suma de grados que contiene. Para cuotas menores modificamos la distribución del centro, de forma que el incremento sobre las aristas deje de depender del grado de ese centro. El error se estima entonces mediante una varianza a la que se aplican dos cotas de pendientes opuestas.
+
+\section{Particiones equilibradas y piezas independientes}
+Para conjuntos disjuntos sea $e(A,B)=\sum_{u\in A,v\in B,\ u\sim v}w_uw_v$. Cuando no haya confusión identificaremos cada conjunto con la restricción del peso a él. Si dos subpesos pueden solaparse, empleamos $J(f,g)=f^\top A_Gg$, donde $A_G$ es la matriz de adyacencia. En particular $J(f,f)=2E(f)$ y $E(f+g)=E(f)+E(g)+J(f,g)$.
+
+\begin{lemma}\label{lem:parts}
+Para un peso de masa $L>0$ existen leyes proporcionales de cuotas $L/2$ y $L/3$ cuyos costes medios no exceden, respectivamente, de $L^2/32$ y $L^2/108$.
+\end{lemma}
+\begin{proof}
+Por homogeneidad basta el caso $L=1$. Fijemos $j=2$ o $3$. Los teoremas 1.1 y 1.6 de Balogh, Clemen y Lidick\'y \cite{BCL} permiten, para todo múltiplo $N$ de $j$ suficientemente grande, partir cualquier grafo sin triángulos de orden $N$ en $j$ clases de tamaño $N/j$ con a lo sumo $N^2/(4j^2)$ aristas internas en total. Si $w$ es racional, tomamos $N$ divisible también por los denominadores y sustituimos cada vértice $v$ por $Nw_v$ gemelos no adyacentes. Sobre cada arista unimos las dos fibras mediante todas las aristas posibles. Para cada clase anotamos el número de vértices que contiene de cada fibra, dividido por $N$. Cada columna tiene masa $1/j$, las columnas suman $w$ y sus energías suman a lo sumo $1/(4j^2)$. Para pesos reales aproximamos en el símplex cerrado por pesos racionales. Una subsucesión de las familias de columnas converge en $[0,1]^{j|V|}$ y las condiciones se conservan en el límite. Basta elegir una columna al azar con probabilidad uniforme y recuperar la escala $L$. Los apéndices~\ref{app:two}--\ref{app:round} demuestran las afirmaciones sobre particiones y permiten construir las columnas directamente para pesos reales.
+\end{proof}
+
+Usaremos también $E(w)\le L^2/4$. Si $d=d_w$, sobre cada arista se tiene $d_u+d_v\le L$. Por suma, $\sum w_v d_v^2\le L E(w)$, y por Cauchy, $4E(w)^2\le L^2 E(w)$. Si la marginal de $F$ es $\theta w$, la identidad de complemento es
+\begin{equation}\label{eq:complement}
+             \E E(w-F)=(1-2\theta)E(w)+\E E(F).
+\end{equation}
+En efecto, basta desarrollar la forma cuadrática. Al multiplicar $F$ por $t\in[0,1]$ la masa y la marginal se multiplican por $t$, y el coste por $t^2$.
+
+\begin{lemma}\label{lem:peel}
+Para probar el teorema~\ref{th:quota} basta considerar la cuota unidad para pesos de masa $k\ge1$ que, cuando $k\ge2$, satisfagan $d_v\le1$ en todo vértice.
+\end{lemma}
+\begin{proof}
+Si $h=0$ tomamos el peso nulo. Mientras queden al menos $2h$ unidades de masa y una vecindad contenga masa al menos $h$, extraemos de ella un subpeso de masa $h$. Se obtiene por proporcionalidad y tiene energía nula. El procedimiento termina en un número finito de pasos, dejando masa $kh\ge h$. Midiendo el resto en unidades de $h$ y poniendo $C=16/27$, la estimación que buscamos es
+\begin{equation}\label{eq:unit}
+                         2k\,\E E(F)\le C .
+\end{equation}
+Elegimos cada pieza extraída con probabilidad $h/M$ y el resto con probabilidad $kh/M$. En el primer caso se toma la pieza entera y en el segundo, la ley del resto multiplicada por $h$. Las marginales se suman incluso en los vértices repartidos entre piezas. El coste medio queda acotado por $(kh/M)h^2 C/(2k)$.
+\end{proof}
+
+\section{Cuando se elige al menos la mitad}\label{sec:small}
+
+Supongamos $1\le k\le2$. Sólo en esta sección dividimos los pesos por $k$ para que la masa total sea uno. Escribamos
+\[
+           z=1/k,\qquad v=1-z,\qquad m=E(w).
+\]
+Hay que elegir una masa $z$ con marginal $zw$ y coste medio $K$ tal que $2K/z^3\le C$. Sean $A$ una vecindad de masa máxima $a$ y $B$ el resto del grafo, de masa $r=1-a$. Para tomar una cantidad dada de una parte utilizamos una fracción constante de su peso. Si la cantidad es nula, tomamos el peso cero, aun cuando la parte esté vacía.
+
+\begin{lemma}\label{lem:big}
+Si $a\ge z$, puede lograrse $2K/z^3\le9/16$.
+\end{lemma}
+\begin{proof}
+Con probabilidad $v$ tomamos masa $z$ de $A$. Con probabilidad $z$ incluimos todo $B$ y completamos en $A$. La fracción media elegida en $A$ vale $(vz+z(z-r))/a=z$. El caso $r=0$ no tiene coste. Si $r>0$, la independencia de $A$ da
+\[
+             K=z\left(E(B)+\frac{z-r}{a}e(A,B)\right).
+\]
+Para $u\in B$ pongamos $b_u=a-d_{w|_A}(u)$. Los extremos $u,u'$ de una arista de $B$ no tienen vecinos comunes en $A$ y cumplen $b_u+b_{u'}\ge a$. Al sumar con el peso de cada arista resulta
+\[
+ a E(B)\le\sum_{u\in B} w_u b_u d_{w|_B}(u)
+          \le r\big(ar-e(A,B)\big).
+\]
+Al despejar $e(A,B)$, el coeficiente de $E(B)$ pasa a ser $z(2r-z)/r$. Según el signo, usamos $E(B)\le r^2/4$ o $E(B)\ge0$. Con $u=r/z\in[0,1]$ llegamos a
+\[
+ \frac{2K}{z^3}\le 2u(1-u)+\frac u2 (2u-1)_+\le \frac9{16}.
+\]
+Los máximos de los dos tramos se alcanzan en $1/2$ y $3/4$, respectivamente.
+\end{proof}
+
+Reunimos en la sección~\ref{sec:check} las comprobaciones escalares que siguen. Conviene conservar los pequeños márgenes positivos para distinguir el caso que determina la constante.
+
+\begin{lemma}\label{lem:minor}
+Si $a\le z$, se puede conseguir $2K/z^3\le C$.
+\end{lemma}
+\begin{proof}
+Elegimos la masa $v$ que se va a omitir. Reducir una mitad aleatoria por el factor $2v$ cuesta a lo sumo $v^2/8$ en promedio, por el lema~\ref{lem:parts}. Para obtener el coste de lo que se conserva basta sumar $(2z-1)m$, por \eqref{eq:complement}. Cuando $a<v$, la cota $2m\le a$ da
+\begin{equation}\label{eq:first}
+       2K/z^3\le k(k-1)(2-k)+k(k-1)^2/4<C .
+\end{equation}
+
+Queda $v\le a\le z$. Si $v=0$, basta $m\le1/4$. En otro caso, tanto en $A$ como en $B$ cabe la cuota $v$. Podemos omitirla entera en una de las dos partes, elegidas con probabilidades $a,r$. Se conserva la marginal y el coste medio de lo omitido es $v^2 E(B)/r$. Como la suma ponderada de los grados en $B$ es $m+E(B)\le ra$, tenemos
+\[
+             E(B)/r\le 1-r-m/r\le1-2\sqrt m .
+\]
+Elegimos la regla de menor coste medio. Así,
+\[
+  2K/z^3\le 2k^2(2-k)m+2k(k-1)^2\min\{1/8,1-2\sqrt m\}.
+\]
+La expresión no decrece hasta $m_0=49/256$ y entre $m_0$ y $1/4$ es convexa en $\sqrt m$. En el punto de cambio usamos
+\begin{equation}\label{eq:second}
+             2k^2(2-k)m_0+k(k-1)^2/4<C .
+\end{equation}
+En $1/4$ queda $k^2(2-k)/2$. La diferencia entre $C$ y este valor es $(3k-4)^2(3k+2)/54$, que se anula en $k=4/3$.
+\end{proof}
+
+\section{Elección de una vecindad}\label{sec:mid}
+
+Volvemos a la cuota uno con masa total $k$. Para $k\ge2$ sean $d=d_w$, $s=k^{-1}\sum_v w_vd_v$ y $m=E(w)=ks/2$. El lema~\ref{lem:peel} nos permite suponer $0\le d_v\le1$. Si $2\le k\le7/3$, al multiplicar una mitad por $2/k$ obtenemos $2k\,\E E(F)\le k/4\le7/12<C$.
+
+Sea $7/3\le k\le3$. Para el tercio aleatorio $Z$ del lema~\ref{lem:parts}, pongamos $p=(3-k)/(2k)$. El peso $F=Z+p(w-Z)$ tiene masa uno y media $w/k$. De $\E J(w,Z)=2m/3$ se deduce
+\begin{align*}
+ 2k\,\E E(F)&\le2k\big((p^2+2p(1-p)/3)m+(1-p)^2k^2/108\big)\\
+            &=\big(1-(k-1)^2/4\big)s+k(k-1)^2/24=:T(k,s).
+\end{align*}
+La cota es creciente en sentido amplio respecto de $s$. Para $s_0=k/3-1/24$ utilizamos
+\begin{equation}\label{eq:third}
+ \begin{aligned}
+           T(k,s_0)&< C &&(7/3\le k\le11/4),\\
+           T(k,1)&< C &&(11/4\le k\le3).
+ \end{aligned}
+\end{equation}
+
+\begin{lemma}\label{lem:middle}
+Si $7/3\le k\le11/4$ y $s_0\le s\le1$, existe una ley proporcional que cumple \eqref{eq:unit}.
+\end{lemma}
+\begin{proof}
+Definimos $D_v=\sum_{u\sim v}w_ud_u$ y escogemos un vértice que maximice $D_v+d_v/3$. Sean $A$ su vecindad, $a=d_v$ y $D=D_v$. Con la distribución $w/k$ en los centros, la media del primer sumando es $\sum_u w_ud_u^2/k\ge s^2$ y la del segundo $s/3$. Puesto que $d_u\le1$, resulta
+\begin{equation}\label{eq:degree}
+       a\ge D\ge D_0:=s^2+(s-a)/3,\qquad
+       a\ge a_0:=(3s^2+s)/4 .
+\end{equation}
+Por independencia de $A$, si $B=V\setminus A$, se tiene $D=e(A,B)$. Ponemos $p=(1-a)/(k-a)$, $F_1=A+pB$ y $R=w-F_1$. En particular,
+\[
+          E(F_1)=pD+p^2(m-D),\qquad E(R)=(1-p)^2(m-D).
+\]
+Con probabilidad $1/k$ tomamos $F_1$. En otro caso elegimos masa uno con marginal proporcional en $R$, cuya masa vale $L=k-1$. La media del conjunto es $(F_1+R)/k$. En $R$ omitimos masa $L-1$ reduciendo una mitad aleatoria, lo que es posible porque $1\le L\le2$. Por \eqref{eq:complement}, el coste medio en $R$ no supera $(2/L-1)E(R)+(L-1)^2/8$. En consecuencia $2k\,\E E(F)$ está acotado por
+\begin{equation}\label{eq:split}
+  U(D)=2\big[pD+\{p^2+(3-k)(1-p)^2\}(m-D)\big]
+                 +\frac{(k-1)(k-2)^2}{4}.
+\end{equation}
+El coeficiente de $D$ tiene el signo de $1-a-(3-k)(k-1)=(k-2)^2-a$. Es negativo, pues $s\ge53/72$ implica $a\ge a_0>9/16\ge(k-2)^2$. Sustituimos por tanto $D$ por $D_0$. La estimación polinómica de la sección~\ref{sec:check} da $(k-a)^2(C-U(D_0))>0$.
+\end{proof}
+
+\section{Cuotas pequeñas y elección sesgada del centro}\label{sec:kernel}
+
+Supongamos $k\ge3$ y pongamos $\mu=w/k$. Todas las integrales de esta sección son sumas finitas respecto de $\mu$. El núcleo simétrico $B(v,u)=k\ind_{v\sim u}$ actúa por $(Bf)(v)=\int B(v,u)f(u)\dd\mu(u)$. Se cumple $B1=d$, $\int d=s$ y $0\le d\le1$. En estas unidades $2k E(\mu f)=\ang f{Bf}$ con el producto escalar de $L^2(\mu)$. Si $s\le C$, basta tomar $\mu$ de manera determinista.
+
+Para $C\le s\le1$ definimos
+\[
+  \delta=d-s,\qquad
+  g_v=\frac{k-d_v}{k-s},\qquad \lambda=\frac{2}{\max\{3,5-3s\}},
+  \qquad R_v(u)=\frac{B(v,u)-d_v}{g_v}.
+\]
+Elegimos $v$ con probabilidad $g_v\mu_v$ y ponemos
+\begin{equation}\label{eq:bias}
+             F_v(u)=\mu_u\big[1+\lambda(R_v(u)-\delta_u)\big].
+\end{equation}
+
+\begin{lemma}\label{lem:bias}
+La regla \eqref{eq:bias} da una ley proporcional de masa uno.
+\end{lemma}
+\begin{proof}
+La función $g$ es positiva y tiene integral uno. Cada fila $R_v$ tiene integral cero, mientras que la media de las filas al variar el centro es $\delta$. Esto prueba las condiciones de masa y marginal. La elección de $g_v$ hace que en toda arista la fila valga $k-s$, cualquiera que sea el centro. Por tanto,
+\[
+ -\frac{k-s}{k-1}-(1-s)\le R_v(u)-\delta_u\le k .
+\]
+Basta exigir $\lambda\le(k-1)/(2k-1-ks)$ y $\lambda\le(k-1)/k$. Ambas cotas son crecientes en sentido amplio para $k\ge3$ y su mínimo en $k=3$ es precisamente $\lambda$. Así, el corchete de \eqref{eq:bias} pertenece a $[0,k]$.
+\end{proof}
+
+Para calcular el coste usaremos las cantidades
+\[
+ V_0=\int\delta^2,\qquad W=\int\frac{\delta^2}{k-d},\qquad
+ H=\ang{\delta}{B\delta},\qquad
+ U=\left\langle\frac{d\delta}{k-d},B\delta\right\rangle .
+\]
+El subíndice distingue la varianza $V_0$ del conjunto de vértices.
+
+\begin{lemma}\label{lem:variance}
+Para la ley \eqref{eq:bias} se tiene $2k\,\E E(F_v)=s+\lambda^2 T$, con
+\begin{equation}\label{eq:var}
+  T=-s^3-s\left(\frac{k^2W}{k-s}+2V_0\right)-3H-2U .
+\end{equation}
+\end{lemma}
+\begin{proof}
+El término lineal se anula en promedio por la condición sobre las marginales. Para centrar el término cuadrático restamos la forma cuadrática de la fila media. Como $B(v,\cdot)$ está soportada en un conjunto independiente, su forma cuadrática es cero. Quedan los términos
+\begin{align*}
+ T&=\E\ang{R_v}{BR_v}-H
+   =\int \frac{s d_v^2-2d_v(Bd)_v}{g_v}\dd\mu(v)-H\\
+  &=-s\int d^2/g-2\ang{d/g}{B\delta}-H .
+\end{align*}
+De $d/g=d+d\delta/(k-d)$ y $\ang{1}{B\delta}=\ang d\delta=V_0$ resulta $\ang{d/g}{B\delta}=sV_0+H+U$. Por último, en cada vértice,
+\[
+ \frac{d^2}{g}
+   =s^2+\frac{s(2k-s)}{k-s}\delta+
+          \frac{k^2}{k-s}\frac{\delta^2}{k-d}.
+\]
+La integral anula el término central y se obtiene \eqref{eq:var}.
+\end{proof}
+
+El operador $B$ es contractivo. La desigualdad de Cauchy da $(Bf)^2\le d\,B(f^2)\le B(f^2)$ punto a punto y $\int B(f^2)=\int df^2\le\int f^2$. Por consiguiente $-H\le V_0$ y $|U|\le V_0/(k-1)$. Otra estimación, útil si la varianza es grande, se obtiene al desarrollar la forma cuadrática de la función no negativa $1-d$,
+\[
+              0\le \ang{1-d}{B(1-d)}
+                =s(1-s)^2-2(1-s)V_0+H .
+\]
+De $W\ge V_0/k$, $k/(k-s)\ge1$ y $2/(k-1)\le1$ se sigue que
+\[
+ T\le -s^3+(1-3s)V_0+
+       3\min\{V_0,s(1-s)^2-2(1-s)V_0\}.
+\]
+Las pendientes respecto de $V_0$ son $4-3s>0$ y $3s-5<0$. El máximo se alcanza en la intersección $V_*=s(1-s)^2/(3-2s)$. Sólo falta comprobar
+\begin{equation}\label{eq:last}
+             s+\lambda^2\big[-s^3+(4-3s)V_*\big]<C
+                        \qquad(C\le s\le1).
+\end{equation}
+
+\section{Un certificado polinómico breve}\label{sec:check}
+Detallamos las comprobaciones exactas, incluidos los extremos de todos los intervalos. Para \eqref{eq:first}, \eqref{eq:second} y \eqref{eq:third}, restamos de $C$ la expresión que precede a la desigualdad estricta. En \eqref{eq:split} tomamos $(k-a)^2(C-U(D_0))$ y sustituimos
+\[
+ k=(28+5t)/12,\qquad s=s_0+(1-s_0)u,\qquad
+ a=a_0+(1-a_0)v .
+\]
+Esta aplicación lleva el cubo unidad sobre todo el dominio. Su última coordenada tiene grados a lo sumo $(2,2,1)$. Para acotar el grado del polinomio resultante pongamos $n=k-a$ y $L=k-1$. Tenemos
+\[
+ n^2 U(D_0)=
+ 2\big[mn^2-Ln(2m-D_0)+(4-k)L^2(m-D_0)\big]+
+ n^2 L(k-2)^2/4.
+\]
+Los grados no exceden de $(7,5,2)$. En \eqref{eq:last} multiplicamos el margen por $(3-2s)\max\{3,5-3s\}^2$, que es estrictamente positivo.
+
+Llevamos cada intervalo al segmento $[0,1]$ mediante un cambio afín. Para $P(x)=\sum_{j=0}^n b_j x^j$ utilizamos los coeficientes
+\begin{equation}\label{eq:bernstein}
+          c_i=\sum_{j=0}^i b_j\binom ij\big/\binom nj
+                           \qquad (0\le i\le n).
+\end{equation}
+En efecto $P(x)=\sum_i c_i\binom ni x^i(1-x)^{n-i}$, como se ve al desarrollar $x^j(x+(1-x))^{n-j}$. En el cubo aplicamos \eqref{eq:bernstein} sucesivamente a cada variable. Las funciones de estas bases son no negativas y suman uno. El cuadro recoge los coeficientes mínimos. En las dos primeras filas las cuatro entradas corresponden, por orden, a $[1+j/4,1+(j+1)/4]$, $0\le j<4$.
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{@{}ccl@{}}
+\toprule
+Estimación & Grado & Mínimo de cada tramo\\
+\midrule
+\eqref{eq:first}&$3$&
+ $\frac{2341}{6912},\ \frac{107}{864},\ \frac{127}{6912},\ \frac{1}{108}$\\
+\eqref{eq:second}&$3$&
+ $\frac{27527}{221184},\ \frac{1885}{27648},\ \frac{5533}{110592},\ \frac{11813}{221184}$\\
+\eqref{eq:third}&$3$& $\frac1{144},\ \frac{101}{13824}$\\
+\eqref{eq:split}&$(7,5,2)$& $\frac{1072051}{50331648}$\\
+\eqref{eq:last}&$4$& $\frac{22}{81},\ \frac{11}{324},\ \frac{19}{324}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Los dos tramos de \eqref{eq:third} son los del enunciado. En \eqref{eq:last} los puntos de división son $C,2/3,5/6,1$. En total se comprueban $32+8+144+15=199$ coeficientes. Para reproducir la tabla por otra vía, se evalúa cada polinomio en $i/n$, $0\le i\le n$, y se resuelve en $\Q$ el sistema de matriz $\big[\binom nj(i/n)^j(1-i/n)^{n-j}\big]_{i,j=0}^n$. En el caso tensorial se procede coordenada a coordenada. La unicidad de la interpolación garantiza que la matriz sea invertible.
+
+\begin{proof}[Demostración del teorema~\ref{th:quota}]
+Los lemas~\ref{lem:big} y~\ref{lem:minor} cubren $1\le k\le2$. La sección~\ref{sec:mid} resuelve $2\le k\le3$ y la sección~\ref{sec:kernel} se ocupa de $k\ge3$. El cuadro acredita todas las estimaciones escalares usadas. Basta aplicar el lema~\ref{lem:peel}. La arista del ejemplo inicial demuestra la optimalidad.
+\end{proof}
+
+\section{Cómo completar un corte}
+
+Para un peso $w$ de masa uno sea $\rho=2E(w)$. Denotamos por $\beta$ el mínimo de $E(f)$ sobre los pesos $0\le f\le w$ con $|f|=1/2$, que forman un politopo compacto no vacío. El teorema de selección permite imponer restricciones cuando se busca estimar este mínimo a la escala de la conjetura de Erd\H{o}s.
+
+\begin{corollary}\label{cor:cut}
+Sea $X+Y=w$ una descomposición cualquiera en pesos no negativos, con $|X|=1/2-t$, $|Y|=y=1/2+t$ y $0\le t\le1/2$. Escribamos $q=E(X)$, $j=E(Y)$, $c=J(X,Y)$ e $i=q+j$. Se cumple
+\begin{equation}\label{eq:cut}
+     \beta\le q+(t/y)c+\frac{8t^3}{27y},\qquad
+     2y(j+\beta)\le i+\rho t+\cst t^3 .
+\end{equation}
+\end{corollary}
+\begin{proof}
+Elegimos en $Y$ una masa $t$ mediante la ley proporcional del teorema~\ref{th:quota}. Cada $X+F$ es una mitad admisible. Al tomar esperanzas en $E(X+F)=q+J(X,F)+E(F)$ obtenemos la primera cota. Para la segunda basta sustituir $\rho=2(i+c)$.
+\end{proof}
+
+En general, si $w$ vuelve a tener masa $M$,
+\[
+ \min_{0\le F\le w,\ |F|=h}\big[E(F)+c^\top F\big]
+     \le \frac{8h^3}{27M}+\frac hM c^\top w .
+\]
+El campo de precios $c$ puede ser cualquier vector real fijado antes del sorteo. Basta repetir el argumento de la media. El ejemplo de la arista determina la constante cúbica cuando se prescriben las marginales. En un corte sujeto a una condición de minimalidad puede haber holgura en \eqref{eq:cut}. Por sí sola esta desigualdad no alcanza la cota conjeturada $\beta\le1/50$. Queda por determinar la mejor constante con restricciones adicionales sobre el peso residual, por ejemplo una cota para su grado máximo.
+
+\appendix
+\section{Una bisección por promedio de grados recíprocos}\label{app:two}
+
+Separamos el argumento de particiones porque para el lema~\ref{lem:parts} bastan los resultados publicados. Las constantes para dos y tres partes se deben a Balogh, Clemen y Lidick\'y \cite{BCL}. Conservamos su idea de completar conjuntos independientes en proporción al peso restante. En el caso de la bisección, la elección del centro que sigue evita distinguir los grafos casi regulares.
+
+\begin{proposition}\label{pr:two}
+Si $w\ge0$ y $|w|=1$, existen $A,B\ge0$ tales que $A+B=w$, $|A|=|B|=1/2$ y $E(A)+E(B)\le1/16$.
+\end{proposition}
+\begin{proof}
+Escribamos $D_v=d_w(v)$ y $r=2E(w)$. Si $r\le1/4$ basta tomar $A=B=w/2$. Si algún grado $D_v$ es al menos $1/2$, elegimos $A$ de masa $1/2$ dentro de esa vecindad. Entonces $E(A)=0$ y $E(B)\le |B|^2/4$ por la desigualdad ponderada de Mantel. En efecto, como $d_B(i)+d_B(j)\le |B|$ sobre cada arista,
+\[
+ 4E(B)^2\le |B|\sum_i B_i d_B(i)^2\le |B|^2 E(B).
+\]
+Supongamos en adelante que $r>1/4$ y que todos los grados son menores que $1/2$. Definamos
+\[
+ U_v=\sum_{\substack{x\sim v\\D_x>0}}\frac{w_x}{D_x},\qquad
+ g(d)=1+\frac{15}{2}(d-r).
+\]
+Al invertir el orden de las sumas se obtiene
+\[
+\sum_v w_v U_v=\sum_{x:D_x>0} w_x\le1,\qquad \sum_v w_v g(D_v)=1 .
+\]
+Elijamos $v$ de peso positivo con $U_v\le g(d)$, donde $d=D_v$. En particular $d\ge r-2/15>1/10$. Cada vecino $x$ de $v$ cumple $D_x\ge w_v>0$. Por tanto $T=\sum_{x\sim v} w_xD_x>0$ y la desigualdad de Cauchy da
+\begin{equation}\label{eq:cauchy}
+              d^2\le T U_v\le T g(d).
+\end{equation}
+
+Tomamos para $A$ la vecindad entera y una fracción $p=(1/2-d)/(1-d)$ del peso de cada vértice restante. La vecindad es independiente, de modo que $T$ coincide con el coste de las aristas que salen de ella. Resulta
+\begin{align*}
+ E(A)+E(B)&=pT+\big(p^2+(1-p)^2\big)(r/2-T)\\
+          &=\frac1{16}+\frac{N-8dT}{16(1-d)^2},\\
+ y&=1-2d+2d^2,\qquad N=y(4r-1)+d^2 .
+\end{align*}
+La elección de $g$ hace que el resto al completar el cuadrado tenga un cero doble en $d=1/3$. En concreto,
+\begin{align*}
+ 480y(8d^3-g(d)N)
+   &=\big(30y(4r-1)+15d^2-(60d-7)y\big)^2\\
+   &\quad +(3d-1)^2 Q(d),\\
+ Q(d)&=-49+742d-2249d^2+2960d^3-1600d^4.
+\end{align*}
+En $[1/10,1/2]$ los coeficientes de Bernstein de grado cuatro de $Q$, de izquierda a derecha, son
+\[
+        \frac{551}{100},\quad \frac{4297}{100},\quad
+        \frac{12473}{300},\quad \frac{769}{20},\quad \frac{119}{4}.
+\]
+Se deduce que $g(d)N\le8d^3\le8dTg(d)$ por \eqref{eq:cauchy}. Basta dividir por $g(d)>0$.
+\end{proof}
+
+\section{Tres columnas y un certificado sobre siete posiciones}\label{app:three}
+
+\begin{proposition}\label{pr:three}
+Todo peso no negativo $w$ de masa uno se descompone en tres columnas no negativas $X_i$ de masa $1/3$ que cumplen $\sum_i E(X_i)\le1/36$.
+\end{proposition}
+
+Usaremos las tres elecciones de vecindades que intervienen en \cite[lema 5.2]{BCL}. Buscamos una comprobación exacta y breve al nivel necesario para la selección. En el caso de grados pequeños basta una hipótesis sobre los grados, sin imponer cota alguna al número de independencia. Prescindimos del ahorro uniforme adicional del lema citado.
+
+\begin{proof}
+Si alguna vecindad tiene masa al menos $1/3$, extraemos de ella una columna y aplicamos la proposición~\ref{pr:two} al resto normalizado. El coste no supera $(2/3)^2/16=1/36$. Supongamos ahora que $D_v\le1/3$ para todo $v$ y que la descomposición del enunciado es imposible.
+
+Tomemos siete muestras independientes $a,b,c,x,y,z,t$ de ley $w$. En los productos, $uv$ denota el indicador de adyacencia entre $u$ y $v$. Hablamos de posiciones del muestreo y admitimos que varias correspondan al mismo vértice. Al condicionar por las seis primeras se ve que tienen esperanza no negativa las dos expresiones siguientes.
+\begin{align*}
+ L_1&=(1-3at)(ab)(ac)(ax)(ay)(az),\\
+ L_2&=5(1-3at)(ac)(ax)(ay)(az)(bc)(bx)(by)(bz).
+\end{align*}
+En efecto, el factor que depende de $t$ tiene media $1-3D_a$. La multiplicidad cinco corresponde a las cinco posiciones disponibles para el segundo centro al promediar sobre los órdenes.
+
+Para definir $L_3,L_4,L_5$ usamos el cuadro siguiente, donde $N_a=N(a)$ y análogamente para $b,c$. Cuando no se cumpla la condición, el valor de la fila será cero.
+\[
+\begin{array}{c@{\quad}l@{\qquad}ccc}
+\toprule
+&\text{condición}& A_1&A_2&A_3\\
+\midrule
+ L_3 & ab=ac=bc=0 & N_a & \varnothing &\varnothing\\
+ L_4 & ab=1 & N_a & N_b &\varnothing\\
+ L_5 & ab=1,\ ac=bc=0 & N_a & N_b\setminus N_c & N_c\setminus N_a\\
+\bottomrule
+\end{array}
+\]
+En cada fila los $A_i$ son conjuntos independientes y disjuntos, pues si $ab=1$ se tiene $N_a\cap N_b=\varnothing$. Sean $B$ el resto, $s=|B|$ y $u_i=|A_i|\le1/3$. Identificamos de nuevo cada conjunto con el peso restringido a él. Para $s>0$ tomamos
+\[
+ X_i=A_i+\frac{1-3u_i}{3s}B .
+\]
+Si $s=0$, todas las masas $u_i$ valen $1/3$ y los tres conjuntos independientes contradicen ya la hipótesis. Si $s>0$ las columnas tienen masa común y suman $w$. Para cada fila activa escribimos $q_i(v)=1-3\ind_{A_i}(v)$ y le asignamos el valor
+\begin{equation}\label{eq:payment}
+\begin{aligned}
+ &-\ind_B(z)\ind_B(t)\\
+ &\ + (xy)\sum_{i=1}^3 \Big[
+  6 q_i(z)\ind_B(t)
+    \big(\ind_{A_i}(x)\ind_B(y)+\ind_B(x)\ind_{A_i}(y)\big)\\
+ &\hspace{42mm}+2q_i(z)q_i(t)\ind_B(x)\ind_B(y)\Big].
+\end{aligned}
+\end{equation}
+La esperanza condicional dados $a,b,c$ es
+\begin{align*}
+ -s^2+\sum_i\big(12s(1-3u_i)J(A_i,B)+4(1-3u_i)^2 E(B)\big)
+ &=s^2\Big(36\sum_i E(X_i)-1\Big).
+\end{align*}
+Hemos usado $J(B,B)=2E(B)$ y $E(A_i)=0$. Bajo la hipótesis de contradicción la expresión es no negativa. Por consiguiente cada $L_i$ tiene media no negativa.
+
+Describimos los sumandos restantes y la comparación entera. Para $r\in\{1,3,5\}$, las $r$ primeras posiciones, en su orden, hacen de raíces. Las siguientes forman dos listas consecutivas de longitud $(7-r)/2$. El anexo \texttt{anc/partition-squares.json} contiene uno, tres y catorce bloques, respectivamente. Cada bloque consta de una máscara para las raíces, una función de las extensiones y una familia de vectores enteros $F_j$. Si no coincide la máscara, el bloque aporta cero. En caso de coincidencia se toma el producto escalar de los vectores que corresponden a las dos extensiones. Sea $K$ la suma de las aportaciones. Dadas las raíces, los dos vectores de un bloque son independientes y de igual distribución. La media de su producto escalar es el cuadrado de la norma de su media condicional común. En particular $\E K\ge0$.
+
+Los índices empiezan en cero y el primer bit es el de menor peso. Para una lista $R$ se recorre cada par $(i,j)$ por orden creciente de $j$ y, dentro de cada columna, de $i<j$. Así se forma el campo \texttt{key} de las raíces. Para la extensión $W$ se escriben primero las adyacencias a $R$ de cada vértice de $W$, siguiendo el orden de las raíces, y a continuación los bits internos de $W$. En la dirección entera que resulta, la tabla \texttt{tag} indica la fila de \texttt{F}. Las aristas entre las dos extensiones no intervienen.
+
+Formemos $L=\sum_i b_i L_i$ con los siguientes coeficientes positivos, por orden.
+\[
+\begin{gathered}
+ 6\cdot5448623422,\quad 6\cdot550535257,\quad 6027862,\\
+       3\cdot1452168419,\quad 3\cdot16726823478 .
+\end{gathered}
+\]
+Para cada grafo $H$ sin triángulos sobre siete posiciones la comparación entera da
+\begin{equation}\label{eq:107}
+ \sum_{\pi\in S_7}\left(
+   \frac{K(\pi H)}{36\cdot10^{14}}+
+   \frac{L(\pi H)}{6\cdot10^6\cdot7!}\right)
+ \le -\frac{174998209249931}{175000000000000}.
+\end{equation}
+Para reproducir la comprobación de \texttt{anc/check\_partitions.py}, se parte del grafo vacío y se añade cada vértice etiquetado uniéndolo a un conjunto independiente, recorriendo todas las elecciones posibles. Al borrar el último vértice se ve que cada grafo permitido aparece una sola vez. En orden siete hay $133\,501$ grafos. Se elige uno que no se haya tratado, se forma su órbita con las $7!$ permutaciones y se marca la órbita completa. Calculamos ambas sumas enteras sobre ella y las multiplicamos por $7!$ dividido por el tamaño de la órbita. El máximo de las $107$ expresiones coincide con el segundo miembro de \eqref{eq:107}. El grafo muestreado no contiene triángulos, ni siquiera cuando se repiten vértices. Como su ley es invariante por permutación, al tomar esperanzas se contradice la no negatividad demostrada.
+\end{proof}
+
+Para elegir los cuadrados partimos del fichero de solución de \cite{BCLdata} correspondiente al lema 5.2. Sumamos $10^{-10}I$ a los bloques numéricos, los factorizamos y redondeamos los factores triangulares a escala $10^7$, multiplicando luego cada factor redondeado por $6/(((7-r)/2)!)$, es decir, por $1,3,6$ para $r=1,3,5$ respectivamente. Esta operación sólo explica cómo se eligieron los vectores. La prueba usa los enteros y la comparación \eqref{eq:107}. No hay que suponer la factibilidad de la solución en coma flotante ni acotar el error de redondeo.
+
+\section{Partes enteras y verificación formal}\label{app:round}
+
+Un argumento de redondeo permite recuperar los enunciados sin pesos y aclara por qué ambas formulaciones son intercambiables en este problema.
+
+\begin{lemma}\label{lem:integral}
+Sea una matriz no negativa con una fila por vértice, sumas de fila uno, sumas de columna enteras y a lo sumo tres columnas. Se puede sustituir por una matriz de ceros y unos conservando las sumas de filas y columnas, sin aumentar la suma de las energías de las columnas.
+\end{lemma}
+\begin{proof}
+Unamos cada fila con las columnas en que tenga una entrada estrictamente entre cero y uno. La integridad de las sumas excluye los vértices de grado uno en este grafo bipartito. Si hay aristas, existe un ciclo simple, de longitud cuatro o seis. A lo largo de él sumamos y restamos $t$ de forma alternada. Cada columna afectada varía en la dirección de una diferencia de dos vectores coordenados, cuya energía vale cero o $-1$. Por tanto la suma de energías es cóncava en $t$. El intervalo máximo que conserva la no negatividad contiene el cero en su interior. En cada extremo se anula alguna entrada positiva. Al elegir el extremo de menor coste disminuye el soporte y no aparece ninguna entrada positiva nueva. Basta iterar.
+\end{proof}
+Para un grafo de orden positivo $n$ divisible por $j=2$ o $3$, aplicamos las proposiciones~\ref{pr:two} y \ref{pr:three} con pesos uniformes, multiplicamos las columnas por $n$ y usamos el lema. Obtenemos clases de tamaño $n/j$ con un total de a lo sumo $n^2/(4j^2)$ aristas internas. En sentido inverso, la aproximación del lema~\ref{lem:parts} funciona aunque sólo se conozca el resultado para múltiplos de $j$ suficientemente grandes.
+
+\subsection*{Reproducción y alcance}
+Los programas \path{anc/check_selection.py} y \path{anc/check_partitions.py} se ejecutan sin argumentos, con Python 3.10 o posterior y sin optimización. Sólo requieren la biblioteca estándar y usan aritmética entera o racional. El primero comprueba la interpolación según el orden de los cinco grupos $3,4,5,6,9$ del cuadro. El segundo sólo necesita los cuadrados enteros y la codificación del apéndice~\ref{app:three}. Reconstruye los grafos y las tres elecciones de columnas con independencia de la prueba formal.
+
+En Lean 4.21.0, \path{L128.Selection.selection} deduce el teorema de selección de los dos enunciados sobre particiones. Esta implicación y el ejemplo óptimo de una arista, \path{L128.Selection.sharpness}, sólo usan los fundamentos estándar. En el espacio de nombres \path{L128.Balance}, las pruebas \texttt{two}, \texttt{three} y \texttt{round} establecen las dos desigualdades ponderadas y el redondeo cuando todas las columnas suman el mismo entero, que es el caso que se necesita aquí. De ellas se obtienen \texttt{selection}, \texttt{linear\_selection} y \texttt{cut\_selection} sin hipótesis externas de partición. Para las tres columnas se emplea evaluación compilada (\path{Lean.ofReduceBool}) en los productos enteros de matrices y en dos lotes de sumas de Gram de \eqref{eq:107}. Se demuestran por separado las identidades algebraicas, su correspondencia con el muestreo con reposición y los signos finales. En las comprobaciones compiladas se confía en el evaluador de Lean además de en su núcleo. Para los cálculos, la programación y la redacción se emplearon sistemas de álgebra computacional, asistentes de demostración y herramientas de inteligencia artificial.
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

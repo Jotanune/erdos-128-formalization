@@ -1,0 +1,470 @@
+{
+  "Erdos128.BCLTransfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "125fa59ae06c6a9ab1b5ed8d3d8cbf2127c122311a60caa8fea0a57b7253b0c9"
+  },
+  "Erdos128.BCLWeightedTransfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "a231259e1747b61f7d8d876fe71e0048a8b4616a954ec4f870122e47018afcff"
+  },
+  "Erdos128.BoundaryGuard": {
+    "axioms": [],
+    "sha256": "bcd309a8b32595d9b5511b4c502da42ed41bd8003ad582ac67d3f5f478bc2108"
+  },
+  "Erdos128.CutHalves": {
+    "axioms": [],
+    "sha256": "5a2d0e352f66fbd605a536d92ca0e54ab68ff1ec4603ed57fe73b12f159f207a"
+  },
+  "Erdos128.Definitions": {
+    "axioms": [],
+    "sha256": "43f3750bd8390431d178d9c014b40d1da347ae529c0a91899d821017dec554dc"
+  },
+  "Erdos128.DegreeLaw": {
+    "axioms": [],
+    "sha256": "5b813430a3ed588fca4cf12feca02e652f5dab32b1fb5baa95e558de07151282"
+  },
+  "Erdos128.DeletedCutCompletion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "4901ab9c4ceaf150317dbf1ed3330cd89a64698f4860b821f2813ece4d8dd288"
+  },
+  "Erdos128.EdgeVariance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "7e00a68e402e7ff609d3d8257f4fad3261cea754e407ab0c4895a3f02b68e392"
+  },
+  "Erdos128.GramFactor": {
+    "axioms": [],
+    "sha256": "58a62122e2f5895a9aba55512e8c87ce7be31aecfcf8256d72e9da6fc10f5ccd"
+  },
+  "Erdos128.GraphMoment": {
+    "axioms": [],
+    "sha256": "84df76e493a4f23e47b4b6160e984519606721817aaa34c1d158c112d2b71ca7"
+  },
+  "Erdos128.IndependentCompletion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "d7102f9a4e2186aec7633d37760d16fcaa4a8aa333aa89cd7a15a46aaa07963f"
+  },
+  "Erdos128.MixedMoment": {
+    "axioms": [],
+    "sha256": "ddc8f1ad36c8a5595e1004ee9780ab9dc21b93ce51302f36cc4eaaa6098ff9cd"
+  },
+  "Erdos128.NormalizedMoment": {
+    "axioms": [],
+    "sha256": "5a467eb3df84df7541b6e747b9a0e6c21c006f13541a7d4a7054a3e1c3174cfc"
+  },
+  "Erdos128.OriginalDomain": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "9c6fe5415020afed9cd2b6a8d1c8c1806be602ef0de9e4f95cb616827a434481"
+  },
+  "Erdos128.OriginalMoment": {
+    "axioms": [],
+    "sha256": "088e1436d807410f81d7ba64eb0f7550c5ab8ed638d32e498a86b7ca9e6e2542"
+  },
+  "Erdos128.OuterReduction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "86519e8a02a28bd2e533c1bfd1fdbabfce185963737a1d1dc7caa1606cac46a4"
+  },
+  "Erdos128.PhysicalDuality": {
+    "axioms": [],
+    "sha256": "53e9886ca93712d57a1b02744f9380599d812cbc8871122eb253955f695d569f"
+  },
+  "Erdos128.PureProfiles": {
+    "axioms": [],
+    "sha256": "0aa48d33a5d6bf221e1d3d5ca3db3ee734e4cfc7ba622fec65994b0f2f9d7285"
+  },
+  "Erdos128.UniformPurity": {
+    "axioms": [],
+    "sha256": "3fa894ff2bfeb61b881a061c3cae86af201bc769804f83325e8005004eecafab"
+  },
+  "Erdos128.WeightedMantel": {
+    "axioms": [],
+    "sha256": "3e2193c6a655c161abe88a0d4a301803a845978900ea12c8560a27e8866be0a3"
+  },
+  "Selection.Basis": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "6f6d5018b8ec59076047fcb1129552191f94e600cdd6076998dd40bdbbc8874f"
+  },
+  "Selection.Bernstein": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "a8ff1e6899f3ba61bba84065d200bd3271495e1d887ef731d98d46006608b9d3"
+  },
+  "Selection.Big": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "da27344b2212c3ae11712ef686d94b601b2e1ad7bc6acc2cd26362e03b649c2e"
+  },
+  "Selection.Center": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "a03c8a8547d2ccb367423cf7fa4af4811cdae01118b1502f620fbd920c9b735c"
+  },
+  "Selection.Charges": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "fb51d3497cf11fa72cbc8e03e5e203b376a57e0e524dab5016872576034bba08"
+  },
+  "Selection.Columns": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "9a36f58ce5a3cfc0b7eb70017cb768707ef1718b12204df1c23182c50f0ff824"
+  },
+  "Selection.Contraction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "65361dc9e555c356f8a0d6ae59a918573b045931646661c2b4cf800ed41e0575"
+  },
+  "Selection.Corollaries": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "printed": "'L128.Selection.linear_selection' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Selection.cut_selection' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "sha256": "78af67f45708f4f70beca73809df855742509bb03c1e7c3be1fe847126f727f4"
+  },
+  "Selection.Cut": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "5e72d76d4dc8eb52ee8262ceec62f582eb3b3f0735edec0577b068e394a02609"
+  },
+  "Selection.Direct": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "a85407b26408f578e68ef1589a6bf1eae6d89aaa9e27cc8817fafe42cf8a9abb"
+  },
+  "Selection.Feasible": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "032ef5872580c1ba2bc1847df139a32d191995b800d2069fdd6ab9e533e5332c"
+  },
+  "Selection.FinalGap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "b19e2dd4d5cd9d0da05ba9f26feb7d6ab829b48b48e23e4456991651374ffd05"
+  },
+  "Selection.Input": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "printed": "'L128.Selection.Partitions' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "sha256": "0b5eaa65c34e19a619fd552d6b94becec92a7f6c46cf45ebb570b80df595d83d"
+  },
+  "Selection.Kernel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "2af4931c67150f36d8842ba5bbc64690929c8aed9377dfa23659de4f7ad2d707"
+  },
+  "Selection.Laws": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "2a94ccc883c1c0fa7ff85c579d8aef010beeb198f2896da4862b486ec36c21d1"
+  },
+  "Selection.Main": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "printed": "'L128.Selection.no_large_site' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Selection.remove_sites' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Selection.selection' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "sha256": "0da70749c82601fe465cdab69f10f735681bb3a2f5e41f9f5ec8d62f02e676dd"
+  },
+  "Selection.Majority": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "7f92be02f6895d3f6a56168d7b2c588bad8243740d679c5bae2bfc116d2ce0bd"
+  },
+  "Selection.Middle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "584c907835d959979afbdc92678063405f221234606b39dbd2fb8b374e46f8d7"
+  },
+  "Selection.Minor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "7f88c341071d16825eb8f90bdfe4f983415939168228cb6be3b56c02f741f2fb"
+  },
+  "Selection.MinorGap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "8e306d61992b8c97fd5dad374d4edf1d933e60ef85fa6ff14edc30ee320016a9"
+  },
+  "Selection.Sharpness": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "printed": "'L128.Selection.oneEdge_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Selection.edge_floor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Selection.edge_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n'L128.Selection.sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "sha256": "57fcf7f772fcaaf15ceb2ed156565bf08052ec2615a34febb7678db7e62c71e6"
+  },
+  "Selection.Small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "a0c814cd22f70eeec5bbac14c5a725a09825bf8232ef731676f726cc9be5225f"
+  },
+  "Selection.SplitEdge0": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "8fe82ad6be7efabf7af470d0fcc83daf08cddc09acbd8741db2c89228f0e46ab"
+  },
+  "Selection.SplitEdge1": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "bfdcb16a9d1f2976ff64649718d1232e0bc59fc1aa6a76174442b4f3094c5ca1"
+  },
+  "Selection.SplitEdge2": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "3d423f1c16d167f61b8a130181f358842b8e1589e046f94b18e894be0077d9d3"
+  },
+  "Selection.SplitFormula": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "4a19a532ba9eee7c33dd2a9a621a75fbee1dc91ecc385d2d4e099e3c4efc3681"
+  },
+  "Selection.SplitGap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "9812c2298e943f49c794c53cdd1fd5bb90504e12c08c5c0a6cc582b5274814bd"
+  },
+  "Selection.SplitLayer0": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "e0bd20701f9f8262842fd80b7b6040e7156616c881d4bade3fbca1a2a64f0811"
+  },
+  "Selection.SplitLayer1": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "c4f1d64802f9e7230124993a3a4990393fe16686d84222a7c9f0b6d4c947cbb0"
+  },
+  "Selection.SplitLayer2": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "ceeafb215b97f48531b57e4755463d66df3003a35953460df8f05f164831ffd7"
+  },
+  "Selection.ThirdGap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "ae787a8d3f8d3148e93bddd410057e2055a64a4763505bd30f1773888eaf60e1"
+  },
+  "Selection.Transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "5a9c955149841bc56b4181eaaebae4964591016ea1579946ddbd1de549a6fce3"
+  },
+  "Selection.UnitData": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "cf5470349f24ae067ff14f394f3d78aa0542469ee6313ef66e86de64ba6548ea"
+  },
+  "Selection.Variance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "e531185ac904244431c08ccac90d98aa528dd51064b6d9a3237f3f9db6c280e7"
+  },
+  "Universal.Centered": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "4235c98ddfd8d033c2fedbeab87335c1567cb52c944e136329732f8d5465358a"
+  },
+  "Universal.Deletion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "651473730535b4e3dde52ff68e0db9a556abb2692bfae0e50ff2b30c0343afea"
+  },
+  "Universal.Density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "5f248d0966b0cae88303b6d1bec5ac1207d4b38133a4b2018d69ba0e9c7dfac8"
+  },
+  "Universal.Filling": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "bc1a2b11a25fb918655f51a0099f72f1d7bf7e10eefd7e4c3583d0d5af6735db"
+  },
+  "Universal.Moments": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "1fd700f2f3b4989347f3bc6a54799150ce44b536947ba1daec9cca2822725ce2"
+  },
+  "Universal.Quota": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "7d0e6c7c777f97c2a98991516dc602807a7e74a24fd99a7219d44800faf84302"
+  },
+  "Universal.Sampling": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "cd077ac53183d5dfd6d24744923b6f8d04e5be0eba0eb7369a2ba1af2a369a7c"
+  },
+  "Universal.SignedHalf": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "02074584d65b4630903b1496b23212ff2b29859612741c9a1bedb51e069888fc"
+  },
+  "Universal.SmallQuota": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "f6fb3e812a6893662beae0ee4b2d3e635af37f103dae470bca4a93e00a1e22f6"
+  },
+  "Verify.Bernstein": {
+    "axioms": [],
+    "sha256": "9bee174ee64760dbe9afea0b95f083b38551a8d4eeed3620b422b4aecf8358ed"
+  },
+  "Verify.Cover": {
+    "axioms": [],
+    "sha256": "c4beab3fd36fb7aa1d0c2e1af26d2b09a39679c9caba17ce2d6edaa2d29b826c"
+  },
+  "Verify.Flags": {
+    "axioms": [],
+    "sha256": "1545350b6c2a45687aa5dbb55ab78ed8db3407b61ed88f3b6c3c3872ed814cd9"
+  }
+}

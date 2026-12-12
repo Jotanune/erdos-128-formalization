@@ -1,0 +1,132 @@
+{
+  "review_date": "2026-12-12",
+  "paper": "three_colours",
+  "languages": {
+    "en": {
+      "pages": 10,
+      "displayed_equations_and_tables": 40,
+      "minimum_ink_to_page_edge_at_105dpi_in_pixels": 105,
+      "sha256": {
+        "three_colours_en.tex": "b74373963806f0a93b2ab3dd2d2e4591e26d7fcb90a50b3a7aa910f872127da8",
+        "three_colours_en.bbl": "47a7de7c91b9051113553317e53182c7119b8c5d7e8734fd9d204e1d40142d54",
+        "references.bib": "9b5fdb87b663d986e894c882e167cae1d7ff92901c839b132713b97d188f0fa2",
+        "three_colours_en.pdf": "79561fcba4b852287f40c6cdd4a880b81818f53bb3cd35e41ca519a421520368",
+        "three_colours_en_arxiv.tar.gz": "d1c17bd8e09236df10b949c190c92a5f3df4a7afe239f0b3d1ad829f02611537",
+        "anc/density607.json.gz": "337338912dd1cad85782b39cdf47e2a108216b6c9d1a417b2a26b26da2eea3b5",
+        "anc/density4859.json.gz": "69798ebd6f99016a9bea3df3ee62c8cd5341e4e6268847150650eb3b78ccd973",
+        "anc/check_three.py": "4df36756894ce21865652a4a527661c8ee19333df8b20429da5f667452b84eb6"
+      }
+    },
+    "es": {
+      "pages": 11,
+      "displayed_equations_and_tables": 40,
+      "minimum_ink_to_page_edge_at_105dpi_in_pixels": 105,
+      "sha256": {
+        "three_colours_es.tex": "4c606ba458be51150f93d1ec52936c7395018f1f4712420bf208f3323fdb7782",
+        "three_colours_es.bbl": "47a7de7c91b9051113553317e53182c7119b8c5d7e8734fd9d204e1d40142d54",
+        "references.bib": "9b5fdb87b663d986e894c882e167cae1d7ff92901c839b132713b97d188f0fa2",
+        "three_colours_es.pdf": "a785ebf9ccdc5eb4a7a9050dd893e043d4c4b0ba75220f2ee0964546b404d280",
+        "three_colours_es_arxiv.tar.gz": "b9ca946829e23de43f42954b663fa1563c8d9098314c9b56a8ef128e583bfbd8",
+        "anc/density607.json.gz": "337338912dd1cad85782b39cdf47e2a108216b6c9d1a417b2a26b26da2eea3b5",
+        "anc/density4859.json.gz": "69798ebd6f99016a9bea3df3ee62c8cd5341e4e6268847150650eb3b78ccd973",
+        "anc/check_three.py": "4df36756894ce21865652a4a527661c8ee19333df8b20429da5f667452b84eb6"
+      }
+    }
+  },
+  "matching_labels_and_numbers": [
+    [
+      "c:integer",
+      "1.2"
+    ],
+    [
+      "e:Q",
+      "3.1"
+    ],
+    [
+      "e:S",
+      "3.2"
+    ],
+    [
+      "e:bound5",
+      "5.2"
+    ],
+    [
+      "e:main",
+      "1.1"
+    ],
+    [
+      "e:pair",
+      "2.1"
+    ],
+    [
+      "e:positive",
+      "5.1"
+    ],
+    [
+      "e:q5",
+      "4.2"
+    ],
+    [
+      "e:q6",
+      "4.1"
+    ],
+    [
+      "e:range",
+      "2.3"
+    ],
+    [
+      "e:rate",
+      "2.5"
+    ],
+    [
+      "e:root",
+      "3.3"
+    ],
+    [
+      "e:rootSlope",
+      "3.4"
+    ],
+    [
+      "e:spread",
+      "2.4"
+    ],
+    [
+      "e:tangent",
+      "2.2"
+    ],
+    [
+      "e:terminal",
+      "5.3"
+    ],
+    [
+      "e:trade",
+      "2.6"
+    ],
+    [
+      "l:finite",
+      "6.1"
+    ],
+    [
+      "l:quantile",
+      "3.1"
+    ],
+    [
+      "l:spread",
+      "2.2"
+    ],
+    [
+      "lem:completion",
+      "2.1"
+    ],
+    [
+      "p:elimination",
+      "5.1"
+    ],
+    [
+      "t:main",
+      "1.1"
+    ]
+  ],
+  "matches_displayed_mathematics_after_header_translation": true,
+  "clean_rebuild_matches_recorded_by_typesetter": true
+}

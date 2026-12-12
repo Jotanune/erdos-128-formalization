@@ -1,0 +1,340 @@
+{
+  "catalogues": {
+    "codes7_sha256": "2d0315e874aaee313716e3b6ed2e649696c3052f1a23e276097aed573b28904f",
+    "codes8_sha256": "596eabf5a528b69ec062c482343c38bf14a858b22989c40cb3831e9594d61ec5",
+    "counts": [
+      1,
+      2,
+      3,
+      7,
+      14,
+      38,
+      107,
+      410
+    ],
+    "deletions_8_to_6": 11480,
+    "deletions_8_to_7": 3280,
+    "deletions_sha256": "878ce943cc7f2962780d3af8e2609eff8bfc39a1ec3a743f5dd8246a31fffbff",
+    "extensions": [
+      1,
+      2,
+      7,
+      19,
+      71,
+      235,
+      984,
+      4283
+    ],
+    "iid_test": {
+      "distribution_sha256": "f722989b3b44dc020a525f6bcdd20f435af659daafd44442541ec69e974d628b",
+      "masses": [
+        0,
+        1,
+        2,
+        1,
+        3
+      ],
+      "rho": "2/7"
+    }
+  },
+  "coordinates": 5740,
+  "metadata_sha256": "3618f24f78baa46782d9b05be0dd1de6135673f542f3663515614074120d4a15",
+  "programs": [
+    {
+      "a": -1,
+      "active": [
+        "23/125",
+        "2617/10000"
+      ],
+      "batches": 37,
+      "batches_sha256_of_concatenated_binary_digests": "dd0eedef20dcb25a006cec9887db0213968bf4ed71ed412dd9e8de2788d04673",
+      "groups_and_cells": {
+        "ceilings": 4537470,
+        "gram": 144,
+        "guard": 231,
+        "link": 76,
+        "negative_inputs": 1208355,
+        "negative_nonintegral": 1201665,
+        "objective": 1,
+        "price": 3237,
+        "rounding_nonintegral": 2422095,
+        "squares": 5070,
+        "zero_inputs": 2101269
+      },
+      "ledger_source_sha256": "7604d663407f599dadec1521f6f6140e62c34d45753d6ed4d37afdf93d2a77c3",
+      "minimum_gap": 5068812992203249755495335,
+      "node_gaps_and_hosts": [
+        [
+          5068812992203249755495335,
+          102
+        ],
+        [
+          20916038933405782038617911,
+          330
+        ],
+        [
+          20946361050654074804743989,
+          330
+        ]
+      ],
+      "panel_source_sha256": "a9dc33f43a3ffd6eb40188375218e7636ba0665c73a3a8a88d032f4c723bf2e3",
+      "peak": -261705068812992203249755495335,
+      "program": "A",
+      "rows": 3689,
+      "shift": -261700000000000000000000000000,
+      "source_file_sha256": "2f6bab07e90588c8c2bfe60ad8f2dbf5972c077f0893c9473e4208abc065b0b5",
+      "stream_sha256": "d852af926f5c918ab4a0f46fb8fa6722b04f0cc9f7dc3653cdb58fa861c44dff",
+      "support": [
+        "23/125",
+        "59/200"
+      ],
+      "table_sha256": "2f6bab07e90588c8c2bfe60ad8f2dbf5972c077f0893c9473e4208abc065b0b5"
+    },
+    {
+      "a": 0,
+      "active": [
+        "2617/10000",
+        "59/200"
+      ],
+      "batches": 36,
+      "batches_sha256_of_concatenated_binary_digests": "92c2a944c458e450f219823f247dc3d01d23c99c7ba4f482ec21eaf62362bd86",
+      "groups_and_cells": {
+        "ceilings": 4343130,
+        "gram": 144,
+        "guard": 231,
+        "link": 76,
+        "negative_inputs": 1344617,
+        "negative_nonintegral": 1337439,
+        "price": 3080,
+        "rounding_nonintegral": 2673163,
+        "squares": 5070,
+        "zero_inputs": 1654501
+      },
+      "ledger_source_sha256": "49173263f807429e66e30955ea20502442a394e5a0b12cc7d1c33dd9cbdc3188",
+      "minimum_gap": 49369467845148332737073,
+      "node_gaps_and_hosts": [
+        [
+          86445673365649509822173,
+          0
+        ],
+        [
+          49369467845148332737073,
+          0
+        ],
+        [
+          58106500541799331586211,
+          0
+        ]
+      ],
+      "panel_source_sha256": "f37e6ef3e0c30be63259932a96bc79853d0a1eade3aa3bc41cf862f65fa7c215",
+      "peak": -49369467845148332737073,
+      "program": "B",
+      "rows": 3531,
+      "shift": 0,
+      "source_file_sha256": "176e665c61ff598f43f1c308ee12d4b50216249693afd795486e0c2e45f9f5e2",
+      "stream_sha256": "1c2e20897a4403729909696d7a0ec16f8d831416f5cb12d40056b93631084adc",
+      "support": [
+        "2617/10000",
+        "59/200"
+      ],
+      "table_sha256": "176e665c61ff598f43f1c308ee12d4b50216249693afd795486e0c2e45f9f5e2"
+    },
+    {
+      "a": 0,
+      "active": [
+        "59/200",
+        "157107/500000"
+      ],
+      "batches": 4,
+      "batches_sha256_of_concatenated_binary_digests": "1d437e3103f0932b02ed15bb3577ef40f05a5ab469f7185fdb507fff5f60422d",
+      "groups_and_cells": {
+        "ceilings": 278800,
+        "gram": 96,
+        "guard": 154,
+        "link": 38,
+        "negative_inputs": 36675,
+        "negative_nonintegral": 34934,
+        "price": 52,
+        "rounding_nonintegral": 70086,
+        "squares": 3380,
+        "zero_inputs": 205170
+      },
+      "ledger_source_sha256": "429484ad9540d33616ffaffde4ed886467d6b00a134bdcc5eab923cd16d807cd",
+      "minimum_gap": 271726434755294356785217490,
+      "node_gaps_and_hosts": [
+        [
+          271726434919421949297506333,
+          408
+        ],
+        [
+          271726434755294356785217490,
+          27
+        ]
+      ],
+      "panel_source_sha256": "9acc13959452d7ae884ee99ab5f47470ec1c9dcc291e85387e93e335dee13a69",
+      "peak": -271726434755294356785217490,
+      "program": "C",
+      "rows": 340,
+      "shift": 0,
+      "source_file_sha256": "f720069bccb1acf8a034c1bfd5f4dd3e82d9f5849b84cd1a44d65f8bcbbc48cc",
+      "stream_sha256": "7967f05d43fc9a493724e6a9209a665d384513dba8aa5d4435ead185bf75f998",
+      "support": [
+        "59/200",
+        "157107/500000"
+      ],
+      "table_sha256": "56a7b7c3d7884149dc518a4fd585de3f7f2c06a8d797c0cc855a8dd131909815"
+    },
+    {
+      "a": 1,
+      "active": [
+        "157107/500000",
+        "15763/50000"
+      ],
+      "batches": 21,
+      "batches_sha256_of_concatenated_binary_digests": "467b42fbf64873c2c055f1de1716a16a8e0955a5dfbda70dfcf56d74da4ca2d8",
+      "groups_and_cells": {
+        "ceilings": 1696580,
+        "gram": 96,
+        "guard": 154,
+        "link": 38,
+        "negative_inputs": 442612,
+        "negative_nonintegral": 436600,
+        "objective": 1,
+        "price": 1780,
+        "rounding_nonintegral": 888438,
+        "squares": 3380,
+        "zero_inputs": 795626
+      },
+      "ledger_source_sha256": "7f4e7fe70af22d7505e39f1f88f03b43ca15e784760e61aa56092988c2ceb4c2",
+      "minimum_gap": 920742420988389918447604,
+      "node_gaps_and_hosts": [
+        [
+          1067755638237624294597105,
+          399
+        ],
+        [
+          920742420988389918447604,
+          0
+        ]
+      ],
+      "panel_source_sha256": "d56e0ae27f57df5c13a6289589ae0184e2ad55329bdf7cf6fa7104351fdc93f5",
+      "peak": 314213079257579011610081552396,
+      "program": "D",
+      "rows": 2069,
+      "shift": 314214000000000000000000000000,
+      "source_file_sha256": "b8eac0d9a6912b35107c1559bc663e494404d18ef618d927d98128ff4f39b143",
+      "stream_sha256": "a0854d7733e33ec38da6b1cabf63217385dad6128645a78dc51d386e119828e4",
+      "support": [
+        "59/200",
+        "15763/50000"
+      ],
+      "table_sha256": "b8eac0d9a6912b35107c1559bc663e494404d18ef618d927d98128ff4f39b143"
+    },
+    {
+      "a": 1,
+      "active": [
+        "15763/50000",
+        "3197/10000"
+      ],
+      "batches": 18,
+      "batches_sha256_of_concatenated_binary_digests": "72389a454fdea3dec6817f48d2311a62679af36ba14f25679721d2607de6d3af",
+      "groups_and_cells": {
+        "ceilings": 1430900,
+        "gram": 96,
+        "guard": 154,
+        "link": 38,
+        "negative_inputs": 354990,
+        "negative_nonintegral": 349150,
+        "objective": 1,
+        "price": 1456,
+        "rounding_nonintegral": 711703,
+        "squares": 3380,
+        "zero_inputs": 706854
+      },
+      "ledger_source_sha256": "052b7066b193fdf232c053faff27a6920a6a020cb791762ce744ba00a7112df3",
+      "minimum_gap": 2261292016828215609641290,
+      "node_gaps_and_hosts": [
+        [
+          2296509015755264000311643,
+          399
+        ],
+        [
+          2261292016828215609641290,
+          0
+        ]
+      ],
+      "panel_source_sha256": "dcfd2f7187dede0af14235c86238ce622f0886359d3b47f0b40dd98ccf7d812c",
+      "peak": 315257738707983171784390358710,
+      "program": "E",
+      "rows": 1745,
+      "shift": 315260000000000000000000000000,
+      "source_file_sha256": "f2cf9bb8091ba3521e70bd7faffdb6b6b130122025826a64db9a97ccba5dce4f",
+      "stream_sha256": "a87dbd131e0bad2cf0d73c806d0c59820a1caab67fd47ff07adef19fbf0bfafc",
+      "support": [
+        "59/200",
+        "3197/10000"
+      ],
+      "table_sha256": "f2cf9bb8091ba3521e70bd7faffdb6b6b130122025826a64db9a97ccba5dce4f"
+    },
+    {
+      "a": 0,
+      "active": [
+        "3197/10000",
+        "1/2"
+      ],
+      "batches": 17,
+      "batches_sha256_of_concatenated_binary_digests": "632834e477548c52e2d012d1b27bc5e4ba12ae33aee783171ab1b4c953046351",
+      "groups_and_cells": {
+        "ceilings": 1339880,
+        "gram": 96,
+        "guard": 154,
+        "link": 38,
+        "negative_inputs": 325148,
+        "negative_nonintegral": 319449,
+        "price": 1346,
+        "rounding_nonintegral": 644493,
+        "squares": 3380,
+        "zero_inputs": 678824
+      },
+      "ledger_source_sha256": "a1a24a622fad5734d6b5af265e5fa57102a477a383877dfdda67ed1bd08e20fb",
+      "minimum_gap": 8318074213990244907076596973,
+      "node_gaps_and_hosts": [
+        [
+          8318074213990244907076596973,
+          0
+        ],
+        [
+          8420414274380759391013199339,
+          21
+        ]
+      ],
+      "panel_source_sha256": "67c9044d01fdedfa801663e47562b1f25dae61afd18a979d6b4eb5707ff047d2",
+      "peak": -8318074213990244907076596973,
+      "program": "F",
+      "rows": 1634,
+      "shift": 0,
+      "source_file_sha256": "28198b09300c113dd7be178816797978e79860d0311bb0a816ef4ee14bb98f51",
+      "stream_sha256": "78aa6297f6aabbbbac7bdcf269e6a7adf8e48e97733b133d43462e424f64ed0b",
+      "support": [
+        "3197/10000",
+        "1/2"
+      ],
+      "table_sha256": "5a683d020f29d02d3b9508d5cb6ea90b4f928c804ede27bbac89f1d57b9f18d6"
+    }
+  ],
+  "script_sha256": "e96dec95b793de4b5501846626eaecffe006ac8b50d8ae076e03979058d26172",
+  "totals": {
+    "ceilings": 13626760,
+    "gram": 672,
+    "guard": 1078,
+    "link": 304,
+    "negative_inputs": 3712397,
+    "negative_nonintegral": 3679237,
+    "objective": 3,
+    "price": 10951,
+    "rounding_nonintegral": 7409978,
+    "squares": 23660,
+    "zero_inputs": 6142244
+  },
+  "zip_sha256": "da1a87343366cb4d408a7a4573dd40cf4346132ce63f4768db75cff23d51a259"
+}

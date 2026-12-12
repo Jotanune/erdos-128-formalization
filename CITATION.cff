@@ -1,27 +1,24 @@
 cff-version: 1.2.0
-message: "Please cite the versioned research archive and the individual papers used."
-title: "Sparse halves in triangle-free graphs: an exact rational upper bound of 477/20000 and formal research archive"
-type: software
+message: "Please cite the named paper and this versioned research archive. Individual entries are in v2/articles.bib."
+title: "Sparse halves in triangle-free graphs below 23/1000 — Lean proofs, exact certificates and nine bilingual papers"
+type: dataset
 authors:
   - family-names: "Núñez Gallego-Albertos"
     given-names: "Javier"
-version: 1.1.0
-date-released: 2026-12-04
-doi: 10.5281/zenodo.24833292
-url: "https://github.com/Jotanune/erdos-128-formalization"
+version: "2.0.0"
+date-released: 2026-12-12
+doi: "10.5281/zenodo.25121164"
+url: "https://doi.org/10.5281/zenodo.25121164"
 repository-code: "https://github.com/Jotanune/erdos-128-formalization"
 abstract: >-
-  Four bilingual research articles and a current bilingual proof supplement,
-  Lean 4.21.0 sources and exact rational certificates for sparse halves.
-  The current computer-assisted universal bound is beta < 477/20000.
-  Its 33 sign modules are compiled, but the complete Lean graph-to-row
-  connection is unfinished. The earlier fully formalized universal forest
-  and explicit published cut inputs are preserved separately.
-  The conjectured 1/50 remains open. Formal declarations are not independent
-  original mathematical theorems. No external peer review is claimed.
+  For every finite simple triangle-free graph with a nonnegative real probability weight on its vertices, there exists a subweight of mass exactly one half with unordered edge cost strictly less than 23/1000. Consequently every triangle-free graph on n > 0 vertices has a set of floor(n/2) vertices spanning fewer than 23n²/1000 edges. The conjectured universal upper bound of 1/50 remains open.
+  The proof connects the inequalities for actual weighted graphs to six exact certificates. The Lean 4.21.0 development includes the two balanced partition inputs and the transfer to ordinary graphs. Some large finite computations use compiled evaluation (Lean.ofReduceBool). Independent integer readers and proof-dependency audits accompany the source. These internal checks do not constitute external peer review.
 keywords:
   - "Erdős Problem 128"
   - "triangle-free graphs"
   - "sparse halves"
+  - "extremal graph theory"
+  - "graphons"
   - "Lean 4"
+  - "computer-assisted proof"
   - "rational certificates"

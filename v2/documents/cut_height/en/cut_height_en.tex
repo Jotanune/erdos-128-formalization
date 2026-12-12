@@ -1,0 +1,334 @@
+\pdfoutput=1
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\documentclass[11pt,reqno]{amsart}
+\usepackage[letterpaper,hmargin=1.38in,vmargin=1.0in,includeheadfoot]{geometry}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs,url}
+\urlstyle{same}
+\raggedbottom
+\usepackage[hidelinks,bookmarksopen=false]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[1]
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{cor}[theorem]{Corollary}
+\newtheorem{prop}[theorem]{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\EE}{\mathbb E}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\ind}{\mathbf1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\leanname}[1]{\texttt{\small #1}}
+\newcommand{\half}{\tfrac12}
+\newcommand{\ep}{\varepsilon}
+\newcommand{\R}{\mathbb R}
+\author{Javier N\'u\~nez Gallego-Albertos}
+% \address{}
+% \email{}
+% I have independently checked the mathematical statements, proofs and certificates in this paper.
+\date{}
+\subjclass[2020]{05C35, 05C50, 05C80}
+\title[Maximum cuts and sparse halves]{Maximum cuts, neighbourhood moments and sparse halves in triangle-free graphs}
+\keywords{Sparse half, triangle-free graph, maximum cut, weighted graph, formal verification}
+\begin{document}
+\begin{abstract}
+Consider a maximum cut of a triangle-free graph with a probability measure on its vertices. We give a sufficient condition for a half of the total mass to induce edge weight at most $1/50$. It involves a third-order statistic $h$ of the cut. For a point on the lighter side, mark its neighbours on the heavier side and measure the missing weight of edges from the marked set to the rest of that side. The integral of this defect, multiplied by six, is $h$. We prove that $h\le201/4000$ suffices. When the ordered edge density is at least $1243/5000$, the threshold rises to $1377/25000$. The proof compares the maximum cut with cuts defined by individual neighbourhoods. On integrating over a single side, the resulting inequality cancels a mixed degree moment in a second estimate. Neither a general bipartisation bound nor a minimal-counterexample assumption is required. We include explicit polynomial identities for the scalar part and a direct weighted proof of the low-density bound of Razborov. The principal implications have been formalized in Lean.
+\end{abstract}
+\maketitle
+
+\section{The statistic of a maximum cut}
+Erd\H{o}s asked whether every triangle-free graph on $n$ vertices has a set of $\lfloor n/2\rfloor$ vertices spanning at most $n^2/50$ edges. Degree conditions and global density conditions give important cases of this assertion \cite{Kri,KS,NY,Razborov}. We examine a different piece of information. Fix a maximum cut, and consider the way in which its crossing edges meet the edges left on one side. A nearly complete bipartite graph, for example, has very few missing incidences of the kind measured below. We obtain a test that can be applied to a specified cut, without imposing a degree condition on the graph.
+
+Let $G=(V,E)$ be finite, simple and triangle-free. Let $w_v\ge0$ with $\sum_v w_v=1$. Put
+\begin{gather*}
+ E(f)=\sum_{uv\in E} f_u f_v,\qquad P_0=E(w)=\rho/2,\\
+ \beta=\min\{E(f):0\le f\le w,\ \textstyle\sum_v f_v=1/2\}.
+\end{gather*}
+We call a feasible $f$ a physical half. One edge contributes once. The feasible set is compact and contains $w/2$. Sites of weight zero may be deleted. In the uniform case a minimum can be taken with at most one partial site. Indeed, transferring mass between two partial sites gives a concave quadratic, so that one can move to an endpoint without increasing the cost. Discarding the last partial site, if present, proves the discrete assertion whenever $\beta\le1/50$.
+
+Integrals below are taken with respect to $w$. We write $|S|=w(S)$, $E(S)=E(w\ind_S)$, and $E(S,T)=\int_S d_T$, with $d_T(v)=\sum_{u\in N(v)\cap T}w_u$. In particular $E(S,S)=2E(S)$. Let $(X,Y)$ maximize $C=E(X,Y)$ and orient it with $y=|Y|\ge1/2$. Set
+\[
+ u=E(X),\qquad j=E(Y),\qquad a=d_Y,\quad b=d_X,\quad d=a+b .
+\]
+The internal cost $i=u+j$ is the least weight of edges whose deletion makes the graph bipartite. For $r\in X$ put $A_r=N(r)\cap Y$ and $U_r=\int_{A_r}a$. Since $A_r$ is independent, its entire degree in $Y$ goes to $Y\setminus A_r$. Thus
+\begin{equation}\label{eq:h}
+ \frac h6=\int_X \bigl[a(r)(y-a(r))-U_r\bigr]
+        =yC-\int_Xa^2-\int_Y ab .
+\end{equation}
+The integrand is the missing weight mentioned in the abstract. Equivalently, $h$ is the probability that three independent samples with replacement give one vertex in $X$ and two in $Y$, and induce exactly one edge, crossing the cut. The factor six accounts for the order of the three roles.
+
+\begin{theorem}\label{th:height}
+If $\beta>1/50$, every maximum cut with $y\ge1/2$ satisfies
+\begin{align}
+ h&>\frac{201}{4000},\label{eq:basic}\\
+ h&>\frac{1377}{25000}\qquad (\rho\ge1243/5000),\label{eq:high}\\
+ h&>\frac{4973}{100000}+\frac{C-2j}{125}.\label{eq:paid}
+\end{align}
+In particular a single maximum cut violating any applicable inequality suffices to obtain a physical half of cost at most $1/50$.
+\end{theorem}
+
+The distinction between cut size and incidence information matters here. Balogh, Clemen and Lidick\'y \cite{BCL} bound the minimum internal cost in terms of the total order of an unweighted graph, with a stronger conclusion outside a density interval. Our proof does not invoke that result. The number $1243/5000$ is chosen for comparison with the left endpoint of their interval. In the earlier survey \cite{Earlier}, a lower bound of $273/5875$ for $h$ preceded a larger computer-assisted exclusion. The point here is a direct proof with no external cut input, extending beyond that first value. The larger numerical exclusion is not needed in this paper.
+
+\section{Consequences of an expensive half}
+For independent sets use the following elementary completion lemma. Fractions of a vertex are treated as twins. All minimizations allowing fractions are over compact boxes with linear constraints.
+\begin{lemma}\label{lem:completion}
+If there is an independent set of mass $x\in[3/8,1/2]$, then
+\[
+             \beta\le x(1/2-x)/2.
+\]
+\end{lemma}
+\begin{proof}
+We give the completion argument behind Razborov's independence bound \cite[Theorem~3.6 in the preprint]{Razborov}. One may split a point into twins to select any fraction of its mass. Projection by averaging preserves the cost. Take a maximum independent set $A$, of mass $\alpha\ge x$. If $\alpha\ge1/2$ we are done. Otherwise set $k=1/2-\alpha$ and minimize
+\[
+                  E(B)-k|B|,\qquad A\subseteq B,\quad |B|\le1/2.
+\]
+Write $b=|B|=\alpha+z$ and $\ell=1/2-b=k-z$. Comparison with $A$ gives $E(B)\le kz$. If $\ell=0$, use $k^2\le\alpha k/2$. Suppose $\ell>0$. Almost every point outside $B$ has degree $s=d_B$ at least $k$ into $B$. Indeed, otherwise a small increase of the occupation on a set with $s<k$ would have negative first variation. Those with $s>b/2$ form an independent set, since adjacent points have disjoint neighbourhoods. We may therefore choose $D$ outside $B$, of mass $d=1-b-\alpha=k+\ell$, on which $k\le s\le b/2$.
+
+Choose $v$ at random according to the normalized restriction to $B$ and let $U=N(v)\cap D$, $a=|U|$. This set is independent almost surely. If $a\ge\ell$ for an admissible choice, adding mass $\ell$ from $U$ costs in total at most
+\[
+ kz+b\ell/2=\alpha k/2+(3/4-2\alpha)z-z^2/2\le \alpha k/2.
+\]
+Otherwise add $U$ and the fraction $(\ell-a)/(d-a)$ of $D\setminus U$. The cost is at most
+\[
+     kz+E(B,U)+ b(\ell-a)/2+a(\ell-a)+(\ell-a)^2/4 .
+\]
+The last term follows from the weighted Mantel inequality. For mass $p$, the degrees at the ends of each edge sum to at most $p$, so integrating and using Cauchy--Schwarz gives energy at most $p^2/4$. Now
+\[
+ R=\EE a=\frac1b\int_D s\le d/2,\qquad
+ \EE E(B,U)=\frac1b\int_D s^2\le(k+b/2)R-kd/2 .
+\]
+Indeed, $(s-k)(s-b/2)\le0$. Use concavity in $a$ and substitute. The resulting bound is
+\[
+ \frac{\alpha k}{2}+\frac{1-3\alpha}{2}z-\frac{3z^2}{16}
+       +\frac{z}{4}(R-d/2)-\frac34(R-d/2)^2\le\frac{\alpha k}{2}.
+\]
+Since $x(1/2-x)$ decreases on the interval in question, this proves the claim.
+\end{proof}
+
+
+Suppose henceforth that $\beta>1/50$. The lemma implies that each neighbourhood has mass $d<2/5$. We use the same letter $d$ for its degree at a fixed vertex. Write $U$ for the weight of all edges incident with this neighbourhood, and set $P_0=\rho/2$. Take a half from its complement uniformly, then take the entire neighbourhood and fill from its complement uniformly. The two strict cost constraints are
+\[
+ \frac{(1-d)^2}{50}<\frac{P_0-U}4,\qquad
+ \frac{(1-d)^2}{50}<(1/2-d)^2 P_0+(1/2-d)U/2.
+\]
+Multiply the first by $1-2d$ and add the second. Division by $1-d$ gives
+\begin{equation}\label{eq:degree}
+             \frac4{25}(1-d)^2<(1-2d)\rho .
+\end{equation}
+The ratio $(1-d)^2/(1-2d)$ increases for $0\le d<1/2$. At $d=8/25$ the right-hand density required by \eqref{eq:degree} exceeds $1/5$. Also
+\[
+ \frac4{25}(1-d)^2-(1-2d)(2d-64/125)
+       =(2/5-d)(42/25-104d/25)\ge0 .
+\]
+We obtain the degree bounds
+\begin{equation}\label{eq:degrees}
+ d\le 8/25\quad(\rho\le1/5),\qquad d\le 32/125+\rho/2,\qquad d\le2/5 .
+\end{equation}
+The proportional half $w/2$ gives $\rho>4/25$. We need the slightly better inequality $\rho>7/40$. For completeness, Appendix~\ref{app:raz} gives a direct real-weight proof of Razborov's stronger estimate \cite[Theorem~3.4 in the preprint]{Razborov}.
+
+Moving a single positive vertex across the cut gives $b\le a$ on $X$ and $a\le b$ on $Y$. Hence $C\ge2j$, and $a\le1/5$ on $Y$ gives $y\ge10j$. Two further halves will be used repeatedly. Take $Y$ proportionally, or take all of $X$ and a fraction $\theta=(y-1/2)/y$ of $Y$. They give
+\begin{equation}\label{eq:profiles}
+    j>j_0:=2y^2/25,\qquad u+\theta C+\theta^2 j>1/50 .
+\end{equation}
+Use $C=\rho/2-u-j$ in the second inequality and multiply by $2y$. Then
+\begin{equation}\label{eq:other}
+ u>y/25-(y-1/2)\rho+\theta j
+   \ \ge\ u_0:=2y^2/25-(y-1/2)\rho .
+\end{equation}
+We do not replace a negative $u_0$ by a different parameter.
+
+\section{Two estimates on the same cut}
+
+\begin{lemma}\label{lem:cap}
+For any upper bound $D$ on the degrees and any $c\in\R$,
+\begin{equation}\label{eq:cancel}
+   \frac h3\ \ge\ \frac{y-D}{2}C+yu+4cj-c^2y .
+\end{equation}
+This comparison requires no lower bound on $\beta$.
+\end{lemma}
+\begin{proof}
+The cut with one side $N(v)$ has weight $\int_{N(v)}d\le C$. Integrating only over $v\in Y$ gives $yC\ge\int_V a(a+b)$. Subtracting the last two terms of \eqref{eq:h} yields
+\[
+           h/6\ge\int_X ab+\int_Ya^2 .
+\]
+At $r\in X$ abbreviate $a=a(r)$ and $b=b(r)$. Every vertex of $Y$ has degree at most $D/2$ in $Y$. Counting from either end of the edges seen by $U_r$ gives
+\[
+      U_r\le\min\{j,Da/2,D(y-a)/2\}.
+\]
+Consequently
+\[
+ ya-a^2-U_r\ge (y-D)a/2+yb/2-ab.
+\]
+For $a\le y/2$ the difference is at least $(y/2-a)(a-b)$. For $a\ge y/2$ it is at least $(a-y/2)(D-a+b)$. Both are nonnegative. Integration over $X$ now gives the lower bound $(y-D)C/2+yu-\int_X ab$ for $h/6$. Add the first estimate and use $\int_Y(a-c)^2\ge0$.
+\end{proof}
+
+\begin{lemma}\label{lem:internal}
+Under the hypothesis $\beta>1/50$ we have
+\begin{equation}\label{eq:internal}
+        h\ge3(y-2/5)C+6(y-10j)u.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Set $\kappa=y/2-5j\ge0$. For $r\in X$ it suffices to show
+\[
+     a((y+2/5)/2-a)-U_r-\kappa b\ge0 .
+\]
+The following bounds for the left side use $b\le\min(a,2/5-a)$ and the preceding estimates for $U_r$ with $D=2/5$.
+\[
+ \begin{array}{c|c|c|l}
+ \text{condition}&\text{bound on }U_r&\text{bound on }b&\text{remainder}\\ \hline
+ a\le5j&a/5&a&a(5j-a)\\
+ 5j\le a\le y-5j,\ a\le1/5&j&a&(a-5j)(1/5-a)\\
+ 5j\le a\le y-5j,\ a\ge1/5&j&2/5-a&(a-1/5)(y-5j-a)\\
+ a\ge y-5j&(y-a)/5&2/5-a&(2/5-a)(a-y+5j)
+ \end{array}
+\]
+All entries in the last column are nonnegative in their stated ranges. Integrating gives \eqref{eq:internal}, since $\int_X b=2u$.
+\end{proof}
+
+\section{Elimination of the internal weights}
+\begin{proof}[Proof of Theorem~\ref{th:height}]
+Take $c=4y/25$ in \eqref{eq:cancel}. If $y\ge2/3$, then $C\ge2j>16/225$ by \eqref{eq:profiles}, and \eqref{eq:internal} gives $h>1377/25000$. We may henceforth restrict attention to $1/2\le y\le2/3$.
+
+To use just \eqref{eq:cancel}, replace $C$ by $\rho/2-u-j$. The coefficients of $u,j$ become $(y+D)/2$ and $7y/50+D/2$. Inserting $u_0,j_0$ gives
+\begin{equation}\label{eq:A}
+ h\ge 3\Phi(y,\rho,D),\quad
+ \Phi(y,t,D)=\frac{y(1-y-D)t}{2}+\frac{2Dy^2}{25}+\frac{16y^3}{625}.
+\end{equation}
+If $\rho\le1/5$, use $D=8/25$ in \eqref{eq:A}. Since $1-y-D\ge0$, it suffices to bound $\Phi(y,7/40,8/25)$ from below.
+
+For $\rho\ge1/5$, add twice \eqref{eq:cancel} to one third of \eqref{eq:internal}. After eliminating $C$ the coefficient of $u$ is $2y+2/5+D-20j\ge0$. Insert $u_0$. Provided $D\ge9/25$, the coefficient of $j$ now satisfies
+\[
+  2/5+D-18y/25-20u_0
+    \ge (y-1/2)(62/25-8y/5)\ge0 .
+\]
+Substitute $j_0$ as well to obtain
+\begin{align}
+ h&\ge P(y,\rho,D), \label{eq:P}\\
+ P(y,t,D)&=y\bigl(3/5-D-2(y-1/2)(1-4y/5)\bigr)t\notag\\
+ &\quad +(4D/25+8/125)y^2+32y^3/625-16y^4/125 .\notag
+\end{align}
+For $D=2/5$ this polynomial is nondecreasing in $t$, since $2(y-1/2)(1-4y/5)\le 2(1/6)(3/5)=1/5$. For $1243/5000\le t\le36/125$ use the better cap $D=32/125+t/2$. The resulting polynomial is concave in $t$, with quadratic coefficient $-y/2$. Its minimum is bounded below by the smaller endpoint value. Beyond that interval return to $D=2/5$.
+
+Here are the four remaining comparisons in a form that permits direct verification. Write $s=6y-3$. For the polynomial $F$ in each row, the five entries are the integers $b_k$ in
+\[
+             mF=\sum_{k=0}^4 b_k\binom4k s^k(1-s)^{4-k}.
+\]
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}crrrrrr@{}}
+\toprule
+$F$&$m$&$b_0$&$b_1$&$b_2$&$b_3$&$b_4$\\
+\midrule
+$F_1$&720000&1566&3078&4355&5461&6460\\
+$F_2$&1620000&243&1755&2763&3483&3971\\
+$F_3$&32400000000&59639004&65991321&58874838&45525555&29979472\\
+$F_4$&2025000&8343&7263&5223&2823&463\\
+\bottomrule
+\end{tabular}
+\end{center}
+\begin{align*}
+ F_1&=3\Phi(y,7/40,8/25)-201/4000,\\
+ F_2&=P(y,1/5,2/5)-201/4000,\\
+ F_3&=P(y,1243/5000,3803/10000)-1377/25000,\\
+ F_4&=P(y,36/125,2/5)-1377/25000 .
+\end{align*}
+Each row is strictly positive even at the endpoints. This proves \eqref{eq:basic} and \eqref{eq:high}. Finally $C-2j\le \rho/2-3/50$. For $\rho\le1243/5000$ this is at most $643/10000$, and \eqref{eq:basic} implies \eqref{eq:paid}. In the remaining range use $\rho\le1/2$ by Mantel and apply \eqref{eq:high}.
+\end{proof}
+
+\section{Two surpluses of a maximum cut}
+
+The term $C-2j$ in \eqref{eq:paid} measures the local gain that would be lost by moving points of $Y$ one at a time. It differs from $C-u-j$, the difference between crossing and internal weight. Both have useful lower bounds, even when no assumption is made on $\beta$.
+
+\begin{prop}\label{prop:surplus}
+For every $r\in X$ one has
+\[
+ w_r d(r)\le\int_{A_r}(b-a)\le C-2j .
+\]
+Consequently $C>2j$ and $C>2u$ whenever $C>0$. Moreover
+\[
+                   (1-\rho)(C-u-j)\ge \rho^3.
+\]
+\end{prop}
+\begin{proof}
+Move $A_r$ to $X$, losing $\int_{A_r}(b-a)$ because it is independent. Moving $r$ in the other direction now gains $w_rd(r)$. Maximality proves the first inequality and $b\ge a$ in $Y$ proves the second. For strictness take an endpoint of a positive crossing edge on each side.
+
+For independent sets $A,B$, colour each vertex independently with a sign of mean $\ind_A-\ind_B$. The expected difference between crossing and internal weight is $E(A,B)$, even for overlapping sets. It cannot exceed $C-u-j$. Now put $K(r,s)=\ind_{\{rs\in E\}}$ and $m(r,x)=|N(r)\cap N(x)|$. Counting ordered four-cycles with repetition gives
+\[
+     \int_{r,x}m(r,x)^2=\int_{r,s}K(r,s)E(N(r),N(s))\le\rho(C-u-j).
+\]
+Since $m$ vanishes on edges and $\int m=\int d^2\ge \rho^2$, Cauchy--Schwarz gives $\rho^4\le(1-\rho)\int m^2$. Cancel $\rho$ if positive. At zero density every term is zero.
+\end{proof}
+
+\section{Formal scope and the remaining range}
+In Lean 4.21.0 with Mathlib of the same version, \leanname{L128.low\_height\_halves} constructs the existential conclusion of Theorem~\ref{th:height} for the first two thresholds, and \leanname{L128.paid\_floor} proves \eqref{eq:paid}. They use positive normalized weights. The extension to zero weights by restriction to the support is the elementary step given above. The cancellation is \leanname{L128.MaxCut.cancel\_bound}. Proposition~\ref{prop:surplus} uses \leanname{L128.MaxCut.atom550}, \leanname{L128.MaxCut.gap550}, \leanname{L128.MaxCut.strict\_cross} and \leanname{L128.Cycles.spectral\_total}. The sparse case in the appendix is \leanname{L128.sparse\_halves}, which allows nonnegative weights. The recorded dependencies of these statements are contained in \leanname{propext}, \leanname{Classical.choice} and \leanname{Quot.sound}. The formal proof of the polynomial comparisons uses equivalent positive expansions. The statements require neither a compiled numerical decision nor an assumed cut bound.
+
+The estimate uses the actual incidence pattern across the cut. In particular, replacing $U_r$ by an independent estimate from another cut would invalidate the cancellation. A counterexample at larger $h$ is not excluded by our argument. One remaining question is whether further moments on the same pair of shores can replace the use of large certificate tables for the range $201/4000<h\le390625/4272489$.
+
+\paragraph{Verification note.} Computer algebra, proof assistants and AI-assisted tools were used for the development of the inequalities, verification code, formalization and exposition. The formal scope is specified above.
+
+\appendix
+\section{The low-density input with real weights}\label{app:raz}
+
+We give the polynomial details of the low-density argument of \cite{Razborov}. Let $r=(33-\sqrt{161})/116$ and suppose $\beta>1/50$, $\rho\le r$. Thus $4/25<\rho\le r$ and $7/40<r<22/125$. A largest degree $x$ is at least $\rho$ and is less than $1/4$, since \eqref{eq:degree} would otherwise give $\rho>9/50$. Choose a vertex of degree $x$ and one of its neighbours of largest degree $z$. Their neighbourhoods $A,B$ are independent and disjoint, of masses $x,z$. Write $R$ for the remaining set, $m=1-x-z$ and
+\[
+  C'=E(A,B),\quad U=E(A,R),\quad V'=E(B,R),\quad W=E(R).
+\]
+Then $C'+U\le xz$ and $\rho=2(C'+U+V'+W)$. Fill $A\cup B$, $A$ alone, or $B$ alone, in each case adding a uniform fraction of $R$ to obtain mass $1/2$. The excesses over $1/50$, multiplied by $m^2$, are positive. They equal
+\begin{align*}
+ L_0&=m^2C'+(m-1/2)m(U+V')+(m-1/2)^2W-m^2/50,\\
+ L_1&=(1/2-x)mU+(1/2-x)^2W-m^2/50,\\
+ L_2&=(1/2-z)mV'+(1/2-z)^2W-m^2/50 .
+\end{align*}
+Define
+\begin{align*}
+ Q(t,x,z)&=4(1-x-z)(1-x-z+2xz)\\
+ &\quad-25(1-2z)\bigl((1-2x)^2+4xz\bigr)t\\
+ &\quad-50(1-2z)(1-2x-2z)xz .
+\end{align*}
+By expansion,
+\begin{align*}
+ &100\big[(1-2x)(1-2z)L_0+(1-2z)L_1+2zL_2\big]\\
+ &\qquad=-m\big[Q(\rho,x,z)+50(1-2z)(1-2x-2z)(xz-C'-U)\big].
+\end{align*}
+The left side is positive. We finish by proving $Q(\rho,x,z)\ge0$, contradicting the identity.
+
+Since $Q$ is nonincreasing in its first argument, replace $\rho$ by $\min(x,r)$. There are three cases. In each row of the next display let $u,v\ge0$. The bound on $u$ follows from $4/25\le x\le1/4$ and $z\le x$.
+\[
+ \begin{array}{c|c|c|c|c}
+ & t&x&z&u\\ \hline
+ \mathrm{I}&r-u&r-u&r-u-v&\le1/50\\
+ \mathrm{II}&r&r+u&r-v&\le3/40\\
+ \mathrm{III}&r&r+u+v&r+u&\le3/40
+ \end{array}
+\]
+Write $Q=A_0+A_1v+A_2v^2+A_3v^3$ and put $a=(3736-18700r)/841$, $b=(1316-4332r)/29$, $c=(16+100r)/29$. Reduction modulo $58r^2-33r+4=0$ gives, in the first case,
+\begin{align*}
+ A_0&=(17-50r)u+(124-348r)u^2+116u^3,\\
+ A_1&=a+(3096-9592r)u/29+(-176+1200r-400u)u^2,\\
+ A_2&=b-600u^2+(-192+1200r)u,\qquad A_3=200(r-u).
+\end{align*}
+In the second case,
+\begin{align*}
+ A_0&=cu+(4-8r)u^2,\\
+ A_1&=a+\bigl((-214+2128r)/29-92u+200ur\bigr)u,\\
+ A_2&=b+(192-800r-200u)u,\qquad A_3=200(r+u).
+\end{align*}
+In the third case,
+\begin{align*}
+ A_0&=(-3272+21600r)u/841+(1646-6692r)u^2/29\\
+ &\quad +(284-1200r-400u)u^3,\\
+ A_1&=c+(446-2592r)u/29+(376-1200r-600u)u^2,\\
+ A_2&=4-8r+(92-200r-200u)u,\qquad A_3=0.
+\end{align*}
+All four coefficients in each case are nonnegative by the displayed bounds on $u,r$. In the second case group the terms $(-92+200r)u$ before bounding them from below by $-57(3/40)$. In the third case $446-2592r>-11$, so the potentially negative contribution to $A_1$ has magnitude less than $11(3/40)/29<c$. This finishes the proof.
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,338 @@
+{
+  "en": {
+    "pages": 10,
+    "issues": [],
+    "max_width_pt": 0,
+    "structure": [],
+    "labels": [
+      [
+        "c:integer",
+        "1.2"
+      ],
+      [
+        "e:Q",
+        "3.1"
+      ],
+      [
+        "e:S",
+        "3.2"
+      ],
+      [
+        "e:bound5",
+        "5.2"
+      ],
+      [
+        "e:main",
+        "1.1"
+      ],
+      [
+        "e:pair",
+        "2.1"
+      ],
+      [
+        "e:positive",
+        "5.1"
+      ],
+      [
+        "e:q5",
+        "4.2"
+      ],
+      [
+        "e:q6",
+        "4.1"
+      ],
+      [
+        "e:range",
+        "2.3"
+      ],
+      [
+        "e:rate",
+        "2.5"
+      ],
+      [
+        "e:root",
+        "3.3"
+      ],
+      [
+        "e:rootSlope",
+        "3.4"
+      ],
+      [
+        "e:spread",
+        "2.4"
+      ],
+      [
+        "e:tangent",
+        "2.2"
+      ],
+      [
+        "e:terminal",
+        "5.3"
+      ],
+      [
+        "e:trade",
+        "2.6"
+      ],
+      [
+        "l:finite",
+        "6.1"
+      ],
+      [
+        "l:quantile",
+        "3.1"
+      ],
+      [
+        "l:spread",
+        "2.2"
+      ],
+      [
+        "lem:completion",
+        "2.1"
+      ],
+      [
+        "p:elimination",
+        "5.1"
+      ],
+      [
+        "t:main",
+        "1.1"
+      ]
+    ],
+    "refs": [
+      [
+        "Centre",
+        "1"
+      ],
+      [
+        "Flag",
+        "8"
+      ],
+      [
+        "KS",
+        "4"
+      ],
+      [
+        "Kri",
+        "5"
+      ],
+      [
+        "NY",
+        "6"
+      ],
+      [
+        "Razborov",
+        "7"
+      ],
+      [
+        "Sorted",
+        "3"
+      ],
+      [
+        "Split",
+        "2"
+      ]
+    ],
+    "counts": {
+      "theorem": 1,
+      "lemma": 4,
+      "proposition": 0,
+      "prop": 1,
+      "corollary": 0,
+      "cor": 1,
+      "remark": 0,
+      "definition": 0,
+      "example": 0,
+      "equation": 12,
+      "align": 2,
+      "gather": 0,
+      "figure": 0,
+      "table": 0,
+      "proof": 7
+    },
+    "sections": 7,
+    "pdflatex": "pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026)",
+    "bibtex": "BibTeX 0.99e (TeX Live 2026)",
+    "bibtex_warnings": [],
+    "flags": [],
+    "clean_archive_byte_match": true,
+    "inputs": {
+      "anc/check_three.py": "4df36756894ce21865652a4a527661c8ee19333df8b20429da5f667452b84eb6",
+      "anc/density4859.json.gz": "69798ebd6f99016a9bea3df3ee62c8cd5341e4e6268847150650eb3b78ccd973",
+      "anc/density607.json.gz": "337338912dd1cad85782b39cdf47e2a108216b6c9d1a417b2a26b26da2eea3b5",
+      "references.bib": "9b5fdb87b663d986e894c882e167cae1d7ff92901c839b132713b97d188f0fa2",
+      "three_colours_en.bbl": "47a7de7c91b9051113553317e53182c7119b8c5d7e8734fd9d204e1d40142d54",
+      "three_colours_en.tex": "9c34511f17226fb8fc3f7021fea2da67fe3f4cbb4035a1611de649a0ea6e0a31"
+    },
+    "pdf": "a1f354980eab778e6071f4dee9d9bd664e16ad63f8e1342903b84d756af2e288",
+    "archive": "908d1b151d81b82e2042224f014216f1123857fa30430c78a4a4304b36af9467",
+    "bytes": 217657
+  },
+  "es": {
+    "pages": 11,
+    "issues": [],
+    "max_width_pt": 0,
+    "structure": [],
+    "labels": [
+      [
+        "c:integer",
+        "1.2"
+      ],
+      [
+        "e:Q",
+        "3.1"
+      ],
+      [
+        "e:S",
+        "3.2"
+      ],
+      [
+        "e:bound5",
+        "5.2"
+      ],
+      [
+        "e:main",
+        "1.1"
+      ],
+      [
+        "e:pair",
+        "2.1"
+      ],
+      [
+        "e:positive",
+        "5.1"
+      ],
+      [
+        "e:q5",
+        "4.2"
+      ],
+      [
+        "e:q6",
+        "4.1"
+      ],
+      [
+        "e:range",
+        "2.3"
+      ],
+      [
+        "e:rate",
+        "2.5"
+      ],
+      [
+        "e:root",
+        "3.3"
+      ],
+      [
+        "e:rootSlope",
+        "3.4"
+      ],
+      [
+        "e:spread",
+        "2.4"
+      ],
+      [
+        "e:tangent",
+        "2.2"
+      ],
+      [
+        "e:terminal",
+        "5.3"
+      ],
+      [
+        "e:trade",
+        "2.6"
+      ],
+      [
+        "l:finite",
+        "6.1"
+      ],
+      [
+        "l:quantile",
+        "3.1"
+      ],
+      [
+        "l:spread",
+        "2.2"
+      ],
+      [
+        "lem:completion",
+        "2.1"
+      ],
+      [
+        "p:elimination",
+        "5.1"
+      ],
+      [
+        "t:main",
+        "1.1"
+      ]
+    ],
+    "refs": [
+      [
+        "Centre",
+        "1"
+      ],
+      [
+        "Flag",
+        "8"
+      ],
+      [
+        "KS",
+        "4"
+      ],
+      [
+        "Kri",
+        "5"
+      ],
+      [
+        "NY",
+        "6"
+      ],
+      [
+        "Razborov",
+        "7"
+      ],
+      [
+        "Sorted",
+        "3"
+      ],
+      [
+        "Split",
+        "2"
+      ]
+    ],
+    "counts": {
+      "theorem": 1,
+      "lemma": 4,
+      "proposition": 0,
+      "prop": 1,
+      "corollary": 0,
+      "cor": 1,
+      "remark": 0,
+      "definition": 0,
+      "example": 0,
+      "equation": 12,
+      "align": 2,
+      "gather": 0,
+      "figure": 0,
+      "table": 0,
+      "proof": 7
+    },
+    "sections": 7,
+    "pdflatex": "pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026)",
+    "bibtex": "BibTeX 0.99e (TeX Live 2026)",
+    "bibtex_warnings": [],
+    "flags": [],
+    "clean_archive_byte_match": true,
+    "inputs": {
+      "anc/check_three.py": "4df36756894ce21865652a4a527661c8ee19333df8b20429da5f667452b84eb6",
+      "anc/density4859.json.gz": "69798ebd6f99016a9bea3df3ee62c8cd5341e4e6268847150650eb3b78ccd973",
+      "anc/density607.json.gz": "337338912dd1cad85782b39cdf47e2a108216b6c9d1a417b2a26b26da2eea3b5",
+      "references.bib": "9b5fdb87b663d986e894c882e167cae1d7ff92901c839b132713b97d188f0fa2",
+      "three_colours_es.bbl": "47a7de7c91b9051113553317e53182c7119b8c5d7e8734fd9d204e1d40142d54",
+      "three_colours_es.tex": "439bcab66cdeea536f6ea11873975d18c9aca0790638811ffd5c2878db638f95"
+    },
+    "pdf": "3d74c102d8d21da10564994c704f0ce68a4c37521300e4b1d684f679dfb0c964",
+    "archive": "1f30835ee9b6753d45a353682ec5122b26a158891b721489b3d1e85e63b9fe44",
+    "bytes": 218379
+  }
+}

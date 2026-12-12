@@ -1,0 +1,476 @@
+\pdfoutput=1
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\documentclass[11pt,reqno]{amsart}
+\usepackage[letterpaper,hmargin=1.38in,vmargin=1.0in,includeheadfoot]{geometry}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs,url}
+\urlstyle{same}
+\raggedbottom
+\usepackage[hidelinks,bookmarksopen=false]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[1]
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{cor}[theorem]{Corollary}
+\newtheorem{prop}[theorem]{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\EE}{\mathbb E}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\ind}{\mathbf1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\leanname}[1]{\texttt{\small #1}}
+\newcommand{\half}{\tfrac12}
+\newcommand{\ep}{\varepsilon}
+\newcommand{\R}{\mathbb R}
+\author{Javier N\'u\~nez Gallego-Albertos}
+% \address{}
+% \email{}
+% I have independently checked the mathematical statements, proofs and certificates in this paper.
+\date{}
+\subjclass[2020]{05C35, 05C80, 68V20}
+\title[Low density and sparse halves]{Adaptive selections and sparse halves in triangle-free graphs of low density}
+\keywords{Sparse half, triangle-free graph, weighted graph, flag algebra, neighbourhood deletion}
+\newcommand{\pos}[1]{(#1)_+}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\low}{\tfrac{7751}{40000}}
+\begin{document}
+\begin{abstract}
+Every triangle-free graph on $n\ge1$ vertices with at most $7751n^2/80000$ edges has $\lfloor n/2\rfloor$ vertices spanning strictly fewer than $n^2/50$ edges. We prove a weighted version for arbitrary real vertex weights and edge intensities. If every half has unordered energy at least $b\ge1/50$, then the ordered edge density exceeds $(7751/800)b$. The proof estimates the energy of a subweight of mass slightly larger than a half by deleting a selected part of a neighbourhood. A cubic bound takes over at larger masses. These estimates put simultaneous lower bounds on the costs of two complementary selections. After sampling four vertices, we allow the selected fractions to depend on two linear forms in the masses of their neighbourhood classes. An identity of squares keeps this choice within an eight-position calculation even when both forms vanish. We give an exact certificate on the $410$ triangle-free graphs of order eight and a rational example separating the adaptive rule from every scalar localization of the same fixed choice.
+\end{abstract}
+\maketitle
+
+\section{The low-density question}
+
+The sparse-half problem of Erd\H{o}s asks whether a triangle-free graph of order $n$ always has $\lfloor n/2\rfloor$ vertices spanning at most $n^2/50$ edges. This question is open. A uniformly chosen set of that size gives the required bound when $e(G)\le 2n^2/25$. To go beyond this range one can delete an independent neighbourhood, apply a bound to a smaller graph, and average the resulting inequalities over the centres. We refine the deletion step and allow the subsequent choice of a half to use local data measured at four vertices.
+
+Let $A$ be a symmetric matrix on a finite set $V$, with entries in $[0,1]$, zero diagonal and triangle-free support. A probability weight $w$ may vanish at some vertices. Write
+\[
+ |f|=\sum_{i\in V}f_i,\quad E(f)=\tfrac12 f^{\mathsf T}Af,\quad
+ P_0=E(w)=\rho/2,\qquad
+ \beta=\min_{\substack{0\le f\le w\\|f|=1/2}} E(f).
+\]
+Such an $f$ is a physical half. The minimum exists by compactness, since $w/2$ is feasible. Write $b_0=1/50$ and $R=7751/40000$.
+
+\begin{theorem}\label{th:main}
+For every such $A,w$ and every real $b$,
+\begin{equation}\label{eq:threshold}
+        \beta\ge b\ge b_0\quad\Longrightarrow\quad
+                    \rho>\frac{7751}{800}\,b .
+\end{equation}
+\end{theorem}
+
+\begin{cor}\label{cor:finite}
+If $G$ is triangle-free, has order $n\ge1$ and $80000e(G)\le7751n^2$, some set of $\lfloor n/2\rfloor$ vertices spans strictly fewer than $n^2/50$ edges.
+\end{cor}
+\begin{proof}
+Use the adjacency matrix and uniform weights. Then $\rho=2e(G)/n^2\le R$ and Theorem~\ref{th:main} gives $\beta<b_0$. If two coordinates $i,j$ are interior, transfer weight from one to the other. The second derivative of the energy along this segment is $-2A_{ij}\le0$, so at one endpoint the cost does not increase. Iteration leaves at most one interior coordinate. Discarding it when $n$ is odd can only lower the energy.
+\end{proof}
+
+We give the surrounding results in the convention $e(G)/n^2=\rho/2$. For the general problem and the dense end of the range see \cite{Kri,KS,NY,Razborov}. At the sparse end, an independent-neighbourhood induction introduced in the Open Math Agents collaboration by iskamag \cite{ISK} was developed by AminAhantab \cite{Amin} using cubic potentials. The latter reports the cutoff $(14163-\sqrt{33159529})/89920$. A two-piece certificate by connoranderson \cite{Con} gives $0.09351$ for all orders. We use the idea of an inductive bound as a function of the remaining mass. Our short-range estimate exploits the concentration forced on those neighbours that are least expensive to keep. This allows a different bound for the transition to the cubic range.
+
+On 10 December 2026, faddat \cite{Seven} reported seven-position exclusions up to $0.0951$ for the residual low-minimum-degree case in a minimum-order reduction, and a regular even-order statement up to $0.0954$. In the same discussion the bound $128e(G)/625$ for six-colourable graphs \cite{Six} reaches $25/256$ under that additional hypothesis. The cutoff here is $7751/80000=0.0968875$ without restrictions on degree, colouring or parity. These comparisons concern the stated ranges of the public computations. We use none of their numerical certificates.
+
+The argument uses conditional squares in the sense of flag algebras \cite{Flag}. Its other input is a fixed-mass selection theorem \cite{Selection}, stated precisely in Section~\ref{sec:price}. For clarity we first work with $b=b_0$. We prove the theorem by contradiction, assuming throughout the certificate argument that
+\begin{equation}\label{eq:contradiction}
+                    \beta\ge b_0,\qquad 8b_0\le\rho\le R .
+\end{equation}
+The lower bound on $\rho$ follows by testing $w/2$.
+
+\section{Deleting a selected part of a neighbourhood}
+\label{sec:short}
+
+The estimate below applies to any capacity vector $P\ge0$. Every subvector $0\le f\le P$ of mass $1/2$ is assumed to cost at least $b_0$. Under \eqref{eq:contradiction} this holds whenever $P\le w$. We shall use the constants
+\[
+             K=\frac{479}{5000},\qquad \mu=\frac{12723}{5000}.
+\]
+
+\begin{lemma}\label{lem:short}
+If $1/2\le |P|\le1/2+K$ then $E(P)\ge b_0 |P|/(1-|P|)$.
+\end{lemma}
+
+\begin{proof}
+First suppose every half costs strictly more than $b=b_0$. Write $\phi(y)=by/(1-y)$. If the strict conclusion fails, choose $0\le Q\le P$ of least mass $y\ge1/2$ with $E(Q)\le\phi(y)$. Such a choice exists by compactness. Then $y=1/2+k$ with $0<k\le K$. Homothetic reduction and continuity give equality at $Q$. Put $x=1-y$ and write $\int g=\sum_i Q_i g_i$, restricting attention to the support of $Q$. Define
+\[
+ s_i=(AQ)_i,\quad d=\frac{2\phi(y)}y=\frac{2b}{x},\quad
+ X_i=s_i-d,\quad U_i=\sum_j A_{ij}Q_jX_j .
+\]
+By symmetry and by removing an infinitesimal amount at $i$ we get
+\begin{equation}\label{eq:moments}
+ \int X=0,\qquad \int U=\int s_i X_i=\int X^2=:\mathcal V,
+ \qquad X_i\le \phi'(y)-d=\frac{dk}x=:M .
+\end{equation}
+Indeed, $E(Q)-t s_i>\phi(y-t)$ for sufficiently small $t>0$. We have $k<d$ since $K(1/2-K)<2b$ and $k(1/2-k)$ is increasing here.
+
+Set $\mathcal H=\{i:s_i\ge k\}$ and $\mathcal L=\{i:s_i<k\}$. Each row $B_{ij}=A_{ij}Q_j$ is a subweight of mass $s_i$ supported on an independent set. For $i\in\mathcal H$, remove any part of this row of mass $k$. The loss in energy is the integral of the degree $s_j$ against the removed mass. Since $\phi(y)-b=kd$, the integral of $X_j$ against that mass must be negative. Proportional removal shows $U_i<0$. More precisely,
+\begin{equation}\label{eq:positive}
+ k(-U_i)\ \ge\ (s_i-k)\sum_j B_{ij}\pos{X_j}\qquad(i\in\mathcal H).
+\end{equation}
+The mass $c_i$ of the row where $X_j>0$ is less than $k$. Take all of it and the fraction $(k-c_i)/(s_i-c_i)$ of the rest. On multiplying by $s_i-c_i$ we obtain \eqref{eq:positive} with $k-c_i$ in place of $k$ on the left.
+
+Put $D_+=\int\pos{X}$ and $R_*=-\int_{\mathcal H} U$. Integrate \eqref{eq:positive} and transpose the two indices. Adding the missing terms $s_i-k<0$ can only decrease the right side. Hence
+\[
+ kR_*\ \ge\ \int\pos{X_i}\big(U_i+(d-k)s_i\big)
+           \ \ge\ -M R_*+(d-k)dD_+ .
+\]
+In the last inequality we used \eqref{eq:moments} and $\{X_i>0\}\subseteq\mathcal H$. In particular
+\begin{equation}\label{eq:tau}
+       R_*\ge \tau D_+,\qquad
+       \tau=\frac{(d-k)d}{k(1+d/x)} .
+\end{equation}
+
+The mass $a_0$ of $\mathcal L$ is positive, since otherwise $\int U<0$. Removing an entire short row and using the first-contact property gives
+\[
+ U_i\le\phi(y)-\phi(y-s_i)-ds_i=f(s_i),\qquad
+ f(s)=\frac{ds(k-s)}{x+s}.
+\]
+This inequality is strict if $s_i>0$. Let $s$ and $F$ be the averages of $s_i$ and $U_i$ on $\mathcal L$, and put $D=d-s>0$. We have $D_+\ge a_0D$ and $\mathcal V\ge a_0D^2$. Thus
+\begin{equation}\label{eq:shortmean}
+      a_0 F=\mathcal V+R_*\ge \mathcal V+a_0\tau D,
+      \qquad 0<F<f(s).
+\end{equation}
+Here $f''(s)=-dx/(x+s)^3<0$, and $F>0$ ensures that some short row has positive mass, so $s>0$.
+
+The distribution of these rows imposes a further restriction. Define
+\[
+       n_i=\frac1{a_0}\sum_{j\in\mathcal L}B_{ij},\qquad
+       r=\sqrt{F-\tau D}-D\ge0 .
+\]
+Then $0\le n_i\le1$, $\int n=s$, $\int nX=F$, $\int_{\mathcal H} nX\ge F$ and $\int_{\mathcal H} X=a_0D$. For any $t\ge0$, integrate the square of $X-r-tn$ on $\mathcal H$. Using $n^2\le n$ and the mean of $X$ on $\mathcal L$, we find
+\[
+ \mathcal V\ge
+ a_0D^2+2ra_0D+2tF-(y-a_0)r^2-s(2rt+t^2).
+\]
+By \eqref{eq:shortmean}, $\mathcal V\le a_0(D+r)^2$. Subtracting gives $2t(F-sr)-st^2\le yr^2$. Set $t=\pos{F/s-r}$. This yields $F\le (s+\sqrt{sy})r$. Take
+\[
+ \ell=s+\frac{\mu s+y/\mu}{2}\ \ge\ s+\sqrt{sy}.
+\]
+We deduce
+\begin{equation}\label{eq:rise}
+      D\le\sqrt{F-\tau D}-F/\ell
+       <\sqrt{f(s)-\tau D}-f(s)/\ell .
+\end{equation}
+The strict step follows from monotonicity in $F$, since $4f(s)/s\le4dk/x<1/2\le y$ and $\ell^2\ge sy$.
+
+Increase $k$ to $K$ with $k-s$ fixed. The difference $D$ decreases because $d'=d/x<1$. The factor $\tau$ decreases since $d-k$ and $d/k$ decrease while $1+d/x$ increases. The quantities $\ell$ and $f(s)$ increase, the latter with $x+s$ constant. The strict comparison of the outer terms in \eqref{eq:rise} persists. Indeed, first increase $\ell$ and decrease $\tau D$, then use the same monotonicity up to the new value of $f(s)$. At $k=K$, put $z=(x+s)\ell$ and $g=ds(K-s)$. Squaring requires
+\begin{equation}\label{eq:shortpoly}
+                (Dz+g)^2+\tau Dz^2-gz\ell<0.
+\end{equation}
+The polynomial on the left is strictly positive on $0\le s\le K$, as certified below in Table~\ref{tab:profiles}. This proves the strict case.
+
+For the weak assumption replace $b$ by $(1-\ep)b_0$. The polynomial has a positive minimum on a compact interval and the inequalities $K(1/2-K)<2b$, $d/x<1$, $4dk/x<1/2$ persist for all sufficiently small $\ep>0$. Apply the strict argument and let $\ep\downarrow0$.
+\end{proof}
+
+\section{The cubic continuation}
+\label{sec:cubic}
+
+The estimate for larger masses needs to match each removal that crosses $K$. Write
+\[
+ a=\frac{8535}{10^5},\quad v=\frac{11586}{10^5},\quad
+ c=\frac{1410}{10^5},\qquad C(k)=b_0+ak+vk^2+ck^3 .
+\]
+\begin{lemma}\label{lem:cubic}
+Under the hypothesis of Lemma~\ref{lem:short} on halves, if $|P|=1/2+k$ with $0\le k\le1/2$, then
+\begin{equation}\label{eq:cubic}
+ E(P)\ \ge\ \Phi(k):=
+ \begin{cases}
+ b_0(1/2+k)/(1/2-k)&0\le k\le K,\\
+ C(k)&K<k\le1/2 .
+ \end{cases}
+\end{equation}
+\end{lemma}
+\begin{proof}
+Suppose first that every half costs strictly more than $b_0$. The jump to the right of $K$ is downwards. Hence $\Phi$ is upper semicontinuous and continuous from the left. If the strict comparison fails, take a subweight of least mass $y=1/2+k$ at which it fails. As before we have equality, and by the strict part of Lemma~\ref{lem:short}, $k>K$. Denote this subweight by $Q$, let $m=C(k)$, $d=2m/y$, and set $s_i=(AQ)_i$ and $T_i=\sum_j A_{ij}Q_j s_j$. Integration against $Q$ gives
+\[
+                   \int(s_i-d)=0,\qquad \int T_i=\int s_i^2 .
+\]
+Remove the entire row when $0<s_i\le k$, and the fraction $k/s_i$ when $s_i\ge k$. Independence of its support gives
+\[
+ T_i<m-\Phi(k-s_i)\quad(0<s_i\le k),\qquad
+ T_i<(m-b_0)s_i/k\quad(s_i\ge k).
+\]
+For $s_i=0$ the first comparison is an equality. Since $m>0$, there is some positive degree on the support. We therefore have a contradiction by integration if the following estimates hold for one number $\lambda$ independent of $i$.
+\begin{equation}\label{eq:contact}
+ \begin{aligned}
+ x^2+\lambda(x-d)+\Phi(k-x)-m&\ge0&& (0\le x\le k),\\
+ x^2+\lambda(x-d)-(m-b_0)x/k&\ge0&& (x\ge k).
+ \end{aligned}
+\end{equation}
+Choose $\lambda=C'(k-d)-2d$, evaluating the polynomial even if $k-d\le K$. Where $k-x>K$, replace $\Phi$ by $C$ in the first line. This polynomial in $x$ is stationary at $d$ and has positive second derivative between $x$ and $d$. Indeed $d<1/2$ and $2+2v-3c>0$. Its value at $d$ is
+\[
+                 d\big((1+v+3ck)d-cd^2-C'(k)\big)>0 .
+\]
+For $u=k-x\in[0,K]$ we use the short expression directly. For $x\ge k$ it suffices to check a negative discriminant. Table~\ref{tab:profiles} gives all the required signs on $K\le k\le1/2$, $0\le u\le K$. In its first line only, $s\in[0,K]$ and $d,D,\tau,g,z$ have their meanings at the end of the preceding proof.
+
+\begin{table}[htbp]
+\caption{Strict positivity tests. The last column counts terminal subintervals or rectangles.}
+\label{tab:profiles}
+\centering\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Expression & Degree & Cells\\
+\midrule
+$(Dz+g)^2+\tau Dz^2-gz\ell$ & $6$ & $8$\\
+$y(1/2-d)$ & $3$ & $1$\\
+$y^2\big((1+v+3ck)d-cd^2-C'(k)\big)$ & $6$ & $2$\\
+$y^3(1/2-u)\big((k-u)^2+\lambda(k-u-d)+\Phi(u)-m\big)$ & $(9,3)$ & $32$\\
+$y^4\big(-4\lambda d-(\lambda-a-vk-ck^2)^2\big)$ & $12$ & $1$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For completeness, on an interval $[l,h]$ the Bernstein coefficient of index $i$ for the monomial of degree $k$ elevated to degree $n$ is
+\begin{equation}\label{eq:bernstein}
+       \binom ni^{-1}\sum_j\binom{k}{j}\binom{n-k}{i-j}l^{k-j}h^j ,
+\end{equation}
+where the sum uses admissible indices. This is the expansion of $(l(1-t)+ht)^k((1-t)+t)^{n-k}$. In two variables use products of these coefficients. Bisect any interval with an inconclusive coefficient and alternate the coordinates in the rectangular test, starting at $k$. The script \texttt{check\_forms.py} expands the displayed expressions over the rationals. The five tests terminate with positive coefficients. The other constant comparisons are
+\[
+ (1/2-K)\big(\Phi(K)-C(K)\big)=
+ \frac{576507623599321}{6250000000000000000},\quad
+                 2+2v-3c=\frac{109471}{50000}.
+\]
+Finally scale both pieces of $\Phi$ and $b_0$ by $1-\ep$, recomputing $d$ and $\lambda$. All the tests persist for small $\ep>0$ by their strict margins on compact domains. The short comparison for this scaled potential follows already from Lemma~\ref{lem:short}. Letting $\ep$ decrease to zero proves the assertion for a weak lower bound on halves.
+\end{proof}
+
+\section{Prices for complementary selections}
+\label{sec:price}
+
+Work under \eqref{eq:contradiction}. Split $w=W+V'$ into nonnegative subweights of masses $(1+y)/2$ and $(1-y)/2$, respectively, where $0\le y\le1$. Their supports may overlap. We call $W$ the heavier side, with either choice allowed at a tie. Define $p=2K$ and
+\begin{equation}\label{eq:heavy}
+ H(y)=
+ \begin{cases}
+  2b_0(1+y)/(1-y) &0\le y\le p,\\
+  \max\big\{2b_0(1+y)^2/(1-p^2),\,2C(y/2)\big\}&p<y\le1.
+ \end{cases}
+\end{equation}
+In the second line the first expression follows by scaling $W$ down to mass $(1+p)/2$, applying Lemma~\ref{lem:short} and undoing the scaling. At $p$ either lower estimate is valid.
+
+\begin{lemma}\label{lem:both}
+We have $2E(W)\ge H(y)$ and $2E(V')\ge G_R(y)$, where
+\begin{equation}\label{eq:light}
+ G_R(y)=2b_0(1+y)-Ry+
+         y\max\left\{\frac{H(y)}{1+y},\ H(y)-\frac4{27}y^2\right\}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+The estimate for $W$ follows from \eqref{eq:cubic} and \eqref{eq:heavy}. We use the fixed-mass theorem of \cite{Selection}. For a nonnegative weight $U$ of mass $M>0$ on a finite simple triangle-free graph and any $0\le t\le M$, there is a finitely supported random vector $0\le F\le U$ of mass exactly $t$ with
+\begin{equation}\label{eq:quota}
+                    \EE F=(t/M)U,\qquad
+                    \EE E(F)\le 8t^3/(27M).
+\end{equation}
+This statement also holds with intensities. Apply it on the support graph and retain the same law, since decreasing the edge entries can only decrease each internal cost. The coefficient matters here. An earlier argument in the public notes of qper74 \cite{cutprofiles} gives $5/16$ in place of $8/27$. The sharper version uses the balanced partition inequalities of Balogh, Clemen and Lidick\'y \cite{BCL}, which are also proved for this application in \cite{Selection}.
+
+Use \eqref{eq:quota} with $U=W$ and $t=y/2$. Alternatively take the deterministic vector $F=yW/(1+y)$. The mean is the same. Using the better cost bound in each case gives a half $V'+F$ whose expected energy is at most
+\[
+  E(V')+\frac{y}{1+y}\big(\rho/2-E(V')-E(W)\big)
+      +\min\left\{\frac{y^2 E(W)}{(1+y)^2},
+                      \frac{2y^3}{27(1+y)}\right\}.
+\]
+The middle term is the exact expected cross cost, computed with $A$. This upper bound is at least $b_0$. Multiplying by $2(1+y)$ and rearranging gives \eqref{eq:light}, since $\rho\le R$.
+\end{proof}
+
+For real parameters $(\alpha,\kappa,L,c_0)$ call the price admissible when $|L|\le1/2$ and, for each $\sigma\in\{-1,1\}$ and all $0\le y\le1$,
+\begin{equation}\label{eq:admissible}
+ (\half+\sigma L)H(y)+(\half-\sigma L)G_R(y)
+               +\alpha y^2-\sigma\kappa y-c_0\ge0 .
+\end{equation}
+\begin{prop}\label{prop:price}
+For an admissible price and every signed vector $-w\le u\le w$, writing $d=\sum_i u_i$, we have
+\begin{equation}\label{eq:price}
+ \frac{\rho+u^{\mathsf T}Au}{4}+L u^{\mathsf T}Aw
+                           -\kappa d+\alpha d^2-c_0\ge0 .
+\end{equation}
+\end{prop}
+\begin{proof}
+Take $P_\pm=(w\pm u)/2$ and choose $\sigma$ so that $\sigma d=y\ge0$. The first two terms in \eqref{eq:price} equal $(1+2\sigma L)E(P_\sigma)+(1-2\sigma L)E(P_{-\sigma})$. Apply Lemma~\ref{lem:both} and \eqref{eq:admissible}.
+\end{proof}
+
+The certificate uses $334$ distinct prices. We check \eqref{eq:admissible} on each of $[0,p]$ and $[p,1]$ for each sign. Choose one heavy estimate and one of the two ways of filling the lighter side. Use the same heavy estimate in both terms. Clearing the positive denominator of that estimate and multiplying by $1+y$ leaves a polynomial of degree at most five. On a given interval it suffices that one choice have all its Bernstein coefficients nonnegative. Bisect if necessary. At a midpoint, successive averages of adjacent Bernstein coefficients give the two child coefficient lists by the binomial theorem. With degree five throughout, the check takes $5693$ terminal cells, the deepest at level $23$. This certifies the entire interval, including ties and zero masses.
+
+\section{Two linear forms and one adaptive choice}
+\label{sec:adaptive}
+
+Sample eight positions independently from $w$, with replacement. Conditional on their images, each unordered pair of distinct positions gets an independent edge bit of mean $A_{ij}$ for images $i,j$. Even pairs with the same two images use separate coins. A pair with equal images receives bit zero. The resulting graph is triangle-free almost surely. We condition on the images of the first four or six positions, called roots, and their internal bits.
+
+The signature of a new position is the subset of roots joined to it. It is an independent set in the observed root graph. Write $K_i(s)$ for the conditional probability of signature $s$ given the image $i$ of the new position. Let
+\[
+  z_s=\sum_i w_iK_i(s),\qquad
+  F_{st}=\sum_{i,j}w_iw_j A_{ij}K_i(s)K_j(t).
+\]
+Thus $F_{st}$ is the ordered probability of signatures $s,t$ with the edge between them. For a vector $x$ indexed by the signatures with $|x_s|\le1$, use \eqref{eq:price} with $u_i=w_i\sum_s K_i(s)x_s$. We obtain
+\begin{equation}\label{eq:B}
+ B(x)=\frac{\one^{\mathsf T}F\one+x^{\mathsf T}Fx}{4}
+ +Lx^{\mathsf T}F\one-\kappa x^{\mathsf T}z
+          +\alpha(x^{\mathsf T}z)^2-c_0\ge0 .
+\end{equation}
+In particular a physical decision averages over the signature coins at a fixed site. If two free positions happen to select that site, their signatures are still sampled independently.
+
+With six roots, the remaining two positions suffice to evaluate \eqref{eq:B}. With four roots, we can multiply \eqref{eq:B} by $(q^{\mathsf T}z)^2$ for an arbitrary real vector $q$, using two other positions to evaluate the square. Such a multiplier can favour particular mass vectors. We next let the decision itself depend on the masses.
+
+\begin{prop}\label{prop:adaptive}
+Suppose $|x_s|+|v_s|\le1$ for every signature $s$. Put $B(x+t v)=B(x)+t C_1+t^2D_1$ and define
+\[
+ H_1=\tfrac14\sum_{s,t}F_{st}\pos{v_s v_t}
+                  +\pos{\alpha}(v^{\mathsf T}z)^2.
+\]
+Let $Q=q^{\mathsf T}z$ and $P=p^{\mathsf T}z$ be two real linear forms of arbitrary sign. For $r\in[0,1]$ one has
+\begin{equation}\label{eq:adaptive}
+   (Q^2+P^2)B(x)+2QPC_1+
+      4\big((1-r)^2P^2+r^2Q^2\big)H_1\ge0 .
+\end{equation}
+\end{prop}
+\begin{proof}
+Since $D_1=v^{\mathsf T}Fv/4+\alpha(v^{\mathsf T}z)^2$, we have $H_1\ge\max\{D_1,0\}$. If $S=Q^2+P^2=0$, all terms vanish. Otherwise $t=2QP/S$ has absolute value at most one. Apply \eqref{eq:B} to $x+t v$, multiply by $S$, and use
+\[
+    \big((1-r)^2P^2+r^2Q^2\big)S-Q^2P^2=(rS-P^2)^2.
+\]
+Replacing $D_1$ by $H_1$ and then increasing its coefficient gives \eqref{eq:adaptive}.
+\end{proof}
+
+Here is the precise translation to four free positions. If the first two have signatures $i,j$ and mutual bit $e$, put
+\begin{equation}\label{eq:atoms}
+ \begin{aligned}
+ B_{ij}^e&=\tfrac e4(1+x_ix_j)
+     +\tfrac12(Le-\kappa)(x_i+x_j)+\alpha x_ix_j-c_0,\\
+ C_{ij}^e&=(\tfrac e4+\alpha)(v_i x_j+x_i v_j)
+                  +\tfrac12(Le-\kappa)(v_i+v_j),\\
+ H_{ij}^e&=\tfrac e4\pos{v_i v_j}+\pos{\alpha} v_i v_j .
+ \end{aligned}
+\end{equation}
+Conditional expectation gives $B(x),C_1,H_1$ respectively. In particular $H_{ij}^e$ need not be nonnegative pointwise. Only after averaging does its second term become a nonnegative multiple of a square. Let $k,l$ be the signatures of the last two positions. They are independent draws from $z$, independent also of $i,j,e$, conditional on the roots. Thus
+\begin{equation}\label{eq:charge}
+ \begin{aligned}
+ &(q_kq_l+p_kp_l)B_{ij}^e+(q_kp_l+p_kq_l)C_{ij}^e\\
+ &\hspace{35mm} +4\big((1-r)^2p_kp_l+r^2q_kq_l\big)H_{ij}^e
+ \end{aligned}
+\end{equation}
+has nonnegative conditional mean. Multiply by the indicator of the prescribed labelled root graph and average over the roots. Root events of probability zero contribute zero. This argument never divides by the probability of a root event.
+
+\section{The eight-position certificate}
+\label{sec:certificate}
+
+Let $\mathcal H_j$ contain one representative of each triangle-free graph on $j$ vertices. For a function on labelled graphs of order eight its value at $H\in\mathcal H_8$ will mean the average over the $8!$ permutations of the vertices of $H$. This convention includes all repetitions caused by automorphisms. Denote the probability that the eight-position sample has type $H$ by $\pi_H$. Exchangeability gives
+\[
+ \EE L=\sum_{H\in\mathcal H_8}\pi_H L(H),\qquad
+                  \pi_H\ge0,\quad\sum_H\pi_H=1
+\]
+for every such function $L$, here used as a temporary name. We construct a linear combination with nonnegative expectation and strictly negative value at every $H$.
+
+\subsection{The density restrictions and the selections}
+For each of the $38$ six-root templates use the two charges $e-4/25$ and $R-e$, multiplied by the indicator of the prescribed labelled template. The two unused positions supply the bit $e$ and have no prescribed incidence to the roots. Its conditional mean is $\rho$, so \eqref{eq:contradiction} proves both signs. The other linear terms are as follows.
+\begin{center}\small
+\begin{tabular}{@{}crl@{}}
+\toprule
+Roots & Number & Value on the free positions\\
+\midrule
+$6$ & $717$ & $B_{ij}^e$\\
+$4$ & $1153$ & $q_kq_l B_{ij}^e$\\
+$4$ & $419$ & Expression \eqref{eq:charge}\\
+\bottomrule
+\end{tabular}
+\end{center}
+Every term again includes the appropriate root indicator. Each data record starts with the template number, an integer vector, the denominator $96$ of $x$ and the four price coefficients in \eqref{eq:admissible}. The second kind appends $q$. The last appends $q,p$, the numerator of $v$ in the same denominator, and $r$. We check each dimension and $|x_i|+|v_i|\le1$ where a displacement occurs. The free order in \eqref{eq:charge} matters. The first pair pays the energy, while only the signatures of the second pair are inspected.
+
+\subsection{Conditional squares}
+Take $t\in\{0,2,4,6\}$ roots and let $d=(8-t)/2$. Fix a labelled root template. Group the remaining positions into two blocks of size $d$. In each block observe the induced graph on that block and the roots, up to permutations within the block fixing the roots. Call the resulting two types $i,j$. Given the root images and their internal bits these types are independent with the same conditional distribution $\lambda$. Thus for any integer matrix $U$ whose columns are indexed by these types,
+\[
+          \sum_{i,j}\lambda_i\lambda_j(U^{\mathsf T}U)_{ij}
+                   =\sum_a\Big(\sum_i U_{ai}\lambda_i\Big)^2\ge0 .
+\]
+Again multiply by the labelled root indicator. No edge joining the two free blocks is used. There are $1+2+7+38=48$ choices of root template. Write $M_j(H)$ for the permutation average of the resulting Gram entry in block $j$, including its indicator. The integer matrices supplied with the proof have a total of $1690$ columns.
+
+\subsection{Signs and normalization}
+Let $L_i(H)$ be the averages of the $2365$ linear terms, including the $76$ density restrictions. Divide each by $m_i=\max_H |L_i(H)|$, checked positive. Thus clearing positive denominators and cancelling common multiplicities within a row does not change it. With positive integers $w'_i$ from the certificate define
+\begin{equation}\label{eq:receipt}
+ S(H)=\sum_{i=1}^{2365}\frac{w'_i L_i(H)}{10^{14}m_i}
+                  +\sum_{j=1}^{48}\frac{M_j(H)}{10^{20}} .
+\end{equation}
+For $s=18,30$ multiply each of the $2413$ summands by $10^s$, take its ceiling individually and add, obtaining $U_s(H)$. For a signed numerator $u$ and positive denominator $d$, the ceiling is the unique integer $q$ with $u\le qd<u+d$. The reader checks both inequalities also for negative numerators. The exact maxima are
+\begin{equation}\label{eq:maxima}
+ \begin{aligned}
+ \max_H U_{18}(H)&=-419607095236,\\
+ \max_H U_{30}(H)&=-419607095666135867247439.
+ \end{aligned}
+\end{equation}
+
+\begin{proof}[Proof of Theorem~\ref{th:main}]
+Under \eqref{eq:contradiction} each family in \eqref{eq:receipt} has nonnegative expectation. Yet $S(H)\le10^{-s}U_s(H)<0$ for every $H$, by \eqref{eq:maxima}. This proves the theorem when $b=b_0$. For $b\ge b_0$ replace $A$ by $A/(50b)$. This preserves the assumptions on the matrix, the set of halves is unchanged and their costs and the density are all divided by $50b$. The result follows.
+\end{proof}
+
+\subsection{How to reproduce the enumeration}
+For an ordered vertex list, encode the upper-triangular entries in lexicographic order of pairs, starting with the least significant bit. To name an unlabelled graph, sort vertices increasingly by their degree and then by the sorted list of their neighbours' degrees. Minimize the code over ties. Starting with the empty graph, adjoin one vertex with each possible independent neighbourhood and retain one copy of each code. Every triangle-free graph arises, since deleting any vertex gives a graph at the preceding step and its neighbours form an independent set there. The class counts in increasing order are
+\[
+                       1,1,2,3,7,14,38,107,410.
+\]
+The graph order within each list is increasing code. The six-root linear terms use the permutation given by \texttt{six\_template\_order}, sending each sorted index to the index in those terms. All indices start at zero. Signatures are ordered by increasing integer mask, the first root occupying the least significant bit. In a conditional square, keep the roots fixed and sort free vertices by the tuple of their incidences to the ordered roots and then by degree in the extension. Again minimize the code over ties and sort the columns by code.
+
+For each host, the reader enumerates all ordered injections of the root positions with the required graph. It chooses the first free block as a subset and uses the complement as the second. The weight of each choice is $(d!)^2$ since both blocks allow internal permutations. The same count applies to \eqref{eq:charge}, which is symmetric within each ordered pair of positions. For six-root linear terms the two possible choices of the single first free position give both orders. For a fixed number $t$ of roots, weighting the counts for a labelled template $T$ by $t!/|\mathrm{Aut}(T)|$ and summing over templates gives $8!$ on every host. This last multiplicity is an enumeration check only. In \eqref{eq:receipt} we use the particular labelled event. The maximum in both lines of \eqref{eq:maxima} is attained only at index $402$.
+
+\section{What adaptivity changes}
+\label{sec:separation}
+
+One might hope to recover \eqref{eq:adaptive} by varying only the multiplier of \eqref{eq:B}. The following example distinguishes the two operations with the price and the base vector held fixed. It is a statement about a relaxation.
+
+\begin{prop}\label{prop:test}
+There is an exchangeable law on triangle-free graphs on eight positions, a four-root event, a price admissible with upper density parameter $969/5000$, and a fixed $x$, such that the expectation of the charge $q_kq_l B_{ij}^e$ on that event is nonnegative for \emph{every} real $q$. The expectation of \eqref{eq:charge} on the same event is negative for a suitable choice of $v,p,q,r$.
+\end{prop}
+\begin{proof}
+Divide the $410$ nonnegative integers in \texttt{separation.json} by their sum and relabel the chosen graph uniformly. Let $D$ be the event that the first four positions span no edge. Take
+\[
+  (\alpha,\kappa,L,c_0)=
+  \left(\frac1{25},\frac{4863}{50000},\frac12,
+                        \frac{985199}{25000000}\right).
+\]
+Check \eqref{eq:admissible} with $R$ replaced by $969/5000$ using the same two intervals as before. Number the signatures by their four-bit masks. Set $x_0=1$, $x_2=-21/96$ and $x_j=-1$ otherwise. Let $v_2=75/96$ and all other $v_j=0$. Thus $x+tv$ remains admissible throughout $[-1,1]$.
+
+Let $K_1,K_2$ be the signatures of the last two positions and set
+\[
+  T_{kl}=\tfrac12\EE\left[\ind_D B_{ij}^e\big(
+       \ind_{(K_1,K_2)=(k,l)}+\ind_{(K_1,K_2)=(l,k)}\big)\right].
+\]
+The fixed test is $q^{\mathsf T}Tq$. Evaluate the entries by the preceding count and eliminate from the last index to the first. At each step with current last index $j$, the pivot $T_{jj}$ is positive and the updated entries are $T_{ab}-T_{aj}T_{jb}/T_{jj}$ for $a,b<j$. All sixteen rational pivots are positive. Completing the square at each step proves positive definiteness.
+
+Now take $r=103/2000$ and the two integer vectors $q,p$ given in the same file. Write $Z$ for \eqref{eq:charge}. The following quotient has positive denominator and is evaluated by the same permutation count.
+\[
+ \frac{\EE[\ind_D Z]}{\EE[\ind_D(q_{K_1}q_{K_2}+p_{K_1}p_{K_2})]}
+ =
+ -\frac{20963712639302789718332025459977}
+       {801746743122614395988705971200000000}
+ < -\frac{26}{10^6}.
+\]
+\end{proof}
+
+The example does not assert feasibility of all other tests in Section~\ref{sec:certificate}. In fact it cannot be the sampled law of a matrix meeting the corresponding half and density assumptions, by Proposition~\ref{prop:adaptive}. It leaves open whether the inequality could be generated by varying the base vector as well as the price.
+
+\section{Reproduction and scope}
+\label{sec:replay}
+
+The files in \texttt{anc/} contain the data for \eqref{eq:receipt}, the example and two readers using only the Python standard library. In that directory run
+\begin{center}\small
+\texttt{python -I -S -B check\_density.py}
+\end{center}
+with Python 3.11 or later. This includes the polynomial verifications. The compressed file \texttt{density7751.json.gz} contains the decisions, multipliers, Gram factors and a coarse total for comparison. The script regenerates every host and both sets of totals. The witness to the theorem consists of the exact rational decisions and integer matrices. Solver termination and floating-point residuals play no role.
+
+A useful check on signs comes from the empty host. If $n_H$ counts pairs whose complementary six-set is independent and $m_H$ counts those pairs that are edges, the first lower-density row is proportional to $25m_H-4n_H$. Its maximum absolute entry in this normalization is $147$, and its value at the empty host is $-112$. A preliminary list with first weight $25510742$ had positive total $4981761850967$ there in units of $10^{-18}$. The final first weight is $760510742$. This changes the coarse total by exactly $5\cdot10^{10}(25m_H-4n_H)$ for each $H$, an integer even before applying the ceiling. The reader checks the rejection of the preliminary value and recomputes the corrected list directly.
+
+\subsection{Formal verification}
+There is a second way to round \eqref{eq:receipt}, useful for the Lean proof. Write $z_i(H,\pi)$ for the value of the linear test at labelling $\pi$, including the indicator of its root pattern. Clear its denominators by a fixed positive factor for this row. Put $N_i=\max_H|\sum_\pi z_i(H,\pi)|$ and write $\mu_j(H,\pi)$ for the integer Gram entry with its indicator. Set $D=8!\,10^{20}$ and
+\[
+ V(H)=\sum_{\pi}\left(
+   \sum_i\left\lceil\frac{10^6\cdot8!\, w'_i z_i(H,\pi)}{N_i}\right\rceil
+       +\sum_j\mu_j(H,\pi)\right).
+\]
+It follows that $0\le V(H)-DS(H)<2365\cdot8!$. The comparison in \texttt{check\_ordered.py} gives $\max_H V(H)=-1691855809724515200$. This maximum and both maxima in \eqref{eq:maxima} occur at the star $K_{1,5}$ with two isolated vertices, number $402$ in the enumeration starting at zero. The formal proof needs only positivity of the row denominators and strict negativity of every signed sum. It need not assume which graph attains any maximum.
+
+In Lean 4.21.0, \texttt{L128.\allowbreak{}Density.\allowbreak{}intensities} proves Theorem~\ref{th:main} and \texttt{L128.\allowbreak{}Density.\allowbreak{}ordinary} proves Corollary~\ref{cor:finite}. The proof includes \eqref{eq:quota}, the price tests and the passage from independent samples to all $410$ host inequalities. It uses no external graph inequality as a hypothesis. Compiled evaluation (\texttt{Lean.ofReduceBool}) is used for finite checks, including matrix products, tables of charges and permutation sums. Proposition~\ref{prop:test} has a separate rational verification outside this formal proof. Numerical search, computer algebra and AI assistance were used in developing the arguments, code and exposition.
+
+Theorem~\ref{th:main} is strict at its density endpoint. When the density is larger, an average degree alone need not describe the obstruction seen by a four-root selection. A remaining question is which additional conditional laws on eight positions are needed beyond the scalar and two-form tests. No conclusion for the whole density range at $1/50$ follows from the present certificate.
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

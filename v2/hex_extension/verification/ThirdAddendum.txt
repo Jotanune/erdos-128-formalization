@@ -1,0 +1,144 @@
+def SparseHalfSuite.Graphon.Third.Finite.StrongBT : Prop :=
+∀ (I : Type) [Fintype I] [Nonempty I] (E : I → I → Prop) [inst : DecidableRel E],
+  Symmetric E →
+    Irreflexive E →
+      SparseHalfSuite.PathStructure.TriangleFree E →
+        SparseHalfSuite.Graphon.Third.MaximalTF E →
+          SparseHalfSuite.Graphon.FourOccurrenceProperty E →
+            (∃ k,
+                ∃ (_ : 1 ≤ k),
+                  ∃ f,
+                    Function.Surjective f ∧
+                      ∀ (i j : I),
+                        SparseHalfSuite.Minimum.matrixOf E i j =
+                          SparseHalfSuite.Graphon.Third.Crown.andMatrix k (f i) (f j)) ∨
+              ∃ n f,
+                (∀ (u : SparseHalfSuite.Graphon.Third.Crown.Site n),
+                    u ≠ SparseHalfSuite.Graphon.Third.Finite.farBlue n →
+                      u ≠ SparseHalfSuite.Graphon.Third.Crown.Y n → ∃ i, f i = u) ∧
+                  ∀ (i j : I),
+                    SparseHalfSuite.Minimum.matrixOf E i j = SparseHalfSuite.Graphon.Third.Crown.graph n (f i) (f j)
+structure SparseHalfSuite.Graphon.Third.Sweep.Admissible {R : Type} [LinearOrder R] [Fintype R]
+  (P : SparseHalfSuite.Graphon.Third.Sweep.Chart R) : Prop
+number of parameters: 4
+fields:
+  SparseHalfSuite.Graphon.Third.Sweep.Admissible.pos : ∀ (i : Fin 3) (r : R), 0 ≤ P i r
+  SparseHalfSuite.Graphon.Third.Sweep.Admissible.mass : SparseHalfSuite.Graphon.Third.Sweep.amount (P 0) +
+          SparseHalfSuite.Graphon.Third.Sweep.amount (P 1) +
+        SparseHalfSuite.Graphon.Third.Sweep.amount (P 2) =
+      1
+  SparseHalfSuite.Graphon.Third.Sweep.Admissible.small : ∀ (i : Fin 3),
+      SparseHalfSuite.Graphon.Third.Sweep.amount (P i) ≤ 2 / 5
+  SparseHalfSuite.Graphon.Third.Sweep.Admissible.thin : ∀ (i : Fin 3),
+      SparseHalfSuite.Graphon.Third.Sweep.Narrow (P i) (P (i + 1))
+  SparseHalfSuite.Graphon.Third.Sweep.Admissible.paid : 0 ≤
+      SparseHalfSuite.Graphon.Third.Sweep.expenses P 0 + SparseHalfSuite.Graphon.Third.Sweep.expenses P 1 +
+        SparseHalfSuite.Graphon.Third.Sweep.expenses P 2
+constructor:
+  SparseHalfSuite.Graphon.Third.Sweep.Admissible.mk {R : Type} [LinearOrder R] [Fintype R]
+    {P : SparseHalfSuite.Graphon.Third.Sweep.Chart R} (pos : ∀ (i : Fin 3) (r : R), 0 ≤ P i r)
+    (mass :
+      SparseHalfSuite.Graphon.Third.Sweep.amount (P 0) + SparseHalfSuite.Graphon.Third.Sweep.amount (P 1) +
+          SparseHalfSuite.Graphon.Third.Sweep.amount (P 2) =
+        1)
+    (small : ∀ (i : Fin 3), SparseHalfSuite.Graphon.Third.Sweep.amount (P i) ≤ 2 / 5)
+    (thin : ∀ (i : Fin 3), SparseHalfSuite.Graphon.Third.Sweep.Narrow (P i) (P (i + 1)))
+    (paid :
+      0 ≤
+        SparseHalfSuite.Graphon.Third.Sweep.expenses P 0 + SparseHalfSuite.Graphon.Third.Sweep.expenses P 1 +
+          SparseHalfSuite.Graphon.Third.Sweep.expenses P 2) :
+    SparseHalfSuite.Graphon.Third.Sweep.Admissible P
+def SparseHalfSuite.Graphon.Third.Sweep.first : {R : Type} →
+  [LinearOrder R] → [Fintype R] → (R → ℝ) → (R → ℝ) → (R → ℝ) → (R → ℝ) → ℝ → Prop :=
+fun {R} [LinearOrder R] [Fintype R] A B u v e =>
+  SparseHalfSuite.Graphon.Third.Sweep.amount (SparseHalfSuite.Graphon.Third.Sweep.tail A u) +
+        SparseHalfSuite.Graphon.Third.Sweep.amount (SparseHalfSuite.Graphon.Third.Sweep.head B v) =
+      1 / 2 ∧
+    SparseHalfSuite.Graphon.Third.Sweep.tri (SparseHalfSuite.Graphon.Third.Sweep.tail A u)
+        (SparseHalfSuite.Graphon.Third.Sweep.head B v) ≤
+      1 / 50 + e
+def SparseHalfSuite.Graphon.Third.Sweep.second : {R : Type} →
+  [LinearOrder R] → [Fintype R] → (R → ℝ) → (R → ℝ) → (R → ℝ) → (R → ℝ) → (R → ℝ) → ℝ → Prop :=
+fun {R} [LinearOrder R] [Fintype R] A B C u v e =>
+  SparseHalfSuite.Graphon.Third.Sweep.amount (SparseHalfSuite.Graphon.Third.Sweep.tail A u) +
+          SparseHalfSuite.Graphon.Third.Sweep.amount B +
+        SparseHalfSuite.Graphon.Third.Sweep.amount (SparseHalfSuite.Graphon.Third.Sweep.head C v) =
+      1 / 2 ∧
+    SparseHalfSuite.Graphon.Third.Sweep.tri (SparseHalfSuite.Graphon.Third.Sweep.tail A u) B +
+          SparseHalfSuite.Graphon.Third.Sweep.tri B (SparseHalfSuite.Graphon.Third.Sweep.head C v) +
+        SparseHalfSuite.Graphon.Third.Sweep.tri (SparseHalfSuite.Graphon.Third.Sweep.head C v)
+          (SparseHalfSuite.Graphon.Third.Sweep.tail A u) ≤
+      1 / 50 + e
+SparseHalfSuite.Graphon.Third.Arc.ordinary : SparseHalfSuite.Graphon.Third.Crown.OrdinaryAndrasfai
+'SparseHalfSuite.Graphon.Third.Arc.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+SparseHalfSuite.Graphon.Third.weighted_vega {n : ℕ} {u : R3Spectral.V (SparseHalfSuite.Graphon.Third.Crown.Site n)}
+  (h : SparseHalfSuite.Graphon.Third.Crown.Weighted u) :
+  SparseHalfSuite.beta (SparseHalfSuite.Graphon.Third.Crown.graph n) u < 1 / 50
+'SparseHalfSuite.Graphon.Third.weighted_vega' depends on axioms: [propext, Classical.choice, Quot.sound]
+SparseHalfSuite.Graphon.Third.small_hexagon {I : Type} [Fintype I] {E : I → I → Prop} [DecidableRel E]
+  {w : R3Spectral.V I} [DecidableEq I] (obstruction : SparseHalfSuite.Graphon.Third.Six.LastCase E w) :
+  SparseHalfSuite.beta (SparseHalfSuite.Minimum.matrixOf E) w < 1 / 50
+'SparseHalfSuite.Graphon.Third.small_hexagon' depends on axioms: [propext, Classical.choice, Quot.sound]
+SparseHalfSuite.Graphon.Third.finite_reduction {I : Type} [Fintype I] {E : I → I → Prop} [DecidableRel E]
+  {w : R3Spectral.V I} [DecidableEq I] (sy : Symmetric E) (ir : Irreflexive E)
+  (tf : SparseHalfSuite.PathStructure.TriangleFree E) (maxi : SparseHalfSuite.Graphon.Third.MaximalTF E)
+  (law : SparseHalfSuite.capacities w) (positive : ∀ (i : I), 0 < w i)
+  (low : ∀ (i : I), 1 / 3 ≤ R3Spectral.row (SparseHalfSuite.Minimum.matrixOf E) w i)
+  (costly : 1 / 50 ≤ SparseHalfSuite.beta (SparseHalfSuite.Minimum.matrixOf E) w) :
+  SparseHalfSuite.Graphon.FourOccurrenceProperty E ∨ SparseHalfSuite.Graphon.Third.ThreeColours E
+'SparseHalfSuite.Graphon.Third.finite_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+SparseHalfSuite.Graphon.Third.Finite.four_bound {I : Type} [Fintype I] {E : I → I → Prop} [DecidableRel E]
+  {w : R3Spectral.V I} (classification : SparseHalfSuite.Graphon.Third.Finite.StrongBT) (sy : Symmetric E)
+  (ir : Irreflexive E) (tf : SparseHalfSuite.PathStructure.TriangleFree E)
+  (maxi : SparseHalfSuite.Graphon.Third.MaximalTF E) (law : SparseHalfSuite.capacities w)
+  (positive : ∀ (i : I), 0 < w i) (low : ∀ (i : I), 1 / 3 ≤ R3Spectral.row (SparseHalfSuite.Minimum.matrixOf E) w i)
+  (four : SparseHalfSuite.Graphon.FourOccurrenceProperty E) :
+  SparseHalfSuite.beta (SparseHalfSuite.Minimum.matrixOf E) w ≤ 1 / 50
+'SparseHalfSuite.Graphon.Third.Finite.four_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+SparseHalfSuite.Graphon.Third.Finite.strict_degree {I : Type} [Fintype I] {E : I → I → Prop} [DecidableRel E]
+  {w : R3Spectral.V I} (classification : SparseHalfSuite.Graphon.Third.Finite.StrongBT) (sy : Symmetric E)
+  (ir : Irreflexive E) (tf : SparseHalfSuite.PathStructure.TriangleFree E) (law : SparseHalfSuite.capacities w)
+  (low : ∀ (i : I), 0 < w i → 1 / 3 < R3Spectral.row (SparseHalfSuite.Minimum.matrixOf E) w i) :
+  SparseHalfSuite.beta (SparseHalfSuite.Minimum.matrixOf E) w ≤ 1 / 50
+'SparseHalfSuite.Graphon.Third.Finite.strict_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+SparseHalfSuite.Graphon.Third.Finite.to_three {I : Type} [Fintype I] {E : I → I → Prop} [DecidableRel E]
+  {w : R3Spectral.V I} (classification : SparseHalfSuite.Graphon.Third.Finite.StrongBT) (sy : Symmetric E)
+  (ir : Irreflexive E) (tf : SparseHalfSuite.PathStructure.TriangleFree E) (law : SparseHalfSuite.capacities w)
+  (low : ∀ (i : I), 0 < w i → 1 / 3 ≤ R3Spectral.row (SparseHalfSuite.Minimum.matrixOf E) w i)
+  (bad : 1 / 50 < SparseHalfSuite.beta (SparseHalfSuite.Minimum.matrixOf E) w) :
+  ∃ G x,
+    Symmetric G ∧
+      Irreflexive G ∧
+        SparseHalfSuite.PathStructure.TriangleFree G ∧
+          SparseHalfSuite.Graphon.Third.MaximalTF G ∧
+            (∀ (i : SparseHalfSuite.Graphon.Third.Finite.Live w),
+                R3Spectral.row (SparseHalfSuite.Minimum.matrixOf G) (SparseHalfSuite.Graphon.Third.Finite.restricted w)
+                    i ≥
+                  1 / 3) ∧
+              1 / 50 <
+                  SparseHalfSuite.beta (SparseHalfSuite.Minimum.matrixOf G)
+                    (SparseHalfSuite.Graphon.Third.Finite.restricted w) ∧
+                ¬SparseHalfSuite.Graphon.FourOccurrenceProperty G ∧ SparseHalfSuite.Graphon.Third.ThreeColours G
+'SparseHalfSuite.Graphon.Third.Finite.to_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+SparseHalfSuite.Graphon.Third.Sweep.consecutive {R : Type} [LinearOrder R] [Fintype R]
+  {P : SparseHalfSuite.Graphon.Third.Sweep.Chart R} (h : SparseHalfSuite.Graphon.Third.Sweep.Admissible P) {e : ℝ}
+  (pos : 0 < e) :
+  ∃ i u v,
+    SparseHalfSuite.Graphon.Third.Sweep.Prefix u ∧
+      SparseHalfSuite.Graphon.Third.Sweep.Prefix v ∧
+        (SparseHalfSuite.Graphon.Third.Sweep.first (P i) (P (i + 1)) u v e ∨
+          SparseHalfSuite.Graphon.Third.Sweep.second (P i) (P (i + 1)) (P (i + 1 + 1)) u v e)
+'SparseHalfSuite.Graphon.Third.Sweep.consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+SparseHalfSuite.Graphon.Third.Sweep.enough {R : Type} [LinearOrder R] [Fintype R]
+  (P : SparseHalfSuite.Graphon.Third.Sweep.Chart R)
+  (full :
+    SparseHalfSuite.Graphon.Third.Sweep.amount (P 0) + SparseHalfSuite.Graphon.Third.Sweep.amount (P 1) +
+        SparseHalfSuite.Graphon.Third.Sweep.amount (P 2) =
+      1)
+  (cost :
+    SparseHalfSuite.Graphon.Third.Sweep.circuit (P 0) (P 1) (P 2) + SparseHalfSuite.Graphon.Third.Sweep.sumFee P ≤
+      1 / 5) :
+  0 ≤
+    SparseHalfSuite.Graphon.Third.Sweep.expenses P 0 + SparseHalfSuite.Graphon.Third.Sweep.expenses P 1 +
+      SparseHalfSuite.Graphon.Third.Sweep.expenses P 2
+'SparseHalfSuite.Graphon.Third.Sweep.enough' depends on axioms: [propext, Classical.choice, Quot.sound]

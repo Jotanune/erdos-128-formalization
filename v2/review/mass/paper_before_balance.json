@@ -1,0 +1,144 @@
+{
+  "review_date": "2026-12-12",
+  "paper": "fixed_mass",
+  "languages": {
+    "en": {
+      "pages": 8,
+      "displayed_equations_and_tables": 34,
+      "minimum_ink_to_page_edge_at_105dpi_in_pixels": 105,
+      "sha256": {
+        "fixed_mass_en.tex": "15750a54b9ef519f9a9bdad56906383a68cd3d0649af94ab90f6aac2c009cbc8",
+        "fixed_mass_en.bbl": "7eb9761edc004caa273f247d2a756d3f0b667bc31ace6b4c2aaddcaa3613bfd7",
+        "references.bib": "05eeb4e96240b1c9a87447924841a8271383997f73912b327c78d7ded0e60d6f",
+        "fixed_mass_en.pdf": "84bcc04dd5886a72694695c2260329a8b07ca1606167923b9cc190c1b068dfd9",
+        "fixed_mass_en_arxiv.tar.gz": "32392f6bdae10994237ce17e4ea0ba4e30e0da6b589dfb1b700960af6fad4984",
+        "anc/check_selection.py": "bfabad846475f8e75c4d39151f8e8dd2139b1418698835041b494a363fed989d"
+      }
+    },
+    "es": {
+      "pages": 8,
+      "displayed_equations_and_tables": 34,
+      "minimum_ink_to_page_edge_at_105dpi_in_pixels": 105,
+      "sha256": {
+        "fixed_mass_es.tex": "372983bc9e0fc48ed8d0eeeb845604951e55c5b456e797aae332adc30eddf8cf",
+        "fixed_mass_es.bbl": "ee83710ea8bb286c797c437e25b605a382989a2629d8685d74e55b10b57bb8a6",
+        "references.bib": "bbfa4c4211c5c30397305b329c07b22fe1b47523ebcaea0a6e40724141a44aaa",
+        "fixed_mass_es.pdf": "d38864ff171e07d1b5e08448955996ab2f26110c4e3e69017866e97fb63b1747",
+        "fixed_mass_es_arxiv.tar.gz": "51686d82aa36db501244408111c4e0b27c2057ca186301a40e4527fc5e0ebd6c",
+        "anc/check_selection.py": "bfabad846475f8e75c4d39151f8e8dd2139b1418698835041b494a363fed989d"
+      }
+    }
+  },
+  "matching_labels_and_numbers": [
+    [
+      "cor:cut",
+      "7.1"
+    ],
+    [
+      "eq:bernstein",
+      "6.1"
+    ],
+    [
+      "eq:bias",
+      "5.1"
+    ],
+    [
+      "eq:complement",
+      "2.1"
+    ],
+    [
+      "eq:cut",
+      "7.1"
+    ],
+    [
+      "eq:degree",
+      "4.2"
+    ],
+    [
+      "eq:first",
+      "3.1"
+    ],
+    [
+      "eq:last",
+      "5.3"
+    ],
+    [
+      "eq:main",
+      "1.2"
+    ],
+    [
+      "eq:marginal",
+      "1.1"
+    ],
+    [
+      "eq:second",
+      "3.2"
+    ],
+    [
+      "eq:split",
+      "4.3"
+    ],
+    [
+      "eq:third",
+      "4.1"
+    ],
+    [
+      "eq:unit",
+      "2.2"
+    ],
+    [
+      "eq:var",
+      "5.2"
+    ],
+    [
+      "lem:bias",
+      "5.1"
+    ],
+    [
+      "lem:big",
+      "3.1"
+    ],
+    [
+      "lem:middle",
+      "4.1"
+    ],
+    [
+      "lem:minor",
+      "3.2"
+    ],
+    [
+      "lem:parts",
+      "2.1"
+    ],
+    [
+      "lem:peel",
+      "2.2"
+    ],
+    [
+      "lem:variance",
+      "5.2"
+    ],
+    [
+      "sec:check",
+      "6"
+    ],
+    [
+      "sec:kernel",
+      "5"
+    ],
+    [
+      "sec:mid",
+      "4"
+    ],
+    [
+      "sec:small",
+      "3"
+    ],
+    [
+      "th:quota",
+      "1.1"
+    ]
+  ],
+  "matches_displayed_mathematics_after_header_translation": true,
+  "clean_rebuild_matches_recorded_by_typesetter": true
+}

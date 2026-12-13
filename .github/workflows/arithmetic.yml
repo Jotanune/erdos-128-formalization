@@ -1,7 +1,5 @@
 name: Exact replay
-on:
-  push:
-    branches: [validation/v2-lean]
+on: [push]
 permissions:
   contents: read
 env:
@@ -11,7 +9,7 @@ env:
   PYTHONDONTWRITEBYTECODE: "1"
 jobs:
   rational:
-    if: github.actor == github.repository_owner && github.event.before == 'f13d9b0ba111dbfcd89184e998e3f05978ce963f'
+    if: github.actor == github.repository_owner && github.ref == 'refs/heads/validation/v2-lean' && github.event.before == 'd705e1fae3fd6153f81ca90321a78c59997b7a70'
     runs-on: ubuntu-24.04
     timeout-minutes: 330
     steps:

@@ -1,33 +1,37 @@
 {
   "bound_en": {
     "author": "Javier Núñez Gallego-Albertos",
+    "base_version": "2.0.0",
     "collection_doi": "10.5281/zenodo.25121164",
+    "collection_doi_scope": "base release only",
     "files": {
-      "documents/bound/en/bound_en.pdf": "cd7ba1e853ef5447b4eaf6303c01aeb3303f09a7dc23717fcc18318d22510762",
-      "documents/bound/en/bound_en.tex": "f768cfb426e64722683c1877a49cb9d239a487c2abeab6f8e191cf63cf6f1001",
-      "documents/bound/en/bound_en_arxiv.tar.gz": "d90d39ce1dc12e6662d0c4652cc31d7ff33f5840d6e7b4d6405d917fd3036257"
+      "documents/bound/en/bound_en.pdf": "daf83336f78454a585252662499531d9354783e1fe59c1a3a6cedaae9d8c0971",
+      "documents/bound/en/bound_en.tex": "dbe04a3a442bd325348927bef7fb7e9f85eb860a9632723534c06bad9845c97b",
+      "documents/bound/en/bound_en_arxiv.tar.gz": "73b3d5ec2598e8a70c831e75de0facc11ca2384d22306661c0cb7a0f7e81f763"
     },
     "key": "Nunez2026BoundEn",
     "language": "en",
-    "pages": 25,
+    "pages": 26,
     "paper": 1,
     "title": "Sparse halves in triangle-free graphs below 23/1000",
-    "version": "2.0.0"
+    "version": "local-maintenance"
   },
   "bound_es": {
     "author": "Javier Núñez Gallego-Albertos",
+    "base_version": "2.0.0",
     "collection_doi": "10.5281/zenodo.25121164",
+    "collection_doi_scope": "base release only",
     "files": {
-      "documents/bound/es/bound_es.pdf": "12e53c715fb81e3400004eeb9c35f1104d3da8198859128043045beb8440024f",
-      "documents/bound/es/bound_es.tex": "a846cdb1afa69b66448942d4159a26567db0d200736fa85cd86b3ee48409ef05",
-      "documents/bound/es/bound_es_arxiv.tar.gz": "e3f8a25e5f4603eb255861709697aa8cc11f904b0505a7bb397a70758c71a34f"
+      "documents/bound/es/bound_es.pdf": "bf97932c2831e4ff1ce28392a4a093ac0ac30b17bd7b8b4946d74b4f6229ad6d",
+      "documents/bound/es/bound_es.tex": "305b8bc5ce62bac64b52e1bd98fdfd01f2edc1673eefcef072956c3e78a9a41a",
+      "documents/bound/es/bound_es_arxiv.tar.gz": "21a121f63e0dfe0ca705e3ec9d849c1cf2fb793de28a230df79e043924c3af58"
     },
     "key": "Nunez2026BoundEs",
     "language": "es",
     "pages": 26,
     "paper": 1,
     "title": "Mitades dispersas en grafos sin triángulos por debajo de 23/1000",
-    "version": "2.0.0"
+    "version": "local-maintenance"
   },
   "cut_height_en": {
     "author": "Javier Núñez Gallego-Albertos",
@@ -151,93 +155,105 @@
   },
   "paths_en": {
     "author": "Javier Núñez Gallego-Albertos",
+    "base_version": "2.0.0",
     "collection_doi": "10.5281/zenodo.25121164",
+    "collection_doi_scope": "base release only",
     "files": {
-      "documents/paths/en/paths_en.pdf": "86e42dbd374bece996512e3a110e953927be934c74e699fe78d4c03a746418a6",
+      "documents/paths/en/paths_en.pdf": "be0df3909e878d4ebaf9ee64e171e86fb5d0b651f9d29e6f75711f775640874b",
       "documents/paths/en/paths_en.tex": "0a3cc6a59ab97d49a00bcd8fdd7aba33dde9cb70a383e47c65c834fb68b92dae",
-      "documents/paths/en/paths_en_arxiv.tar.gz": "545e6bcdeb486231e85a7499a4b061f90f41385fc73b9fec0337fb489e375b7b"
+      "documents/paths/en/paths_en_arxiv.tar.gz": "3b08172d3dced39cda73936ac018298247d0caeec92b5f7c78b4919f9992364e"
     },
     "key": "Nunez2026PathsEn",
     "language": "en",
     "pages": 11,
     "paper": 7,
     "title": "Strong paths and quadrilaterals in triangle-free graphons",
-    "version": "2.0.0"
+    "version": "local-maintenance"
   },
   "paths_es": {
     "author": "Javier Núñez Gallego-Albertos",
+    "base_version": "2.0.0",
     "collection_doi": "10.5281/zenodo.25121164",
+    "collection_doi_scope": "base release only",
     "files": {
-      "documents/paths/es/paths_es.pdf": "8a533f98552f66f1fe85874d9f02ae2e6866e21c4c21db87aeddcd68c9a81031",
+      "documents/paths/es/paths_es.pdf": "3d8e0d87bc98a66b815248d544d6aa318c96580365d8faccad77fdd1a39e32a7",
       "documents/paths/es/paths_es.tex": "95a23e9b9753a9b904a1cc577641dbead3391ae3c01833e447226a5123780ec6",
-      "documents/paths/es/paths_es_arxiv.tar.gz": "c3bacc633114d82e102ef1a154695435dca310048892178f342b6ac9fce4ec79"
+      "documents/paths/es/paths_es_arxiv.tar.gz": "f76265ec09a45b2ca67ff6ab13e45d9f42bcffa6b013817a891498fcb3b70586"
     },
     "key": "Nunez2026PathsEs",
     "language": "es",
     "pages": 12,
     "paper": 7,
     "title": "Caminos inducidos y cuadriláteros en grafones sin triángulos",
-    "version": "2.0.0"
+    "version": "local-maintenance"
   },
   "petersen_profile_en": {
     "author": "Javier Núñez Gallego-Albertos",
+    "base_version": "2.0.0",
     "collection_doi": "10.5281/zenodo.25121164",
+    "collection_doi_scope": "base release only",
     "files": {
-      "documents/petersen_profile/en/petersen_profile_en.pdf": "aa2c1cea581f9a544ccee96d44080a45dcc24d3a139ebe23bcf50507b9ddcc45",
+      "documents/petersen_profile/en/petersen_profile_en.pdf": "ea8302ae9f2b0869c71bc1688c635e641ca7c1b3c0529c47c38413178143b25c",
       "documents/petersen_profile/en/petersen_profile_en.tex": "32fb28275881c0104e6a11ba48195c0455a2fa6c31ac104565d90f0195fbe18e",
-      "documents/petersen_profile/en/petersen_profile_en_arxiv.tar.gz": "ee42df301fc806c64b8274bb517a46a2cd5e2b71cb686e7e52a0c0b71c226f6e"
+      "documents/petersen_profile/en/petersen_profile_en_arxiv.tar.gz": "666bc888e5dfd6dcff976f807f6e3e0cc4338f5f295ccb3c0cabb1894f191836"
     },
     "key": "Nunez2026PetersenProfileEn",
     "language": "en",
     "pages": 17,
     "paper": 4,
     "title": "The bipartisation profile of sparse halves and linear stability at the Petersen graph",
-    "version": "2.0.0"
+    "version": "local-maintenance"
   },
   "petersen_profile_es": {
     "author": "Javier Núñez Gallego-Albertos",
+    "base_version": "2.0.0",
     "collection_doi": "10.5281/zenodo.25121164",
+    "collection_doi_scope": "base release only",
     "files": {
-      "documents/petersen_profile/es/petersen_profile_es.pdf": "d1a66f7ca73eda064f143b3bc45065d7f50f6c6b5580536fe4230753044bd6ba",
+      "documents/petersen_profile/es/petersen_profile_es.pdf": "25ea2b2be52528bff20d415e270536f4c940a4a1d90e5809c20992f4481b1bd5",
       "documents/petersen_profile/es/petersen_profile_es.tex": "0580aa24d2f80494b1a82fc57986a492c6c9e398cd54bd68bfe09423a7d88962",
-      "documents/petersen_profile/es/petersen_profile_es_arxiv.tar.gz": "8d96e6b67aa8c40b0f71fcd25769df9a689a780377096a942f9258eb2574a705"
+      "documents/petersen_profile/es/petersen_profile_es_arxiv.tar.gz": "034ec5060bd2dcb6ba026447cf5cadd16f6ff88130e081dcbe8b7374292b1572"
     },
     "key": "Nunez2026PetersenProfileEs",
     "language": "es",
     "pages": 18,
     "paper": 4,
     "title": "El perfil de bipartización de las mitades dispersas y la estabilidad lineal del grafo de Petersen",
-    "version": "2.0.0"
+    "version": "local-maintenance"
   },
   "third_en": {
     "author": "Javier Núñez Gallego-Albertos",
+    "base_version": "2.0.0",
     "collection_doi": "10.5281/zenodo.25121164",
+    "collection_doi_scope": "base release only",
     "files": {
-      "documents/third/en/third_en.pdf": "378a2b96a87045ee8f305ed5227c6c99995c6da99bab1e95897bf91d75c1f997",
-      "documents/third/en/third_en.tex": "908ddb39fd24ddd066fc9dc35173a958dda9da73ee2622f97e142927e6f8fee5",
-      "documents/third/en/third_en_arxiv.tar.gz": "e4ea7f09eb9ff76602bf09add8020af8cb0d401e1848c333b495397b261b966d"
+      "documents/third/en/third_en.pdf": "31af8c471708da1c45ab408e9ecca899e3239b3dfe35230ca2aae1d37feaf3b8",
+      "documents/third/en/third_en.tex": "7ee761b4952cdb2c272af5b1f5102e99e17432598e93ba011b0f77892ed70668",
+      "documents/third/en/third_en_arxiv.tar.gz": "ef8a4e1f5c43dfee6db8251488751dee9931f2ec9586ea7a11156a02768a978a"
     },
     "key": "Nunez2026ThirdEn",
     "language": "en",
     "pages": 21,
     "paper": 3,
     "title": "Sparse halves at the one-third degree threshold and a mean deficit condition",
-    "version": "2.0.0"
+    "version": "local-maintenance"
   },
   "third_es": {
     "author": "Javier Núñez Gallego-Albertos",
+    "base_version": "2.0.0",
     "collection_doi": "10.5281/zenodo.25121164",
+    "collection_doi_scope": "base release only",
     "files": {
-      "documents/third/es/third_es.pdf": "94f5e87caad63d8b63f69e3f1ecee0fcfa971ae54af064761f9e6536453b8bba",
-      "documents/third/es/third_es.tex": "e0ddbe76aa84d68d6d234bdf414ba8e137512583263920acba169c29307cd4cc",
-      "documents/third/es/third_es_arxiv.tar.gz": "1fd07b41020a23e337b3215dfca944e0e2281a3cdee6bae3365c9c246823a3f7"
+      "documents/third/es/third_es.pdf": "07b60e725bf64bc83a42967132a7a7328abedda488190fc2b4e736c26b291994",
+      "documents/third/es/third_es.tex": "661af0cd1c2922932031e0173b1eb566f2f5d991c4ac29f631c4de642a68e87c",
+      "documents/third/es/third_es_arxiv.tar.gz": "092c4601772e6eb70cb9d64dae7d95f399e923096dd4972439ddc9a341ff1e25"
     },
     "key": "Nunez2026ThirdEs",
     "language": "es",
     "pages": 23,
     "paper": 3,
     "title": "Mitades dispersas en la frontera del tercio y una condición de déficit medio de grado",
-    "version": "2.0.0"
+    "version": "local-maintenance"
   },
   "three_colours_en": {
     "author": "Javier Núñez Gallego-Albertos",

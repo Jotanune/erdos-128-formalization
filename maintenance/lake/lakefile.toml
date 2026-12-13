@@ -1,0 +1,7 @@
+name = "review"
+version = "0.1.0"
+defaultTargets = ["Review"]
+moreLeanArgs = ["-j", "1", "-s65536"]
+
+[[lean_lib]]
+name = "Review"

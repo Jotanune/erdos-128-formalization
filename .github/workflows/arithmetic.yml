@@ -1,0 +1,36 @@
+name: Exact replay
+on: workflow_dispatch
+permissions:
+  contents: read
+env:
+  OMP_NUM_THREADS: "1"
+  OPENBLAS_NUM_THREADS: "1"
+  MKL_NUM_THREADS: "1"
+  PYTHONDONTWRITEBYTECODE: "1"
+jobs:
+  rational:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - run: bash maintenance/fetch.sh
+      - shell: bash
+        run: |
+          set -eo pipefail
+          python -I -S -B v2/tools/verify.py --full --crosswalk | tee "$RUNNER_TEMP/crosswalk.txt"
+          python -I -S -B v2/tools/rational.py --out "$RUNNER_TEMP/arith"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: exact-results
+          path: |
+            ${{ runner.temp }}/crosswalk.txt
+            ${{ runner.temp }}/arith/record.json
+            ${{ runner.temp }}/arith/replay.txt
+          if-no-files-found: error

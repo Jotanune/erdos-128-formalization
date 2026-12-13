@@ -18,8 +18,8 @@ The bounds in the next table are what the linked authors or projects report. The
 
 | Author or public account | Finite bound | Source and scope |
 |---|---|---|
-| Amir Sarid | $131/5000$ | [Manuscript of 4 August 2026](https://github.com/aimir/erdos-128-sparse-halves), using a cut estimate |
-| Pablo Miguel Argudo | $2587/100000$ | [Manuscript of 9 September 2026](https://github.com/pma1999/erdos-128-sparse-halves) and scalar Lean work on a cut and an independent set |
+| Amir Sarid | $131/5000$ | [Manuscript of 4 August 2026](https://github.com/aimir/erdos-128-sparse-halves/blob/ba85f319ebb33ec2194ef4c2929a12916329e1e7/sparse_halves_simple.tex), using a cut estimate |
+| Pablo Miguel Argudo | $2587/100000$ | [Manuscript of 9 September 2026](https://github.com/pma1999/erdos-128-sparse-halves/blob/2193a4a06a4ec288a53ae986cdca5c1082abf1bb/outputs/cut-independent.pdf) and scalar Lean work on a cut and an independent set |
 | Sonny | $253/10000$ | [November report](https://doi.org/10.5281/zenodo.24632351) and [later archive](https://doi.org/10.5281/zenodo.24990284). The [Phase 3 report](https://gocheckyourself.org/reports/gcy-erdos128-phase3-v1-rc10/) describes the 410-host proof in Lean 4.36 without Mathlib and lists a separate Mathlib `SimpleGraph` adapter as open. This supersedes the earlier account of incomplete host checks. |
 | Lluis Eriksson | $251/10000$ | [Manuscript of 3 December 2026](https://airr.science/papers/ARR-2026-23V2TB4BYA9GZBG2/versions/v1/), two nonadjacent roots, with $259/10000$ at the smaller order |
 | Lluis Eriksson | $31/1250$ | [Manuscript of 4 December 2026](https://airr.science/papers/ARR-2026-29E9M584AC9CT82C/versions/v1/) and [matching-intersection code](https://github.com/lluiseriksson/erdos128-matching-intersection/tree/b4e09ef25b7f0998e0ae1c01c39f795f07902fdb). The report uses four roots, analytical Lean components and exact certificate checks. Both AIRR records are screened manuscripts. |

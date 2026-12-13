@@ -2,13 +2,13 @@
 
 [Overview](../README.md) · [Presentación](../README.es.md) · [BibTeX](articles.bib) · [Checks and assumptions](../VERIFICATION.md) · [Earlier papers](heritage/PRIOR_ARTICLES.md)
 
-All papers are by **Javier Núñez Gallego-Albertos**. The DOI [10.5281/zenodo.25121164](https://doi.org/10.5281/zenodo.25121164) identifies the collection, version 2.0.0. Each citation below has its own title, language, stable file name and link to that version. The two editions of a paper represent the same mathematical work. Select the corresponding BibTeX entry to cite an article. The exact file identities are recorded in [the article ledger](articles.json).
+All papers are by **Javier Núñez Gallego-Albertos**. The DOI [10.5281/zenodo.25121164](https://doi.org/10.5281/zenodo.25121164) identifies the collection, version 2.0.0. This local revision uses updated PDFs and submission packages. The BibTeX entries cite the deposited version only. The two editions of a paper represent the same mathematical work. Select the corresponding BibTeX entry to cite an article. The exact file identities are recorded in [the article ledger](articles.json).
 
-Los artículos son prepublicaciones. Se puede citar por separado cada contribución mediante su título, autor, idioma, versión, archivo y DOI de la colección. Los dos idiomas conservan la misma numeración matemática. Los informes enlazados son revisiones internas.
+Los archivos de esta revisión local pueden diferir de los depositados. El DOI identifica la colección original. Se puede citar por separado cada contribución mediante su título, autor, idioma, versión, archivo y DOI de la colección. Los dos idiomas conservan la misma numeración matemática. Los informes enlazados son revisiones internas.
 
 ## 1. Sparse halves in triangle-free graphs below 23/1000
 
-EN · [PDF, 25 pp.](documents/bound/en/bound_en.pdf) · [TeX](documents/bound/en/bound_en.tex) · [BibTeX sources](documents/bound/en/references.bib) · [Submission archive](documents/bound/en/bound_en_arxiv.tar.gz)
+EN · [PDF, 26 pp.](documents/bound/en/bound_en.pdf) · [TeX](documents/bound/en/bound_en.tex) · [BibTeX sources](documents/bound/en/references.bib) · [Submission archive](documents/bound/en/bound_en_arxiv.tar.gz)
 
 **Mitades dispersas en grafos sin triángulos por debajo de 23/1000**
 

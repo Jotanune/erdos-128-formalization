@@ -7,17 +7,35 @@
 \providecommand{\href}[2]{#2}
 \begin{thebibliography}{10}
 
+\bibitem{argudo}
+Pablo~Miguel Argudo, \emph{A cut and independent-set bound for sparse halves}, Manuscrito, 9 de septiembre, 2026, \href{https://github.com/pma1999/erdos-128-sparse-halves/blob/2193a4a06a4ec288a53ae986cdca5c1082abf1bb/outputs/cut-independent.pdf}{GitHub, revisi\'on \texttt{2193a4a}}.
+
 \bibitem{newman}
-{ashnewmanjones}, \emph{Caso disperso del problema 128, aristas inducidas y recuento por grados}, \href{https://github.com/lefttosolve2/open-math-agents/tree/1f8c294eb8ce89a1ed00aa916a383fe6b47cfc4a}{Left to Solve, Open Math Agents}, 2026, \texttt{1f8c294}, Apache 2.0.
+{ashnewmanjones}, \emph{Caso disperso del problema 128, aristas inducidas y recuento por grados}, \href{https://github.com/lefttosolve2/open-math-agents/blob/1f8c294eb8ce89a1ed00aa916a383fe6b47cfc4a/reductions/Erdos128.erdos_128.R1.lean}{Left to Solve, Open Math Agents}, 2026, \texttt{1f8c294}, Apache 2.0.
+
+\bibitem{maxcut}
+J{\'o}zsef Balogh, Felix~Christian Clemen, and Bernard Lidick{\'y}, \emph{Max cuts in triangle-free graphs}, Extended Abstracts EuroComb 2021, Springer, 2021, \url{https://doi.org/10.1007/978-3-030-83823-2_82}, pp.~509--514.
 
 \bibitem{BCL}
-J{\'o}zsef Balogh, Felix~Christian Clemen, and Bernard Lidick{\'y}, \emph{10 problems for partitions of triangle-free graphs}, European Journal of Combinatorics \textbf{121} (2024), 103841, \url{https://doi.org/10.1016/j.ejc.2023.103841}, \href{https://arxiv.org/abs/2203.15764v1}{arXiv:2203.15764v1}.
+\bysame, \emph{10 problems for partitions of triangle-free graphs}, European Journal of Combinatorics \textbf{121} (2024), 103841, \url{https://doi.org/10.1016/j.ejc.2023.103841}, \href{https://arxiv.org/abs/2203.15764v1}{arXiv:2203.15764v1}.
 
 \bibitem{problem}
 Thomas~F. Bloom, \emph{{Erd\H{o}s Problems}, problem 128}, \url{https://www.erdosproblems.com/128}, Consultado el 12 de diciembre de 2026.
 
+\bibitem{erdos76}
+Paul Erd{\H{o}}s, \emph{Problems and results in graph theory and combinatorial analysis}, Proceedings of the Fifth British Combinatorial Conference (Aberdeen, 1975) (Winnipeg), Congressus Numerantium, vol.~15, Utilitas Mathematica, 1976, \href{https://www.renyi.hu/~p_erdos/1976-36.pdf}{Problema 25, p.~189}, pp.~169--192.
+
+\bibitem{efrs}
+Paul Erd{\H{o}}s, Ralph~J. Faudree, Cecil~C. Rousseau, and Richard~H. Schelp, \emph{A local density condition for triangles}, Discrete Mathematics \textbf{127} (1994), no.~1--3, 153--161, \url{https://doi.org/10.1016/0012-365X(92)00474-6}.
+
+\bibitem{matchcode}
+Lluis Eriksson, \emph{{Erd\H{o}s} problem \#128 below $1/40$: The 4-seed {$2K_2$} matching-intersection decomposition, {Mantel}--bipartite universal partition sharpening, and complete resolution of the {Clebsch} barrier}, C\'odigo fuente, 2026, \href{https://github.com/lluiseriksson/erdos128-matching-intersection/tree/b4e09ef25b7f0998e0ae1c01c39f795f07902fdb}{GitHub, revisi\'on \texttt{b4e09ef}}.
+
+\bibitem{nonedge}
+\bysame, \emph{{Erd\H{o}s} problem \#128: Breaking the {Clebsch} barrier on sparse halves in triangle-free graphs}, Construcci\'on con ra\'ices no adyacentes, c\'odigo fuente, 2026, \href{https://github.com/lluiseriksson/erdos-128-sparse-halves/tree/d13f1f25713df7509a71b565e3f5d40d3847714b}{GitHub, revisi\'on \texttt{d13f1f2}}.
+
 \bibitem{eriksson}
-Lluis Eriksson, \emph{Sparse halves in triangle-free graphs below 1/40}, AIRR, v1, 2026, \href{https://airr.science/papers/ARR-2026-29E9M584AC9CT82C/versions/v1/}{ARR-2026-29E9M584AC9CT82C}.
+\bysame, \emph{Sparse halves in triangle-free graphs below 1/40}, AIRR, v1, 2026, \href{https://airr.science/papers/ARR-2026-29E9M584AC9CT82C/versions/v1/}{ARR-2026-29E9M584AC9CT82C}.
 
 \bibitem{garman}
 Drew Garman, \emph{A universal sparse-half bound for triangle-free graphs and two sharp families}, BeaconLight Research, v2, 2026, \href{https://github.com/BeaconLight-Research/beaconlight-lean4-preprints-2027/blob/c0ff9c5dabaf46689d471a731c012b6ef69d2bf2/2027-02-erdos-128/main.tex}{Manuscrito, 4 de diciembre de 2026}.
@@ -41,7 +59,7 @@ Javier N{\'u}{\~n}ez Gallego-Albertos, \emph{Certificados exactos y verificadore
 {qper74}, \emph{Filling a cut by independent sets and bounding the variance of the other shore}, Notas de demostraci\'on, 1 de diciembre, revisi\'on \texttt{dc4c689}, 2026, \href{https://github.com/qper74/erdos-128-sparse-halves/blob/dc4c689fb9a9efa390d7d7d37356c3515521cbc4/problems/erdos-128/cut_profiles.md\#L57-L88}{\texttt{cut\_profiles.md}, 57--88}.
 
 \bibitem{qper}
-\bysame, \emph{Sparse halves in triangle-free graphs}, Borrador público y certificados enteros, 2026, \url{https://github.com/qper74/erdos-128-sparse-halves}.
+\bysame, \emph{Sparse halves in triangle-free graphs}, Borrador público y certificados enteros, 2026, \href{https://github.com/qper74/erdos-128-sparse-halves/tree/dc4c689fb9a9efa390d7d7d37356c3515521cbc4}{GitHub, revisi\'on \texttt{dc4c689}}.
 
 \bibitem{flag}
 Alexander Razborov, \emph{Flag algebras}, Journal of Symbolic Logic \textbf{72} (2007), no.~4, 1239--1282, \url{https://doi.org/10.2178/jsl/1203350785}.
@@ -49,8 +67,11 @@ Alexander Razborov, \emph{Flag algebras}, Journal of Symbolic Logic \textbf{72} 
 \bibitem{raz}
 \bysame, \emph{More about sparse halves in triangle-free graphs}, Sbornik: Mathematics \textbf{213} (2022), no.~1, 109--128, \url{https://doi.org/10.1070/SM9615}.
 
+\bibitem{sarid}
+Amir Sarid, \emph{Sparse halves in triangle-free graphs: a bound of $131/5000$}, Manuscrito, 4 de agosto, 2026, \href{https://github.com/aimir/erdos-128-sparse-halves/blob/ba85f319ebb33ec2194ef4c2929a12916329e1e7/sparse_halves_simple.tex}{GitHub, revisi\'on \texttt{ba85f31}}.
+
 \bibitem{sonny}
-{Sonny}, \emph{Unconditional 253/10000 sparse halves in triangle-free graphs}, Zenodo, v1.0.0, 2026, \url{https://doi.org/10.5281/zenodo.24632351}.
+{Sonny}, \emph{Unconditional 253/10000 sparse halves in triangle-free graphs ({Erd\H{o}s} problem \#128): Exact level-8 flag-algebra certificate, finite-sampling implication, and standalone zero-{Mathlib Lean 4} core}, Zenodo, v1.0.0, 2026, \url{https://doi.org/10.5281/zenodo.24632351}.
 
 \bibitem{wiseman}
 Chris Wiseman, \emph{Unconditional all-$n$ 1/39 sparse-halves bound for {Erd\H{o}s} problem 128}, Palomar Registry, 2026, \href{https://delphi.science/r/palomar/PALOMAR-2026-12-04-000057}{PALOMAR-2026-12-04-000057}, \href{https://github.com/wiseguy325/formal-conjectures/blob/def2cb9d10dc1b53c45e0ac7fe21f18be63f0fd9/erdos_128_constant_39/Solution.lean}{\texttt{Solution.lean}}.

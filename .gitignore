@@ -11,3 +11,21 @@ __pycache__/
 /erdos128-reproduction-support.tar.gz.partial
 /verification-result.json
 
+
+# Local credentials, private agent state and build scratch. Tracked evidence stays tracked.
+.env
+.env.*
+*.pem
+*.p12
+*.pfx
+*.key
+.netrc
+.ssh/
+.aws/
+.codex/
+.aporithm/
+credentials.json
+sessions/
+.venv/
+.lake/
+*.partial

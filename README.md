@@ -1,5 +1,9 @@
 # Sparse halves in triangle-free graphs
 
+[Start here](QUICKSTART.md) · [Theorem map](FORMAL_MAP.md) · [Maintenance audit](AUDIT_FINAL.md)
+
+Local review candidate. The DOI and release links below refer to the unchanged public edition.
+
 **Javier Núñez Gallego-Albertos** · [Español](README.es.md) · [Research archive](https://doi.org/10.5281/zenodo.25121164) · [Download v2.0.0](https://github.com/Jotanune/erdos-128-formalization/releases/tag/v2.0.0)
 
 **Every triangle-free graph on $n>0$ vertices has $\lfloor n/2\rfloor$ vertices spanning fewer than $23n^2/1000$ edges.** The proof works with real vertex weights, including zero weights. [Erdős Problem #128](https://www.erdosproblems.com/128) asks for at most $n^2/50$. That question remains open.

@@ -1,5 +1,9 @@
 # Mitades dispersas en grafos sin triángulos
 
+[Guía de lectura](QUICKSTART.es.md) · [Mapa de teoremas](FORMAL_MAP.md) · [Auditoría](AUDIT_FINAL.md)
+
+Candidato local para revisión. El DOI y los enlaces de descarga identifican la edición pública original.
+
 **Javier Núñez Gallego-Albertos** · [English](README.md) · [Depósito científico](https://doi.org/10.5281/zenodo.25121164) · [Descargar la versión 2.0.0](https://github.com/Jotanune/erdos-128-formalization/releases/tag/v2.0.0)
 
 **Todo grafo sin triángulos de orden $n>0$ contiene $\lfloor n/2\rfloor$ vértices que inducen menos de $23n^2/1000$ aristas.** La demostración admite pesos reales, incluidos los nulos. El [problema 128 de Erdős](https://www.erdosproblems.com/128) pide una mitad con a lo sumo $n^2/50$ aristas. Esa conjetura sigue abierta.

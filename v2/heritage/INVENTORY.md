@@ -1,5 +1,7 @@
 # Mathematical inventory at 12 December 2026
 
+**Maintenance clarification.** The classifications below describe the evidence rechecked for this register. For the actual archived Lean results on Cayley graphs and graphon equality see the [statement-level review](../../HISTORICAL_REVIEW.md). A local check alone cannot determine whether a separate complete formal proof exists.
+
 Cutoff 12 December 2026. Finite graphs are simple and triangle-free with nonnegative probability weights unless a different model is specified. E counts each edge once, ρ=2E(w), β is the least energy at mass 1/2. For kernels use the infimum. The unbalanced internal cut cost is i. The height is h=6(yC−∫_X a²−∫_Y ab), where a=d_Y, b=d_X, C is the crossing mass, y is the larger shore mass, x=1−y and K=390625/4272489. Letters inside an individual statement are local. File timestamps establish neither first derivation nor publication. A null obtained_on field records the absence of an independently documented date. A missing prior record means none assigned in this review. A historical bound is classified by its own proof. In particular the current strict result implies every weaker bound in the register without relying on the earlier arguments.
 
 ## How to read the register

@@ -1,0 +1,24 @@
+Lake version 5.0.0-6741444 (Lean version 4.21.0)
+3306 authenticated project objects. Upstream paths supplied by user.
+
+real	0m2.403s
+user	0m2.164s
+sys	0m0.435s
+ℹ [2/3] Built Review
+info: Review.lean:3:0: L128.Bound23.original.{u} {V : Type u} [Fintype V] (G : SimpleGraph V) (w : V → ℝ)
+  (tf : ∀ (a b c : V), G.Adj a b → G.Adj b c → ¬G.Adj c a) (hn : ∀ (v : V), 0 ≤ w v) (hm : ∑ v, w v = 1) :
+  ∃ f,
+    (∀ (v : V), 0 ≤ f v ∧ f v ≤ w v) ∧ ∑ v, f v = 1 / 2 ∧ (∑ i, ∑ j, if G.Adj i j then f i * f j else 0) / 2 < 23 / 1000
+info: Review.lean:4:0: L128.Bound23.finite_strict {W : Type} [Fintype W] (H : SimpleGraph W) (tf : Erdos128.TriangleFree H)
+  (hn : 0 < Fintype.card W) :
+  ∃ S, S.card = Fintype.card W / 2 ∧ 1000 * (SimpleGraph.induce (↑S) H).edgeSet.ncard < 23 * Fintype.card W ^ 2
+info: Review.lean:5:0: L128.Bound23.finite_weak {W : Type} [Fintype W] (H : SimpleGraph W) (tf : Erdos128.TriangleFree H) :
+  ∃ S, S.card = Fintype.card W / 2 ∧ 1000 * (SimpleGraph.induce (↑S) H).edgeSet.ncard ≤ 23 * Fintype.card W ^ 2
+info: Review.lean:6:0: 'L128.Bound23.original' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+info: Review.lean:7:0: 'L128.Bound23.finite_strict' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+info: Review.lean:8:0: 'L128.Bound23.finite_weak' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Build completed successfully.
+
+real	0m10.340s
+user	0m5.241s
+sys	0m2.138s

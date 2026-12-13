@@ -15,7 +15,7 @@ def expected():
     changes={}
     for n,h in doc['sources'].items():
         if not (n.startswith('v2/documents/') or n in {
-                'v2/articles.json','v2/ARTICLES.md','README.md','README.es.md',
+                'CITATION.cff','v2/articles.json','v2/ARTICLES.md','README.md','README.es.md',
                 'THIRD_PARTY_NOTICES.md','RELATED_WORK.md','v2/heritage/INVENTORY.md'}):
             continue
         new=sha(n)

@@ -16,6 +16,8 @@ def citation():
     schema=Path('maintenance/schema.json').read_bytes()
     require(hashlib.sha1(b'blob '+str(len(schema)).encode()+b'\0'+schema).hexdigest()=='762194bec49e3299bb3acdaec7f24b7e93c602be','CFF schema')
     c=yaml.safe_load(Path('CITATION.cff').read_bytes())
+    original=yaml.safe_load(subprocess.check_output(['git','show','d26e5a482204e59e8509d5843cd43778425c6415:CITATION.cff']))
+    require('deposited v2.0.0 only' in c['message'] and dict(c,message=original['message'])==original,'deposited citation scope')
     c['date-released']=str(c['date-released'])
     jsonschema.Draft7Validator(json.loads(schema),format_checker=jsonschema.FormatChecker()).validate(c)
     require(c['authors']==[{'family-names':'Núñez Gallego-Albertos','given-names':'Javier'}] and
@@ -57,7 +59,14 @@ def pairs():
 
 if __name__=='__main__':
     subprocess.run([sys.executable,'-I','-S','-B','maintenance/edition.py'],check=True)
+    subprocess.run([sys.executable,'-I','-S','-B','maintenance/history.py'],check=True)
     citation()
+    base_ledger=json.loads(subprocess.check_output(['git','show','d26e5a482204e59e8509d5843cd43778425c6415:v2/articles.json']))
+    for k,item in json.loads(Path('v2/articles.json').read_bytes()).items():
+        if item['files']!=base_ledger[k]['files']:
+            require((item['version'],item['base_version'],item['collection_doi_scope'])==
+                    ('local-maintenance','2.0.0','base release only'),k)
+        else:require(item==base_ledger[k],k)
     names=files()
     base='d26e5a482204e59e8509d5843cd43778425c6415'
     old=set(subprocess.check_output(['git','ls-tree','-r','--name-only','-z',base]).decode().split('\0'))

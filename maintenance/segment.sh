@@ -6,10 +6,6 @@ set -euo pipefail
 d="$RUNNER_TEMP"
 out="$d/objects"
 mkdir -p "$out"
-if test -f "$out/complete"; then
-  test "$(cat "$out/complete")" = "$GITHUB_SHA"
-  exit 0
-fi
 curl -fsSL --retry 4 https://github.com/Jotanune/erdos-128-formalization/releases/download/v1.0.0/erdos128-reproduction-support.tar.gz -o "$d/support.tar.gz"
 python -I -S -B tools/install_support.py "$d/support.tar.gz"
 rm -- "$d/support.tar.gz"
@@ -29,7 +25,7 @@ driver=(python -I -S -B v2/tools/rebuild.py --local-libraries --out "$out")
 for batch in 1 2 3 4 5; do
   if "${driver[@]}"; then
     "${driver[@]}" --audit
-    printf '%s\n' "$GITHUB_SHA" > "$out/complete"
+    echo "state=complete" >> "$GITHUB_OUTPUT"
     exit 0
   else
     status=$?
@@ -37,4 +33,6 @@ for batch in 1 2 3 4 5; do
   fi
 done
 if [[ $1 == 5 ]]; then echo 'Final audit not reached' >&2; exit 1; fi
+python maintenance/continuity.py save "$1"
+echo "state=partial" >> "$GITHUB_OUTPUT"
 echo 'Checkpoint only. Proof incomplete.'

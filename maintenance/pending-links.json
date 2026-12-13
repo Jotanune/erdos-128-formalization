@@ -1,0 +1,1964 @@
+{
+  "base": "d26e5a482204e59e8509d5843cd43778425c6415",
+  "counts": {
+    "unrecoverable": 135,
+    "generated": 3,
+    "recoverable": 67,
+    "external": 2
+  },
+  "links": [
+    {
+      "index": 2,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/build/colored-per-type.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 3,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/build/colored-assembly-status.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 4,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/build/colored-kernel-tables.json",
+      "category": "generated",
+      "replacement": null,
+      "evidence": "Historical writer identified. Its original inputs may be absent. No reconstruction claimed.",
+      "same_name_count": 0,
+      "producer": "audit/tools/colored_type_tables.py"
+    },
+    {
+      "index": 6,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_ThirdMultiplicity.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_ThirdMultiplicity.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "3ceaf7292fcb9b0c7123c609e5064784c8e238f4fc28525a79eb04dc5b47f80e"
+    },
+    {
+      "index": 7,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_FiniteMarkedLimit.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_FiniteMarkedLimit.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 3,
+      "sha256": "aa7e7d15baf800a7495657936ffdb9588d107f64272c37d2df3f546963901c78"
+    },
+    {
+      "index": 8,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_VegaPublished.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_VegaPublished.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 3,
+      "sha256": "2acb51b8d48e50ae2e00b9adae21b620d71ba5aace226e25f6f11a8518b5110e"
+    },
+    {
+      "index": 9,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_PatternBudget.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_PatternBudget.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "15791dad6aa08242cf8b0f7794d0538592dec26acbf2f25eda8c6f87fabd28f4"
+    },
+    {
+      "index": 10,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_PatternExhaustion.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_PatternExhaustion.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 3,
+      "sha256": "5b8dd712c12ef7f1f3927fe838da6f50eea4808ce1b6209e0697dd8399edb8c9"
+    },
+    {
+      "index": 11,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_PatternPatchCases.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_PatternPatchCases.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 3,
+      "sha256": "e0ba7c4860f9a5a14619079508b2a5865735a2a0194191fe2d760697fd8d39fa"
+    },
+    {
+      "index": 12,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_PatternBalanced.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_PatternBalanced.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "58606ba649bad2f3ccd6c711032abee9e1449ce967bad37559c54d6176929949"
+    },
+    {
+      "index": 13,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_FiniteThirdWindow.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_FiniteThirdWindow.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "c027c1ce77792c7ecf9e8d1cfcd8faa2b48780c72f4394e63081dbef5ded71ce"
+    },
+    {
+      "index": 14,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_ThirdSampling.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_ThirdSampling.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "918101f02277f42c421bf764dadea2737638b3ed6ad80a6028b015ab0322badb"
+    },
+    {
+      "index": 15,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_ThirdConstants.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_ThirdConstants.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "d21c31af891bc57bdeaa47645459ee501fffd3176f6b434fc162b5c6630553c0"
+    },
+    {
+      "index": 16,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_WithdrawalShore.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_WithdrawalShore.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "b53ed0aad3aff01e79bb2bc02da0c4034d7ab3c62c747323fc5a3ac23ae0f129"
+    },
+    {
+      "index": 18,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/build/forest-universal-instance.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 19,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_DensityWindowComplete.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_DensityWindowComplete.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "872715b2df8e07a7b487b8901314c668dececbb2f37e56ef1e2d23a1443ad7c2"
+    },
+    {
+      "index": 20,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_HistoricalAtomFibre.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_HistoricalAtomFibre.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "878a446ecb18a55209b77131c657d96c4d0094ec08b63886413894b0228d1306"
+    },
+    {
+      "index": 21,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_HistoricalCheapComplete.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_HistoricalCheapComplete.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "22d9f297d9d1b0b9b208016fa3ef212b927e652a3751d7e71d6da588be9b2558"
+    },
+    {
+      "index": 22,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_VegaDegreeCriterion.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_VegaDegreeCriterion.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "823b6a16cfa4a007b0d402048d95f8a6d2afe531091052189498aa748eb1d5a4"
+    },
+    {
+      "index": 24,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_PolicyDecoyGraphs.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_PolicyDecoyGraphs.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "5a39efc7b450cfb9f03806291b8c2c266ff82aef0f530880fd06bdb247c030bb"
+    },
+    {
+      "index": 25,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_PolicyDecoyFamily.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_PolicyDecoyFamily.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "6f495565cec8073b9734fdf4930c623375d61ef786d73087bda3a90dd90ccf5f"
+    },
+    {
+      "index": 27,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/build/colored-assembly-status.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 28,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_GraphonSameWindow.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_GraphonSameWindow.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "9214935c94c8af79e27c59df15c8adba4932d50d67d4449652874054d48f6997"
+    },
+    {
+      "index": 29,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_FiniteThirdWindow.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_FiniteThirdWindow.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "c027c1ce77792c7ecf9e8d1cfcd8faa2b48780c72f4394e63081dbef5ded71ce"
+    },
+    {
+      "index": 30,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_ThirdSampling.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_ThirdSampling.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "918101f02277f42c421bf764dadea2737638b3ed6ad80a6028b015ab0322badb"
+    },
+    {
+      "index": 31,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_ThirdConstants.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_ThirdConstants.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "d21c31af891bc57bdeaa47645459ee501fffd3176f6b434fc162b5c6630553c0"
+    },
+    {
+      "index": 33,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/build/catalogue-acceptance.json",
+      "category": "generated",
+      "replacement": null,
+      "evidence": "Historical writer identified. Its original inputs may be absent. No reconstruction claimed.",
+      "same_name_count": 0,
+      "producer": "audit/tools/catalogue_acceptance.py"
+    },
+    {
+      "index": 35,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_ForestDirectTerminal.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_ForestDirectTerminal.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "bb908f6ce3b37e3bd75957234ed7a701a1a54e8d38ef0bf2d820eec9c878e920"
+    },
+    {
+      "index": 36,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_ForestPureSubdivision.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_ForestPureSubdivision.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "2a6b808ae1624f3f9a9e2804810c5246209aad2b28b6a2b2de165e57689e6e08"
+    },
+    {
+      "index": 37,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_ForestBandCertificates.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_ForestBandCertificates.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "2ec45a14aef2bfdf88ddff8ce5123941f6f88b968f18aa159cddcbd48194978b"
+    },
+    {
+      "index": 38,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_OccurrenceCensus.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_OccurrenceCensus.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 3,
+      "sha256": "caf0efe15cc285ae48f2915d06bcc81110a00db50ec53f36d6e6433536bad9f2"
+    },
+    {
+      "index": 39,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_PatternBalanced.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_PatternBalanced.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "58606ba649bad2f3ccd6c711032abee9e1449ce967bad37559c54d6176929949"
+    },
+    {
+      "index": 40,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_FiniteThirdWindow.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_FiniteThirdWindow.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "c027c1ce77792c7ecf9e8d1cfcd8faa2b48780c72f4394e63081dbef5ded71ce"
+    },
+    {
+      "index": 41,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_FiniteThirdWindow.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_FiniteThirdWindow.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "c027c1ce77792c7ecf9e8d1cfcd8faa2b48780c72f4394e63081dbef5ded71ce"
+    },
+    {
+      "index": 42,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_ThirdSampling.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_ThirdSampling.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "918101f02277f42c421bf764dadea2737638b3ed6ad80a6028b015ab0322badb"
+    },
+    {
+      "index": 43,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_ThirdConstants.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_ThirdConstants.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "d21c31af891bc57bdeaa47645459ee501fffd3176f6b434fc162b5c6630553c0"
+    },
+    {
+      "index": 44,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_ChvatalInduced.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_ChvatalInduced.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "a15162f0066b63c4f5d38a2a693b7cd80188537d799e6791534e7ea98db659af"
+    },
+    {
+      "index": 45,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_HexagonReduction.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_HexagonReduction.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 3,
+      "sha256": "93054366b1426b7e4a5ff9e35649be22ef121dba61ad14665c78bd34a5ca2abd"
+    },
+    {
+      "index": 46,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_HexagonColour.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_HexagonColour.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 3,
+      "sha256": "35a5e014e151ad90509dc65333fcd0b95fc50e5317265dd13661bbad463bf596"
+    },
+    {
+      "index": 47,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_AffineCutPhysical.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_AffineCutPhysical.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "c90a722c193892e5ee639a5ce2b6a69b1c78b3001f38e4374bed93cfd84adcfa"
+    },
+    {
+      "index": 48,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_HexagonBound.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_HexagonBound.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 3,
+      "sha256": "04ca28b65baf9eda8c3ad3b3290050b47b35230324153a46d48609b1c4e6370a"
+    },
+    {
+      "index": 49,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_OccurrenceCensus.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_OccurrenceCensus.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 3,
+      "sha256": "caf0efe15cc285ae48f2915d06bcc81110a00db50ec53f36d6e6433536bad9f2"
+    },
+    {
+      "index": 50,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_FiniteThirdWindow.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_FiniteThirdWindow.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "c027c1ce77792c7ecf9e8d1cfcd8faa2b48780c72f4394e63081dbef5ded71ce"
+    },
+    {
+      "index": 51,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_ThirdSampling.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_ThirdSampling.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "918101f02277f42c421bf764dadea2737638b3ed6ad80a6028b015ab0322badb"
+    },
+    {
+      "index": 52,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Rigidity_ThirdConstants.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_ThirdConstants.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "d21c31af891bc57bdeaa47645459ee501fffd3176f6b434fc162b5c6630553c0"
+    },
+    {
+      "index": 53,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_ColoredGeoProducts.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_ColoredGeoProducts.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "eba4e3354116f6dd00b8cfc63f9b165be09412c42dbefb02e8e52aeb6c885e94"
+    },
+    {
+      "index": 54,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_ColoredRootRows.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_ColoredRootRows.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "b8d1ab7d4dee343defccfd2c68befad64b4d5ff088b8415d418ef1215f050885"
+    },
+    {
+      "index": 55,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_ColoredCycleRows.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_ColoredCycleRows.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "49abe7b1d1b2fd79d82a0ed8c459532e09eb39039e5db1e8377f644a082f0b3f"
+    },
+    {
+      "index": 56,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_ForestPanelReader.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_ForestPanelReader.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "f103a00ae222fd30d195ab7e90e3a83d30568bec7b9469bd7004e4a16fbdb273"
+    },
+    {
+      "index": 57,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_ColoredSquareFlags.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_ColoredSquareFlags.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "d8439ba3063ae926814fd7c5d5589082a2760bd2c7493a68f2cd9e29814b697b"
+    },
+    {
+      "index": 58,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_ColoredReferenceOrbit.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_ColoredReferenceOrbit.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "261a10ae16566f1de53b8d4b662b663ebf66d54edbd9d6e9f3166c2f99cc1d6f"
+    },
+    {
+      "index": 59,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_ColoredCubicOrbit.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_ColoredCubicOrbit.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "e9b824ab613dec130312d7060eecc2971823f414e77a0321ccb20f52e1018fba"
+    },
+    {
+      "index": 61,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_ColoredProjectionLaw.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_ColoredProjectionLaw.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "9463f829d0bab5a9ad3b27c8b19652c07c3441818eae5d8d572a344aa71e7019"
+    },
+    {
+      "index": 62,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_ColoredSecondaryPurchase.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_ColoredSecondaryPurchase.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "039ef3ac2ccbbe14eaba70455a0ad324bc46be0db68a121d0c341a01c108894c"
+    },
+    {
+      "index": 63,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_ColoredMarkedRows.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_ColoredMarkedRows.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "9df5a1700abbbebc2d428fd90ba9461c62feb9e62ba975daa177c35438fb758f"
+    },
+    {
+      "index": 64,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Inertia_ExtremeLabels.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Inertia_ExtremeLabels.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "afc413e0e6b1a30cb70eec3bbfeaac7a0231e57b7af5b67fce67c4a3a79108d8"
+    },
+    {
+      "index": 65,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Inertia_SlackBranch.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Inertia_SlackBranch.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "727ff7cec5759fb1b24479de60f1949301011a7725d3e5ab93bf7917a0c61210"
+    },
+    {
+      "index": 66,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Inertia_SlackBalance.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Inertia_SlackBalance.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "bca5f43b079e7d773fe25cc9fb3a91be5c5cddae146ce65d2ad63b5897d31f5b"
+    },
+    {
+      "index": 67,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Inertia_BalancedOptima.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Inertia_BalancedOptima.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "890e4b93238d4449e2bde9859f0746e5febdca01120ec58ec0e749edb3f04640"
+    },
+    {
+      "index": 68,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/build/colored-assembly-status.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 69,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_ColoredSimultaneousLaw.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_ColoredSimultaneousLaw.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "3c89b9cde57dc8344f262fa4c6e49e48113be6a18837dfa6221a27be806cacbf"
+    },
+    {
+      "index": 70,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_ColoredWedgeBoxes.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_ColoredWedgeBoxes.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "375c3377341671f907dbe6441314d8a14e93bcd44d2716447e53bc201c84c2cc"
+    },
+    {
+      "index": 71,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_ColoredAnchoredMenuRows.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_ColoredAnchoredMenuRows.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "511fe8f3b9950ac34506886ee522fbe55844e3d9d5ad65064cd4fee99d921b7f"
+    },
+    {
+      "index": 72,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/build/forest-universal-instance.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 73,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_ForestArchivedDual.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_ForestArchivedDual.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "8cbf3b6bd33516c8a53e3201a8239385a2c1e60208faa0a19718ef195af956a2"
+    },
+    {
+      "index": 74,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_SignatureClones.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_SignatureClones.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "5e9a30ae6b1c00ff1e6f97eac08f7a8848fa62c97326c6ccbd1f6cda8f5b63d8"
+    },
+    {
+      "index": 75,
+      "source": "audit/lean_suite/COBERTURA.md",
+      "target": "audit/lean_suite/Main_SignatureRealWeights.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_SignatureRealWeights.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "b030e9f165ba12f3f244cfa3cb618108ddef496d6d0fd8c61c6c92412a1237d2"
+    },
+    {
+      "index": 76,
+      "source": "audit/lean_suite/ENTORNO_MEDIBLE.md",
+      "target": "audit/lean_suite/Rigidity_SeparatedRows.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Rigidity_SeparatedRows.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "42d4c7ca2f1ffe5270f6734befc76f96aa6f0f0306d69e4def4094e8d4628bd1"
+    },
+    {
+      "index": 77,
+      "source": "audit/lean_suite/ENTORNO_MEDIBLE.md",
+      "target": "audit/build/measure_env/archive-receipts.json",
+      "category": "generated",
+      "replacement": null,
+      "evidence": "Historical writer identified. Its original inputs may be absent. No reconstruction claimed.",
+      "same_name_count": 0,
+      "producer": "audit/tools/measure_dependencies.py"
+    },
+    {
+      "index": 78,
+      "source": "audit/lean_suite/ENTORNO_MEDIBLE.md",
+      "target": "audit/lean_suite/receipts/Rigidity_Fubini.json",
+      "category": "recoverable",
+      "replacement": "proofs/suite/receipts/Rigidity_Fubini.json",
+      "evidence": "Original receipt SHA-256 in audit/lean_suite_manifest.json, distinct from later clean build.",
+      "same_name_count": 2,
+      "sha256": "55b2555bbeba26cb296c8b11cfd767d54c7cef7d184614d5e4a2734546a2eda4"
+    },
+    {
+      "index": 79,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/CERTIFIED_RESULTS.md",
+      "target": "current_release/arxiv_suite_v2/SUITE_V2_FINAL_REPORT.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 91,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/ENTREGA_489/world_239d10000/dependencies/c2_physical/next/cheap_improve/DENSITY_PROOFS.md",
+      "target": "current_release/HYBRID_ERIKSSON_GLOBAL/ENTREGA_489/world_239d10000/dependencies/c2_physical/next/cheap_improve/paired_19d800_3947d100000_3197d10000_0.json",
+      "category": "recoverable",
+      "replacement": "current_release/HYBRID_ERIKSSON_GLOBAL/c2_physical/next/cheap_improve/paired_19d800_3947d100000_3197d10000_0.json",
+      "evidence": "Same relative link in byte-identical DENSITY_PROOFS.md. All archived copies of target agree.",
+      "same_name_count": 3,
+      "sha256": "df267667ffaa228e6bd16a24e70241df2476b3c0ae914a1317d45daf952b6707"
+    },
+    {
+      "index": 97,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/ENTREGA_489/world_957d40000/dependencies/c2_physical/next/cheap_improve/DENSITY_PROOFS.md",
+      "target": "current_release/HYBRID_ERIKSSON_GLOBAL/ENTREGA_489/world_957d40000/dependencies/c2_physical/next/cheap_improve/paired_19d800_3947d100000_3197d10000_0.json",
+      "category": "recoverable",
+      "replacement": "current_release/HYBRID_ERIKSSON_GLOBAL/c2_physical/next/cheap_improve/paired_19d800_3947d100000_3197d10000_0.json",
+      "evidence": "Same relative link in byte-identical DENSITY_PROOFS.md. All archived copies of target agree.",
+      "same_name_count": 3,
+      "sha256": "df267667ffaa228e6bd16a24e70241df2476b3c0ae914a1317d45daf952b6707"
+    },
+    {
+      "index": 102,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/MATCHING_CRITERION.md",
+      "target": "current_release/nexus_region4/cycle_059/proof.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 103,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/MATCHING_CRITERION.md",
+      "target": "current_release/nexus_region4/cycle_060/proof.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 104,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/MATCHING_CRITERION.md",
+      "target": "current_release/nexus_region4/cycle_086/proof.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 105,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/NOVELTY_AUDIT.md",
+      "target": "current_release/arxiv_suite_v2/SUITE_V2_FINAL_REPORT.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 106,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/NOVELTY_AUDIT.md",
+      "target": "current_release/agent_spectral_martingale/AGENT2_ROUND4_REPORT.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 107,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/NOVELTY_AUDIT.md",
+      "target": "current_release/nexus_r3_d1/D1_DASHBOARD.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 108,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/NOVELTY_AUDIT.md",
+      "target": "current_release/Investigacion_Posterior/10_activacion_marcada.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 110,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/NOVELTY_AUDIT.md",
+      "target": "current_release/Checkpoint1/02_RESULTADOS/EXPEDIENTE_OWN.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 111,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/NO_GO.md",
+      "target": "current_release/Investigacion_Posterior/R3_CIERRE/FERUDUN_CONDICIONAL_Y_UMBRAL_D7.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 112,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/audit/AUDIT.md",
+      "target": "current_release/HYBRID_ERIKSSON_GLOBAL/sources/second/paper/erdos128_matching_intersection.tex",
+      "category": "external",
+      "replacement": null,
+      "evidence": "Upstream source at pinned revision checked separately. No proof of local byte identity.",
+      "same_name_count": 0,
+      "url": "https://raw.githubusercontent.com/lluiseriksson/erdos128-matching-intersection/b4e09ef25b7f0998e0ae1c01c39f795f07902fdb/paper/erdos128_matching_intersection.tex",
+      "sha256": "5b964c2e1284ea63b428581c096cb5d427e66728479afcb55c84425d1b96cb82"
+    },
+    {
+      "index": 113,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/audit/AUDIT.md",
+      "target": "current_release/HYBRID_ERIKSSON_GLOBAL/sources/second/paper/erdos128_matching_intersection.tex",
+      "category": "external",
+      "replacement": null,
+      "evidence": "Upstream source at pinned revision checked separately. No proof of local byte identity.",
+      "same_name_count": 0,
+      "url": "https://raw.githubusercontent.com/lluiseriksson/erdos128-matching-intersection/b4e09ef25b7f0998e0ae1c01c39f795f07902fdb/paper/erdos128_matching_intersection.tex",
+      "sha256": "5b964c2e1284ea63b428581c096cb5d427e66728479afcb55c84425d1b96cb82"
+    },
+    {
+      "index": 114,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/audit/AUDIT.md",
+      "target": "current_release/nexus_region4/cycle_059/proof.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 115,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/audit/AUDIT.md",
+      "target": "current_release/nexus_region4/cycle_060/proof.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 116,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/audit/AUDIT.md",
+      "target": "current_release/nexus_region4/cycle_086/proof.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 117,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/c2_global/RESULTS.md",
+      "target": "current_release/nexus_region4/cycle_060/proof.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 118,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/c2_global/RESULTS.md",
+      "target": "current_release/nexus_region4/cycle_084/proof.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 119,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/c2_global/RESULTS.md",
+      "target": "current_release/nexus_region4/cycle_086/proof.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 122,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/c2_physical/HC_AUDIT.md",
+      "target": "current_release/agent_spectral_martingale/lean/R4_PhysicalCut.lean",
+      "category": "recoverable",
+      "replacement": "proofs/historical/R4_PhysicalCut.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 4,
+      "sha256": "29e88e4a3335736b502291e729e3093ba81dc662b13053cfa4622fd97ff0e86a"
+    },
+    {
+      "index": 128,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/margin/MARGIN_REPORT.md",
+      "target": "current_release/arxiv_suite_v2/lean_suite/Main_ForestThresholdBand.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_ForestThresholdBand.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "9dd9ac463a7c1ada73f39cf4ed7c69221f8e22fc60b85033d07aa6d9561ef113"
+    },
+    {
+      "index": 129,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/margin/MARGIN_REPORT.md",
+      "target": "current_release/arxiv_suite_v2/main_paper/en/anc/height-ledger.json",
+      "category": "recoverable",
+      "replacement": "main_paper/en/anc/height-ledger.json",
+      "evidence": "Exact article-relative path and published inventory digest.",
+      "same_name_count": 2,
+      "sha256": "76322b1fe17ff2f2e9c5dde5953ffd8078416689457c3c092be07c463bf6363a"
+    },
+    {
+      "index": 131,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/margin/closure489/CHEAP_CUT_STABILITY.md",
+      "target": "current_release/arxiv_suite_v2/lean_suite/Main_SmallCutPhysical.lean",
+      "category": "recoverable",
+      "replacement": "proofs/suite/Main_SmallCutPhysical.lean",
+      "evidence": "Module source SHA-256 from audit/lean_suite_manifest.json. All namesakes agree.",
+      "same_name_count": 2,
+      "sha256": "c5c843aa12d0c754ee490b3b7a1d8765dacdf8f73ae30401f13c8d0a7ea7f452"
+    },
+    {
+      "index": 133,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/margin/closure489/LIFT239_AUDIT.md",
+      "target": "current_release/nexus_region4/cycle_060/proof.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 134,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/margin/closure489/LIFT239_AUDIT.md",
+      "target": "current_release/nexus_region4/cycle_086/proof.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 135,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/margin/closure489/SLAB_SCOPE_AUDIT.md",
+      "target": "current_release/nexus_region4/cycle_060/proof.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 136,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/margin/closure489/SLAB_SCOPE_AUDIT.md",
+      "target": "current_release/nexus_region4/cycle_084/proof.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 137,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/margin/closure489/SLAB_SCOPE_AUDIT.md",
+      "target": "current_release/nexus_region4/cycle_086/proof.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 138,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/structural/DEGREE.md",
+      "target": "current_release/agent_489_boxes/AGENT1_ROUND2_REPORT.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 139,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/structural/RESULTS.md",
+      "target": "current_release/.aporithm/research/SELECTORES_GLOBALES_FIRMAS_150_20261121/AUDITORIA.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 140,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/structural/RESULTS.md",
+      "target": "current_release/nexus_bound/cycles/b04/audit.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 6
+    },
+    {
+      "index": 141,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/structural/RESULTS.md",
+      "target": "current_release/nexus_region4/cycle_059/proof.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 142,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/structural/RESULTS.md",
+      "target": "current_release/nexus_region4/cycle_060/proof.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 143,
+      "source": "current_release/HYBRID_ERIKSSON_GLOBAL/structural/RESULTS.md",
+      "target": "current_release/nexus_region4/cycle_086/proof.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 190,
+      "source": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/AUDITORIA_ACOPLAMIENTO_DEL_CONTRASTE.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/ACOPLAMIENTO_DEL_COSTE_INTERNO_Y_EL_CONTRASTE.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 191,
+      "source": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/AUDITORIA_ACOPLAMIENTO_DEL_CONTRASTE.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/DESCUENTO_POR_CONTRASTE_DEL_MISMO_CORTE.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 192,
+      "source": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/AUDITORIA_ACOPLAMIENTO_DEL_CONTRASTE.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/AUDITORIA_CONTRASTE_DEL_CORTE.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 193,
+      "source": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/AUDITORIA_ACOPLAMIENTO_DEL_CONTRASTE.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/CONTROLES_ACOPLAMIENTO_EXACTOS.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 194,
+      "source": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/AUDITORIA_ACOPLAMIENTO_DEL_CONTRASTE.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/verificar_acoplamiento_algebraico.py",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 195,
+      "source": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/AUDITORIA_ACOPLAMIENTO_DEL_CONTRASTE.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/CONVEXIDAD_EN_EL_MINIMO_RESIDUAL.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 196,
+      "source": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/AUDITORIA_ACOPLAMIENTO_DEL_CONTRASTE.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/ACOPLAMIENTO_CONVEXO_02445_BANDA.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 197,
+      "source": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/AUDITORIA_ACOPLAMIENTO_DEL_CONTRASTE.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/verificar_contraste_acoplado.py",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 198,
+      "source": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/AUDITORIA_ACOPLAMIENTO_DEL_CONTRASTE.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/verificar_cobertura_contraste_acoplado.py",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 199,
+      "source": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/AUDITORIA_ACOPLAMIENTO_DEL_CONTRASTE.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/MIGRACION_A_COBERTURA_CONVEXA_02445.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 200,
+      "source": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/AUDITORIA_ACOPLAMIENTO_DEL_CONTRASTE.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/ACOPLAMIENTO_CONVEXO_02444_0.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 201,
+      "source": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/AUDITORIA_ACOPLAMIENTO_DEL_CONTRASTE.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/ACOPLAMIENTO_CONVEXO_02444_1.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 202,
+      "source": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/AUDITORIA_ACOPLAMIENTO_DEL_CONTRASTE.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/ACOPLAMIENTO_CONVEXO_02444_2.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 203,
+      "source": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/AUDITORIA_ACOPLAMIENTO_DEL_CONTRASTE.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/ACOPLAMIENTO_CONVEXO_02444_3.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 204,
+      "source": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/AUDITORIA_ACOPLAMIENTO_DEL_CONTRASTE.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/PREVUELO_ACOPLADO_02444_PROPUESTA.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 205,
+      "source": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/AUDITORIA_ACOPLAMIENTO_DEL_CONTRASTE.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/COMPARACION_CON_EL_TECHO_FISICO_DEL_COSTE.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 206,
+      "source": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/AUDITORIA_ACOPLAMIENTO_DEL_CONTRASTE.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/verificar_contraste_con_coste_fisico.py",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 207,
+      "source": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/AUDITORIA_ACOPLAMIENTO_DEL_CONTRASTE.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/COSTE_FISICO_BANDA_COMPLETA_02445.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 208,
+      "source": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/AUDITORIA_ACOPLAMIENTO_DEL_CONTRASTE.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/verificar_cobertura_contraste_fisico.py",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 209,
+      "source": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/COTA_POR_DOS_REFERENCIAS.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/CERTIFICADO_024889/PRUEBA_RESPALDO.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 210,
+      "source": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/COTA_POR_DOS_REFERENCIAS.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/verificar_cota_dos_referencias.py",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 211,
+      "source": "primary/repo/.aporithm/research/PAPER_FORMALIZACION_ERDOS128/proof_audit/MAPA_COMPLETO_DE_LA_PRUEBA.md",
+      "target": "primary/repo/.aporithm/research/PAPER_FORMALIZACION_ERDOS128/proof_audit/LEAN_DEPENDENCY_CROSSWALK.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 212,
+      "source": "primary/repo/.aporithm/research/VALIDACION_NUCLEO_02450_20261121/PAQUETE_REVISION_PRIVADA_02450.md",
+      "target": "primary/repo/.aporithm/research/PAPER_FORMALIZACION_ERDOS128/proof_audit/C22_BCL_SOURCE_ASSESSMENT.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 213,
+      "source": "primary/repo/.aporithm/research/VALIDACION_NUCLEO_02450_20261121/PAQUETE_REVISION_PRIVADA_02450.md",
+      "target": "primary/repo/.aporithm/research/PAPER_FORMALIZACION_ERDOS128/proof_audit/FULL_FRACTION_RECEIPT_20261117.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 214,
+      "source": "primary/repo/.aporithm/research/VALIDACION_NUCLEO_02450_20261121/PAQUETE_REVISION_PRIVADA_02450.md",
+      "target": "primary/repo/.aporithm/research/PAPER_FORMALIZACION_ERDOS128/proof_audit/GRAM_FACTOR_TWO.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 215,
+      "source": "primary/repo/.aporithm/research/VALIDACION_NUCLEO_02450_20261121/PAQUETE_REVISION_PRIVADA_02450.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/intervalos_centrados.py",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 216,
+      "source": "primary/repo/.aporithm/research/VALIDACION_NUCLEO_02450_20261121/PAQUETE_REVISION_PRIVADA_02450.md",
+      "target": "primary/repo/.aporithm/research/VALIDACION_NUCLEO_02450_20261121/verificador_independiente_02450.py",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 217,
+      "source": "primary/repo/nexus_bound/PINCH_POINT_AUDIT.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/COTA_POR_EL_MINIMO_COMUN.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 218,
+      "source": "primary/repo/nexus_bound/PINCH_POINT_AUDIT.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/DICTAMEN_INDEPENDIENTE_02450.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 219,
+      "source": "primary/repo/nexus_bound/PINCH_POINT_AUDIT.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/CERTIFICADO_024889/PRUEBA_RESPALDO.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 220,
+      "source": "primary/repo/nexus_bound/PINCH_POINT_AUDIT.md",
+      "target": "primary/repo/nexus_bound/data/pinch_geometry_exact.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 221,
+      "source": "primary/repo/nexus_bound/PINCH_POINT_AUDIT.md",
+      "target": "primary/repo/nexus_bound/pinch_geometry.py",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 222,
+      "source": "primary/repo/nexus_bound/PINCH_POINT_AUDIT.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/PRECIO_Y_GRADO_CONJUNTOS.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 224,
+      "source": "primary/repo/nexus_bound/cycles/b02/audit.md",
+      "target": "primary/repo/nexus_bound/cycles/b02/brief_auditor.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 5
+    },
+    {
+      "index": 225,
+      "source": "primary/repo/nexus_bound/cycles/b02/audit.md",
+      "target": "primary/repo/nexus_bound/cycles/b02/adversary.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 3
+    },
+    {
+      "index": 226,
+      "source": "primary/repo/nexus_bound/cycles/b02/audit.md",
+      "target": "primary/repo/nexus_bound/cycles/b02/box_baseline.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 227,
+      "source": "primary/repo/nexus_bound/cycles/b02/audit.md",
+      "target": "primary/repo/nexus_bound/cycles/b01/audit.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 6
+    },
+    {
+      "index": 228,
+      "source": "primary/repo/nexus_bound/cycles/b02/audit.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/CONVEXIDAD_EN_EL_MINIMO_RESIDUAL.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 229,
+      "source": "primary/repo/nexus_bound/cycles/b02/audit.md",
+      "target": "primary/repo/nexus_bound/cycles/b02/replay_auditor.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 230,
+      "source": "primary/repo/nexus_bound/cycles/b02/audit.md",
+      "target": "primary/repo/nexus_bound/cycles/b02/checks_adversary.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 3
+    },
+    {
+      "index": 232,
+      "source": "primary/repo/nexus_bound/cycles/b02/audit.md",
+      "target": "primary/repo/.aporithm/research/CERTIFICADO_COTA_GLOBAL_20261121/LEDGER.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 233,
+      "source": "primary/repo/nexus_bound/cycles/b02/audit.md",
+      "target": "primary/repo/nexus_bound/cycles/b02/checks_auditor.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 6
+    },
+    {
+      "index": 234,
+      "source": "primary/repo/nexus_bound/cycles/b02/audit.md",
+      "target": "primary/repo/nexus_bound/cycles/b02/audit_comparison.py",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 235,
+      "source": "primary/repo/nexus_bound/cycles/b02/audit.md",
+      "target": "primary/repo/nexus_bound/cycles/b02/checks_auditor.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 6
+    },
+    {
+      "index": 236,
+      "source": "primary/repo/nexus_bound/cycles/b02/audit.md",
+      "target": "primary/repo/nexus_bound/cycles/b02/tree_end.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 2
+    },
+    {
+      "index": 237,
+      "source": "primary/repo/nexus_bound/cycles/b02/audit.md",
+      "target": "primary/repo/nexus_bound/cycles/b02/coverage_end.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 238,
+      "source": "primary/repo/nexus_bound/cycles/b02/audit.md",
+      "target": "primary/repo/nexus_bound/cycles/b02/discovery_receipt_auditor.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 5
+    },
+    {
+      "index": 239,
+      "source": "primary/repo/nexus_bound/cycles/b02/audit.md",
+      "target": "primary/repo/nexus_bound/cycles/b02/handoff_auditor.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 5
+    },
+    {
+      "index": 240,
+      "source": "primary/repo/nexus_bound/cycles/b02/audit.md",
+      "target": "primary/repo/nexus_bound/cycles/b02/compute.jsonl",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 241,
+      "source": "primary/repo/nexus_bound/cycles/b02/compact_cut_guard.md",
+      "target": "primary/repo/nexus_bound/data/ferudun_2606_28041/inventory.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 243,
+      "source": "primary/repo/nexus_bound/cycles/b03/audit.md",
+      "target": "primary/repo/nexus_bound/cycles/b03/compute.jsonl",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 244,
+      "source": "primary/repo/nexus_bound/cycles/b03/strategy.md",
+      "target": "primary/repo/nexus_bound/cycles/b03/guard_b03.py",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 245,
+      "source": "primary/repo/nexus_bound/cycles/b03/strategy.md",
+      "target": "primary/repo/nexus_bound/cycles/b03/guard_b03.py",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 247,
+      "source": "primary/repo/nexus_bound/cycles/b05/adversary.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/PRECIO_Y_GRADO_CONJUNTOS.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 248,
+      "source": "primary/repo/nexus_bound/cycles/b05/adversary.md",
+      "target": "primary/repo/nexus_bound/cycles/b05/compute.jsonl",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 249,
+      "source": "primary/repo/nexus_bound/cycles/b05/audit.md",
+      "target": "primary/repo/nexus_bound/cycles/b05/tree_start.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 250,
+      "source": "primary/repo/nexus_bound/cycles/b05/audit.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/DICTAMEN_INDEPENDIENTE_02450.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 251,
+      "source": "primary/repo/nexus_bound/cycles/b05/audit.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/PRECIO_Y_GRADO_CONJUNTOS.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 252,
+      "source": "primary/repo/nexus_bound/cycles/b05/audit.md",
+      "target": "primary/repo/nexus_bound/cycles/b05/compute.jsonl",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 253,
+      "source": "primary/repo/nexus_bound/cycles/b05/audit.md",
+      "target": "primary/repo/nexus_bound/cycles/b05/tree_start.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 254,
+      "source": "primary/repo/nexus_bound/cycles/b05/strategy.md",
+      "target": "primary/repo/nexus_bound/cycles/b03/obligation_high.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 257,
+      "source": "primary/repo/nexus_bound/cycles/b05/strategy.md",
+      "target": "primary/repo/nexus_bound/cycles/b05/upper_frontier.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 258,
+      "source": "primary/repo/nexus_bound/cycles/b05/strategy.md",
+      "target": "primary/repo/nexus_bound/cycles/b05/upper_frontier.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 259,
+      "source": "primary/repo/nexus_bound/cycles/b05/strategy.md",
+      "target": "primary/repo/nexus_bound/cycles/b05/farkas_polynomial_receipt.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 260,
+      "source": "primary/repo/nexus_bound/cycles/b07/adversary.md",
+      "target": "primary/repo/nexus_bound/cycles/b07/brief_adversary.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 261,
+      "source": "primary/repo/nexus_bound/cycles/b07/adversary.md",
+      "target": "primary/repo/nexus_bound/cycles/b07/strategy_strategist.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 2
+    },
+    {
+      "index": 262,
+      "source": "primary/repo/nexus_bound/cycles/b07/adversary.md",
+      "target": "primary/repo/nexus_bound/cycles/b07/checks_adversary.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 3
+    },
+    {
+      "index": 263,
+      "source": "primary/repo/nexus_bound/cycles/b07/adversary.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/PRECIO_Y_GRADO_CONJUNTOS.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 264,
+      "source": "primary/repo/nexus_bound/cycles/b07/adversary.md",
+      "target": "primary/repo/nexus_bound/cycles/b07/adversary_replay.py",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 2
+    },
+    {
+      "index": 265,
+      "source": "primary/repo/nexus_bound/cycles/b07/adversary.md",
+      "target": "primary/repo/nexus_bound/cycles/b07/checks_adversary.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 3
+    },
+    {
+      "index": 266,
+      "source": "primary/repo/nexus_bound/cycles/b07/adversary.md",
+      "target": "primary/repo/nexus_bound/cycles/b07/outer_cut_checks.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 267,
+      "source": "primary/repo/nexus_bound/cycles/b07/adversary.md",
+      "target": "primary/repo/nexus_bound/cycles/b07/outer_cutoff_2167_5000_8.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 268,
+      "source": "primary/repo/nexus_bound/cycles/b07/adversary.md",
+      "target": "primary/repo/nexus_bound/cycles/b07/checks_adversary.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 3
+    },
+    {
+      "index": 269,
+      "source": "primary/repo/nexus_bound/cycles/b07/adversary.md",
+      "target": "primary/repo/nexus_bound/cycles/b04/audit.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 6
+    },
+    {
+      "index": 270,
+      "source": "primary/repo/nexus_bound/cycles/b07/adversary.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/CERTIFICADO_024889/PRUEBA_RESPALDO.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 271,
+      "source": "primary/repo/nexus_bound/cycles/b07/audit.md",
+      "target": "primary/repo/nexus_bound/cycles/b07/strategy_strategist.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 2
+    },
+    {
+      "index": 272,
+      "source": "primary/repo/nexus_bound/cycles/b07/audit.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/REPARACION_CUBICA_DEL_CORTE.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 273,
+      "source": "primary/repo/nexus_bound/cycles/b07/audit.md",
+      "target": "primary/repo/nexus_bound/cycles/b07/compare_prior_local.py",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 274,
+      "source": "primary/repo/nexus_bound/cycles/b07/audit.md",
+      "target": "primary/repo/nexus_bound/cycles/b04/audit.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 6
+    },
+    {
+      "index": 275,
+      "source": "primary/repo/nexus_bound/cycles/b07/audit.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/REPARACION_CUBICA_DEL_CORTE.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 276,
+      "source": "primary/repo/nexus_bound/cycles/b07/audit.md",
+      "target": "primary/repo/.aporithm/research/COTA_GLOBAL_0249/CERTIFICADO_024889/PRUEBA_RESPALDO.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 277,
+      "source": "primary/repo/nexus_bound/cycles/b07/audit.md",
+      "target": "primary/repo/nexus_bound/cycles/b07/tree_start.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 278,
+      "source": "primary/repo/nexus_bound/cycles/b08/adversary.md",
+      "target": "primary/repo/nexus_bound/cycles/b08/brief_adversary.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 279,
+      "source": "primary/repo/nexus_bound/cycles/b08/adversary.md",
+      "target": "primary/repo/nexus_bound/.aporithm/NEXT.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 9
+    },
+    {
+      "index": 280,
+      "source": "primary/repo/nexus_bound/cycles/b08/adversary.md",
+      "target": "primary/repo/nexus_bound/cycles/b08/adversary_replay.py",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 2
+    },
+    {
+      "index": 281,
+      "source": "primary/repo/nexus_bound/cycles/b08/adversary.md",
+      "target": "primary/repo/nexus_bound/cycles/b08/j-j_*",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "Mathematical notation parsed as a link. No archival object inferred.",
+      "same_name_count": 0
+    },
+    {
+      "index": 282,
+      "source": "primary/repo/nexus_bound/cycles/b08/contract_strategist.md",
+      "target": "primary/repo/nexus_bound/cycles/b06/neighbor_price_second_moment.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 283,
+      "source": "primary/repo/nexus_bound/cycles/b08/contract_strategist.md",
+      "target": "primary/repo/nexus_bound/cycles/b08/joint_site_consumer_probe.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 284,
+      "source": "primary/repo/nexus_bound/cycles/b08/contract_strategist.md",
+      "target": "primary/repo/nexus_bound/cycles/b08/two_reference_partition_retirement.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 285,
+      "source": "primary/repo/nexus_bound/cycles/b08/contract_strategist.md",
+      "target": "primary/repo/nexus_bound/cycles/b08/two_reference_partition_probe.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 286,
+      "source": "primary/repo/nexus_bound/cycles/b08/strategy_strategist.md",
+      "target": "primary/repo/nexus_bound/cycles/b07/strategy_strategist.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 2
+    },
+    {
+      "index": 287,
+      "source": "primary/repo/nexus_bound/cycles/b08/strategy_strategist.md",
+      "target": "primary/repo/nexus_bound/cycles/b07/strategy_strategist.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 2
+    },
+    {
+      "index": 288,
+      "source": "primary/repo/nexus_bound/cycles/b08/strategy_strategist.md",
+      "target": "primary/repo/nexus_bound/cycles/b06/audit.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 6
+    },
+    {
+      "index": 289,
+      "source": "primary/repo/nexus_bound/cycles/b08/strategy_strategist.md",
+      "target": "primary/repo/nexus_bound/cycles/b07/strategy_strategist.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 2
+    },
+    {
+      "index": 290,
+      "source": "primary/repo/nexus_bound/cycles/b08/strategy_strategist.md",
+      "target": "primary/repo/nexus_bound/cycles/b08/density_tail_certificate.py",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 291,
+      "source": "primary/repo/nexus_bound/cycles/b09/audit.md",
+      "target": "primary/repo/nexus_bound/ratchet.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 292,
+      "source": "primary/repo/nexus_bound/cycles/b09/audit.md",
+      "target": "primary/repo/nexus_bound/cycles/b09/joint_budget_inventory.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 293,
+      "source": "primary/repo/nexus_bound/cycles/b09/strategy_strategist.md",
+      "target": "primary/repo/nexus_bound/cycles/b09/adjacent_reference_consumer.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 294,
+      "source": "primary/repo/nexus_bound/cycles/b09/strategy_strategist.md",
+      "target": "primary/repo/nexus_bound/cycles/b09/adjacent_cut_screen.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 295,
+      "source": "primary/repo/nexus_bound/cycles/b09/strategy_strategist.md",
+      "target": "primary/repo/nexus_bound/cycles/b08/bcl_mass_removal.md",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 296,
+      "source": "primary/repo/nexus_bound/cycles/b09/strategy_strategist.md",
+      "target": "primary/repo/nexus_bound/cycles/b08/bcl_mass_removal_probe.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    },
+    {
+      "index": 297,
+      "source": "primary/repo/nexus_bound/cycles/b09/strategy_strategist.md",
+      "target": "primary/repo/nexus_bound/cycles/b09/joint_budget_inventory.json",
+      "category": "unrecoverable",
+      "replacement": null,
+      "evidence": "No authenticated destination in the base tree or identified producer.",
+      "same_name_count": 0
+    }
+  ],
+  "bcl": {
+    "omitted": {
+      "current_release/HYBRID_ERIKSSON_GLOBAL/margin/closure489/frc6_BCL2103.14179.pdf": "ade5dd285af7a9226f4cc913e94f80808558398eab8d524762208327c2ef0985",
+      "current_release/HYBRID_ERIKSSON_GLOBAL/margin/closure489/frc6_BCLpage4.png": "ce0704a3b21806c75029a6911bd366b18696bfa142d8c4fe4eae0766de1f8e03"
+    },
+    "freezer": "current_release/HYBRID_ERIKSSON_GLOBAL/margin/closure489/frc6_freeze.py",
+    "missing_inputs": [
+      "frc6_BCL2103.14179.pdf",
+      "FractionalSix.olean",
+      "FractionalSixLift.olean"
+    ],
+    "preexisting_missing": [
+      "FractionalSix.olean",
+      "FractionalSixLift.olean"
+    ]
+  }
+}

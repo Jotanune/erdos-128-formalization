@@ -1,6 +1,5 @@
 name: Rebuild main Lean closure
 on:
-  workflow_dispatch:
   push:
     branches: [validation/v2-lean]
 permissions:
@@ -12,7 +11,7 @@ env:
   PYTHONDONTWRITEBYTECODE: "1"
 jobs:
   stage1:
-    if: github.event_name == 'workflow_dispatch' || (github.event.created && github.actor == github.repository_owner)
+    if: github.actor == github.repository_owner && github.event.before == 'f13d9b0ba111dbfcd89184e998e3f05978ce963f'
     outputs:
       state: ${{ steps.build.outputs.state }}
     runs-on: ubuntu-24.04
@@ -20,12 +19,15 @@ jobs:
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
+          ref: f13d9b0ba111dbfcd89184e998e3f05978ce963f
           persist-credentials: false
           sparse-checkout: |
             maintenance
             tools
             runtime
             v2
+      - name: Check frozen source revision
+        run: git rev-parse HEAD && test "$(git rev-parse HEAD)" = "f13d9b0ba111dbfcd89184e998e3f05978ce963f"
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
         with:
           python-version: '3.12'
@@ -50,12 +52,15 @@ jobs:
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
+          ref: f13d9b0ba111dbfcd89184e998e3f05978ce963f
           persist-credentials: false
           sparse-checkout: |
             maintenance
             tools
             runtime
             v2
+      - name: Check frozen source revision
+        run: git rev-parse HEAD && test "$(git rev-parse HEAD)" = "f13d9b0ba111dbfcd89184e998e3f05978ce963f"
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
         with:
           python-version: '3.12'
@@ -85,12 +90,15 @@ jobs:
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
+          ref: f13d9b0ba111dbfcd89184e998e3f05978ce963f
           persist-credentials: false
           sparse-checkout: |
             maintenance
             tools
             runtime
             v2
+      - name: Check frozen source revision
+        run: git rev-parse HEAD && test "$(git rev-parse HEAD)" = "f13d9b0ba111dbfcd89184e998e3f05978ce963f"
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
         with:
           python-version: '3.12'
@@ -120,12 +128,15 @@ jobs:
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
+          ref: f13d9b0ba111dbfcd89184e998e3f05978ce963f
           persist-credentials: false
           sparse-checkout: |
             maintenance
             tools
             runtime
             v2
+      - name: Check frozen source revision
+        run: git rev-parse HEAD && test "$(git rev-parse HEAD)" = "f13d9b0ba111dbfcd89184e998e3f05978ce963f"
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
         with:
           python-version: '3.12'
@@ -155,12 +166,15 @@ jobs:
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
+          ref: f13d9b0ba111dbfcd89184e998e3f05978ce963f
           persist-credentials: false
           sparse-checkout: |
             maintenance
             tools
             runtime
             v2
+      - name: Check frozen source revision
+        run: git rev-parse HEAD && test "$(git rev-parse HEAD)" = "f13d9b0ba111dbfcd89184e998e3f05978ce963f"
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
         with:
           python-version: '3.12'

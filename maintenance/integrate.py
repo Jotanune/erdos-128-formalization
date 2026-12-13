@@ -1,5 +1,5 @@
 """Offline change planning and receipt of a separately reviewed release. No network or promotion."""
-import argparse, hashlib, json, os, re, shutil, sys
+import argparse, hashlib, json, re, shutil, unicodedata
 from pathlib import Path, PurePosixPath
 from fractions import Fraction
 
@@ -42,13 +42,20 @@ def plan(changes):
     work=affected(d,changes)
     print(json.dumps(dict(changed=changes,rebuild=work,possible_reuse=len(d)-len(work),
                           scope='published import graph only; new imports require a fresh graph'),indent=2))
+def identity(value):
+    return ' '.join(unicodedata.normalize('NFKC',value).casefold().split())
+def compiler_record(r):
+    need(r.get('ok',True) is True and type(r['exit']) is int and r['exit']==0 and
+         type(r['threads']) is int and r['threads']==1 and type(r['seconds']) in (int,float) and 0<r['seconds']<=60,'compiler receipt')
+    for h in [r['object'],r['source'],r['key'],*r['inputs'].values()]:
+        need(isinstance(h,str) and re.fullmatch('[a-f0-9]{64}',h),'invalid receipt digest')
 def receive(manifest,pin,bundle,out):
     need(re.fullmatch('[a-f0-9]{64}',pin),'independent review digest required')
     raw=manifest.read_bytes()
     need(hashlib.sha256(raw).hexdigest()==pin,'review digest')
     m=decode(raw)
     need(m['decision']=='accepted' and m['scope']=='finite-weighted-triangle-free' and
-         m['relation']=='<' and m['author']!=m['reviewer'] and all(x.strip() for x in
+         m['relation']=='<' and identity(m['author'])!=identity(m['reviewer']) and all(x.strip() for x in
          (m['author'],m['reviewer'])),'scope or reviewer')
     need(re.fullmatch('[1-9][0-9]*/[1-9][0-9]*',m['bound']) and 0<Fraction(m['bound'])<1,'bound')
     roles={'certificate','replay','replay_log','principal','closure','proof','review','paper_en','paper_es'}
@@ -60,7 +67,7 @@ def receive(manifest,pin,bundle,out):
         paths[key]=p
     need(len(set(paths.values()))==len(roles),'multiple roles')
     rec=read(paths['replay'])
-    need(rec['exit']==0 and rec['readers'] and rec['archive']==digest(paths['certificate'])
+    need(type(rec['exit']) is int and rec['exit']==0 and rec.get('ok',True) is True and rec['readers'] and rec['archive']==digest(paths['certificate'])
          and rec['replay_sha256']==digest(paths['replay_log']),'rational replay')
     proof=paths['proof'].read_text('utf-8')
     need(all(m['bound'] in paths[k].read_text('utf-8') for k in ('paper_en','paper_es','review')), 'bound differs from text')
@@ -85,7 +92,7 @@ def receive(manifest,pin,bundle,out):
         need(n not in active,'import cycle')
         active.add(n)
         r=d[n]
-        need(r['exit']==0 and r['threads']==1 and 0<r['seconds']<=60,'compiler receipt')
+        compiler_record(r)
         for k,h in r['dependencies'].items():
             if k in d:
                 visit(k)

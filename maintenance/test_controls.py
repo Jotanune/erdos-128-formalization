@@ -6,6 +6,13 @@ import continuity
 import integrate
 
 class Controls(unittest.TestCase):
+    def test_review(self):
+        self.assertEqual(integrate.identity('  ReVieWer   One '),integrate.identity('reviewer one'))
+        record=integrate.graph()['Bound23.Final']
+        integrate.compiler_record(record)
+        for invalid in [dict(ok=False),dict(object='missing'),dict(seconds=61),dict(exit=False),dict(threads=True),dict(seconds=True)]:
+            with self.assertRaises(ValueError):integrate.compiler_record(record|invalid)
+
     def test_graph(self):
         d=integrate.graph()
         self.assertEqual(integrate.affected(d,[]),[])

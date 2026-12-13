@@ -22,3 +22,7 @@ No ref was pushed. Remote validation requires making this candidate public and r
 ## Optional follow-up
 
 Recover missing historical evidence when independently sourced. Consider expanding the two code-generation templates only after comparing proof terms, axioms and clean-build resource use. Review whether separate article records are warranted when editorial histories diverge.
+
+## Independent internal review
+
+The reviewer checked the preliminary archive against Git and identified two intake weaknesses. Author and reviewer identifiers now undergo Unicode, whitespace and case normalization. Compiler records with malformed hashes or explicit failure are rejected. The negative controls exercise both cases. Identity validation and scientific acceptance still require an independent reviewer. The special first-run branch triggers are documented in the CI guide.

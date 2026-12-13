@@ -17,7 +17,7 @@ From the root of a full clone run **python -I -S -B maintenance/history.py**. Th
 
 ## HIGH · Effect of the two historical omissions
 
-The [rights audit](THIRD_PARTY_AUDIT.md) identifies the article and page rendering. Removing the page image affects old inventories only. The PDF also occurs in the legacy [snapshot builder](current_release/HYBRID_ERIKSSON_GLOBAL/margin/closure489/frc6_freeze.py) at lines 28 and 36. It contributes bytes to a final digest, not a mathematical test. The [historical receipt](current_release/HYBRID_ERIKSSON_GLOBAL/margin/closure489/frc6_verified.json) records its SHA-256. Neither object is in the current v2 proof inputs.
+The [rights audit](THIRD_PARTY_AUDIT.md) identifies the article and page rendering. Removing the page image affects old inventories only. The PDF also occurs in the legacy [snapshot builder](https://github.com/Jotanune/erdos-128-formalization/blob/d26e5a482204e59e8509d5843cd43778425c6415/current_release/HYBRID_ERIKSSON_GLOBAL/margin/closure489/frc6_freeze.py) at lines 28 and 36. It contributes bytes to a final digest, not a mathematical test. The [historical receipt](https://github.com/Jotanune/erdos-128-formalization/blob/d26e5a482204e59e8509d5843cd43778425c6415/current_release/HYBRID_ERIKSSON_GLOBAL/margin/closure489/frc6_verified.json) records its SHA-256. Neither object is in the current v2 proof inputs.
 
 To inspect the historical objects privately, choose a **new directory outside the clone** and run
 
